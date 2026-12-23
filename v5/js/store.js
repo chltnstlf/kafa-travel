@@ -82,6 +82,7 @@
         const { data } = await sb.auth.getSession();
         return this.me = data.session ? await rpc('me') : null;
       },
+      secret: true, /* Supabase 로 돌리면 모두 비밀번호가 필요함 */
       async signUp({ code, cohort, squadron, name, password }) {
         if (!await rpc('check_invite', { p_code: code })) throw Object.assign(App.friendly(say.BAD_INVITE), { code: 'BAD_INVITE' });
         const email = await mail(cohort, name), r = await sb.auth.signUp({ email, password });
@@ -92,13 +93,6 @@
           else throw r.error;
         } else if (!r.data.session) throw App.friendly('운영자 설정이 하나 남았어요. Supabase 로그인 설정에서 Confirm email 을 꺼 주세요.');
         return this.me = await rpc('register', { p_code: code, p_cohort: cohort, p_squadron: squadron, p_name: name });
-      },
-      async signIn({ cohort, name, password }) {
-        const { error } = await sb.auth.signInWithPassword({ email: await mail(cohort, name), password });
-        if (error) throw /invalid/i.test(error.code + error.message) ? App.friendly('기수, 이름, 비밀번호 중에 다른 것이 있어요.') : error.status === 429 ? App.friendly('여러 번 틀렸어요. 5분 뒤에 다시 해 주세요.') : error;
-        this.me = await rpc('me');
-        if (!this.me) throw App.friendly('등록이 덜 끝났어요. ‘처음이에요’에서 같은 비밀번호로 다시 등록해 주세요.');
-        return this.me;
       },
       async signOut() { await sb.auth.signOut({ scope: 'local' }); this.me = null; },
       async setSquadron(n) { return this.me = await rpc('set_squadron', { p_squadron: n }); },

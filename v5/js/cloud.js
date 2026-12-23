@@ -6,8 +6,8 @@
     let token = null; try { token = localStorage.getItem(KEY); } catch { /* 저장이 막혀 있음 */ }
     const hold = t => { token = t; try { t ? localStorage.setItem(KEY, t) : localStorage.removeItem(KEY); } catch { /* 저장이 막혀 있음 */ } };
     const say = {
-      NOT_MEMBER: '이름표를 다시 달아 주세요. 새로고침하면 들어가는 화면이 나와요.', BAD_INVITE: '초대 링크가 맞지 않아요. 단톡방에 있는 새 링크를 눌러 주세요.', NAME_TAKEN: '이미 등록된 이름이에요. 동명이인이면 이름 뒤에 A, B를 붙여 주세요.',
-      WRONG: '기수, 이름, 비밀번호 중에 다른 것이 있어요.', SLOW_DOWN: '여러 번 시도했어요. 15분 뒤에 다시 해 주세요.', NOT_FOUND: '지워진 글이에요.', NOT_YOURS: '내가 쓴 글만 바꿀 수 있어요.', OWN_POST: '내 글에는 평가를 남길 수 없어요.',
+      NOT_MEMBER: '이름표를 다시 달아 주세요. 새로고침하면 들어가는 화면이 나와요.', BAD_INVITE: '초대 링크가 맞지 않아요. 단톡방에 있는 새 링크를 눌러 주세요.',
+      WRONG: '관리자 비밀번호가 달라요.', ADMIN_PW: '관리자 이름표예요. 비밀번호를 적어 주세요.', ADMIN_NEW: '관리자 이름표예요. 쓸 비밀번호를 정해 주세요.', OTHER_SQUADRON: '이 이름은 다른 중대로 등록돼 있어요. 처음 적은 중대로 들어와 주세요. 동명이인이면 이름 뒤에 A, B를 붙여 주세요.', SLOW_DOWN: '여러 번 시도했어요. 15분 뒤에 다시 해 주세요.', NOT_FOUND: '지워진 글이에요.', NOT_YOURS: '내가 쓴 글만 바꿀 수 있어요.', OWN_POST: '내 글에는 평가를 남길 수 없어요.',
       NEED_STOPS: '루트에는 장소가 두 곳 이상 필요해요.', TOO_MANY: '하루에 올릴 수 있는 글 수를 넘었어요. 내일 다시 올려 주세요.', BAD_INPUT: '빠졌거나 너무 긴 칸이 있어요. 다시 확인해 주세요.',
       TOO_BIG: '사진이 너무 커요. 다른 사진으로 올려 주세요.', NOT_PHOTO: '사진 파일만 올릴 수 있어요.', LOST_PHOTO: '사진 하나가 사라졌어요. 그 사진을 빼고 다시 넣어 주세요.', NO_ROOM: '사진 보관함이 가득 찼어요. 운영자에게 알려 주세요.',
       DAY_OVER: '오늘 쓸 수 있는 양을 모두 썼어요. 내일 아침 9시부터 다시 쓸 수 있어요.', NO_INVITE: '운영자 설정이 하나 남았어요. Cloudflare에 입장 코드(INVITE_CODE)를 6자 이상으로 넣어 주세요.', SERVER: '저장소가 잠깐 답하지 않아요. 조금 뒤에 다시 해 주세요.',
@@ -24,7 +24,7 @@
       return d;
     };
     const call = (name, a) => send('/api/' + name, JSON.stringify({ t: token, ...a }));
-    /* 비밀번호는 기기에서 60만 번 섞은 값만 보냄 */
+    /* 관리자 비밀번호는 기기에서 60만 번 섞은 값만 보냄 */
     const lock = async ({ cohort, name, password }) => {
       const enc = new TextEncoder(), k = await crypto.subtle.importKey('raw', enc.encode(password.normalize('NFC')), 'PBKDF2', false, ['deriveBits']);
       const b = await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: enc.encode(`kafa-travel|${cohort}|${name}`), iterations: 600000 }, k, 256);
@@ -57,9 +57,8 @@
         await recall();
         try { return this.me = await call('me'); } catch (e) { if (e.code !== 'NOT_MEMBER') throw e; await forget(); return this.me = null; }
       },
-      async enter(name, v) { const r = await call(name, { cohort: v.cohort, squadron: v.squadron, name: v.name, code: v.code, key: await lock(v) }); await forget(); hold(r.t); await recall(); return this.me = r.me; },
-      async signUp(v) { await call('invite', { code: v.code }); return this.enter('register', v); },
-      signIn(v) { return this.enter('login', v); },
+      /* 처음이면 이름표를 만들고, 있으면 그 이름표로 들어감. 비밀번호는 관리자만 */
+      async signUp(v) { const r = await call('enter', { cohort: v.cohort, squadron: v.squadron, name: v.name, code: v.code, key: v.password ? await lock(v) : null }); await forget(); hold(r.t); await recall(); return this.me = r.me; },
       async signOut() { await call('logout').catch(e => console.warn('logout', e)); await forget(); this.me = null; },
       async setSquadron(n) { return this.me = await call('squadron', { squadron: n }); },
       async leave() { await call('leave'); await forget(); this.me = null; },

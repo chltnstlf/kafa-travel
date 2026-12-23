@@ -92,6 +92,7 @@
     if (document.body.classList.contains('map-full')) big(false);
     if (a in BASE) { closeSheet(); mount(BASE[a]); if (App.stale && /saved|rank/.test(baseName)) base.redraw(); App.stale = false; }
     else {
+      if (a === 'shared') { App.handed = true; return App.go('#/new', true); } /* 갤러리에서 공유로 들어옴 */
       if (!base) mount('explore');
       if ((a === 'new' || a === 'edit') && !App.store.me) { const to = location.hash; App.go('#/', true); return void App.needTag(() => App.go(to)); }
       if (a === 'p' && b) openSheet('p' + b, () => App.views.detail(b));

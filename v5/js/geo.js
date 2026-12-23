@@ -91,12 +91,29 @@
       if (s.length > 2) q.waypoints = s.slice(1, -1).slice(0, 9).join('|');
       return 'https://www.google.com/maps/dir/?' + new URLSearchParams(q);
     },
-    kakao: p => `https://map.kakao.com/link/map/${kk(p.title)},${p.lat},${p.lng}`,
+    /* 국내는 네이버 지도. 휴대폰에서는 앱에 정확한 좌표로 핀을 꽂고, 앱이 없거나 컴퓨터면 이름으로 찾은 웹 지도를 엶 */
+    naver: p => naver('place', { lat: p.lat, lng: p.lng, name: p.title }, 'https://map.naver.com/p/search/' + kk(p.title)),
+    naverFind: name => naver('search', { query: name }, 'https://map.naver.com/p/search/' + kk(name)),
+    /* 들를 곳을 모두 넣은 길찾기는 네이버 지도 앱에서만 됨(출발, 경유 5곳, 도착). 컴퓨터에서는 null */
+    naverRoute: stops => {
+      if (!phone) return null;
+      const s = seven(stops), q = {}, put = (k, x) => { q[k + 'lat'] = x.lat; q[k + 'lng'] = x.lng; q[k + 'name'] = x.name || '여기'; };
+      put('s', s[0]); s.slice(1, -1).forEach((x, i) => put('v' + (i + 1), x)); put('d', s.at(-1));
+      return naver('route/' + (far(stops) ? 'car' : 'walk'), q, '');
+    },
     kakaoRoute: stops => {
-      const pick = stops.length <= 7 ? stops : [...stops.slice(0, 6), stops.at(-1)];
-      const far = stops.slice(1).reduce((n, s, i) => n + App.km(stops[i], s), 0);
-      return `https://map.kakao.com/link/by/${far > 9 ? 'car' : 'walk'}/` + pick.map(s => `${kk(s.name)},${s.lat},${s.lng}`).join('/');
+      const pick = seven(stops);
+      return `https://map.kakao.com/link/by/${far(stops) ? 'car' : 'walk'}/` + pick.map(s => `${kk(s.name)},${s.lat},${s.lng}`).join('/');
     },
   };
+  const phone = /Android/i.test(navigator.userAgent) ? 'android' : /iPhone|iPod|iPad/i.test(navigator.userAgent) ? 'ios' : '';
+  const seven = s => s.length <= 7 ? s : [...s.slice(0, 6), s.at(-1)], far = s => s.slice(1).reduce((n, x, i) => n + App.km(s[i], x), 0) > 9;
+  /* a 태그에 그대로 펼쳐 넣는 값. 네이버 공식 안내(지도 앱 연동 URL Scheme)의 모바일 웹 방식 */
+  function naver(path, q, web) {
+    const s = path + '?' + Object.entries({ ...q, appname: location.origin + location.pathname }).map(([k, v]) => `${k}=${encodeURIComponent(v)}`).join('&');
+    if (phone === 'android') return { href: `intent://${s}#Intent;scheme=nmap;action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;package=com.nhn.android.nmap;${web && `S.browser_fallback_url=${encodeURIComponent(web)};`}end` };
+    if (phone === 'ios') return { href: 'nmap://' + s, onclick: () => { const t = Date.now(); setTimeout(() => { if (!document.hidden && Date.now() - t < 2000) location.href = web || 'https://apps.apple.com/kr/app/id311867728'; }, 1500); } };
+    return { href: web, target: '_blank', rel: 'noopener' };
+  }
   const kk = s => encodeURIComponent(String(s || '여기').replace(/[,/]/g, ' '));
 })();

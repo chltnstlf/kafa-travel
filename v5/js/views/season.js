@@ -1,6 +1,8 @@
 /* 특박 화면: 날짜별 계획 → 생도 추천(먼저) → AI 추천(아래에 따로) */
 (() => {
   const App = window.App, { h, icon } = App;
+  /* 하루 계획 길찾기: 휴대폰은 네이버 지도 앱, 컴퓨터는 카카오맵(네이버는 들를 곳을 모두 넣는 웹 주소를 안내하지 않음) */
+  const way = stops => { const n = App.geo.naverRoute(stops); return h('a', { class: 'link', ...(n || { href: App.geo.kakaoRoute(stops), target: '_blank', rel: 'noopener' }) }, n ? '네이버 지도로 길찾기' : '카카오맵에서 길찾기'); };
 
   /* ---------- 날짜별 계획. 이 기기에만 저장 ---------- */
   const KEY = 'travel.plan'; let plan = {};
@@ -19,10 +21,10 @@
     h('p', { class: 'meta' }, h('span', { class: 'ai' }, 'AI 추천'), h('span', { class: 'area' }, p.area), h('a', { class: 'src', href: p.src, target: '_blank', rel: 'noopener', 'aria-label': `${p.title} 출처` }, '출처')),
     App.fishy(p) && App.fish(DISH[i % 3], 'dish'), h('h3', null, p.title), h('p', { class: 'say-ai' }, p.text),
     h('dl', null, h('dt', null, '시간'), h('dd', null, p.when), h('dt', null, '비용'), h('dd', null, p.cost)),
-    h('footer', null, put, h('a', { class: 'link', href: App.pickMap(p), target: '_blank', rel: 'noopener', 'aria-label': `${p.title} 지도` }, '지도'),
+    h('footer', null, put, h('a', { class: 'link', ...App.pickMap(p), 'aria-label': `${p.title} 지도` }, '지도'),
       h('a', { class: 'link', href: App.pickSearch(p), target: '_blank', rel: 'noopener', 'aria-label': `${p.title} 최신 정보 찾기` }, '최신 정보'),
       h('button', { type: 'button', class: 'link', onclick: () => review(p) }, '후기 쓰기')));
-  App.aiMini = p => h('div', { class: 'mini' }, h('span', null, h('span', { class: 'meta' }, h('span', { class: 'ai' }, 'AI 추천'), h('span', { class: 'area' }, p.area)), h('b', null, p.title), h('span', { class: 'mini-when' }, p.when)), h('a', { class: 'round', href: App.pickMap(p), target: '_blank', rel: 'noopener', 'aria-label': `${p.title} 지도 앱으로 열기` }, icon('out')));
+  App.aiMini = p => h('div', { class: 'mini' }, h('span', null, h('span', { class: 'meta' }, h('span', { class: 'ai' }, 'AI 추천'), h('span', { class: 'area' }, p.area)), h('b', null, p.title), h('span', { class: 'mini-when' }, p.when)), h('a', { class: 'round', ...App.pickMap(p), 'aria-label': `${p.title} 지도 앱으로 열기` }, icon('out')));
   App.aiNote = () => h('p', { class: 'ai-note' }, `생도 후기가 아니라 AI가 ${App.PICKS_CHECKED}에 기사와 안내 글을 찾아 정리했어요. 시간과 요금은 가기 전에 ‘최신 정보’에서 확인하세요.`);
 
   /* ---------- 화면 ---------- */
@@ -66,7 +68,7 @@
       const L = App.plan.of(S.day), n = App.dayName(S.day);
       mine.replaceChildren(...(L.length ? [
         h('ol', null, L.map(x => h('li', null, x.ai ? h('span', null, h('b', null, x.title), h('small', null, x.area)) : h('a', { href: `#/p/${x.id}` }, h('b', null, x.title), h('small', null, x.area)), h('button', { type: 'button', class: 'round', 'aria-label': `${x.title} 빼기`, onclick: () => { App.plan.flip(S.day, x); draw(); } }, icon('x'))))),
-        L.length > 1 && h('a', { class: 'link', href: App.geo.kakaoRoute(L.map(x => ({ name: x.title, lat: x.lat, lng: x.lng }))), target: '_blank', rel: 'noopener' }, '카카오맵에서 길찾기')].filter(Boolean)
+        L.length > 1 && way(L.map(x => ({ name: x.title, lat: x.lat, lng: x.lng })))].filter(Boolean)
         : [h('p', null, `${n.d}일 ${n.w}요일은 아직 비어 있어요. 아래에서 마음에 드는 곳을 담아 보세요.`)]));
     }
     function draw() {

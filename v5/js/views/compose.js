@@ -136,7 +136,8 @@
         if (!x.at_stop.hidden) x.at_stop.replaceChildren(h('option', { value: '' }, '장소 고르지 않음'), ...d.stops.map((s, k) => h('option', { value: k, selected: x.stop === s }, `${k + 1}. ${s.name || '이름 없는 곳'}`)));
       });
       adds.replaceChildren(...[n < max && h('button', { type: 'button', class: 'shot-add', onclick: () => { swap = []; pics.open(); } }, icon('camera'), h('span', null, n ? `사진첩에서 더 고르기 ${n} / ${max}` : '사진첩에서 고르기')),
-        n < max && pics.original && h('button', { type: 'button', class: 'link', onclick: () => { swap = []; pics.original(); } }, '위치가 담긴 원본 파일에서 고르기')].filter(Boolean));
+        n < max && pics.original && h('button', { type: 'button', class: 'link', onclick: () => { swap = []; pics.original(); } }, '위치까지 담으려면 파일 목록에서 고르기'),
+        n < max && App.photo.help && h('button', { type: 'button', class: 'link', onclick: App.photo.help[1] }, App.photo.help[0])].filter(Boolean));
     }
     function drawPhotos() {
       drawShots();
@@ -279,7 +280,7 @@
       } catch (e) { App.fail(e, '올리지 못했어요. 쓴 내용은 그대로 있으니 다시 눌러 주세요.'); } finally { sending = false; form.inert = false; send.disabled = false; send.classList.remove('busy'); send.textContent = label; }
     }
 
-    title.value = d.title; drawRest(); draw(); offerDraft(); form.inert = !!id; /* 원래 글이 다 올 때까지 잠가 둠 */
+    title.value = d.title; drawRest(); draw(); offerDraft(); if (App.handed && !id) { App.handed = false; App.photo.handed().then(f => { if (f.length && !gone) addPhotos(f, false); }); } form.inert = !!id; /* 원래 글이 다 올 때까지 잠가 둠 */
     document.head.append(h('link', { rel: 'preconnect', href: 'https://nominatim.openstreetmap.org', crossorigin: '' }));
     if (id) App.store.get(id).then(p => {
       if (!p.mine) throw App.friendly('내가 쓴 글만 바꿀 수 있어요.');

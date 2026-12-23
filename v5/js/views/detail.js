@@ -62,16 +62,20 @@
 
   const where = p => {
     const slot = h('div', { class: 'map-slot' }), kr = p.scope === 'domestic', route = p.category === 'route';
-    const embed = !route && App.btn('구글 지도로 보기', () => {
-      const on = box.classList.toggle('google'); embed.lastChild.textContent = on ? '기본 지도로 보기' : '구글 지도로 보기';
-      on ? box.append(h('iframe', { src: App.geo.googleEmbed(p), title: '구글 지도', referrerpolicy: 'no-referrer-when-downgrade', allowfullscreen: true })) : App.$('iframe', box).remove();
+    /* 구글 지도가 늦게 뜨는 곳에서도 빈칸이 안 보이게, 다 뜬 다음에 기본 지도와 바꿈 */
+    const embed = !route && !kr && App.btn('구글 지도로 보기', () => {
+      const old = App.$('iframe', box), say = s => { embed.lastChild.textContent = s; };
+      if (old) { old.remove(); box.classList.remove('google'); return say('구글 지도로 보기'); }
+      say('기본 지도로 보기');
+      box.append(h('iframe', { src: App.geo.googleEmbed(p), title: '구글 지도', referrerpolicy: 'no-referrer-when-downgrade', allowfullscreen: true, onload: () => App.$('iframe', box) && box.classList.add('google') }));
     }, 'ghost small', 'map');
-    const box = h('div', { class: 'where-map' }, slot), out = (label, href) => h('a', { class: 'btn ghost small', href, target: '_blank', rel: 'noopener' }, icon('out'), label);
+    const box = h('div', { class: 'where-map' }, slot), out = (label, to) => to && h('a', { class: 'btn ghost small', ...(to.href ? to : { href: to, target: '_blank', rel: 'noopener' }) }, icon('out'), label);
+    embed && embed.click(); /* 해외는 구글 지도를 먼저 보여 줌. 국내는 네이버 지도로 연결 */
     return h('section', { class: 'block where' }, h('h2', null, '위치'),
       h('p', { class: 'addr' }, icon('pin'), h('span', null, p.address || p.area, p.geo === 'photo' && h('em', null, icon('check'), '사진 위치로 확인'))),
       box, h('div', { class: 'row wrap' }, embed,
-        route ? out('구글 지도 길찾기', App.geo.googleRoute(p.stops)) : out('구글 지도 열기', App.geo.google(p)),
-        kr && (route ? out('카카오맵 길찾기', App.geo.kakaoRoute(p.stops)) : out('카카오맵 열기', App.geo.kakao(p)))));
+        !kr ? (route ? out('구글 지도 길찾기', App.geo.googleRoute(p.stops)) : out('구글 지도 열기', App.geo.google(p)))
+          : route ? [out('네이버 지도 길찾기', App.geo.naverRoute(p.stops)), out('카카오맵 길찾기', App.geo.kakaoRoute(p.stops))] : out('네이버 지도 열기', App.geo.naver(p))));
   };
 
   App.planePicker = (value, onpick) => {

@@ -439,7 +439,10 @@ dialog.viewer[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
 .addr>.ic{margin-top:2px;color:var(--ink-2)}
 .addr em,.place em{display:flex;align-items:center;gap:4px;color:var(--ok);font-size:13.5px;font-weight:600}
 .where-map .map-slot{height:240px;margin-top:14px}
+.where-map{position:relative}
 .where-map.google .map-slot{display:none}
+.where-map:has(iframe) .map-slot{height:300px}
+.where-map:not(.google) iframe{position:absolute;inset:0 0 auto;visibility:hidden}
 .where-map iframe{display:block;width:100%;height:300px;margin-top:14px;border:0;border-radius:10px;background:var(--fill)}
 .where .wrap{margin-top:12px}
 

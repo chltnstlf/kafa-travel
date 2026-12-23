@@ -38,5 +38,5 @@
   App.findPick = id => App.PICKS.find(p => p.id === id);
   /* 행사 시간이 바뀌었을 수 있어서 이름으로 다시 찾아보게 함 */
   App.pickSearch = p => 'https://search.naver.com/search.naver?query=' + encodeURIComponent(p.title + ' 2026');
-  App.pickMap = p => 'https://map.kakao.com/link/search/' + encodeURIComponent(p.title.replace(/ (새해 산행|해맞이축전|해맞이|제야의 종|윈터페스타|딸기시루|라이츠업|대방어)$/, ''));
+  App.pickMap = p => App.geo.naverFind(p.title.replace(/ (새해 산행|해맞이축전|해맞이|제야의 종|윈터페스타|딸기시루|라이츠업|대방어)$/, ''));
 })();

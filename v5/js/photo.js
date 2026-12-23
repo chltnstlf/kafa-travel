@@ -88,5 +88,32 @@
     : /iPhone|iPad/i.test(navigator.userAgent) ? '사진 고르는 화면의 ‘옵션’에서 위치를 켜 주세요.'
     : '카톡으로 받은 사진은 위치가 지워져 있어요. 원본을 올려 주세요.';
 
-  App.photo = { patience: 25000, input, read, shrink, prepare, convert, hint, files: list => [...list].filter(isPhoto) };
+  /* 갤러리에서 '공유'로 받은 사진(sw.js 가 이 기기에 잠깐 놓아 둔 것). 꺼내면서 지움 */
+  async function handed() {
+    try {
+      const box = await caches.open('shared-photos'), keys = await box.keys(), n = q => +q.url.split('/').pop(); keys.sort((a, b) => n(a) - n(b));
+      const files = await Promise.all(keys.map(async q => { const r = await box.match(q), g = k => r.headers.get(k); return new File([await r.blob()], decodeURIComponent(g('x-name') || '사진.jpg'), { type: g('content-type'), lastModified: +g('x-time') || Date.now() }); }));
+      await caches.delete('shared-photos'); return files.filter(isPhoto);
+    } catch (e) { console.warn('shared', e); return []; }
+  }
+  /* 웹에서는 갤러리 앱을 직접 열 수 없어서, 거꾸로 갤러리에서 비행운으로 보내게 함. 홈 화면에 설치한 안드로이드에서만 됨 */
+  let install = null;
+  if (android) {
+    addEventListener('beforeinstallprompt', e => { e.preventDefault(); install = e; }); addEventListener('appinstalled', () => { install = null; });
+    if (isSecureContext && 'serviceWorker' in navigator) navigator.serviceWorker.register('../sw.js', { scope: '../' }).catch(e => console.warn('sw', e));
+  }
+  async function gallery() {
+    const how = '갤러리에서 사진을 고르고 공유를 누른 뒤 비행운을 고르면, 사진이 담긴 글쓰기 화면이 열려요.', here = matchMedia('(display-mode:standalone)').matches;
+    const ok = await App.ask({ title: '갤러리 앱에서 바로 올리기', text: here ? how : `먼저 비행운을 홈 화면에 설치해 주세요. ${install ? '' : '크롬 오른쪽 위 점 세 개에서 ‘홈 화면에 추가’를 누르면 돼요. '}그다음 ${how}`, yes: !here && install ? '설치하기' : '알겠어요', no: '닫기' });
+    if (ok && !here && install) { const e = install; install = null; await e.prompt(); }
+  }
+
+  /* 크롬은 '사진첩에서 고르기'에서 사진 바둑판을 띄움. 삼성 인터넷이나 카톡 같은 앱 안의 화면은 앱마다 달라 파일 목록이 뜰 수 있어 크롬으로 옮겨 열게 함 */
+  const kakao = /KAKAOTALK/i.test(navigator.userAgent), other = android && (kakao || /SamsungBrowser|NAVER|DaumApps|Instagram|FBA[NV]|; wv\)/i.test(navigator.userAgent));
+  const away = () => kakao ? 'kakaotalk://web/openExternal?url=' + encodeURIComponent(location.href) : `intent://${location.href.replace(/^https?:\/\//, '')}#Intent;scheme=${location.protocol.slice(0, -1)};package=com.android.chrome;end`;
+  const where = kakao ? '카톡 밖에서 열기' : '크롬에서 열기';
+  const leave = async () => { if (await App.ask({ title: where, text: `${kakao ? '카톡 밖으로 나가 크롬에서 열면' : '크롬에서 열면'} 사진이 바둑판으로 한눈에 보여요. 거기서는 이름표로 한 번 더 들어가야 하고, 여기서 적던 글은 옮겨지지 않아요.`, yes: where, no: '닫기' })) location.href = away(); };
+  const help = other ? [`사진이 한눈에 안 보이면 ${where}`, leave] : android ? ['갤러리 앱에서 바로 올리는 법', gallery] : null;
+
+  App.photo = { patience: 25000, handed, help, away, input, read, shrink, prepare, convert, hint, files: list => [...list].filter(isPhoto) };
 })();

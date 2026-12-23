@@ -2,7 +2,8 @@
    - 글과 회원은 DB, 사진은 P1~P8 에 나눠 담음. 무료 D1은 하나에 500MB까지라 나눴음
    - 표는 처음 쓰일 때 저절로 만들어짐
    - 익명 글과 평가의 작성자는 서버 밖으로 나가지 않음
-   - 비밀번호는 서버로 오지 않음. 기기에서 PBKDF2로 늘린 값만 받아 한 번 더 섞어 저장함 */
+   - 생도는 비밀번호가 없음. 초대 링크로 와서 기수, 중대, 이름을 적으면 들어옴
+   - 관리자 비밀번호는 서버로 오지 않음. 기기에서 PBKDF2로 늘린 값만 받아 한 번 더 섞어 저장함 */
 
 const DAY = 864e5, KEEP = 90 * DAY, ROOM = 440e6, MB = 1e6;
 const TABLES = {
@@ -75,34 +76,42 @@ async function member(env, ctx, t) {
 }
 const card = u => ({ cohort: u.cohort, squadron: u.squadron, name: u.name, admin: !!u.admin }), label = u => `${u.cohort}.${u.squadron}.${u.name}`;
 const whole = (v, a, b) => { if (!Number.isInteger(v) || v < a || v > b) throw new Fail('BAD_INPUT'); return v; };
-const person = a => { if (typeof a.name !== 'string' || !/^[가-힣A-Za-z]{2,12}$/.test(a.name) || !/^[0-9a-f]{64}$/.test(a.key)) throw new Fail('BAD_INPUT'); return { cohort: whole(a.cohort, 1, 199), name: a.name, key: a.key }; };
+const person = a => { if (typeof a.name !== 'string' || !/^[가-힣A-Za-z]{2,12}$/.test(a.name)) throw new Fail('BAD_INPUT'); return { cohort: whole(a.cohort, 1, 199), squadron: whole(a.squadron, 1, 99), name: a.name }; };
 const find = (env, p) => main(env, db => db.prepare('select * from users where cohort = ? and name = ?').bind(p.cohort, p.name).first());
 
+/* 초대 링크에 든 코드가 맞는지 */
+async function invited(code, env, req) {
+  if (!env.INVITE_CODE || env.INVITE_CODE.length < 6) throw new Fail('NO_INVITE', 503);
+  const k = 'code|' + await address(req); await attempt(env, k, 30, DAY / 96);
+  if (typeof code !== 'string' || !same(await sha(code), await sha(env.INVITE_CODE))) throw new Fail('BAD_INVITE', 403);
+  await forgive(env, k);
+}
+/* 관리자 이름표만 비밀번호를 물음. 비어 있으면(처음이거나 초기화) 이번에 적은 것으로 정하고, 전에 열어 둔 곳은 모두 닫음 */
+async function prove(u, key, env) {
+  if (key == null) throw new Fail(u.pw ? 'ADMIN_PW' : 'ADMIN_NEW', 403);
+  if (!/^[0-9a-f]{64}$/.test(key)) throw new Fail('BAD_INPUT');
+  const k = 'user|' + u.id; await attempt(env, k, 10, DAY / 96);
+  if (!u.pw) {
+    const salt = random(), r = await env.DB.prepare(`update users set salt = ?, pw = ? where id = ? and pw = ''`).bind(salt, await sha(salt + key), u.id).run();
+    if (!r.meta.changes) throw new Fail('ADMIN_PW', 403);
+    await env.DB.prepare('delete from sessions where user_id = ?').bind(u.id).run();
+  } else if (!same(await sha(u.salt + key), u.pw)) throw new Fail('WRONG', 403);
+  await env.DB.prepare('delete from tries where k = ?').bind(k).run();
+}
 const guest = {
-  async invite({ code }, env, req) {
-    if (!env.INVITE_CODE || env.INVITE_CODE.length < 6) throw new Fail('NO_INVITE', 503);
-    const k = 'code|' + await address(req); await attempt(env, k, 30, DAY / 96);
-    if (typeof code !== 'string' || !same(await sha(code), await sha(env.INVITE_CODE))) throw new Fail('BAD_INVITE', 403);
-    await forgive(env, k); return true;
-  },
-  async register(a, env, req) {
-    const p = person(a), squadron = whole(a.squadron, 1, 99); await guest.invite(a, env, req);
-    const old = await find(env, p), salt = random(), pw = await sha(salt + p.key);
-    /* 비밀번호를 비워 둔 이름표(운영자가 초기화)는 여기서 새 비밀번호를 받음 */
-    if (old?.pw === '') { await env.DB.prepare(`update users set salt = ?, pw = ? where id = ? and pw = ''`).bind(salt, pw, old.id).run(); return guest.login(a, env, req); }
-    if (old) return guest.login(a, env, req).catch(e => { throw e.code === 'WRONG' ? new Fail('NAME_TAKEN', 409) : e; });
+  /* 생도는 초대 링크로 와서 기수, 중대, 이름만 적으면 들어옴. 처음이면 이름표를 새로 만듦 */
+  async enter(a, env, req) {
+    const p = person(a); await invited(a.code, env, req);
+    const old = await find(env, p);
+    if (old) {
+      if (old.squadron !== p.squadron) throw new Fail('OTHER_SQUADRON', 409);
+      if (old.admin) await prove(old, a.key, env);
+      return { t: await open(env, old.id), me: card(old) };
+    }
     const id = crypto.randomUUID();
-    try { await env.DB.batch([env.DB.prepare('delete from tries where ends < ?').bind(Date.now()), env.DB.prepare('insert into users (id, cohort, squadron, name, salt, pw, created_at) values (?, ?, ?, ?, ?, ?, ?)').bind(id, p.cohort, squadron, p.name, salt, pw, now())]); }
-    catch (e) { throw /UNIQUE/i.test(e.message) ? new Fail('NAME_TAKEN', 409) : e; }
-    return { t: await open(env, id), me: card({ ...p, squadron }) };
-  },
-  async login(a, env, req) {
-    const p = person(a), one = 'user|' + p.cohort + '|' + p.name, ip = 'ip|' + await address(req);
-    await attempt(env, one, 10, DAY / 96); await attempt(env, ip, 100, DAY / 96);
-    const u = await find(env, p), hash = await sha((u?.salt || '') + p.key);
-    if (!u || !u.pw || !same(hash, u.pw)) throw new Fail('WRONG', 403);
-    await env.DB.prepare('delete from tries where k = ?').bind(one).run(); await forgive(env, ip);
-    return { t: await open(env, u.id), me: card(u) };
+    try { await env.DB.batch([env.DB.prepare('delete from tries where ends < ?').bind(Date.now()), env.DB.prepare(`insert into users (id, cohort, squadron, name, salt, pw, created_at) values (?, ?, ?, ?, '', '', ?)`).bind(id, p.cohort, p.squadron, p.name, now())]); }
+    catch (e) { if (/UNIQUE/i.test(e.message)) return guest.enter(a, env, req); throw e; } /* 같은 이름표로 두 번 눌린 때 */
+    return { t: await open(env, id), me: card(p) };
   },
 };
 
