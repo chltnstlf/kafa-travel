@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>비행운 - 생도 여행 지도</title>
+<meta name="description" content="공군사관생도들이 맛집, 여행지, 루트를 나누는 생도 여행 지도">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="stylesheet" href="css/splash.css">
+<script>/* 27일까지는 산타 모자를 쓴 보라매가 날아옴 */
+window.XMAS=Date.now()<new Date(2026,11,28);if(XMAS)document.documentElement.classList.add('xmas');
+(XMAS?['hat-fly']:['fly','scarf']).forEach(function(n){var l=document.createElement('link');l.rel='preload';l.as='image';l.href='assets/chick/'+n+'.webp';document.head.append(l)})</script>
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="vendor/maplibre-gl.css" media="print" onload="this.media='all'">
+<script>try{if(localStorage.getItem('seen')||sessionStorage.getItem('seen'))document.documentElement.classList.add('quick')}catch{}</script>
+</head>
+<body>
+<div id="splash" role="status" aria-label="비행운 불러오는 중">
+  <!-- 종이비행기를 탄 새끼 보라매. 지나온 자리에 비행운이 점선으로 남음 -->
+  <div class="sp-stage" aria-hidden="true">
+    <svg class="sp-trail" viewBox="0 0 700 330" fill="none"><mask id="sp-m" maskUnits="userSpaceOnUse" x="-200" y="-50" width="1000" height="450"><path d="M-170 236C-70 262 40 268 140 232C215 205 285 174 350 149" pathLength="1" stroke="#fff" stroke-width="14"/></mask><path d="M-170 236C-70 262 40 268 140 232C215 205 285 174 350 149" mask="url(#sp-m)"/></svg>
+    <div class="sp-fly"><div class="sp-bob"><span class="scarf-wave"></span><img id="sp-bird" alt="" onload="flyAt=performance.now();document.getElementById('splash').classList.add('go')"></div></div>
+    <script>(function(i){i.width=XMAS?405:560;i.height=XMAS?333:416;i.src='assets/chick/'+(XMAS?'hat-fly':'fly')+'.webp'})(document.getElementById('sp-bird'))</script>
+  </div>
+  <h1 class="sp-title"><span class="sp-name">비행운</span><small>생도 여행 지도</small></h1>
+  <p class="sp-msg">여행지 불러오는 중</p>
+</div>
+
+<div id="app" hidden>
+  <header id="top"></header>
+  <main id="main">
+    <section id="view"></section>
+    <aside id="mapdock" aria-label="지도"></aside>
+  </main>
+  <nav id="dock" aria-label="아래 메뉴"></nav>
+  <section id="sheet" aria-label="펼친 화면" tabindex="-1" hidden></section>
+</div>
+<div id="toasts" popover="manual" aria-live="polite"></div>
+<noscript><p style="position:fixed;inset:auto 0 0;z-index:200;padding:16px;background:#fff">자바스크립트를 켜야 쓸 수 있어요.</p></noscript>
+
+<script defer src="../config.js"></script>
+<script defer src="js/util.js"></script>
+<script defer src="js/art.js"></script>
+<script defer src="js/geo.js"></script>
+<script defer src="js/photo.js"></script>
+<script defer src="js/jet.js"></script>
+<script defer src="js/flight.js"></script>
+<script defer src="js/map.js"></script>
+<script defer src="js/picks.js"></script>
+<script defer src="js/samples.js"></script>
+<script defer src="js/store.js"></script>
+<script defer src="js/views/parts.js"></script>
+<script defer src="js/views/season.js"></script>
+<script defer src="js/views/explore.js"></script>
+<script defer src="js/views/rank.js"></script>
+<script defer src="js/views/detail.js"></script>
+<script defer src="js/views/compose.js"></script>
+<script defer src="js/views/me.js"></script>
+<script defer src="js/main.js"></script>
+</body>
+</html>
