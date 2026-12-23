@@ -1,4 +1,4 @@
-/* 저장소. 설정이 비어 있으면 체험판(이 기기에만 저장), 채우면 Supabase(모두와 공유) */
+/* 저장소. 설정이 비어 있으면 체험판(이 기기에만 저장), 채우면 Cloudflare(cloud.js)나 Supabase로 모두와 공유 */
 (() => {
   const App = window.App;
   const uid = () => crypto.randomUUID ? crypto.randomUUID() : '10000000-1000-4000-8000-100000000000'.replace(/[018]/g, c => (+c ^ Math.random() * 16 >> +c / 4).toString(16));
@@ -58,7 +58,7 @@
   function live() {
     let sb; const base = App.config.supabaseUrl.trim().replace(/\/+$/, '');
     const say = {
-      NOT_MEMBER: '이름표를 먼저 등록해 주세요.', BAD_INVITE: '입장 코드가 달라요. 동기에게 다시 물어봐 주세요.', NAME_TAKEN: '이미 등록된 이름이에요. 동명이인이면 이름 뒤에 A, B를 붙여 주세요.',
+      NOT_MEMBER: '이름표를 먼저 등록해 주세요.', BAD_INVITE: '초대 링크가 맞지 않아요. 단톡방에 있는 새 링크를 눌러 주세요.', NAME_TAKEN: '이미 등록된 이름이에요. 동명이인이면 이름 뒤에 A, B를 붙여 주세요.',
       NOT_FOUND: '지워진 글이에요.', NOT_YOURS: '내가 쓴 글만 바꿀 수 있어요.', OWN_POST: '내 글에는 평가를 남길 수 없어요.', NEED_STOPS: '루트에는 장소가 두 곳 이상 필요해요.', TOO_MANY: '하루에 올릴 수 있는 글 수를 넘었어요. 내일 다시 올려 주세요.',
     };
     /* 운영자가 설정을 빠뜨렸을 때 무엇이 남았는지 알려 줌 */
@@ -83,7 +83,7 @@
         return this.me = data.session ? await rpc('me') : null;
       },
       async signUp({ code, cohort, squadron, name, password }) {
-        if (!await rpc('check_invite', { p_code: code })) throw App.friendly(say.BAD_INVITE);
+        if (!await rpc('check_invite', { p_code: code })) throw Object.assign(App.friendly(say.BAD_INVITE), { code: 'BAD_INVITE' });
         const email = await mail(cohort, name), r = await sb.auth.signUp({ email, password });
         if (r.error) {
           if (/already|exists/i.test(r.error.code + r.error.message)) { const again = await sb.auth.signInWithPassword({ email, password }); if (again.error) throw App.friendly(say.NAME_TAKEN); this.me = await rpc('me'); if (this.me) return this.me; }
@@ -131,7 +131,7 @@
     };
   }
 
-  App.store = App.config.supabaseUrl && App.config.supabaseKey ? live() : demo();
+  App.store = App.config.cloudUrl ? App.cloud(label) : App.config.supabaseUrl && App.config.supabaseKey ? live() : demo();
 
   /* 글 목록은 한 번 받아 두고, 고르기·정렬은 기기에서 바로 처리 */
   App.posts = [];

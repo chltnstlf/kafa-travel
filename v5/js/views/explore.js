@@ -61,7 +61,7 @@
     function draw(onlyList) {
       const here = App.posts.filter(p => p.scope === S.scope);
       if (!onlyList) {
-        head.textContent = line();
+        head.replaceChildren(...(S.theme === App.HOT ? ['겨울엔 역시 ', App.themeName(S.theme)] : [line()]));
         const pose = S.theme ? 'th-' + App.THEMES[S.theme][0] : App.santa ? 'santa-hi' : 'hi';
         if (perch.dataset.pose !== pose) { perch.dataset.pose = pose; perch.replaceChildren(App.perch(pose)); }
         strip.paint(S.theme, t => here.filter(p => p.tags.includes(t)).length);
@@ -75,9 +75,9 @@
       count.textContent = S.q || S.cat || S.region || S.theme ? `${L.length}곳을 찾았어요` : `${L.length}곳`;
       grid.replaceChildren(...(L.length ? L.map(App.card) : [
         !here.length ? App.empty('첫 여행지를 기다리고 있어요', '다녀온 곳을 올리면 지도에 핀이 꽂혀요.', App.btn('여행지 올리기', () => App.go('#/new'), 'main', 'plus'), 'camera')
-          : S.theme && !S.cat && !S.region && !S.q ? App.empty(`${S.theme} 글이 아직 없어요`, '다녀온 곳이 있으면 첫 번째로 알려 주세요.', App.btn('여행지 올리기', () => App.compose({ scope: S.scope, tags: [S.theme] }), 'main', 'plus'), 'th-' + App.THEMES[S.theme][0])
+          : S.theme && !S.cat && !S.region && !S.q ? App.empty(`${S.theme} 글이 아직 없어요`, '다녀온 곳이 있으면 첫 번째로 알려 주세요.', App.btn('여행지 올리기', () => App.compose({ scope: S.scope, tags: [S.theme] }), 'main', 'plus'), S.theme === App.HOT ? 'bangeo-eat' : 'th-' + App.THEMES[S.theme][0])
           : App.empty('딱 맞는 곳이 아직 없어요', '지역이나 종류, 테마를 바꿔 보세요.', App.btn('전체 보기', () => { Object.assign(S, { cat: '', region: '', q: '', theme: '' }); q.value = ''; again(); }, 'ghost'), 'scope')]));
-      ai.hidden = !A.length; ai.replaceChildren(...(A.length ? [h('div', { class: 'row-head' }, h('h2', null, 'AI 추천', h('small', null, `${A.length}곳`)), App.chick(App.santa ? 'santa-map' : 'map')), App.aiNote(), h('div', { class: 'picks' }, A.map(p => App.pickCard(p)))] : []));
+      ai.hidden = !A.length; ai.replaceChildren(...(A.length ? [h('div', { class: 'row-head' }, h('h2', null, 'AI 추천', h('small', null, `${A.length}곳`)), App.chick(S.theme === App.HOT && L.length ? 'bangeo-eat' : App.santa ? 'santa-map' : 'map')), App.aiNote(), h('div', { class: 'picks' }, A.map((p, i) => App.pickCard(p, null, i)))] : []));
       App.$('.share-box', el).hidden = !here.length;
     }
     return { el, draw, map: () => { const L = list(), narrow = S.region || S.q; return { posts: [...L, ...picks()], scope: S.scope, key: S.scope + S.theme + (S.region ? 'region' + S.region : '') + (S.q ? 'region?' + S.q : '') + (S.theme && S.scope === 'overseas' && !narrow ? 'region' : '') }; } };

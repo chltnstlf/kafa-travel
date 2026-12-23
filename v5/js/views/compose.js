@@ -98,7 +98,7 @@
             h('div', null, h('input', { type: 'text', maxlength: 60, value: s.name, placeholder: '장소 이름', 'aria-label': `${i + 1}번째 장소 이름`, oninput: e => { s.name = e.target.value; touch(); drawShots(); } }),
               h('input', { type: 'text', maxlength: 300, class: 'memo', value: s.memo || '', placeholder: '메모 (선택)', 'aria-label': `${i + 1}번째 메모`, oninput: e => { s.memo = e.target.value; touch(); } }),
               h('small', null, [s.time, s.address].filter(Boolean).join(' ')), h('button', { type: 'button', class: 'link', onclick: () => moveStop(s) }, '위치 바꾸기')),
-            pic && h('img', { src: pic.url, alt: '' }),
+            pic?.url && h('img', { src: pic.url, alt: '' }),
             h('span', { class: 'moves' }, h('button', { type: 'button', 'aria-label': '위로', disabled: !i, onclick: () => move(i, -1) }, icon('up')), h('button', { type: 'button', 'aria-label': '아래로', disabled: i === d.stops.length - 1, onclick: () => move(i, 1) }, icon('down')),
               h('button', { type: 'button', 'aria-label': `${s.name || '장소'} 빼기`, onclick: () => { d.stops.splice(i, 1); picsOf(s).forEach(x => { x.stop = null; }); touch(); draw(); App.syncMap(); } }, icon('x'))));
         })),
@@ -123,7 +123,7 @@
       const shift = by => { const i = d.photos.indexOf(x), [y] = d.photos.splice(i, 1); d.photos.splice(i + by, 0, y); touch(); drawShots(); stay(by < 0 ? x.up : x.down, by < 0 ? x.down : x.up); };
       x.up = act('사진 위로', 'up', () => shift(-1)); x.down = act('사진 아래로', 'down', () => shift(1));
       x.at_stop = h('select', { 'aria-label': '이 사진을 찍은 장소', onchange: () => { x.stop = x.at_stop.value === '' ? null : d.stops[x.at_stop.value]; touch(); drawWhere(); } });
-      return x.fig = h('figure', null, h('div', { class: 'shot-pic' }, x.img, x.lat != null && h('span', { class: 'has-geo' }, icon('pin'), '위치 있음')),
+      return x.fig = h('figure', { class: x.url ? '' : 'nopreview' }, h('div', { class: 'shot-pic' }, x.img, x.lat != null && h('span', { class: 'has-geo' }, icon('pin'), '위치 있음')),
         h('div', { class: 'shot-text' }, h('textarea', { rows: 3, maxlength: 500, value: x.text, placeholder: '이 사진 이야기 (선택)', 'aria-label': '이 사진 이야기', oninput: e => { x.text = e.target.value; touch(); } }), x.at_stop),
         h('span', { class: 'moves' }, x.up, act('사진 빼기', 'x', () => { drop(x); touch(); draw(); }), x.down));
     }
@@ -158,7 +158,7 @@
       const chips = (name, list, max, over) => h('div', { class: 'chips wrap', role: 'group', 'aria-label': name }, list.map(t => h('button', { type: 'button', class: 'chip', 'aria-pressed': String(d.tags.includes(t)), onclick: e => {
         const on = d.tags.includes(t); if (!on && (d.tags.filter(x => list.includes(x)).length >= max || d.tags.length >= 8)) return App.toast(over);
         d.tags = on ? d.tags.filter(x => x !== t) : [...d.tags, t]; e.currentTarget.setAttribute('aria-pressed', String(!on)); touch();
-      } }, t)));
+      } }, App.themeName(t))));
       S.theme.replaceChildren(...[when.length > 0 && chips('시기', when, 2, '둘 다 고를 수 있어요.'), chips('테마', themes, 3, '테마는 세 개까지 고를 수 있어요.')].filter(Boolean));
       S.tags.replaceChildren(chips('태그', App.TAGS, 5, '태그는 다섯 개까지 고를 수 있어요.'));
       S.who.replaceChildren(App.whoPicker(d.anonymous, a => { d.anonymous = a; touch(); }));
@@ -196,7 +196,7 @@
       coming += files.length; const read = await Promise.all(files.map(App.photo.read)); coming -= files.length; if (gone) return;
       old.forEach(drop); /* 원본으로 다시 고른 것이 도착한 뒤에 바꿈. 취소하면 그대로 남음 */
       const inside = read.filter(x => x.lat != null && App.blockedArea(x)), ok = read.filter(x => !inside.includes(x));
-      const fresh = ok.map(x => { const url = URL.createObjectURL(x.file); urls.push(url); const same = old.find(y => y.name === x.name || y.at && x.at && +y.at === +x.at); return { ...x, url, text: same?.text || '', stop: null }; });
+      const fresh = ok.map(x => { const same = old.find(y => y.name === x.name || y.at && x.at && +y.at === +x.at); return { ...x, url: null, text: same?.text || '', stop: null }; });
       d.photos.push(...fresh); drawShots(); fresh.forEach(getReady);
       const first = fresh.map(x => x.at).filter(Boolean).sort((a, b) => a - b)[0];
       if (first && !d.visited) d.visited = visited.value = `${first.getFullYear()}-${String(first.getMonth() + 1).padStart(2, '0')}`;
@@ -274,7 +274,7 @@
       sending = true; form.inert = true; send.disabled = true; send.classList.add('busy'); const label = send.textContent;
       send.textContent = out.photos.length ? '사진 준비하는 중' : '올리는 중';
       try {
-        const saved = await App.store.save(id, out, (n, all) => { send.textContent = `사진 ${n} / ${all} 올리는 중`; });
+        const saved = await App.store.save(id, out, (n, all, weak) => { send.textContent = weak ? '신호가 약해서 다시 올리는 중' : `사진 ${n} / ${all} 올리는 중`; });
         dirty = false; dropDraft(); App.merge(saved); const s = saved.scope === 'domestic' && App.SEASONS.find(s => saved.tags.includes(s.tag)); if (s) App.seasonState.key = s.key; Object.assign(App.filter, { tab: s ? 'season' : saved.scope, scope: saved.scope, cat: '', theme: '', region: '', q: '' }); App.seasonState.theme = ''; App.toast(id ? '고친 내용을 저장했어요.' : App.store.temp ? '올렸어요. 이 브라우저는 저장을 막아 두어서 창을 닫으면 사라져요.' : '올렸어요. 지도에 핀을 꽂았어요.', null, id ? null : App.santa ? 'santa-jump' : 'salute'); App.redraw(); App.go(`#/p/${saved.id}`, true);
       } catch (e) { App.fail(e, '올리지 못했어요. 쓴 내용은 그대로 있으니 다시 눌러 주세요.'); } finally { sending = false; form.inert = false; send.disabled = false; send.classList.remove('busy'); send.textContent = label; }
     }
@@ -291,6 +291,6 @@
     return { el, title: id ? '글 고치기' : '여행지 올리기', needTag: true,
       map: () => route() ? { points: d.stops, scope: d.scope, key: 'draft' } : { points: d.place ? [d.place] : null, post: null, scope: d.scope, key: 'draft', posts: [] },
       canLeave: () => sending ? (App.toast('올리는 중이에요. 잠깐만 기다려 주세요.'), false) : !dirty || App.ask({ title: '쓰던 글을 버릴까요?', text: '지금 나가면 적은 내용이 사라져요.', yes: '버리기', no: '계속 쓰기', danger: true }),
-      dirty: () => dirty, destroy: () => { if (!id && dirty) dropDraft(); gone = true; clearTimeout(later); document.removeEventListener('visibilitychange', onhide); urls.forEach(u => URL.revokeObjectURL(u)); } };
+      dirty: () => dirty, destroy: () => { if (!id && dirty) dropDraft(); App.store.letGo?.(true); gone = true; clearTimeout(later); document.removeEventListener('visibilitychange', onhide); urls.forEach(u => URL.revokeObjectURL(u)); } };
   };
 })();

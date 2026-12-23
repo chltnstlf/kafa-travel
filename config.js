@@ -2,6 +2,10 @@
 window.TRAVEL_CONFIG = {
   name: '비행운',
 
+  /* Cloudflare에 올린 서버 주소. https://….workers.dev
+     채우면 아래 Supabase 대신 이쪽을 씁니다. */
+  cloudUrl: 'https://kafa-travel.cf-local.workers.dev',
+
   /* Supabase > Settings > API Keys 에서 복사.
      키는 반드시 sb_publishable_ 로 시작하는 것만. secret 키는 절대 넣지 마세요. */
   supabaseUrl: '',

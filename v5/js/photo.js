@@ -73,7 +73,8 @@
   async function shrink(file) {
     let img; try { img = await open(file); } catch (e) { console.error(e); throw App.friendly(`${file.name}은(는) 열 수 없는 사진이에요.`); }
     const big = draw(img, img.naturalWidth, img.naturalHeight, 1280), small = draw(big, big.width, big.height, 360);
-    const out = { full: await toBlob(big, .74), thumb: await toBlob(small, .7), w: big.width, h: big.height };
+    let full = await toBlob(big, .74); for (const q of [.55, .35]) if (full.size > 4e5) full = await toBlob(big, q); /* 자잘한 무늬가 많은 사진만 조금 더 줄임 */
+    const out = { full, thumb: await toBlob(small, .7), w: big.width, h: big.height };
     big.width = small.width = 0;
     return out;
   }

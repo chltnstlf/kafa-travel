@@ -11,6 +11,7 @@
     /* 크리스마스와 새해. 어떤 옷을 입어도 빨간 마후라는 꼭 두름 */
     'hat-peek': [250, 226, 226, 0], 'hat-hi': [317, 371, 371, .03], 'hat-gift': [276, 366, 366, .03], 'hat-cocoa': [294, 348, 348, .07], 'hat-lights': [357, 364, 364, .03], 'hat-scope': [342, 356, 356, .03],
     'santa-hi': [321, 340, 340, .13], 'santa-sack': [284, 364, 364, .03], 'santa-map': [304, 357, 357, .03], 'santa-jump': [324, 341, 341, .03], 'santa-sleigh': [334, 345, 345, .01], hanbok: [259, 361, 361, .03], tree: [233, 367, 367, 0],
+    'th-bangeo': [339, 362, 362, .02], 'bangeo-eat': [312, 358, 358, 0],
     'th-date': [280, 363, 363, .03], 'th-hike': [302, 355, 355, .02], 'th-sea': [296, 357, 357, .03], 'th-fish': [337, 343, 343, .02], 'th-camp': [324, 348, 348, .1], 'th-spa': [310, 334, 334, 0],
     'th-ski': [276, 311, 340, .04], 'th-night': [354, 306, 340, .03], 'th-fest': [313, 340, 380, .03], 'th-sunrise': [347, 290, 320, .1], 'th-art': [319, 287, 320, .02], 'th-drive': [335, 282, 350, .01],
   };
@@ -42,9 +43,19 @@
       ...(q ? [s('image', { href: App.JET, width: 20, height: 14, x: -10, y: -7, transform: `translate(${q.x.toFixed(1)} ${q.y.toFixed(1)}) rotate(${(q.a * 180 / Math.PI).toFixed(0)})` })] : []));
   };
 
-  /* 글을 대표하는 그림: 사진 → 루트 약도 → 없음 */
+  /* 대방어 장식: 사진 오른쪽 위에 회 한 점, 테마를 누르면 방어 한 마리가 지나감 */
+  const SIZE = { bangeo: [280, 152], 'bangeo-plate': [168, 137], 'bangeo-jump': [156, 190], 'bangeo-slice': [96, 85] };
+  App.fishy = p => (p.tags || p.themes || []).includes(App.HOT);
+  App.fish = (name, cls) => h('img', { class: cls, src: `${A}${name}.webp`, alt: '', width: SIZE[name][0], height: SIZE[name][1], decoding: 'async', draggable: 'false', 'aria-hidden': 'true' });
+  App.swim = near => {
+    if (App.calm() === 'auto' || document.querySelector('.swim')) return;
+    const f = h('div', { class: 'swim', 'aria-hidden': 'true', style: { top: near.getBoundingClientRect().bottom - 24 + 'px' } }, App.fish('bangeo'));
+    document.body.append(f); setTimeout(() => f.remove(), 3400);
+  };
+
+  /* 글을 대표하는 그림: 사진 → 루트 약도 → 대방어 접시 → 없음 */
   App.thumb = p => {
-    const pic = p.photos[0], art = pic ? h('img', { src: pic.thumb, alt: '', loading: 'lazy', decoding: 'async', width: 176, height: 148 }) : p.stops?.length > 1 && App.routeArt(p.stops);
+    const pic = p.photos[0], art = pic ? h('img', { src: pic.thumb, alt: '', loading: 'lazy', decoding: 'async', width: 176, height: 148 }) : p.stops?.length > 1 ? App.routeArt(p.stops) : App.fishy(p) && App.fish('bangeo-plate', 'dish');
     return art && h('span', { class: 'thumb', 'aria-hidden': 'true' }, art);
   };
 })();

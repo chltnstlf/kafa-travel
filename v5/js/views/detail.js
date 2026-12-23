@@ -5,7 +5,7 @@
   const gallery = p => {
     const n = p.photos.length;
     if (!n) return null;
-    const strip = h('div', { class: 'strip', tabindex: 0, 'aria-label': `사진 ${n}장` }, p.photos.map((x, i) => h('figure', null, h('img', { src: x.full, alt: `${p.title} 사진 ${i + 1}`, loading: i ? 'lazy' : 'eager', width: x.w || null, height: x.h || null, style: { backgroundImage: `url("${x.thumb}")` } }))));
+    const strip = h('div', { class: 'strip', tabindex: 0, 'aria-label': `사진 ${n}장` }, p.photos.map((x, i) => h('figure', null, h('img', { src: x.full, alt: `${p.title} 사진 ${i + 1}`, loading: i ? 'lazy' : 'eager', fetchpriority: i ? null : 'high', width: x.w || null, height: x.h || null, style: { backgroundImage: `url("${x.thumb}")` } }))));
     if (n === 1) return h('div', { class: 'gallery' }, strip);
     const no = h('span', { class: 'no-of' }, `1 / ${n}`), at = () => Math.round(strip.scrollLeft / (strip.clientWidth || 1));
     const step = d => strip.scrollTo({ left: (at() + d) * strip.clientWidth, behavior: App.calm() });
@@ -13,6 +13,9 @@
     strip.addEventListener('keydown', e => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (d) { e.preventDefault(); step(d); } });
     return h('div', { class: 'gallery' }, strip, no, h('button', { type: 'button', class: 'round prev', 'aria-label': '이전 사진', onclick: () => step(-1) }, icon('back')), h('button', { type: 'button', class: 'round nxt', 'aria-label': '다음 사진', onclick: () => step(1) }, icon('next')));
   };
+
+  /* 대방어 글이면 사진 오른쪽 위에 회 한 점 */
+  const pin = (p, box) => { if (box && App.fishy(p)) box.append(App.fish('bangeo-slice', 'fish-pin')); return box; };
 
   /* 사진 크게 보기 */
   App.viewer = (list, at = 0, name = '') => {
@@ -28,7 +31,7 @@
   };
   const open = (p, x, src, cls = '') => h('button', { type: 'button', class: 'pic ' + cls, 'aria-label': `${p.title} 사진 ${p.photos.indexOf(x) + 1} 크게 보기${x.text ? ': ' + x.text.slice(0, 40) : ''}`, onclick: () => App.viewer(p.photos, p.photos.indexOf(x), p.title) }, h('img', { src, alt: '', loading: 'lazy', width: x.w || null, height: x.h || null, style: { backgroundImage: `url("${x.thumb}")` } }));
   /* 블로그처럼 사진과 이야기를 번갈아 */
-  const story = (p, list) => h('div', { class: 'story' }, list.map(x => h('figure', null, open(p, x, x.full), x.text && h('figcaption', null, x.text))));
+  const story = (p, list) => h('div', { class: 'story' }, list.map((x, i) => { const f = h('figure', null, open(p, x, x.full), x.text && h('figcaption', null, x.text)); return i ? f : pin(p, f); }));
   const atStop = (p, s, i) => { const own = p.photos.filter(x => x.stop === i); return own.length || s.photo == null || !p.photos[s.photo] || p.photos[s.photo].stop != null ? own : [p.photos[s.photo]]; };
 
   /* 목록 옆 비행: 번호를 따라 내려가며 빙글 돌고 원을 그림 */
@@ -135,7 +138,7 @@
         }) }, icon('trash')));
       /* 사진에 이야기가 있으면 블로그처럼, 없으면 옆으로 넘겨 보기 */
       const tied = new Set(p.category === 'route' ? p.stops.flatMap((s, i) => atStop(p, s, i)) : []), rest = p.photos.filter(x => !tied.has(x)), blog = rest.some(x => x.text);
-      el.replaceChildren(...[tools, !blog && gallery({ ...p, photos: rest }), h('div', { class: 'detail-body' },
+      el.replaceChildren(...[tools, !blog && pin(p, gallery({ ...p, photos: rest })), h('div', { class: 'detail-body' },
         h('p', { class: 'crumb' }, icon(App.CATS[p.category].icon), h('b', null, App.CATS[p.category].label), p.area || p.region, p.sample && h('span', { class: 'eg' }, '예시')),
         h('h1', { tabindex: -1 }, p.title),
         h('div', { class: 'verdict' }, App.scoreLine(p, h('small', null, p.reviews ? `글쓴이와 ${p.reviews}명 평균` : App.SCORES[p.rating]))),

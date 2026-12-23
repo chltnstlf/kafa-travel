@@ -21,7 +21,7 @@
     const pick = (name, key, items) => { const s = h('select', { 'aria-label': name, onchange: () => { S[key] = s.value; draw(); App.syncMap(); } }, items.map(([k, n]) => h('option', { value: k, selected: S[key] === k }, n))); return s; };
     const count = h('p', { class: 'count', 'aria-live': 'polite' });
     const el = h('div', { class: 'rank' }, tabs, h('div', { class: 'band' }, h('h1', null, '좋아요 랭킹')),
-      h('div', { class: 'page' }, h('div', { class: 'tools' }, count, pick('종류', 'cat', [['', '모든 종류'], ...Object.entries(App.CATS).map(([k, c]) => [k, c.label])]), pick('테마', 'theme', [['', '모든 테마'], ...Object.keys(App.THEMES).map(t => [t, t])]), pick('기간', 'when', [['', '전체 기간'], ['30', '최근 한 달']])), podium, push, ol));
+      h('div', { class: 'page' }, h('div', { class: 'tools' }, count, pick('종류', 'cat', [['', '모든 종류'], ...Object.entries(App.CATS).map(([k, c]) => [k, c.label])]), pick('테마', 'theme', [['', '모든 테마'], ...Object.keys(App.THEMES).map(t => [t, t === App.HOT ? `*${t}*` : t])]), pick('기간', 'when', [['', '전체 기간'], ['30', '최근 한 달']])), podium, push, ol));
     const list = () => App.posts.filter(p => p.likes > 0 && (!S.scope || p.scope === S.scope) && (!S.cat || p.category === S.cat) && (!S.theme || p.tags.includes(S.theme)) && (!S.when || Date.now() - new Date(p.created_at) < 30 * 864e5))
       .sort((a, b) => b.likes - a.likes || b.score - a.score || b.created_at.localeCompare(a.created_at)).slice(0, 50);
     function draw() {

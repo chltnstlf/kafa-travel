@@ -27,15 +27,15 @@
   /* 테마 고르기: 작은 보라매가 테마마다 다른 일을 함 */
   App.themeStrip = onpick => {
     let now = '';
-    const row = h('div', { class: 'themes', role: 'group', 'aria-label': '테마' }, Object.entries(App.THEMES).map(([name, [key]]) => h('button', { type: 'button', 'data-t': name, onclick: () => onpick(now === name ? '' : name) }, h('img', { src: `assets/chick/th-${key}-s.webp`, alt: '', decoding: 'async', draggable: 'false' }), h('span', null, name, h('small')))));
+    const row = h('div', { class: 'themes', role: 'group', 'aria-label': '테마' }, Object.entries(App.THEMES).map(([name, [key]]) => h('button', { type: 'button', 'data-t': name, class: name === App.HOT && 'is-hot', onclick: () => { const t = now === name ? '' : name; onpick(t); if (t === App.HOT) App.swim(row); } }, h('img', { src: `assets/chick/th-${key}-s.webp`, alt: '', decoding: 'async', draggable: 'false' }), h('span', null, App.themeName(name), h('small')))));
     return { el: row, paint(theme, count) { if (theme && theme !== now) requestAnimationFrame(() => { const b = row.querySelector('[aria-pressed=true]'); if (b) row.scrollTo({ left: b.offsetLeft - row.offsetLeft - (row.clientWidth - b.offsetWidth) / 2, behavior: App.calm() }); }); now = theme; for (const b of row.children) { const n = count(b.dataset.t); b.setAttribute('aria-pressed', String(b.dataset.t === theme)); b.querySelector('small').textContent = n || ''; } } };
   };
   /* 태그를 누르면 그 테마로 모아 보기 */
-  App.tagItem = t => { const name = t.replace(/\s/g, ''); return h('li', null, t in App.THEMES || App.SEASONS.some(s => s.tag === t) ? h('button', { type: 'button', onclick: () => App.openTheme(t) }, name) : name); };
+  App.tagItem = t => { const name = t.replace(/\s/g, ''); return h('li', null, t in App.THEMES || App.SEASONS.some(s => s.tag === t) ? h('button', { type: 'button', onclick: () => App.openTheme(t) }, App.themeName(name)) : name); };
 
   App.card = p => h('article', { class: 'card', 'data-id': p.id, onmouseenter: () => App.wide.matches && App.stage.hover(p.id) },
     h('div', { class: 'card-text' }, App.meta(p), h('h3', null, h('a', { href: `#/p/${p.id}` }, p.title)), p.body && h('p', { class: 'lead' }, p.body)),
-    App.thumb(p),
+    App.thumb(p), p.photos[0] && App.fishy(p) && App.fish('bangeo-slice', 'fish-pin'),
     h('footer', null, score(p), App.tag(p), App.likeButton(p), App.saveButton(p)));
 
   App.mini = p => h('a', { class: 'mini', href: `#/p/${p.id}` }, App.thumb(p), h('span', null, App.meta(p), h('b', null, p.title), score(p)), icon('next'));

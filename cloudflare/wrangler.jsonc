@@ -1,0 +1,23 @@
+{
+  // 비행운 서버를 Cloudflare에 올릴 때 쓰는 설정. 저장소 번호(id)를 비워 두면 올릴 때 저절로 만들어짐
+  "name": "kafa-travel",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-17",
+  "workers_dev": true,
+  "preview_urls": false,
+  // 저장소가 서울에 있어서 서버도 서울 가까이에서 돌림
+  "placement": { "region": "aws:ap-northeast-2" },
+  // 오류만 남기고, 누가 언제 들어왔는지는 남기지 않음
+  "observability": { "enabled": true, "logs": { "invocation_logs": false } },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "kafa-travel" },
+    { "binding": "P1", "database_name": "kafa-travel-photo-1" },
+    { "binding": "P2", "database_name": "kafa-travel-photo-2" },
+    { "binding": "P3", "database_name": "kafa-travel-photo-3" },
+    { "binding": "P4", "database_name": "kafa-travel-photo-4" },
+    { "binding": "P5", "database_name": "kafa-travel-photo-5" },
+    { "binding": "P6", "database_name": "kafa-travel-photo-6" },
+    { "binding": "P7", "database_name": "kafa-travel-photo-7" },
+    { "binding": "P8", "database_name": "kafa-travel-photo-8" }
+  ]
+}

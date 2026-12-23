@@ -274,6 +274,22 @@ input::placeholder,textarea::placeholder{color:#6b7686;opacity:1}
 .scene .chick{--k:.33}
 .scene .tree{--k:.46}
 .scene p{flex-basis:100%;padding-top:12px;border-top:1px solid var(--line-2);color:var(--ink-2);font-size:15px}
+/* ---------- 대방어 ---------- */
+.hot{font-style:normal;white-space:nowrap}
+.hot::before,.hot::after{content:"*";content:"*" / "";color:var(--red);font-weight:800}
+.themes .is-hot{width:80px}
+.fish-pin{position:absolute;z-index:1;width:38px;height:auto;pointer-events:none;transform:rotate(12deg)}
+.card .fish-pin{top:4px;right:-9px}
+.gallery .fish-pin{top:12px;right:12px;width:62px}
+.story figure{position:relative}
+.story .fish-pin{top:-15px;right:-8px;width:62px}
+.thumb .dish{padding:7px;object-fit:contain}
+.aipick .dish{float:right;width:auto;height:66px;margin:7px 0 4px 12px}
+.swim{position:fixed;left:0;z-index:95;pointer-events:none;animation:swim 3.2s linear both}
+.swim img{width:150px;height:auto;animation:sway .8s ease-in-out infinite alternate}
+@keyframes swim{from{transform:translateX(100vw)}to{transform:translateX(-170px)}}
+@keyframes sway{from{transform:translateY(-7px) rotate(-3deg)}to{transform:translateY(7px) rotate(3deg)}}
+
 .sleigh{position:fixed;left:0;top:26%;z-index:95;pointer-events:none;animation:sleigh 4s cubic-bezier(.35,.3,.6,.8) both}
 .sleigh .chick{--k:.5}
 @keyframes sleigh{from{transform:translate(-190px,60px) rotate(-7deg)}55%{transform:translate(48vw,-20px) rotate(-10deg)}to{transform:translate(calc(100vw + 60px),-130px) rotate(-14deg)}}
@@ -669,8 +685,8 @@ body:has(#splash) .later{color:var(--ink-2)}
   .explore .band{min-height:112px;padding-right:176px}
   .explore .band h1{font-size:26px}
   .searchbar .chick{--k:.4}
-  .themes{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;margin-inline:0;padding:0;overflow:visible}
-  .themes button{width:auto}
+  .themes{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-inline:0;padding:0;overflow:visible}
+  .themes button,.themes .is-hot{width:auto}
   .season .band{padding-right:170px}
   .hero-bird .chick{--k:.4;right:20px}
   .step .chick{--k:.36}
