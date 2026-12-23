@@ -83,6 +83,16 @@
     return { el, draw, map: () => { const L = list(), narrow = S.region || S.q; return { posts: [...L, ...picks()], scope: S.scope, key: S.scope + S.theme + (S.region ? 'region' + S.region : '') + (S.q ? 'region?' + S.q : '') + (S.theme && S.scope === 'overseas' && !narrow ? 'region' : '') }; } };
   }
 
+  /* 한 사람이 쓴 글. 익명으로 올린 글은 누가 썼는지 서버가 알려 주지 않으므로 여기에 나오지 않음 */
+  App.views.by = who => {
+    const grid = h('div', { class: 'grid' }), sum = h('p'), list = () => App.posts.filter(p => p.author === who);
+    const el = h('article', { class: 'saved' }, h('div', { class: 'detail-tools' }, h('button', { type: 'button', class: 'round', 'aria-label': '돌아가기', onclick: App.back }, App.icon('back'))),
+      h('div', { class: 'band' }, h('div', { class: 'head-row' }, h('div', null, h('h1', { tabindex: -1 }, who), sum), App.chick(App.santa ? 'hat-hi' : 'salute'))), h('div', { class: 'page' }, h('div', { class: 'map-slot' }), grid));
+    const draw = () => { const L = list(); sum.textContent = L.length ? `올린 곳 ${L.length}곳, 받은 좋아요 ${L.reduce((n, p) => n + p.likes, 0)}개` : '올린 곳이 아직 없어요'; el.classList.toggle('no-map', !L.length); grid.replaceChildren(...(L.length ? L.map(App.card) : [App.empty('이름을 걸고 올린 글이 없어요', '익명으로 올린 글은 여기에 나오지 않아요.', App.btn('돌아가기', App.back, 'main'), 'sleep')])); };
+    draw();
+    return { el, title: who, redraw: draw, map: () => { const L = list(); return { posts: L, scope: L.length && L.every(p => p.scope === 'domestic') ? 'domestic' : 'overseas', key: 'by' + who + (L.some(p => p.scope === 'overseas') ? 'region' : '') }; }, select: id => { const p = App.find(id); return p && App.mini(p); } };
+  };
+
   App.views.saved = () => {
     const grid = h('div', { class: 'grid' }), sum = h('p');
     const el = h('div', { class: 'saved' }, h('div', { class: 'band' }, h('div', { class: 'head-row' }, h('div', null, h('h1', null, '관심 등록한 곳'), sum), App.chick(App.santa ? 'hat-scope' : 'scope'))), h('div', { class: 'page' }, h('div', { class: 'map-slot' }), grid));

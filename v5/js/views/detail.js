@@ -113,7 +113,7 @@
     return h('section', { class: 'block talk' + (p.mine || !App.store.me ? ' plain' : '') }, title,
       p.mine ? (!list.length && h('p', { class: 'dim' }, '아직 평가가 없어요. 다녀온 동기에게 링크를 보내 보세요.'))
         : App.store.me ? form() : App.btn('나도 다녀왔어요', () => App.needTag(), 'ghost'),
-      h('ul', { class: 'reviews' }, list.map(r => h('li', null, h('div', null, App.tag(r), App.planes(r.rating), h('small', null, App.ago(r.created_at)), r.mine && h('button', { type: 'button', class: 'link', onclick: async () => {
+      h('ul', { class: 'reviews' }, list.map(r => h('li', null, h('div', null, App.by(r), App.planes(r.rating), h('small', null, App.ago(r.created_at)), r.mine && h('button', { type: 'button', class: 'link', onclick: async () => {
         if (!await App.ask({ title: '내 평가를 지울까요?', yes: '지우기', danger: true })) return;
         try { redraw(await App.store.unreview(p.id)); } catch (e) { App.fail(e); }
       } }, '지우기')), r.body && h('p', null, r.body)))));
@@ -149,7 +149,7 @@
         p.body && h('p', { class: 'body' }, p.body),
         p.category === 'route' && stops(p, !flown), blog && story(p, rest),
         p.tags.length > 0 && h('ul', { class: 'tags' }, p.tags.map(App.tagItem)),
-        h('div', { class: 'sign' }, App.tag(p), h('p', null, p.visited && h('span', null, `${App.month(p.visited)}에 다녀왔어요`), h('small', null, `${App.ago(p.created_at)} 올림${p.mine && p.anonymous ? ', 내가 쓴 익명 글' : ''}`))),
+        h('div', { class: 'sign' }, App.by(p), h('p', null, p.visited && h('span', null, `${App.month(p.visited)}에 다녀왔어요`), h('small', null, `${App.ago(p.created_at)} 올림${p.mine && p.anonymous ? ', 내가 쓴 익명 글' : ''}`))),
         h('div', { class: 'acts' }, App.likeButton(p, 'wide'), App.saveButton(p, true)),
         where(p),
         reviews(p, q => { draw(q); App.redraw(); }))].filter(Boolean));

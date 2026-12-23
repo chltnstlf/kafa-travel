@@ -5,7 +5,7 @@
   /* 1등은 트로피를 들고 웃고, 2등은 1등을 올려다보고, 3등은 동메달을 자랑함 */
   const POSE = [, 'win', 'second', 'third'];
   const step = (p, place) => h('a', { class: 'step step' + place, href: `#/p/${p.id}`, 'aria-label': `${place}등 ${p.title}, 좋아요 ${p.likes}개` }, App.chick(POSE[place]),
-    h('span', { class: 'block-top' }, h('strong', null, place), h('b', null, p.title), App.tag(p), h('span', { class: 'hearts' }, icon('heart'), p.likes)));
+    h('span', { class: 'block-top' }, h('strong', null, place), h('b', null, p.title), App.by(p, true), h('span', { class: 'hearts' }, icon('heart'), p.likes)));
   const free = place => h('a', { class: `step step${place} free`, href: '#/new' }, h('span', { class: 'block-top' }, h('strong', null, place), h('b', null, '빈자리'), h('span', null, '내 글 올리기')));
   /* 내 글이 한 칸 올라가려면 몇 개가 더 필요한지 */
   const nudge = (L, rank) => {
@@ -34,7 +34,7 @@
       ol.replaceChildren(...(L.length ? L.map((p, i) => {
         if (!i || L[i - 1].likes !== p.likes) place = i + 1;
         return h('li', { class: place <= 3 ? 'top top' + place : '', value: place },
-          h('a', { href: `#/p/${p.id}` }, h('span', { class: 'no' }, place), App.thumb(p), h('span', { class: 'rank-text' }, h('b', null, p.title), App.meta({ ...p, sample: false }), App.tag(p))),
+          h('a', { href: `#/p/${p.id}` }, h('span', { class: 'no' }, place), App.thumb(p), h('span', { class: 'rank-text' }, h('b', null, p.title), App.meta({ ...p, sample: false }), App.by(p, true))),
           App.likeButton(p),
           h('span', { class: 'trail', 'aria-hidden': 'true', style: { '--w': Math.max(.06, p.likes / top).toFixed(3), '--d': `${Math.min(i, 9) * 40}ms` } }, place === 1 ? h('img', { class: 'pilot', src: 'assets/chick/pilot.webp', alt: '', width: 440, height: 345 }) : place <= 3 ? h('img', { class: 'paper', src: 'assets/chick/paper-plane.webp', alt: '', width: 200, height: 128 }) : icon('plane')));
       }) : [h('li', { class: 'bare' }, App.empty('아직 순위가 없어요', '마음에 드는 글에 좋아요를 눌러 주세요.', App.btn('둘러보기', () => App.go('#/'), 'main'), 'coffee'))]));

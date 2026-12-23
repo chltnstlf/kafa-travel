@@ -33,10 +33,17 @@
   /* 태그를 누르면 그 테마로 모아 보기 */
   App.tagItem = t => { const name = t.replace(/\s/g, ''); return h('li', null, t in App.THEMES || App.SEASONS.some(s => s.tag === t) ? h('button', { type: 'button', onclick: () => App.openTheme(t) }, App.themeName(name)) : name); };
 
+  /* 작성자 이름을 누르면 그 사람이 쓴 글을 모아 봄. 익명은 눌리지 않음. 통째로 링크인 줄 안에서는(inside) 이름만 따로 받음 */
+  App.by = (p, inside) => {
+    const tag = App.tag(p), to = '#/by/' + encodeURIComponent(p.author || ''); if (!p.author) return tag;
+    tag.classList.add('by'); if (!inside) return h('a', { class: tag.className, href: to, 'aria-label': `${p.author} 글 모아 보기` }, p.author);
+    tag.addEventListener('click', e => { e.preventDefault(); e.stopPropagation(); App.go(to); }); return tag;
+  };
+
   App.card = p => h('article', { class: 'card', 'data-id': p.id, onmouseenter: () => App.wide.matches && App.stage.hover(p.id) },
     h('div', { class: 'card-text' }, App.meta(p), h('h3', null, h('a', { href: `#/p/${p.id}` }, p.title)), p.body && h('p', { class: 'lead' }, p.body)),
     App.thumb(p), p.photos[0] && App.fishy(p) && App.fish('bangeo-slice', 'fish-pin'),
-    h('footer', null, score(p), App.tag(p), App.likeButton(p), App.saveButton(p)));
+    h('footer', null, score(p), App.by(p), App.likeButton(p), App.saveButton(p)));
 
   App.mini = p => h('a', { class: 'mini', href: `#/p/${p.id}` }, App.thumb(p), h('span', null, App.meta(p), h('b', null, p.title), score(p)), icon('next'));
 

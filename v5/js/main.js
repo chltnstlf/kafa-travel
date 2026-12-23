@@ -57,7 +57,7 @@
     const slot = App.wide.matches ? $('#mapdock') : $(sheet ? '#sheet' : '#view').querySelector('.map-slot:not([hidden])');
     App.stage.put(slot || null); if (!slot) return;
     if (!slot.classList.contains('small') && !App.wide.matches && !$('.map-big', slot)) slot.append(h('button', { type: 'button', class: 'round map-big', 'aria-label': '지도 크게 보기', onclick: () => big(!document.body.classList.contains('map-full')) }, icon('big'), icon('x')));
-    App.stage.onselect = sheet ? null : base.select;
+    App.stage.onselect = v.select || null;
     const m = v.map(); if (m) App.stage.show(m);
   };
   function big(on) {
@@ -96,6 +96,7 @@
       if (!base) mount('explore');
       if ((a === 'new' || a === 'edit') && !App.store.me) { const to = location.hash; App.go('#/', true); return void App.needTag(() => App.go(to)); }
       if (a === 'p' && b) openSheet('p' + b, () => App.views.detail(b));
+      else if (a === 'by' && b) { let who = b; try { who = decodeURIComponent(b); } catch { /* 깨진 주소 */ } openSheet('by' + b, () => App.views.by(who)); }
       else if (a === 'new') openSheet('new', () => App.views.compose());
       else if (a === 'edit' && b) openSheet('edit' + b, () => App.views.compose(b));
       else return App.go('#/', true);
