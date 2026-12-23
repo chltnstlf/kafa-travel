@@ -194,7 +194,8 @@ declare u uuid := private.member(); k uuid; v_photos jsonb; v_stops jsonb; v_tag
 begin
   if p_id is null and (select count(*) from public.posts where author_id = u and created_at > now() - interval '1 day') >= 40 then raise exception 'TOO_MANY'; end if;
 
-  select coalesce(jsonb_agg(jsonb_build_object('full', x ->> 'full', 'thumb', x ->> 'thumb', 'w', (x ->> 'w')::int, 'h', (x ->> 'h')::int) order by i), '[]') into v_photos
+  select coalesce(jsonb_agg(jsonb_build_object('full', x ->> 'full', 'thumb', x ->> 'thumb', 'w', (x ->> 'w')::int, 'h', (x ->> 'h')::int,
+           'text', left(btrim(coalesce(x ->> 'text', '')), 500), 'stop', (x ->> 'stop')::int) order by i), '[]') into v_photos
     from jsonb_array_elements(coalesce(p -> 'photos', '[]')) with ordinality as t (x, i)
    where x ->> 'full' ~ '^[0-9a-f-]{36}/[a-z0-9]{1,12}\.(webp|jpg)$' and x ->> 'thumb' ~ '^[0-9a-f-]{36}/[a-z0-9]{1,12}\.(webp|jpg)$';
   select coalesce(jsonb_agg(jsonb_build_object('name', left(x ->> 'name', 60), 'address', left(coalesce(x ->> 'address', ''), 200), 'memo', left(coalesce(x ->> 'memo', ''), 300),
