@@ -130,6 +130,15 @@
   /* 글 목록은 한 번 받아 두고, 고르기·정렬은 기기에서 바로 처리 */
   App.posts = [];
   App.find = id => App.posts.find(p => p.id === id);
-  App.refresh = async () => { App.posts = await App.store.feed(); App.loadedAt = Date.now(); };
+  /* 지난번에 다녀간 뒤로 올라온 글은 '새 글'. 30분 안에 다시 열면 같은 방문으로 봄. 처음 온 사람에게는 표시하지 않음 */
+  let since = ''; const visit = () => {
+    try {
+      const v = JSON.parse(localStorage.getItem('travel.visit') || '{}'), now = new Date();
+      if (v.last && now - new Date(v.last) > 1800000) v.since = v.last;
+      v.last = now.toISOString(); since = v.since || ''; localStorage.setItem('travel.visit', JSON.stringify(v));
+    } catch { /* 저장이 막혀 있음 */ }
+  };
+  App.isNew = p => !!since && !p.mine && !p.sample && p.created_at > since;
+  App.refresh = async () => { App.posts = await App.store.feed(); App.loadedAt = Date.now(); visit(); };
   App.merge = p => { const i = App.posts.findIndex(x => x.id === p.id); i < 0 ? App.posts.unshift(p) : App.posts[i] = { ...App.posts[i], ...p }; return App.find(p.id); };
 })();

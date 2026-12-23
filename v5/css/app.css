@@ -154,6 +154,14 @@ input::placeholder,textarea::placeholder{color:#6b7686;opacity:1}
 .meta{display:flex;align-items:center;gap:5px;color:var(--ink-2);font-size:13.5px;line-height:1.45}
 .meta>.ic{font-size:13px}
 .meta b{font-weight:600}
+.eg.new{border-color:#efb5b0;color:var(--red-2)}
+.away{flex:none;color:var(--blue-2);font-size:13.5px;font-weight:600}
+.handy{display:flex;gap:6px;margin-top:8px}
+.handy[hidden],.conds[hidden]{display:none}
+.handy .chip,.conds .chip{min-height:38px;padding:0 11px;font-size:14.5px}
+.handy .chip .ic{font-size:13px}
+.handy .chip.on{border-color:var(--blue);background:var(--blue-soft);color:var(--blue-2);font-weight:600}
+.conds{margin-top:8px;gap:6px}
 .meta .area{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-left:2px}
 .card h3{margin-top:2px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
 .card h3 a::after{content:"";position:absolute;inset:0}
@@ -550,6 +558,7 @@ input:focus-visible,textarea:focus-visible{outline:2px solid var(--blue);outline
 .shots .moves{align-content:space-between}
 .adds{display:grid;justify-items:center;padding:0 0 4px}
 .adds:has(.link){padding-bottom:12px}
+.pick-tip{max-width:34em;padding:0 16px 6px;color:var(--ink-2);font-size:13.5px;line-height:1.5;text-align:center;word-break:keep-all}
 .shot-add{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:64px;border-radius:10px;color:var(--blue);font-weight:600}
 .shot-add:hover{background:var(--fill)}
 .shot-add .ic{font-size:21px}
@@ -603,6 +612,11 @@ dialog::backdrop{background:rgba(24,32,45,.5)}
 dialog.ask{width:min(360px,calc(100vw - 40px));margin:auto;padding:22px 20px 18px;border-radius:14px;background:#fff}
 dialog.ask p{margin-top:6px;color:var(--ink-2)}
 dialog.ask .row{margin-top:20px}
+.draw{text-align:center}
+.draw>.chick{--k:.36;margin-bottom:8px}
+.drawn{display:grid;align-items:center;min-height:96px;margin-top:10px}
+.drawn .mini{text-align:left}
+.drawn>b{overflow:hidden;color:var(--ink-2);font-size:18px;text-overflow:ellipsis;white-space:nowrap}
 dialog.ask .btn{flex:1}
 dialog.pick{width:100vw;height:100dvh;margin:0;background:#fff;overflow:hidden}
 dialog.pick[open]{display:flex;flex-direction:column}

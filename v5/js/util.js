@@ -115,6 +115,12 @@
     const r = Math.PI / 180, x = Math.sin((b.lat - a.lat) * r / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin((b.lng - a.lng) * r / 2) ** 2;
     return 12742 * Math.asin(Math.sqrt(x));
   };
+  /* 지금 있는 곳. 가까운순에만 쓰고 저장하거나 보내지 않음. 루트는 가장 가까운 들른 곳까지 */
+  App.locate = () => new Promise((ok, no) => {
+    if (!navigator.geolocation) return no(App.friendly('이 브라우저는 현재 위치를 지원하지 않아요.'));
+    navigator.geolocation.getCurrentPosition(p => ok(App.here = { lat: p.coords.latitude, lng: p.coords.longitude }), () => no(App.friendly('현재 위치를 켜야 쓸 수 있어요. 브라우저 설정에서 위치를 허용해 주세요.')), { enableHighAccuracy: false, maximumAge: 300000, timeout: 9000 });
+  });
+  App.away = p => App.here ? Math.min(...[p, ...(p.stops || [])].filter(x => x.lat != null).map(x => App.km(App.here, x))) : Infinity;
   App.dist = km => km < 1 ? `${Math.max(10, Math.round(km * 100) * 10)}m` : km < 10 ? `${km.toFixed(1)}km` : `${Math.round(km).toLocaleString('ko')}km`;
   App.month = v => { const m = /^(\d{4})-(\d{2})$/.exec(v || ''); return m ? `${m[1]}년 ${+m[2]}월` : ''; };
   App.ago = iso => {

@@ -9,7 +9,7 @@
     let dirty = false, sending = false, askStops = false, note = null, tips = [], urls = [], gone = false, busy = 0, coming = 0, swap = [];
     const touch = () => { dirty = true; keepDraft(); };
     const route = () => d.category === 'route';
-    const pics = App.photo.input(true, fs => addPhotos(fs, false)), walk = App.photo.input(true, fs => addPhotos(fs, true));
+    const pics = App.photo.input(true, (fs, whole) => addPhotos(fs, false, whole)), walk = App.photo.input(true, (fs, whole) => addPhotos(fs, true, whole));
 
     const S = Object.fromEntries(['kind', 'where', 'photos', 'name', 'theme', 'score', 'tags', 'who'].map(k => [k, h('div')]));
     const title = h('input', { id: 'c-title', type: 'text', maxlength: 60, autocomplete: 'off', oninput: () => { d.title = title.value; touch(); clear('name'); } });
@@ -105,7 +105,7 @@
         d.stops.some(s => s.time) && h('label', { class: 'times' }, h('input', { type: 'checkbox', checked: d.times, onchange: e => { d.times = e.target.checked; touch(); } }), '사진을 찍은 시각도 글에 보여 주기'),
         h('div', { class: 'two' },
           loose.length ? h('button', { type: 'button', class: 'pick-open', onclick: () => buildRoute(loose) }, icon('camera'), h('span', null, h('b', null, '넣은 사진으로 잇기'), h('small', null, `위치가 있는 사진 ${loose.length}장을 써요`)))
-            : h('button', { type: 'button', class: 'pick-open', onclick: walk.open }, icon('camera'), h('span', null, h('b', null, '사진으로 한 번에'), h('small', null, '찍은 순서대로 루트를 그려요'))),
+            : h('button', { type: 'button', class: 'pick-open', onclick: () => pickBy(walk) }, icon('camera'), h('span', null, h('b', null, '사진으로 한 번에'), h('small', null, '찍은 순서대로 루트를 그려요'))),
           h('button', { type: 'button', class: 'pick-open', onclick: choose }, icon('plus'), h('span', null, h('b', null, '장소 하나 추가'), h('small', null, '이름이나 지도로 골라요'))))].filter(Boolean));
     }
     /* 사진 위치가 맞다고 하면 그때 확정 */
@@ -135,8 +135,11 @@
         x.up.disabled = !i; x.down.disabled = i === n - 1; x.at_stop.hidden = !route() || !d.stops.length;
         if (!x.at_stop.hidden) x.at_stop.replaceChildren(h('option', { value: '' }, '장소 고르지 않음'), ...d.stops.map((s, k) => h('option', { value: k, selected: x.stop === s }, `${k + 1}. ${s.name || '이름 없는 곳'}`)));
       });
-      adds.replaceChildren(...[n < max && h('button', { type: 'button', class: 'shot-add', onclick: () => { swap = []; pics.open(); } }, icon('camera'), h('span', null, n ? `사진첩에서 더 고르기 ${n} / ${max}` : '사진첩에서 고르기')),
-        n < max && pics.original && h('button', { type: 'button', class: 'link', onclick: () => { swap = []; pics.original(); } }, '위치까지 담으려면 파일 목록에서 고르기'),
+      adds.replaceChildren(...[n < max && h('button', { type: 'button', class: 'shot-add', onclick: () => { swap = []; pickBy(pics); } }, icon('camera'), h('span', null, (App.photo.android && !cam.linked ? '사진 ' : '사진첩에서 ') + (n ? `더 고르기 ${n} / ${max}` : '고르기'))),
+        n < max && pics.original && h('p', { class: 'pick-tip' }, cam.linked ? '위치는 연결한 카메라 폴더에서 찾아요.' : '사진 위치까지 읽는 창이 열려요. 여러 장은 길게 눌러 고르고, 목록으로 보이면 위쪽 바둑판 모양을 눌러 주세요.'),
+        n < max && cam.can && !cam.linked && h('button', { type: 'button', class: 'link', onclick: () => link() }, '카메라 폴더 연결하기 (사진첩도 위치 읽기)'),
+        n < max && pics.original && !cam.linked && h('button', { type: 'button', class: 'link', onclick: () => { swap = []; pics.open(); } }, '사진첩에서 고르기 (위치는 빠져요)'),
+        n < max && cam.linked && h('button', { type: 'button', class: 'link', onclick: async () => { await cam.unlink(); drawPhotos(); App.toast('카메라 폴더 연결을 끊었어요.'); } }, '카메라 폴더 연결 끊기'),
         n < max && App.photo.help && h('button', { type: 'button', class: 'link', onclick: App.photo.help[1] }, App.photo.help[0])].filter(Boolean));
     }
     function drawPhotos() {
@@ -188,28 +191,59 @@
     /* 읽고 확인하는 동안에는 올리기를 잠가서, 사진이 빠지거나 확인 안 된 위치가 올라가지 않게 함 */
     const ready = () => { if (sending) return; send.disabled = busy > 0; send.textContent = busy ? '사진 확인하는 중' : id ? '고친 내용 저장' : '올리기'; };
     const addPhotos = async (...a) => { busy++; ready(); try { await takePhotos(...a); } catch (e) { note = null; drawPhotos(); App.fail(e, '사진을 읽지 못했어요. 다시 골라 주세요.'); } finally { busy--; ready(); } };
-    async function takePhotos(files, asRoute) {
+    async function takePhotos(files, asRoute, whole) {
       const old = swap; swap = [];
       const max = route() ? MAX.route : MAX.spot, room = max - d.photos.length - coming + old.length;
       if (files.length > room) { App.toast(`사진은 ${max}장까지 올릴 수 있어요.`); files = files.slice(0, Math.max(0, room)); }
       if (!files.length) return;
       touch(); note = { kind: 'wait', text: '사진에서 위치를 읽는 중' }; drawPhotos();
       coming += files.length; const read = await Promise.all(files.map(App.photo.read)); coming -= files.length; if (gone) return;
+      /* 연결한 폴더가 있으면 지워진 위치를 먼저 채움. 허락을 다시 받아야 하면 아래에서 단추로 물어봄 */
+      const bare = read.filter(x => x.lat == null); let looked = false; if (bare.length && await cam.allowed(true)) { try { await cam.find(bare); looked = true; } catch (e) { console.warn('folder', e); } if (gone) return; }
       old.forEach(drop); /* 원본으로 다시 고른 것이 도착한 뒤에 바꿈. 취소하면 그대로 남음 */
       const inside = read.filter(x => x.lat != null && App.blockedArea(x)), ok = read.filter(x => !inside.includes(x));
       const fresh = ok.map(x => { const same = old.find(y => y.name === x.name || y.at && x.at && +y.at === +x.at); return { ...x, url: null, text: same?.text || '', stop: null }; });
       d.photos.push(...fresh); drawShots(); fresh.forEach(getReady);
       const first = fresh.map(x => x.at).filter(Boolean).sort((a, b) => a - b)[0];
       if (first && !d.visited) d.visited = visited.value = `${first.getFullYear()}-${String(first.getMonth() + 1).padStart(2, '0')}`;
-      const spots = fresh.filter(x => x.lat != null);
       if (inside.length) App.toast(`${App.blockedArea(inside[0]).name} 안에서 찍은 사진 ${inside.length}장은 넣지 않았어요.`);
+      return settle(fresh, asRoute, whole, looked);
+    }
+    /* 위치를 읽은 사진으로 자리를 잡고, 하나도 없으면 되찾을 방법을 알려 줌 */
+    async function settle(fresh, asRoute, whole, looked) {
+      const spots = fresh.filter(x => x.lat != null);
       if (!spots.length) {
-        note = !fresh.length ? null : { kind: 'none', text: fresh.some(x => x.wiped) ? '휴대폰이 사진에서 위치를 지우고 넘겼어요.' : fresh.length > 1 ? '사진들에 위치 정보가 없어요.' : '이 사진에는 위치 정보가 없어요.', sub: (d.place && !route() ? '고른 위치를 그대로 쓸게요. ' : '아래에서 직접 골라 주세요. ') + App.photo.hint(), acts: pics.original && [['원본 파일에서 다시 고르기', () => { swap = fresh; pics.original(); }]] };
+        note = !fresh.length ? null : { kind: 'none', text: looked && fresh.every(x => x.traced) ? '원본에도 위치가 없어요.' : lost(fresh) ? '휴대폰이 사진에서 위치를 지우고 넘겼어요.' : fresh.length > 1 ? '사진들에 위치 정보가 없어요.' : '이 사진에는 위치 정보가 없어요.', sub: (d.place && !route() ? '고른 위치를 그대로 쓸게요. ' : '아래에서 직접 골라 주세요. ') + (looked && !fresh.every(x => x.traced) ? '연결한 폴더에 같은 사진이 없어요. 구글 포토에만 있는 사진이면 휴대폰에 저장한 뒤 다시 골라 주세요.' : cam.can && !looked && !(whole && !lost(fresh)) ? '카메라 폴더에서 같은 사진을 찾아 위치를 되찾을 수 있어요.' : App.photo.hint(looked || whole && !lost(fresh))), acts: again(fresh, asRoute, whole, looked) };
         return draw();
       }
       draw();
       if (route()) return asRoute || !d.stops.length ? buildRoute(spots) : (matchStops(spots), vet(spots.filter(x => !x.stop)));
       await refine(spots[0]); return vet(spots.slice(1), spots[0]);
+    }
+    /* 위치를 못 읽었을 때 바로 해 볼 수 있는 일. 원본인데도 없으면 처음부터 없던 것이라 다시 고르라고 하지 않음 */
+    const lost = list => list.some(x => x.wiped);
+    const again = (fresh, asRoute, whole, looked) => {
+      const real = whole && !lost(fresh) || looked && fresh.every(x => x.traced);
+      const L = real ? [App.photo.other] : [App.photo.other, cam.can && (!looked || cam.linked) && [looked ? '다른 폴더 연결하기' : cam.linked ? '연결한 폴더에서 위치 찾기' : '카메라 폴더 연결하고 위치 찾기', () => trace(fresh, asRoute, whole, looked)], pics.original ? (!whole || lost(fresh)) && ['위치가 담긴 원본으로 다시 고르기', () => { swap = fresh; pics.original(); }] : /iPhone|iPad/i.test(navigator.userAgent) && ['위치를 켜고 다시 고르기', () => { swap = fresh; pics.open(); }]];
+      const on = L.filter(Boolean); return on.length ? on : null;
+    };
+    const cam = App.photo.folder, pickBy = p => cam.linked ? p.open() : p.pick(); cam.ready.then(() => { if (!gone && cam.linked) drawPhotos(); });
+    /* 처음 한 번만 어떤 폴더를 고를지 알려 줌 */
+    async function link() {
+      if (!await App.ask({ title: '카메라 폴더 연결하기', text: '다음 화면에서 DCIM 폴더를 열고 ‘이 폴더 사용’을 눌러 주세요. 한 번 연결하면 사진첩, 구글 포토 어디서 골라도 같은 원본을 찾아 위치를 읽어요. 폴더는 이 휴대폰 안에서만 보고, 고르지 않은 사진은 올라가지 않아요.', yes: '폴더 고르기' })) return false;
+      try { if (!await cam.link()) return false; } catch (e) { App.fail(e); return false; }
+      if (!gone) { drawPhotos(); App.toast('카메라 폴더를 연결했어요. 이제 사진첩에서 골라도 위치를 읽어요.'); } return true;
+    }
+    /* 이미 넣은 사진의 위치를 폴더에서 되찾음. 적어 둔 이야기는 그대로 */
+    async function trace(fresh, asRoute, whole, other) {
+      if (other || !cam.linked ? !await link() : !await cam.allowed(true)) return;
+      busy++; ready(); note = { kind: 'wait', text: '카메라 폴더에서 같은 사진을 찾는 중' }; drawPhotos();
+      try {
+        fresh = fresh.filter(x => d.photos.includes(x)); await cam.find(fresh.filter(x => x.lat == null)); if (gone) return;
+        const inside = fresh.filter(x => x.lat != null && App.blockedArea(x)); inside.forEach(drop); if (inside.length) App.toast(`${App.blockedArea(inside[0]).name} 안에서 찍은 사진 ${inside.length}장은 넣지 않았어요.`);
+        fresh = fresh.filter(x => !inside.includes(x)); for (const x of fresh) if (x.lat != null && x.fig && !App.$('.has-geo', x.fig)) App.$('.shot-pic', x.fig).append(h('span', { class: 'has-geo' }, icon('pin'), '위치 있음'));
+        await settle(fresh, asRoute, whole, true);
+      } catch (e) { note = null; drawPhotos(); App.fail(e, '폴더를 읽지 못했어요. 다시 연결해 주세요.'); } finally { busy--; ready(); }
     }
     /* 부대에서 찍은 사진은 위치만이 아니라 사진도 올리지 않음 */
     const refuse = list => { list = list.filter(x => d.photos.includes(x)); if (!list.length) return; list.forEach(drop); App.toast(`군 시설로 보이는 곳에서 찍은 사진 ${list.length}장을 뺐어요.`); };
@@ -276,7 +310,7 @@
       send.textContent = out.photos.length ? '사진 준비하는 중' : '올리는 중';
       try {
         const saved = await App.store.save(id, out, (n, all, weak) => { send.textContent = weak ? '신호가 약해서 다시 올리는 중' : `사진 ${n} / ${all} 올리는 중`; });
-        dirty = false; dropDraft(); App.merge(saved); const s = saved.scope === 'domestic' && App.SEASONS.find(s => saved.tags.includes(s.tag)); if (s) App.seasonState.key = s.key; Object.assign(App.filter, { tab: s ? 'season' : saved.scope, scope: saved.scope, cat: '', theme: '', region: '', q: '' }); App.seasonState.theme = ''; App.toast(id ? '고친 내용을 저장했어요.' : App.store.temp ? '올렸어요. 이 브라우저는 저장을 막아 두어서 창을 닫으면 사라져요.' : '올렸어요. 지도에 핀을 꽂았어요.', null, id ? null : App.santa ? 'santa-jump' : 'salute'); App.redraw(); App.go(`#/p/${saved.id}`, true);
+        dirty = false; dropDraft(); App.merge(saved); const s = saved.scope === 'domestic' && App.SEASONS.find(s => saved.tags.includes(s.tag)); if (s) App.seasonState.key = s.key; Object.assign(App.filter, { tab: s ? 'season' : saved.scope, scope: saved.scope, cat: '', theme: '', region: '', q: '', tags: [], fresh: false }); App.seasonState.theme = ''; App.toast(id ? '고친 내용을 저장했어요.' : App.store.temp ? '올렸어요. 이 브라우저는 저장을 막아 두어서 창을 닫으면 사라져요.' : '올렸어요. 지도에 핀을 꽂았어요.', null, id ? null : App.santa ? 'santa-jump' : 'salute'); App.redraw(); App.go(`#/p/${saved.id}`, true);
       } catch (e) { App.fail(e, '올리지 못했어요. 쓴 내용은 그대로 있으니 다시 눌러 주세요.'); } finally { sending = false; form.inert = false; send.disabled = false; send.classList.remove('busy'); send.textContent = label; }
     }
 

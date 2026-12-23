@@ -1,8 +1,9 @@
 /* 탐색(특박, 국내, 해외) + 관심 목록 */
 (() => {
   const App = window.App, { h, icon } = App;
-  const S = App.filter = { tab: App.season ? 'season' : 'domestic', scope: 'domestic', cat: '', theme: '', region: '', sort: 'new', q: '' };
-  const sorts = { new: ['최신순', (a, b) => b.created_at.localeCompare(a.created_at)], like: ['좋아요순', (a, b) => b.likes - a.likes || b.score - a.score], score: ['평점순', (a, b) => b.score - a.score || b.likes - a.likes] };
+  const S = App.filter = { tab: App.season ? 'season' : 'domestic', scope: 'domestic', cat: '', theme: '', region: '', sort: 'new', q: '', tags: [], fresh: false };
+  const plain = { cat: '', region: '', q: '', theme: '', tags: [], fresh: false };
+  const sorts = { new: ['최신순', (a, b) => b.created_at.localeCompare(a.created_at)], like: ['좋아요순', (a, b) => b.likes - a.likes || b.score - a.score], score: ['평점순', (a, b) => b.score - a.score || b.likes - a.likes], near: ['가까운순', (a, b) => App.away(a) - App.away(b)] };
   const hit = (p, q) => !q || [p.title, p.area, p.address, p.region, p.body, ...p.tags].join(' ').toLowerCase().includes(q.toLowerCase());
   const line = () => S.theme ? App.THEMES[S.theme][1] : S.scope === 'domestic' ? '이번 외박, 어디로 갈까요?' : '이번 휴가, 어디로 갈까요?';
   const pickById = id => { const p = App.find(id); if (p) return App.mini(p); const a = App.findPick(id); return a && App.aiMini(a); };
@@ -15,7 +16,7 @@
   App.openTheme = t => {
     const s = App.SEASONS.find(s => s.tag === t);
     if (s) { S.tab = 'season'; Object.assign(App.seasonState, { key: s.key, day: '', theme: '' }); }
-    else { if (S.tab === 'season') S.scope = 'domestic'; const has = k => App.posts.some(p => p.scope === k && p.tags.includes(t)); if (!has(S.scope) && has('overseas')) S.scope = 'overseas'; Object.assign(S, { tab: S.scope, theme: t, cat: '', region: '', q: '' }); }
+    else { if (S.tab === 'season') S.scope = 'domestic'; const has = k => App.posts.some(p => p.scope === k && p.tags.includes(t)); if (!has(S.scope) && has('overseas')) S.scope = 'overseas'; Object.assign(S, plain, { tab: S.scope, theme: t }); }
     App.remount('#/');
   };
   /* 미리 채운 글쓰기 */
@@ -45,19 +46,31 @@
     const strip = App.themeStrip(t => { S.theme = t; again(); });
     const q = h('input', { type: 'search', id: 'q', value: S.q, placeholder: '장소, 지역, 태그로 찾기', 'aria-label': '찾기', autocomplete: 'off', enterkeyhint: 'search', oninput: () => { S.q = q.value.trim(); draw(true); clearTimeout(q.t); q.t = setTimeout(App.syncMap, 350); } });
     const region = h('select', { 'aria-label': '지역', onchange: () => { S.region = region.value; again(); } });
-    const sort = h('select', { 'aria-label': '정렬', onchange: () => { S.sort = sort.value; draw(true); } }, Object.entries(sorts).map(([k, [n]]) => h('option', { value: k, selected: k === S.sort }, n)));
+    /* 가까운순은 현재 위치를 허락했을 때만. 거절하면 보던 순서로 돌아감 */
+    async function order() {
+      const was = S.sort; if (sort.value === 'near') { sort.disabled = true; try { await App.locate(); } catch (e) { sort.value = was; return App.fail(e); } finally { sort.disabled = false; } }
+      S.sort = sort.value; draw(true);
+    }
+    const sort = h('select', { 'aria-label': '정렬', onchange: order }, Object.entries(sorts).map(([k, [n]]) => h('option', { value: k, selected: k === S.sort }, n)));
+    /* 조건(태그)은 누르면 펼쳐지고, 고른 것을 모두 갖춘 글만 남김 */
+    let open = false; const chip = (on, text, run, ic, more) => h('button', { type: 'button', class: 'chip', 'aria-pressed': String(!!on), ...more, onclick: run }, ic && icon(ic), text), quick = h('div', { class: 'handy' }), conds = h('div', { class: 'chips conds', role: 'group', 'aria-label': '조건' });
+    function drawQuick(here, L) {
+      const fresh = here.filter(App.isNew).length, has = App.TAGS.filter(t => S.tags.includes(t) || here.some(p => p.tags.includes(t))); if (!fresh) S.fresh = false;
+      quick.replaceChildren(...[has.length > 0 && chip(S.tags.length, S.tags.length ? `조건 ${S.tags.length}` : '조건', () => { open = !open; draw(true); }, open ? 'up' : 'down', { 'aria-pressed': null, class: 'chip' + (S.tags.length ? ' on' : ''), 'aria-expanded': String(open) }), fresh > 0 && chip(S.fresh, `새 글 ${fresh}`, () => { S.fresh = !S.fresh; again(); }), L.length > 1 && chip(false, '골라 주기', () => App.draw(list()), 'plane', { 'aria-pressed': null })].filter(Boolean));
+      quick.hidden = !quick.firstChild; conds.hidden = !open || !has.length; conds.replaceChildren(...has.map(t => chip(S.tags.includes(t), t, () => { S.tags = S.tags.includes(t) ? S.tags.filter(x => x !== t) : [...S.tags, t]; again(); })));
+    }
     const el = h('div', null,
       h('div', { class: 'band' }, head),
       h('div', { class: 'page' },
         h('form', { class: 'searchbar', role: 'search', onsubmit: e => { e.preventDefault(); q.blur(); } }, perch, icon('search'), q),
-        strip.el, cats,
+        strip.el, cats, quick, conds,
         h('div', { class: 'map-slot' }), h('div', { class: 'tools' }, count, fold, region, sort), grid, ai,
         h('div', { class: 'share-box' }, App.perch('sit'), h('span', null, h('b', null, '다녀온 곳이 있나요?'), h('span', null, '다음에 나갈 생도에게 알려 주세요.')), h('a', { class: 'btn ghost small', href: '#/new' }, '여행지 올리기')),
         !App.store.live && App.demoNote(again)));
 
-    const list = () => App.posts.filter(p => p.scope === S.scope && (!S.cat || p.category === S.cat) && (!S.theme || p.tags.includes(S.theme)) && (!S.region || p.region === S.region) && hit(p, S.q)).sort(sorts[S.sort][1]);
+    const list = () => App.posts.filter(p => p.scope === S.scope && (!S.cat || p.category === S.cat) && (!S.theme || p.tags.includes(S.theme)) && (!S.region || p.region === S.region) && (!S.fresh || App.isNew(p)) && S.tags.every(t => p.tags.includes(t)) && hit(p, S.q)).sort(sorts[S.sort][1]);
     /* 테마를 골랐을 때만, 지금 갈 수 있는 AI 추천을 생도 글 아래에 보여 줌 */
-    const picks = () => !S.theme || S.scope !== 'domestic' || S.cat || S.q ? [] : App.PICKS.filter(p => p.to >= App.today() && p.themes.includes(S.theme) && (!S.region || p.region === S.region));
+    const picks = () => !S.theme || S.scope !== 'domestic' || S.cat || S.q || S.fresh || S.tags.length ? [] : App.PICKS.filter(p => p.to >= App.today() && p.themes.includes(S.theme) && (!S.region || p.region === S.region));
     function draw(onlyList) {
       const here = App.posts.filter(p => p.scope === S.scope);
       if (!onlyList) {
@@ -71,12 +84,13 @@
         region.replaceChildren(h('option', { value: '' }, '전체 지역'), ...Object.keys(by).sort((a, b) => by[b] - by[a] || a.localeCompare(b, 'ko')).map(r => h('option', { value: r }, r)));
         region.value = S.region; if (q.value.trim() !== S.q) q.value = S.q;
       }
-      const L = list(), A = picks(); App.foldable(fold, L.length);
+      const fresh = here.some(App.isNew); if (!fresh) S.fresh = false; S.tags = S.tags.filter(t => here.some(p => p.tags.includes(t)));
+      const L = list(), A = picks(); App.foldable(fold, L.length); drawQuick(here, L); App.showAway = S.sort === 'near';
       count.textContent = `${L.length}곳`;
       grid.replaceChildren(...(L.length ? L.map(App.card) : [
         !here.length ? App.empty('첫 여행지를 기다리고 있어요', '다녀온 곳을 올리면 지도에 핀이 꽂혀요.', App.btn('여행지 올리기', () => App.go('#/new'), 'main', 'plus'), 'camera')
-          : S.theme && !S.cat && !S.region && !S.q ? App.empty(`${S.theme} 글이 아직 없어요`, '다녀온 곳이 있으면 첫 번째로 알려 주세요.', App.btn('여행지 올리기', () => App.compose({ scope: S.scope, tags: [S.theme] }), 'main', 'plus'), S.theme === App.HOT ? 'bangeo-eat' : 'th-' + App.THEMES[S.theme][0])
-          : App.empty('딱 맞는 곳이 아직 없어요', '지역이나 종류, 테마를 바꿔 보세요.', App.btn('전체 보기', () => { Object.assign(S, { cat: '', region: '', q: '', theme: '' }); q.value = ''; again(); }, 'ghost'), 'scope')]));
+          : S.theme && !S.cat && !S.region && !S.q && !S.tags.length && !S.fresh ? App.empty(`${S.theme} 글이 아직 없어요`, '다녀온 곳이 있으면 첫 번째로 알려 주세요.', App.btn('여행지 올리기', () => App.compose({ scope: S.scope, tags: [S.theme] }), 'main', 'plus'), S.theme === App.HOT ? 'bangeo-eat' : 'th-' + App.THEMES[S.theme][0])
+          : App.empty('딱 맞는 곳이 아직 없어요', '지역이나 종류, 조건을 바꿔 보세요.', App.btn('전체 보기', () => { Object.assign(S, plain); q.value = ''; again(); }, 'ghost'), 'scope')]));
       ai.hidden = !A.length; ai.replaceChildren(...(A.length ? [h('div', { class: 'row-head' }, h('h2', null, 'AI 추천', h('small', null, `${A.length}곳`)), App.chick(S.theme === App.HOT && L.length ? 'bangeo-eat' : App.santa ? 'santa-map' : 'map')), App.aiNote(), h('div', { class: 'picks' }, A.map((p, i) => App.pickCard(p, null, i)))] : []));
       App.$('.share-box', el).hidden = !here.length;
     }
