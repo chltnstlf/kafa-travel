@@ -111,6 +111,23 @@
     try { await App.refresh(); if (!sheet) { App.redraw(); App.syncMap(); } } catch (e) { console.warn(e); }
   });
 
+  /* 새 버전이 올라왔으면 스스로 새로 엶. 사이트를 올리면 모든 파일의 '마지막 수정' 시각이 함께 바뀌는 것을 이용함.
+     앱이나 탭을 켜 둔 채로 두면 예전 화면이 계속 남아 새 서버와 말이 안 통할 수 있음. 글을 쓰는 중이면 건드리지 않고 다음에 다시 봄 */
+  const born = Date.parse(document.lastModified); let asked = 0;
+  const writing = () => /^#\/(new|edit|shared)/.test(location.hash) || [...document.querySelectorAll('dialog[open] input,dialog[open] textarea,#sheet textarea')].some(i => i.type !== 'radio' && i.value && i.getClientRects().length);
+  async function renew() {
+    if (document.hidden || Date.now() - asked < 300000) return; asked = Date.now();
+    try {
+      const r = await fetch('index.html', { method: 'HEAD', cache: 'no-store' }), at = Date.parse(r.headers.get('last-modified'));
+      if (!r.ok || !(at > born + 1000) || sessionStorage.getItem('renewed') === String(at)) return;
+      if (writing()) return void (asked = 0);
+      const files = await Promise.all([...document.querySelectorAll('script[src],link[rel=stylesheet]')].map(x => fetch(x.src || x.href, { cache: 'reload' })));
+      if (files.some(f => !f.ok) || writing()) return void (asked = 0);
+      sessionStorage.setItem('renewed', String(at)); location.reload(); /* 같은 버전으로는 한 번만 */
+    } catch (e) { console.info('새 버전 확인', e.message); }
+  }
+  document.addEventListener('visibilitychange', renew);
+
   /* 카톡 안에서 열면 사진 위치를 못 읽는 경우가 많아 바깥 브라우저를 권함 */
   function kakao() {
     if (!/KAKAOTALK/i.test(navigator.userAgent)) return;
@@ -155,5 +172,5 @@
     if (fresh) setTimeout(() => App.toast(`반가워요, ${App.store.label(App.store.me)}!`, null, 'salute'), still ? 0 : 600);
     if (!still && baseName === 'explore' && !sheet) setTimeout(peekaboo, 1500);
   }
-  boot();
+  renew(); boot();
 })();
