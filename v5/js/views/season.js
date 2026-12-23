@@ -39,7 +39,7 @@
     const which = App.SEASONS.length > 1 && h('div', { class: 'seg which', role: 'group', 'aria-label': '언제' }, App.SEASONS.map(s => h('button', { type: 'button', 'data-k': s.key, onclick: () => { S.key = s.key; S.day = first(s); S.all = false; draw(); App.syncMap(); } }, s.tag)));
     const days = h('div', { class: 'days', role: 'group', 'aria-label': '날짜' }), mine = h('div', { class: 'plan', 'aria-live': 'polite' });
     const strip = App.themeStrip(t => { S.theme = t; S.all = false; draw(); App.syncMap(); });
-    const cadets = h('div', { class: 'grid' }), lead = h('p', { class: 'lead-in' }), title = h('h2'), more = h('div', { class: 'more-row' });
+    const cadets = h('div', { class: 'grid' }), lead = h('p', { class: 'lead-in' }), title = h('h2'), more = h('div', { class: 'more-row' }), fold = App.foldButton(() => draw());
     const aiTitle = h('h2'), aiBird = h('span', { class: 'ai-bird' }), ais = h('div', { class: 'picks' });
     const el = h('div', { class: 'season' },
       h('div', { class: 'garland', 'aria-hidden': 'true' }),
@@ -47,7 +47,7 @@
       h('div', { class: 'page' },
         h('div', { class: 'day-box' }, bird, days, mine),
         strip.el,
-        h('section', { class: 'cadets' }, h('div', { class: 'row-head' }, title, App.btn('나도 추천하기', () => App.compose({ tags: [now().tag, ...(S.theme ? [S.theme] : [])] }), 'main small', 'plus')), lead, h('div', { class: 'map-slot' }), cadets, more),
+        h('section', { class: 'cadets' }, h('div', { class: 'row-head' }, title, App.btn('나도 추천하기', () => App.compose({ tags: [now().tag, ...(S.theme ? [S.theme] : [])] }), 'main small', 'plus')), lead, h('div', { class: 'map-slot' }), h('div', { class: 'fold-row' }, fold), cadets, more),
         h('section', { class: 'ai-box' }, h('div', { class: 'row-head' }, aiTitle, aiBird), App.aiNote(), ais),
         h('div', { class: 'scene' }, App.santa ? [App.chick('hat-lights'), App.chick('tree'), App.chick('santa-sack')] : App.chick('hanbok'), h('p', null, App.santa ? '메리 크리스마스! 조심히 다녀와요.' : '새해 복 많이 받아요. 조심히 다녀와요.')),
         !App.store.live && App.demoNote(() => { draw(); App.syncMap(); })));
@@ -82,8 +82,8 @@
       strip.paint(S.theme, t => App.posts.filter(p => p.scope === 'domestic' && p.tags.includes(t)).length + App.PICKS.filter(p => App.pickOpen(p, S.day) && p.themes.includes(t)).length);
       title.replaceChildren('생도 추천', P.length ? h('small', null, P.length) : '');
       lead.textContent = !P.length ? '' : S.theme && !tagged ? `생도들이 올린 ${S.theme} 여행지예요.` : tagged ? `${s.tag}에 간 곳이 먼저 나와요.` : `${s.tag} 추천이 아직 없어서, 좋아요가 많은 국내 여행지를 먼저 보여 드려요.`;
-      const shown = S.all ? P : P.slice(0, 6);
-      cadets.replaceChildren(...(shown.length ? shown.map(p => { const c = App.card(p); App.$('footer', c).append(putBtn(p)); return c; })
+      const shown = S.all ? P : P.slice(0, App.folded ? 20 : 6); App.foldable(fold, P.length);
+      cadets.replaceChildren(...(shown.length ? shown.map(p => { const c = App.card(p); App.$('footer', c)?.append(putBtn(p)); return c; })
         : [App.empty(S.theme ? `${S.theme} 추천을 기다리고 있어요` : '첫 추천을 기다리고 있어요', '동기에게 알려 주고 싶은 곳을 올려 주세요.', A.length > 0 && App.btn(`AI 추천 ${A.length}곳 보기`, () => aiTitle.scrollIntoView({ behavior: App.calm(), block: 'center' }), 'ghost'), App.santa ? 'hat-gift' : 'camera')]));
       more.replaceChildren(...(P.length > shown.length ? [App.btn(`생도 추천 ${P.length - shown.length}곳 더 보기`, () => { S.all = true; draw(); }, 'ghost')] : []));
       aiTitle.replaceChildren('AI 추천', h('small', null, `${text(S.day)}에 여는 ${A.length}곳`));

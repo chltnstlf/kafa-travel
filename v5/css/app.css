@@ -159,6 +159,19 @@ input::placeholder,textarea::placeholder{color:#6b7686;opacity:1}
 .card h3 a::after{content:"";position:absolute;inset:0}
 .card h3 a:focus-visible{outline:none}
 .card:has(h3 a:focus-visible){outline:2px solid var(--blue);outline-offset:4px;border-radius:4px}
+/* 접어보기: 한 곳이 두 줄 */
+.card.fold{gap:0 12px;align-items:center;padding:9px 0 8px}
+.fold h3{margin:0;font-size:16px;line-height:1.45;-webkit-line-clamp:1}
+.fold-sub{grid-column:1/-1;display:flex;align-items:center;gap:10px;min-width:0;color:var(--ink-2);font-size:13.5px;line-height:1.5}
+.fold-sub .tag{flex:0 1 auto;min-width:0}
+.fold a.tag.by{padding:4px 0 8px;margin-block:-4px -8px}
+.fold-themes{display:flex;gap:7px;flex:1;justify-content:flex-end;min-width:0;overflow:hidden;white-space:nowrap}
+.fold-btn{display:inline-flex;align-items:center;gap:4px;flex:none;min-height:44px;font-size:14.5px;font-weight:600;white-space:nowrap}
+.fold-btn[hidden]{display:none}
+.fold-btn .ic{font-size:13px}
+.fold-row{display:flex;justify-content:flex-end}
+.fold-row:has([hidden]){display:none}
+.cadets .fold-row:not(:has([hidden]))+.grid:has(.card){margin-top:0}
 .lead{margin-top:2px;color:var(--ink-2);font-size:14.5px;line-height:1.5;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1;overflow:hidden}
 .thumb{position:relative;width:88px;height:74px;border-radius:8px;background:var(--fill);overflow:hidden}
 .thumb img{width:100%;height:100%;object-fit:cover}

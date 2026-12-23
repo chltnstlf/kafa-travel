@@ -41,7 +41,7 @@
   function listView() {
     const head = h('h1'), grid = h('div', { class: 'grid' }), cats = h('div', { class: 'cats', role: 'group', 'aria-label': '종류' }), perch = h('span');
     const count = h('p', { class: 'count', 'aria-live': 'polite' }), ai = h('section', { class: 'ai-box' });
-    const again = () => { draw(); App.syncMap(); };
+    const again = () => { draw(); App.syncMap(); }, fold = App.foldButton(() => draw(true));
     const strip = App.themeStrip(t => { S.theme = t; again(); });
     const q = h('input', { type: 'search', id: 'q', value: S.q, placeholder: '장소, 지역, 태그로 찾기', 'aria-label': '찾기', autocomplete: 'off', enterkeyhint: 'search', oninput: () => { S.q = q.value.trim(); draw(true); clearTimeout(q.t); q.t = setTimeout(App.syncMap, 350); } });
     const region = h('select', { 'aria-label': '지역', onchange: () => { S.region = region.value; again(); } });
@@ -51,7 +51,7 @@
       h('div', { class: 'page' },
         h('form', { class: 'searchbar', role: 'search', onsubmit: e => { e.preventDefault(); q.blur(); } }, perch, icon('search'), q),
         strip.el, cats,
-        h('div', { class: 'map-slot' }), h('div', { class: 'tools' }, count, region, sort), grid, ai,
+        h('div', { class: 'map-slot' }), h('div', { class: 'tools' }, count, fold, region, sort), grid, ai,
         h('div', { class: 'share-box' }, App.perch('sit'), h('span', null, h('b', null, '다녀온 곳이 있나요?'), h('span', null, '다음에 나갈 생도에게 알려 주세요.')), h('a', { class: 'btn ghost small', href: '#/new' }, '여행지 올리기')),
         !App.store.live && App.demoNote(again)));
 
@@ -71,8 +71,8 @@
         region.replaceChildren(h('option', { value: '' }, '전체 지역'), ...Object.keys(by).sort((a, b) => by[b] - by[a] || a.localeCompare(b, 'ko')).map(r => h('option', { value: r }, r)));
         region.value = S.region; if (q.value.trim() !== S.q) q.value = S.q;
       }
-      const L = list(), A = picks();
-      count.textContent = S.q || S.cat || S.region || S.theme ? `${L.length}곳을 찾았어요` : `${L.length}곳`;
+      const L = list(), A = picks(); App.foldable(fold, L.length);
+      count.textContent = `${L.length}곳`;
       grid.replaceChildren(...(L.length ? L.map(App.card) : [
         !here.length ? App.empty('첫 여행지를 기다리고 있어요', '다녀온 곳을 올리면 지도에 핀이 꽂혀요.', App.btn('여행지 올리기', () => App.go('#/new'), 'main', 'plus'), 'camera')
           : S.theme && !S.cat && !S.region && !S.q ? App.empty(`${S.theme} 글이 아직 없어요`, '다녀온 곳이 있으면 첫 번째로 알려 주세요.', App.btn('여행지 올리기', () => App.compose({ scope: S.scope, tags: [S.theme] }), 'main', 'plus'), S.theme === App.HOT ? 'bangeo-eat' : 'th-' + App.THEMES[S.theme][0])
@@ -85,19 +85,19 @@
 
   /* 한 사람이 쓴 글. 익명으로 올린 글은 누가 썼는지 서버가 알려 주지 않으므로 여기에 나오지 않음 */
   App.views.by = who => {
-    const grid = h('div', { class: 'grid' }), sum = h('p'), list = () => App.posts.filter(p => p.author === who);
+    const grid = h('div', { class: 'grid' }), sum = h('p'), fold = App.foldButton(() => draw()), list = () => App.posts.filter(p => p.author === who);
     const el = h('article', { class: 'saved' }, h('div', { class: 'detail-tools' }, h('button', { type: 'button', class: 'round', 'aria-label': '돌아가기', onclick: App.back }, App.icon('back'))),
-      h('div', { class: 'band' }, h('div', { class: 'head-row' }, h('div', null, h('h1', { tabindex: -1 }, who), sum), App.chick(App.santa ? 'hat-hi' : 'salute'))), h('div', { class: 'page' }, h('div', { class: 'map-slot' }), grid));
-    const draw = () => { const L = list(); sum.textContent = L.length ? `올린 곳 ${L.length}곳, 받은 좋아요 ${L.reduce((n, p) => n + p.likes, 0)}개` : '올린 곳이 아직 없어요'; el.classList.toggle('no-map', !L.length); grid.replaceChildren(...(L.length ? L.map(App.card) : [App.empty('이름을 걸고 올린 글이 없어요', '익명으로 올린 글은 여기에 나오지 않아요.', App.btn('돌아가기', App.back, 'main'), 'sleep')])); };
+      h('div', { class: 'band' }, h('div', { class: 'head-row' }, h('div', null, h('h1', { tabindex: -1 }, who), sum), App.chick(App.santa ? 'hat-hi' : 'salute'))), h('div', { class: 'page' }, h('div', { class: 'map-slot' }), h('div', { class: 'fold-row' }, fold), grid));
+    const draw = () => { const L = list(); App.foldable(fold, L.length); sum.textContent = L.length ? `올린 곳 ${L.length}곳, 받은 좋아요 ${L.reduce((n, p) => n + p.likes, 0)}개` : '올린 곳이 아직 없어요'; el.classList.toggle('no-map', !L.length); grid.replaceChildren(...(L.length ? L.map(App.card) : [App.empty('이름을 걸고 올린 글이 없어요', '익명으로 올린 글은 여기에 나오지 않아요.', App.btn('돌아가기', App.back, 'main'), 'sleep')])); };
     draw();
     return { el, title: who, redraw: draw, map: () => { const L = list(); return { posts: L, scope: L.length && L.every(p => p.scope === 'domestic') ? 'domestic' : 'overseas', key: 'by' + who + (L.some(p => p.scope === 'overseas') ? 'region' : '') }; }, select: id => { const p = App.find(id); return p && App.mini(p); } };
   };
 
   App.views.saved = () => {
-    const grid = h('div', { class: 'grid' }), sum = h('p');
-    const el = h('div', { class: 'saved' }, h('div', { class: 'band' }, h('div', { class: 'head-row' }, h('div', null, h('h1', null, '관심 등록한 곳'), sum), App.chick(App.santa ? 'hat-scope' : 'scope'))), h('div', { class: 'page' }, h('div', { class: 'map-slot' }), grid));
+    const grid = h('div', { class: 'grid' }), sum = h('p'), fold = App.foldButton(() => draw());
+    const el = h('div', { class: 'saved' }, h('div', { class: 'band' }, h('div', { class: 'head-row' }, h('div', null, h('h1', null, '관심 등록한 곳'), sum), App.chick(App.santa ? 'hat-scope' : 'scope'))), h('div', { class: 'page' }, h('div', { class: 'map-slot' }), h('div', { class: 'fold-row' }, fold), grid));
     const list = () => App.posts.filter(p => p.saved);
-    const draw = () => { const L = list(); sum.textContent = L.length ? `가고 싶은 곳 ${L.length}곳` : '아직 비어 있어요'; el.classList.toggle('no-map', !L.length); App.$('.head-row .chick', el).hidden = !L.length; grid.replaceChildren(...(L.length ? L.map(App.card) : [App.empty('가고 싶은 곳을 모아 두세요', '글에 있는 책갈피를 누르면 여기에 모여요.', App.btn('둘러보기', () => App.go('#/'), 'main'), App.santa ? 'hat-cocoa' : 'sleep')])); };
+    const draw = () => { const L = list(); App.foldable(fold, L.length); sum.textContent = L.length ? `가고 싶은 곳 ${L.length}곳` : '아직 비어 있어요'; el.classList.toggle('no-map', !L.length); App.$('.head-row .chick', el).hidden = !L.length; grid.replaceChildren(...(L.length ? L.map(App.card) : [App.empty('가고 싶은 곳을 모아 두세요', '글에 있는 책갈피를 누르면 여기에 모여요.', App.btn('둘러보기', () => App.go('#/'), 'main'), App.santa ? 'hat-cocoa' : 'sleep')])); };
     draw();
     return { el, title: '관심', redraw: draw, map: () => { const L = list(); return { posts: L, scope: L.length && L.every(p => p.scope === 'domestic') ? 'domestic' : 'overseas', key: 'saved' + (L.some(p => p.scope === 'overseas') ? 'region' : '') }; }, select: id => { const p = App.find(id); return p && App.mini(p); } };
   };

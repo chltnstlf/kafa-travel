@@ -40,7 +40,23 @@
     tag.addEventListener('click', e => { e.preventDefault(); e.stopPropagation(); App.go(to); }); return tag;
   };
 
-  App.card = p => h('article', { class: 'card', 'data-id': p.id, onmouseenter: () => App.wide.matches && App.stage.hover(p.id) },
+  /* 접어보기: 이름, 점수, 쓴 사람, 테마만 한 줄씩. 고른 모양은 이 기기에 기억함 */
+  try { App.folded = localStorage.getItem('travel.fold') === '1'; } catch { App.folded = false; }
+  const paintFold = b => { b.setAttribute('aria-pressed', String(App.folded)); b.replaceChildren(icon(App.folded ? 'down' : 'up'), App.folded ? '펼쳐보기' : '접어보기'); return b; };
+  App.foldButton = after => paintFold(h('button', { type: 'button', class: 'fold-btn', onclick: () => {
+    App.folded = !App.folded; try { localStorage.setItem('travel.fold', App.folded ? '1' : '0'); } catch { /* 저장이 막혀 있음 */ }
+    App.$$('.fold-btn').forEach(paintFold); after(); if (App.sheetOpen()) App.redraw(); /* 뒤에 있는 목록도 같은 모양으로 */
+  } }));
+  /* 글이 몇 개 없으면 단추도 필요 없음. 접어 둔 채라면 다시 펼 수 있게 보여 줌 */
+  App.foldable = (b, n) => { b.hidden = !n || (n < 4 && !App.folded); };
+  const row = p => {
+    const themes = [...App.SEASONS.map(s => s.tag).filter(t => p.tags.includes(t)), ...App.themesOf(p)];
+    return h('article', { class: 'card fold', 'data-id': p.id, onmouseenter: () => App.wide.matches && App.stage.hover(p.id) },
+      h('h3', null, h('a', { href: `#/p/${p.id}` }, p.title)), score(p),
+      h('div', { class: 'fold-sub' }, App.by(p), themes.length > 0 && h('span', { class: 'fold-themes' }, themes.map(t => h('span', null, App.themeName(t))))));
+  };
+
+  App.card = p => App.folded ? row(p) : h('article', { class: 'card', 'data-id': p.id, onmouseenter: () => App.wide.matches && App.stage.hover(p.id) },
     h('div', { class: 'card-text' }, App.meta(p), h('h3', null, h('a', { href: `#/p/${p.id}` }, p.title)), p.body && h('p', { class: 'lead' }, p.body)),
     App.thumb(p), p.photos[0] && App.fishy(p) && App.fish('bangeo-slice', 'fish-pin'),
     h('footer', null, score(p), App.by(p), App.likeButton(p), App.saveButton(p)));
