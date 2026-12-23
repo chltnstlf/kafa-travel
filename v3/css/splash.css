@@ -1,0 +1,40 @@
+/* 로딩 화면: 흰 종이 위로 새끼 보라매가 종이비행기를 타고 한 바퀴 돌아 날아옴 */
+#splash{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;background:#fafafa url(../assets/ui/paper.webp) 0 0/256px;color:#1d2736;
+  font:500 14px/1.5 "Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;text-align:center;user-select:none;-webkit-user-select:none;--fly:1.45s;--from:0%;--dash:1}
+.quick #splash{--fly:.6s;--from:66%;--dash:.34} /* 다시 열면 짧게 */
+.sp-stage{position:relative;flex:none;width:700px;height:330px;margin-top:-5vh}
+.sp-trail{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke:#9dbbe0;stroke-width:3;stroke-linecap:round;stroke-dasharray:8 9}
+.sp-trail mask path{stroke-dasharray:1;stroke-dashoffset:.15;animation:sp-draw var(--fly) cubic-bezier(.3,.3,.35,1) backwards}
+.sp-fly{position:absolute;left:228px;top:58px;width:244px}
+.sp-bob{position:relative;animation:sp-bob 1.7s var(--fly) ease-in-out infinite alternate}
+.sp-bob img{position:relative;display:block;width:100%;height:auto}
+@supports (offset-path:path("M0 0L1 1")){.sp-fly{left:0;top:0;offset-path:path("M-130 286C10 344 238 352 252 278C260 226 190 218 180 258C168 312 230 196 350 149");offset-rotate:auto 21deg;offset-distance:100%;animation:sp-fly var(--fly) cubic-bezier(.3,.3,.35,1) backwards}}
+/* 그림을 다 받은 다음에 날아옴 */
+#splash:not(.go) .sp-stage{visibility:hidden}
+#splash:not(.go) .sp-stage *{animation-play-state:paused}
+@keyframes sp-fly{from{offset-distance:var(--from)}}
+@keyframes sp-draw{from{stroke-dashoffset:var(--dash)}}
+@keyframes sp-bob{to{transform:translateY(7px) rotate(1deg)}}
+/* 빨간 마후라: 여섯 장면을 이어 붙인 그림을 넘김. 랭킹 1등에도 씀 */
+.scarf-wave{position:absolute;left:-1.49%;top:11.3%;width:43.68%;height:51.08%;background:url(../assets/chick/scarf.webp) 0 0/600% 100% no-repeat;animation:scarf .62s steps(6) infinite}
+@keyframes scarf{to{background-position:120% 0}}
+.sp-title{margin:4px 0 0;font-size:46px;font-weight:800;line-height:1.2;letter-spacing:-.04em}
+.sp-title small{display:block;margin-top:4px;font-size:16px;font-weight:500;letter-spacing:-.01em;color:#5f6b7c}
+.sp-msg{margin:34px 0 0;color:#5f6b7c}
+
+/* 이름표를 적는 동안에는 치워 둠 */
+.sp-stage,.sp-title,.sp-msg{transition:opacity .25s}
+#splash.joining>*{opacity:0}
+#splash.joining:not(.out) .sp-stage *{animation-play-state:paused}
+#splash.joining.out .sp-stage{opacity:1}
+#splash.stuck .sp-trail{visibility:hidden}
+#splash.stuck .chick{--k:.6;position:absolute;left:50%;top:50%;translate:-50% -50%}
+
+/* 나가기: 보라매가 먼저 날아가고 종이가 걷힘 */
+#splash.out{pointer-events:none;opacity:0;transition:opacity .3s .3s}
+#splash.out .sp-bob{animation:sp-away .55s cubic-bezier(.5,0,.9,.6) forwards}
+#splash.out .sp-trail,#splash.out .sp-msg{opacity:0}
+.sp-trail{transition:opacity .2s}
+@keyframes sp-away{to{transform:translate(70vw,-46vh) rotate(-8deg) scale(.7)}}
+
+@media (prefers-reduced-motion:reduce){#splash *{animation:none!important}#splash.out{transition:opacity .2s}}

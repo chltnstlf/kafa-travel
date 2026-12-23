@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>비행운 - 생도 여행 지도</title>
+<meta name="description" content="공군사관생도들이 맛집, 여행지, 루트를 나누는 여행 스케치북">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f2e6d1">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="css/splash.css">
+<link rel="preload" as="image" href="assets/chick/scarf.webp" fetchpriority="high">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gaegu:wght@700&display=swap" media="print" onload="this.media='all';document.fonts.load('700 20px Gaegu','0123456789.여행이름표홍길동번외박어디로갈까국내해곳좋아요랭킹')">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="vendor/maplibre-gl.css" media="print" onload="this.media='all'">
+<script>
+(r=>{const f=()=>r.style.setProperty('--s',Math.max(.6,Math.min(innerHeight/860,innerWidth/390,1.2)));f();addEventListener('resize',f);
+try{if(localStorage.getItem('seen')||sessionStorage.getItem('seen'))r.classList.add('quick')}catch{}})(document.documentElement)
+</script>
+</head>
+<body>
+<div id="splash" role="status" aria-label="비행운 불러오는 중">
+  <div class="sp-page">
+    <!-- 연필 밑그림 -->
+    <picture class="sp-scene"><source media="(min-aspect-ratio:1/1)" srcset="assets/splash/wide-line.webp"><img src="assets/splash/tall-line.webp" alt="" fetchpriority="high"></picture>
+    <h1 class="sp-title sp-pencil"><span class="sp-name">비행운</span><small>생도 여행 지도</small></h1>
+    <!-- 색칠한 그림 -->
+    <div class="sp-wash" aria-hidden="true"><div class="sp-wash-in">
+      <picture class="sp-scene"><source media="(min-aspect-ratio:1/1)" srcset="assets/splash/wide.webp"><img src="assets/splash/tall.webp" alt="" fetchpriority="high"></picture>
+      <p class="sp-title"><span class="sp-name">비행운</span><small>생도 여행 지도</small></p>
+    </div></div>
+    <!-- 종이비행기를 탄 새끼 매 -->
+    <div class="sp-fly" aria-hidden="true"><div class="sp-arc"><div class="sp-bob"><span class="scarf-wave"></span><img src="assets/chick/fly.webp" alt="" width="560" height="416"></div></div></div>
+    <p class="sp-msg">색칠하는 중</p>
+    <div class="sp-rings" aria-hidden="true"></div>
+  </div>
+</div>
+
+<div id="app" hidden>
+  <header id="top"></header>
+  <main id="main">
+    <section id="view"></section>
+    <aside id="mapdock" aria-label="지도"></aside>
+  </main>
+  <nav id="dock" aria-label="아래 메뉴"></nav>
+  <section id="sheet" aria-label="펼친 화면" tabindex="-1" hidden></section>
+</div>
+<div id="toasts" popover="manual" aria-live="polite"></div>
+<noscript><p style="position:fixed;inset:auto 0 0;z-index:200;padding:16px;background:#fff">자바스크립트를 켜야 쓸 수 있어요.</p></noscript>
+
+<script defer src="../config.js"></script>
+<script defer src="js/util.js"></script>
+<script defer src="js/art.js"></script>
+<script defer src="js/geo.js"></script>
+<script defer src="js/photo.js"></script>
+<script defer src="js/map.js"></script>
+<script defer src="js/samples.js"></script>
+<script defer src="js/store.js"></script>
+<script defer src="js/views/parts.js"></script>
+<script defer src="js/views/explore.js"></script>
+<script defer src="js/views/rank.js"></script>
+<script defer src="js/views/detail.js"></script>
+<script defer src="js/views/compose.js"></script>
+<script defer src="js/views/me.js"></script>
+<script defer src="js/main.js"></script>
+</body>
+</html>

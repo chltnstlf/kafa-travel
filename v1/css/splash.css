@@ -1,0 +1,74 @@
+/* 로딩 화면: 종이 모빌과 팝업북 */
+@font-face{font-family:"Do Hyeon Splash";src:url(data:font/woff2;base64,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) format("woff2")}
+#splash{position:fixed;inset:0;z-index:100;overflow:hidden;color:#17305c;
+  font-family:"Do Hyeon Splash","Do Hyeon","Apple SD Gothic Neo","Malgun Gothic",sans-serif;user-select:none;-webkit-user-select:none}
+#splash *{box-sizing:border-box}
+#splash svg{display:block;overflow:visible}
+
+/* 하늘색 종이 한 장: 접었다 편 자국 + 결 */
+.sp-sheet{position:absolute;inset:0;background-color:#9fd4ee;background-image:
+  linear-gradient(90deg,rgba(255,255,255,.24),rgba(255,255,255,0) 7%,rgba(23,48,92,0) 78%,rgba(23,48,92,.055) 99.4%,rgba(23,48,92,.13)),
+  linear-gradient(180deg,rgba(255,255,255,.18),rgba(255,255,255,0) 9%,rgba(23,48,92,0) 84%,rgba(23,48,92,.045) 99.5%,rgba(23,48,92,.11));
+  background-size:max(25vw,130px) 100%,100% 50%;background-position:50% 0,0 0;
+  box-shadow:0 10px 24px rgba(23,48,92,.35)}
+.sp-grain{position:absolute;inset:0;pointer-events:none;opacity:.42;background-image:var(--grain);background-size:320px 320px}
+
+/* 기준점은 화면 가운데 아래. 높이 860px로 그려 놓고 통째로 확대·축소 */
+.sp-stage{position:absolute;left:50%;bottom:0;width:0;height:860px;transform:scale(var(--s,1));transform-origin:0 100%}
+.sp-stage>*{position:absolute}
+.cutout{filter:drop-shadow(0 1px 0 rgba(255,255,255,.55)) drop-shadow(0 5px 4px rgba(23,48,92,.26))}
+
+.hill{left:-1300px;width:2600px;height:320px;filter:drop-shadow(0 -2px 0 rgba(255,255,255,.35)) drop-shadow(0 -5px 6px rgba(23,48,92,.20));animation:sp-rise .75s cubic-bezier(.2,1.25,.35,1) backwards}
+.hill.far{bottom:26px;animation-delay:.02s}.hill.mid{bottom:-34px;animation-delay:.12s}.hill.near{bottom:-118px;animation-delay:.22s}
+
+.wave{left:-1300px;width:2600px;height:140px;filter:drop-shadow(0 -1.5px 0 rgba(255,255,255,.5)) drop-shadow(0 -4px 5px rgba(23,48,92,.2));animation:sp-rise .75s cubic-bezier(.2,1.25,.35,1) backwards,sp-tide 3.2s ease-in-out infinite alternate}
+.wave.back{bottom:-46px;animation-delay:.3s,0s}.wave.front{bottom:-66px;animation-delay:.38s,-1.6s}
+@keyframes sp-tide{from{translate:-13px 0}to{translate:13px 3px}}
+@keyframes sp-rise{from{transform:translateY(340px)}}
+
+.pop{transform-origin:50% 100%;animation:sp-pop .62s cubic-bezier(.25,1.6,.45,1) backwards;animation-delay:calc(.42s + var(--i,0)*.075s)}
+@keyframes sp-pop{from{transform:perspective(500px) rotateX(-96deg)}}
+
+/* 실에 매달린 구름과 해 */
+.hang,.wave,.sp-bob{will-change:transform}
+.hang{top:0;transform-origin:50% -120px;animation:sp-drop .95s cubic-bezier(.2,1.3,.4,1) backwards,sp-sway 5.5s ease-in-out infinite alternate;animation-delay:calc(var(--i)*.09s),calc(var(--i)*-1.3s)}
+.hang::before{content:"";position:absolute;left:50%;bottom:calc(100% - 14px);width:1.5px;height:900px;background:rgba(255,255,255,.8)}
+@keyframes sp-drop{from{translate:0 -420px}}
+@keyframes sp-sway{from{rotate:-1.6deg}to{rotate:1.6deg}}
+
+.sp-title{left:-190px;width:380px;top:166px;margin:0;text-align:center;font-size:104px;line-height:1;font-weight:400;letter-spacing:.02em;white-space:nowrap}
+.sp-title span{display:inline-block;filter:drop-shadow(0 1.5px 0 #fff) drop-shadow(0 5px 3px rgba(23,48,92,.28));animation:sp-stamp .42s cubic-bezier(.3,1.5,.5,1) backwards;animation-delay:calc(1s + var(--i)*.12s)}
+.sp-title span:nth-child(1){rotate:-3deg}.sp-title span:nth-child(2){rotate:2deg;translate:0 -5px}.sp-title span:nth-child(3){rotate:-1.5deg;translate:0 2px}
+@keyframes sp-stamp{from{transform:scale(1.7);opacity:0}}
+.sp-sub{left:-190px;width:380px;top:280px;margin:0;text-align:center;font-size:25px;letter-spacing:.04em;animation:sp-fade .4s 1.45s backwards}
+@keyframes sp-fade{from{opacity:0}}
+
+.sp-trail{left:-330px;top:346px;width:640px;height:300px}
+.sp-trail .draw{stroke-dasharray:100;stroke-dashoffset:100;animation:sp-draw 1.45s .3s cubic-bezier(.45,.1,.35,1) forwards}
+@keyframes sp-draw{to{stroke-dashoffset:0}}
+.sp-fly{left:-330px;top:346px;width:0;height:0;offset-path:path("M-60 262C70 262 178 236 184 150C188 86 104 74 98 134C92 204 214 196 340 128");offset-rotate:auto 24deg;offset-distance:100%;animation:sp-fly 1.45s .3s cubic-bezier(.45,.1,.35,1) backwards}
+@keyframes sp-fly{from{offset-distance:0%}}
+.sp-bob{position:absolute;left:-128px;top:-150px;width:250px;animation:sp-bob 1.9s 1.75s ease-in-out infinite alternate}
+@keyframes sp-bob{from{transform:translateY(-3px) rotate(-1deg)}to{transform:translateY(7px) rotate(1.6deg)}}
+.sp-scarf{transform-box:fill-box;transform-origin:100% 40%;animation:sp-scarf .5s steps(3,jump-none) infinite alternate}
+@keyframes sp-scarf{from{transform:rotate(-7deg)}to{transform:rotate(8deg) scaleX(.94)}}
+.sp-blink{transform-box:fill-box;transform-origin:50% 50%;animation:sp-blink 2.7s 1s step-end infinite}
+@keyframes sp-blink{0%,97%{transform:scaleY(1)}93%{transform:scaleY(.1)}}
+
+.sp-msg{left:-190px;width:380px;bottom:18px;margin:0;text-align:center;font-size:21px;color:#fff;letter-spacing:.03em;animation:sp-fade .4s .8s backwards}
+
+/* 나가기: 산은 내려가고 비행기는 날아가고 하늘 종이는 위로 걷힘 */
+#splash.out{pointer-events:none}
+#splash.out .hill,#splash.out .wave{transition:transform .5s cubic-bezier(.6,0,.9,.5);transform:translateY(420px);animation:none}
+#splash.out .pop{transition:transform .42s cubic-bezier(.6,0,.9,.5);transform:translateY(520px);animation:none}
+#splash.out .sp-bob{transition:transform .62s cubic-bezier(.5,0,.9,.6);transform:translate(860px,-560px) rotate(-14deg);animation:none}
+#splash.out .sp-trail,#splash.out .sp-title,#splash.out .sp-sub,#splash.out .sp-msg{transition:opacity .28s;opacity:0}
+#splash.out .hang{transition:translate .6s cubic-bezier(.5,0,.8,.5);translate:0 -620px}
+#splash.out .sp-sheet,#splash.out .sp-grain{transition:transform .62s .3s cubic-bezier(.65,0,.25,1);transform:translateY(-104%)}
+
+@media (prefers-reduced-motion:reduce){
+  #splash *,#splash *::before{animation:none!important}
+  .sp-trail .draw{stroke-dashoffset:0}
+  #splash.out,#splash.out *{transition:none!important}
+  #splash.out{transition:opacity .25s!important;opacity:0}
+}
