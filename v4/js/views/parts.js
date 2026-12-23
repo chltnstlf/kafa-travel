@@ -7,12 +7,13 @@
     for (const b of App.$$(`[data-like="${p.id}"]`)) { b.setAttribute('aria-pressed', !!p.liked); b.setAttribute('aria-label', `좋아요 ${p.likes}개`); b.querySelector('b').textContent = p.likes; }
     for (const b of App.$$(`[data-save="${p.id}"]`)) { b.setAttribute('aria-pressed', !!p.saved); const t = b.querySelector('b'); if (t) t.textContent = p.saved ? '관심 등록됨' : '관심 등록'; }
   };
+  const going = new Set();
   const flip = async (id, key, send, done) => {
     if (!App.needTag(() => flip(id, key, send, done))) return;
-    const p = App.find(id); if (!p) return;
+    const p = App.find(id); if (!p || going.has(id + key)) return; /* 앞에 누른 것이 끝나야 다음 것을 받음 */
     const set = on => { p[key] = on; if (key === 'liked') p.likes = Math.max(0, p.likes + (on ? 1 : -1)); App.paint(p); }, on = !p[key];
-    set(on);
-    try { const n = await send(id, on); if (key === 'liked' && Number.isFinite(n)) { p.likes = n; App.paint(p); } done?.(on); } catch (e) { set(!on); App.fail(e); }
+    set(on); going.add(id + key); if (App.sheetOpen()) App.stale = true;
+    try { const n = await send(id, on); if (key === 'liked' && Number.isFinite(n)) { p.likes = n; App.paint(p); } done?.(on); } catch (e) { set(!on); App.fail(e); } finally { going.delete(id + key); }
   };
   App.likeButton = (p, cls = '') => h('button', { type: 'button', class: 'like ' + cls, 'data-like': p.id, 'aria-pressed': String(!!p.liked), 'aria-label': `좋아요 ${p.likes}개`,
     onclick: e => { e.preventDefault(); e.currentTarget.classList.add('beat'); setTimeout(b => b.classList.remove('beat'), 400, e.currentTarget); flip(p.id, 'liked', (i, on) => App.store.like(i, on)); } }, icon('heart'), h('b', null, p.likes));

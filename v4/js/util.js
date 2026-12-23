@@ -86,6 +86,7 @@
     console.error(e);
     App.toast(e && e.friendly ? e.message : fallback);
   };
+  App.calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth'; /* 움직임 줄이기를 켜면 스르륵 넘기지 않음 */
   App.friendly = msg => Object.assign(new Error(msg), { friendly: true });
   App.ask = ({ title, text, yes, no = '취소', danger }) => new Promise(done => {
     const d = h('dialog', { class: 'ask', 'aria-label': title },

@@ -25,6 +25,7 @@
   async function heicExif(file) {
     const b = new Uint8Array(await file.arrayBuffer()), heads = [[0x4d, 0x4d, 0, 0x2a, 0, 0, 0, 8], [0x49, 0x49, 0x2a, 0, 8, 0, 0, 0]];
     for (let i = 0; i < b.length - 16; i++) {
+      if (b[i] !== 0x4d && b[i] !== 0x49 || b[i + 1] !== b[i]) continue;
       if (!heads.some(t => t.every((v, k) => b[i + k] === v))) continue;
       const part = b.slice(i, i + 65000), n = part.length + 8;
       return new Blob([Uint8Array.of(0xff, 0xd8, 0xff, 0xe1, n >> 8, n & 255, 0x45, 0x78, 0x69, 0x66, 0, 0), part, Uint8Array.of(0xff, 0xd9)]);
@@ -33,11 +34,13 @@
   }
   const WANT = { gps: ['GPSLatitudeRef', 'GPSLatitude', 'GPSLongitudeRef', 'GPSLongitude'], exif: ['DateTimeOriginal', 'CreateDate'], ifd0: false, xmp: false, icc: false, iptc: false };
 
-  async function read(file) {
+  /* 드라이브에만 있는 사진처럼 끝내 안 읽히는 파일 때문에 올리기가 계속 잠기지 않게 함 */
+  const read = file => Promise.race([look(file), new Promise(r => setTimeout(r, App.photo.patience, { file, name: file.name, lat: null, lng: null, at: null, wiped: false }))]);
+  async function look(file) {
     const out = { file, name: file.name, lat: null, lng: null, at: null, wiped: false };
     try {
       await App.load('vendor/exifr.js'); let x = await exifr.parse(file, WANT);
-      if (!(x && ('latitude' in x || 'GPSLatitude' in x || x.DateTimeOriginal || x.CreateDate)) && (/hei[cf]/i.test(file.type) || /\.hei[cf]$/i.test(file.name))) { const j = await heicExif(file); if (j) x = await exifr.parse(j, WANT); }
+      if (!(x && ('latitude' in x || 'GPSLatitude' in x)) && (/hei[cf]/i.test(file.type) || /\.hei[cf]$/i.test(file.name))) { const j = await heicExif(file), y = j && await exifr.parse(j, WANT).catch(() => null); if (y) x = { ...x, ...y }; }
       x ||= {};
       const { latitude: lat, longitude: lng } = x;
       if (Number.isFinite(lat) && Number.isFinite(lng) && Math.abs(lat) <= 90 && Math.abs(lng) <= 180 && (Math.abs(lat) > .01 || Math.abs(lng) > .01)) Object.assign(out, { lat: +lat.toFixed(6), lng: +lng.toFixed(6) });
@@ -83,5 +86,5 @@
     : /iPhone|iPad/i.test(navigator.userAgent) ? '사진 고르는 화면의 ‘옵션’에서 위치를 켜 주세요.'
     : '카톡으로 받은 사진은 위치가 지워져 있어요. 원본을 올려 주세요.';
 
-  App.photo = { input, read, shrink, prepare, convert, hint, files: list => [...list].filter(isPhoto) };
+  App.photo = { patience: 25000, input, read, shrink, prepare, convert, hint, files: list => [...list].filter(isPhoto) };
 })();

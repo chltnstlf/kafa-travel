@@ -7,16 +7,19 @@
 
   /* ================= 체험판 ================= */
   function demo() {
-    const mem = new Map(); let db = null; const urls = new Map();
+    const mem = new Map(); let db = null; const urls = new WeakMap();
     const open = () => new Promise(ok => { try { const r = indexedDB.open('travel-demo', 1); r.onupgradeneeded = () => r.result.createObjectStore('posts', { keyPath: 'id' }); r.onsuccess = () => ok(r.result); r.onerror = () => ok(null); } catch { ok(null); } });
-    const run = (mode, f) => new Promise((ok, no) => { const t = db.transaction('posts', mode), r = f(t.objectStore('posts')); t.oncomplete = () => ok(r?.result); t.onerror = () => no(t.error); });
-    const put = async p => { mem.set(p.id, p); if (db) await run('readwrite', s => s.put(p)).catch(e => { console.error(e); throw App.friendly('이 기기의 저장 공간이 부족해요. 사진 수를 줄여 주세요.'); }); };
+    const run = (mode, f) => new Promise((ok, no) => { const t = db.transaction('posts', mode), r = f(t.objectStore('posts')); t.oncomplete = () => ok(r?.result); t.onerror = t.onabort = () => no(t.error); });
+    /* 기기에 적힌 다음에 화면 쪽을 바꿈. 저장에 실패했는데 된 것처럼 보이지 않게 함 */
+    const put = async p => { if (db) await run('readwrite', s => s.put(p)).catch(e => { console.error(e); throw App.friendly('이 기기의 저장 공간이 부족해요. 사진 수를 줄여 주세요.'); }); mem.set(p.id, p); };
     const ls = { get: k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }, set: (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, JSON.stringify(v)); } catch { /* 비공개 모드 */ } } };
-    const url = (id, i, kind, v) => { if (typeof v === 'string') return v; const k = id + i + kind + v.size; if (!urls.has(k)) urls.set(k, URL.createObjectURL(v)); return urls.get(k); };
-    const view = p => ({ ...p, photos: p.photos.map((x, i) => ({ ...x, full: url(p.id, i, 'f', x.full), thumb: url(p.id, i, 't', x.thumb), raw: x })), photo_count: p.photos.length, reviews: p.review_list.length, score: score(p), can_delete: p.mine || p.sample });
+    const url = v => { if (typeof v === 'string') return v; if (!urls.has(v)) urls.set(v, URL.createObjectURL(v)); return urls.get(v); };
+    const free = v => { if (urls.has(v)) { URL.revokeObjectURL(urls.get(v)); urls.delete(v); } };
+    const view = p => ({ ...p, photos: p.photos.map(x => ({ ...x, full: url(x.full), thumb: url(x.thumb), raw: x })), photo_count: p.photos.length, reviews: p.review_list.length, score: score(p), can_delete: p.mine || p.sample });
     const need = id => { const p = mem.get(id); if (!p) throw App.friendly('지워진 글이에요.'); return p; };
     return {
       live: false, me: null, label,
+      get temp() { return !db; }, /* 저장을 막아 둔 브라우저: 창을 닫으면 사라짐 */
       async init() {
         db = await open(); this.me = ls.get('travel.me');
         if (db) for (const p of await run('readonly', s => s.getAll())) mem.set(p.id, p);
@@ -28,7 +31,7 @@
       async signOut() { this.me = null; ls.set('travel.me', null); },
       async setSquadron(squadron) {
         const old = label(this.me); this.me = { ...this.me, squadron }; ls.set('travel.me', this.me);
-        for (const p of mem.values()) if (p.mine && p.author === old) { p.author = label(this.me); await put(p); }
+        for (const p of mem.values()) if (p.mine && p.author === old) await put({ ...p, author: label(this.me) });
         return this.me;
       },
       async leave() { for (const p of [...mem.values()]) if (p.mine) await this.remove(p.id); await this.signOut(); },
@@ -42,11 +45,11 @@
         for (const x of d.photos) { onstep?.(++n, d.photos.length); photos.push({ ...(x.raw || await (x.ready || App.photo.shrink(x.file))), text: x.text || '', stop: x.stop ?? null }); }
         const p = { ...old, ...d, photos, author: d.anonymous ? null : label(this.me) }; delete p.raw; await put(p); return view(p);
       },
-      async remove(id) { mem.delete(id); if (db) await run('readwrite', s => s.delete(id)); },
-      async like(id, on) { const p = need(id); if (p.liked !== on) { p.liked = on; p.likes += on ? 1 : -1; await put(p); } return p.likes; },
-      async keep(id, on) { const p = need(id); p.saved = on; await put(p); },
-      async review(id, { rating, body, anonymous }) { const p = need(id); p.review_list = [{ id: uid(), rating, body, anonymous, author: anonymous ? null : label(this.me), mine: true, created_at: new Date().toISOString() }, ...p.review_list.filter(r => !r.mine)]; await put(p); return view(p); },
-      async unreview(id) { const p = need(id); p.review_list = p.review_list.filter(r => !r.mine); await put(p); return view(p); },
+      async remove(id) { if (db) await run('readwrite', s => s.delete(id)); mem.get(id)?.photos.forEach(x => { free(x.full); free(x.thumb); }); mem.delete(id); },
+      async like(id, on) { const p = need(id); if (p.liked === on) return p.likes; const q = { ...p, liked: on, likes: p.likes + (on ? 1 : -1) }; await put(q); return q.likes; },
+      async keep(id, on) { await put({ ...need(id), saved: on }); },
+      async review(id, { rating, body, anonymous }) { const old = need(id), p = { ...old, review_list: [{ id: uid(), rating, body, anonymous, author: anonymous ? null : label(this.me), mine: true, created_at: new Date().toISOString() }, ...old.review_list.filter(r => !r.mine)] }; await put(p); return view(p); },
+      async unreview(id) { const old = need(id), p = { ...old, review_list: old.review_list.filter(r => !r.mine) }; await put(p); return view(p); },
     };
   }
 
@@ -111,7 +114,8 @@
             if (x.raw) { photos.push({ ...x.raw, ...words }); continue; }
             const s = await (x.ready || App.photo.shrink(x.file)), dir = uid(), ext = b => b.type === 'image/webp' ? 'webp' : 'jpg';
             const one = { full: `${dir}/a.${ext(s.full)}`, thumb: `${dir}/t.${ext(s.thumb)}`, w: s.w, h: s.h };
-            await Promise.all([up(one.full, s.full), up(one.thumb, s.thumb)]); photos.push({ ...one, ...words });
+            const bad = (await Promise.allSettled([up(one.full, s.full), up(one.thumb, s.thumb)])).find(r => r.reason); if (bad) throw bad.reason; /* 둘 다 끝난 뒤에 치워야 남는 사진이 없음 */
+            photos.push({ ...one, ...words });
           }
           const p = await rpc('save_post', { p_id: id || null, p: { ...d, photos } });
           const kept = new Set(files(photos)); wipe(files(before).filter(f => !kept.has(f)));

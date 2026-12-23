@@ -16,7 +16,7 @@
 
   /* 무료 서버 약속: 1초에 한 번만 묻고, 물어본 답은 기억해 둠 */
   const cache = new Map(); let queue = Promise.resolve(), last = 0, down = 0;
-  const limit = ms => AbortSignal.timeout ? AbortSignal.timeout(ms) : undefined;
+  const limit = ms => { const c = new AbortController(); setTimeout(() => c.abort(), ms); return c.signal; };
   const ask = (path, params) => {
     const url = BASE + path + '?' + new URLSearchParams({ format: 'jsonv2', addressdetails: 1, 'accept-language': 'ko', ...params });
     if (cache.has(url)) return cache.get(url);

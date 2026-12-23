@@ -37,8 +37,8 @@
     const el = h('div', { class: 'me' }, h('div', { class: 'band' }, h('div', { class: 'head-row' }, h('div', null, h('h1', { class: 'sr' }, '내 이름표'), App.tag({ author: App.store.label(me) }, 'big'), h('p', null, '글 아래에 이 이름으로 남아요')), App.chick('salute'))),
       h('div', { class: 'page' }, nums, h('h2', null, '내가 올린 곳'), grid,
         h('section', { class: 'block set' }, h('h2', null, '이름표 관리'), h('p', { class: 'row' }, h('label', { for: 'm-sq' }, '중대'), sq, change),
-          h('div', { class: 'row wrap' }, App.btn(App.store.live ? '로그아웃' : '이름표 떼기', async () => { await App.store.signOut(); location.hash = '#/'; location.reload(); }, 'ghost small'),
-            App.btn('탈퇴하기', async e => { if (!await App.ask({ title: '정말 탈퇴할까요?', text: '이름표, 올린 글과 사진, 평가와 좋아요가 모두 지워지고 되돌릴 수 없어요.', yes: '모두 지우고 탈퇴', danger: true })) return; try { await App.store.leave(); location.hash = '#/'; location.reload(); } catch (x) { App.fail(x); } }, 'ghost small')),
+          h('div', { class: 'row wrap' }, App.btn(App.store.live ? '로그아웃' : '이름표 떼기', async () => { await App.store.signOut(); try { localStorage.removeItem('travel.draft'); } catch { /* 저장이 막혀 있음 */ } location.hash = '#/'; location.reload(); }, 'ghost small'),
+            App.btn('탈퇴하기', async e => { if (!await App.ask({ title: '정말 탈퇴할까요?', text: '이름표, 올린 글과 사진, 평가와 좋아요가 모두 지워지고 되돌릴 수 없어요.', yes: '모두 지우고 탈퇴', danger: true })) return; try { await App.store.leave(); try { localStorage.removeItem('travel.draft'); } catch { /* 저장이 막혀 있음 */ } location.hash = '#/'; location.reload(); } catch (x) { App.fail(x); } }, 'ghost small')),
           h('p', { class: 'dim' }, `${App.config.name} v4. 생도들이 만든 비공식 서비스이며 공군사관학교 공식 사이트가 아니에요.`))));
     const draw = () => { const L = mine(); nums.replaceChildren(...[['올린 곳', L.length], ['받은 좋아요', L.reduce((n, p) => n + p.likes, 0)], ['관심', App.posts.filter(p => p.saved).length]].map(([k, v]) => h('div', null, h('dt', null, k), h('dd', null, v)))); grid.replaceChildren(...(L.length ? L.map(App.card) : [App.empty('아직 올린 곳이 없어요', '지난 외박에 갔던 곳부터 올려 보세요.', App.btn('여행지 올리기', () => App.go('#/new'), 'main', 'plus'), 'camera')])); };
     draw();

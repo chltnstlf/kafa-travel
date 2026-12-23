@@ -24,7 +24,7 @@
         !App.store.live && banner()));
 
     function banner() {
-      const b = h('p', { class: 'note' }, '체험판이라 글이 이 기기에만 저장돼요. ', App.store.hasSamples && h('button', { type: 'button', onclick: async () => { await App.store.clearSamples(); await App.refresh(); b.remove(); draw(); App.syncMap(); } }, '예시 글 지우기'));
+      const b = h('p', { class: 'note' }, App.store.temp ? '이 브라우저는 저장을 막아 두어서, 창을 닫으면 글이 사라져요. ' : '체험판이라 글이 이 기기에만 저장돼요. ', App.store.hasSamples && h('button', { type: 'button', onclick: async () => { await App.store.clearSamples(); await App.refresh(); b.remove(); draw(); App.syncMap(); } }, '예시 글 지우기'));
       return b;
     }
     const list = () => App.posts.filter(p => p.scope === S.scope && (!S.cat || p.category === S.cat) && (!S.region || p.region === S.region) && hit(p, S.q)).sort(sorts[S.sort][1]);

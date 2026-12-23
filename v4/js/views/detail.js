@@ -7,10 +7,10 @@
     if (!n) return null;
     const strip = h('div', { class: 'strip', tabindex: 0, 'aria-label': `사진 ${n}장` }, p.photos.map((x, i) => h('figure', null, h('img', { src: x.full, alt: `${p.title} 사진 ${i + 1}`, loading: i ? 'lazy' : 'eager', width: x.w || null, height: x.h || null, style: { backgroundImage: `url("${x.thumb}")` } }))));
     if (n === 1) return h('div', { class: 'gallery' }, strip);
-    const no = h('span', { class: 'no-of' }, `1 / ${n}`), at = () => Math.round(strip.scrollLeft / strip.clientWidth);
-    const step = d => strip.scrollTo({ left: (at() + d) * strip.clientWidth, behavior: 'smooth' });
+    const no = h('span', { class: 'no-of' }, `1 / ${n}`), at = () => Math.round(strip.scrollLeft / (strip.clientWidth || 1));
+    const step = d => strip.scrollTo({ left: (at() + d) * strip.clientWidth, behavior: App.calm() });
     strip.addEventListener('scroll', () => { no.textContent = `${at() + 1} / ${n}`; }, { passive: true });
-    strip.addEventListener('keydown', e => { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
+    strip.addEventListener('keydown', e => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (d) { e.preventDefault(); step(d); } });
     return h('div', { class: 'gallery' }, strip, no, h('button', { type: 'button', class: 'round prev', 'aria-label': '이전 사진', onclick: () => step(-1) }, icon('back')), h('button', { type: 'button', class: 'round nxt', 'aria-label': '다음 사진', onclick: () => step(1) }, icon('next')));
   };
 
@@ -21,10 +21,12 @@
     const btn = (cls, label, ic, f) => h('button', { type: 'button', class: 'round ' + cls, 'aria-label': label, onclick: f }, icon(ic));
     const d = h('dialog', { class: 'viewer', 'aria-label': '사진 크게 보기', onclick: e => { if (e.target === d || e.target === img) d.close(); }, onkeydown: e => { if (e.key === 'ArrowRight') show(at + 1); if (e.key === 'ArrowLeft') show(at - 1); } },
       btn('shut', '닫기', 'x', () => d.close()), img, say, list.length > 1 && [no, btn('prev', '이전 사진', 'back', () => show(at - 1)), btn('nxt', '다음 사진', 'next', () => show(at + 1))]);
-    let x0 = null; d.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true }); d.addEventListener('touchend', e => { const dx = e.changedTouches[0].clientX - x0; if (list.length > 1 && Math.abs(dx) > 50) show(at + (dx < 0 ? 1 : -1)); });
+    /* 두 손가락으로 키우거나 위아래로 움직일 때는 넘기지 않음 */
+    let from = null; d.addEventListener('touchstart', e => { from = e.touches.length === 1 ? [e.touches[0].clientX, e.touches[0].clientY] : null; }, { passive: true });
+    d.addEventListener('touchend', e => { if (!from) return; const t = e.changedTouches[0], dx = t.clientX - from[0], dy = t.clientY - from[1]; from = null; if (list.length > 1 && (window.visualViewport?.scale || 1) < 1.05 && Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) show(at + (dx < 0 ? 1 : -1)); });
     show(at); d.addEventListener('close', () => d.remove()); document.body.append(d); d.showModal();
   };
-  const open = (p, x, src, cls = '') => h('button', { type: 'button', class: 'pic ' + cls, 'aria-label': `${p.title} 사진 크게 보기`, onclick: () => App.viewer(p.photos, p.photos.indexOf(x), p.title) }, h('img', { src, alt: '', loading: 'lazy', width: x.w || null, height: x.h || null, style: { backgroundImage: `url("${x.thumb}")` } }));
+  const open = (p, x, src, cls = '') => h('button', { type: 'button', class: 'pic ' + cls, 'aria-label': `${p.title} 사진 ${p.photos.indexOf(x) + 1} 크게 보기${x.text ? ': ' + x.text.slice(0, 40) : ''}`, onclick: () => App.viewer(p.photos, p.photos.indexOf(x), p.title) }, h('img', { src, alt: '', loading: 'lazy', width: x.w || null, height: x.h || null, style: { backgroundImage: `url("${x.thumb}")` } }));
   /* 블로그처럼 사진과 이야기를 번갈아 */
   const story = (p, list) => h('div', { class: 'story' }, list.map(x => h('figure', null, open(p, x, x.full), x.text && h('figcaption', null, x.text))));
   const atStop = (p, s, i) => { const own = p.photos.filter(x => x.stop === i); return own.length || s.photo == null || !p.photos[s.photo] || p.photos[s.photo].stop != null ? own : [p.photos[s.photo]]; };
@@ -112,9 +114,10 @@
 
   App.shareUrl = id => new URL(location.pathname.replace(/v\d+\/(index\.html)?$/, ''), location.href).href.split('#')[0] + '#/p/' + id;
   const share = async p => {
-    const url = App.shareUrl(p.id);
-    if (navigator.share && matchMedia('(pointer:coarse)').matches) return navigator.share({ title: p.title, text: `${p.title} (${p.area})`, url }).catch(() => {});
-    try { await navigator.clipboard.writeText(url); App.toast('링크를 복사했어요.'); } catch { App.toast(url); }
+    /* 체험판에서 쓴 글은 이 기기에만 있어서 링크로는 못 엶. 이름과 지도 주소를 보냄 */
+    const here = !App.store.live && !p.sample, url = here ? (p.category === 'route' ? App.geo.googleRoute(p.stops) : App.geo.google(p)) : App.shareUrl(p.id), text = `${p.title} (${p.area})`;
+    if (navigator.share && matchMedia('(pointer:coarse)').matches) return navigator.share({ title: p.title, text, url }).catch(() => {});
+    try { await navigator.clipboard.writeText(here ? text + '\n' + url : url); App.toast(here ? '체험판 글은 이 기기에만 있어서, 이름과 지도 주소를 복사했어요.' : '링크를 복사했어요.'); } catch { App.toast(url); }
   };
 
   App.views.detail = id => {
@@ -122,14 +125,14 @@
     const el = h('article', { class: 'detail' }, h('div', { class: 'detail-tools' }, back()), h('div', { class: 'loading' }, App.chick('map'), h('p', null, '글 불러오는 중'))); let post = null, flown = false;
     const view = { el, title: '글 보기', map: () => post ? { post, scope: post.scope, key: 'p' + id } : null };
     const draw = p => {
-      const box = el.parentNode, keep = box?.scrollTop || 0; post = App.merge(p); view.title = p.title; view.redraw = () => draw(p); if (box) App.name();
+      const box = el.parentNode, keep = box?.scrollTop || 0; post = App.merge(p); view.title = p.title; view.redraw = () => draw(p); if (box) { App.name(); box.setAttribute('aria-label', p.title); }
       const tools = h('div', { class: 'detail-tools' }, back(), h('span', { class: 'gap-x' }),
         h('button', { type: 'button', class: 'round', 'aria-label': '링크 보내기', onclick: () => share(p) }, icon('share')),
         p.mine && h('button', { type: 'button', class: 'round', 'aria-label': '글 고치기', onclick: () => App.go(`#/edit/${id}`) }, icon('edit')),
-        p.can_delete && h('button', { type: 'button', class: 'round', 'aria-label': '글 지우기', onclick: async () => {
+        p.can_delete && h('button', { type: 'button', class: 'round', 'aria-label': '글 지우기', onclick: e => App.busy(e.currentTarget, async () => {
           if (!await App.ask({ title: '이 글을 지울까요?', text: '사진, 좋아요, 평가도 함께 사라지고 되돌릴 수 없어요.', yes: '지우기', danger: true })) return;
           try { await App.store.remove(id); App.posts = App.posts.filter(x => x.id !== id); App.toast('글을 지웠어요.'); App.back(); App.redraw(); } catch (e) { App.fail(e); }
-        } }, icon('trash')));
+        }) }, icon('trash')));
       /* 사진에 이야기가 있으면 블로그처럼, 없으면 옆으로 넘겨 보기 */
       const tied = new Set(p.category === 'route' ? p.stops.flatMap((s, i) => atStop(p, s, i)) : []), rest = p.photos.filter(x => !tied.has(x)), blog = rest.some(x => x.text);
       el.replaceChildren(...[tools, !blog && gallery({ ...p, photos: rest }), h('div', { class: 'detail-body' },

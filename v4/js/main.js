@@ -22,7 +22,7 @@
   addEventListener('hashchange', async () => {
     if (quiet) { quiet = false; stamp(); return; }
     const was = depth; stamp();
-    if (!pass && sheet?.canLeave && location.hash !== here) {
+    if (!pass && was !== depth && sheet?.canLeave && location.hash !== here) {
       const ok = sheet.canLeave();
       if (ok !== true) { /* 쓰던 글이 있음: 주소를 제자리로 돌려놓고 물어봄 */
         const by = was - depth; quiet = true; history.go(by);
@@ -80,7 +80,7 @@
   }
   function openSheet(key, make) {
     if (sheetKey === key) return; if (!sheet) lastFocus = document.activeElement; sheet?.destroy?.();
-    sheet = make(); sheetKey = key; const s = $('#sheet'); s.hidden = false; s.replaceChildren(sheet.el); s.classList.remove('open'); void s.offsetWidth; s.classList.add('open'); s.scrollTop = 0; document.body.classList.add('has-sheet'); cover(true);
+    sheet = make(); sheetKey = key; const s = $('#sheet'); s.hidden = false; s.replaceChildren(sheet.el); s.classList.remove('open'); void s.offsetWidth; s.classList.add('open'); s.scrollTop = 0; document.body.classList.add('has-sheet'); cover(true); s.setAttribute('aria-label', sheet.title);
     s.focus({ preventScroll: true });
   }
   function mount(name) {
@@ -90,7 +90,7 @@
   function route() {
     const [a = '', b] = location.hash.replace(/^#\/?/, '').split('/');
     if (document.body.classList.contains('map-full')) big(false);
-    if (a in BASE) { closeSheet(); mount(BASE[a]); }
+    if (a in BASE) { closeSheet(); mount(BASE[a]); if (App.stale && /saved|rank/.test(baseName)) base.redraw(); App.stale = false; }
     else {
       if (!base) mount('explore');
       if ((a === 'new' || a === 'edit') && !App.store.me) { const to = location.hash; App.go('#/', true); return void App.needTag(() => App.go(to)); }
@@ -127,14 +127,18 @@
   const box = { get: k => { try { return localStorage.getItem(k) || sessionStorage.getItem(k); } catch { return null; } }, put: (k, s = localStorage) => { try { s.setItem(k, '1'); } catch { /* 저장이 막혀 있어도 괜찮음 */ } } };
   async function boot() {
     const splash = $('#splash'), msg = $('.sp-msg'), still = matchMedia('(prefers-reduced-motion:reduce)').matches;
-    const t0 = window.flyAt ?? performance.now(); /* 보라매가 날기 시작한 때부터 셈. 느린 통신에서 두 번 기다리지 않게 함 */
     const nap = ms => new Promise(r => setTimeout(r, ms));
     $('.sp-name', splash).textContent = App.config.name;
     const seen = box.get('seen'); box.put('seen', sessionStorage);
     App.load('vendor/maplibre-gl.js').catch(() => {}); /* 지도 묶음은 뒤에서 미리 받아 둠 */
     let broken = null;
     try { await App.store.init(); if (App.store.me || !App.store.live) await App.refresh(); } catch (e) { console.error(e); broken = e; }
-    await nap((still ? 300 : seen ? 700 : 1900) - (performance.now() - t0));
+    /* 보라매가 날기 시작한 때부터 셈. 그림이 늦게 오면 조금 더 기다리고, 끝내 안 오면 그냥 엶 */
+    if (still) await nap(300 - performance.now());
+    else {
+      for (let n = 0; !window.flyAt && n < 30; n++) await nap(50);
+      if (window.flyAt) await nap(flyAt + (seen ? 1200 : 2600) - performance.now());
+    }
     if (broken) { msg.replaceWith(h('div', { class: 'sp-retry' }, h('p', null, broken.friendly ? broken.message : '연결이 안 돼요. 인터넷을 확인해 주세요.'), App.btn('다시 열기', () => location.reload(), 'main'))); $('.sp-fly', splash).replaceWith(App.chick('sorry')); splash.classList.add('stuck'); return; }
 
     let fresh = false;
@@ -145,7 +149,7 @@
     }
     if (Number.isInteger(history.state?.d)) depth = history.state.d; else history.replaceState({ d: 0 }, '');
     $('#app').hidden = false; App.header(); route(); kakao();
-    splash.classList.add('out'); setTimeout(() => splash.remove(), still ? 200 : 620);
+    splash.classList.add('out'); setTimeout(() => splash.remove(), still ? 200 : 720);
     if (fresh) setTimeout(() => App.toast(`반가워요, ${App.store.label(App.store.me)}!`, null, 'salute'), still ? 0 : 600);
     if (!still && baseName === 'explore' && !sheet) setTimeout(peekaboo, 1500);
   }
