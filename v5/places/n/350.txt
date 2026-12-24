@@ -1,0 +1,614 @@
+135 Kitchen & Bar	f70	556841	297671	서울 중구
+335 Kitchen	f50	529054	304993	경기 수원
+362 Kitchen	f90	556748	284245	서울 강서구
+402 Kitchen	f90	554737	292910	서울 마포구
+6월의 강 PASTA & STEAK	f70	532538	312488	경기 용인
+948 Kitchen	f60	527770	315391	경기 용인
+948 Kitchen	f60	532027	311166	경기 용인
+948 Kitchen	f70	552958	296472	서울 용산구
+9Block Kitchen	f70	566126	352376	경기 가평
+A Sweet Kitchen	f70	528377	301405	경기 수원
+Al,thing and kitchen	f90	554643	291854	서울 마포구
+All Day in the Kitchen	f50	547254	262485	인천 중구
+All For Kids	s70	498501	345467	충북 음성
+Alley Kitchen	f90	556349	300554	서울 중구
+Anna's Kitchen	f60	536247	310628	경기 성남
+Another Kitchen	f60	315459	285397	광주 서구
+Another Kitchen	f72	314812	291807	광주 동구
+Apartment KIROON	c70	556095	300474	서울 중구
+Ari Kitchen	f90	529357	307177	경기 수원
+Arirang Kimbap	f70	309864	501026	부산 사하구
+Asia Kitchen	f60	547702	303706	서울 서초구
+Aurora Kimbap	f90	549876	305872	서울 강남구
+BOAG&KIPPERS	f70	549909	299869	서울 서초구
+Baker's Kitchen	c50	546583	239074	인천 중구
+Bangbae Kimbap	f80	564244	279273	경기 고양
+Baobab Kids Cafe	c50	548813	295885	서울 관악구
+Bar Beyond The Kitchen	f80	556729	292886	서울 마포구
+Bar Kino	f70	556510	299390	서울 중구
+Bar&Kitchen YULL	f50	385714	460201	대구 중구
+Barbara's Kitchen	f90	553498	300056	서울 용산구
+Baskin Robbins Sanbon Kims Branch	f60	535807	293308	경기 군포
+Be Kind Rewind	f60	556406	295385	서울 서대문구
+Beer King	f70	551976	285342	서울 양천구
+Beer king	f80	555671	292626	서울 마포구
+Blue Kitchen	f70	633202	452718	강원 고성
+Blue Kitchen	f80	578702	491270	강원 강릉
+Bongbong Kitchen	f70	574196	486922	강원 강릉
+Botanik Kitchen	f70	556754	299433	서울 중구
+Brooklyn Kitchen	f70	532622	310983	경기 용인
+Bsagam Kimbap 삐사감김밥 명동점	f70	556438	298608	서울 중구
+Bubu's Kitchen	f70	144308	288801	제주 서귀포
+Bukchon Kimchijae	f60	557782	298617	서울 종로구
+Burger King	f70	153682	266725	제주 서귀포
+Burger King	f70	333507	502824	경남 양산
+Burger King	f70	383567	459159	대구 남구
+Burger King	f70	435053	337753	대전 서구
+Burger King	f70	508395	303191	경기 평택
+Burger King	f70	548427	289617	서울 구로구
+Burger King	f70	548654	278303	경기 부천
+Burger King	f70	550330	304951	서울 강남구
+Burger King	f70	550551	305218	서울 강남구
+Burger King	f70	550641	310640	서울 송파구
+Burger King	f70	551322	310384	서울 송파구
+Burger King	f70	551344	310778	서울 송파구
+Burger King	f70	551362	304256	서울 강남구
+Burger King	f70	552530	287099	서울 양천구
+Burger King	f70	552774	287524	서울 양천구
+Burger King	f70	555454	314395	서울 강동구
+Burger King	f70	556366	297601	서울 중구
+Burger King	f70	557343	305273	서울 동대문구
+Burger King	f70	564500	303233	서울 도봉구
+Burger King	f70	564618	289333	경기 고양
+Burger King	f70	565355	284160	경기 고양
+Burger King	f70	565663	278921	경기 고양
+Burger King	f90	148696	248160	제주 서귀포
+Burger King	f90	318847	480557	경남 김해
+Burger King	f90	434984	338986	대전 서구
+Burger King	f90	483405	313318	충남 천안
+Burger King	f90	526709	296192	경기 수원
+Burger King	f90	541009	325952	경기 광주
+Burger King	f90	541094	312962	경기 성남
+Burger King	f90	544787	245263	인천 중구
+Burger King	f90	548242	290063	서울 구로구
+Burger King	f90	549885	302751	서울 강남구
+Burger King	f90	551639	273183	인천 부평구
+Burger King	f90	552068	285210	서울 양천구
+Burger King	f90	555447	297051	서울 중구
+Burger King	f90	555619	293928	서울 서대문구
+Burger King	f90	557250	298053	서울 종로구
+Burger King	f90	576472	277440	경기 파주
+Burger King	f90	583913	306229	경기 양주
+CHOÉ & KIM Gallery	s50	549461	248836	인천 중구
+COFFEE KING	c70	555258	308987	서울 광진구
+Cafe Kinoisu	c90	527036	300803	경기 수원
+Cafe Kioot Kioot	c70	560248	301268	서울 성북구
+Cafe Signature Kitchen Suite	f70	552635	304214	서울 강남구
+Café Kitsuné	c7x	552738	287502	서울 양천구
+Café Kitsuné Centum City	c80	317960	507600	부산 부산진구
+Café Kitsuné Garosu-Gil	c80	551502	301649	서울 강남구
+Café Kitsuné Pangyo	c50	541105	311800	경기 성남
+Café Kitsuné Seoul	c90	551958	302275	서울 강남구
+California Pizza Kitchen	f70	556244	298502	서울 중구
+California Pizza Kitchen	f72	550043	303643	서울 강남구
+California Pizza Kitchen	f92	551075	305993	서울 강남구
+Chacha Kitchenware	m70	556141	298432	서울 중구
+Chan’s Kitchen	f60	562445	283891	경기 고양
+Chef's Kitchen	c72	546503	238552	인천 중구
+Chef’s Kitchen	f70	274248	375499	전남 여수
+Chef’s Kitchen	f70	497751	436243	충북 단양
+Chef’s Kitchen	f70	547107	516449	강원 삼척
+Chef’s Kitchen	f70	621089	449929	강원 고성
+Chef’s Kitchen	f72	546576	239067	인천 중구
+Chef’s Kitchen	f90	566213	275110	경기 고양
+Chef’s Kitchen@Sol Beach	f70	239994	232843	전남 진도
+Chez Nous Private Kitchen	f90	553638	298738	서울 용산구
+Chi Kitchen	f50	554341	298757	서울 용산구
+Chicken In The Kitchen	f90	555517	292923	서울 마포구
+Chicken in the kitchen	f70	557799	297182	서울 종로구
+Chinguya and Kiyo	f80	311377	504038	부산 동구
+Chok The Chocolat Kitchen 6043	c60	547022	263410	인천 연수구
+Chouchou Bonbon kids cafe	c70	289588	462600	경남 거제
+Cinvuu and kids	s70	552533	290913	서울 영등포구
+Citrus Kitchen	c70	551766	310141	서울 송파구
+Close Kitchen	f70	552179	302362	서울 강남구
+Concept Kitchen	f90	507903	305055	경기 평택
+Coreanos Kitchen	f50	537957	266129	인천 연수구
+Coreanos Kitchen	f53	557074	297888	서울 종로구
+Coreanos Kitchen	f63	556492	298174	서울 중구
+Coreanos Kitchen	f63	556889	300906	서울 중구
+Coreanos Kitchen	f80	552629	303781	서울 강남구
+Curry Kingdom	f70	383591	457977	대구 남구
+D.lifestyle Kitchen	f70	551368	310339	서울 송파구
+Dae gu KiKi	f70	386773	459902	대구 중구
+Darling Kitchen	c90	552212	302326	서울 강남구
+Darling Kitchen Galleria Gwanggyo	f90	528519	305744	경기 수원
+Dee True Kitchen	f80	147636	254025	제주
+Dolcorom Kitchen	f40	552948	296491	서울 용산구
+Dr. Yoo's Chinese Kitchen	f70	497057	304153	경기 평택
+Dr. Yoo's Chinese Kitchen	f90	508073	305065	경기 평택
+Dutch King Coffee 커피엔	c50	556395	299000	서울 중구
+EDDY's Kitchen	f50	318531	478855	경남 김해
+Eat Kitchen	f70	548414	289532	서울 구로구
+Eert Kitchen	f70	556696	292812	서울 마포구
+Elephant Kitchen	m90	547918	295354	서울 관악구
+Emreals Kitchen	f80	384011	459585	대구 남구
+Farmer's Kitchen	f70	580624	490548	강원 강릉
+Farmer's Kitchen	f90	598035	476220	강원 양양
+Figaro Kitchen Cafe	f90	317706	291277	광주 북구
+Food Café Kimbap Cheonguk	f70	556978	298738	서울 중구
+Forest Kitchen	f70	551401	310490	서울 송파구
+Gentle Kitchen	f90	556640	291992	서울 마포구
+Gia ĐÌNh Kim Park	m50	539908	273148	인천 남동구
+Glouceter hotel kintex	h70	566830	274805	경기 고양
+Golden Kitchen	f80	551240	310268	서울 송파구
+Gourmet Kitchen	f50	314579	284296	광주 서구
+Ground Blue by Kim Sungmin Coffee	c70	528611	303426	경기 수원
+Gyeongju Kids & Family Hotel	h70	378398	532854	경북 경주
+Gym Kitchen	f70	315390	506240	부산 부산진구
+HELLO KITTY APPLE CAFE	f70	316984	512821	부산 해운대구
+HM Coffee Kitchen	c80	553648	313609	서울 강동구
+Haus Kiru	c70	556352	292449	서울 마포구
+Hell's Kitchen	f70	552230	302121	서울 강남구
+Hello Kitty Apple Cafe	c70	556274	298441	서울 중구
+Hello Kitty Cafe	c70	558307	299973	서울 종로구
+Hello Kitty Cafe	c80	545258	245152	인천 중구
+Hello Kitty Café	c52	556254	298394	서울 중구
+Hello Kitty Café	c80	128997	235205	제주 서귀포
+Hodu King	f70	556441	298266	서울 중구
+Hummus Kitchen	f90	550938	306170	서울 강남구
+Hyundai Main Store Kiton	m70	552760	302741	서울 강남구
+Hyundai Moterstudio Kitchen	f52	566607	274808	경기 고양
+Hyundai Moterstudio Kitchen	f52	567476	275575	경기 고양
+I Kin Ye	c70	520751	306149	경기 화성
+Incanto Kitchen	f90	557704	289140	서울 마포구
+Indi Kitchen	f70	322967	508834	부산 금정구
+Indian Kitchen	f90	145043	233078	제주
+Inno Kitchen	f70	549048	303124	서울 강남구
+Island Kitchen	f70	124307	253825	제주 서귀포
+Itaewon Kitchen	f90	553318	299569	서울 용산구
+J Studio Kitchen	c60	547312	262090	인천 중구
+JN Kitchen	f50	539749	311389	경기 성남
+JN Kitchen	f80	533818	310183	경기 용인
+JS King Hotel	h80	535040	310944	경기 성남
+Jangumi Kimchi	f50	556961	291742	서울 마포구
+JinYong Kim	c70	324119	508474	부산 금정구
+Johnny Kim Cafe	c70	536377	292484	경기 군포
+Joung Kyu Kim	f60	147406	235688	제주
+KIK MIL	c70	553436	299096	서울 용산구
+KIMBO	f70	551718	287173	서울 양천구
+KIMI	f72	552902	296995	서울 용산구
+KING Hamburger Songtan	f70	494550	292780	경기 평택
+KINKA sushi bar izakaya Cheongdam	f60	552337	303622	서울 강남구
+KINON	s90	549450	299037	서울 서초구
+KINZA SEOUL	f70	556483	300668	서울 중구
+KIOKU 키오쿠	c80	566580	278660	경기 고양
+KIRA KIRA YOUN	f70	563365	311655	경기 구리
+KIS Village	h82	126813	227834	제주 서귀포
+KIS Village 102-apt	s80	126866	227830	제주 서귀포
+KISS FM	s50	551150	303700	서울 강남구
+KIST 기숙사	h60	560384	304625	서울 성북구
+KIST 식당	f70	559867	304370	서울 성북구
+KITCHEN-i	f72	551954	297507	서울 용산구
+KIZIP	m70	553940	295803	서울 용산구
+KOTA Kitchen & Bar	f80	555577	290726	서울 마포구
+Kaffe KIWA	c90	578593	491636	강원 강릉
+Ki	c60	551483	301598	서울 강남구
+Ki	c80	554293	305393	서울 성동구
+Ki One Whisky Distillery	f70	564021	329412	경기 남양주
+Kibun	f70	550721	302226	서울 강남구
+Kidae-bong	s50	227806	335556	여수
+Kidae-bong	s70	312361	435166	경남 창원
+Kidari Gallery	s80	384999	453973	대구 달서구
+Kidari Guest House	h80	316154	515779	부산 해운대구
+Kidding	f80	566944	278226	경기 고양
+Kids Park	s50	315777	514347	부산 해운대구
+Kids Splash	s80	552777	303228	서울 강남구
+Kids Sports Club Champion	s70	537996	265631	인천 연수구
+Kids Zone	s60	545511	244340	인천 중구
+Kids&Keys	s60	551792	290323	서울 영등포구
+Kien-O	f90	553854	308660	서울 광진구
+Kieso Coffee Lab	c80	479933	310732	충남 천안
+Kiffcoffee	c60	447746	328767	세종 연기
+Kifkif	f80	463753	348782	충북 청주
+Kigae-san	s50	448056	376279	
+Kigwan-san	s50	535917	354973	경기 여주
+Kihara	c70	554311	295866	서울 용산구
+Kiho	f90	555138	293720	서울 마포구
+Kii	c70	528629	301124	경기 수원
+Kiio Bakeshop	f70	565365	289411	경기 고양
+Kiiyu	c70	552743	312538	서울 강동구
+Kijaet-chae	s60	250777	284611	
+Kiki Bali	c70	552074	302738	서울 강남구
+Kiki Gelato	f70	547724	297955	서울 동작구
+Kiki Moana	f70	550533	300404	서울 서초구
+Kiki little italy	c70	555512	314020	서울 강동구
+Kilgol-gogae	s40	561055	374250	강원 홍천
+Kilinneu	c80	322350	487861	경남 김해
+Kill The Youtube	f60	555909	294594	서울 서대문구
+Killerswell	c60	309969	503681	부산 중구
+Killerwhale	m60	321440	468912	경남 창원
+Kilma-jae	s60	435830	371227	
+Kim & Kimchi School	s90	150239	246427	제주 여수
+Kim Boknam Maekju	f70	524654	305811	경기 수원
+Kim Deok Kyu's Bakery	f70	324087	486596	경남 김해
+Kim Dulle Naju Gomtang	f70	557723	289150	서울 마포구
+Kim Gwang-seok Street	s50	385954	460632	대구 중구
+Kim Koo Museum	s70	554310	296101	서울 마포구
+Kim Myeongja Gulgukbap	f70	556265	297844	서울 중구
+Kim Sungmin Coffee Main Branch	c70	524701	304127	경기 수원
+Kim Sushi	f70	562590	302531	서울 강북구
+Kim Tschang-Yeul Museum of Art	s90	133879	226893	제주
+Kim and Kim King Crab	f70	555270	291866	서울 마포구
+Kim yongil Wake School	s80	570959	350663	경기 가평
+Kim's Artfield Museum	s70	325081	505708	부산 금정구
+Kim's BAGEL	f70	499136	308254	경기 평택
+Kim's Club Gangnam	m80	550921	300754	서울 서초구
+Kim's Cook	f70	496068	304438	경기 평택
+KimYounghwa Gallery	s60	548234	299438	서울 서초구
+Kimbap Cheonkuk	f70	556106	298319	서울 중구
+Kimbap Cheunguk	f60	148783	249023	제주 청주
+Kimbap Heaven	f70	550705	275307	경기 부천
+Kimbros pizza&pasta osan	f50	514630	307801	경기 오산
+Kimchee Busan Downtown Guesthouse	h70	309704	503101	부산 중구
+Kimchee Busan Station Guesthouse	h90	311561	503846	부산 동구
+Kimchee Haeundae Guesthouse	h90	315989	515647	부산 해운대구
+Kimchi Guest House	h83	557678	296979	서울 종로구
+Kimchi Guesthouse Jongno	h60	557646	296963	서울 종로구
+Kimchi Hanok	h80	557646	296963	서울 종로구
+Kimchi Villege	f50	557244	298529	서울 종로구
+Kimchi and Chips	s60	572855	269127	경기 파주
+Kimchi guesthouse	h53	556077	296518	서울 종로구
+Kimhae Tourist	h60	323118	488155	경남 김해
+Kimhyunjoogallery	s80	402116	367866	서울 강남구
+Kimi Art	f90	561302	297438	서울 종로구
+Kimnyong-haesuyokchang	s60	156195	276196	제주
+Kimpasa 김파사	f50	383577	462174	대구 수성구
+Kimpo Airport	t70	561598	304322	서울 성북구
+Kimreeaa Gallery	s80	477960	495039	서울 강남구
+Kims Bbq	f70	400289	441256	경북 칠곡
+Kimsome Coffee	c70	401813	530331	경북 포항
+Kimsooja Studio	s70	549308	302951	서울 강남구
+Kimsooksung bbq	f70	553499	299193	서울 용산구
+KimsurfJeju	s70	125072	241509	제주 서귀포
+Kim’ Stay9	h70	553218	286062	서울 강서구
+Kincoffee 즐커피	c70	386474	458939	대구 중구
+Kind	f8x	566581	275639	경기 고양
+Kind Plate	c80	557570	299900	서울 종로구
+Kindle	c70	556259	305165	서울 동대문구
+Kindungsan	s50	340306	432583	
+Kind카인드	m50	295423	348547	전남 순천
+King Coffee	c72	557707	298935	서울 종로구
+King Hamburger	f80	499270	308701	경기 평택
+King Hamburger	f90	495896	304362	경기 평택
+King Kebab	f70	555118	292204	서울 마포구
+King Kebab Itaewon	f90	553468	299458	서울 용산구
+King Kitchen Restaurant	f50	591468	305749	경기 동두천
+King Kong Juice & Coffee	c70	306121	502000	부산 서구
+King Kong Pocha	f80	555518	292326	서울 마포구
+King Pub	f70	553388	299554	서울 용산구
+King Sejong Memorial Hall	s70	558641	304511	서울 동대문구
+King Taco	f80	555263	292162	서울 마포구
+King บุฟเฟต์หมูกะทะไทย ชินซา	f99	551520	301709	서울 서초구
+King's Garden	c80	555630	285686	서울 강서구
+King's PUB	f60	314081	279501	광주 광산구
+King's노래 BAR	f70	314081	279501	광주 광산구
+KingKong 커피	c70	551273	301057	서울 서초구
+Kingdomitaewon	f90	553505	299272	서울 용산구
+Kingkong Budaejjigae	f80	309848	503028	부산 중구
+Kingkong Hotel	h70	555931	298009	서울 중구
+Kingkong Pub	f70	555515	292310	서울 마포구
+Kingkongbudaejjigae	f50	548707	289451	서울 구로구
+Kings Liquor Store	m70	309900	482107	경남 창원
+Kings Mini Gimbap	f70	315750	505987	부산 부산진구
+Kingsgroom shisha Cafe	f70	315359	506094	부산 부산진구
+King’s Vacation	f70	553204	296217	서울 용산구
+Kino Kichen	f70	555466	292936	서울 마포구
+Kinoie	f70	552344	304552	서울 강남구
+Kinoka Bakery	f70	553983	296902	서울 용산구
+Kinship Coffee & Stay	h80	615223	460102	강원 양양
+Kintora	f80	554844	302167	서울 성동구
+Kinza 인도레스토랑	f70	536024	293115	경기 군포
+Kiosk.EP	s80	561705	291815	서울 은평구
+KioskKiosk	m52	554688	304047	서울 성동구
+KioskKiosk	m82	554465	304531	서울 성동구
+Kiosque	f90	555439	290697	서울 마포구
+Kip'un-jae	s50	254389	289278	
+Kirameki	f90	551809	302821	서울 강남구
+Kirameku Tendon	f80	552733	302737	서울 강남구
+Kirin Ichiban beer bar	f70	552952	293368	서울 영등포구
+Kirin-san	s50	274306	192084	신안
+Kiriyama	f70	551235	309939	서울 송파구
+Kirke	f90	549428	298438	서울 서초구
+Kiryong-san	s70	447389	479305	
+Kiryong-san	s70	608166	415278	강원 인제
+Kisira	f80	550474	300433	서울 서초구
+Kismet Boutique Hotel	h90	557122	441383	강원 평창
+Kissa Koguma	s80	551286	289200	서울 영등포구
+Kiswire Museum	s90	317776	511343	부산 해운대구
+Kisyun	f90	551994	302666	서울 강남구
+Kitchen 187	f50	284822	472100	경남 거제
+Kitchen 187	f50	289035	469206	경남 거제
+Kitchen 205	c70	555323	292487	서울 마포구
+Kitchen 7055	f70	550103	303120	서울 강남구
+Kitchen Bomnal	f70	555906	293456	서울 마포구
+Kitchen De Matine	f80	538481	312359	경기 성남
+Kitchen Eponine	f70	554494	294734	서울 마포구
+Kitchen Hygge	c90	396988	273659	전북 군산
+Kitchen In Habio	f70	551483	301598	서울 강남구
+Kitchen India	f90	316905	406275	경남 진주
+Kitchen Lab	f80	558239	300346	서울 종로구
+Kitchen Mitaniya	f70	316892	512992	부산 해운대구
+Kitchen Mozzarella Plan 2	f80	549813	277873	경기 부천
+Kitchen No.14	f80	408675	435937	경북 구미
+Kitchen Onl	f90	554910	302144	서울 성동구
+Kitchen Salvatore Cuomo	f50	564591	289270	경기 고양
+Kitchen Shiok	f70	555675	301405	서울 중구
+Kitchen Whale	f70	316155	516720	부산 해운대구
+Kitchen of India	f90	551536	310745	서울 송파구
+Kitchen-In	f90	552150	289071	서울 영등포구
+Kitchen316	f70	550034	342158	경기 양평
+Kith Treats Seoul	f80	554176	305705	서울 성동구
+Kitsch	f70	501800	308907	경기 평택
+Kitsunetei	f70	556231	282571	서울 강서구
+Kittae-bong	s60	370139	364973	
+Kittae-bong	s60	418944	324056	논산
+Kittae-bong	s70	267027	140500	
+Kittae-bong	s70	270000	120750	신안
+Kittae-bong	s70	274389	310916	전남 보성
+Kittae-bong	s70	298917	302555	화순
+Kittae-bong	s70	309361	435583	경남 고성
+Kittae-bong	s70	328500	337944	
+Kittae-bong	s70	350417	303834	
+Kittae-bong	s70	352111	325695	
+Kittae-bong	s70	374833	361917	
+Kittae-bong	s70	378416	331417	
+Kitte	c90	554419	296713	서울 용산구
+Kittybunnypony	m60	551483	301598	서울 강남구
+Kively	s70	565523	304320	서울 도봉구
+Kiwa	f8x	537915	299944	경기 의왕
+Kiwa Taproom	f90	557869	298171	서울 종로구
+Kiyok-san	s50	274501	289027	
+Kizuna	f90	557876	298164	서울 종로구
+Krazy Kiwi	f90	477284	245447	충남 서산
+Kudbee Kitchen	f70	433792	334275	대전 유성구
+Kuken Kitchen	f80	540207	270894	인천 남동구
+LA PATISSERIE KIM	f70	548449	304520	서울 강남구
+LAKAI KITCHEN	f70	580636	490522	강원 강릉
+La Patisserie Kim	c92	547656	300136	서울 서초구
+La Patisserie Kim	f72	548255	299510	서울 서초구
+La's Kitchen	f80	551002	305691	서울 강남구
+Latte King	c70	316214	516280	부산 해운대구
+Latte King	c70	545002	245108	인천 중구
+Latte King	c73	554635	304488	서울 성동구
+Latte King	f53	552115	302284	서울 강남구
+Limchef Kitchen	f80	543990	314602	경기 성남
+M kitchen & cafe	f70	556229	323200	경기 남양주
+Maison des Vins by Evan Kim	f60	538762	266786	인천 연수구
+Man in the Kitchen	f70	383951	470522	대구 수성구
+Matin Kim	m70	554733	305396	서울 성동구
+Merry King Seoul Northern	f90	560482	303120	서울 성북구
+Mezinárodní letiště Kimhe	t70	318055	493806	부산 강서구
+Mezinárodní letiště Kimpcho	t70	555694	279749	서울 강서구
+Min's Kitchen	f70	528553	305735	경기 수원
+Modern Kiwa	c90	556168	311385	서울 강동구
+Mom's Kitchen	f80	559292	296440	서울 종로구
+Mondo Kitchen	f70	515801	404726	충북 제천
+Mr. KIMBAP	f50	554005	294547	서울 마포구
+Museum Kimchikan	s60	440527	493075	서울 수영구
+Museum Kimchikan	s90	557352	298487	서울 종로구
+Na Lee's Kitchen	f70	549670	277869	경기 부천
+Naked Kitchen	f90	538462	296214	경기 안양
+Natural Soul Kitchen	f70	618089	461248	강원 속초
+Nba Kids Lotte Mall Jinju	m80	318011	413993	경남 진주
+Niko Kitchen	f90	557384	299199	서울 종로구
+Ninaseu Kitchen	f90	558676	291579	서울 서대문구
+Nirvana Halal Indian Kitchen	f90	557509	298378	서울 종로구
+Noddle King	f50	556548	273659	인천 계양구
+Nonamed Kitchen	f90	553140	307639	서울 광진구
+Noodle King	f80	550421	302458	서울 강남구
+Noodle King	f90	555387	296950	서울 중구
+ONE MORE Kitchen	f80	564810	278400	경기 고양
+OUTDOOR KITCHEN 아웃도어키친	f70	569424	275543	경기 고양
+Ohana Kitchen	f70	388419	458417	대구 북구
+Ola Kitchen	f70	394492	269447	전북 군산
+Olea Kitchen & Grocery	f70	556029	298096	서울 중구
+Onion Kitchen	f92	541100	311800	경기 성남
+Onion Kitchen	f92	541292	313275	경기 성남
+Osaka Kitchen	f70	147463	248417	제주 서귀포
+Osaka Kitchen	f70	389976	463782	대구 동구
+Osteria Sam Kim	f70	555134	291121	서울 마포구
+Outdoor kitchen	f50	541998	292812	경기 안양
+PARIS CROISSANT Kitchen	f70	544898	245119	인천 중구
+PK Kitchen	f80	564679	289482	경기 고양
+PLA Kimbap & Cafe	f80	556443	300834	서울 중구
+PPK Kitchen	f90	526571	303155	경기 수원
+Pan Steak Kitchen	f90	558089	304831	서울 동대문구
+Paris Croissant Kitchen	f90	550834	306228	서울 강남구
+Peacock Kitchen	f50	566190	274500	경기 고양
+Peterpan kids poolvilla	h80	578874	332107	경기 가평
+Pho Kieu	f50	535343	294694	경기 군포
+Pipe Kitchen	f50	520354	310944	경기 화성
+Popeyes Louisiana Kitchen	f40	391551	261900	전북 군산
+Popeyes Louisiana Kitchen	f50	441393	333781	대전 유성구
+Popeyes Louisiana Kitchen	f50	526728	300230	경기 수원
+Popeyes Louisiana Kitchen	f50	586964	278544	경기 파주
+Popeyes Louisiana Kitchen	f62	399773	441879	경북 칠곡
+Popeyes Louisiana Kitchen	f62	400148	441692	경북 칠곡
+Popeyes Louisiana Kitchen	f70	496489	300022	경기 평택
+Popeyes Louisiana Kitchen	f70	531865	283563	경기 안산
+Popeyes Louisiana Kitchen	f70	548529	281404	경기 부천
+Popeyes Louisiana Kitchen	f70	548601	289671	서울 구로구
+Popeyes Louisiana Kitchen	f80	575129	307056	경기 의정부
+Puma kids	m70	560847	302909	서울 성북구
+Rachel's Kitchen	f70	547726	295425	서울 관악구
+Radio Kitchen	f80	555283	292188	서울 마포구
+Ray Kitchen	f70	555293	290621	서울 마포구
+Rolling Hills Kids Zone	s50	519111	284080	경기 화성
+Royal Tomb of King Sejong	s82	530487	361167	경기 여주
+Royal Tomb of King Sejong	s82	530789	360351	경기 여주
+Royal Tomb of King Suro	s80	323414	487858	경남 김해
+Ruscello Kitchen	f70	281648	467316	경남 거제
+Saigon Kitchen	f70	537131	310737	경기 성남
+Sakaba Kirin 사카바 기린	f80	317779	279867	광주 광산구
+Sansook Kitchen	f80	313841	279390	광주 광산구
+Sechawan by Kim-Q-Ndy	c70	555877	298367	서울 중구
+Second Kitchen	f72	553375	300208	서울 용산구
+Second Kitchen	f72	553447	300848	서울 용산구
+Seochon Kitchen	f70	558088	296689	서울 종로구
+Seoul Kimchi Academy House	f90	556182	298650	서울 중구
+Shrimper kimchunbae	f60	555507	292600	서울 마포구
+Silver star Kids cafe	c80	365749	441876	대구
+Sky Kingdom	h50	553206	296151	서울 용산구
+Smoothie King	c50	556180	298460	서울 중구
+Smoothie King	c60	150767	249192	제주 여수
+Smoothie King	c70	387894	462775	대구 동구
+Smoothie King	c70	479588	312723	충남 천안
+Smoothie King	c70	547900	311892	서울 송파구
+Smoothie King	c70	551146	309843	서울 송파구
+Smoothie King	c70	551860	290355	서울 영등포구
+Smoothie King	c70	569469	276244	경기 고양
+Soft Tofu Stew Steam Kimchi	f70	555830	293859	서울 마포구
+Solos Kitchen	f60	554055	300227	서울 용산구
+Some Kind of Bar	f70	553649	313438	서울 강동구
+Songdo Kitchen	f70	307786	501955	부산 서구
+Songtan Sasquatch Kitchen	f90	508037	305093	경기 평택
+Star Super Kids	s50	550171	301042	서울 서초구
+Statue of King Sejong the Great	s90	557284	297688	서울 종로구
+Stove Kitchen 9505	f80	565759	312691	경기 남양주
+Sun Kitchen	f70	554867	291698	서울 마포구
+Sunrise Kitchen	c80	435381	336881	대전 서구
+Super Kitchen	f72	549193	302681	서울 서초구
+Super Kitchen	f72	549553	301775	서울 서초구
+Super Kitchen	m70	520867	306200	경기 화성
+Super Kitchen	m70	547890	294858	서울 관악구
+Super Kitchen	m70	556643	302392	서울 중구
+Sushi Kimae	f80	557258	298200	서울 종로구
+Sushi Kin	f90	552715	303996	서울 강남구
+Sushi Kiyose	f80	552417	303661	서울 강남구
+Szechuan Spicy Kitchen	f70	550604	305642	서울 강남구
+THE KITCHEN IL FORNO	f70	552939	291886	서울 영등포구
+THE KITCHEN IL FORNO	f72	550411	300442	서울 강남구
+Tantan Noodles Kitchen	f70	550924	306173	서울 강남구
+Tasty Kitchen	f60	544996	245112	인천 중구
+Tayo Kids Cafe	c50	316807	517907	부산 해운대구
+Teppan King	f70	315721	505984	부산 부산진구
+Terraro Kitchen	f50	285440	443301	경남 통영
+Thai kingdom หมูกะทะ&ร้านอาหาร	f70	526473	303066	경기 수원
+The Corner Kitchen	f70	560732	297214	서울 종로구
+The Corner Kitchen	f90	554195	301650	서울 성동구
+The Hidden Kitchen	c92	550492	272431	인천 부평구
+The Hidden Kitchen Brunch	f90	550762	272638	인천 부평구
+The JK Kitchen Box	f60	556369	297617	서울 중구
+The Kidz by Home From Gui	f70	553448	298789	서울 용산구
+The Kind Coffee	c70	556606	300957	서울 중구
+The Kind Coffee	c80	555441	293462	서울 마포구
+The King	f50	551010	306445	서울 강남구
+The King's	f90	556016	300244	서울 중구
+The Kitchen	f70	519041	283833	경기 화성
+The Kitchen	f70	520874	298556	경기 화성
+The Kitchen	f72	539652	311286	경기 성남
+The Kitchen Gla	f90	148345	249333	제주 청주
+The Kitchen Il Forno	f70	539278	311245	경기 성남
+The Kitchen K	f80	555881	298363	서울 중구
+The Kitchen Woowa	f90	450134	325874	세종 연기
+The Kitchen 붴	f60	320580	508361	부산 동래구
+The Table Kitchen	f70	553859	301037	서울 용산구
+The ︎ Lucy Pie Kitchen	f90	552121	296783	서울 용산구
+Tomb of King Ilseong	s50	381371	522160	경북 경주
+Toms Kitchen	f90	550829	294658	서울 동작구
+Tunisian Home Kitchen	f90	557785	297116	서울 종로구
+Twelve Kitchen	f70	552326	304378	서울 강남구
+US Kitchen	f7x	539051	295404	경기 안양
+Urban Kitchen	f70	387551	462766	대구 동구
+Vegan Kitchen	f70	557368	293616	서울 서대문구
+Wani Kitchen	f50	547767	261977	인천 중구
+Warm Kitchen	c60	558006	298122	서울 종로구
+Warung kita ansan	f80	532360	282201	경기 안산
+Yangyang Sokcho Kinship Stay	h80	615229	460278	강원 양양
+Years Kitsa	c70	386429	460772	대구 중구
+Yoojin's Kitchen	f50	555696	290848	서울 마포구
+Yoojin's Kitchen	f50	559247	286170	경기 고양
+Yoyoma Eui Kitchen	f80	548226	301205	서울 서초구
+Yuzu Kitchen	f70	552486	292607	서울 영등포구
+another kitchen	f72	314249	292167	광주 동구
+cafe Kiso	c70	559610	303700	서울 성북구
+fun beer king	f74	548602	301367	서울 서초구
+gute Leute central kitchen	c70	554253	305825	서울 성동구
+h' Kitchen	f70	552727	302736	서울 강남구
+hoonhyuk kitchen	f70	315695	506165	부산 부산진구
+hotel skypark kingstown dongdaemun	h70	556123	298780	서울 중구
+kimbros	f70	564941	287449	경기 고양
+kimgoon coffee	c50	554749	305510	서울 성동구
+kimhaengseung	c60	556078	282857	서울 강서구
+kimjuhyeon by 覺	c70	546769	265747	인천 남구
+kimjungwookricebread	f70	315526	514533	부산 해운대구
+kims	s7x	531891	283510	경기 안산
+kinza	f80	555592	297035	서울 중구
+kipo	f70	552182	302549	서울 강남구
+kirian	s60	317960	507600	부산 수영구
+kissk	f60	562176	292714	서울 은평구
+kitchen dongbaek	f90	315780	517876	부산 해운대구
+kitchen187	f90	316057	517359	부산 해운대구
+pho by kitchen	f50	501233	324013	경기 안성
+sonsoo kimbap	f70	545657	244579	인천 중구
+the JK kitchenbox	f50	552968	289264	서울 영등포구
+the Kitchen by Eat2Go	f70	549026	300631	서울 서초구
+Đại lý phân phối KID POWER A+	m50	514664	308297	경기 오산
+ฉันชื่อ Kim Dani	f50	564686	261332	경기 김포
+がってん寿司 韓国 KINTEX店	f72	566787	274139	경기 고양
+故乡海苔体验馆 Gohyang Kim Experience	f60	559411	287942	서울 마포구
+深夜食堂 Mizura Kitchen	f60	555370	290585	서울 마포구
+韓國仁川機場gate124hello Kitty機	t70	545486	244338	인천 중구
+首爾民宿Kiwi House	h70	556561	301557	서울 중구
+간월도 맛동산	f70	460653	241579	충남 서산
+강화 더숲캠핑장	h60	562741	248698	인천
+경일대학교 목련관 KIU Mokryeon Domitory	h60	390714	479746	경북 경산
+고기 KING -Buffet Lẩu Nướng	f80	520533	307358	경기 화성
+그랜드키친 Grand Kitchen	f80	150970	252200	제주 서귀포
+기원 바 Ki One Bar	f50	552460	304599	서울 강남구
+긴죠 KINZO	f90	322756	467767	경남 창원
+김녕미로공원 Jeju Kimnyoung Maze Park	s90	153658	277234	제주
+김씨 KimSea	f50	555182	290707	서울 마포구
+더 마켓 키친 The Market Kitchen	f90	557046	297552	서울 종로구
+더 숲	c70	333860	503899	경남 양산
+더 숲 캠핑장	h52	562741	248869	인천
+더숲	f60	559240	315039	경기 구리
+더숲	h70	412821	334621	충남 금산
+더숲 Cafe	c70	582776	388370	강원 홍천
+더숲 아카데미	c70	564013	299990	서울 강북구
+더숲 초소책방	c90	558595	296426	서울 종로구
+더숲불백	f70	549539	249892	인천 중구
+더숲아트시네마	s70	565424	306130	서울 노원구
+더숲하우스	h80	571091	339383	경기 가평
+더킹라운지앤펍 the king pub	m70	536170	293501	경기 군포
+라뜰리에김가 Latelier kimga	f80	534474	394862	강원 원주
+레게 키친 Reggae Kitchen	f70	556587	293133	서울 마포구
+로데오 김밥 RODEO KIMBOB	f70	552431	303835	서울 강남구
+만쥬 King	f70	555692	292376	서울 마포구
+맛동.Food Platform	s70	560915	293317	서울 은평구
+맛동산 진주	f90	319280	408501	경남 진주
+맛동산정우감귤농장	f70	145474	242985	제주
+맛동유통	m70	549293	311690	서울 송파구
+목감호반베르디움 더숲 아파트	s50	537091	284803	경기 시흥
+미세스 Kim	f70	536933	310603	경기 성남
+바 키안 Bar Kian	f90	554928	291888	서울 마포구
+삼성역 코엑스 Kiaf 전시장	s60	550438	305101	서울 강남구
+성종대왕릉 Royal Tomb of King Seongjong	s80	550873	304641	서울 강남구
+심야 방:Man's Kitchen	m60	396118	295682	전북 익산
+아리 KITCHEN	f70	560016	291757	서울 은평구
+양송이식당 mushroom kitchen	f90	554458	293610	서울 마포구
+오즈의 키친 kitchenOZ	f60	138010	225121	제주
+웅스키친 woong's kitchen	f70	149376	246313	제주 여수
+중랑구 묵1동 뱃길따라 이백리 Kirakira	s60	561682	308133	서울 중랑구
+치버킹 chiber king	m70	555886	299989	서울 중구
+키도트 KIDDOT	f70	383876	520948	경북 경주
+키세츠 Kisetsu	f70	537965	265790	인천 연수구
+키스더쿡 Kiss the cook	f80	386046	460001	대구 중구
+키헤이커피 Kihei Coffee	c90	551179	305314	서울 강남구
+킨포크도산 Kinfolk Dosan	s70	552596	303557	서울 강남구
+킴스델리마켓 kimsdelimarket	m90	550946	310984	서울 송파구
+킹박스 Kingbox	f70	552795	305207	서울 강남구
+티라노키친 Tyranno Kitchen	f80	533862	392619	강원 원주
+프리파라 Kids Cafe	c60	533299	309370	경기 용인
+해골왕국-Skull Kingdom	s60	489026	282230	충남 당진

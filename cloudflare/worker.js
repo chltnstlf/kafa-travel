@@ -204,8 +204,22 @@ async function post(id, u, env) {
 const COUNT_LIKES = `update posts set likes = (select count(*) from likes where post_id = ?1), rev = ${REV} where id = ?1 returning likes`;
 const COUNT_REVIEWS = `update posts set reviews = (select count(*) from reviews where post_id = ?1), rating_sum = (select coalesce(sum(rating), 0) from reviews where post_id = ?1), rev = ${REV} where id = ?1`;
 
+/* 지도 앱에서 공유하면 짧은 링크가 옴. 정해 둔 짧은 링크만 열고, 가리키는 주소만 읽음(내용은 받지 않음) */
+const SHORT = new Set(['naver.me', 'maps.app.goo.gl', 'goo.gl', 'kko.kakao.com', 'kko.to']);
+const link = s => { try { const u = new URL(s); if (u.protocol === 'http:') u.protocol = 'https:'; if (u.protocol === 'https:' && !u.port && !u.username) return u; } catch { /* 주소가 아님 */ } throw new Fail('BAD_INPUT'); };
+
 const api = {
   me: (a, u) => card(u),
+  async link(a, u, env) {
+    let at = link(a.url); if (!SHORT.has(at.hostname)) throw new Fail('BAD_INPUT');
+    await attempt(env, 'link|' + u.id, 60, DAY / 24);
+    for (let i = 0; i < 4 && SHORT.has(at.hostname); i++) {
+      const r = await fetch(at, { redirect: 'manual', headers: { 'accept-language': 'ko' }, signal: AbortSignal.timeout(6000) }).catch(() => null); if (!r) throw new Fail('NO_LINK', 502);
+      const to = r.headers.get('location'); await r.body?.cancel(); if (!to) break;
+      const next = new URL(to, at); if (!/^https?:$/.test(next.protocol)) return { url: next.href.slice(0, 3000) }; at = next.protocol === 'http:' ? link(next.href) : next;
+    }
+    return { url: at.href.slice(0, 3000) };
+  },
   feed: (a, u, env) => feed(a.since, u, env),
   get: (a, u, env) => post(a.id, u, env),
   async logout(a, u, env) { await env.DB.prepare('delete from sessions where hash = ?').bind(u.hash).run(); return true; },

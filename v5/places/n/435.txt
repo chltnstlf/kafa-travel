@@ -1,0 +1,599 @@
+10000Lab x Namib	c70	554052	298690	서울 용산구
+123-Zô Việt Nam	f60	275235	370259	전남 여수
+1984 Napoli	f90	315521	506403	부산 부산진구
+1도씨맥주	f70	443349	338660	대전 유성구
+1도씨맥주 둔산사학연금점	f70	435894	338903	대전 서구
+1도씨맥주 법원점	f70	296903	352248	전남 순천
+1도씨맥주 용인동천점	f70	533507	309313	경기 용인
+24 Guesthouse Namsan Garden	h80	555890	298505	서울 중구
+37.5 가산 THE G NATION점	f70	546572	288877	서울 금천구
+Addio a Napoli Pizzeria Songdo	f90	539565	265098	인천 연수구
+Ansan Urban Nature Park	s80	557939	293771	서울 서대문구
+Antica Napoli	f60	355557	532179	울산 중구
+Art Center Nabi	s80	556974	298028	서울 중구
+Atelier Namsan	c80	554258	298576	서울 용산구
+Blu shaak nampo 블루샥 남포점	c80	310205	503135	부산 중구
+Boutique Pool Villa NAMIB	h80	136595	220253	제주
+Browndot hotel namchuncheon	h70	586356	373040	강원 춘천
+Bukhansan National Park	s40	561902	299696	서울 성북구
+Bukhansan National Park	s70	567500	298199	서울
+Busan National Geopark of Korea	s70	305156	509013	부산 영도구
+Busan National Geopark of Korea	s70	310738	503692	부산 중구
+Busan National Gugak Center	s90	317133	505431	부산 부산진구
+Byeonsan-bando National Park	s70	364400	258601	전북 부안
+CZECH PUB NA ZDRAVI	f70	550014	302769	서울 강남구
+Cafe Naega 카페 내가	c70	570943	241001	인천
+Cafe Nali	f60	557879	292419	서울 서대문구
+Cafe Nammundong	f50	575113	489190	강원 강릉
+Cafe Namoo	f60	562460	335383	경기 양평
+Cafe Namu	c70	561068	299708	서울 성북구
+Cafe Namu	c90	555716	293723	서울 마포구
+Cafe Namu	f80	506679	301543	경기 평택
+Cafe Nananguru	c50	388298	460068	대구 북구
+Cafe Narom Dunsan Branch	c90	435271	337988	대전 서구
+Cafe Sinh Đôi Việt Nam 건대본점	c80	554327	307065	서울 광진구
+Cafe de Natalie	c60	549856	303429	서울 강남구
+Cake Nayeon	f70	553679	298878	서울 용산구
+Camino De Namyoung	f70	554164	297368	서울 용산구
+Chestertons Naksan	h80	575819	496265	강원 강릉
+Chiaksan National Park	s60	541286	313615	경기 성남
+Chuncheon National Museum	s90	586429	375375	강원 춘천
+Chungjeongno NANTA Theatre	s70	556077	297736	서울 중구
+Coffee Myungga Busan Nampo	c70	309933	502965	부산 중구
+Coffee NARE	c50	546091	270650	인천 남동구
+Coffee Namu	c80	549602	299830	서울 서초구
+Coffee Namu 609	c60	446846	313497	충남 공주
+Coffee Nap Roasters	c70	553654	300042	서울 용산구
+Coffee Nap Roasters	c70	554234	305294	서울 성동구
+Coffee Nap Roasters	c90	509883	309007	경기 평택
+Coffee Nap Roasters	c90	556643	292020	서울 마포구
+Crabber Daege Nara	f80	539454	264018	인천 연수구
+DH Naissance Hotel	h90	559269	301856	서울 성북구
+Deogyusan National Park	s50	272201	374920	전남 여수
+Deogyusan National Park	s70	386548	374352	
+Discovery Naturescape	s80	516709	310525	경기 화성
+Dublin NaNa st	f70	553370	300925	서울 용산구
+Duri mart naju	m80	299308	270788	전남 나주
+ENA Suite Hotel Namdaemun	h90	556225	297389	서울 중구
+Ediya Gangneung Naegok Branch	c50	574125	487995	강원 강릉
+FUZZY NAVEL Millak	f80	315515	512121	부산 수영구
+Fraser Place Namdaemun	h90	556135	297647	서울 중구
+GOLDEN TULIP ESSENTIAL NAMGANG	s90	319108	408555	경남 진주
+GRANHAND. Namsan	m80	554920	298334	서울 용산구
+Galmegi Brewing Nampo	f90	309952	502757	부산 중구
+Gayasan National Park	s70	381667	411666	대구
+Ggogigupneun Namja, Seomyeon	f70	315709	506145	부산 부산진구
+Giani's Napoli 역삼본점	f90	550263	303755	서울 강남구
+Gimhae National Museum Station	s70	324020	487200	경남 김해
+Global Inn Busan Nampodong Hotel	h70	309799	503339	부산 중구
+Gogi Gub Neun Namja	f80	309920	502583	부산 중구
+Gom Naeng Myeon	f70	556062	297766	서울 중구
+Gongju National Museum	s50	446574	311214	충남 공주
+Gyeongju National Museum	s80	381354	519830	경북 경주
+Gyeongju National Park	s60	386750	522250	경북 경주
+Hallasan National Park	s70	136667	253334	제주 서귀포
+Hallyeohaesang National Park	s50	276944	471270	
+Hidden Cliff Hotel & Nature	h90	125457	240277	제주 서귀포
+Hilton Namhae Golf & Spa Resort	h90	277722	385313	경남 남해
+Hotel Nafore	h90	556892	299071	서울 중구
+Hotel Namoo Cheong-ju	h50	465680	352816	충북 청주
+Hotel Naru Seoul	h80	553719	294427	서울 마포구
+Hour Passion Outlet Namyangju	s80	561590	315267	경기 남양주
+Incheon Namdong Asiad Rugby Field	s80	543775	273379	인천 남동구
+Itaewon Naengmyeon	f50	553443	298889	서울 용산구
+Jeju National Museum	s60	151344	254878	제주 서귀포
+Jinju National Museum	s90	318893	407699	경남 진주
+Jirisan National Park	s60	352110	373251	경남 함양
+Jirisan National Park	s70	329000	363200	경남 하동
+Juwangsan National Park	s62	436710	515139	경북 청송
+Juwangsan National Park	s62	438833	516666	
+K-Guesthouse Namdaemun	h70	556215	297748	서울 중구
+K-Guesthouse Premium Nampo	h70	309801	503316	부산 중구
+Kim Dulle Naju Gomtang	f70	557723	289150	서울 마포구
+Komfortabel Namsan	c90	554702	298433	서울 용산구
+Korean National Ballet	s60	547911	301392	서울 서초구
+Kyung Nam Tourist Hotel	h60	557027	307054	서울 동대문구
+Le Bleu Naksan by Chestertons	h70	611612	463248	강원 양양
+Legna Napoli	f70	547891	295483	서울 관악구
+Linko Station 링코스테이션	f70	386809	459774	대구 중구
+M-Stay Hotel Naju	h90	301634	271818	전남 나주
+Maison Navie	s70	554764	302447	서울 성동구
+Megabox Namchuncheon	s70	586648	372015	강원 춘천
+Mini Hotel May Nampo	h80	309830	503230	부산 중구
+Mirador Namhae and Marina	h60	285852	405695	
+Mokpojin Naval Base Site	s70	278509	238451	전남 목포
+Mount Sorak National Park Korea	s70	616390	448682	강원 속초
+Mr Egg Hostel Original Nampo	h70	310001	503567	부산 중구
+Mr. Egg Hostel Nampo	h70	310240	503449	부산 중구
+Mt. Sorak National Park	s60	564614	468052	강원 평창
+Mudeungsan National Park	s70	314411	298904	광주 북구
+Mugyodong Yujeong Nakji Main	f80	556759	297602	서울 중구
+NA MU	c70	402320	266693	충남 서천
+NABAM BREAD	f70	445875	312296	충남 공주
+NAGAHAMA MANGETSU	f70	316662	515763	부산 해운대구
+NAJOST Campground	h70	511005	460436	강원 영월
+NAMHAE정식당	f70	284259	389534	경남 남해
+NAMIB	s62	556469	298985	서울 중구
+NAMMUN LOFT	h70	574980	489168	강원 강릉
+NAMOO & Flower	m50	550009	288341	서울 구로구
+NANUQ 나눅	f70	554785	303995	서울 성동구
+NAOMI	f52	550679	305968	서울 강남구
+NARU Korean Restaurant	f60	497579	303613	경기 평택
+Na Lee's Kitchen	f70	549670	277869	경기 부천
+NaMU	c73	558096	298050	서울 종로구
+Naadam Coffee House	c90	309999	503497	부산 중구
+Naan Curry Restaurant and BBQ	f80	495947	304418	경기 평택
+Naan n Curry	f80	323456	488259	경남 김해
+Naan tandoor	f60	555906	293836	서울 서대문구
+Nabachd	f70	316722	517126	부산 해운대구
+Nabake	f92	565683	277187	경기 고양
+Nabake	f92	565853	276764	경기 고양
+Nabi Hostel and Tour	h90	555790	292474	서울 마포구
+Nabioneer	s70	549903	299872	서울 서초구
+Nabongsan	s50	530250	291001	경기 안산
+Nach Bar	c70	557979	296881	서울 종로구
+Nada Dining Pub	f90	310048	502898	부산 중구
+Nadawum	f80	399464	482020	경북 영천
+Nadocafe	c70	435895	337892	대전 서구
+Nadon	f80	556051	297765	서울 중구
+Nae-dong	s50	351973	299917	전북 순창
+Nae-san	s70	433862	296751	
+Naebang Station	t70	548773	299335	서울 서초구
+Naecafe	c60	556730	281213	서울 강서구
+Naegwang-ri	s70	342885	521935	울산
+Naejangsan	s70	348333	288334	
+Naejangsan National Park	s70	343200	289600	전남 장성
+Naeje-gogae	s50	349362	437751	경남 의령
+Naejung-san	s60	362778	370555	
+Naeng-san	s50	512555	402222	서울 양천구
+Naengsutang Garden	f70	314444	502857	부산 부산진구
+Naeri Camping Grounds	h70	497533	303284	경기 평택
+Naeri Culture Park	s70	497483	303057	경기 평택
+NagNe House	h90	557672	297168	서울 종로구
+Nagak-san	s60	438256	430134	서울
+Nagan Folk Village	s72	290567	334309	전남 순천
+Nagan Folk Village	s72	290972	334341	전남 순천
+Naganeupseong	s60	294494	334708	순천
+Naganeupseong Folk Village 낙안읍성	s60	553285	307344	서울 광진구
+Nagano Market	m70	554126	306004	서울 성동구
+Nagok Haesuyokchang	s50	512388	537250	경북 울진
+Nagwon Bindaetteok	f70	557118	298942	서울 종로구
+Nagwon Soba Noodles	f70	556191	299831	서울 중구
+Nagyeongsan	s60	463333	381667	
+Nahitea	c70	556128	304016	서울 성동구
+Nai pad thai	f90	383907	520855	경북 경주
+NaiPaw Beef Noodles	f60	554516	298484	서울 용산구
+Nairobi Coffee Bistro	c70	538891	264809	인천 연수구
+Naive Brewers	c90	315314	506763	부산 부산진구
+Naive Cat	f70	361494	328550	전북 임실
+Najoo Gomtang House	f50	556504	298450	서울 중구
+Naju Dongsin University	s70	305644	271953	전남 나주
+Nak	c76	557661	300287	서울 종로구
+Nakchi-jae	s40	438362	287195	
+Nakdonggang Bird Sanctuary	s60	310933	494643	부산 사하구
+Naked Bakery	f72	535113	394501	강원 원주
+Naked Bakery	f92	532571	393951	강원 원주
+Naked Kitchen	f90	538462	296214	경기 안양
+Nakhasan Cafe	c90	553097	297156	서울 용산구
+Nakjjobong	s50	574001	241027	인천
+Naksan Balcony	h90	557917	301000	서울 종로구
+Naksan Beach	s62	614996	460857	강원 양양
+Naksan GranBay by Sota	h90	611729	463198	강원 양양
+Naksan Park	s90	558067	300768	서울 종로구
+Naksan-gil 20	c90	558037	300555	서울 종로구
+Naksansa Temple	s70	612462	462804	강원 양양
+Nakseongdae Park	s60	547111	296000	서울 관악구
+Naksudae	s40	561751	425639	
+Nakta	m70	557897	298534	서울 종로구
+Nakta Brewing	f70	550283	302663	서울 강남구
+Nakupenda	c90	525216	307822	경기 수원
+Nakwa	f50	386541	459977	대구 중구
+Nakwon	f7x	319067	408074	경남 진주
+Nakwon Buffet	f60	573831	304314	경기 의정부
+Nakwon Samgyetang	f70	557094	298922	서울 종로구
+Nakwondong Gogitjip	f80	557306	298851	서울 종로구
+Naloe	c50	123974	223196	제주 서귀포
+Nam Chon Ok Korean Restaurant	f80	556410	299826	서울 중구
+Nam June Paik Art Center	s90	526917	311039	경기 용인
+Nam San	c70	549698	284542	서울 구로구
+Nam San 男山	f80	553899	298849	서울 용산구
+Nam so gwam	f70	549957	302763	서울 강남구
+Nam-I Garden	f82	579601	352578	강원 춘천
+Nam-I Garden	f82	580378	352550	경기 가평
+Nam-gu	s72	354000	532999	울산 남구
+Nam-gu, Gwangju	s70	312000	291000	광주 남구
+Nam-gu, Ulsan	s70	353856	543101	울산 동구
+Nam-gu, Ulsan	s70	354368	532980	울산 남구
+Nam-san	s70	246722	226666	전남 진도
+Nam-san	s70	279389	443444	경남 통영
+Nam-san	s70	361890	470220	
+Nam-san	s70	372166	426722	경북 고령
+Nam-san	s70	380750	407027	경남 합천
+Nam-san	s70	409556	349278	충남 금산
+Nam-san	s70	411194	400417	경북 김천
+Nam-san	s70	425305	418890	경북 구미
+Nam-san	s70	443500	281777	충남 청양
+Nam-san	s70	447389	371500	충북 보은
+Nam-san	s70	448640	340530	충북 청주
+Nam-san	s70	451306	402723	
+Nam-san	s70	475055	540888	
+Nam-san	s70	479139	266945	충남 당진
+Nam-san	s70	484166	245806	충남 서산
+Nam-san	s70	513333	421000	충북 제천
+Nam-san	s70	535750	353500	경기 여주
+Nam-san	s70	536223	439361	강원 평창
+Nam-san	s70	543889	469694	
+Nam-san	s70	567611	389166	강원 홍천
+Nam-san	s70	592130	290479	경기 파주
+NamYang01	f70	466535	349628	충북 청주
+Namaehaesuyokjang	s60	595194	477528	강원 양양
+Namak-ri	s72	281220	246113	전남 무안
+Namak-ri	s72	281695	246307	전남 무안
+Namaskar	f82	355304	531919	울산 중구
+Namaskar Samsan Store	f90	353821	533707	울산 남구
+Namaste	f72	316017	516090	부산 해운대구
+Namaste Everest	f70	564521	262698	경기 김포
+Namaste Everest Restaurant	f80	561340	271537	경기 김포
+Namaste Haeundae	f90	316015	516064	부산 해운대구
+Namaste Taste Of India	f60	557179	299755	서울 종로구
+Nambang-bong	s50	284112	404833	
+Nambanggol-san	s60	346639	433166	경남 의령
+Namchang-ri	s70	342260	527621	울산 종로구
+Namcheon Exllu Tower	s50	310293	511953	부산 남구
+Namchuncheon	s63	587050	372295	강원 춘천
+Namdaemun Coffee	c90	556056	297703	서울 중구
+Namdaemun Guesthouse	h80	555770	298006	서울 중구
+Namdaemun Market	m50	556366	298057	서울 중구
+Namdo Doejichon	f70	553159	297249	서울 용산구
+Namdong Induspark Station	t90	540777	269524	인천 연수구
+Namdong Industrial Complex	f80	541700	270904	인천 남동구
+Namdong Station	s70	540791	269543	인천 연수구
+Namdong-gu	s72	544333	273195	인천 남동구
+Namdong-gu	s72	544615	273328	인천 남동구
+Name Studio	s50	551846	302680	서울 강남구
+Named Coffee	f90	566154	278695	경기 고양
+Named Espresso	c80	558944	300525	서울 종로구
+Namgeo Orum	s60	143527	284139	제주 서귀포
+Namgo-san	s60	380112	316078	전북 전주
+Namgwak-san	s50	257444	256584	해남
+Namhae Bridge	s70	294306	387176	경남 남해
+Namhae Hilton Clubhouse	h70	277697	385150	경남 남해
+Namhaedo	s70	278339	391659	경남 남해
+Namhangangyuwonji	s50	523556	369305	경기 여주
+Namhansan	s63	547112	318222	경기 광주
+Namhansanseong	s72	547803	318419	경기 광주
+Namhyundang Hanok	h80	557445	298815	서울 종로구
+Nami 4	f80	555674	292761	서울 마포구
+Nami Book Cafe	c70	579030	352586	강원 춘천
+Nami Island Snow Cafe	c90	580405	352567	경기 가평
+Nami Island the Steel Bakery	f70	580584	352573	경기 가평
+Nami Island, South Korea	s70	556227	306155	서울 동대문구
+Nami Nami	f80	552591	303683	서울 강남구
+Nami Sausage	m70	579100	352576	강원 춘천
+Nami Wharf Cafe	c70	579615	352580	강원 춘천
+Namib Pool Villa Jeju	h90	136537	220327	제주
+Namil Bar	f70	314277	505106	부산 부산진구
+Namil Villa	s70	313829	507421	부산 남구
+Namisibuki	f80	557055	298087	서울 종로구
+Namja Pizza	f70	551536	304955	서울 강남구
+Namjonsan	s50	531056	483361	강원 정선
+Namjosun-orum	s60	147306	249750	제주 서귀포
+Namkyung Makguksu	f60	533229	395169	강원 원주
+Namkyung Residence	h90	556259	299917	서울 중구
+Nammaejib	f90	556283	297719	서울 중구
+Nammang-san	s50	238166	229137	
+Nammang-san	s70	284116	442838	경남 통영
+Nammi Plant Lab	f90	548060	298325	서울 서초구
+Nammun Chicken	f70	146692	257600	서울 강남구
+Namok	f70	589576	311548	경기 동두천
+Namon 남온	f70	131742	274455	제주 서귀포
+Namoo Hotel	h80	490447	354879	충북 음성
+Namp'yongsan	s60	542751	445251	
+Nampark	f90	554225	297356	서울 용산구
+Nampo Book Center	m50	309871	503184	부산 중구
+Nampo Hound Hotel Premier	h90	309909	502522	부산 중구
+Nampo Ocean 2 Heaven Hotel&Spa	h90	309665	502676	부산 중구
+Nampo Seolleongtang	f90	309838	503208	부산 중구
+Nampo Underground Shopping Center	m80	309822	503062	부산 중구
+Nampo-dong Sashimi Restaurant	f70	309762	502932	부산 중구
+Namsan	s60	503611	313166	경기 안성
+Namsan	s60	573805	247333	인천
+Namsan	s70	376806	522556	대구 중구
+Namsan	s70	475695	313390	충남 천안
+Namsan	s70	495667	397417	충북 충주
+Namsan	s70	502889	347055	충북 음성
+Namsan	s70	551166	347084	경기 양평
+Namsan Bbq Jangchoong 남산드럼통 장충직영점	f70	556064	300590	서울 중구
+Namsan Beacon Mound	s90	555200	298750	서울 중구
+Namsan Chemistry	f70	553975	299041	서울 용산구
+Namsan Coffee	c80	555936	297714	서울 중구
+Namsan Forest in Myeongdong	h90	555914	298395	서울 중구
+Namsan Gil House	h90	555806	298457	서울 중구
+Namsan Guesthouse	h90	555795	298460	서울 중구
+Namsan Jeil-bong	s60	377332	409547	
+Namsan Loft Guesthouse	h50	555128	296821	서울 중구
+Namsan Lotte Castle Iris	s70	555820	298199	서울 중구
+Namsan Pine Trail	s70	554525	299507	서울 용산구
+Namsan Seoul Tower	s70	553445	299545	서울 용산구
+Namsan Sool Club	f60	553806	298697	서울 용산구
+Namsan Station	t90	385670	458300	대구 중구
+Namsan Tower, Seoul	s70	543856	245981	인천 중구
+Namsan Trapalace Apartment	s70	555378	297594	서울 중구
+Namsan Winery	f70	553903	298909	서울 용산구
+Namsan Yejang Park	s70	556058	298876	서울 중구
+Namsan-bong	s40	561250	372723	강원 홍천
+Namsan-bong	s60	138362	281222	제주 서귀포
+Namsan-bong	s70	373556	414527	
+Namsangol Hanok Village	s70	398642	524683	서울 강남구
+Namsangol Hanok Village	s90	555929	299450	서울 중구
+Namsanmoesan	s60	474251	270277	충남 예산
+Namseong Station	t70	548488	297160	서울 관악구
+Namson Park	s50	434540	339825	대전 서구
+Namsong-ak	s50	131195	230638	제주 서귀포
+Namsun Gejang	f70	539817	265194	인천 연수구
+Namsun Hotel	h50	322268	467696	경남 창원
+Namu	f94	555136	290724	서울 마포구
+Namu City	c70	271524	375541	전남 여수
+Namu Guesthouse	h60	556188	292053	서울 마포구
+Namu4u	m50	549180	398499	강원 횡성
+Namusairo Coffee	c90	557464	297093	서울 종로구
+Namwon Tongdak	f70	558023	304245	서울 동대문구
+Namwon, South Korea	s60	340997	338593	전북 남원
+Namyeong Station	t80	554056	297138	서울 용산구
+Namyoung Publisher	c70	554216	297374	서울 용산구
+Nan	f82	526423	303475	경기 수원
+Nan-A	f8x	557733	298637	서울 종로구
+Nana Bangkok	f70	536080	310571	경기 성남
+Nana Bangkok	f70	546913	314982	경기 성남
+Nana Berry	c70	383980	520290	경북 경주
+Nana Cafe-นานา คาเฟ่	c70	312208	277718	광주 광산구
+Nana Observatory	s80	560970	301269	서울 성북구
+Nanabangcok	f80	315130	285390	광주 서구
+Nanay's Chicken Inasal	f60	576730	277837	경기 파주
+Nang Lai	f70	553441	298861	서울 용산구
+Nangnamheon Hall	s70	528241	301267	경기 수원
+Nangnang Cafe 낭낭카페	c70	126317	231144	제주 서귀포
+Nanji Camp Ground	h90	557014	287256	서울 강서구
+Nanji Haesuyokchang	s60	504417	242416	당진
+NanoHelix Co., Ltd	s80	442738	339394	대전 유성구
+Nanpo	f70	551177	305844	서울 강남구
+Nansam Park Tower	s80	555178	298791	서울 중구
+Nansan Grand House 난산리큰집	h50	139932	287203	제주 서귀포
+Nanta Pizza	f50	317590	291269	광주 북구
+Nanu Guesthouse Black	h70	555535	292997	서울 마포구
+Nanumparty	m60	552507	284135	서울 양천구
+Nanxiss	c80	547606	303710	서울 서초구
+Nao	c70	566967	279062	경기 고양
+Naomi	f82	549834	303207	서울 강남구
+Nap coffee	c60	548802	278345	경기 부천
+Napoleon Bakery Cafe	f80	552426	302916	서울 강남구
+Napoli Tiger	f70	556623	301698	서울 중구
+Nar Bar	f70	406068	537969	경북 포항
+Naraehambak	f70	555950	292429	서울 마포구
+Narani	c80	561677	253431	인천
+Narayanee Palace	f90	526582	300205	경기 수원
+Nari Basin	s50	552688	687246	경북 울릉
+Nark	f70	557303	299303	서울 종로구
+Narnia Restaurant	f90	123830	237162	제주 서귀포
+Naro Space Center	s80	245338	351781	전남 고흥
+Naru House	h70	554742	295484	서울 마포구
+Naruteo	c70	550775	310724	서울 송파구
+Nashville Steakhouse	f70	549204	305724	서울 강남구
+Nashville cafe 내쉬빌카페	c70	618270	455640	강원 속초
+Nata O BICA	f50	547815	312428	서울 송파구
+Nata O Bica	c80	540192	310743	경기 성남
+Nata O Bica	c82	549818	305441	서울 강남구
+Nata O Bica	f92	551934	302068	서울 강남구
+National Assembly Museum	s70	553202	291917	서울 영등포구
+National Assembly Station	t80	552861	291750	서울 영등포구
+National Foods Market	m80	553373	299553	서울 용산구
+National Foods Mart	m80	569050	260018	경기 김포
+National Maritime Museum	s80	307829	508001	부산 영도구
+National Mountain Museum	s70	620262	454069	강원 속초
+National Palace Museum of Korea	s70	557656	297483	서울 종로구
+National Souvenir Center	m70	557270	298533	서울 종로구
+Nativecoffeestand	c60	322774	487122	경남 김해
+Natural 8 spy party room	f70	553186	296256	서울 용산구
+Natural Cafe Auvert	c70	384837	516987	경북 경주
+Natural Dream	m70	524054	305534	경기 수원
+Natural High	f90	553965	298760	서울 용산구
+Natural Soul Kitchen	f70	618089	461248	강원 속초
+Natural wine bar Koln 내추럴와인바 콜른	f70	556478	301181	서울 중구
+Nature Campnic 네이처캠프닉	m50	380681	454613	대구 달서구
+Nature Fruit Story	c70	556420	298161	서울 중구
+Natuur	f70	319085	521323	부산 해운대구
+Natzam guest house	h70	556519	292155	서울 마포구
+Nau Cafe Jeju	c70	126891	241716	제주 서귀포
+Naughty Child 너티차일드	s60	388353	459506	대구 북구
+Navi Craft Cafe	c70	348949	493104	경남 밀양
+Navi Hotel Residence	h80	549470	301781	서울 서초구
+Navy Hotel	h80	310479	511652	부산 남구
+Navy Market	m50	552878	312346	서울 송파구
+Nawoo	f80	554069	296773	서울 용산구
+Nazar Kebab	f80	382330	473800	경북 경산
+Nazar Kebab	f90	386778	459908	대구 중구
+Nazar Restaurant	f70	400335	441377	경북 칠곡
+New Cz Nampo	h70	309824	502769	부산 중구
+No Name No Concept	c50	398477	270705	전북 군산
+No Named Cafe	c90	532159	310956	경기 용인
+Nuovo Napoli	f80	436197	335299	대전 유성구
+Odaesan National Park	s72	579528	454305	
+Odaesan National Park	s72	579806	454305	
+Offical NANTA	s62	556130	297726	서울 중구
+Offical NANTA	s62	556341	298377	서울 중구
+Onsu-gol Iho Nakji	f70	525835	304178	경기 수원
+PMC NANTA Academy	s50	557648	300247	서울 종로구
+Paju National Football Center	s90	577560	268529	경기 파주
+Pause Namyeong	f80	554304	297221	서울 용산구
+Pho Little Viet Nam	f90	556423	303526	서울 성동구
+Pho Na Thai	f50	555722	294469	서울 마포구
+Pho Ong Nam 24	f70	550630	309773	서울 송파구
+Phở Ông Nam 24	f70	549783	291713	서울 영등포구
+Pisco y Nazca	f70	591727	305685	경기 동두천
+Potalaka Naksan Beach Wellness	h70	612346	463081	강원 양양
+Pusan National University Station	t70	322993	508936	부산 금정구
+Samick Mall Seoul Namdemun	m80	556010	297894	서울 중구
+Sandwich Nale	f70	558233	300070	서울 종로구
+Seogwipo Narsha Resort	h50	123390	229378	제주 서귀포
+Seoraksan National Park	s90	617272	449381	강원 속초
+Seoul Nakshan park 駱山公園	s80	556368	297675	서울 중구
+Seoul National Park	s60	552657	297669	서울 용산구
+Seoul National University Stadium	s70	546468	294997	서울 관악구
+Seoul Tower, Nam San, S. Korea	s60	555130	298956	서울 중구
+Sky Island Guest House In Nampo	h80	309985	503538	부산 중구
+Sobaeksan National Park	s72	495749	448489	영주
+Sobaeksan National Park	s72	496500	450700	
+Sol Beach Namhae	h70	270249	402557	경남 남해
+Soma By Nature	f90	529068	305052	경기 수원
+Sonata Cafe & Nami Shop	c70	578953	352537	강원 춘천
+Songpa Naru Park	s60	551131	310515	서울 송파구
+Sorak Nation Mount	s70	616402	448667	강원 속초
+Soraksan National Park	s60	617594	448499	강원 속초
+Spacca Napoli	f82	555704	293531	서울 마포구
+Spacca Napoli	f92	554890	291557	서울 마포구
+Sum Guesthouse Busan Nampo	h60	309880	503403	부산 중구
+Suncheon Bay National Garden	s70	292955	350854	전남 순천
+Suncheon National University	h70	296707	348076	전남 순천
+Super Natural	f90	557800	305259	서울 동대문구
+Sushi Nayo	f50	549061	272398	인천 부평구
+TACO NAMATATA	f70	148251	247344	제주 서귀포
+Taean Coast National Marine Park	s50	475816	229069	충남 태안
+Taeanhaean National Park	s70	478720	214401	충남 태안
+Taehwagang National Garden	s70	354776	529621	울산 남구
+Takumi Nagasaki	f70	309774	503658	부산 중구
+Tea House Nani	c90	559934	309515	서울 중랑구
+The 22 Namdaemun Bakery	c70	556134	297704	서울 중구
+The National Folk Museum Gallery	s50	555806	298409	서울 중구
+The Suncheon Bay National Garden	s70	543971	245593	인천 중구
+Tia Nang	f80	555589	285688	서울 강서구
+Travelodge Myeongdong Namsan	h80	556254	299061	서울 중구
+Twin City Namsan	s60	555076	297269	서울 중구
+United Nations Peace Memorial Hall	s90	312487	509324	부산 남구
+Urbanstay Boutique Nampo BIFF	h70	309847	502996	부산 중구
+Vera Pizza&Pasta Napoli	f90	553874	300194	서울 용산구
+Viva Napoli	f70	557845	286808	서울 강서구
+Việt Nam Music	f82	387030	459100	대구 대구
+Việt Nam Music	f82	388555	455756	대구 대구
+Wolchulsan National Park	s70	274400	267499	전남 영암
+Woraksan National Park	s60	488151	408050	충북 제천
+Woraksan National Park	s70	483500	419801	
+Yoajeong Namhansanseong Branch	f70	547779	318617	경기 광주
+Yookssam Naengmyeon	f80	555925	294427	서울 마포구
+Yorihaneun Namja	f80	460289	329792	세종 청주
+Your Naked Cheese	f70	316497	515920	부산 해운대구
+cafe de nata	f80	558603	303052	서울 성북구
+cafe naha	f70	555454	290377	서울 마포구
+cafe namoo	c70	546866	293870	서울 관악구
+naeemsung	c70	558621	301827	서울 성북구
+naeeum.cafe	f80	567074	278177	경기 고양
+naisho	f60	318276	507450	부산 연제구
+nakjihannari restaurant	f50	556268	291457	서울 마포구
+nameless	c60	554842	292136	서울 마포구
+naptime coffee	c90	551566	303313	서울 강남구
+Đảo nami	s70	578970	352563	강원 춘천
+Đồng Nai quán	f50	323524	488254	경남 김해
+Ẩm thựic Việt Nam	f60	526593	300279	경기 수원
+南山纜車 Namsan Cable Car	s70	555700	298364	서울 중구
+갱도 연탄구이	f70	525198	307626	경기 수원
+결co	s70	554734	304702	서울 성동구
+경원궁	f80	521258	305402	경기 화성
+경원동식당	f70	381851	314849	전북 전주
+경원마트	m50	510637	307903	경기 평택
+경원상회	f60	397771	272330	전북 군산
+경원상회	f70	381938	314871	전북 전주
+경원식당	f50	451976	503758	경북 청송
+경원식당	f70	534669	311154	경기 성남
+경원식당	f70	558681	313892	경기 구리
+경원식당	f70	574424	309441	경기 의정부
+경원식당	f72	574028	303828	경기 의정부
+경원식당	f82	574428	304963	경기 의정부
+경원이네	f50	275509	370426	전남 여수
+경원이네 한우곱창	f60	525981	305864	경기 수원
+경원재 앰배서더 인천	h60	539232	263781	인천 연수구
+경원참숯	m50	541557	413182	강원 횡성
+경원치킨	f90	547599	296378	서울 관악구
+경원프라자	f60	544879	312714	경기 성남
+경원해물찜	f70	529424	305468	경기 수원
+경원해물찜 진해점	f50	315452	471368	경남 창원
+경원해물찜.탕	f90	396856	267802	전북 군산
+경원해물찜아구찜	f50	394430	269332	전북 군산
+고성지역전투 충혼탑	s50	658551	437577	강원 고성
+공 레스토랑	f80	552436	305212	서울 강남구
+공갈못휴게소	f50	451868	417416	경북 상주
+곽대리 꼼대리 닭대리	f72	555113	297556	서울 용산구
+국립 현충원 National Cemetery	s70	550169	297361	서울 동작구
+국립오페라단 Korea National Opera	s60	547940	301392	서울 서초구
+굽자돼지	f70	309563	409954	경남 사천
+굿스테이 경원 Biz 모텔	h80	351510	543171	울산 동구
+나니아 Narnia	f70	123793	237210	제주 서귀포
+나래밭 naraesfield	f80	569700	388901	강원 홍천
+나오스테라리움 Naos-Terrarium	f70	552779	303931	서울 강남구
+나와바리 nawabarri	f80	383807	475274	경북 경산
+난지 한강공원 Nanji Hangangpark	s90	556152	288489	서울 마포구
+남대문시장 Namdaemun Global Market	m90	555923	297768	서울 중구
+남산 포토아일랜드 Namsan Photo Island	s70	555435	298540	서울 중구
+남산등심 NamsanSirloin	f70	555977	298502	서울 중구
+남스커피 nam’s coffee	c50	499389	308965	경기 평택
+남학당 Namhakdang	s80	556017	299227	서울 중구
+낫트 Natt	c70	555371	290372	서울 마포구
+내외 naeoe bar	f70	552490	303857	서울 강남구
+닭대가리 본점	f70	310715	503282	부산 중구
+닭대감연신내점	f50	561953	291810	서울 은평구
+도정궁 경원당	s80	554162	307974	서울 광진구
+떡가게 종춘	f60	552956	296478	서울 용산구
+락손정	f70	497888	435439	충북 단양
+르낫농 Le Nanan	f70	555987	292112	서울 마포구
+링코노래타운주안점	m90	541001	262621	인천 연수구
+링코노래타운주안점	m90	546284	268109	인천 미추홀구
+명성산 억새군락지	s60	608015	334064	포천
+바틀샵 슈퍼내츄럴 SUPER Natural	f80	529822	304518	경기 수원
+백도물결따라온밥상	f70	522770	307039	경기 화성
+백도수산	m80	630300	454899	강원 고성
+백도식당	f70	296426	357661	전남 광양
+백도쌈밥	f90	630314	454466	강원 고성
+백도오토캠핑장	h70	630165	454588	강원 고성
+백도항구모텔	h50	630317	454839	강원 고성
+백도해변	s70	557931	300047	서울 종로구
+백도해수욕장	s60	630123	454635	강원 고성
+북한산 국립공원 Bukhansan National Park	s60	568878	302694	서울 도봉구
+빌라드네이쳐villa De Nature	c62	394892	299513	전북 익산
+빌라드네이쳐villa De Nature	c72	395249	299418	전북 익산
+뺑 오 블랙	f70	312665	287970	광주 서구
+뺑오르방	f60	532717	309699	경기 용인
+뺑오르방	f70	529505	305656	경기 수원
+뺑오르방 백현점	f50	528165	316040	경기 용인
+뽕빨샤브버섯칼국수	f50	549740	272152	인천 부평구
+산마르코 남포점 Sanmarco Nampo #busan	f50	309899	503204	부산 중구
+상까스&상화교자	f70	551120	305795	서울 강남구
+상화식당	f60	231549	276108	전남 완도
+상화원	h80	427781	253604	충남 보령
+서래 Naissance 산후조리원	s50	549846	299538	서울 서초구
+성별식당	f50	448270	371696	충북 보은
+소릿길국수	f70	317519	514112	부산 해운대구
+수다 The Namu	c70	537147	399818	강원 원주
+수성못 상화동산	s90	382938	462183	대구 수성구
+어음리 억새군락지	s80	137888	236871	제주
+억새풀식당	f70	448136	263885	충남 홍성
+영산강 억새밭	s70	303786	280645	전남 나주
+오서산 억새풀 상담마을 펜션	h50	448092	263931	충남 홍성
+옥문당문고	m80	289778	468825	경남 거제
+옥문중화요리	f70	340816	528663	울산 강서구
+옥문중화요리	f90	550254	293591	서울 동작구
+와인앤네일 Wine&Nail	f70	550482	311479	서울 송파구
+울릉도 서면 학포마을	s70	550379	680496	경북 울릉
+종춘	c50	557271	298960	서울 종로구
+중화요리 옥문	f90	562342	291717	서울 은평구
+집앤버거	f50	380781	309446	전북 전주
+집앤북납작한슬리퍼	c70	380781	309453	전북 전주
+찡어오찡어	f90	559231	308677	서울 중랑구
+충혼당	s90	549842	296729	서울 동작구
+카페 남문동 Caffe Nammundong	c80	574465	488078	강원 강릉
+카페 드 나탈리 Cafe De Natalie	c70	564213	279194	경기 고양
+탄동천 숲향기길	s50	438441	335707	대전 유성구
+학포란 추어탕	f70	534126	523843	강원 삼척
+학포야영장	h80	550357	680624	경북 울릉
+학포웰빙가	h60	550139	680781	경북 울릉
+호텔이목 The nature hotel EMOK	h70	320454	508326	부산 동래구
+홍빠	f50	556209	298618	서울 중구
+흑다돈	f73	550375	304420	서울 강남구
+흑다우	f80	549359	305971	서울 강남구

@@ -1,0 +1,359 @@
+94STREET 오창점	f70	471505	342895	충북 청주
+Bake House Un Po Piu	f70	136426	236333	제주 서귀포
+Bbq 프리미엄 카페 오창본점	c60	471624	342339	충북 청주
+Boost Under Lounge	f90	315725	506103	부산 진구
+CAFE UNI	c50	435122	342557	대전 동구
+CSJ University Global Study Korea	f50	456560	472500	경북 안동
+Cafe Under Cu	c80	549820	303897	서울 강남구
+Cafe Underwood	c60	555903	293603	서울 마포구
+Cafe Uner	c70	431461	340572	대전 중구
+Cafe Unplugged	c70	555390	292228	서울 마포구
+Cafe unt	c90	545412	299149	경기 과천
+Caffe Bene 오창점	c60	471574	342309	충북 청주
+Coffee Works Union	c70	548270	304031	서울 강남구
+Dong-A Univ. museum 동아대학교 박물관	s70	310479	501949	부산 서구
+Dongguk University Station	t80	555892	300545	서울 중구
+Estación Universidad de Corea	t70	559057	303660	서울 성북구
+Ewha Womans University Station	t70	555685	294541	서울 마포구
+Gachon University Station	t80	544778	312694	경기 성남
+Gangneung Unification Park	s80	571796	500501	강원 강릉
+Gotomall Underground Shopping Mall	m90	550621	300501	서울 서초구
+Hongik University Station	t80	555667	292361	서울 마포구
+Inha University Station	t72	544847	264964	인천 미추홀구
+Inha University Station	t72	546486	268021	인천 미추홀구
+Jinju Unseok Bakery	c70	318826	407714	경남 진주
+Kaffee Und	c70	385861	460546	대구 중구
+Kaist University	s70	559284	304616	서울 동대문구
+Keimyung University Station	t60	385139	449166	대구 달서구
+Korea Baptist Theological Uni	s60	438468	332262	대전 유성구
+Kyungdong University	s70	624974	455634	강원 고성
+La Una	f90	147237	254806	제주
+Lotte Cinema Hongik University	s70	555721	292501	서울 마포구
+Lotte Cinema Konkuk University	s80	553836	307278	서울 광진구
+MEGABOX 오창	s70	471230	342870	충북 청주
+Myeongdong Sweet House Unit 403	h70	555895	298359	서울 중구
+Myongji University Greenhouse	s60	522426	318747	경기 용인
+Myongji University Station	t70	523811	319057	경기 용인
+Naju Dongsin University	s70	305644	271953	전남 나주
+Nampo Underground Shopping Center	m80	309822	503062	부산 중구
+OURHOME University Club	f50	550644	295900	서울 동작구
+PUBLIQUE Underground Factory	f70	554537	293243	서울 마포구
+Philstay Dongguk University	h60	556443	300804	서울 중구
+Play Unknown Beer	f80	554651	291458	서울 마포구
+Pork University	f80	554875	291507	서울 마포구
+Pusan National University Station	t70	322993	508936	부산 금정구
+Ramen at the End of the Universe	f70	555152	291523	서울 마포구
+Residence Unicorn	h60	557040	302302	서울 종로구
+Seoul Grand Hostel Ehwa Univ	h70	555678	294337	서울 서대문구
+Seoul National University Stadium	s70	546468	294997	서울 관악구
+Silla university Sasang Busan	h70	316907	499954	부산 사상구
+Sogong Underground Shopping	m70	556444	298009	서울 중구
+Soonchunhyang University	h80	476771	293394	충남 아산
+Soongsil University Station	t80	549614	295417	서울 동작구
+Stein Und Baum	f70	554348	298803	서울 용산구
+Suncheon National University	h70	296707	348076	전남 순천
+Sungkyunkwan Univ. Ingwan	h50	529709	297349	경기 수원
+Sungkyunkwan Univ. 정문	s70	529092	297413	경기 수원
+Sungkyunkwan University Station	t80	530028	297223	경기 수원
+Taekyung University	h70	383577	482325	경북 경산
+The Underground Tasty Platform	f80	549830	302536	서울 강남구
+The Unkyo	c50	547591	296381	서울 관악구
+The Vinyl Underground Live Club	f50	313636	510194	부산 남구
+Turtle Union	f80	554901	291753	서울 마포구
+UN Forces First Battle Memorial	s90	518434	304902	경기 오산
+UN village Hill	s60	553608	301517	서울 강남구
+UN village riverside	s60	553581	301435	서울 강남구
+UN 동물의료센터	s90	313528	509103	부산 남구
+UNA	c82	578906	269889	경기 파주
+UNDEBT	c80	554626	297671	서울 용산구
+UNICO	f8x	435100	338500	대전 유성구
+UNICO 우니쿠	c70	553309	299293	서울 용산구
+UNIST Sports Center	s50	357569	518896	울산
+UNOK	c72	554837	297609	서울 용산구
+UN기념공원	s90	312837	509565	부산 남구
+UN조각공원	s70	312959	509760	부산 남구
+Un Bon Collector 앙봉꼴렉터	m60	557934	297266	서울 종로구
+Un'gyo-san	s50	513750	465333	
+Unaksan	s60	587800	332491	경기 포천
+Unam-san	s50	398817	328104	
+Unam-san	s60	437638	304500	공주
+Unam-san	s70	262427	333472	전남 고흥
+Unam-san	s70	419584	339222	충북 충주
+Unas	f72	551775	306284	서울 강남구
+Unbong-san	s60	526806	464417	
+Unbong-san	s60	628767	450788	강원 고성
+Unbong-san	s70	324694	514806	부산 해운대구
+Unboundi	h70	383985	520496	경북 경주
+Uncaffe e Zucchero	c80	556292	290634	서울 마포구
+Unchild	c80	558980	305748	서울 동대문구
+Uncle B	m70	547733	295904	서울 관악구
+Uncle Bob	f90	578374	490241	강원 강릉
+Uncle Brew Cafe & Bakery	c70	550812	305353	서울 강남구
+Uncle Cho Sausage Restaurant	f90	555483	297691	서울 중구
+Uncle Pretzel House	f70	154136	267420	제주 서귀포
+Uncle Sam's Pancake	f72	553980	299178	서울 용산구
+Uncle Sam’s Pancake	f72	553323	298917	서울 용산구
+Uncle's Boracay	f90	529290	307014	경기 수원
+Uncommon Eyewear	m50	551483	301598	서울 강남구
+Uncommon Gallery	s90	551317	305595	서울 강남구
+Uncommon Table	f60	150970	252200	제주 서귀포
+Uncommon cafe	f90	395820	295684	전북 익산
+Uncorked	f70	555886	299989	서울 종로구
+Under Floor	c90	556052	292442	서울 마포구
+Under Pressure	c70	551418	306410	서울 강남구
+Under Pressure	c80	553491	300976	서울 강남구
+Under Twentyfour	c50	557053	300670	서울 종로구
+Under the stars	f80	549090	301414	서울 서초구
+Underbake	f80	554055	299031	서울 용산구
+Undercity	f70	554306	306387	서울 성동구
+Underdog 언더독	f80	554949	291817	서울 마포구
+Underlow	c90	460154	329697	세종 청주
+Underneath	c50	462435	351418	충북 청주
+Underpublic	f80	315874	506397	부산 부산진구
+Undersea Tunnel	s60	283686	440910	경남 통영
+Underwave	f70	435167	338102	대전 서구
+Underyard	c70	552045	303317	서울 강남구
+Unduk Dabang	f60	552578	299671	서울 용산구
+Unduryung Pension	h60	537030	439300	강원 평창
+Une Boulangerie	f70	547456	314100	경기 성남
+Unearth	c70	466587	348857	충북 청주
+Ung-bong	s50	531028	306722	경기 용인
+Ungbong-san	s70	415000	455001	구미
+Ungilsan	s70	556670	329999	서울 일산구
+Ungsok-pong	s50	336138	387556	
+Ungteori Saenggogi	f70	555518	292333	서울 마포구
+Unhwa-ri	s70	339690	523730	울산
+Uni Hotel Jeju	h90	147952	237354	제주
+UniU	m70	554415	305356	서울 성동구
+Unicus Coffee	c90	555992	292569	서울 마포구
+Union Bside	c60	553722	298739	서울 용산구
+Union Hotel	h60	556528	301726	서울 중구
+Uniqlo Korea	m50	380705	311594	전북 전주
+Uniqlo Korea	m50	432894	342732	대전 중구
+Uniqlo Korea	m50	583201	305343	경기 양주
+Uniqlo Korea	m52	544726	270163	인천 남동구
+Uniqlo Korea	m52	555588	297052	서울 중구
+Uniqlo Korea	m52	557068	299174	서울 종로구
+Uniqlo Korea	m60	313765	510158	부산 남구
+Uniqlo Korea	m60	315842	514658	부산 해운대구
+Uniqlo Korea	m60	322597	488352	경남 김해
+Uniqlo Korea	m60	383462	312195	전북 전주
+Uniqlo Korea	m60	442698	338681	대전 유성구
+Uniqlo Korea	m60	553023	287322	서울 양천구
+Uniqlo Korea	m62	566479	304376	서울 도봉구
+Uniqlo Korea	m70	319027	282056	광주 광산구
+Uniqlo Korea	m70	434700	338883	대전 서구
+Uniqlo Korea	m70	534561	392767	강원 원주
+Uniqlo Korea	m72	387792	462894	대구 동구
+Uniqlo Korea	m72	546950	268918	인천 남동구
+Uniqlo Korea	m72	564668	307105	서울 노원구
+Uniqlo Korea	m80	309869	502943	부산 중구
+Uniqlo Korea	m80	322648	458610	경남 창원
+Uniqlo Korea	m80	462673	343213	충북 청주
+Uniqlo Korea	m82	386925	459515	대구 중구
+Uniqstay Bed and Breakfast	h80	315535	505483	부산 부산진구
+Unique Pension	h50	574624	351057	경기 가평
+Unique Sweet	f50	554725	292238	서울 마포구
+Unique coffee	c50	539134	295320	경기 안양
+Uniquegood Company	s60	555002	310358	서울 광진구
+Unitar CIFAL Jeju	s70	346708	367629	서울 강남구
+United Gallery	s90	550354	302807	서울 강남구
+United Nations Peace Memorial Hall	s90	312487	509324	부산 남구
+Unitt Space	s60	613473	335117	
+Unity Record Bar	f90	554609	292214	서울 마포구
+Unity coffee roasters	c80	479618	316056	충남 천안
+University Forest 서울대 태화산학술림	s50	532498	333754	경기 광주
+Unjangsan	s70	391097	335728	
+Unjeong Lake Park	s82	571912	275742	경기 파주
+Unjeong Lake Park 운정호수공원	s80	572023	274983	경기 파주
+Unju-san	s50	468556	324251	세종
+Unju-san	s60	407778	511028	
+Unjuri	c70	558485	301349	서울 성북구
+Unknown	f70	128555	236550	제주 서귀포
+Unknown	f70	555199	314298	서울 강동구
+Unknown Coffee	c70	556698	298899	서울 중구
+Unknown Diner	f90	548417	304547	서울 강남구
+Unknown New Pizza	f70	557771	296963	서울 종로구
+Unknown Venue	c70	534192	392297	강원 원주
+Unknown Venue	f70	310215	460113	경남 창원
+Unlign	c70	553966	306132	서울 성동구
+Unmello	f90	528474	301148	경기 수원
+Unmunsa	s90	366135	496029	경북 청도
+Unmunsan	s50	367639	503416	
+Unnae-bong	s60	381116	326997	서울 강남구
+Unnamed	f6x	462631	342802	충북 청주
+Unnamed	f8x	315333	506638	부산 부산진구
+Unnamed Bar	f70	537909	311442	경기 성남
+Unnamed Café	c70	547267	262196	인천 중구
+Unnamed Restaurant	f70	307669	502378	부산 서구
+Unnamed Restaurant	f70	312401	286140	광주 서구
+Unnamed Restaurant	f72	556914	298714	서울 중구
+Unnamed Restaurant	f72	557749	297216	서울 종로구
+Unnamed Venue	c70	153679	284032	제주
+Unnamed Venue	c70	315053	511468	부산 수영구
+Unnamed Venue	c70	549417	272716	인천 부평구
+Unnamed Venue	f70	552544	304829	서울 강남구
+Unnamed Venue	f70	557471	297033	서울 종로구
+Unofficial: AWOL	f80	495988	304346	경기 평택
+Unome	f90	544523	270553	인천 남동구
+Unplugged	f82	555666	293654	서울 마포구
+Unppizzapub	f60	557475	296703	서울 종로구
+Unseo 929 Restaurant	f70	549408	248921	인천 중구
+Unseo Park	s70	549451	248915	인천 중구
+Unseo Station	t70	549278	249361	인천 중구
+Unsugared Atelier	c70	561085	310212	서울 중랑구
+Untamedcoffee	c72	534007	310091	경기 성남
+Untamedcoffee	c72	536386	311165	경기 성남
+Untei-san	s50	393445	535139	포항
+Untergang	m70	316456	289875	광주 북구
+Untire Note	c60	444965	342329	대전 대덕구
+Untitled	c52	324107	468134	경남 창원
+Untitled	c52	324430	465798	경남 창원
+Untitled:006	f60	555730	290449	서울 마포구
+Untold 언톨드카페	f90	523087	329801	경기 용인
+Ununion store	s70	554568	304569	서울 성동구
+Unwol-bong	s50	146889	285556	
+Unwritten Ink	c70	554562	298366	서울 용산구
+Unyu-san	s50	564639	265167	경기 김포
+Upper and Under	c90	550271	302769	서울 강남구
+Waffle University	f90	553383	299317	서울 용산구
+Western Union	m80	548149	298147	서울 서초구
+YUM-yongho underground museum	s52	536170	293501	경기 군포
+YUM-yongho underground museum	s82	533818	293464	경기 군포
+Yeungnam University	s70	382105	475616	경북 경산
+Yonsei Univ. 전파천문대	s70	556501	294067	서울 서대문구
+Yonsei University Eagle Statue	s70	556319	293740	서울 서대문구
+Yonsei University Maeji Lake	s60	527921	390657	강원 원주
+Yonsei University Main Gate	s70	527667	390661	강원 원주
+Yonsei University 노천극장	s70	528095	390323	강원 원주
+Yonsei University 라온샘	f70	538256	266936	인천 연수구
+Yonsei University 매지3학사	h60	527690	390169	강원 원주
+Yonsei University 무악극장	s70	556356	293846	서울 서대문구
+Yonsei University 연세프라자	f70	527693	390271	강원 원주
+Yonsei University 종합운동장	s80	527895	390321	강원 원주
+Yonsei University 축구장	s70	538747	266642	인천 연수구
+You Song University Dormitory	h70	433823	345036	대전 동구
+coffee untie	c70	536024	293252	경기 군포
+unbound	s60	551061	310825	서울 송파구
+uncasual	c70	353720	531699	울산 남구
+uncommon ground coffee	c70	554356	305746	서울 성동구
+unfinish coffeelab	c70	324033	458683	경남 창원
+union coffee roaster	c70	562982	307534	서울 노원구
+unpage	c70	553750	300301	서울 용산구
+unyoke coffee	c90	555396	291509	서울 마포구
+un’s	f57	554704	304024	서울 성동구
+감격시대	f90	548854	301379	서울 서초구
+갯골마을	f70	548431	289919	서울 구로구
+갯골생태공원	s92	539000	278076	경기 시흥
+갯골유원지	f70	606850	416021	강원 인제
+거봉통닭	f90	295506	348634	전남 순천
+계식당	f60	536205	310561	경기 성남
+계식당	f90	552641	303679	서울 강남구
+고메스퀘어 오창점	f70	473940	345094	충북 청주
+과정 규카츠 동성로점	f80	386622	459605	대구 중구
+과정교	s50	318436	511706	부산 해운대구
+과정담	m60	549670	312782	서울 송파구
+과정애	f70	544873	290264	서울 금천구
+구명역	t90	320277	499963	부산 북구
+기본스터디카페 청주 오창점	c80	471192	345171	충북 청주
+꼿그이 본점	m90	572539	269975	경기 파주
+꿀스커피 오창점	c80	473315	345075	충북 청주
+대구반야월막창 오창구룡점	f60	471057	341501	충북 청주
+대소직화장어구이 오창점	f50	470950	341403	충북 청주
+도망	f60	557812	281380	서울 강서구
+로익스 커피	c80	555880	290456	서울 마포구
+롯데리아 오창점	f60	471120	342819	충북 청주
+마블스퀘어 오창호수공원	s60	471647	342329	충북 청주
+물왕	f70	538376	283953	경기 시흥
+물왕동원조쌈밥	f50	538761	283981	경기 시흥
+물왕버섯농원	f80	538288	282951	경기 시흥
+물왕저수지	s72	538262	283335	경기 시흥
+물왕저수지	s82	538703	283909	경기 시흥
+물왕통나무집	m70	538158	284167	경기 시흥
+미랑참치와백골뱅이	f90	434727	333932	대전 유성구
+미랑타투	s70	357646	534429	울산 중구
+미랑타투	s80	353720	531699	울산 중구
+별식당	f40	398711	271017	전북 군산
+별식당 강원대점	f80	587325	374493	강원 춘천
+비비큐 프리미엄카페 오창본점	c50	463470	348801	충북 청주
+샛바람소리길	s60	280479	469393	경남 거제
+세병관	f70	549394	301215	서울 서초구
+세병관	s70	284767	442313	경남 통영
+세병교	s70	319680	508244	부산 연제구
+세병호	s70	387744	313000	전북 전주
+세븐스타 코인노래방 오창점	s50	470844	341652	충북 청주
+스타벅스 오창호수공원점	c82	471275	342739	충북 청주
+스타벅스 오창호수공원점	c82	471651	342351	충북 청주
+신녹향	f50	386159	457452	대구 서구
+앤유PC 오창점	c50	471381	342852	충북 청주
+양주농협 하나로마트 사업소	f40	579646	307983	경기 양주
+어화코다리냉면 오창점	f50	471569	342889	충북 청주
+엉베흐 Un Verre	f40	550342	289068	서울 구로구
+예향정 오창점	f70	471573	342217	충북 청주
+오가다 오창메가시티점	s90	471258	342865	충북 청주
+오창 고깃집 정육식당	f70	474087	345468	충북 청주
+오창 로하스파	s70	478466	342853	충북 충북청원
+오창 무에타이 킥복싱 투엑스짐	s50	471887	342721	충북 청주
+오창 센트럴파크	s62	471325	342275	충북 청주
+오창 센트럴파크	s72	471090	342562	충북 청주
+오창 한라비발디	s70	470986	341782	충북 청주
+오창각리공원	s60	470788	341690	충북 청주
+오창과학단지	c74	471339	341441	충북 청주
+오창과학단지	c74	471433	342803	충북 청주
+오창과학단지	c74	471876	342119	충북 청주
+오창기린	f90	473206	345113	충북 청주
+오창농협 하나로마트	m70	473066	345207	충북 청주
+오창대성베르힐 아파트	s60	473437	345317	충북 청주
+오창라븐	f60	463729	348981	충북 청주
+오창라븐	f60	470693	342563	충북 청주
+오창롯데캐슬	s80	470870	343531	충북 청주
+오창리치아노오피스텔	s50	471513	342928	충북 청주
+오창맛집 보담육풍	f60	463729	348981	충북 청주
+오창모아미래도	s80	473623	345231	충북 청주
+오창미래지한옥마을	s70	472057	352982	충북 청주
+오창미래지한옥마을	s73	472071	342088	충북 청주
+오창미래지한옥마을	s73	473135	340286	충북 청주
+오창미래지한옥마을	s83	473372	340847	충북 청주
+오창에딘버러cc	s90	463795	349274	충북 청주
+오창원흥닭발	f80	471426	342873	충북 청주
+오창이로	f70	470838	341612	충북 청주
+오창호수공원	s75	471398	342345	충북 청주
+오창휴게소음식점	f60	475852	348184	충북 청주
+우나스 UNAS	f80	552179	303672	서울 강남구
+율량동 핫스팟Pc 1호점	c70	463729	348981	충북 청주
+이디야 오창과학단지점	c60	471153	342822	충북 청주
+이비가 오창점	f70	470783	341555	충북 청주
+인제농협하나로마트 사업소 신남점	m60	596827	408048	강원 인제
+자유무역지역 공항물류단지 사업지원센터	t60	547984	247896	인천 중구
+전북대학교 후생관	f70	384765	313431	전북 전주
+조가네갑오징어 물왕점	f70	538498	283880	경기 시흥
+조봉순 상무국밥	f70	310623	290576	광주 남구
+조봉순 상무국밥	f70	313082	285567	광주 서구
+조봉순상무국밥	f50	318025	280959	광주 광산구
+조봉순상무국밥	f80	322162	284329	광주 광산구
+조봉순상무국밥별관	f90	316019	284701	광주 서구
+주박사네	f50	501721	291781	경기 평택
+주박사네 왕족발보쌈순대국밥	f80	496328	269508	충남 당진
+주박사네왕족발보쌈	f50	498598	284519	경기 평택
+주박사쌀국수	f70	548562	303161	서울 서초구
+주정	f60	315530	514707	부산 해운대구
+주정	f70	550779	303469	서울 강남구
+주정뱅이	f80	499225	309028	경기 평택
+준코 노래타운 오창점	f70	471560	342884	충북 청주
+청주 오창호수공원	s70	471452	342825	충북 청주
+춘성대교	s70	584580	355221	강원 춘천
+카페빵조각 Cafe un pezzo di pane	f80	539349	263260	인천 연수구
+캔들스토리 물왕점	c80	538302	284125	경기 시흥
+커피 언더그라운드 coffee underground	c70	556580	292989	서울 서대문구
+쿠우쿠우 오창점	f70	471222	342854	충북 청주
+토토로의 숲 힐링카페 오창점	c80	471560	342884	충북 청주
+파스쿠찌 오창2산단점	c70	473206	344973	충북 청주
+폿트부산 Pot	f70	315816	512202	부산 수영구
+하노이별 오창점	f80	471284	342923	충북 청주
+한국외국어대학교 후생복지관 학생식당	f80	533783	326830	경기 용인
+핫스타지파이 강남	f60	550161	302647	서울 강남구
+호집	f70	554252	304787	서울 성동구
+회장님댁 노원점	f70	565593	306375	서울 노원구
+회장님순대국	f70	579083	308863	경기 양주
+후생사	m50	434958	344676	대전 동구
+훌랄라참숯바베큐치킨 오창1점	f60	470914	342452	충북 청주

@@ -1,0 +1,184 @@
+360 West	f90	276346	363814	전남 여수
+5cust	c50	150452	254024	제주 서귀포
+808 West Door	f90	314385	506544	부산 부산진구
+Aiden by Best Western Cheongdam	h90	552004	303045	서울 강남구
+Arena Swimming Wear	m70	538500	312328	경기 성남
+B&T Welfare	m80	573729	307246	경기 의정부
+BEST WESTERN Plus Jeonju Hotel	h90	382218	314716	전북 전주
+Best Western Asan Hotel	h70	480937	306857	충남 아산
+Best Western Gunsan Hotel	h90	394893	258410	전북 군산
+Best Western Haeundae Hotel	h90	316037	516129	부산 해운대구
+Best Western Hotels & Resorts	h90	148782	248186	제주 서귀포
+Best Western Incheon	h72	538856	264111	인천 연수구
+Best Western Incheon Airport Hotel	h70	541406	265484	인천 연수구
+Best Western Insadong Hotel	h90	557245	298953	서울 종로구
+Best Western Legend Hotel Daejeon	h60	435261	334465	대전 유성구
+Best Western Niagara Hotel	h70	554898	287849	서울 강서구
+Best Western Plus Hotel	h70	450025	325834	세종 연기
+Best Western Plus Hotel Sejong	h70	459245	329224	세종 청주
+Best Western Plus Jeonju	h52	382700	314439	전북 전주
+Best Western Premier Gangnam	h70	550638	302976	서울 강남구
+Bistro We	f70	552687	289506	서울 영등포구
+CAFE WEED	c80	463511	349023	충북 청주
+Cafe We	c50	288969	469080	경남 거제
+Cafe West Roasters	c80	523974	305482	경기 수원
+Cafe wepla	c60	545029	266435	인천 미추홀구
+Ceragem Well Cafe	c70	551879	304877	서울 강남구
+East N West	f70	553418	299645	서울 용산구
+FIRST FLOOR WEST	f70	556162	297615	서울 중구
+Food at the west village	f70	558386	297144	서울 종로구
+Good Weather	c70	538657	312427	경기 성남
+Haeundae Doosan We've the Zenith	s60	315690	514518	부산 해운대구
+JJ Western Bar	f60	534972	392624	강원 원주
+Kcc Weltz Tower	s70	553779	296873	서울 용산구
+Min's Bar East & West	f90	553407	299656	서울 용산구
+Nice Weather Market	m80	552072	302116	서울 강남구
+Olympic Weightlifting Gymnasium	s50	551673	312502	서울 송파구
+PARK ROCHE Resort & Wellness	h90	530902	453181	강원 평창
+PARK ROCHE Resort & Wellness	h90	547474	461123	강원 정선
+PEEPS, we're good People	f70	315698	506013	부산 부산진구
+Potalaka Naksan Beach Wellness	h70	612346	463081	강원 양양
+Sorra Wedding	s70	551916	304139	서울 강남구
+Suncheonman Wetland	s70	288507	350993	전남 순천
+The Devil Wears Prada 2 Showroom	m70	554409	305446	서울 성동구
+The WE	h9x	128616	244424	제주 서귀포
+The Wellness Korea	s70	557760	297299	서울 종로구
+The Westin Seoul Parnas	h80	551285	305726	서울 강남구
+Today’s Weekend	f70	554720	304417	서울 성동구
+UPPER WEST	f70	551992	302379	서울 강남구
+Ulsan Seafarers Welfare Center	c80	351675	537515	울산 남구
+WE TRUST Coffee	c80	548477	289905	서울 구로구
+WECO STAY Insadong	h70	556943	298989	서울 중구
+WECO STAY dongdaemun	h70	556409	300393	서울 중구
+WED	c62	315809	506728	부산 부산진구
+WEIRD WORLD Company	s70	554900	292152	서울 마포구
+WEIZEN HAUS	f70	547844	298188	서울 서초구
+WEK Busan	c90	315679	517916	부산 해운대구
+WEK Life Coffee	c70	552032	304001	서울 강남구
+WEP 위프	h90	319448	480218	경남 김해
+WEPLE	s60	553476	294519	서울 마포구
+WERK ROASTERS	c70	315262	506626	부산 부산진구
+WERO 위로	c70	557935	297285	서울 종로구
+WEST 110	c80	386945	458752	대구 중구
+WE카페 한라병원점	c70	148967	248508	제주 서귀포
+Wave M west Hotel	h70	532016	267783	경기 시흥
+We Are Soulmate	c80	556247	292606	서울 마포구
+We Coffee	c50	484500	313583	충남 천안
+We Crepe	f70	552970	296460	서울 용산구
+We Crepe & Cafe	c60	547016	314207	경기 성남
+We Guest House	h50	316063	515882	부산 해운대구
+We Stan Coffee	c70	554153	305794	서울 성동구
+We Trust	c80	567182	274834	경기 고양
+We Trust Coffee	c70	554147	295028	서울 마포구
+We Zzim	f70	556952	298591	서울 중구
+We'd Space	c70	381645	314469	전북 전주
+We, the Coffee	c70	554777	302597	서울 성동구
+Weather	c8x	553498	322865	경기 하남
+Weather Vane	c70	541331	313093	경기 성남
+Weats	c90	322013	469811	경남 창원
+Weave Suites	h70	553851	289339	서울 영등포구
+Wedge52	f80	498922	389841	충북 충주
+Week	f80	317152	510503	부산 수영구
+Week and Weekend	c80	550894	290170	서울 영등포구
+Weekend Lounge	c90	547485	262483	인천 중구
+Weekly Coffee	c90	546537	314181	경기 성남
+Weeny Beeny	f70	546626	239027	인천 중구
+Weeny Beeny	f70	551418	310241	서울 송파구
+Weeny Beeny	f70	556089	298113	서울 중구
+Weeny Beeny	f80	529097	320416	경기 용인
+Weeple Meeple	c80	554252	284049	서울 강서구
+Weero	c70	572842	276272	경기 파주
+Weflow	f70	384215	476481	경북 경산
+Wegather	c70	554358	306670	서울 광진구
+Wegintixix	c80	553349	299074	서울 용산구
+Wegoinn Hostel	h90	555691	294158	서울 마포구
+Wehome.me	h40	559191	298668	서울 종로구
+Weihai	f50	554419	305138	서울 성동구
+Weihnachten Christmas Museum	s80	129164	232783	제주 서귀포
+Weilou	f90	550914	306085	서울 강남구
+Weirdough 위어도우	f90	557455	292735	서울 서대문구
+Weizen haus	f80	450237	324966	세종 연기
+Welcome Burger 웰컴버거	f70	151485	252812	제주 서귀포
+Welcome Busan Guesthouse 웰컴부산	h80	311954	504160	부산 동구
+Welcome Guesthouse	h80	555819	298385	서울 중구
+Welcome Mistakes House	h70	559207	296373	서울 종로구
+Welcome To My Home	c70	558938	306248	서울 동대문구
+Welcome To Utopia	s70	552021	303952	서울 강남구
+Welcome guest house	h90	527449	305251	경기 수원
+Welcome to Dubai, Halal restaurant	f80	526766	300283	경기 수원
+Welder	f82	395982	297895	전북 익산
+Welder	f82	396504	297660	전북 익산
+Well Coffee	c80	438937	335265	대전 유성구
+Well Plus Guest House	h70	555844	298573	서울 중구
+Wellbeing Mart	m80	553907	298933	서울 용산구
+WelliHilli GoodFellas ParK	h90	549053	425050	강원 횡성
+Wellmart	m70	459874	329943	세종 청주
+Wells Coffee	c92	556890	297701	서울 중구
+Wells Coffee	c92	557558	298373	서울 종로구
+Welly& Food Court	f40	549226	304695	서울 강남구
+Welstory Cafe	c70	525728	305290	경기 수원
+Wendy and B.red	c60	556255	292609	서울 마포구
+Werk Roasters	c60	315613	511301	부산 수영구
+West 157	c90	492334	290573	경기 평택
+West Bingo	c70	552075	299090	서울 용산구
+West Corner	f50	557507	297008	서울 종로구
+West Hill Hotel	h50	578318	268458	경기 파주
+West Ocean Country Club 웨스트오션 cc	s80	335809	241898	전남 영광
+West Pangyo	s70	538965	308657	경기 성남
+West Raven Hotel Oido	h60	534782	269292	경기 시흥
+West Seoul Lake Park	s80	552767	282985	서울 양천구
+West Social Coffee House	c70	553777	282789	서울 강서구
+West Ville	h60	552993	278069	경기 부천
+West Ville Pizza	f80	555088	290727	서울 마포구
+West34	c60	539175	264453	인천 연수구
+Western BAR DAO	f90	499188	309034	경기 평택
+Western Bay Marina Hotel	h90	497698	284227	경기 평택
+Western Chapter	f70	554715	303970	서울 성동구
+Western China	f90	553417	300859	서울 용산구
+Western Coop Residence Dongdaemun	h80	556650	300333	서울 중구
+Western Dom	m80	565502	277251	경기 고양
+Western Hotel	h60	392780	261868	전북 군산
+Western International Hotel	h80	549114	258122	인천 중구
+Western Pub 2nd	f80	495882	304387	경기 평택
+Western Tacos	f70	555846	292487	서울 마포구
+Western Union	m80	548149	298147	서울 서초구
+Western co-op residence hotel	h70	556652	300303	서울 중구
+Western story	f70	537941	266055	인천 연수구
+Westiehouse	h80	125410	256001	제주 서귀포
+Westin	h9x	315596	515406	부산 해운대구
+Westin	h9x	556440	298005	서울 중구
+Westin Club	f70	551272	305729	서울 강남구
+Westside Pasta bar	f80	575924	277205	경기 파주
+Westudy	c70	565170	304552	서울 도봉구
+Westurn Rooftop Pool	s70	540525	262952	인천 연수구
+Westwood	c72	315739	506408	부산 진구
+Westwood	c72	317960	507600	부산 부산진구
+Wet Coffee	c60	554561	305125	서울 성동구
+Wetallcoffee	c60	556018	282824	서울 강서구
+Weven	c70	552241	262661	인천 서구
+We스터디카페-대치점	c70	549835	305759	서울 강남구
+Where Are We	f90	555901	293555	서울 서대문구
+Wicker Park West	c90	550735	310216	서울 송파구
+we run things	f50	554709	292294	서울 마포구
+weare	c90	565101	288965	경기 고양
+wednesday	c70	557766	296868	서울 종로구
+welcome	f80	621354	459496	강원 속초
+wellow	c70	543159	313142	경기 성남
+wenoi	f70	556315	301626	서울 중구
+東大門 Western Coop Residence Hotel	h70	544737	245041	인천 중구
+마크전자담배 wevape	m50	548057	288252	서울 금천구
+머물던자리 where we were	f70	463862	348865	충북 청주
+섈위재즈 Shall We Jazz?	c70	558088	302187	서울 성북구
+송도스터디카페 위스터디카페 we study cafe	c60	530028	265039	인천 연수구
+올드캡 West	f70	149404	243721	제주
+우물집 Well	f80	319681	522274	부산 해운대구
+위더상수 We The Sangsu	f70	554806	292228	서울 마포구
+위볼 Weball	f80	555452	291076	서울 마포구
+위켄드컴즈 weekend comes	c80	535258	316499	경기 광주
+위크엔더스 Weekenders	h90	575964	489567	강원 강릉
+조 말론 런던 부티크 갤러리아 백화점 명품관 West	m70	552833	303997	서울 강남구
+카페 5CIJUNG	c60	555311	292557	서울 마포구
+카페위에,we'e	c70	293341	370448	전남 광양
+통인동 커피공방 Weekend	c90	557951	297033	서울 종로구
+푸에르코 강남 West	f80	549452	302800	서울 강남구
+호텔 We	h70	293562	354804	전남 순천

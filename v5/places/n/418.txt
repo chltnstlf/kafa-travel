@@ -1,0 +1,1080 @@
+A round Moon	c50	316464	504661	부산 부산진구
+AA Motel	h50	399997	460552	대구 대구
+Ace Motel	h60	310179	503429	부산 중구
+Achasan Mountain	s80	555806	310208	서울 광진구
+American Mood	f50	551827	303254	서울 강남구
+Ananti at Busan Cove Da MOIM	f90	319775	522848	부산
+Art Archive Read More	s70	555967	291567	서울 마포구
+Art Motel	h40	526240	303438	경기 수원
+Asia Moon	f50	317024	517667	부산 해운대구
+Atelier Pond Bake & More	f70	551392	310514	서울 송파구
+B Motel	h70	309923	492814	부산 강서구
+BAR MOJITO	f70	565629	306351	서울 노원구
+BIFF Outdoor Movie Theater	s50	317107	512730	부산 해운대구
+Balwangsan Mountain	s80	561201	467205	강원 평창
+Bar Molinari	c80	553376	300777	서울 용산구
+Benjamin Moore	m70	551280	302940	서울 강남구
+Big Mouth	f70	546129	312860	경기 성남
+Biscuiterie M.O	f70	550427	300407	서울 서초구
+Bistro Mov	f90	551238	302000	서울 강남구
+Black Motiv	c50	555046	297353	서울 중구
+Blue Monkey	f72	508154	305205	경기 평택
+Blue Monkey Country Bar	m70	508057	305029	경기 평택
+Blue Moon	f80	399107	463677	대구 동구
+Blue Moon Mix&malt	f50	552551	303998	서울 강남구
+Blue Moon Mix&malt	f50	556890	297701	서울 중구
+Blue Mountain Cafe	c80	285440	443301	경남 통영
+Bmw Motorad Cafe	f60	524142	339985	경기 이천
+Booker’s beach motel	h60	602237	472344	강원 양양
+Bugaksan Mountain	s70	559187	298098	서울 종로구
+Bukak Mountain	s70	560199	298081	서울 종로구
+Bukhansan Mountain	s80	550257	304237	서울 강남구
+Buramsan Mountain	s70	566371	309525	서울 노원구
+Busan Museum of Movies	s80	310153	503382	부산 중구
+But a Moment	c52	349965	474822	경남 밀양
+But a Moment	c52	350319	473998	경남 밀양
+By MOT	c90	135008	230583	제주
+CAFFE' Molinari	c70	555820	298302	서울 중구
+CGV Seongnam Moran	s70	543129	312977	경기 성남
+CNN Motel	h60	508029	305598	경기 평택
+COFFEE Mono	c50	368561	547361	경북 경주
+Cafe De Moim	c72	538275	264184	인천 연수구
+Cafe De Mon Chouchou	f70	550974	304288	서울 강남구
+Cafe MONIE	c80	554841	287496	서울 양천구
+Cafe MONOB	c62	523082	318728	경기 용인
+Cafe MONOB	c62	523610	320100	경기 용인
+Cafe Mo' Better Blues	c90	558308	300398	서울 종로구
+Cafe Moan	c90	514296	333810	경기 용인
+Cafe Moho	c90	547427	303606	서울 서초구
+Cafe Moim	c70	554089	296838	서울 용산구
+Cafe Moim	c70	557816	289352	서울 마포구
+Cafe Moire	c80	540138	311087	경기 성남
+Cafe Mollo	c70	313988	510952	부산 수영구
+Cafe Moly	f60	556724	296564	서울 중구
+Cafe Moment	c90	432403	342598	대전 중구
+Cafe Monday to Sunday	c70	552463	304425	서울 강남구
+Cafe Monet	c60	479990	301621	충남 아산
+Cafe Mongle	c80	555515	292718	서울 마포구
+Cafe Mono	c7x	296908	348307	전남 순천
+Cafe Monster	c50	559139	304833	서울 동대문구
+Cafe Monte	c80	553926	296947	서울 용산구
+Cafe Monte	c90	339159	534820	울산 토지구
+Cafe Moon Bear	c80	555895	294007	서울 마포구
+Cafe Moonee	c90	554715	298392	서울 용산구
+Cafe Mora	c70	538153	265749	인천 연수구
+Cafe Mora	c70	559786	278392	경기 김포
+Cafe More Heavily	c60	149452	243359	제주
+Cafe Mori	c70	579155	269524	경기 파주
+Cafe Moro	c80	454810	476434	경북 안동
+Cafe Mosp	f60	431273	341327	대전 중구
+Cafe Moss	c50	552026	297286	서울 용산구
+Cafe Mou Moon	c90	155567	279582	제주
+Cafe Mountain	c72	525701	305515	경기 수원
+Cafe Mountain	c80	532086	396482	강원 원주
+Cafe Mountain 영대점	c60	382999	475556	경북 경산
+Cafe Mourma	c80	354122	533576	울산 남구
+Cafe de Moim	c72	539255	264800	인천 연수구
+Cafe de Mood	f50	352683	532681	울산 남구
+Caffe Mongi	c70	539257	311215	경기 성남
+Caffe Mongi	c70	552734	302747	서울 강남구
+Caffe Moon	c90	555786	294617	서울 서대문구
+Caffe Motta	c60	407711	441550	경북 칠곡
+Caffè Mongi	c70	550847	305972	서울 강남구
+CaffĒ Mokambo 모캄보	c50	382506	472819	경북 경산
+CaffĒ Mokambo 카페모캄보	c40	386366	460516	대구 중구
+CaffĒ Mokambo 카페모캄보	c52	385754	455814	대구 달서구
+CaffĒ Mokambo 카페모캄보	c52	386211	455581	대구 달서구
+Café Moarro	m90	572759	247394	인천
+Café Monplissé	c50	547932	305089	서울 강남구
+Café Moon	c90	553538	306326	서울 광진구
+Cake Mood	c70	550247	293407	서울 동작구
+Camp Henry Movie Theatre	s60	384945	460104	대구 수성구
+Carlito Motel	h70	563404	321017	경기 남양주
+Casa Moro Pension	h50	569711	370962	강원 홍천
+Cf Motel	h70	549081	271955	인천 부평구
+Chillak Mountain	s70	407770	345883	충남 금산
+China Moon	f50	520735	306315	경기 화성
+Chocomint and Sun&Moon Resort	h70	587470	373399	강원 춘천
+Chueok Motel	h62	619089	458953	강원 속초
+Chueok Motel	h72	619409	458091	강원 속초
+Club Monaco 신세계 영등포점	m50	551739	290421	서울 영등포구
+Coco Moco	f80	555510	291333	서울 마포구
+Coffee Mok	c70	546712	288683	서울 금천구
+Coffee Montage	c90	552947	312184	서울 송파구
+Coffee The Moon	c90	436144	337894	대전 서구
+Coffee Tree & more	c40	545248	267959	인천 미추홀구
+Coin Motel	h90	311348	504047	부산 동구
+Comme Moa	f70	551822	303822	서울 강남구
+Comme Moa	f90	554349	298768	서울 용산구
+Common Motif	f80	554682	304204	서울 성동구
+Crystal motel	h80	427540	291000	충남 부여
+Daemo Mountain	s70	547758	309559	서울 강남구
+Dalmaji Motel	h80	315999	517107	부산 해운대구
+Del Monicos	c90	589256	377705	강원 춘천
+Delightful Moment	f70	540697	298061	경기 과천
+Denbong Mountain	s50	508361	396084	충북 충주
+Deogamsan Mountain	s70	506380	311705	경기 평택
+Der Mond 데어몬트 플라워스튜디오	m50	571271	290533	경기 고양
+Di Molto	f70	552511	280897	경기 부천
+Diamond Motel	h80	308082	408529	경남 사천
+Dogok Mongnyeon Park	s80	548484	304430	서울 강남구
+Dream Dvd Movie Zone	s80	549900	302818	서울 강남구
+Dream motel	h80	384250	521497	경북 경주
+Drunk Monk	f80	556604	292831	서울 마포구
+Drunken Monkey	f70	556382	319173	경기 하남
+EN CE MOMENT	m70	558420	302166	서울 성북구
+EX Monster	m70	551378	310422	서울 송파구
+Eastern Moon	c80	530069	284003	경기 안산
+Eight 8 Moon	c70	541877	290935	경기 안양
+Ej’s Mosaic	c60	551555	302236	서울 강남구
+Ekonomy Hotel Mokpo	h62	279360	238901	전남 목포
+Ekonomy Hotel Mokpo	h62	280512	236935	전남 목포
+El Morro	h70	540910	373981	경기 양평
+Elite Mongolia Lounge	f70	556329	307989	서울 광진구
+Emart Mokpo	m50	281161	242526	전남 목포
+Emma Mobile Điện Thoại Hàn Quốc	s70	384007	475518	경북 경산
+Ete Mour	f90	289280	469085	경남 거제
+Every Moment Studio	c70	579003	491495	강원 강릉
+Family Motors	s70	530760	397636	강원 원주
+Feel This Moment	c80	525299	301100	경기 수원
+Fluffy Mountain	s50	548450	304667	서울 강남구
+Forest Of Morning Calm	h60	563999	449148	강원 평창
+Friends mongolian live pub	f70	546135	270898	인천 남동구
+GOODNEWS CAFE & MORE	c70	554100	296878	서울 용산구
+Gallery Moon FineArts	s50	548303	304664	서울 강남구
+Gallery cafe 'monet'	c40	401575	532258	경북 포항
+Gamble Monster	f50	498415	394048	충북 충주
+Gangnam Monument	s70	550867	306194	서울 강남구
+Gentle Monster	s90	555012	292004	서울 마포구
+Geonji Mountain	s50	544751	373861	경기 양평
+Geumgangsan Mountain	s60	321939	507616	부산 동래구
+Geumseonsa Mokjeonggul	s80	561950	295344	서울 종로구
+Global Pub Monster	f90	322275	467719	경남 창원
+Gloucester Valley Battle Monument	s73	594280	293900	경기 파주
+Gloucester Valley Battle Monument	s73	594555	292889	경기 파주
+Gloucester Valley Battle Monument	s73	594750	293317	경기 파주
+Godong Mountain	s50	295112	331583	순천
+Good Morning Coffee	c70	574195	335248	경기 가평
+Good Morning General Store	s80	559305	299697	서울 종로구
+Good Morning Hanoi	f70	557276	298584	서울 종로구
+Good Morning VIETNAM	f80	549307	301148	서울 서초구
+Good Morning Vietnam	f90	553412	300860	서울 용산구
+Good morning mart	m80	556650	300661	서울 중구
+Goodstay Feel Motel	h60	279706	243264	전남 목포
+Grand Motel	h40	309895	503449	부산 중구
+Grap The Moon	f70	355439	525315	울산 남구
+Gray motors	s70	150283	251346	제주 서귀포
+Greedy Mon Burger	f80	552531	291891	서울 영등포구
+Groovy Moment	c50	417972	310527	충남 논산
+Guem Mon	f40	581452	351606	경기 가평
+Guesthouse Dear Moon	h80	309839	502692	부산 중구
+Gunsan Modern History Museum	s70	399066	271185	전북 군산
+Gwanggyosan Mountain	s62	531576	304999	경기 수원
+Gwanggyosan Mountain	s62	534049	302461	경기 수원
+Gyejoksan Mountain Red Clay Trail	s80	440555	344295	대전 대덕구
+HOLY MOLY Cafe & Pet Salon	c60	384414	459563	대구 남구
+Haengdeok Mountain	s60	505931	369048	충북 충주
+Haeyangguji Mountain	s60	498917	254083	당진
+Half Moon Meat	f70	310193	502590	부산 중구
+Happy Monk	f90	315118	511642	부산 수영구
+Having Moment	c90	307981	504376	부산 영도구
+High1 Mountain Hub gondola station	h50	519432	481994	강원 정선
+Hoang Viet Moc	f70	550302	302775	서울 강남구
+Hotel Good Morning	h90	351752	543057	울산 동구
+Hotel Hyundai by Lahan Mokpo	h90	273366	238720	전남 영암
+Hotel Mondavi	h90	278772	238826	전남 목포
+Hotel Monolith	h70	463331	348631	충북 청주
+Hotel Morning Sky	h90	556359	299937	서울 중구
+Hungry Monster	f70	315383	506054	부산 부산진구
+Hwalseokgwang Mountain	s60	540195	342723	경기 여주
+Hwangjang Mountain	s60	481305	427612	문경
+Hwanhi Mountain	s50	479888	340083	충남 천안
+Hyoja-dong Mokgogi	f70	556995	298882	서울 종로구
+Hyundai Moterstudio Kitchen	f52	566607	274808	경기 고양
+Hyundai Moterstudio Kitchen	f52	567476	275575	경기 고양
+Hyundai Motor Studio Goyang	s80	566608	274791	경기 고양
+Hyundai- Mokpo,Samho South Korea	h72	274331	238251	전남 영암
+Hyundai- Mokpo,Samho South Korea	h72	274828	237320	전남 영암
+I Like Mountain	c80	553300	299892	서울 용산구
+IMT Motel	h80	559841	313660	경기 구리
+Idle Moments	c70	558739	296763	서울 종로구
+Il Modo	f50	547578	303958	서울 서초구
+Illak Mountain	s70	473097	259489	서산
+In the Moment	c60	478494	244812	충남 서산
+Inca Motel	h50	316148	515707	부산 해운대구
+Inka Motel	h50	316813	504995	부산 부산진구
+Inwang Mountain	s70	557890	296313	서울 종로구
+Irene Motel	h80	533429	279163	경기 안산
+J Motel	h60	384182	520324	경북 경주
+JIKJI Mountaineering	c50	532360	282201	경기 안산
+JJ motel	h60	308777	504343	부산 중구
+Jangpyeong Motel	h70	558551	441305	강원 평창
+Jangsan Mountain	s70	317270	517005	부산 해운대구
+Jangseungpocha Mongdori	f80	286738	472465	경남 거제
+Jeil Motel	h70	322332	458860	경남 창원
+Jongnowon motel	h50	557504	298948	서울 종로구
+Joseon Momil	f60	334486	429330	경남 의령
+Katsu Monster	f70	556098	292574	서울 마포구
+Khang Đại Mobile	m73	382416	473545	경북 경산
+Khang Đại Mobile	m73	383283	474638	경북 경산
+Khang Đại Mobile	m73	383879	475062	경북 경산
+Kiki Moana	f70	550533	300404	서울 서초구
+Kitchen Mozzarella Plan 2	f80	549813	277873	경기 부천
+Konam Mountain	s60	345417	531889	울산
+Korean Restaurant MOUL	f70	551956	302256	서울 강남구
+Kumdan Mountain	s50	461362	378639	
+Kunundal Mountain	s60	439001	368334	
+Kylin Mountailn Villa	h70	132133	264190	제주 서귀포
+LA MONTE ITALIANO	m70	565997	275494	경기 고양
+La Mode	f70	556179	298941	서울 중구
+La Morra	f90	549717	299966	서울 서초구
+La moire	c70	555476	290823	서울 마포구
+Land Rover Hanyoung motors	s70	314489	509806	부산 남구
+Lazy Moment Coffee Stand	f92	317960	507600	부산 부산진구
+Lazy Moment Coffee Stand	f92	319615	508573	부산 연제구
+Lazy Morning	c7x	400491	533695	경북 포항
+Lazy Morning	c90	387166	462865	대구 동구
+Lazy Morning Ariana Hotel Branch	c80	383280	462292	대구 수성구
+Le Mont	c50	299343	407209	경남 사천
+Le Montblanc	c90	554486	298483	서울 용산구
+Le Moulin	f70	553962	299078	서울 용산구
+Linger in mood Showroom	m70	550934	312826	서울 송파구
+Little Bite More	f70	554748	304098	서울 성동구
+Locanda Mongro	f70	555306	291666	서울 마포구
+Lord movie	s60	381590	310968	전북 전주
+Lord movie	s60	382190	314899	전북 전주
+M Motel	h50	547606	298086	서울 서초구
+MAC MOC	m50	558064	302359	서울 성북구
+MAON ; cafe & more	c60	558290	301867	서울 성북구
+MO jain song	c70	553778	300096	서울 용산구
+MO-NO-HA	s80	553156	300761	서울 용산구
+MO:IM 모임	f80	555800	316441	서울 강동구
+MOA Museum	s50	534018	328912	경기 광주
+MOCA	c80	551006	310931	서울 송파구
+MODA Outlet	m80	383610	449139	대구 달서구
+MODAC TEXAS Barbecue	f70	385402	461034	대구 대구
+MODOWOO	f70	552437	292394	서울 영등포구
+MOED	c90	553337	299003	서울 용산구
+MOHAZ	f60	544357	270400	인천 남동구
+MOHO	c70	555633	291707	서울 마포구
+MOI	c70	528883	310161	경기 용인
+MOM House	h90	556054	298666	서울 중구
+MOM'S TOUCH	f70	355169	529673	울산 중구
+MOM'S TOUCH	f70	386312	459244	대구 중구
+MOM'S TOUCH	f70	531757	283508	경기 안산
+MOM'S TOUCH	f70	543937	266078	인천 미추홀구
+MOM's TOUCH	f70	473341	345081	충북 청주
+MOM's Touch	f70	385517	459057	대구 남구
+MOM's Touch	f70	385825	461166	대구 수성구
+MOMO BAGEL	f72	550977	305500	서울 강남구
+MOMO.J	c70	147621	254864	제주
+MOM’S TOUCH	f70	552588	302714	서울 강남구
+MON CHOIX	f70	548537	300983	서울 서초구
+MONA YP	h90	564568	468070	강원 평창
+MONGEEK CAFE	c70	548775	291462	서울 관악구
+MONGONE	f70	552532	303903	서울 강남구
+MONKEY SHOULDER	f70	553688	299971	서울 용산구
+MONO HOUSE	h82	556299	292433	서울 마포구
+MONO MART	m70	551655	303646	서울 강남구
+MONOCLE	f90	552583	303622	서울 강남구
+MOON	f75	555383	292219	서울 마포구
+MOONWALK	h80	137693	221413	제주
+MOON토스트	f90	318084	520431	부산 해운대구
+MOOV MOOV modern FIT	s50	556890	297701	서울 중구
+MOPS	s70	558832	298112	서울 종로구
+MORE BREAD	f70	528730	306007	경기 수원
+MORINOCOE	c60	148706	253436	제주 성남
+MORPHE COFFEE	c70	554066	296822	서울 용산구
+MOS BURGER	f72	549357	306191	서울 강남구
+MOS BURGER	f72	550392	300391	서울 서초구
+MOS BURGER	f80	544716	244814	인천 중구
+MOS BURGER express	f70	551705	304054	서울 강남구
+MOSC	h82	553313	299564	서울 용산구
+MOST 417	f50	505651	316901	경기 안성
+MOT	c70	364300	533181	울산 북구
+MOT	m82	525092	307442	경기 수원
+MOTEX	m50	552867	289586	서울 영등포구
+MOTI	f72	557110	293027	서울 서대문구
+MOTTO	f92	554912	291737	서울 마포구
+MOVIE LAND	s72	553716	305413	서울 성동구
+MOVIE LAND	s82	554416	305030	서울 성동구
+MOWa	f90	556171	298266	서울 중구
+MOZART 502	f70	547875	301251	서울 서초구
+MOi la 모이라	c90	378329	312079	전북 전주
+Maison M'O	f90	548930	299415	서울 서초구
+Maison MO	c60	555985	297947	서울 중구
+Man in Moon	f70	556028	296491	서울 서대문구
+Manet & Monet	c60	315742	514712	부산 해운대구
+Marie mon dieu	m70	551970	302214	서울 강남구
+Marito e Moglie	f80	553469	300888	서울 용산구
+Marvel Monkey	f70	551280	301798	서울 서초구
+Merry Monarch	f60	551931	300799	서울 서초구
+Metro 21 Motel	h70	383187	317336	전북 전주
+Mild And Moi	m70	556224	292592	서울 마포구
+Mo pasta pizza	f60	563166	283070	경기 고양
+Mo pasta pizza	f60	568118	280868	경기 고양
+Mo-bong	s60	385639	466277	대구 수성구
+Mo-san	s60	367083	466555	경북 청도
+Mo-san	s60	477612	306332	충남 아산
+Mo-san	s60	485472	275388	당진
+Mo.j gallery	s60	316609	518832	부산 해운대구
+MoTS COFFEE	c70	554463	307050	서울 광진구
+Moai Yelloow	h80	576152	336133	경기 가평
+Moaksan	s60	372976	308437	김제
+Moana Burger	f70	578980	491494	강원 강릉
+Moang	f70	147587	254742	제주
+Mobaksa Budae-jjigae	f70	551376	305978	서울 강남구
+Mobjet모브제	m63	463670	346963	충북 청주
+Mobjet모브제	m63	463729	348981	충북 청주
+Mobjet모브제	m63	464727	347518	충북 청주
+Mobydick Coffee	c60	547796	295196	서울 관악구
+Moc Quan	f50	559146	305160	서울 동대문구
+Moca	c70	552170	304457	서울 강남구
+Moca Busan	s80	310912	494268	부산 사하구
+Mocamuseum	s60	500780	327599	경기 안성
+Mocci Cafe	c70	552286	297304	서울 용산구
+Mocha Bread	c70	430876	251511	충남 보령
+Mochi Plaisir	f90	315398	511118	부산 수영구
+Mochi Tree	f70	548575	310409	서울 송파구
+Mochi story	f70	551272	305988	서울 강남구
+Mochuisle	f80	578823	269823	경기 파주
+Moco	f6x	549031	299311	서울 서초구
+Mocozi Seoul	f70	553617	312549	서울 강동구
+Mod Seoul	c70	552744	303844	서울 강남구
+Mod101	c70	575537	290865	경기 파주
+Moda Thai Club & Karaoke	f70	384197	449050	대구 달서구
+Modac Texas Bbq	f80	399085	461614	대구 동구
+Modac texas barbeque	f80	387691	463091	대구 대구
+Modada	f60	353463	531007	울산 남구
+Modafe Coffee	c80	413628	409368	경북 김천
+Modd Eht	f70	537144	306877	경기 성남
+Moddocafe	c70	316264	516383	부산 해운대구
+Mode	s82	538461	313786	경기 성남
+Mode	s82	539282	315191	경기 성남
+Modecoffee	c60	132025	274471	제주 서귀포
+Modelers	m70	555195	313361	서울 강동구
+Modern Chicken	f70	288060	462099	경남 거제
+Modern Gimbap	f40	556890	297701	서울 중구
+Modern Kiwa	c90	556168	311385	서울 강동구
+Modern Place	h70	554687	292081	서울 마포구
+Modern Table	c80	315390	506164	부산 부산진구
+Modern Table 301	c70	313516	510006	부산 남구
+Modernboy	f80	547812	295641	서울 관악구
+Modernsquare	c50	382193	314500	전북 전주
+Modest Impact	c80	460195	329724	세종 청주
+Modo	f70	323310	458300	경남 창원
+Modo jinju	s70	318524	408099	경남 진주
+Modo, Jindo	s70	240700	235400	
+Modori 586	c80	273915	373123	전남 여수
+Modular	c90	555351	297568	서울 용산구
+Modus Bread	c80	531506	289127	경기 안산
+Moelleux	c60	436375	335747	대전 유성구
+Moeoldong	f90	387215	459904	대구 중구
+Moffment 모프먼트 커피바	c70	550109	303493	서울 강남구
+Mogumogu	c70	556587	301720	서울 중구
+Moguri-orŭm	s50	140889	282806	제주 서귀포
+Mohenic Hotel Seoul Myeongdong	h70	556084	298404	서울 중구
+Mohenic Stay	c50	552463	303701	서울 강남구
+Moi	f95	553473	300910	서울 용산구
+Moifin	f90	268792	377908	전남 여수
+Moikka 충주시청점	c50	499018	392870	충북 충주
+Moim	c72	555821	314812	서울 강동구
+Moj hotel	h70	555407	292091	서울 마포구
+Mojito Bar	f80	315477	512057	부산 수영구
+Mojo rooftop 모조 루프탑	f80	553506	299221	서울 용산구
+Mok hostel	h80	556211	298408	서울 중구
+Moka가든	s60	546614	316676	경기 성남
+Mokdong Stadium	s90	553054	288306	서울 양천구
+Mokhwassi Lounge	f70	556342	292252	서울 마포구
+Mokito Coffee	c60	546087	312663	경기 성남
+Mokjangwon	f80	307160	505741	부산 영도구
+Mokki 모키문래	c80	551208	289475	서울 영등포구
+Mokmok	f70	554934	304838	서울 성동구
+Mokmyeoksan Horaengi	f70	555533	298527	서울 중구
+Mokpo Airport	t70	275890	237987	전남 영암
+Mokpo Ktx Station	s60	279112	238607	전남 목포
+Mokpo Norway Guesthouse	h90	279335	238516	전남 목포
+Mokpo Ocean Hotel	h70	278818	239085	전남 목포
+MokpoRedsun 라운지펍&감성주점	f80	280398	242960	전남 목포
+Mokpojin Naval Base Site	s70	278509	238451	전남 목포
+Mokpojip	f80	551760	302155	서울 강남구
+Mokseo flower	s70	551483	301598	서울 강남구
+Moksil Gogae	s50	563973	386667	
+Moktak-san	s50	487084	253222	당진
+Moku816	f70	552612	286264	서울 양천구
+Mol studio	s70	555522	292049	서울 마포구
+Molecula	f80	512926	290473	경기 화성
+Molecula Itaewon	f70	553454	299242	서울 용산구
+Molia	c70	556913	293096	서울 마포구
+Molip Art Studio	s50	489360	262801	충남 당진
+Molle	c62	310225	503171	부산 중구
+Molle	c72	310280	504000	부산 부산진구
+Molli	c6x	517459	305519	경기 오산
+Mollis	f70	555691	293442	서울 마포구
+Molllin	f90	549301	272276	인천 부평구
+Molly lounge	f90	387133	459359	대구 중구
+Molta	f70	323327	508654	부산 금정구
+Molteni&C Seoul Flagship Store	m90	551447	303112	서울 강남구
+Mom	f96	549803	299887	서울 서초구
+Mom's Kitchen	f80	559292	296440	서울 종로구
+Mom's Touch	f50	318968	281767	광주 광산구
+Mom's Touch	f50	496306	394161	충북 충주
+Mom's Touch	f60	314822	291403	광주 동구
+Mom's Touch	f60	379946	288872	전북 김제
+Mom's Touch	f60	481074	310860	충남 천안
+Mom's Touch	f60	492335	305830	충남 아산
+Mom's Touch	f60	498764	284541	경기 평택
+Mom's Touch	f60	552191	511349	강원 동해
+Mom's Touch	f70	129132	228426	제주 서귀포
+Mom's Touch	f70	284961	458613	경남 거제
+Mom's Touch	f70	311582	503968	부산 동구
+Mom's Touch	f70	313766	510053	부산 남구
+Mom's Touch	f70	317499	512682	부산 해운대구
+Mom's Touch	f70	323022	508427	부산 금정구
+Mom's Touch	f70	386790	459336	대구 중구
+Mom's Touch	f70	408858	435519	경북 구미
+Mom's Touch	f70	431579	340848	대전 중구
+Mom's Touch	f70	433301	341139	대전 중구
+Mom's Touch	f70	435187	337626	대전 서구
+Mom's Touch	f70	461134	346840	충북 청주
+Mom's Touch	f70	521076	309312	경기 화성
+Mom's Touch	f70	526410	303245	경기 수원
+Mom's Touch	f70	527629	307153	경기 수원
+Mom's Touch	f70	528476	299088	경기 수원
+Mom's Touch	f70	529894	306937	경기 수원
+Mom's Touch	f70	530785	308442	경기 용인
+Mom's Touch	f70	530789	285162	경기 안산
+Mom's Touch	f70	530985	283122	경기 안산
+Mom's Touch	f70	532086	294923	경기 의왕
+Mom's Touch	f70	532803	306760	경기 용인
+Mom's Touch	f70	533211	286340	경기 안산
+Mom's Touch	f70	537671	310494	경기 성남
+Mom's Touch	f70	540424	311531	경기 성남
+Mom's Touch	f70	540577	295782	경기 안양
+Mom's Touch	f70	540739	289900	경기 안양
+Mom's Touch	f70	547006	293935	서울 관악구
+Mom's Touch	f70	549355	301568	서울 서초구
+Mom's Touch	f70	549753	306123	서울 강남구
+Mom's Touch	f70	550012	275390	경기 부천
+Mom's Touch	f70	550164	302689	서울 강남구
+Mom's Touch	f70	550212	294855	서울 동작구
+Mom's Touch	f70	550441	308786	서울 송파구
+Mom's Touch	f70	551138	308363	서울 송파구
+Mom's Touch	f70	551453	301344	서울 서초구
+Mom's Touch	f70	551778	290597	서울 영등포구
+Mom's Touch	f70	552255	290520	서울 영등포구
+Mom's Touch	f70	552660	293317	서울 영등포구
+Mom's Touch	f70	552895	311702	서울 송파구
+Mom's Touch	f70	553621	297336	서울 용산구
+Mom's Touch	f70	553929	307147	서울 광진구
+Mom's Touch	f70	554052	306825	서울 광진구
+Mom's Touch	f70	554125	286487	서울 양천구
+Mom's Touch	f70	554802	302176	서울 성동구
+Mom's Touch	f70	555452	284215	서울 강서구
+Mom's Touch	f70	555548	290943	서울 마포구
+Mom's Touch	f70	555921	282343	서울 강서구
+Mom's Touch	f70	556118	285416	서울 강서구
+Mom's Touch	f70	556579	317390	서울 강동구
+Mom's Touch	f70	556597	319006	경기 하남
+Mom's Touch	f70	558382	305351	서울 동대문구
+Mom's Touch	f70	558488	302595	서울 성북구
+Mom's Touch	f70	558767	300669	서울 성북구
+Mom's Touch	f70	558855	299262	서울 종로구
+Mom's Touch	f70	558990	294280	서울 서대문구
+Mom's Touch	f70	559172	301789	서울 성북구
+Mom's Touch	f70	559278	305250	서울 동대문구
+Mom's Touch	f70	561181	299467	서울 성북구
+Mom's Touch	f70	561382	303077	서울 강북구
+Mom's Touch	f70	562500	283188	경기 고양
+Mom's Touch	f70	565118	311544	경기 남양주
+Mom's Touch	f70	565473	277243	경기 고양
+Mom's Touch	f70	565511	327545	경기 남양주
+Mom's Touch	f70	566594	311771	경기 남양주
+Mom's Touch	f70	568276	321046	경기 남양주
+Mom's Touch	f70	571012	304807	경기 의정부
+Mom's Touch	f70	571628	317947	경기 남양주
+Mom's Touch	f80	341392	516938	경남 양산
+Mom's Touch	f80	529690	298286	경기 수원
+Mom's Touch	f80	532198	395598	강원 원주
+Mom's Touch	f80	548093	288341	서울 금천구
+Mom's Touch	f80	577224	491520	강원 강릉
+Mom's Touch	f90	399228	439930	경북 칠곡
+Mom's Touch	f90	432701	342817	대전 중구
+Mom's Touch	f90	496434	305809	경기 평택
+Mom's Touch	f90	537741	311292	경기 성남
+Mom's Touch	f90	543180	312955	경기 성남
+Mom's Touch	f90	543660	314165	경기 성남
+Mom's Touch Dongdaegu Branch	f70	387603	462682	대구 동구
+Mom's Touch Gajaeul	f90	557593	291179	서울 마포구
+Mom's Touch Gangdong Station	f50	553658	313475	서울 강동구
+Mom's Touch Giheung Office	f90	528048	311146	경기 용인
+Mom's Touch Ilsan Baekseok	f80	564556	278521	경기 고양
+Mom's Touch Jangsan Station	f80	316970	517780	부산 해운대구
+Mom's Touch LAB	f70	543138	290340	경기 안양
+Mom's Touch Lab	f70	550298	305898	서울 강남구
+Mom's Touch Sangdong Station	f80	550699	275293	경기 부천
+Mom's Touch Uijeongbu Station	f60	573744	304482	경기 의정부
+Mom's Touch 금천시흥사거리점	f60	545213	290190	서울 금천구
+Mom's Touch 낙성대	f60	547768	296281	서울 관악구
+Mom's Touch 맘스터치	f50	388207	461788	대구 동구
+Mom's touch	f90	353965	538657	울산 북구
+Moma	f50	315687	505758	부산 부산진구
+Moment Coffee	c9x	555763	292103	서울 마포구
+Momentary	c70	565627	276992	경기 고양
+Momento Brewers	c70	554905	304918	서울 성동구
+Momento Hostel	h70	556930	298459	서울 중구
+Momentrip	f60	337403	314073	전북 순창
+Momet Coffee	c70	554484	295794	서울 마포구
+Momiji	f60	557711	298621	서울 종로구
+Mommo Coffee	c90	555996	297666	서울 중구
+Mommoth Coffee	c70	557832	289280	서울 마포구
+Momo	f7x	545277	265739	인천 미추홀구
+Momo	f92	553649	300083	서울 용산구
+Momo Bagel	f72	552842	304001	서울 강남구
+Momo Yubu	f70	555931	280350	서울 강서구
+Momocase	m70	315536	506429	부산 부산진구
+Momocot	c70	552007	302265	서울 강남구
+Momojeing Guesthouse	h80	384349	521441	경북 경주
+Momong's Coffee	c70	549412	290421	서울 구로구
+Momos Coffee	c92	317012	512801	부산 해운대구
+Momos Coffee Marine City	c70	315447	514431	부산 해운대구
+Momoyubu	f90	555399	292358	서울 마포구
+Moms Touch	f90	315490	511787	부산 수영구
+Mom’s Touch	f70	125270	250405	제주 서귀포
+Mom’s Touch	f70	465148	348860	충북 청주
+Mom’s Touch	f70	519542	302335	경기 화성
+Mom’s Touch	f70	531160	290456	경기 안산
+Mom’s Touch	f70	537882	266308	인천 연수구
+Mom’s Touch	f70	538260	286150	경기 시흥
+Mom’s Touch	f70	548467	290215	서울 구로구
+Mom’s Touch	f70	550864	299403	서울 서초구
+Mom’s Touch	f70	555104	298846	서울 용산구
+Mom’s Touch	f70	555497	292079	서울 마포구
+Mom’s Touch	f70	555815	303394	서울 성동구
+Mom’s Touch	f70	556134	299831	서울 중구
+Mom’s Touch	f70	556567	284010	서울 강서구
+Mom’s Touch	f90	151330	252463	제주 서귀포
+Mom’s Touch	f90	556539	298412	서울 중구
+Mon Cafe Gregory	f80	554838	291880	서울 마포구
+Mon Chouchou	f70	556481	298152	서울 중구
+Mon Gros Pépé	f70	555638	291427	서울 마포구
+Mon Juillet	c80	545524	322572	경기 광주
+Mon Oncle à Séoul	h70	558262	298754	서울 종로구
+Mon Petit Plat	f70	558244	300390	서울 종로구
+Mon Viet	f50	554939	292218	서울 마포구
+Mon chouchou	f70	536182	310621	경기 성남
+Mon-Ami	c70	556169	298244	서울 중구
+Mona Bakery X Coffee M Stable	c70	564415	467921	강원 평창
+Mona Yongpyong	h70	564541	468186	강원 평창
+Monaco Hotel	h70	148921	248920	제주 청주
+Monad Coffee Roasters	c80	545073	290872	서울 금천구
+Monanpetit	f70	547772	312528	서울 송파구
+Monanpetit	f72	548372	301233	서울 서초구
+Monanpetit	f72	548416	303995	서울 서초구
+Monarch Bistro	f72	551920	300788	서울 서초구
+Monbrew	c90	564371	300392	서울 강북구
+Monceau Fleur 몽소플레르	m70	552687	303442	서울 강남구
+Monday Blues	f90	549393	302791	서울 강남구
+Monday to Sunday	f92	552470	304414	서울 강남구
+Mondaypingpongclub	s50	318763	521246	부산 해운대구
+Mondays	f60	555113	292264	서울 마포구
+Mondo	f60	383852	305592	전북 전주
+Mondo Kitchen	f70	515801	404726	충북 제천
+Mondrian Seoul Itaewon	h90	552849	299311	서울 용산구
+Monello Coffee	c50	433677	344691	대전 동구
+Monert	f70	549919	305283	서울 강남구
+Mong	f7x	432614	342300	대전 중구
+Mong-Goteu	s50	552551	305098	서울 강남구
+Mongae-san	s50	536820	490328	삼척
+Mongchon Dakgalbi	f80	551159	310799	서울 송파구
+Mongdam	f90	551883	290875	서울 영등포구
+Mongglemonggle	f70	553872	298786	서울 용산구
+Mongkkai	f70	529418	305328	경기 수원
+Mongnyeon Park	s50	549136	308555	서울 강남구
+Mongnyon Park	s40	549889	313923	서울 송파구
+Mongol Nomadic	f90	556526	300659	서울 중구
+Mongsanpo Haesuyokchang	s60	466996	228680	충남 태안
+Mongtaelim	f80	555524	293066	서울 마포구
+Mongteumong	c80	398584	466923	
+Moni N Luki	s60	523229	314271	경기 용인
+Monk to Bach	f70	552116	302746	서울 강남구
+MonkeySurf-Korea-몽키서프	s90	317642	519592	부산 해운대구
+Monks Butcher	m90	553545	299923	서울 용산구
+Monk’s Deli	f80	554355	298737	서울 용산구
+Monk’s Deli	f80	556921	292533	서울 마포구
+Monlit Lounge	f60	552299	302133	서울 강남구
+Mono Cheese	c72	551584	310339	서울 송파구
+Mono Cheese	f72	549405	307962	서울 강남구
+Mono Cheese	f80	552127	292368	서울 영등포구
+Mono Home	h40	555657	293021	서울 마포구
+Mono house1號店	h80	555579	291880	서울 마포구
+Monoditri	c70	322862	508772	부산 금정구
+Monoscope	c90	319450	508015	부산 연제구
+Monpeu Boulangerie	f70	551426	303953	서울 강남구
+Monsieur Vincent	f80	314637	511294	부산 수영구
+Monster Ale	f80	551723	310235	서울 송파구
+Monster Bar	f70	508042	305029	경기 평택
+Monster Bread	f80	550425	276417	경기 부천
+Monster Coffee	c50	386841	459936	대구 중구
+Monster Coffee	c70	551139	308453	서울 송파구
+Monster Coffee 몬스터 커피	c80	380674	454310	대구 달서구
+Monster PUB & DART	f90	386783	459795	대구 중구
+Monster Pizza	f60	576498	487830	강원 강릉
+Monster Pizza	f70	553479	299493	서울 용산구
+Monster Pizza	f70	555865	292509	서울 마포구
+Monster Roasters	c90	318033	456369	경남 창원
+Monster801	c50	130253	233790	제주 서귀포
+Mont	f9x	432669	334757	대전 서구
+Mont Blanc	f8x	565703	467336	강원 평창
+Mont Blanc Korea	s60	556038	298272	서울 중구
+Mont Saint Clair	f90	555050	300073	서울 중구
+Mont St Clair 몽상클레르	f50	552722	302773	서울 강남구
+Mont St. Clair 몽상클레르	f50	539305	311199	경기 성남
+Montauk	c92	548833	299695	서울 서초구
+Montauk Café & Highball Bar	c50	552658	303584	서울 강남구
+Montauk bangbae branch	c70	549013	299309	서울 서초구
+Montbell de foret	s90	569044	275414	경기 고양
+Montd'or	c80	304180	481173	부산 강서구
+Monte Bianco Ristorante	f70	495614	284837	경기 평택
+Monte del Pino	c90	564679	265559	경기 김포
+Montebi Seoul	c80	556220	299136	서울 중구
+Monterosso	f90	284350	470330	경남 거제
+Monterrny Jeju Seogwipo-Si Villa	h70	129068	275586	제주 서귀포
+Monteview Stay	h60	122797	229887	제주 서귀포
+Month Coffee Bar	c90	315818	506791	부산 부산진구
+Monthly Coffee Magazine	c50	554596	296980	서울 용산구
+Montmartre Park	s50	549613	300403	서울 서초구
+Montreal Bagel	f70	317720	511781	부산 수영구
+Monts Taebaek	s70	622472	418528	
+Monument of Wongaksa Temple	s70	557107	298862	서울 종로구
+Mooaa	f90	551968	302551	서울 강남구
+Mood 130	c90	572754	273784	경기 파주
+Mood Blue	f50	537077	310538	경기 성남
+Mood Indigo	c50	382030	313985	전북 전주
+Mood Seoul	f90	551252	299494	서울 서초구
+Mood Share	c80	562146	307819	서울 노원구
+Mood Village	c70	429286	292448	충남 부여
+Moodmeet	c70	384187	521886	경북 경주
+Moodoo	f70	321448	285233	광주 광산구
+Moogyo Gomtang 무교동 닭곰탕	f80	556782	298052	서울 중구
+Moomin Land Jeju	c80	125410	256001	제주 서귀포
+Moon Bar	f50	556052	304085	서울 성동구
+Moon Burger	f70	315839	518273	부산 해운대구
+Moon D Ann	f70	558786	303441	서울 동대문구
+Moon Juice	f90	548941	299388	서울 서초구
+Moon Landing	c90	552613	299730	서울 용산구
+Moon Sun Guesthouse	h80	555869	298456	서울 중구
+Moon Sushi	f90	317029	516618	부산 해운대구
+Moon Toast	f80	315731	505596	부산 부산진구
+Moon Toast	f90	311163	501717	부산 중구
+Moon Umi Bone Soup	f50	549392	248937	인천 중구
+Moon&Star Pension	f90	555160	361847	경기 양평
+Moon's Pub	f90	532117	310969	경기 용인
+Moon12	c60	355593	532189	울산 중구
+MoonLike	f80	314915	506649	부산 진구
+Moonbow Coffee	c50	555833	303826	서울 성동구
+Moonduck Coffee Roasters	c70	556515	299033	서울 중구
+Mooney Moon	c70	556411	298634	서울 중구
+Moonggoojeom Vegan Bakery	f70	315890	506399	부산 부산진구
+Moonlight Blue	h72	578665	352220	강원 춘천
+Moonlight Blue Pension	h70	578650	352208	강원 춘천
+Moonlit	c70	549120	348801	경기 양평
+Moonlit	f70	559513	308948	서울 중랑구
+Moonlit Caffe	c60	414279	442207	경북 구미
+Moonlit chocolate	f50	322064	469753	경남 창원
+Moonlit chocolate	f50	323000	464783	경남 창원
+Moonshine	f70	547708	303957	서울 서초구
+Moontan Bar	f60	315865	517434	부산 해운대구
+Moontan Road	s70	315721	517617	부산 해운대구
+Moony	f60	621715	459493	강원 속초
+Moony Gongbang	m70	557416	298486	서울 종로구
+Moonya Moonya Chummy	m70	534922	317069	경기 용인
+Moon’s Tapa	f70	554194	295265	서울 마포구
+Mooping Gwa Pad Thai	f80	550596	305544	서울 강남구
+Moore	f60	436373	335763	대전 유성구
+Mooroo Gelato	f70	557440	299159	서울 종로구
+Moosic	f60	383546	521278	경북 경주
+Moosim Coffeeclub 무심커피클럽	c90	556111	292645	서울 마포구
+Moot	f70	315768	512830	부산 수영구
+Moozine	f60	325499	442329	경남 함안
+Morae	c70	553982	296935	서울 용산구
+Morae-jae	s70	534611	435639	
+Morae-jae	s70	559944	462528	
+Moraegogae	s50	501805	420834	제천
+Morago	m70	532343	394544	강원 원주
+Moraksan	s60	536978	298119	경기 의왕
+More Dessert	c70	508008	305246	경기 평택
+More Most	f80	500301	311059	경기 평택
+More Slow	f80	317598	481539	경남 김해
+More Than Mabel	c80	574952	489033	강원 강릉
+More Than That	f70	147590	254778	제주
+Morebi Cafe	c90	155558	279624	제주
+Morelloartstudio	s72	551705	305909	서울 강남구
+Morelloartstudio	s72	554189	304768	서울 성동구
+Mori	f42	556460	298113	서울 중구
+Mori	f82	147028	254250	제주
+Mori Izakaya	f50	555052	309045	서울 광진구
+Mori N @ Banyan Tree Club & Spa	f70	555012	300204	서울 중구
+Mori's Coffee	f90	439000	335097	대전 유성구
+Moritzplatz Cafe and shop	c70	554919	292149	서울 마포구
+Moritzplatz Seoul	c90	555612	293127	서울 마포구
+Morn Till Night	c70	549150	301547	서울 서초구
+Morning Has	c70	558187	288856	서울 마포구
+Morningside Cafe	c70	553062	297174	서울 용산구
+Morococo Cafe	f90	554151	298726	서울 용산구
+Morogado	f70	315500	511776	부산 수영구
+Moromi	f70	552587	304646	서울 강남구
+Morri's Coffee	c60	439669	340182	대전 유성구
+Mortar	f70	554602	304942	서울 성동구
+Morton's The Steakhouse	f80	551502	301649	서울 강남구
+Moru	f9x	434953	337789	대전 서구
+Mos Burger	f70	553840	289414	서울 영등포구
+Mos Burger	f82	548257	299702	서울 서초구
+Mos Burger	f90	551650	310304	서울 송파구
+Mos-san	s40	438612	528251	
+Mosaic	f80	556289	301135	서울 중구
+Mosaïque Bakery	f70	557903	298549	서울 종로구
+Moscent	c70	553228	297312	서울 용산구
+Moses House	s60	549722	294651	서울 동작구
+Moseulbong	s60	123869	225819	제주 서귀포
+Mosil Clubhouse	s70	130648	231825	제주 서귀포
+Mosim	c60	381483	315243	전북 전주
+Mosobamboo	c70	536017	305734	경기 용인
+Mosploythai Bar	f70	508217	290452	경기 화성
+Mosploythai Bar	f80	511570	291329	경기 화성
+Moss Garden	c90	551655	302837	서울 강남구
+Mossy	c70	579483	299625	경기 양주
+MostStay	h70	555602	291830	서울 마포구
+Mosu	f72	554121	299619	서울 용산구
+Mosu Seoul	f90	553652	299945	서울 용산구
+Mot Coffee Studio	c70	313861	291523	광주 남구
+Motel Cotton	c70	553707	298804	서울 용산구
+Motel Cozy	h70	554460	297347	서울 용산구
+Motel Lol	h80	388160	464904	대구 동구
+Mother Coffee	c70	579592	491756	강원 강릉
+Mother In Law Bagels	f90	555832	294538	서울 마포구
+Mother Offline	f80	553660	299912	서울 용산구
+Mother-in-Law’s Mandu	f70	497423	392862	충북 충주
+Motie	f80	548508	304333	서울 강남구
+Motive	c70	555736	293697	서울 마포구
+Motiver	c70	315738	506597	부산 부산진구
+Motoha	f80	556063	292464	서울 마포구
+Motokurashi	f80	550822	310663	서울 송파구
+Motomall	m50	314900	499040	부산 사상구
+Motoplex Daegu	m60	386275	464314	대구 수성구
+Motor City	f70	550954	310941	서울 송파구
+Motor City	f90	553400	298941	서울 용산구
+Motor City Gangnam	f90	550052	302788	서울 강남구
+Motor City Gwanggyo Alleyway	f70	527436	306136	경기 수원
+Motorcycle Rider Cafe Slow	c80	321183	504758	부산 북구
+Motorino	m70	556129	300198	서울 중구
+Motown Pizza	f90	507937	305050	경기 평택
+Motown Seoul	f70	551085	310815	서울 송파구
+Mott 32	f90	550309	300344	서울 서초구
+Mottley	f70	574560	248074	인천
+Motto	f72	556508	292135	서울 마포구
+Mottung-san	s60	292362	435583	경남 통영
+Motung-I	c80	435970	342145	대전 대덕구
+Mouette	f70	554926	286304	서울 양천구
+Moui-san	s50	318750	254666	전남 함평
+Mound De Apartment	f60	434920	337363	대전 서구
+Mount Batten	f70	315497	506603	부산 부산진구
+Mount Fishtail Nepali Restaurant	f90	480911	314858	충남 천안
+Mount Gwanak	s40	545573	295663	서울 관악구
+Mount Hallasan	s70	139207	249465	제주
+Mount Huangshan	s60	551536	313636	서울 송파구
+Mount Inwang	s60	557400	296127	서울 종로구
+Mount Seorak, Seoul	s70	617279	449389	강원 속초
+Mount Soerak	s70	618860	454247	강원 속초
+Mount Sorak National Park Korea	s70	616390	448682	강원 속초
+Mount Suraksan	s70	568209	305739	서울 노원구
+Mountain Restaurant	f70	499238	308775	경기 평택
+Mountain Stay	h90	605564	466749	강원 양양
+Mouse Rabbit Coffee	c70	554194	307098	서울 광진구
+Mousy	c70	554544	298608	서울 용산구
+Mouton Coffee	c60	558533	297104	서울 종로구
+Movember	c90	550495	302974	서울 강남구
+Movement Korea	s80	551469	311969	서울 송파구
+Movenode	c80	510368	502219	강원 태백
+Moxy	h90	557239	298924	서울 종로구
+Moxy x Pododang	f70	551483	301598	서울 강남구
+Moya Bakery	f70	538394	311169	경기 성남
+Moynat Seoul Shilla Hotel Store	m70	555624	300591	서울 중구
+Mozaiq Mono	h70	555432	350061	경기 양평
+Mozza	f90	559303	299754	서울 종로구
+Mozza Luna	f60	545195	245179	인천 중구
+Mr Monk	f90	547065	303944	서울 서초구
+Mr. Monk	f50	551754	303951	서울 강남구
+Much more than coffee	c80	315243	506673	부산 부산진구
+Museum of Modern History of Korea	s60	579034	269563	경기 파주
+Myeongdong Mongvely	f80	556140	298444	서울 중구
+NS MOTEL	h50	544085	516556	강원 삼척
+Namsan Beacon Mound	s90	555200	298750	서울 중구
+National Mountain Museum	s70	620262	454069	강원 속초
+Need More Coffee	c70	556717	292870	서울 마포구
+No More Pizza	f70	532272	309489	경기 용인
+No More Pizza	f70	550294	303897	서울 강남구
+No More Pizza	f70	552270	287015	서울 양천구
+Noblesse Motel	h50	316096	515775	부산 해운대구
+ONE MORE Kitchen	f80	564810	278400	경기 고양
+OZ Motel	h50	557365	301990	서울 종로구
+Obong Mountain	s60	437583	360362	충북 옥천
+Obong Mountain	s70	364421	313253	
+Odu Mountain	s50	577333	267723	경기 파주
+Of more 오브모어	c80	386844	461007	대구 대구
+Oh Moon Chang Sundae-gukbap	f70	435925	342662	대전 대덕구
+Okpiri Mountain	s50	485667	269750	충남 당진
+Old Mont Bagel	f70	555172	315456	서울 강동구
+Over The Moon	f80	527204	312869	경기 용인
+Over the Mountain	h60	574501	334789	경기 가평
+Over the moon	f80	386629	459760	대구 중구
+Paembakkol Mountain	s60	494945	540945	경북 울진
+Paldal Mountain	s70	527643	301139	경기 수원
+Palgong Mountain	s70	399391	461463	대구 동구
+Pho Mons	f50	563415	302348	서울 강북구
+Pho Mons	f70	554144	301716	서울 성동구
+Piano Motel	h70	545640	263662	인천 미추홀구
+Pibong Mountain	s70	448852	436086	
+Picasso Motel	h50	315981	515484	부산 해운대구
+Pizzeria Da Moon	f90	532164	310976	경기 용인
+Plus Motel	h70	311852	504083	부산 동구
+Pokho Mountain	s50	268055	333833	전남 고흥
+Poltongbaengi Mountain	s60	529306	423138	강원 영월
+Pongsil Mountain	s50	397254	315235	전북 완주
+Port Of Mocha	c80	528021	310899	경기 용인
+Premium Montrak	f60	151618	252698	제주 서귀포
+Prince Motel	h72	309910	502676	부산 중구
+Prince Motel	h72	311742	504044	부산 동구
+Pyeogog Mountain	s50	282361	303001	
+Pyeongchang Forest Morning Pension	h60	563997	449128	강원 평창
+Rainy Monday	c70	539088	308079	경기 성남
+Red Moon	f70	539267	264500	인천 연수구
+Renault Samsung Motors Gallery	s70	309400	488100	부산 강서구
+Rest In Mood	c80	554802	308977	서울 광진구
+Roastery cafe MOANI	c90	536434	308915	경기 성남
+Rocky Mountain Chocolate Factory	f40	550306	303928	서울 강남구
+Roji monster ice cream	f80	550850	306092	서울 강남구
+Royal Motel	h70	553703	510446	강원 동해
+S1 Motel	h60	273321	372437	전남 여수
+Salon De Mobydick	f70	551752	302969	서울 강남구
+Salon Moonbow	f90	555422	291422	서울 마포구
+Salon de Moon Garden 살롱드문가든	c70	124671	256419	제주 서귀포
+Sand Drip Coffee Ugly Mood	c70	539362	264580	인천 연수구
+Saturdays x Moment Modern Eatery	f70	549075	299371	서울 서초구
+Sea Moon Tourist Hotel	h90	547356	259807	인천 중구
+Sense Motel	h70	316138	498664	부산 사상구
+Seonghwang Mountain	s60	521722	300472	경기 화성
+Seongsan Mountain, Jeju	s80	148964	249284	제주 청주
+Seorak Morning Inn	h50	616861	451514	강원 속초
+Seorak Mountain	s60	616407	448685	강원 속초
+Seoul Mom Guesthouse	h90	556685	299406	서울 중구
+Seoul Motel	h70	310590	503571	부산 중구
+Seouljang Motel	h70	311683	503988	부산 동구
+Shinyoung GoodStay Motel	h70	551758	290643	서울 영등포구
+Sindorim Mobile	s60	550718	289037	서울 구로구
+Sino Mountain	s50	327000	492028	김해
+Sipcha Mountain	s50	288556	433973	통영
+Sleep No More	s70	556108	299535	서울 중구
+Slow Monday	f80	546195	303397	서울 서초구
+Snow MooMoo	f80	549063	425022	강원 횡성
+So Much More	c70	155028	269487	제주
+Sobaek Mountains	s70	333778	373055	
+Someri Mountain	s60	495555	278168	충남 당진
+Songaksan Mountain	s70	125410	256001	제주 서귀포
+Sorak Nation Mount	s70	616402	448667	강원 속초
+Soyosan Mountain, Korea	s80	590887	308632	경기 동두천
+Speakeasy Mortar	f90	553450	300903	서울 용산구
+Sports Monster	s70	552632	302131	서울 강남구
+Stable Moment Banseok Branch	c80	389716	462600	대구 동구
+Stade de la Coupe du monde	s70	556998	289888	서울 마포구
+Starbucks Mokdong Hyperion	c80	552489	287015	서울 양천구
+Stay Motel	h70	309668	502143	부산 중구
+Still in the mood	f70	384424	462083	대구 수성구
+Studio moon	s70	435166	337645	대전 서구
+Sum Mora	f80	132141	284475	제주 서귀포
+Sun & Moon Resort	h60	122752	230115	제주 서귀포
+Sungan Mountain	s50	356888	379556	경남 함양
+T Motel	h70	550660	305354	서울 강남구
+T. Morning	f80	387421	459542	대구 중구
+TART moon 다원	c60	559810	282670	경기 고양
+Taebaek Mountains	s70	622473	418528	
+Taeni Mountain	s50	367590	441308	대구
+Taqueria El Molino	f90	554739	304120	서울 성동구
+Thai Moon	f90	552097	288756	서울 영등포구
+The Moment	f70	558824	291323	서울 서대문구
+The Momzzang Jjuggumi	f70	555658	292555	서울 마포구
+The Money bar	f90	513337	291104	경기 화성
+The Monkey Bar	f70	561203	306551	서울 성북구
+The Monochrome	c70	549293	278089	경기 부천
+The Monsant	c50	146311	231990	제주
+The Mornings	f70	555473	296787	서울 중구
+The Moving Caravan & Camping	h70	332257	527016	부산
+Thirsty Monk	f92	549874	299711	서울 서초구
+Thirsty Monk	f9x	538792	264115	인천 연수구
+Thirsty Monk Taphouse	f40	549874	302537	서울 강남구
+Thirsty Monk Taphouse	f60	539071	309067	경기 성남
+Thirsty Monk Taphouse	f80	553422	298869	서울 용산구
+To More Low 투모로우	c90	124587	261867	제주 서귀포
+Top Motel	h70	311323	504032	부산 동구
+Trattoria Moro	f90	551069	305080	서울 강남구
+Two Mommy	c70	317403	512974	부산 해운대구
+U Motel	h80	316454	507180	부산 부산진구
+Ulmi Mountain	s50	441302	380810	서울 강낭구
+Ulsan Industrial Center Monument	s70	353225	530753	울산 남구
+V MOTEL	h60	307910	502213	부산 서구
+V Motel	h50	313771	506680	부산 남구
+VIP Hotel Mokpo	h70	279717	242734	전남 목포
+Vegan Mood	f70	538435	264393	인천 연수구
+Venice Motel	h50	320896	500034	부산 북구
+View Mini Motel	h60	384144	520462	경북 경주
+Villa de Mory	h90	385558	460580	대구 중구
+WINE & MORE	m72	551149	304788	서울 강남구
+Wangbokchae Mountain	s70	517388	399806	충북 제천
+White Moose	c70	429923	337528	대전 서구
+White Motel	h52	546965	262582	인천 중구
+White Motel	h52	547593	261785	인천 중구
+Wine & More	m70	548022	314825	서울 송파구
+Wine & More	m72	554181	304491	서울 성동구
+Wine & More	m73	552373	303996	서울 강남구
+Wine & More Dongpangyo Branch	m70	539748	311362	경기 성남
+Wine & More Seorae	m70	549745	299850	서울 서초구
+Wine and More Yeouido Branch	m50	552122	292893	서울 영등포구
+With Modesty	c80	383698	462644	대구 수성구
+Wonmisan Mountain	s60	550000	278334	경기 부천
+World Monorail	s80	550834	310025	서울 송파구
+Yachilmaegi Mountain	s60	500167	250944	충남 당진
+Yakidori Mook	f70	552479	292405	서울 영등포구
+Yellow Moon	f70	552312	304811	서울 강남구
+Yeongdeungpo Sun Motel	h70	550229	290398	서울 영등포구
+Yongma Mountain Top 용마산	s80	557112	309580	서울 중랑구
+Yudalsan Mountain in Mokpo City	s70	278983	238032	전남 목포
+Zava Motel	h70	315934	505619	부산 부산진구
+bar mong	f80	555287	292311	서울 마포구
+busan jang motel	h80	309367	502303	부산 중구
+cafe modern B	c90	550036	309869	서울 송파구
+cafe moi	c50	314708	470286	경남 창원
+cafe momento	c70	564430	265144	경기 김포
+cafe momo	c70	559371	335030	경기 양평
+cafe mountain	c72	523482	307679	경기 용인
+hotel momo	h70	555631	293759	서울 서대문구
+mo	f80	550951	294559	서울 동작구
+mo	f80	551241	294193	서울 동작구
+moann	c70	558628	301818	서울 성북구
+modernpilates	c60	519600	309218	경기 화성
+modgnik	c90	572225	305733	경기 의정부
+modi	c72	553049	308217	서울 광진구
+moi	f75	555204	292152	서울 마포구
+mokhwa	f70	546568	313684	경기 성남
+moko coffee	c60	547850	286401	서울 금천구
+moku	f92	550538	304305	서울 강남구
+molecula lounge	f70	546316	266080	인천 연수구
+molecula lounge itaewon	f70	551495	301648	서울 강남구
+molip.molip	s70	548717	273789	인천 부평구
+molly's pops	f70	556204	280130	서울 강서구
+mom's table HYGGELIGT	f70	557431	297166	서울 종로구
+mom's touch 부산문현금융단지점	f70	314485	506504	부산 남구
+momo steak	f60	322957	508837	부산 금정구
+momos coffee	c7x	557936	298199	서울 종로구
+moms and pops	c80	289028	469178	경남 거제
+mon	f72	132150	274503	제주 서귀포
+mon Dieu	f60	317686	507720	부산 부산진구
+mongsangga	f50	546700	313762	경기 성남
+mono	s73	552438	305304	서울 강남구
+mono cheese	f60	535164	310735	경기 성남
+mono coffee house	c70	147882	248093	제주 서귀포
+monster	f64	551927	301289	서울 강남구
+moo.vement	m70	552206	303848	서울 강남구
+moomoo	h70	301630	278488	전남 나주
+moon	c53	149744	252741	제주 성남
+moonlight.oven	f80	383457	461262	대구 수성구
+moor	f92	553491	300853	서울 용산구
+mophiq	c70	554608	304658	서울 성동구
+morningcaller	f80	318753	282318	광주 광산구
+morningcalm	s80	574194	335247	경기 가평
+moromoro	m40	552374	302312	서울 강남구
+moru	c8x	554161	320645	경기 하남
+moscent	c70	547970	304157	서울 서초구
+moshimoshi	f90	552372	303847	서울 강남구
+mossburrito	f80	318329	512325	부산 해운대구
+mother	f70	559533	294669	서울 서대문구
+motojini.kr	m80	554440	306459	서울 광진구
+motostk.com	s60	553200	312208	서울 강동구
+motto coffee	c70	317289	510891	부산 수영구
+moulin	f72	558159	297185	서울 종로구
+moulindumonde	m80	558066	296732	서울 종로구
+moyo	c72	588504	372876	강원 춘천
+salade moon	f70	556582	297841	서울 중구
+the whale living on the moon	c80	150700	251974	제주 서귀포
+อีแม่ หมูกระทะซูวอน E-MEA Mookata	f80	523778	302937	경기 수원
+갤러리 몸 Gallery MoM	s50	555726	292249	서울 마포구
+경일대학교 목련관 KIU Mokryeon Domitory	h60	390714	479746	경북 경산
+고창읍성 모양성 Moyangseong	s92	343222	270350	전북 고창
+고창읍성 모양성 Moyangseong	s92	343580	270200	전북 고창
+노모어피자 No More Pizza	f70	558333	299934	서울 종로구
+더모놀로그하우스 The Monologue House	c90	554875	298225	서울 용산구
+던모스 Dawn Moss	c70	562596	307571	서울 노원구
+디어모먼츠 dear moments	f70	353619	528913	울산 남구
+마모리 momory	f70	532976	307069	경기 용인
+맘스터치 MOM'S TOUCH	f70	569144	276320	경기 고양
+맘스터치 Mom's Touch	f70	383917	470692	대구 수성구
+맛객미식쇼	f90	549955	277760	경기 부천
+모나크 비스트로 Monarch Bistro	f90	551502	301649	서울 서초구
+모노룸 서촌 MONOROOM Seochon	s70	557864	296885	서울 종로구
+모노클도산 MonocleDosan	f70	480081	254443	서울 강남구
+모노토너스 Monotonous	h60	124524	222279	제주 서귀포
+모닐이네하우스 글루텐프리 공방카페 monil2	s80	556339	292257	서울 마포구
+모던무드 Modernmood	c70	548101	278184	경기 부천
+모들 MODEUL	c70	142998	292927	제주 서귀포
+모랑 morang	f50	549725	302761	서울 강남구
+모리베이커리 MORI Bakery	f80	381919	451164	대구 달서구
+모멘트하우스 Moment House	f70	535986	306107	경기 용인
+모모 MoMo	f70	557077	297518	서울 종로구
+모스꼬라 MOZKORRA	f70	550567	300429	서울 서초구
+모스트오브 Most Of	m60	279003	238393	전남 목포
+모씨네 Mocine	s70	417336	291406	인천 남동구
+모어쿠키 Morecookie	c50	556407	292348	서울 마포구
+모에잇 Moeight	c50	553919	298944	서울 용산구
+모울 신사 본점 Moul	f90	551966	302253	서울 강남구
+모텔캠프 Motelcamp Lounge Bar	f70	553473	299230	서울 용산구
+모티프제주 카페앤바 Motif Jeju Cafe & Bar	c90	128033	228511	제주 서귀포
+몬드 Mond	c60	548432	302824	서울 서초구
+몰라 Mola	f70	555699	290277	서울 마포구
+몰리나리 Molinari	c70	555797	298285	서울 중구
+몽가 MONGA	f90	550619	309892	서울 송파구
+몽엘; Mon	c50	438862	330641	대전 유성구
+몽카페 mong	c80	576554	316672	경기 포천
+무나 MOONA	m50	552003	297190	서울 용산구
+무드인디고 mood indigo	f70	557426	299206	서울 종로구
+무무101 Moomoo101 Cafe & Bar	f80	543216	313463	경기 성남
+무브모브 Move.mov	c90	554542	305030	서울 성동구
+무언막걸리 Mooun Makgeolli	f60	310071	502634	부산 중구
+무유 MOOU	f60	555711	307800	서울 광진구
+무튼 mootn	m60	318562	508657	부산 연제구
+문 MOON Bar	f60	531088	283130	경기 안산
+문리버 Moonriver	f90	552313	303618	서울 강남구
+문카페 cafe Moon	c50	548053	298489	서울 서초구
+물랑로제 Moulin Rosé	f60	538383	264314	인천 연수구
+버터모드,butter mode	f80	355565	531976	울산 중구
+부평 MOST	f40	549069	272102	인천 부평구
+솥밥 스키야키 엠오엠 MOM	f70	539407	310914	경기 성남
+스테이크 MoMo	f50	323686	458312	경남 창원
+슬코 동탄점 -Module pot x slko	c60	519950	283099	경기 화성
+시간을담다. A moment in time	s80	556272	299017	서울 중구
+신천 MonStarz PUB	f90	551046	308126	서울 송파구
+썬앤문 Sun&Moon	f70	550495	308997	서울 송파구
+아무아 a moi	c70	553093	299515	서울 용산구
+앙스모멍 홍대점 en ce moment	f80	555378	292056	서울 마포구
+카페 그날의 분위기, mood of the day	c50	463729	348981	충북 청주
+카페 모로뷰 cafe more of You	c80	262786	276160	서울 중구
+카페 모요 cafe moyo	c80	587050	372295	강원 춘천
+카페모녹 Café Monok	f70	310346	502579	부산 중구
+카페모모, café MoMo	c50	332220	426200	경남 의령
+카페몽상cafe Mongsang	c60	528405	301751	경기 수원
+카페무-Cafe Moo	c50	556890	297701	서울 중구
+카페원모어 cafe one more	c70	528542	301021	경기 수원
+캔틴 모란 Canteen Moran	f50	543118	313025	경기 성남
+커피모나코 coffee monaco	c70	497381	380066	충북 충주
+커피모모 Coffee momo	c70	515642	310986	경기 화성
+포은 정몽주선생 묘역 Tomb of Jeong Mong Ju	s80	533939	317786	경기 용인
+해남정원카페 Moon	m50	255559	259197	전남 해남
+화실 몽상 Mongsang Atelier	m80	528752	305991	경기 수원

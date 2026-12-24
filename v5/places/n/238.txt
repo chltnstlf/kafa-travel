@@ -1,0 +1,590 @@
+153 gupo guksu seolleung branch	f70	550308	305051	서울 강남구
+19th St Guest House	h60	556502	292440	서울 마포구
+24 Guesthouse	h86	557164	300008	서울 종로구
+24 Guesthouse Dongdaenum Market	h80	557058	301032	서울 종로구
+24 Guesthouse Insadong	h70	556921	298718	서울 중구
+24 Guesthouse Myeongdong Town	h90	555931	297894	서울 중구
+24 Guesthouse Namsan Garden	h80	555890	298505	서울 중구
+24 Guesthouse Seomyun	h70	315281	505859	부산 부산진구
+24 Guesthouse Seoul City Hall	h90	556478	297629	서울 중구
+24 Guesthouse Seoul Jamsil	h60	550330	308935	서울 송파구
+24 Guesthouse Sinchon Hongdae	h80	555792	293771	서울 마포구
+24 Guesthouse 명동거리점	h80	556134	297768	서울 중구
+24 guesthouse Sinchon	h72	555505	293516	서울 마포구
+99 Guest House	h80	555580	292750	서울 마포구
+A Strange Day Guest House	h80	143626	292084	제주 서귀포
+AP Seoul Guesthouse	h90	555487	291923	서울 마포구
+Aank Hotel Incheon Guwol, Incheon	h70	545233	270237	인천 남동구
+Again Seoul Guesthouse	h70	555571	292905	서울 마포구
+Airbuddy Guesthouse	h60	549487	249820	인천 중구
+Airport Guesthouse Koin	h70	549685	250092	인천 중구
+Albergue Guesthouse	h70	556407	292404	서울 마포구
+Amazon Guesthouse	h60	553269	299302	서울 용산구
+Andong Punggyeong Guesthouse	h70	457843	468046	경북 안동
+Apollo Guesthouse	h90	552262	289274	서울 영등포구
+Apple Guest House	h80	309807	503083	부산 중구
+Apple Guesthouse	h60	555937	292086	서울 마포구
+Apple Mango Guest House	h60	555808	291130	서울 마포구
+Aroha Guest House	h52	555177	297439	서울 중구
+Aroha Guesthouse 아로하 게스트 하우스	h90	555174	297432	서울 중구
+Asacasac Guesthouse	h80	574491	248928	인천
+Avo Guesthouse	h80	554975	292178	서울 마포구
+Avocado Guesthouse	h90	553413	299074	서울 용산구
+B My Guesthouse	h90	555864	298394	서울 중구
+B&J Open Guesthouse	h70	558865	300333	서울 종로구
+Baby Guinness	f70	551460	306351	서울 강남구
+Baby Guinness	f90	520793	306098	경기 화성
+Baby Guinness in Gwanggyo	f90	529441	305350	경기 수원
+Badabyul guest n dive	h80	128866	274738	제주 서귀포
+Bar Guilty	f90	549056	301060	서울 서초구
+Bbungalow Guesthouse	h92	556890	297701	서울 중구
+Bbungalow Guesthouse	h92	557332	296873	서울 종로구
+Be My Guest	f70	139798	224544	제주
+Be My Guest	f70	550878	306580	서울 강남구
+Becky Guesthouse	h50	381685	314961	전북 전주
+Beewon Guesthouse	h90	557608	298997	서울 종로구
+Best Western Gunsan Hotel	h90	394893	258410	전북 군산
+Bharath Guest House	f50	410468	441850	경북 구미
+Bibimbap Guesthouse	h72	557674	296860	서울 종로구
+Big Guys Lobster Myeongdong	f80	556421	298455	서울 중구
+Big Guy’s Seafood	f60	555573	292181	서울 마포구
+Bistro HURDY GURDY 울산 삼산점	f70	349580	532476	울산 남구
+Block Gukbap	f70	551770	302010	서울 강남구
+Blue Boat Guest house	h70	381858	314738	전북 전주
+Bodeum Guest House Seoul Tower	h80	555770	298350	서울 중구
+Bomgoro Guest House	h90	386804	459049	대구 중구
+Bongsan Guesthouse	h90	557954	298658	서울 종로구
+Bookmark Guest House	h90	123872	223157	제주 서귀포
+Bounce Guesthouse	h60	556122	291936	서울 마포구
+Brown Dot Hotel Gun	h60	528100	297034	경기 수원
+Builders Guild	s70	588384	369510	강원 춘천
+Bukchon Guesthouse	h80	557857	298567	서울 종로구
+Bunk Guest House	h90	555492	292709	서울 마포구
+Busan L'ete guesthouse	h70	315003	511199	부산 수영구
+Busan National Gugak Center	s90	317133	505431	부산 부산진구
+CGV Guri	s70	560181	314208	경기 구리
+COFFINE GURUNARU	c70	560931	297419	서울 종로구
+COFFINE GURUNARU	c72	551095	308306	서울 송파구
+COFFINE GURUNARU	c72	554472	294548	서울 마포구
+COFFINE GURUNARU	c74	550616	313200	서울 송파구
+COFFINE GURUNARU	c75	550772	311663	서울 송파구
+Cafe Gumaguma	c50	557139	273621	인천 계양구
+Cafe Mama Guns	f50	548824	278009	경기 부천
+Casa Gusto	f70	525841	305807	경기 수원
+Casa Linda Guesthouse-까사 린다 펜션	h70	138372	226913	제주
+Casa Mini Hotel & Guesthouse	h70	384098	520391	경북 경주
+Chilli GuestHouse	h50	555614	291936	서울 마포구
+Chloe Guest House	h80	551713	301971	서울 강남구
+Ciara920 Guesthouse	h60	557084	298460	서울 종로구
+Cocoa Guesthouse	h90	554974	292177	서울 마포구
+Coffine Gurunaru	c80	146005	231102	제주
+Coffine Gurunaru	c82	555645	294518	서울 마포구
+Coffine Gurunaru	c84	549581	312459	서울 송파구
+Coffine Gurunaru	c84	551432	312708	서울 송파구
+Coffine Gurunaru	f50	555199	320795	경기 하남
+Coffine Gurunaru 일산정발산점	c50	567024	277391	경기 고양
+Come inn guesthouse	h80	555279	292271	서울 마포구
+Connected Hotel Guro	h90	550197	288337	서울 구로구
+Coolzaam Guesthouse	h90	384387	521455	경북 경주
+Corona Bar In Gumi	f90	412991	433276	경북 구미
+Cozybox Guesthouse	h60	555850	294310	서울 마포구
+Cozzzy Guesthouse	h80	555839	291869	서울 마포구
+Crazy Gun Bar	f70	548772	298101	서울 동작구
+Cube Guesthouse	h90	553576	299207	서울 용산구
+Cullinan Hotel Guro	h70	551483	301598	서울 강남구
+DAOL Guest House	h80	555932	292446	서울 마포구
+Dadareum Guesthouse	h80	550722	291042	서울 영등포구
+Dae gu KiKi	f70	386773	459902	대구 중구
+Daegu Onna Guesthouse	h60	387180	458950	대구 중구
+Daejeon Guesthouse Sky Garden	h70	432368	342501	대전 중구
+Dalkom Guest House	h80	556348	299667	서울 중구
+Dandihera Guesthouse	h40	146640	291193	제주 서귀포
+Danyang Guesthouse Rio127	h70	498450	436601	충북 단양
+Daon Guesthouse	h90	575930	489315	강원 강릉
+Dongdaemum Guesthouse	h80	557700	302344	서울 종로구
+Dongrak Park Gumi	s70	410489	440214	경북 구미
+Doo Guesthouse 두 게스트하우스	h70	558181	298631	서울 종로구
+Doo-baki Guesthouse	h90	384447	520896	경북 경주
+Doosan Guest House	h90	318989	459942	경남 창원
+Dorothy GuestHouse	h70	125410	256001	제주 서귀포
+Downtown Guesthouse Seoul	h70	557323	298607	서울 종로구
+Dustin Guest House	h50	555543	292392	서울 마포구
+Dynamic Guesthouse	h90	315017	505773	부산 부산진구
+E-mart Gunsan	m80	398282	273494	전북 군산
+Eehwa Hue Guesthouse	h60	557767	300666	서울 종로구
+Eid Muslim Guesthouse Seoul	h90	553186	299998	서울 용산구
+Ekonomy Haeundae Guesthouse	h90	316239	515908	부산 해운대구
+Elim Guest House	h50	556014	299287	서울 중구
+Elly Guesthouse	h70	316041	515891	부산 해운대구
+Elm Tree Guesthouse	h60	556147	297853	서울 중구
+Empathy Guesthouse	h90	386923	459193	대구 중구
+Eve Guest House	h70	555875	292563	서울 마포구
+Feliz casa Guest house	h80	556215	300085	서울 중구
+Five Guys	f70	538395	311029	경기 성남
+Five Guys	f80	528521	305743	경기 수원
+Five Guys	f90	523906	360964	경기 여주
+Five Guys	f92	549933	306103	서울 강남구
+Five Guys	f92	550385	300478	서울 서초구
+Five Guys	f93	552956	296415	서울 용산구
+Five Guys Apgujeong Rodeo Street	s90	552597	303974	서울 강남구
+Five Guys Gangnam	s90	550122	302569	서울 강남구
+Five Guys Seoul Station	s90	555514	297099	서울 중구
+Five Guys Yeouido	s90	552604	292837	서울 영등포구
+Five Guys Yongsan	f70	552590	296445	서울 용산구
+Fully Guesthouse	h90	556998	299126	서울 중구
+FunFunstay GuestHouse	h70	551483	301598	서울 강남구
+Funstay Guesthouse	h80	309807	503265	부산 중구
+G Guest House In Seoul, Itaewon	h90	553332	299498	서울 용산구
+GUDEN GUDEN	c70	555681	298080	서울 중구
+GUE Tech Korea	s60	539796	265096	인천 연수구
+GUESS WHO	f8x	552163	302788	서울 강남구
+GUEST HOUSE	h73	548186	305576	서울 강남구
+GUILLAUME	f70	539639	311359	경기 성남
+GUNPO Rainbow CAFE 다문화 카페 레인보우 군포	c60	536170	293501	경기 군포
+GUO 육즙 그릴만두	f70	550534	300438	서울 서초구
+GUREUM°1 Pop-up	f70	552605	292829	서울 영등포구
+GURO JS HOTEL	h70	547952	289130	서울 금천구
+GURU Coffee Roasters	c80	297054	357848	전남 광양
+Gaek guesthouse	h70	550904	308331	서울 송파구
+Gallery Gung	s70	316823	516938	부산 해운대구
+Gallery Jin Hanok Guesthouse	h80	384349	520953	경북 경주
+Gallery84 GuesthouseTown	h80	553103	251371	인천 중구
+Gamja Guesthouse	h90	555661	292934	서울 마포구
+Ganderak Guesthouse	h90	148552	254391	제주 성남
+Gateway Korea Guesthouse	h90	555033	291785	서울 마포구
+Gdygla Guesthouse	h80	145895	243397	제주
+Geonine Gukbap	f70	496395	305763	경기 평택
+Ginkgo Tree Guesthouse	h50	381314	315181	전북 전주
+Gogi Gub Neun Namja	f80	309920	502583	부산 중구
+Goldenpond Guesthouse	h80	558231	299919	서울 종로구
+Gom Guest House Seoul Station	h60	555174	297420	서울 중구
+Gom Guesthouse	h52	555952	299606	서울 중구
+Gonggan Guesthouse	h70	552616	300223	서울 용산구
+Gonggan Guesthouse	h70	555799	299549	서울 중구
+Gongsimga Guesthouse	h90	557787	298089	서울 종로구
+Gonjiam Halmae Somen Gukbap	f50	148965	249307	제주 청주
+Good9 Seoul Guesthouse	h60	557339	301586	서울 종로구
+Goodigli Guest House	h60	145898	243394	제주
+Gotaya Guesthouse	h80	456426	473446	경북 안동
+Granada Guwol	f90	544406	270391	인천 남동구
+Greentel Guesthouse Sinchon	h50	555498	293515	서울 마포구
+Gu บุฟเฟต์หมูกระทะ 왜관읍 중앙로175	f80	399049	439944	경북 칠곡
+Guabar	f90	554102	305640	서울 성동구
+Guacamole	f90	496071	304337	경기 평택
+Guarantee Coffee	c60	316159	517855	부산 해운대구
+GuavaLand	c80	335001	417135	
+Gubongsan	s60	511667	333333	경기 용인
+Gubongsan	s70	589278	378305	강원 춘천
+Gubyeongsan	s50	446950	386163	서울 중구
+Gubyeoul	c90	550861	342476	경기 양평
+Gucci	m90	387789	462897	대구 동구
+Gucci	s80	550163	400811	강원 횡성
+Gucci	s90	437458	338036	대전 유성구
+Gucci Hyundai Jungdong	s80	550470	276231	경기 부천
+Gucheon-bong	s50	530300	377742	서울 중구
+Gudeok Guesthouse	h90	124407	256240	제주 서귀포
+Gudeok Stadium	s70	311650	501447	부산 서구
+Gudeokpo Stn	t70	316892	519671	부산 해운대구
+Gudo Collective	h70	549411	302737	서울 강남구
+Gudoro	f70	574477	309812	경기 의정부
+Guem Mon	f40	581452	351606	경기 가평
+Gueomsalon	c70	148044	237337	제주
+Guerir	c80	463729	348981	충북 청주
+Guess Who Restaurant	f80	315080	511602	부산 수영구
+Guest 145	h70	315150	291553	광주 동구
+Guest House	h92	620466	459209	강원 속초
+Guest House Myeongdong	h86	556122	298749	서울 중구
+Guest House The Hill	h80	555771	298538	서울 중구
+Guest house Becky	h50	381708	314942	전북 전주
+Guest house The Friends	h70	343772	530653	울산
+Guest house at Gangneung Station	h80	576308	490430	강원 강릉
+Guesthouse Dear Moon	h80	309839	502692	부산 중구
+Guesthouse Gangnam	h80	552604	303092	서울 강남구
+Guesthouse Mago page	h50	555638	299496	서울 중구
+Guesthouse Meeya	h50	556096	292557	서울 마포구
+Guesthouse Myeongdong in Seoul	h50	556075	298659	서울 중구
+Guesthouse Santa	h50	384202	521406	경북 경주
+Guesthouse The Insa	h50	557082	298619	서울 종로구
+GuesthouseKorea 부산자갈치점	h70	309642	503004	부산 중구
+Gufel	c90	554835	304703	서울 성동구
+Guff	f80	435199	337369	대전 서구
+Guggong Chicken	f70	557434	295846	서울 종로구
+Gugok Falls	s70	579321	360949	강원 춘천
+Gugu gallery	s70	553295	286665	서울 양천구
+Guiga	f80	549425	249121	인천 중구
+Guillaume	f90	552433	304102	서울 강남구
+Guiness	f70	317517	512594	부산 해운대구
+Guiness 72	f70	553380	300620	서울 용산구
+Guinness	f5x	316044	516189	부산 해운대구
+Guinness Bar	f50	545181	245184	인천 중구
+Guinness Days	f70	528569	301394	경기 수원
+Guinness424	f70	550295	305015	서울 강남구
+Guinsa Temple	s70	503184	448006	충북 단양
+Guitarmuse	s70	558342	294736	서울 종로구
+Guiwuht	c70	556022	301177	서울 중구
+Gujinsan	s50	507945	422666	제천
+Gujora Beach	s90	280880	469064	경남 거제
+Gukbo Garden	f70	551356	305338	서울 강남구
+Gukbogam弘大总店	f70	555233	292272	서울 마포구
+Guksabong	s70	421861	361527	
+Guksabong	s70	428083	374500	
+Guksabong	s70	432139	369805	
+Guksabong	s70	461917	314999	충남 공주
+Guksabong	s70	462472	288777	
+Guksabong	s70	495167	387833	충북 충주
+Guksabong	s70	496750	381945	충북 충주
+Guksabong	s70	507417	380584	충북 충주
+Guksabong	s70	519945	325610	경기 용인
+Guksabong	s70	539333	241389	인천 중구
+Guksabong	s70	569667	311249	경기 남양주
+Guksabong	s70	581000	323222	경기 포천
+Guksabong	s70	584944	372388	강원 춘천
+Guksabong	s70	591361	314695	경기 포천
+Guksabong	s70	622139	456167	강원 고성
+Guksabong	s72	505380	413326	
+Guksabong	s72	506444	411138	제천
+Guksabong Peak	s80	288472	467228	서울 성동구
+Guksubong	s60	432556	358223	충북 옥천
+Guksubong	s60	524900	210400	인천
+Guksugogae	s50	550833	340196	경기 양평
+Guksusan	s40	570895	236134	인천
+Gulaeb	f90	569579	455685	강원 평창
+Gulbong	s60	420972	384945	인천 부평구
+Gulbongsan Station	t70	584300	355035	강원 춘천
+Gulliver Makchang	f70	386634	459853	대구 중구
+Gumangogae	s40	571972	373139	강원 홍천
+Gumansan	s40	572973	372585	강원 홍천
+Gumi Civic Stadium	s70	411143	435243	경북 구미
+Gumi Korea	f73	408634	435488	경북 구미
+Gumi Korea	f73	408981	437331	경북 구미
+Gumi Korea	f73	409081	435462	경북 구미
+Gump Coffee	c80	556054	299533	서울 중구
+Gun Bar	f50	549024	275274	경기 부천
+Gun Range	s60	315315	505778	부산 부산진구
+Gunamroast	f70	316249	515885	부산 해운대구
+Gunbuk Station	s63	326023	434748	경남 함안
+Gunbuk Station	s63	326095	433605	경남 함안
+Gunbuk Station	s63	326367	434612	경남 함안
+Guneopgangbyeonyuwonji	s50	574833	400140	강원 홍천
+Gung Guesthouse 宫韩屋民宿	f80	556890	297701	서울 중구
+Gung Hanok Guesthouse	h90	557438	299139	서울 종로구
+Gungmangbong	s60	601389	341888	
+Gungmangbong	s70	589472	435555	
+Gungmangsan	s60	507777	373528	충주
+Gungsan Neighborhood Park	s50	557416	283946	서울 강서구
+Gunja Station	t70	555722	307944	서울 광진구
+Guns'Holic	c80	548370	301204	서울 서초구
+Gunsan Brothers	c60	397860	271101	전북 군산
+Gunsan Modern History Museum	s70	399066	271185	전북 군산
+Gunsan Susong Park	s60	396575	272089	전북 군산
+Guo	f52	548683	278191	경기 부천
+Guo	f62	549889	278305	경기 부천
+Guo	f70	553633	300146	서울 용산구
+Guok Tteokbokki E-Mart Gumi Branch	m80	410949	436491	경북 구미
+Gupi	f70	541113	325700	경기 광주
+Guri	f53	559451	313070	경기 구리
+Gurkha Indian Restaurant	f90	556304	298518	서울 중구
+Gurme	c70	307831	504523	부산 영도구
+Guro Hotel Oasis	h70	548333	290082	서울 구로구
+Guru café	f80	386646	459867	대구 중구
+Gurumsan Chueotang	f70	535801	270531	경기 시흥
+Gurye Gamja-tang	f70	521117	309801	경기 화성
+Guryongdeokbong	s40	588500	441195	
+Guryongpo	s70	398317	553568	경북 포항
+Gusan	s50	516416	353362	경기 여주
+Guseong Stn. GTX-A	t70	529911	310376	경기 용인
+Guseongpokpo	s50	598250	381167	춘천
+Gusman Coffee Club	f70	385617	463831	대구 수성구
+Gustare Coffee	c80	507760	304981	경기 평택
+Gusto Taco	f90	554813	292281	서울 마포구
+Gusto 강북삼성병원점	c60	556840	296778	서울 중구
+Gusttimo	f70	557054	298051	서울 종로구
+Gusugogae	s40	562277	321945	경기 남양주
+Gute Leute	c74	550950	305200	서울 강남구
+Gute Leute	c75	552548	305044	서울 강남구
+Guten Machten	c70	290977	451609	경남 거제
+Guwol Hotel	h52	544078	270832	인천 남동구
+Guylian	f72	551285	310308	서울 송파구
+Guylian Cafe	c60	556584	298209	서울 중구
+Gyeongju Guest House	h50	384232	521763	경북 경주
+Gyeongju Park-ga Gukbap	f60	315588	505851	부산 부산진구
+Gyerim Guesthouse	h70	555985	298579	서울 중구
+H2O Guesthouse	h90	556686	299504	서울 중구
+HAN River Residence & Guesthouse	h90	553598	294537	서울 마포구
+Haeng Gung Chicken Restaurant	f60	527945	301824	경기 수원
+Haeundae Beach House Guesthouse	h80	316214	516717	부산 해운대구
+Haeundae Wonjo Halmae Gukbap	f50	316326	516131	부산 해운대구
+Haha Guest House	h90	553184	297299	서울 용산구
+Hamory Guesthouse	h60	556532	300938	서울 중구
+Han Guesthouse	h80	557988	296977	서울 종로구
+Hannah Guest House	h90	148588	241649	제주
+Hanok 24 Guesthouse Gyeongbokgung	h90	557853	297023	서울 종로구
+Hanok Guesthouse 201	h60	558046	298536	서울 종로구
+Hanyang Guest House	h80	529830	283869	경기 안산
+Happiness Full Hanok Guesthouse	h50	381143	315350	전북 전주
+Happy Garden Guest House	h80	555798	298601	서울 중구
+Harbor Grill & Guest house	c60	578461	493038	강원 강릉
+Haus Guesthouse	h92	553220	299900	서울 용산구
+Hello Guest House	h70	316071	515852	부산 해운대구
+Hello Jeju Hotel and Guest House	h50	124085	256140	제주 서귀포
+Hello Stranger Guesthouse Hongdae	h70	556180	292127	서울 마포구
+Hi Guest House, Seoul Korea	h50	557435	289923	서울 마포구
+Hi Jun Guesthouse	h80	556457	292496	서울 마포구
+Hill Guesthouse 힐 게스트하우스	h70	317960	507600	부산 부산진구
+Hongdae Guesthouse Cocoonstay	h90	555709	292660	서울 마포구
+Hongdae Pencil Guesthouse	h90	556004	292546	서울 마포구
+Hongdae Style Guesthouse	h90	555746	292082	서울 마포구
+Hongsi Guesthouse 2	h70	555774	292442	서울 마포구
+Hound Hotel Gunsan	h70	398673	271630	전북 군산
+Hub Guesthouse	s50	550140	248832	인천 중구
+Hurdy Gurdy	f50	355736	511903	울산 남구
+Hwang Jang Gun	f90	386543	455543	대구 서구
+Hwaseong Guest House	h80	527942	301605	경기 수원
+Hwon Guesthouse	h80	556141	292065	서울 마포구
+I'm Green Guesthouse	h80	559228	299285	서울 종로구
+ICOS Hanok Guest House1	h90	555468	293863	서울 마포구
+IM Guest House	h6x	311726	504188	부산 동구
+Ihwa Guest House	h90	557869	296960	서울 종로구
+In Stay Guesthouse	h70	124228	256563	제주 서귀포
+Incheon Airport Guest House	h80	543911	245995	인천 중구
+Incheon Guwol Hotel Bay	h60	544417	270244	인천 남동구
+Incheon Pension Guesthouse	h60	550183	254876	인천 중구
+Incheon guest house	h90	543874	246046	인천 중구
+Indigo Guesthouse	h80	381970	315222	전북 전주
+Ipe guest house	s50	146240	231295	제주
+Island Guesthouse	h90	124911	227399	제주 서귀포
+J-Honor Guesthouse	h80	555800	298357	서울 중구
+JA Guest House	h8x	318843	508207	부산 연제구
+JAAM guesthouse	h70	309942	503175	부산 중구
+JUST BLACK GUINNESS	f70	548947	301318	서울 서초구
+Jamae Guksu	f90	150800	253239	제주 서귀포
+Jeju Gukje Gonghang	t62	149889	246948	제주 여수
+Jeju Gukje Gonghang	t62	151139	249305	제주 여수
+Jeju Masil Guesthouse	h90	149890	251361	제주 서귀포
+Jeju R Guesthouse	h90	149943	251796	제주 서귀포
+Jeju zamong Guest House 자몽자몽 & 사랑채	h60	145544	245796	제주
+Jiu Guan 旧观	f70	553826	305786	서울 성동구
+Jiwoljang Guest House	h90	554723	297916	서울 용산구
+Jm Guesthouse Hongdae	h70	555860	293527	서울 마포구
+Jo Guesthouse Incheon Airport	h60	549430	249868	인천 중구
+Jun Guesthouse	h80	555849	298583	서울 중구
+Just Guinness	f70	539674	311194	경기 성남
+Just Guinness 2	f70	551909	302075	서울 강남구
+K Guesthouse Dongdaemun Premium	h70	556370	300703	서울 중구
+K Stay Guest House	h92	556198	298846	서울 중구
+K-POP GUESTHOUSE Seoul Station	h72	555320	297459	서울 중구
+K-POP GUESTHOUSE Seoul Station	h82	556464	300710	서울 중구
+K-Stay Guesthouse Dongdaemun	h80	557141	301100	서울 종로구
+KB Star Guesthouse	h50	556081	299221	서울 중구
+KBook9 Guesthouse 韓國 首爾弘大民宿	h90	556152	292233	서울 마포구
+KORUS Guesthouse	h70	549424	249882	인천 중구
+Kevin Stay Guest House	h80	551348	311075	서울 송파구
+Khaosan Guest House	h72	556890	297701	서울 중구
+Khaosan Guest House	h72	556983	299120	서울 중구
+Kidari Guest House	h80	316154	515779	부산 해운대구
+Kim Myeongja Gulgukbap	f70	556265	297844	서울 중구
+Kimchee Busan Downtown Guesthouse	h70	309704	503101	부산 중구
+Kimchee Busan Station Guesthouse	h90	311561	503846	부산 동구
+Kimchee Haeundae Guesthouse	h90	315989	515647	부산 해운대구
+Kimchi Guest House	h83	557678	296979	서울 종로구
+Kimchi Guesthouse Jongno	h60	557646	296963	서울 종로구
+Kimchi guesthouse	h53	556077	296518	서울 종로구
+Kkodak Kkodak Guesthouse	h80	125104	256016	제주 서귀포
+KoRoot Guesthouse	h90	558732	296893	서울 종로구
+Korstay Guesthouse Seoul Station	h90	554610	297244	서울 용산구
+KozyKorea Guesthouse	h80	556479	267489	인천 서구
+Kstarstay Guesthouse	h80	555687	298270	서울 중구
+Kukje Guesthouse	h70	555792	298113	서울 중구
+Lee Kang Ga Guesthouse	h80	556018	291528	서울 마포구
+Lemon Tree Guesthouse 2	h80	122185	225269	제주 서귀포
+Lian Guesthouse	h80	555618	292580	서울 마포구
+Lighthouse Guesthouse	h70	279022	238486	전남 목포
+LittleStar Guesthouse	h70	556457	292499	서울 마포구
+Lotte Mall Gunsan	m80	397629	273849	전북 군산
+Love in Busan Guesthouse	h50	323102	508633	부산 금정구
+MAMA Guesthouse Haeundae	h90	316210	516334	부산 해운대구
+MARU Guest House Seoul Station	h70	554981	296925	서울 용산구
+ME GUSTA	c60	520322	312254	경기 화성
+MK guest house	h70	550402	295042	서울 동작구
+MTT Guest House	h80	549571	303513	서울 강남구
+Majung Haus Guesthouse	h70	555257	297572	서울 중구
+Mango Guesthouse	h60	148786	248598	제주 서귀포
+Marine Guesthouse	h60	556737	297355	서울 중구
+Matchandeul Wang Sogeum Gui	f80	310280	504000	부산 중구
+Matchandeul Wang Sogeum Gui	f80	315535	505566	부산 부산진구
+Melon Guesthouse	h50	316166	516381	부산 해운대구
+Mercy Guest House	h70	555666	292536	서울 마포구
+Midam Hanok Guesthouse	h90	558058	298641	서울 종로구
+Midpoint Guesthouse	h70	315375	506133	부산 부산진구
+Mintparadise Guesthouse Busan	h80	311312	503725	부산 동구
+Miryang Soondae Dwaeji Gukbap	f70	315355	505994	부산 부산진구
+Miryang Sundae Dwaeji Gukbap	f80	316162	516041	부산 해운대구
+Misori Guesthouse	h70	315216	292714	광주 동구
+Mokpo Norway Guesthouse	h90	279335	238516	전남 목포
+Momojeing Guesthouse	h80	384349	521441	경북 경주
+Moon Sun Guesthouse	h80	555869	298456	서울 중구
+Mr.Comma Guesthouse	h80	555897	292014	서울 마포구
+Mua Guesthouse ,무아게스트하우스	h70	463887	342220	충북 청주
+Mua Hanok Guesthouse	h90	340552	338510	전북 남원
+Murmur de Gusto	f90	558610	303069	서울 성북구
+My Little Guesthouse	h80	556167	291987	서울 마포구
+Myeongdong Artmonstay Guest House	h70	555745	298528	서울 중구
+N Guest House Itaewon, Seoul	h80	553231	299312	서울 용산구
+NJoy Guesthouse	h70	555441	296854	서울 중구
+Namdaemun Guesthouse	h80	555770	298006	서울 중구
+Namsan Guesthouse	h90	555795	298460	서울 중구
+Namsan Loft Guesthouse	h50	555128	296821	서울 중구
+Namu Guesthouse	h60	556188	292053	서울 마포구
+Nanu Guesthouse Black	h70	555535	292997	서울 마포구
+Natzam guest house	h70	556519	292155	서울 마포구
+NeaRest Guesthouse	h60	382039	314685	전북 전주
+Neutinamu Guksu	f70	562119	292625	서울 은평구
+New Sun Guesthouse Myeongdong	h70	555817	298129	서울 중구
+Niurou Mian Guan Zi	f70	315321	505964	부산 부산진구
+Nol Guest House	h50	309953	502755	부산 중구
+Nonstop GUEST HOUSE	h70	556096	292425	서울 마포구
+Nueh Guesthouse	h80	556179	292556	서울 마포구
+Nungmaru Guesthouse	h90	555885	298531	서울 중구
+OG Guesthouse	h80	313909	505860	부산 동구
+OH BLUE Guest house	h80	555857	292192	서울 마포구
+Oasis Guesthouse	h90	555444	292865	서울 마포구
+Omokdae Dalbeach Guesthouse	h80	381426	315443	전북 전주
+One Minute Guesthouse	h70	556931	298412	서울 중구
+Onna Guesthouse	h72	386911	458759	대구 중구
+Orange Guesthouse	h80	555485	291885	서울 마포구
+Orbit Cafe and Guest House	c80	555955	292400	서울 마포구
+Pan Guesthouse	h80	387180	458950	대구 중구
+Papaya Guesthouse	h70	147168	291700	제주 서귀포
+Park Avenue Guest House	h80	556245	292293	서울 마포구
+Patio59 Guesthouse	h50	555500	291601	서울 마포구
+Philstay Guesthouse	h62	556599	299300	서울 중구
+Philstay Guesthouse	h72	556034	298459	서울 중구
+Pine tree beach Guest house	h60	577446	493948	강원 강릉
+Pizza Big Gumi	f50	412015	438776	경북 구미
+Red Guesthouse	h90	555839	298478	서울 중구
+Red Stone Guest House	h70	555979	291988	서울 마포구
+Roi Guest House	h70	556306	292399	서울 마포구
+SOSO Guest House	h80	464184	230454	충남 태안
+SP Guesthouse	h70	553543	299247	서울 용산구
+SUM Guesthouse Gyeongju	h80	384695	521571	경북 경주
+Saemaul Gupanjang	m70	567308	308343	서울 노원구
+Seasee Guesthouse	h70	315141	511668	부산 수영구
+Seochon Guest House	h90	557905	297064	서울 종로구
+Seogam Salt Gui Konkuk U	f70	554092	306701	서울 광진구
+Seoul Dalbit Dongdaemun Guesthouse	h90	557190	301453	서울 종로구
+Seoul Gil Guesthouse	h60	550775	295239	서울 동작구
+Seoul Guesthouse	h73	557463	301638	서울 종로구
+Seoul Guesthouse	h93	556850	298898	서울 중구
+Seoul Mom Guesthouse	h90	556685	299406	서울 중구
+Seoul Station Guesthouse	h60	556076	296500	서울 중구
+Seoul Station SS Guesthouse	h50	555156	296911	서울 중구
+Seoul Sweet Guesthouse	h40	555811	292001	서울 마포구
+Seoul Taiwan Guesthouse	h80	555815	298006	서울 중구
+Seoul Tower Family Guesthouse	h70	554407	297364	서울 용산구
+Seoul forest guesthouse	h70	554702	304274	서울 성동구
+Sichan's Guest House	h80	290438	427447	고성
+Sichan's Guest House	h80	297280	432400	경남 고성
+Sinsa Residence & Guesthouse	h70	551749	301773	서울 강남구
+Sinseoldong guesthouse	h60	556890	297701	서울 중구
+Sinseoldong guesthouse	h60	557642	302481	서울 종로구
+Sky Cycle Guest House	h40	554784	294296	서울 마포구
+Sky Guesthouse	h60	551290	291426	서울 영등포구
+Sky Island Guest House In Nampo	h80	309985	503538	부산 중구
+Slow Citi Guest House	h90	125059	256046	제주 서귀포
+Smokehouse Gueok	f80	127078	227839	제주 서귀포
+So Sun Jae Guesthouse	h70	558044	298575	서울 종로구
+Sokcho & Guest House	h80	620460	459202	강원 속초
+Sokcho Guest Pension	h70	625566	456129	강원 고성
+Sokcho Sutbul Saengseon Gui Eos	f70	621133	459406	강원 속초
+Soo Guesthouse Myeongdong	h90	555896	298644	서울 중구
+Soo Song Guest House	h90	557304	298110	서울 종로구
+Soonbae Sundae Guk	f70	548273	289597	서울 구로구
+Sophia Guest House	h60	557792	298118	서울 종로구
+Sophia Hanok Guesthouse	h90	557885	298183	서울 종로구
+Sous Le Gui	f70	550431	300409	서울 서초구
+Star guest house	h60	126137	241213	제주 서귀포
+Suji Guesthouse	h70	149024	243985	제주
+Sum Guesthouse Busan Nampo	h60	309880	503403	부산 중구
+Sumi Guesthouse Haeundae	h50	316248	516288	부산 해운대구
+Sunnyhill Guesthouse Hongdae	h90	556250	292129	서울 마포구
+Supia Guesthouse	h90	558090	297164	서울 종로구
+TJ Guesthouse	h50	155444	280945	제주
+The DADA Guest House	h90	556004	298599	서울 중구
+The Gundam Base	m70	539285	311204	경기 성남
+The Halal Guys	f73	553458	299492	서울 용산구
+The Halal Guys	f83	553551	298978	서울 용산구
+The Halal Guys	f90	550179	302464	서울 강남구
+The Halal Guys	f90	555685	292334	서울 마포구
+The Halal Guys	f93	555886	299989	서울 중구
+The Kidz by Home From Gui	f70	553448	298789	서울 용산구
+The Maruji Guesthouse	h80	556165	292023	서울 마포구
+The Park Guest House	h80	315474	511787	부산 수영구
+The Queen's Guard	f90	557540	299145	서울 종로구
+The Whitetail Guesthouse	h40	556519	292248	서울 마포구
+Time Guesthouse	h40	556238	292351	서울 마포구
+Todaki Hanok Guesthouse	h70	558312	298705	서울 종로구
+Top Guest House	h72	555277	296697	서울 중구
+Top guest house in seoul	h70	555275	296698	서울 용산구
+Triangel Guesthouse	h80	555644	293037	서울 마포구
+Ttowa Gukbap 또와국밥	f70	128199	272086	제주 서귀포
+Twin Panda Guesthouse	h80	555486	292651	서울 마포구
+Twin Rabbit Guesthouse	h90	556061	292256	서울 마포구
+Twins Guesthouse	h90	555738	292199	서울 마포구
+Uja Guesthouse	h80	555020	291795	서울 마포구
+Urbanwood Guesthouse	h90	555570	292686	서울 마포구
+Vesta Busan Guesthouse	h70	316753	511846	부산 수영구
+Vesta Guesthouse	h50	385137	457540	대구 남구
+Villa Guerrero	f90	551195	305279	서울 강남구
+Vine Guesthouse	h80	558208	297098	서울 종로구
+Viva Gusto	f70	316888	516973	부산 해운대구
+We Guest House	h50	316063	515882	부산 해운대구
+Welcome Busan Guesthouse 웰컴부산	h80	311954	504160	부산 동구
+Welcome Guesthouse	h80	555819	298385	서울 중구
+Welcome guest house	h90	527449	305251	경기 수원
+Well Plus Guest House	h70	555844	298573	서울 중구
+Windroad & Flower Guesthouse	h70	558430	299659	서울 종로구
+Wonnie's guest house	h50	556022	292205	서울 마포구
+Wow Hills Guest House	h80	555214	292664	서울 마포구
+YE'4 Guesthouse	h92	556751	291962	서울 마포구
+YE'4 guest house-예포	h90	556751	291962	서울 마포구
+YOLO Guest House	h90	555900	298550	서울 중구
+Yeha Guesthouse	h90	149941	251748	제주 서귀포
+Yehadoye Guesthouse	h90	557435	298503	서울 종로구
+Yellow Submarine Guesthouse	h70	556117	292389	서울 마포구
+YeonDang Guesthouse	h90	558243	298694	서울 종로구
+Yesjun Guesthouse	h90	150850	247076	제주 여수
+Yong stay guesthouse	h70	149453	249314	제주 가시버
+Yoo's Home Guest House	h70	557647	299072	서울 종로구
+You&I Guesthouse	h80	149972	252918	제주 성남
+Yukjeon Gukbap	f70	555611	292561	서울 마포구
+Yukjeon Gukbap	f70	557043	298500	서울 종로구
+Yukjeon Gukbap	f70	563634	302331	서울 강북구
+Yun Guesthouse	h70	555804	298467	서울 중구
+ZZZIP Guesthouse	h90	554751	291492	서울 마포구
+Zibro H Guesthouse	h70	556400	291869	서울 마포구
+coffine gurunaru	c50	573783	304517	경기 의정부
+gublang	f70	149744	252741	제주 성남
+guesthouse yacht	h60	553539	299227	서울 용산구
+gusu	f70	554762	312466	서울 강동구
+gut office coffee	c60	387141	458906	대구 대구
+gute Leute	c74	550765	303428	서울 강남구
+gute Leute central kitchen	c70	554253	305825	서울 성동구
+guui	f60	553805	308885	서울 광진구
+mira guesthouse	h50	150761	250844	제주 서귀포
+sous le gui	f70	553591	300034	서울 용산구
+stay550 Gumi	c90	411653	434972	경북 구미
+ตะวันแดงgumi	s76	412093	435432	경북 구미
+갓골예원게스트하우스, Gotgol Guesthouse	h80	455726	268525	충남 홍성
+걸리버스 Gullivers	c60	537990	280299	경기 시흥
+게스후 카페181 Guess Who Cafe181	c80	315074	511591	부산 수영구
+구덕레코즈 Gudeok Records	m70	311334	501569	부산 중구
+구암산방 Guamtemple	s60	551205	352721	경기 양평
+구테로이테 gute Leute	c90	551759	303967	서울 강남구
+기로에 Guiroe	c90	557624	299052	서울 종로구
+노을민박 Guest house	h70	257420	259801	전남 해남
+만월도 Guesthouse & Cafe	c90	596958	476035	강원 양양
+블루클리프 bluecliff guest House	h60	132496	283812	제주 서귀포
+안동게스트하우스Andong Guest House STAY	h80	454640	473412	경북 안동
+에노떼까구스토 enoteca gusto	m90	315845	506467	부산 부산진구
+제2롯데월드 Guylian Cafe	c70	551312	310318	서울 송파구
+카노푸스 Canopus Hanok GuestHouse	h90	124274	241947	제주 서귀포

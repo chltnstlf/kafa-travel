@@ -1,0 +1,6 @@
+Casey Main DFAC	f70	592155	306386	경기 동두천
+D First	f60	384172	468171	대구 수성구
+D Flower	m5x	553874	298805	서울 용산구
+D.forest	s60	573608	366260	강원 춘천
+Fourbarrel DF	c90	554427	304436	서울 성동구
+Provider Grill DFAC	c50	496450	303918	경기 평택

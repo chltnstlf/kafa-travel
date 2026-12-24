@@ -1,0 +1,38 @@
+B.필라테스studio	s80	554777	283588	서울 강서구
+Book Ikda	m70	555560	292645	서울 마포구
+Damsot Ikseon	f70	557305	298959	서울 종로구
+Flipper’s Ikseon	f80	557316	299023	서울 종로구
+Gio Cucina Ikseon	f80	557368	299004	서울 종로구
+Hanok Langsom Ikseon	c70	557319	298983	서울 종로구
+I Kin Ye	c70	520751	306149	경기 화성
+IKEA	m70	554570	322201	경기 하남
+IKEA 이케아	m80	554573	306581	서울 성동구
+IKOVOX COFFEE STUDIO	c72	552905	292213	서울 영등포구
+IKSEON HOUSE	c70	557785	298583	서울 종로구
+Ikhofi	c60	385799	524660	경북 경주
+Ikoi	c70	553610	300050	서울 용산구
+Ikovox Coffee	c70	531283	307879	경기 용인
+Ikovox Coffee	c70	537929	266132	인천 연수구
+Ikovox Coffee	c90	519766	344626	경기 이천
+Ikovox Coffee Studio	c72	552124	302222	서울 강남구
+Ikovox Coffee Studio	c72	552155	292290	서울 영등포구
+Ikovox Coffee Studio	c72	553395	299590	서울 용산구
+Iksan Business Tourist Hotel	h50	393038	294978	전북 익산
+Iksan Grand Palace Hotel	h90	393026	294466	전북 익산
+Iksan Jewelry Museum	s70	359310	361500	
+Iksan Public Stadium	h50	392287	294704	전북 익산
+Iksan Station	t70	394164	294579	전북 익산
+Ikseon Banju	f90	557366	299028	서울 종로구
+Ikseon Chwihyang	f70	557361	298948	서울 종로구
+Ikseon-dong Yeonriji	f80	557417	298972	서울 종로구
+Iktus	f70	556348	299126	서울 중구
+Otc Coffee Ikseon	f70	557392	298897	서울 종로구
+Roll in Ikseon	f60	557430	298976	서울 종로구
+Sakeria Ikkon	f90	552656	303584	서울 강남구
+Terra Flower Ikebana School & Shop	m70	548418	302972	서울 서초구
+Wooz Bakery Ikseon	f80	557408	299007	서울 종로구
+iki coffee	c70	295146	350070	전남 순천
+아이기뻐 iKeeper	c70	550272	276769	경기 부천
+이키가이 IKIGAI	f70	554092	304852	서울 성동구
+제철 맞은 김밥 팝업	f70	557712	298514	서울 종로구
+하루엔 Japanese Ikazaya	f70	288858	462446	경남 거제

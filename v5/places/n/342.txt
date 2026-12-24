@@ -1,0 +1,360 @@
+1080 Kalguksu	f80	150035	251772	제주 서귀포
+Akii Kappo	f60	148476	248871	제주 청주
+Bakso Rindu Kampung	f90	553384	299345	서울 용산구
+Bando Katsu	f70	551425	310439	서울 송파구
+Bona Kava	f70	501850	328560	경기 안성
+Cafe Kairos	c70	448373	325919	세종 공주
+Cafe Kaka	c70	555676	290286	서울 마포구
+Cafe kapka	c70	548901	299538	서울 서초구
+Caffe Kampleks	c70	550513	306305	서울 강남구
+Camp Walker Katusa Snack Bar	f60	383820	459179	대구 남구
+Cheongmyeong Kalguksu	f70	525460	307330	경기 수원
+Chris Kang	f80	537259	296381	경기 안양
+Chupungryeong Kal Samgyeopsal	f70	552595	303822	서울 강남구
+Crazy Katsu	f90	555043	290972	서울 마포구
+Dooson Kalguksoo	f70	559417	261439	인천 서구
+Durst Kamel	f50	556141	292641	서울 마포구
+Eric Kayser	f50	556453	297817	서울 중구
+Gyeongju Restaurant Tiger Katsu	f70	383774	520936	경북 경주
+Haku The Kappo	f90	310010	502979	부산 중구
+Hanla Katusa Snack Bar	f70	496744	303410	경기 평택
+Helen Kaminski Korea	m80	552302	304773	서울 강남구
+Holiday Karaoke Club	f60	462404	343286	충북 청주
+Holiday Thai clup karaoke	f70	453044	336746	세종 청원
+Hometown Katsu Cheongsapo Branch	f70	316079	519169	부산 해운대구
+Hoshi Katsu	f70	555490	297211	서울 중구
+Hotel Karak	h90	549379	311893	서울 송파구
+Hwangsaengga Kalguksu	f70	546592	243210	인천 영종구
+Ilsan Kaiser	h50	567555	275114	경기 고양
+Jeju Kal Hotel Sky Lounge	f70	150594	252617	제주 서귀포
+K Top Pcbang & Coin Karaoke	c70	546906	290241	서울 금천구
+K'al-san	s60	478751	225417	
+K'al-san	s60	567388	467761	강원 평창
+K-Arts space	s72	556890	297701	서울 중구
+K-Arts space	s72	557621	298180	서울 종로구
+KAARE KLINT The Cafe	c70	555566	292783	서울 마포구
+KAFE	c82	549189	299004	서울 서초구
+KAFE TONE. coffee&bake	f90	555924	290800	서울 마포구
+KAI Aerospace Museum	s50	307167	406312	경남 사천
+KAIKAI	f50	540564	297237	경기 안양
+KAISAN	f70	575667	486967	강원 강릉
+KAIST Brand Shop	m70	436746	336124	대전 유성구
+KAIST Faculty Club	f80	436931	336340	대전 서구
+KAIST 교수회관	f70	437452	336484	대전 유성구
+KAIST 노천극장	s80	437086	335792	대전 유성구
+KAIST 북카페	c70	436961	336276	대전 유성구
+KAIST 사랑관	h60	437374	335837	대전 유성구
+KAIST 서측식당	f70	436664	336060	대전 유성구
+KAIST 수영장	s70	437200	336343	대전 유성구
+KAIST 오리연못	s70	436800	336262	대전 유성구
+KAIST 정문	s70	436606	336382	대전 유성구
+KAIST 지혜관	h60	437584	335859	대전 유성구
+KAIST 쪽문	s70	436424	335870	대전 유성구
+KAIST 학사식당	f80	437388	335895	대전 유성구
+KAIST 희망관	h70	436816	335646	대전 유성구
+KAKAO FRIENDS	m70	539317	311190	경기 성남
+KAKAO FRIENDS	m70	550494	300329	서울 서초구
+KAKAO Friends	m70	556337	298156	서울 중구
+KAKIBAUM	f90	553178	297274	서울 용산구
+KAL Lounge	f60	317073	494788	부산 강서구
+KAL Lounge	f80	150740	249320	제주 여수
+KAL Prestige Lounge	f82	545617	244555	인천 중구
+KAL Prestige Lounge	f82	546609	243349	인천 중구
+KAL 아파트	s80	559429	270094	인천 서구
+KAL 캐터링 센터	f70	548112	244857	인천 중구
+KAM BROS	f92	508081	305177	경기 평택
+KAM BROS	f92	508654	304900	경기 평택
+KAMONG	c70	549103	300859	서울 서초구
+KAMOTO	m50	556504	298177	서울 중구
+KANTO CAFE	f90	554359	305162	서울 성동구
+KAOKAO	f50	554878	291448	서울 마포구
+KAPER studio	m50	554211	305537	서울 성동구
+KAPPO TANO	f60	549758	299858	서울 서초구
+KARY MARKET SINSA	m70	552353	302266	서울 강남구
+KATE FARM	s50	136552	274241	제주 서귀포
+KATSU8	f70	550392	300618	서울 서초구
+KATSUP	f90	555633	293535	서울 마포구
+KATTO	c70	552487	296206	서울 용산구
+KATUSA Snack Bar	f72	383795	459203	대구 남구
+Ka San Do	f70	558091	300421	서울 종로구
+Ka-san	s50	448555	410973	경북 상주
+Kaare Klint the Cafe	c60	532466	311660	경기 용인
+Kabo Hotel	h90	499317	311304	경기 평택
+Kabojung Kalbi	f90	527445	302816	경기 수원
+Kac 한국공항공사 항공지원센터	t70	556092	279856	서울 강서구
+Kac 한국예술원 실용무용예술계열	f60	556021	296372	서울 서대문구
+Kachi Seoul	f72	556478	298175	서울 중구
+Kachi Seoul	m72	558357	298282	서울 종로구
+Kado & Kado	c70	383840	520992	경북 경주
+Kadok-san	s50	526612	497945	
+Kadŏk-san	s70	594050	361231	
+Kae-gogae	s40	565306	401305	
+Kae-gogae	s70	471722	519222	
+Kae-orum	s60	142250	277112	제주 서귀포
+Kaebaktal-san	s60	353751	460888	밀양
+Kaegumsan	s60	311945	285250	광주 서구
+Kaegun-san	s50	544862	352473	경기 양평
+Kaeguri-san	s50	372611	426112	경북 고령
+Kaejwa-san	s50	325056	514584	부산
+Kaemimok	s50	140001	253387	제주
+Kaemŏri-san	s50	438710	346979	대전 동구
+Kaengbyeon-san	s60	427361	372112	
+Kaewor-orum	s60	142667	261224	제주
+Kafe	c8x	429568	332298	대전 서구
+Kafe Apothecary	c90	556614	301700	서울 중구
+Kafe Drei	c90	554067	306709	서울 광진구
+Kafe Mari	c60	551428	303754	서울 강남구
+Kafe Piknic	c72	555460	296916	서울 중구
+Kafe Piknic	c82	555688	297801	서울 중구
+Kafe Riff	c70	451563	325785	세종 연기
+Kafe Riff	c70	540531	262787	인천 연수구
+Kafe Riff	c70	555881	282870	서울 강서구
+Kafe Riff	c90	544662	270383	인천 남동구
+Kafe187querencia	c80	549347	298239	서울 동작구
+Kafe1988	c80	556676	298833	서울 중구
+Kafebergen	c80	553306	290498	서울 영등포구
+Kaffe KIWA	c90	578593	491636	강원 강릉
+Kaffe The Bling	c70	550771	303255	서울 강남구
+Kaffee Heintz	c70	480076	310274	충남 천안
+Kaffee Tasse	c50	559156	304884	서울 동대문구
+Kaffee Und	c70	385861	460546	대구 중구
+Kaffee verre	c70	401310	535626	경북 포항
+Kafferep	c90	550647	311304	서울 송파구
+Kafé Wave	c80	435436	336528	대전 서구
+Kagdb	f70	559759	293162	서울 은평구
+Kagong-san	s50	240751	255972	
+Kagyongji-gogae	s40	656666	434722	
+Kahak-san	s70	215361	265723	전남 완도
+Kahve	c80	554505	295423	서울 마포구
+Kainan sa Hyewha	f60	558612	300127	서울 종로구
+Kairos	c80	436233	334852	대전 유성구
+Kairos Organic Cafe	c70	144918	240016	제주
+Kaisen	f92	550351	300971	서울 서초구
+Kaist Icc 문지생활관	h90	439484	339952	대전 유성구
+Kaist University	s70	559284	304616	서울 동대문구
+Kaist 궁동아파트	h60	436442	335235	대전 유성구
+Kaist 기혼자기숙사	h60	436920	335631	대전 유성구
+Kaist 화암기숙사	h80	440806	338171	대전 유성구
+Kai’s	f7x	386205	459762	대구 중구
+Kajae-san	s50	487834	305861	충남 아산
+Kajae-san	s60	443333	329388	세종
+Kajang-gol	s70	433305	371834	
+Kajang-gol	s70	436000	353110	
+Kaje-san	s50	399121	408286	
+Kaje-san	s60	486500	229028	충남 태안
+Kak-kol	s60	431861	360556	
+Kak-san	s40	294195	406000	경남 사천
+Kaka's PUB	f50	314568	291747	광주 동구
+Kakao Friends	m60	564662	289410	경기 고양
+Kakao Friends	m70	551786	290541	서울 영등포구
+Kakao Friends Pop Up Store	m60	315686	505663	부산 진구
+Kakao Friends Pop-up Store	m50	386606	459226	대구 중구
+Kakao Friends Shop	m70	309913	503165	부산 중구
+Kakao Friends Store	m80	551374	310383	서울 송파구
+Kakho-san	s60	406250	384499	
+Kakkol-san	s70	475528	289166	충남 아산
+Kakpong-san	s50	399333	433723	경북 칠곡
+Kaksong-san	s50	328723	498834	경남 김해
+Kal Lounge	f70	555860	280325	서울 강서구
+Kal-gogae	s60	421778	372944	충북 영동
+Kal-gogae	s60	531417	333416	경기 광주
+Kal-san	s70	406334	524722	경북 경주
+Kal-san	s70	483611	251416	충남 서산
+Kal-san	s70	495278	319250	충남 천안
+Kalah Korea	s50	550563	310491	서울 송파구
+Kalgi-san	s70	411667	362806	
+Kali	f90	558223	300164	서울 종로구
+Kalisco 논공휴게소	s80	376473	440281	대구
+Kalk'imegi-san	s70	487445	296805	충남 아산
+Kallyong-gogae	s40	450944	392250	상주
+Kalm	c70	555574	290501	서울 마포구
+Kalma-san	s50	355611	414417	경남 합천
+Kalma-san	s60	274833	239306	전남 영암
+Kalma-san	s70	336056	444723	경남 함안
+Kalmi-bong	s60	458695	531722	
+Kalmi-bong	s70	358722	327750	전북 임실
+Kalmi-bong	s70	370917	320972	
+Kalmi-bong	s70	385945	336055	
+Kalmi-bong	s70	551667	460612	
+Kalmi-bong	s70	567583	488805	
+Kalsŏn-san	s70	402584	358723	대전 유성구
+Kam	c90	536965	272654	경기 시흥
+Kama-bong	s70	483750	231417	서산
+Kamak-san	s60	489612	370973	서울 강동구
+Kamak-san	s70	522833	414194	충북
+Kamak-san	s72	358993	391835	경남 거창
+Kamak-san	s72	359528	392777	경남
+Kamakkol-san	s60	480501	225362	
+Kamaleu	f80	553518	299269	서울 용산구
+Kamar Coffee Roasters	c50	555881	291202	서울 마포구
+Kambae-san	s50	519001	309084	경기 화성
+Kambang-san	s50	303083	246194	
+Kambong-san	s60	434446	274246	
+Kamdim-san	s50	321361	518057	부산 해운대구
+Kame House	h70	553374	299268	서울 용산구
+Kami:n	c70	539068	299503	경기 의왕
+Kamino 704	c50	315385	277153	광주 광산구
+Kamnamu-gol	s70	428833	353223	충북 옥천
+Kamnamu-gol	s70	429750	376221	
+Kamo	c7x	539419	310923	경기 성남
+Kamograph Cafe	c72	550606	303007	서울 서초구
+Kamograph Cafe	c72	550696	302177	서울 서초구
+Kampungku Malaysian Cuisine	f90	555902	298601	서울 중구
+Kamt'u-bong	s60	427722	300084	충남 부여
+Kamt'u-bong	s70	355222	350917	
+Kanabee Flower	m80	549485	302866	서울 강남구
+Kanchanjangha Restaurant & Shelter	s70	383485	313381	전북 전주
+Kanda Soba Haeundae Branch	f70	316126	516012	부산 해운대구
+Kandae-san	s50	534341	509672	강원 삼척
+Kandae-san	s60	482667	252584	충남 서산
+Kang Ho-dong Chicken 678	f50	466698	347897	충북 청주
+Kang-Guk	c90	541160	325600	경기 광주
+Kangch'on-san	s60	340166	304834	
+Kangol Cafe	f80	554915	291935	서울 마포구
+Kangt'ŏ-san	s50	480001	264973	당진
+Kangwon Land High 1 Resort	h70	521280	482143	강원 정선
+Kangwonland Resort Jeongseon	h60	521265	482113	강원 정선
+Kangwonok	f70	579152	491523	강원 강릉
+Kanihouse	f60	485560	295300	충남 아산
+Kanilab	f90	552027	303105	서울 강남구
+Kankan Espresso	c70	556681	296314	서울 서대문구
+Kanrai-ho	s50	305666	500611	부산 서구
+Kansai Oden	f90	549820	303526	서울 강남구
+Kansai Udong	f70	311536	504083	부산 동구
+Kansushi-칸스시	f60	319955	505729	부산 동래구
+Kanten	f80	562571	307574	서울 노원구
+Kantin	f80	553721	308264	서울 광진구
+Kantina	f90	552289	297331	서울 용산구
+Kanto-san	s60	247445	246583	
+Kanŭn-gol	s70	405472	365749	
+Kanŭn-gol	s70	427305	371583	
+Kanŭn-gol	s70	440583	362472	
+Kanŭn-gol	s70	441278	368194	
+Kanŭn-gol	s72	434445	353166	
+Kanŭn-gol	s72	435472	352416	대전 동구
+Kaojai	f70	556715	298710	서울 중구
+Kaojak-kogae	s40	613556	402944	
+Kapekong	c50	537349	312025	경기 성남
+Kapekong	c80	555737	307699	서울 광진구
+Kapemong	c50	549750	270563	인천 부평구
+Kapha-san	s50	436746	327721	대전 유성구
+Kappa Sushi	f50	315556	506153	부산 진구
+Kappo Akii	f90	549402	299470	서울 서초구
+Kappo Akii	f92	552300	303624	서울 강남구
+Kappo Akii Samsung	f80	550883	306454	서울 강남구
+Karae-gol	s60	414500	365389	
+Karae-gol	s60	429167	366972	
+Karae-gol	s60	432527	353556	
+Karae-gol	s70	423111	526278	
+Karae-gol	s70	506833	513944	
+Karae-jae	s70	472750	518500	
+Karak-kongwon	s60	549735	312439	서울 송파구
+Karaoke tình nồng 2	s70	556562	300649	서울 중구
+Kare Katsu	f70	556465	298148	서울 중구
+Karen	f70	520013	309802	경기 화성
+Karen Teppanyaki	f70	309803	503612	부산 중구
+Kari	f90	537052	310649	경기 성남
+Kari-bong	s60	609362	434222	
+Karl	f60	548323	290287	서울 관악구
+Karma Coffee	c70	155626	280107	제주
+Karma Izakaya	f60	555877	298181	서울 중구
+Karu-gogae	s40	477751	226583	
+Kasalong	f80	547938	292754	서울 관악구
+Kasam Restaurant	f90	549828	319974	경기 광주
+Kasen	c70	620207	458953	강원 속초
+Kaso Miya	f70	539067	309061	경기 성남
+Kasong-san	s60	490612	263917	충남 당진
+Kata 카타	f70	546707	313985	경기 성남
+Kataomoi 片思い	f70	554685	304666	서울 성동구
+Katchanggol-chae	s50	580528	434055	
+Kate N Cake	f60	555475	291807	서울 마포구
+Kate's Coffee House	c70	563669	321408	경기 남양주
+Kathy Pub	f90	550391	302554	서울 강남구
+Katl도끼던지기	s70	540165	272182	인천 남동구
+Kato	f60	314057	291618	광주 남구
+Katsu Jinok	f70	544527	315823	경기 성남
+Katsu Mama	f80	316524	516874	부산 해운대구
+Katsu Monster	f70	556098	292574	서울 마포구
+Katsu Odo	f60	548245	291341	서울 관악구
+Katsu Swiss	f70	556177	292464	서울 마포구
+Katsumoto	f70	555837	292451	서울 마포구
+Katsura	f70	559759	308928	서울 중랑구
+Katsuwa	f90	555526	292700	서울 마포구
+Katsuya	f90	556784	298163	서울 중구
+Katsuya Base Chow Hall	f70	496056	303912	경기 평택
+Katsuyo	f70	556097	292526	서울 마포구
+Katusa Snack Bar	f6x	552473	297617	서울 용산구
+Katze	c70	555735	294741	서울 서대문구
+Kauf Roasters	c90	555631	291581	서울 마포구
+Kaufff	c80	555139	293726	서울 마포구
+Kaum-san	s50	321333	232527	
+Kauri	f90	553947	299775	서울 용산구
+Kawabata	f80	317307	511927	부산 해운대구
+Kawain	f50	317960	507600	부산 부산진구
+Kawakatsu	f92	555471	291617	서울 마포구
+Kawakatsu Hapjeong	f90	555152	291742	서울 마포구
+Kaya-san	s60	382210	411793	대구
+Kaya-san	s70	296222	370029	전남 광양
+Kaya-san	s70	470417	260916	충남 서산
+Kleines Kaffee Haus	f80	385990	457752	대구 중구
+Kyoto Katsugyu	f60	550883	305853	서울 강남구
+Lee Kang Ga Guesthouse	h80	556018	291528	서울 마포구
+Minimale Kaffeeröster	c72	549526	301414	서울 서초구
+Moda Thai Club & Karaoke	f70	384197	449050	대구 달서구
+NETZ kaffeehaus	c80	556273	299619	서울 중구
+Omma Kalguksu	f70	551150	309374	서울 송파구
+Oyatt Katsu	f90	557361	298323	서울 종로구
+PALMI JOGAE KALGUKSU	f70	551669	288931	서울 영등포구
+Pad ka paw 팟카파우	f90	554512	298497	서울 용산구
+Pado Katsu	f70	316028	516647	부산 해운대구
+Patrick Kaffe Hus	c70	387356	459101	대구 대구
+Pho Kai	f70	537748	311581	경기 성남
+Port of Kamcheon	s70	307579	499395	부산 사하구
+Rindu Kampoeng	f60	316366	497933	부산 사상구
+Saljjagi Shabu Shabu Kalguksu	f70	319674	505979	부산 동래구
+Shin Kal	f70	311762	504145	부산 동구
+Songak Karting 송악카트체험장	s80	120652	228978	제주 서귀포
+Sushi Kawa	f70	548316	304466	서울 강남구
+Takitate Kamaba	f70	552183	304260	서울 강남구
+The Kangaroo Cafe	c60	463729	348981	충북 청주
+The Kara	f80	538658	312109	경기 성남
+Vete Katten	f90	558369	298129	서울 종로구
+Vols Kafe’	c90	125337	244250	제주 서귀포
+Warung Indonesia Kartini	f70	532858	278956	경기 안산
+Wunder Kaffee	c60	387575	463935	대구 동구
+Yakitori Kantan	f70	528729	301350	경기 수원
+instant kafé	c50	387198	459750	대구 중구
+kaffee haus haebangchon	c80	554643	298431	서울 용산구
+kaffeine	f70	554489	292545	서울 마포구
+kafé 1-88	c60	554491	298504	서울 용산구
+kag coffee	c80	551516	310251	서울 송파구
+kaisenclub	f80	552661	303493	서울 강남구
+kaldi	f90	560425	303118	서울 성북구
+kamome 카모메 대구동성로점	f70	386567	459583	대구 중구
+karimoku	m70	564085	293789	서울 은평구
+kayane	c70	554518	304861	서울 성동구
+minimale kaffeeröster YEOKSAM	c90	550228	303548	서울 강남구
+minimale rösterei & kaffeebar	c80	549246	301233	서울 서초구
+sando kafe	c70	554598	304347	서울 성동구
+ร้าน Look chin mai ka ฮงแด	f70	555258	292163	서울 마포구
+갓포 카린｜Kappo Karin	f80	552548	303881	서울 강남구
+곤카츠 GON KATSU	f70	554632	304491	서울 성동구
+교토카츠규 Kyoto Katsugyu	f50	557199	318468	경기 하남
+꼬치집카약 Kayak	f90	388457	455558	대구 대구
+돈카츠 건대점 Katsuya.Kondae	f80	554239	307163	서울 광진구
+돈카츠 서현 Katsuya.Seohyeon	f50	538506	312270	경기 성남
+매니아스트리트케이 Mania Street Kay	f70	553603	296053	서울 용산구
+서귀포 KAL호텔	h90	124639	258161	제주 서귀포
+수n바리스타	c70	481027	379342	충북 괴산
+숯향	f80	478805	299262	충남 아산
+숲안	f90	476922	327138	충남 천안
+어메이징카츠 Amazing Katsu	f70	435070	338171	대전 서구
+유 가 네 Chicken Kalbi	f50	492055	305737	충남 아산
+인천국제공항 KAL Prestige Class Lounge	f70	545087	245338	인천 중구
+카마 KAMA	f90	315843	505520	부산 부산진구
+카이스트 풀빛마루 KAIST Pulbitmaru	f60	434640	340099	대전 유성구
+카이스트 풀빛마루 KAIST Pulbitmaru	f70	437424	335987	대전 유성구
+카쯔야 KATSUYA	f70	550210	302598	서울 강남구
+카페 라이츠 Kafe Wrights	c70	553953	306960	서울 광진구
+포천 몽’s커피	c50	589490	320001	경기 포천
+한두기칼국수 Handugi Kalguksu	f80	151509	251765	제주 서귀포

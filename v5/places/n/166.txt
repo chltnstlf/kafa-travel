@@ -1,0 +1,9 @@
+EK Cafe	c70	547148	302947	서울 서초구
+Ekonomy Haeundae Guesthouse	h90	316239	515908	부산 해운대구
+Ekonomy Hotel	h9x	412826	433413	경북 구미
+Ekonomy Hotel Incheon	h90	551852	272626	인천 부평구
+Ekonomy Hotel Mokpo	h62	279360	238901	전남 목포
+Ekonomy Hotel Mokpo	h62	280512	236935	전남 목포
+Ekonomy Hotel Myeongdong Central	h90	556406	298525	서울 중구
+Ekonomy Hotel Myeongdong Premier	h70	556128	298444	서울 중구
+낯익다	c70	557353	299066	서울 종로구

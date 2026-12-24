@@ -60,6 +60,7 @@
       /* 처음이면 이름표를 만들고, 있으면 그 이름표로 들어감. 비밀번호는 관리자만 */
       async signUp(v) { const r = await call('enter', { cohort: v.cohort, squadron: v.squadron, name: v.name, code: v.code, key: v.password ? await lock(v) : null }); await forget(); hold(r.t); await recall(); return this.me = r.me; },
       async signOut() { await call('logout').catch(e => console.warn('logout', e)); await forget(); this.me = null; },
+      async openLink(url) { return (await call('link', { url })).url; }, /* 지도 앱의 짧은 링크가 가리키는 주소 */
       async setSquadron(n) { return this.me = await call('squadron', { squadron: n }); },
       async leave() { await call('leave'); await forget(); this.me = null; },
       async feed() {

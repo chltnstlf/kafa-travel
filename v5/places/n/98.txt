@@ -1,0 +1,253 @@
+15 Art Center 대극장	s80	322626	457821	경남 창원
+3층 다락방	c50	539012	295253	경기 안양
+3층커피집	c50	544478	270131	인천 남동구
+Alpensia Cross-Country Centre	s50	566422	468534	강원 평창
+Alpensia Ski Jumping Centre	s80	566313	468194	강원 평창
+Alpensia Sliding Centre	s72	565371	468139	강원 평창
+Alpensia Sliding Centre	s72	566244	466431	강원 평창
+Ara Central Park	s70	558816	271045	인천 서구
+Art Center Nabi	s80	556974	298028	서울 중구
+Art Sonje Center	s80	557945	298186	서울 종로구
+Artisee Sejong Center Branch	c70	557204	297586	서울 종로구
+Arts Center Station	t70	544952	270126	인천 남동구
+Atelier De Cemoment	s80	553386	300119	서울 용산구
+Auto Insurance Consultation Center	c80	557380	298964	서울 종로구
+Avani Central Busan Hotel	h90	314874	506528	부산 부산진구
+Beer Cellar	f90	562734	307859	서울 노원구
+Benikea Central Hotel	h60	295569	441306	통영
+Boucheron Busan Shinsegae Centum	s80	316776	512963	부산 해운대구
+Brewing Ceremony	c90	554327	305515	서울 성동구
+Buchae Culture Centre	m70	381567	315183	전북 전주
+Bukchon Traditional Crafts Center	s90	558243	298596	서울 종로구
+Bundang Central Park	s80	537708	312380	경기 성남
+Busan Central Hotel	h90	318810	508137	부산 연제구
+Busan Cinema Center	s90	317116	512734	부산 해운대구
+Busan National Gugak Center	s90	317133	505431	부산 부산진구
+Busan Science Center	s80	311984	504368	부산 동구
+C'EST LA VIE	c70	554500	296639	서울 용산구
+C'est Bon Croissant	c72	547902	298384	서울 서초구
+C'est Parti	f70	555904	292013	서울 마포구
+C'est Toi	c70	560037	276978	경기 김포
+C'est la vie	c90	576724	487572	강원 강릉
+C'est tout	f72	496205	393962	충북 충주
+C'est tout	f72	496599	393237	충북 충주
+CELINE	m70	539294	311211	경기 성남
+CELINE BUSAN SHINSEGAE CENTUM	s80	323019	515414	부산 해운대구
+CELINE HYUNDAI DAEGU MEN & WOMEN	s80	386611	459057	대구 중구
+CELINE SEOUL SHINSEGAE GANGNAM	s80	550287	299288	서울 서초구
+CELL SEOUL	f70	554366	298723	서울 용산구
+CENTER COFFEE	c70	551107	306480	서울 강남구
+CENTRAL Chinese pub	f50	553684	300002	서울 용산구
+CES토킹클래스	m70	554567	286341	서울 양천구
+Cafe Central	c70	550027	303645	서울 강남구
+Cafe Ceo	c60	549130	279078	경기 부천
+Cafe C’est Parti	c90	477915	300420	충남 아산
+Cafe du Centre	c80	555886	299989	서울 중구
+Café Cecco Beppe	c80	548953	300806	서울 서초구
+Café Kitsuné Centum City	c80	317960	507600	부산 부산진구
+Camp Walker Aquatics Center	s60	383777	458901	대구 남구
+Ceci Cela Dosan Park	c90	552313	303616	서울 강남구
+Ceci Cela 판교	c90	539648	311376	경기 성남
+Cecile & Cedric	m70	556597	301817	서울 중구
+Cedric Sinsa	c70	552551	303059	서울 강남구
+Cee Kee	m70	140589	225491	제주
+Ceek	f80	555755	300804	서울 중구
+Celeb	c70	542185	242037	인천 중구
+Celebrate seoul	f50	552173	303127	서울 강남구
+Celebrity Burger	f90	549862	305365	서울 강남구
+Celibyeoui	h80	551365	292157	서울 영등포구
+Celina	f70	529561	298371	경기 수원
+Cell Biotech	m80	573597	258826	경기 김포
+CellSafe	s80	525683	316509	경기 용인
+Cellbycell	m50	543625	317696	경기 성남
+Cellnine 셀나인청담클리닉	s70	552488	304736	서울 강남구
+Cellonesia	c70	398779	270697	전북 군산
+Cellophane B	h80	597527	475436	강원 양양
+Celtic Tiger	f70	309873	503291	부산 중구
+Celtic Tiger	f70	315418	505766	부산 부산진구
+Cement	c60	384253	312831	전북 전주
+Cenacolo	f80	539342	263175	인천 연수구
+Centanni	f80	559514	299402	서울 성북구
+Centennial Bar	f70	555322	300358	서울 중구
+Center Coffee	c70	555470	297194	서울 중구
+Center Mark Hotel	h90	557236	298430	서울 종로구
+Center Pompidou Hanwha	s70	552045	293960	서울 영등포구
+Centgrill	f90	556628	292995	서울 서대문구
+Central Avenue	m70	549766	302926	서울 강남구
+Central Coffee Works	c70	557144	297991	서울 종로구
+Central Hotel	h90	556879	299288	서울 중구
+Central Park Boat House	s80	539031	264344	인천 연수구
+Central Park Hotel	h90	310042	503593	부산 중구
+Central Park Station	t80	539343	263467	인천 연수구
+Central Parkss	s50	310280	504000	부산 중구
+Central Plaza Hotel	h70	526602	303006	경기 수원
+Central Seoul, South Korea	s70	557156	300298	서울 종로구
+Central Site	c72	555169	291477	서울 마포구
+Central Site Coffee Roasters	c70	556153	292689	서울 마포구
+Centralperson 평택 호텔	h70	506566	306239	경기 평택
+Centre	f92	552328	303715	서울 강남구
+Centro Hotel	h80	548667	301414	서울 서초구
+Centro di sci di fondo di Alpensia	s70	566429	468529	강원 평창
+Centrol Tourist Hotel	h50	539971	297662	경기 안양
+Centrul de curling Gangneung	s60	577376	489253	강원 강릉
+Centum City	m70	316883	513046	부산 해운대구
+Centum House Apartments	h50	289540	460665	경남 거제
+Centum Premier Hotel	h70	316690	513158	부산 해운대구
+Ceox Mall	m70	556890	297701	서울 중구
+Ceragem Well Cafe	c70	551879	304877	서울 강남구
+Ceramic Art Center	s70	558391	298238	서울 종로구
+Ceramic House 옹기집	f80	552067	302854	서울 강남구
+Cerapia	s60	527762	342759	경기 이천
+Cercle	f70	553558	299839	서울 용산구
+Cerealist	c50	559589	303387	서울 성북구
+Cerro	c70	575454	488419	강원 강릉
+Cerulean Coffee Co	c80	549781	302950	서울 강남구
+Cerulean Coffee Co	c80	557430	298515	서울 종로구
+Cerulean Hillz	c70	537834	316425	경기 광주
+Cervus Coffee Roasters	c80	435022	338753	대전 서구
+Cesicella Avenue Francaise Branch	f70	539726	311324	경기 성남
+Cesta	f90	553523	300912	서울 용산구
+Ceviche 210	f90	508056	305096	경기 평택
+Cheonan Central Tourist Hotel	h50	482742	314447	충남 천안
+Church Retreat Center	h70	609193	347316	강원 화천
+Cindynara Healing Center	s80	506511	301313	경기 평택
+Coffee Ceremony	c80	547178	304895	서울 서초구
+C’est bon, croissant	f72	549130	298710	서울 서초구
+DaeKyo Book Center	m70	552958	296449	서울 용산구
+Daegu City Center	m70	387083	459815	대구 중구
+Dining Ce Lieu	f90	387245	459820	대구 중구
+Dive Korea Dive Center	s60	568005	280275	경기 고양
+Dokdo 16 Celsius	f70	557853	297282	서울 종로구
+Doyak Center	s50	400646	377879	전북 무주
+Duffel Centre	m50	557057	306795	서울 동대문구
+EN CE MOMENT	m70	558420	302166	서울 성북구
+Ekonomy Hotel Myeongdong Central	h90	556406	298525	서울 중구
+Fraser Place Central Seoul	h90	556256	296976	서울 중구
+G Sports Center	s80	415807	430653	경북 구미
+GLAD Gangnam COEX Center	h90	550884	306455	서울 강남구
+Gangneung Hockey Centre	s90	577619	490093	강원 강릉
+Groundseesaw Central	s70	555803	297446	서울 중구
+Gwangju Culture and Arts Center	s80	317789	288127	광주 북구
+Gyeonggi Ceramic Museum	s90	527553	342368	경기 이천
+Haeundae Central Hotel	h70	316085	516831	부산 해운대구
+Hanam Misari Rowing Center	s50	555380	321338	경기 하남
+Hansol Central Park	s40	539066	295552	경기 안양
+Heot Gaenamu Health Center	m50	147660	254962	제주
+Hotel Cello	h80	559772	313594	경기 구리
+Hotel Skypark Central Myeongdong	h70	556458	298521	서울 중구
+Hotel Skypark Central Seoul Pangyo	h70	538631	312132	경기 성남
+Hujin Raw Fish Center	f70	613318	462214	강원 양양
+Hwasun Hanium Sports Center	s80	304840	296561	전남 화순
+Isabu Dokdo Memorial Center	s70	544228	518734	강원 삼척
+J&J Theater Center	s70	536106	310519	경기 성남
+JCC Art Center	s90	558720	300207	서울 종로구
+Jade Ceramic by C.221	m70	144001	242700	제주
+Jeongdeong 1928 Art Centre	s90	556791	297384	서울 중구
+K-POP Education Centre	s50	559686	305186	서울 동대문구
+K.N.U Central Park	s70	388662	461425	대구 동구
+KYOBO Book Center	m50	436800	334315	대전 유성구
+KYOBO Book Centre	m70	315154	505929	부산 부산진구
+KYOBO Book Centre	m70	381941	314473	전북 전주
+KYOBO Book Centre	m70	545936	295091	서울 관악구
+KYOBO Book Centre	m70	551783	290337	서울 영등포구
+KYOBO Book Centre	m70	554547	296482	서울 용산구
+KYOBO Book Centre	m70	556880	300747	서울 중구
+Kodak Center Shop	m70	556298	298470	서울 중구
+Korea Kj Shopping Jeju Center	m70	148176	249020	제주 청주
+Korea Traditional Culture Centre	f80	544900	244914	인천 중구
+Korea post information Center	c60	556142	298209	서울 중구
+Korean Ginseng Center	m50	147613	249068	제주 서귀포
+Korean Temple Food Center	f90	557601	298381	서울 종로구
+Korean Traditional Culture Center	s70	545059	245207	인천 중구
+Kyobo Book Centre	m70	481966	315556	충남 천안
+Kyobo Book Centre	m70	548426	278284	경기 부천
+LG Arts Center	s80	556521	282948	서울 강서구
+Le cafe paul cezanne	c80	316915	516947	부산 해운대구
+Lotte Gallerium Centum	s90	316760	513107	부산 해운대구
+Lotte Hotel Seoul Business Center	h60	556597	298195	서울 중구
+Metro Center Mall	m80	386593	459304	대구 중구
+Mr. Sushi Centum	f50	317550	512600	부산 해운대구
+NC Bulkwang Center 엔씨백화점문화센터	s80	560959	292939	서울 은평구
+Nam June Paik Art Center	s90	526917	311039	경기 용인
+Nampo Book Center	m50	309871	503184	부산 중구
+Nampo Underground Shopping Center	m80	309822	503062	부산 중구
+Naro Space Center	s80	245338	351781	전남 고흥
+National Souvenir Center	m70	557270	298533	서울 종로구
+New Blanc Central Myeongdong	h70	556417	299858	서울 중구
+Oakwood Premier Coex Center Seoul	h90	551114	305834	서울 강남구
+Ocean Fitness Center	s70	579179	492046	강원 강릉
+One's Tricking Center	c70	566587	306653	서울 노원구
+PH GROUP innovation center	s60	560835	296329	서울 종로구
+PRESS Centre 프레스센터	f70	551884	302792	서울 강남구
+Paju National Football Center	s90	577560	268529	경기 파주
+Panorama Lounge&Bar Central	f90	556259	296984	서울 중구
+Park's Climbing Center	s82	549890	278301	경기 부천
+Park's Climbing Center	s82	551658	280430	경기 부천
+Phomein Ansan Central	f90	531789	283561	경기 안산
+Print Art Research Center	s70	268949	270071	서울 팔달구
+Purple Wine Cellar	m90	555423	292344	서울 마포구
+Pyeongchon Central Park	s60	538978	295930	경기 안양
+Ready-to-travel centre	s70	554591	295905	서울 마포구
+Recordia Edu & Art Center	s60	556889	297860	서울 중구
+SM Ent. Communication Center	s80	551805	305086	서울 강남구
+Seochon Central I-Park	s70	548695	301163	서울 서초구
+Seoul Global Cultural Center	s80	556245	298501	서울 중구
+Shinil Central Zai 111	s50	550238	290773	서울 영등포구
+Shinsegae Centum Valet Lounge	m80	316830	513023	부산 해운대구
+Sogeumsam Media Art Center	s70	536255	383520	강원 원주
+Somerset Central Bundang	h70	538654	312155	경기 성남
+Songdo Central Park	s92	539238	263954	인천 연수구
+Songdo Central Park Hotel	h90	539082	263708	인천 연수구
+Songdo The Sharp Central Park I	s50	539677	263774	인천 연수구
+Soosan Cebotics	s70	477790	301231	충남 아산
+Sori Arts Center of Jeollabuk-do	s60	385602	313834	전북 전주
+Suyeongman Bay Yachting Center	s70	316071	514094	부산 해운대구
+The Central	f50	556699	298405	서울 중구
+The Central Plaza Hotel ANESE	h70	539094	263708	인천 연수구
+The Executive Centre	s90	552503	292590	서울 영등포구
+The Flying Angel Seafarer's Centre	m90	311171	509576	부산 남구
+The Sharp Centum Star	s70	317776	512447	부산 해운대구
+The Wine Cellar	m90	323019	468154	경남 창원
+The Zoom Arts Center	s90	553577	300702	서울 용산구
+UH Suite Central Seoul	h90	556726	297829	서울 중구
+UNIST Sports Center	s50	357569	518896	울산
+Ulsan Industrial Center Monument	s70	353225	530753	울산 남구
+Ulsan Seafarers Welfare Center	c80	351675	537515	울산 남구
+Urbanstay Central	h70	315935	506078	부산 부산진구
+Usquare Cultural Center	s80	316058	287921	광주 서구
+VIPS Cheiljedang Center	f80	556386	300305	서울 중구
+Vanguard1 Art Center	s70	449552	326511	세종 연기
+Vienna Coffee Central	c70	558165	288727	서울 마포구
+White Block Art Center & Cafe	c90	578892	269943	경기 파주
+Winners Golf & Fitting Center	s80	563215	270734	경기 김포
+Yeouido Park Centre	h90	552127	291833	서울 영등포구
+Yido Ceramic Studio	m70	529955	368920	경기 여주
+Yongin Central Coop Hotel	h70	523740	318004	경기 용인
+Yongpyong Alpine Center	s60	564573	468064	강원 평창
+Zigzag Art Center	s70	316116	516782	부산 해운대구
+Zion Christianity Mission Center	s50	433454	343748	대전 동구
+cenacolo2019	f90	547234	262099	인천 중구
+gute Leute central kitchen	c70	554253	305825	서울 성동구
+pohang M center	s50	403220	536500	경북 포항
+pohang M center	s52	399215	539864	경북 포항
+pohang M center	s52	400864	540571	경북 포항
+국립 현충원 National Cemetery	s70	550169	297361	서울 동작구
+낌덮밥&카페	f50	434640	340099	대전 서구
+달빛거리 ceska	f90	315838	517496	부산 해운대구
+대덕 IYF Retreat Center	h70	393604	395026	김천
+도예공방 수 Soo Ceramic Studio	s60	539936	262991	인천 연수구
+롯데마트맥스 푸드코트 3층 Food court	m90	315238	285238	광주 서구
+맛식당	f70	480909	379573	충북 괴산
+명보아트홀 3층 점프전용관	s70	549069	286754	서울 구로구
+부산자유시장 3층 꽃시장	m40	314109	506046	부산 부산진구
+세드라 Cedrat Pâtisserie	f90	550250	305284	서울 강남구
+세요도자기공방 SEYO ceramic studio	s80	434964	329855	대전 유성구
+앙스모멍 홍대점 en ce moment	f80	555378	292056	서울 마포구
+요리하는 김작가네 3층집	f50	554964	292061	서울 마포구
+인등산 supex center	s80	506731	400275	충북 충주
+제주센트럴시티호텔 Jeju Central City Hotel	h80	150452	254024	제주 서귀포
+중앙시장 Anyang Central Market	m60	539832	292223	경기 안양
+청량리롯데백화점 3층유닛	f62	558091	304796	서울 동대문구
+청량리롯데백화점 3층유닛	f72	559049	306854	서울 동대문구
+카페드셀린, cafe De Celine	c60	549222	256828	인천 중구
+카페센트로 cafe centro	c70	587703	374757	강원 춘천

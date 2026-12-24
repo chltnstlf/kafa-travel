@@ -1,0 +1,51 @@
+2nd Infantry Division Museum	s60	494856	302545
+AAFES Mini Mall	m90	494760	302548
+Anthony's Pizza Humpreys Px	f70	494779	302560
+Cafe Deunhae	c70	492367	304328
+Cafe Humphreys	c7x	494958	300681
+Cafe greenroof	c70	492438	303597
+Cafe 나무옆기린	c50	492661	303794
+Camp Humphrey's Dog Park	s50	494684	302027
+Camp Humphreys Animal Theme Park	s70	494947	300643
+Camp Humphreys Lodging	h80	494787	302736
+Dunpo City	f73	492517	301533
+Dunpo City	f73	492700	304386
+Dunpo City	f73	493106	304161
+Humphreys Lodging	h72	494859	302741
+Hunt Brothers Pizza	f70	494758	302539
+Kkotsan	s60	494194	300555
+Krispy Cream At Sentry Mini Mall	m70	494760	302548
+Orange Food	f70	494917	301128
+Panda Express	f70	494810	302538
+Pizza School Asan Dunpo Branch	f50	493041	303881
+Sams Bakery	f60	494946	300708
+Sg 아름다운골프앤리조트	s80	492438	303597
+Sorak Shoppette	m50	494828	302174
+Starbucks	c90	494750	302530
+Yongdang-san	s70	491611	302305
+Yongnamsan	s50	492250	304250
+난다방	c70	492939	303680
+남창식당	f60	491882	300137
+노걸대감자탕	f60	492914	303524
+더플레이캠프	s70	492438	303597
+돈포식당	f80	493096	303893
+둔포갈비	f80	492793	303832
+둔포막창순대	f80	492756	303633
+둔포면로 18	f50	492833	303760
+둔포신협	s50	492709	303764
+둔포영양탕	f50	493039	303788
+롯데리아	f70	492754	303765
+메가MGC커피	c70	492768	303812
+바다 양푼이동태탕	f72	492588	303748
+바다양푼이 동태탕 아산둔포점	f80	492923	303585
+백남청솔아파트	s50	491889	304260
+아산전자담배 블랙스모크	m70	492438	303597
+언더힐	c60	492438	303597
+정가네논길추어탕	f60	492602	303723
+카페든해	c90	492390	304335
+카페지새울	c80	492438	303597
+텐독스	f90	494023	300140
+파리바게뜨	f90	492611	303766
+항아리칼국수	f50	493075	303902
+현대생고기	f50	492466	303773
+홍가네전집	f80	492851	303767

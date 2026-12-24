@@ -1,0 +1,419 @@
+ACROTOWER Yongsan	s90	553695	296856	서울 용산구
+AND YOU	f70	563205	335930	경기 양평
+Ami Boutique Hotel Yongin	h70	522576	310438	경기 용인
+Arbon Youth Hostel	h70	143130	241887	제주
+Baek San Do Yo	m50	529461	341232	경기 이천
+Bistrot de Yountville	f90	552604	304121	서울 강남구
+Bread to meet you	c80	540159	311167	경기 성남
+Brick Oven New York Pizzeria	f90	550305	302778	서울 강남구
+CAFE De Young	c50	523303	306710	경기 용인
+CAFE YOGI	f80	548998	298071	서울 동작구
+CAFE you	c70	561468	265298	인천 서구
+CGV Goldclass Yongsan	s70	552966	296601	서울 용산구
+Cafe By You	c50	393890	296028	전북 익산
+Cafe So You	c70	568844	310699	경기 남양주
+Cafe Yoajung	f70	553864	305679	서울 성동구
+Cafe Yongseong-gil 27	c70	500507	295863	경기 평택
+Cafe Yoon	c70	463377	334339	충북 청주
+Cafe Yoon	c70	532984	307072	경기 용인
+Cafe Youme	f50	551190	302841	서울 강남구
+Cafe Yowa	c60	548045	294882	서울 관악구
+Cape Young	s70	310028	512417	부산 남구
+Clos de Yong	f90	552809	303573	서울 강남구
+Coffee & You	f60	322571	522997	부산
+Como Yoon	c70	562438	315284	경기 남양주
+DOUGHNUT PLANT NEW YORK CITY	f70	552553	305099	서울 강남구
+Daewoo Worldmark Yongsan	s50	553717	297298	서울 용산구
+Daseulgi Yori Jeonmoonjeom	f90	561921	291982	서울 은평구
+Dear.dreamer create your handmade	m52	556912	291312	서울 마포구
+Dear.dreamer create your handmade	m62	556907	290845	서울 마포구
+Defac Honor Cafe Yongsan	c50	553976	298135	서울 용산구
+Do What You Love 두왓유럽	c80	381353	314436	전북 전주
+Do You Like Eat	f70	556520	292184	서울 마포구
+Dr. Yoo Chinese	f70	495807	304526	경기 평택
+Dr. Yoo's Chinese Kitchen	f70	497057	304153	경기 평택
+Dr. Yoo's Chinese Kitchen	f90	508073	305065	경기 평택
+ENOUGH YOU	c70	577575	304179	경기 양주
+Eat as you can Korean BBQ	f80	549993	302822	서울 강남구
+Eat did you	f60	314875	292358	광주 동구
+Egg Yolk	f70	554086	296856	서울 용산구
+Embassy Housing Yongsan	h80	552275	298505	서울 용산구
+Five Guys Yongsan	f70	552590	296445	서울 용산구
+Food For You	f70	546868	289569	서울 금천구
+For You Resort	h70	623407	451977	강원 고성
+From You Flower Studio	m60	386513	461022	대구 중구
+GOLDEN TULIP EVER YONGIN	h80	524109	317756	경기 용인
+GREEKY All About Greek Yogurt	f70	555037	291379	서울 마포구
+Gaewon Youngjae Baduk	c70	547523	305311	서울 강남구
+General Yong Yong Maradowon	f70	555008	305184	서울 성동구
+Get Your Coffees	c70	561356	315472	경기 남양주
+Golden Tulip Ever Yongin	h90	528699	321680	경기 용인
+Gorilla Yojeong 고릴라요정	f80	556228	292604	서울 마포구
+Greeko Yogurt	f90	463729	348981	충북 청주
+Greenpia, Yongpyong Ski Resort	h70	564306	467704	강원 평창
+Haedong Yonggungsa Zodiac Park	s80	318908	522225	부산 해운대구
+Haus Yoon	m70	555876	300612	서울 중구
+Hello Yogurt	f50	551937	297591	서울 용산구
+Hotel De And You	f70	552615	304086	서울 강남구
+Hotel Yogi	h70	556672	298248	서울 중구
+Hotel Youdang	h50	556494	300788	서울 중구
+Hwaseong Yongjoosa Temple	s60	520951	300780	경기 화성
+I YOU	f70	310200	502587	부산 중구
+I'm Your Fan	f70	496759	305782	경기 평택
+KIRA KIRA YOUN	f70	563365	311655	경기 구리
+Kill The Youtube	f60	555909	294594	서울 서대문구
+Kim yongil Wake School	s80	570959	350663	경기 가평
+Korean Folk Village, Yongin, Korea	f70	550325	303947	서울 강남구
+LK New York Lobster	f90	539011	264751	인천 연수구
+LK New York Lobster 엘케이 뉴욕랍스터	f80	386043	462395	대구 수성구
+LOTTE CINEMA Yongin Yukbuk	s70	523579	318903	경기 용인
+Lee in young hanbok 이인영한복	m70	552367	304720	서울 강남구
+Live Your Life	f70	555571	290796	서울 마포구
+Mega MGC Coffee Yongin Eonnam	c70	529366	312073	경기 용인
+Mona Yongpyong	h70	564541	468186	강원 평창
+New York B&C	f80	555913	293941	서울 마포구
+New York Bagel	f70	555525	290643	서울 마포구
+New York Burger	f60	550644	289088	서울 구로구
+New York Burger	f70	547883	311899	서울 송파구
+New York Burger	f70	554855	292069	서울 마포구
+New York Hotdog	f70	564597	468542	강원 평창
+New York Pizza And Social Joint	f70	554092	299303	서울 용산구
+Novotel Ambassador Seoul Yongsan	h90	553206	296307	서울 용산구
+Olive Young	m50	555797	304174	서울 성동구
+Paik Hae Young Gallery	s80	554531	307897	서울 광진구
+Paik Hae Young Gallery	s80	556890	297701	서울 중구
+Persimmon Yongsan	f90	552570	296760	서울 용산구
+Pho You Thuy	f80	551002	312424	서울 송파구
+Pho for You	f62	553962	298740	서울 용산구
+Pho for you	f72	552912	296840	서울 용산구
+Pick your own Salad	f70	540194	311078	경기 성남
+Pub For You	f90	538456	312136	경기 성남
+Q Hotel Yongin	h80	528662	321606	경기 용인
+Ramada by Wyndham Yongin	h90	528654	321668	경기 용인
+Sea New York	m70	550438	300346	서울 서초구
+So, You	c82	568821	310710	경기 남양주
+Sour bless you	f70	555255	290675	서울 마포구
+Starbucks Yongsan	c50	553809	298080	서울 용산구
+Tapzin: 'Forever Young at Heart'	s70	556759	297615	서울 중구
+Thank You Chicken	f70	383618	520969	경북 경주
+Thank You Roasters	c60	535674	314465	경기 성남
+The House Yohan	f50	550910	306054	서울 강남구
+The Way With You	c70	550934	289693	서울 구로구
+Theater Yong Cafe	c70	552440	297927	서울 용산구
+To Be Around You	c50	558190	302209	서울 성북구
+Totes Coffee New York	c50	546699	320428	경기 광주
+W 청담	c62	550455	302698	서울 강남구
+W 청담	c82	551843	301847	서울 강남구
+WOW New York Pizza 와우뉴욕피자	f50	521598	309566	경기 화성
+Walking House New York	s80	553260	300889	서울 용산구
+When you bite	c70	478244	308186	충남 아산
+YOGER PRESSO	c70	555844	300691	서울 중구
+YOGER PRESSO 경포대점	c70	580193	491096	강원 강릉
+YOGURT PURPLE	f70	551096	308406	서울 송파구
+YOGURT WORLD	f70	547257	314243	경기 성남
+YOLO	f70	323335	458303	경남 창원
+YOLO	s50	432682	342896	대전 중구
+YOLO Guest House	h90	555900	298550	서울 중구
+YOLO 경상대	f60	315306	410657	경남 진주
+YOUDOYOU	c50	315688	506562	부산 부산진구
+YOUJI CAFE	c70	560574	321393	경기 남양주
+YOY KOREA	f70	551886	285298	서울 양천구
+Yo Bagel	f70	537185	311311	경기 성남
+Yo.kr jungchon	c50	433693	341228	대전 중구
+Yo;zm 요즘	f80	556078	292459	서울 마포구
+Yoajeong Namhansanseong Branch	f70	547779	318617	경기 광주
+Yoajung	f70	558230	300043	서울 종로구
+Yobanasi	f90	385655	460638	대구 중구
+Yoeju Korea	f60	529735	362840	경기 여주
+Yogang-san	s50	489973	266722	충남 당진
+Yoger Presso	c50	399244	439893	경북 칠곡
+Yoger Presso	c50	436154	334463	대전 유성구
+Yoger Presso	c50	574178	304984	경기 의정부
+Yoger Presso	c60	362928	534357	울산 북구
+Yoger Presso	c62	533267	282772	경기 안산
+Yoger Presso	c70	389364	374317	전북 무주
+Yoger Presso	c72	556002	292403	서울 마포구
+Yoger Presso	c80	416106	434701	경북 구미
+Yoger Presso	f40	463823	342983	충북 청주
+Yoger Presso	f50	525262	348948	경기 이천
+Yoger Presso	f50	528572	257206	경기 안산
+Yoger Presso	f50	548925	305317	서울 강남구
+Yoger Presso	f60	463503	332796	충북 청주
+Yoger Presso	f60	523462	328439	경기 용인
+Yoger Presso	f60	584938	287376	경기 파주
+Yoger Presso	f80	386281	469592	대구 동구
+Yoger Presso Oscarville	s70	484330	244680	충남 서산
+Yoger Presso 선부점	c50	533380	281346	경기 안산
+Yoger Presso 선부점	c50	533572	277340	경기 안산
+Yogerpresso	c50	556542	317458	서울 강동구
+Yogerpresso	c52	556588	293027	서울 서대문구
+Yogerpresso	c70	340498	338453	전북 남원
+Yogerpresso	c70	563271	270447	경기 김포
+Yogerpresso	f80	471417	342943	충북 청주
+Yogerpresso 요거프레소	c60	589296	305405	경기 동두천
+Yogi San	s50	239056	222973	
+Yogo cafe	c80	463885	348647	충북 청주
+Yogurbrick	f70	550377	309881	서울 송파구
+Yogurmellow, 요거멜로우	f50	555682	290868	서울 마포구
+Yogurt World 요거트월드 홍대직영점	f70	549374	249081	인천 중구
+Yogyesan	s60	251555	280167	전남 강진
+Yohang-san	s60	319682	440671	창원
+Yoido Hotel	h90	553010	292527	서울 영등포구
+Yokiya	f70	549499	302791	서울 서초구
+Yoksan	s60	371138	416528	경남 합천
+Yolda 욜다	f70	127168	241460	제주 서귀포
+Yolk Coffee Roasters	c60	551386	302804	서울 강남구
+Yollo	f60	554653	314552	서울 강동구
+Yollocoffee	f50	506569	306276	경기 평택
+Yolo	f60	325778	463500	경남 창원
+Yolo Beer 욜로비어	f70	582181	309187	경기 양주
+Yolo Club & Bar	f80	496162	305257	경기 평택
+Yomizan	s50	518640	465745	
+Yomti-gogae	s40	522084	285860	경기 화성
+Yon-bong	s60	443138	346252	대전 대덕구
+Yonam-san	s50	467139	257122	충남 서산
+Yonberonawha	f70	551048	305580	서울 강남구
+Yong Hae Ro Korean Restaurant	f50	150772	250459	제주 서귀포
+Yong Sushi Seomyeon Branch	f70	315509	506181	부산 부산진구
+Yong stay guesthouse	h70	149453	249314	제주 가시버
+Yong-gogae	s60	366191	450808	대구
+Yong-san	s60	564250	464611	강원
+Yong-san	s70	296972	434972	경남 고성
+Yong-san	s70	450084	292945	
+Yong-san	s70	549334	509833	강원 동해
+YongPyong Ski Resort, South Korea	h70	577506	459772	강릉
+YongPyong Verdehill	h50	563969	467326	강원 평창
+Yongam-san	s70	295754	300517	
+Yongam-san	s70	311000	432333	
+Yongam-san	s70	448917	368944	충북 보은
+Yongam-san	s72	485943	305627	충남 아산
+Yongam-san	s72	488056	308862	충남 천안
+Yongamsan	s50	364799	329280	전북 임실
+Yongamsan	s60	392556	467667	대구 동구
+Yongamsan	s70	575471	314694	경기 포천
+Yongari-orum	s60	133000	240027	서귀포
+Yongbawisan	s50	501667	361251	서울
+Yongch'u-p'okp'o	s60	431334	521139	경북 청송
+Yongch'u-p'okp'o	s60	444730	525970	
+Yongchaesan	s50	515027	356806	경기 이천
+Yongcheonsan	s50	506379	395438	충북 충주
+Yongdang-san	s70	452805	536584	
+Yongdang-san	s70	491611	302305	충남 아산
+Yongdap Station	t60	556188	305090	서울 동대문구
+Yongdok-san	s50	359687	423835	
+Yongdok-san	s70	457278	343861	충북 청주
+Yongdu-bong	s50	244695	314111	고흥
+Yongdu-bong	s70	261667	282167	
+Yongdu-san	s70	276110	293559	전남 장흥
+Yongdu-san	s70	310056	503278	부산 중구
+Yongdu-san	s70	332501	288612	장성
+Yongdu-san	s70	337083	435416	
+Yongdu-san	s70	387500	416056	경북 성주
+Yongdu-san	s70	483507	288788	충남 아산
+Yongdu-san	s70	554092	265275	인천 서구
+Yongdu-san	s72	306416	455222	경남 창원
+Yongduam Rock	s70	151588	251175	제주 서귀포
+Yongdubong	s60	417027	377777	충북 영동
+Yongga Hotpot	f70	316036	516180	부산 해운대구
+Yonggak-san	s62	462861	528945	대구 수성구
+Yonggak-san	s70	369889	476667	
+Yonggak-san	s72	463056	525973	
+Yonggama Sundae and Eel	f70	553284	300602	서울 용산구
+Yonggi Park	s50	275705	366087	전남 여수
+Yonggwang-san	s50	516639	463168	
+Yonghaero Restaurant	f60	149808	249874	제주 가시버
+Yongho 160	f80	317120	517635	부산 해운대구
+Yongho-san	s70	287416	438305	통영
+Yonghwa Haesuyokchang	s60	529223	530111	강원 삼척
+Yonghwa-san	s70	281056	441611	경남 통영
+Yongin Central Coop Hotel	h70	523740	318004	경기 용인
+Yongin City South Korea	c70	528146	311096	경기 용인
+Yongin City, South Korea	h60	523490	321488	경기 용인
+Yongin M7 Hotel	h40	526857	310519	경기 용인
+Yongin SR Design Hotel	h70	523489	320651	경기 용인
+Yongji Lake Park	s80	323226	468058	경남 창원
+Yongji-bong	s50	380333	464973	대구 수성구
+Yongju-p'okp'o	s50	494251	527555	
+Yongju-san	s70	140473	279556	제주 서귀포
+Yongjusa Temple	s80	521255	300505	경기 화성
+Yongma Land	s72	559483	310543	서울 중랑구
+Yongma Mountain Top 용마산	s80	557112	309580	서울 중랑구
+Yongma Waterfall Park	s60	557289	309114	서울 중랑구
+Yongmalandstudio	s60	559325	310525	서울 중랑구
+Yongmori-san	s60	364944	436027	
+Yongmun-san	s70	425000	405500	상주
+Yongmunsa	s92	555014	357109	경기 양평
+Yongmunsan	s60	556221	355187	
+Yongnamsan	s50	492250	304250	충남 아산
+Yongpyong All Seasons Resort	h62	564433	467960	강원 평창
+Yongpyong All Seasons Resort	h62	564564	468125	강원 평창
+Yongpyong Alpine Center	s60	564573	468064	강원 평창
+Yongpyong Ski Resort	h72	564300	468200	강원 평창
+Yongpyong Water Park	s70	564571	468095	강원 평창
+Yongsamgogae	s40	571361	377361	강원
+Yongsan	f79	555239	296732	서울 중구
+Yongsan	s50	390166	446751	
+Yongsan Art Hall	s80	553253	299040	서울 용산구
+Yongsan CGV	s70	553031	296584	서울 용산구
+Yongsan Commissary	m80	552616	298859	서울 용산구
+Yongsan Crafts Museum	s70	553903	300191	서울 용산구
+Yongsan Dog Park, Seoul S. Korea	s50	552200	297608	서울 용산구
+Yongsan Family Park	s92	552142	298396	서울 용산구
+Yongsan Family Park 용산가족공원	s70	554094	299906	서울 용산구
+Yongsan Korea	f70	553911	298115	서울 용산구
+Yongsan Kumho Richensia Apartments	s70	553803	296757	서울 용산구
+Yongsan Market	m90	553436	297456	서울 용산구
+Yongsan Park Xi Apartments	s60	553642	297273	서울 용산구
+Yongsan Prugio Summit	s80	552661	296450	서울 용산구
+Yongsan RC	m50	554013	296978	서울 용산구
+Yongsan Station	t90	384942	452880	대구 달서구
+Yongsan-Po korea	s60	299593	270628	전남 나주
+Yongsanbong	s50	502500	442417	
+Yongseondae	s60	353157	454899	경남
+Yongso-gol	s70	549361	466389	
+Yongsusan	f90	557942	298914	서울 종로구
+Yongun	s40	258388	252527	
+Yongun-san	s50	447917	373055	충북 보은
+Yongwol-lyong	s50	336000	361195	남원
+Yongyeon Park	s70	150614	249265	제주 여수
+Yongyeonpond	s60	528819	301811	경기 수원
+Yonp'o-haesuyokchang	s50	469418	221055	충남 태안
+Yonsei Severance Hospital 6층 옥상 정원	s60	556197	294150	서울 서대문구
+Yonsei Univ. 전파천문대	s70	556501	294067	서울 서대문구
+Yonsei University Eagle Statue	s70	556319	293740	서울 서대문구
+Yonsei University Maeji Lake	s60	527921	390657	강원 원주
+Yonsei University Main Gate	s70	527667	390661	강원 원주
+Yonsei University 노천극장	s70	528095	390323	강원 원주
+Yonsei University 라온샘	f70	538256	266936	인천 연수구
+Yonsei University 매지3학사	h60	527690	390169	강원 원주
+Yonsei University 무악극장	s70	556356	293846	서울 서대문구
+Yonsei University 연세프라자	f70	527693	390271	강원 원주
+Yonsei University 종합운동장	s80	527895	390321	강원 원주
+Yonsei University 축구장	s70	538747	266642	인천 연수구
+Yonsok-san	s50	390723	333166	
+Yontae-san	s50	290750	401583	경남 남해
+Yoo's Home Guest House	h70	557647	299072	서울 종로구
+Yoogane	f6x	355358	531905	울산 중구
+Yoogane	f9x	550152	302642	서울 강남구
+Yoogane Chicken Galbi	f70	556324	298350	서울 중구
+Yoogane Chicken Galbi	f90	555470	292264	서울 마포구
+Yoogane Chicken Gallbi	f70	316219	515984	부산 해운대구
+Yoogane Chicken Ribs Hongdae 2	f80	555304	292164	서울 마포구
+Yoogane Dakgalbi	f60	514552	307039	경기 오산
+Yoogane Dakgalbi	f80	386991	459434	대구 중구
+Yoogane Since 1981	f70	309881	502851	부산 중구
+Yoojin's Kitchen	f50	555696	290848	서울 마포구
+Yoojin's Kitchen	f50	559247	286170	경기 고양
+Yookji	f90	554968	291746	서울 마포구
+Yooksr 육싸롱	f70	148634	248981	제주 청주
+Yookssam Naengmyeon	f80	555925	294427	서울 마포구
+Yooldong Park	s70	537434	314833	경기 성남
+Yoomiao，yoomiao-Shop	f80	499210	311301	경기 평택
+Yoomiao，yoomiao-Shop	f80	505276	307777	경기 평택
+Yoon Forest	f70	555908	308280	서울 광진구
+Yoon Yoon	f50	549976	299898	서울 서초구
+Yoon's Coffee #	c60	576509	488010	강원 강릉
+Yoon's Color Drama Gallery	s60	555006	292373	서울 마포구
+Yoonkie Bake Shop	f70	555726	308151	서울 광진구
+Yoranji-oreum	s60	142556	252083	
+Yorihaneun Namja	f80	460289	329792	세종 청주
+Yorwang-san	s50	354147	459539	밀양
+Yotsba	f80	551927	293150	서울 영등포구
+You Are Here Cafe	c50	555112	291393	서울 마포구
+You Are My Gelato	f70	551388	289546	서울 영등포구
+You Are What You Eat	f70	551116	305903	서울 강남구
+You Bean coco	f62	475209	229523	충남 태안
+You Bean coco	f62	475640	229800	충남 태안
+You Call It Love 유콜잇러브	f70	149294	247611	제주 경산
+You Song University Dormitory	h70	433823	345036	대전 동구
+You need my yogurt	f70	552079	302073	서울 강남구
+You&I Guesthouse	h80	149972	252918	제주 성남
+You&I 커피	c70	546789	313774	경기 성남
+Youarehere 유아히어	c60	556513	298441	서울 중구
+Youdong Coffee	c80	124450	256390	제주 서귀포
+Youmeboon	f70	551417	310441	서울 송파구
+Young & Daughters	c70	554788	295426	서울 마포구
+Young Coffee	c70	316033	516642	부산 해운대구
+Young Dong Hotel Seoul	h80	551766	302440	서울 강남구
+Young The Great, The Great Young	c70	565013	293191	서울 은평구
+Young's Pizzeria	f50	528355	301354	경기 수원
+Young-woon Jeon	m52	532360	282201	경기 안산
+Young-woon Jeon	m52	532838	278964	경기 안산
+YoungHwa104	c70	554680	304457	서울 성동구
+Youngbin Hotel	h90	556307	300560	서울 중구
+Youngcheon-Younghwa	f70	552400	304961	서울 강남구
+Youngchūn Cafe&bar 영춘커피바 at 헤이그라운드	c60	554433	304771	서울 성동구
+Youngdam art Museum	s70	367884	489475	경북 청도
+Younghwa Flower and Coffee	c50	532134	294897	경기 의왕
+Youngkcal	f70	551432	302890	서울 강남구
+Youngrangho Resort	h70	621449	458198	강원 속초
+Youngsan Camp	h60	577684	283540	경기 파주
+Youngstage	m50	387030	459100	대구 중구
+Your Coffee	c70	555743	297736	서울 중구
+Your Goods	m70	555449	290379	서울 마포구
+Your Mind	m90	556846	293240	서울 마포구
+Your Naked Cheese	f70	316497	515920	부산 해운대구
+Yourmy Coffee Brewers	c72	548075	304086	서울 서초구
+Yourmycoffeebrewers.3	c70	547763	303692	서울 서초구
+Yournakedcheese	m50	554143	304832	서울 성동구
+Youth Cafe	f50	424325	325563	충남 계룡
+Youth 유스	f50	590340	306100	경기 동두천
+Youwolflower	s70	552786	313056	서울 강동구
+Youyake Tokyo	f70	555794	294429	서울 마포구
+Yoyoma Eui Kitchen	f80	548226	301205	서울 서초구
+Zento Yoyo	f70	552413	303971	서울 강남구
+cafe yoger presso	c50	564305	278936	경기 고양
+choin cheff New York	f80	447928	326262	세종 연기
+coffee for you	c70	551315	304589	서울 강남구
+yo.kr	f60	552794	303239	서울 강남구
+yoajung	f50	325442	462669	경남 창원
+yoee 광교센트럴점	c80	529271	304967	경기 수원
+yogamove	s70	546142	273310	인천 남동구
+yoger presso	f50	540547	312675	경기 성남
+yolocaron	f70	442442	240947	충남 태안
+yongheungdo iam pension	h70	527398	245247	인천
+yoonkoon	f50	154219	267300	제주 서귀포
+yoonsbro	m70	554000	312193	서울 강동구
+yopcoffee	c80	314883	506672	부산 부산진구
+you.wol	f60	145909	252388	제주
+youandme	c70	560385	306193	서울 동대문구
+youngche	s50	541100	311799	경기 성남
+youngdabang.gangnam	f60	549903	302817	서울 강남구
+your Props	c50	288925	469477	경남 거제
+갓냉이국수	f70	616657	341377	강원 철원
+강남풍림요정 poonglim yojeong	f50	556868	297701	서울 중구
+꽃피는 화덕피자 D485 Yongin Branch	f70	522716	320040	경기 용인
+두정동 yolo	f50	483361	313198	충남 천안
+또 다른 여행 Book Cafe & Yoga Studio	c80	551483	301598	서울 강남구
+맛양값	f80	555580	290951	서울 마포구
+맛양값 방촌점	f60	388060	466630	대구 동구
+스탠다드번 용산점 Standardbun yongsan	c60	552484	296308	서울 용산구
+여의도 공원 Yoido Park	s80	553409	292532	서울 영등포구
+옛집	c70	535090	394832	강원 원주
+옛집	f60	566906	350826	경기 가평
+옛집	f70	538721	293188	경기 안양
+옛집	f70	540570	312240	경기 성남
+옛집	f70	554403	297287	서울 용산구
+옛집	f70	563621	348106	경기 가평
+옛집	f80	555636	293179	서울 마포구
+옛집 생선구이먹고 찌게먹고	f70	558654	321270	경기 남양주
+옛집국수	f90	553406	297357	서울 용산구
+옛집보쌈	f70	549193	301235	서울 서초구
+옛집염소탕	f70	526907	343483	경기 이천
+옛집칼국수	f50	379780	520550	경북 경주
+옛집투	f80	148521	248766	제주 청주
+옛집해장국	f70	565208	310481	경기 남양주
+요거트맨 Yogurtman	f80	552661	305161	서울 강남구
+요로시쿠 yoroshiku	f80	322906	508890	부산 금정구
+요아정 Yoajung	f70	125182	242484	제주 서귀포
+용문 트로께 Yongmun Troquet	f70	553823	295895	서울 용산구
+용지공원 YongJi Park	s70	323146	468491	경남 창원
+웨어알유 where are you	c60	544957	269685	인천 남동구
+유이스 YOUIS	s60	387000	460270	대구 중구
+전남대학교 용지 Yong-ji pond	s80	317536	291016	광주 북구
+최순우 옛집	s70	559291	300033	서울 성북구
+카페 모로뷰 cafe more of You	c80	262786	276160	서울 중구
+카페 요호 cafe yoho	c90	555507	291569	서울 마포구
+카펫 용산 Capet Yongsan	c90	552396	296422	서울 용산구
+평택 YOLO	f82	499210	311301	경기 평택
+평택 YOLO	f92	499287	308650	경기 평택

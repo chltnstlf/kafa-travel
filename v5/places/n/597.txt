@@ -1,0 +1,666 @@
+100 Sheets	c90	432504	342503	대전 중구
+1F 다이닝바	f60	554695	292312	서울 마포구
+4rest Showroom & CAFE	c60	556890	297701	서울 중구
+88 Butcher shop	m90	316847	504284	부산 부산진구
+948kitchen Shabushabu & Slad Bar	f70	540491	268140	인천 연수구
+A Butcher’s Shop	m70	496308	305859	경기 평택
+AVEC El Shop & Cafe	c92	554304	298910	서울 용산구
+AVEC El Shop & Cafe	c92	555063	297948	서울 중구
+Aapril Showroom	c60	588265	372292	강원 춘천
+Alice Flower Shop	m80	552668	304099	서울 강남구
+Amy Bake Shop	c70	554315	295861	서울 마포구
+Another share	f80	556224	292486	서울 마포구
+Apple Tree Gift & Thrift Shop	m80	383555	458927	대구 남구
+Arirang Souvenir Shop	m60	556870	300858	서울 중구
+Art Shop	m72	557891	299211	서울 종로구
+Art X Shift	c70	556586	299350	서울 중구
+Ashome Sharehouse	h50	555748	298409	서울 중구
+Atelier:O Coffee Shop	c80	307936	504459	부산 영도구
+August Harmony Showroom	m70	556558	292238	서울 마포구
+BERN SHOP	c70	553559	312925	서울 강동구
+BOON THE SHOP	m70	524276	361311	경기 여주
+Bake Shu	c70	532419	312580	경기 용인
+Bar Shelter	f70	566288	276628	경기 고양
+Bar Shinsons	f90	524724	307707	경기 용인
+Bartz Coffee Shop	c70	522666	318738	경기 용인
+Bbq Shack	f70	130234	229479	제주 서귀포
+Be My D: Depound shop & cafe	c70	553484	300068	서울 용산구
+Beer Shop	f90	315522	506687	부산 부산진구
+Bern Shop Seoul	m50	553874	305307	서울 성동구
+Better than Bottle Shop & Bar	m70	315873	512344	부산 수영구
+Betty's Bake Shop	f70	147504	254641	제주
+Big-O Show	s70	274819	374813	전남 여수
+BigBro Pro shop	s60	445560	312500	충남 공주
+Blu Shaak	c70	448562	325912	세종 공주
+Blu Shaak	c70	555419	315546	서울 강동구
+Blu Shaak Coffee	c70	316873	517661	부산 해운대구
+Blu Shaak Coffee	c70	324795	486781	경남 김해
+Blu Shaak Coffee	c70	552582	288613	서울 영등포구
+Blu shaak Paledecz 블루샥 팔레드시즈점	c80	316020	516645	부산 해운대구
+Blu shaak Pyeongchon 블루샥 평촌대한점	c50	539653	296541	경기 안양
+Blu shaak nampo 블루샥 남포점	c80	310205	503135	부산 중구
+Blu shaak 블루샥 동의대역점	c80	315501	503753	부산 부산진구
+Blu shaak 블루샥 부산 시청점	c70	318153	507508	부산 연제구
+Blue Shaak	c72	316740	513345	부산 해운대구
+Blue Shaak	c72	317530	512644	부산 해운대구
+Blue Shark	c70	548520	301250	서울 서초구
+Boe Coffee Shop	c70	555660	291708	서울 마포구
+Boucheron Busan Shinsegae Centum	s80	316776	512963	부산 해운대구
+Boucheron Daejeon Shinsegae	s80	437957	336073	대전 유성구
+Boucheron Seoul Shinsegae Gangnam	s90	550500	300423	서울 서초구
+Burger Shop Haeundae	f90	316423	515768	부산 해운대구
+Burger Shop Jeonpo	f90	315852	506315	부산 부산진구
+Butter & Shelter	c70	550233	309592	서울 송파구
+Butter & Shelter	c72	556424	292464	서울 마포구
+Butter & Shelter	f72	536890	310574	경기 성남
+Butter & Shelter	f72	539278	311200	경기 성남
+Butter & Shelter	f72	551916	302092	서울 강남구
+Butter & Shelter	f72	551932	305286	서울 강남구
+Butter & Shelter	f72	555877	293880	서울 마포구
+Butter Shop	m70	546617	238882	인천 중구
+CANDY DE SHOT COFFEE	c70	552290	302497	서울 강남구
+CELINE BUSAN SHINSEGAE CENTUM	s80	323019	515414	부산 해운대구
+CELINE SEOUL SHINSEGAE GANGNAM	s80	550287	299288	서울 서초구
+CHOI espresso coffee shop	c70	551122	291406	서울 영등포구
+CRAFTBROS BOTTLE SHOP TAP HOUSE	f70	549872	299774	서울 서초구
+Cafe Pagus 사북쉴만한물가점	c60	538080	466100	강원 정선
+Cafe SHOFAR	c60	554730	291744	서울 마포구
+Cafe Shade	c70	327962	507616	부산 금정구
+Cafe Shaded	c80	558323	299729	서울 종로구
+Cafe Shalom	c70	554578	307066	서울 광진구
+Cafe Sharon	f50	325276	490363	경남 김해
+Cafe The Islet, Jeju Shinwha World	c70	130711	231731	제주 서귀포
+Cafe the Shelter	c70	487023	322550	충남 천안
+Candy de Shot	c42	552154	302518	서울 강남구
+Capitolium-Humphries Shared-House	h70	496188	304784	경기 평택
+Casaville shinchon family hotel	h80	555468	293578	서울 마포구
+Cat Allergy Gift Shop	m70	554459	298528	서울 용산구
+Champlus+ food&shopping	f50	548792	253634	인천 중구
+Changnae Shrimp Farm	m70	498245	302406	경기 평택
+Chef Short Ribs Soup Hallasan Pork	f50	549357	249174	인천 중구
+Chungnyeolsa Shrine	s70	322828	514826	부산 해운대구
+Chyap Chyap Cake Shop	f70	549150	301393	서울 서초구
+Claresa's Asian Shop	m50	293551	250387	전남 무안
+Coco Shabu	f50	318816	512641	부산 해운대구
+Coco Shabu	f60	288684	462084	경남 거제
+Cottage Shop	m70	279878	404063	경남 남해
+Cozy The Shilla	f60	124710	240810	제주 서귀포
+Crack Taco Shop	f60	499136	308254	경기 평택
+Crystal Jade Shanghai Delight	f60	552733	302743	서울 강남구
+Crystal Jade Shanghai Palace	f80	550999	300974	서울 서초구
+Daedo Shopping Mall	m70	555904	297757	서울 중구
+Daegu Shooting Range	s80	391192	452319	대구 북구
+Dart shop SHOT	f80	149967	252888	제주 성남
+Daytona Records Shop	c60	554576	291364	서울 마포구
+Dongdaemun Shopping Complex	m70	557040	300812	서울 종로구
+Doota Shopping Mall	m80	556205	297643	서울 중구
+EGO by show room	m70	554432	305167	서울 성동구
+Earthquake Bake Shop	f70	554852	304952	서울 성동구
+Flovers flower shop	c80	480603	461929	경북 영주
+Flower Shop 꽃파는총각	m70	386703	462540	대구 동구
+Four Points By Sheraton	h90	548324	289902	서울 구로구
+Four Points By Sheraton	h90	552022	302847	서울 강남구
+Four Points By Sheraton	h90	555099	297276	서울 중구
+Four Points by Sheraton Suwon	h90	526223	303567	경기 수원
+GRAY SHOP	m80	551360	289458	서울 영등포구
+Ganghansa Shrine	s70	529950	363330	경기 여주
+Garrett Popcorn Shops	f70	551354	310347	서울 송파구
+Gaze Shop	m70	554589	322221	경기 하남
+Gelato Shop Noveo	f70	398832	270933	전북 군산
+General Drink Shop	c80	552495	303693	서울 강남구
+Gift Shop	m70	311535	504241	부산 동구
+Global SH	m60	317960	507600	부산 부산진구
+Gotomall Underground Shopping Mall	m90	550621	300501	서울 서초구
+Grasshopper Bake Shop	f70	548458	301270	서울 서초구
+Gravy Burger shop	f70	556194	292516	서울 마포구
+Gyeonggijeon Shrine	s70	381533	314980	전북 전주
+Gyeongju SHIHYO Hotel	h70	384042	520301	경북 경주
+Hajicoffee shop	c70	546552	314063	경기 성남
+Halla Flower Shop*	m90	124500	256420	제주 서귀포
+Han Coffee Shop	c70	543912	246066	인천 중구
+Handmade Dumpling Shabu-Shabu	f70	520727	282604	경기 화성
+Hasoro Coffee Bean SHOP	c60	131446	234476	제주 서귀포
+Hippu Shoes	s70	554627	305077	서울 성동구
+Hippy Hippy Shake	f90	555906	292484	서울 마포구
+Hobby shop&Electric scooter shop	m60	495942	304318	경기 평택
+Homeplus Shopping Mall	m80	575215	307080	경기 의정부
+Hoody Koffee & Shop	c80	559303	314939	경기 구리
+Hotel Shire	h90	318676	508323	부산 연제구
+House of Shinsegae	m80	550408	300313	서울 서초구
+House of Shinsegae Dessert Salon	f70	556082	298044	서울 중구
+Hui Lau Shan	f50	552784	292287	서울 영등포구
+Hui Lau Shan	f50	555765	292643	서울 마포구
+Hulili Shop	c50	553869	305373	서울 성동구
+Human Inn Shangri-a	h50	523610	320100	경기 용인
+I'm Shopping	m40	311440	504211	부산 동구
+Ilnua Shop	m60	549175	272394	인천 부평구
+In Depth Drink Shop	c90	321872	508736	부산 금정구
+JN Shopping Mall	m80	556159	298627	서울 중구
+JUMP SHOP in SEOUL 팝업	m70	556471	297513	서울 중구
+Jay's Computer & Hobby Shop	m90	495988	304314	경기 평택
+Jeju Shinhwa World Landing Resort	h90	130598	231741	제주 서귀포
+Jeju Shinhwa World Marriott Resort	h90	130765	231716	제주 서귀포
+Jung Sung Bon Shabu Suki	f90	556263	298394	서울 중구
+K Grand Hostel Shinchon	h70	555375	293388	서울 마포구
+KAIST Brand Shop	m70	436746	336124	대전 유성구
+Kakao Friends Shop	m70	309913	503165	부산 중구
+Kanchanjangha Restaurant & Shelter	s70	383485	313381	전북 전주
+Kingsgroom shisha Cafe	f70	315359	506094	부산 부산진구
+Kitchen Shiok	f70	555675	301405	서울 중구
+Kodak Center Shop	m70	556298	298470	서울 중구
+Kompakt Record Bar Showroom	m90	552221	302630	서울 강남구
+Korea Kj Shopping Jeju Center	m70	148176	249020	제주 청주
+KoreaTech Dazzle Coffee Shop	c60	476340	328142	충남 천안
+Kpop&book shop	m60	381986	314376	전북 전주
+LT's Vape Shop	m70	499762	312144	경기 평택
+Le Chat Pie Shop	c50	555665	290139	서울 마포구
+Leeum Shop	m70	553806	299917	서울 용산구
+Leporem Ballet Shop	m80	565000	279999	경기 고양
+Lg전자 Best Shop 장흥점	s70	267956	290548	전남 장흥
+Linger in mood Showroom	m70	550934	312826	서울 송파구
+Lit Pie Shop	f80	150844	254274	제주 서귀포
+Lotte Duty Free Shop	m70	317292	494625	부산 강서구
+Lotte Shopping Plaza	m70	386850	469364	대구 동구
+MALT SHOP farkas	m80	554668	287200	서울 양천구
+MCM Shilla Duty Free	m70	555711	300763	서울 중구
+MCM Shinsegae Cheonan	m60	481918	315542	충남 천안
+MONKEY SHOULDER	f70	553688	299971	서울 용산구
+MSK Antenna SHOP	m70	558057	297123	서울 종로구
+Mapo Charcoal Grilled Short Ribs	f70	315478	511875	부산 수영구
+Mapo Happiness Sharing Food Market	m50	556506	289816	서울 마포구
+Maru Shabu	f70	319064	281727	광주 광산구
+Meat and Bun Burger Shop	f70	536164	310530	경기 성남
+Meat and Bun Burger Shop	f90	550272	304730	서울 강남구
+Milk Tea Shop	c70	148416	248476	제주 서귀포
+Milky Shop	f70	273968	374487	전남 여수
+Milky Shop	f70	554390	305064	서울 성동구
+Milky Shop	f70	555971	292493	서울 마포구
+Miu Miu Seoul Shinsegae YDP	s80	552205	290505	서울 영등포구
+Mood Share	c80	562146	307819	서울 노원구
+Moritzplatz Cafe and shop	c70	554919	292149	서울 마포구
+Moynat Seoul Shilla Hotel Store	m70	555624	300591	서울 중구
+Munmyo Confucian Shrine	s70	558551	299594	서울 종로구
+Museum Shop	m70	552036	293959	서울 영등포구
+Museum Shop	m73	557659	297535	서울 종로구
+Museum Shop And Cafe Gogung Ddurak	c70	557631	297524	서울 종로구
+Music Shower	f70	548896	301382	서울 서초구
+Myeongdong Shopping Area	m70	556418	298611	서울 중구
+Myeongdong Shopping Street	s50	556367	298420	서울 중구
+Nampo Underground Shopping Center	m80	309822	503062	부산 중구
+Noya Shabuhouse	f72	556459	298194	서울 중구
+Noya Shabuhouse	f72	556844	297810	서울 중구
+Nude Brown Shop 누드브라운샵	c70	554802	304653	서울 성동구
+O Shabu	f80	478861	312437	충남 천안
+Ocher Shore	f70	557554	297322	서울 종로구
+One Shot, Two Shot	f60	557205	298875	서울 종로구
+Orient Shipyard	s80	305117	499909	부산 사하구
+Orient Shipyard 전남 광양	h70	291045	359568	전남 순천
+POLY CAFE & SHOP	c70	554937	290938	서울 마포구
+Patio Restaurant & Coffee Shop	f70	543869	245921	인천 중구
+Pearl Shell	f90	552654	304091	서울 강남구
+Perment Bake Shop	f70	557938	298717	서울 종로구
+Pie In The Shop	f70	556490	292161	서울 마포구
+Poongro Shinhwa World	f70	130600	231182	제주 서귀포
+Puff Room & Melting Shop	f70	557107	297887	서울 종로구
+Queen Sheba African Coffee House	c90	557908	297369	서울 종로구
+RIMOWA Shinsegae Daejeon	m80	437519	338205	대전 유성구
+Rough bake shop	f80	386062	463445	대구 수성구
+Roun Shabu Shabu & Salad Bar	f70	387505	459615	대구 중구
+S Hotel	h92	149543	247152	제주 여수
+S Hotel Jeju	h90	149543	247152	제주 여수
+S Lounge Boon The Shop	f70	552548	304179	서울 강남구
+S& Hotel	h7x	442587	339333	대전 유성구
+S'LOW showroom	c80	554359	305672	서울 성동구
+SH Valley	s70	317249	513094	부산 해운대구
+SH 갤러리 서울	s80	552741	303664	서울 강남구
+SHALON	c70	430974	339903	대전 중구
+SHELTER	f73	551190	301894	서울 서초구
+SHE’S BAGEL COFFEE	c70	554919	290690	서울 마포구
+SHINSEGAE FOOD MARKET	f70	387770	462917	대구 동구
+SHINSEGAE Southcity	m70	532522	310805	경기 용인
+SHLTR	c70	619763	459748	강원 속초
+SHOKUJI	f70	558571	271536	인천 서구
+SHOT Pub and Coffee	f90	559977	313787	경기 구리
+SHOTO	f72	550434	300390	서울 서초구
+SHUBH Indo Curry House	f90	539937	292355	경기 안양
+SHUTT ㅌㅓ	f60	315538	506799	부산 부산진구
+SHY BANA	f50	539750	311327	경기 성남
+SODIC Pub&Show room	f50	554121	289105	서울 영등포구
+STEAMERS FACTORY SHOP	c70	549362	300743	서울 서초구
+SUSHI shiro	f70	554818	292036	서울 마포구
+Saljjagi Shabu Shabu Kalguksu	f70	319674	505979	부산 동래구
+Sarang Art Shop & Cafe	c70	557845	297602	서울 종로구
+Seohan Meat Shop	m70	520165	305759	경기 화성
+Seoul Hotel ShinShin Myeongdong	h90	556231	297890	서울 중구
+Seoul My Soul Shop	m72	556528	298496	서울 중구
+Seoul My Soul Shop	m72	556857	298712	서울 종로구
+Seoul Sticker Shop	m60	551483	301598	서울 강남구
+Seoul Sticker Shop	m60	558166	298132	서울 종로구
+Sh 베이스볼 아카데미	s60	558692	266766	인천 서구
+Sha Blanc 157	f80	550811	305743	서울 강남구
+Shabu Boat	f50	537450	311173	경기 성남
+Shabu Cuisine	f70	532516	310833	경기 용인
+Shabu Maksim	f70	316739	513346	부산 해운대구
+Shabu Maksim	f70	383457	461692	대구 수성구
+Shabu Ondang	f70	528337	301446	경기 수원
+Shabu Shabu	f40	553745	300116	서울 용산구
+Shabu boat	f70	549678	305370	서울 강남구
+Shabuchon by Gyebaekjib	f70	551182	305926	서울 강남구
+Shabuo-종로	f80	556948	298580	서울 종로구
+Shade Tree	f70	551993	296973	서울 용산구
+Shadow bar	f80	587287	374543	강원 춘천
+Shake Bar	f90	412815	433492	경북 구미
+Shake Shack	f70	316984	512901	부산 해운대구
+Shake Shack	f70	481911	315582	충남 천안
+Shake Shack	f70	520002	309748	경기 화성
+Shake Shack	f70	531317	308121	경기 용인
+Shake Shack	f70	537626	301047	경기 의왕
+Shake Shack	f70	537958	273605	경기 시흥
+Shake Shack	f70	550247	277572	경기 부천
+Shake Shack	f70	576915	269532	경기 파주
+Shake Shack	f72	552893	287374	서울 양천구
+Shake Shack	f72	554342	305465	서울 성동구
+Shake Shack	f73	544871	245068	인천 중구
+Shake Shack	f73	546796	243481	인천 중구
+Shake Shack	f75	548841	305357	서울 강남구
+Shake Shack	f75	549429	302976	서울 강남구
+Shake Shack	f80	435248	337876	대전 서구
+Shake Shack	f80	552966	296606	서울 용산구
+Shake Shack	f82	551726	290315	서울 영등포구
+Shake Shack	f90	537997	266005	인천 연수구
+Shake Shack	f90	564615	289251	경기 고양
+Shake Shack	f90	565498	306151	서울 노원구
+Shake Shack	f92	557045	298151	서울 종로구
+Shake Shack	f93	315307	505955	부산 부산진구
+Shake Shack	f95	550447	300460	서울 서초구
+Shake Shack Bundang	f90	538479	312283	경기 성남
+Shake Shack Coex	f80	551261	305866	서울 강남구
+Shake Shack Dongseongro	f90	386882	459852	대구 중구
+Shake Shack Doota	f80	556903	300912	서울 중구
+Shake Shack Gangnam	f90	550008	302622	서울 강남구
+Shake Shack Jamsil	f90	551423	310026	서울 송파구
+Shake Shack Korea	f80	545851	244164	인천 중구
+Shake Shack Nowon	f70	549946	303471	서울 강남구
+Shake Shack Seomyeon	f90	314840	506010	부산 부산진구
+Shake Shack Seomyeon	f90	317960	507600	부산 부산진구
+Shake Shack Sillim	f80	548394	293024	서울 관악구
+Shake Shack 청담	f90	552307	303760	서울 강남구
+Shake Shack 홍대	f70	555794	292574	서울 마포구
+Shakeshack	f70	556382	280347	서울 강서구
+Shaky Shaky	f50	555603	292516	서울 마포구
+Shalimar Indian Halal Restaurant	f90	349727	542750	울산 동구
+Shalimar Restaurant	f70	347957	541477	울산 동구
+Shalimar foreign halal mart	f50	347997	541091	울산 동구
+Shallow	c70	317621	481298	경남 김해
+Shallow	c70	356506	545516	울산 동구
+Shalom Cafe	c40	549239	284438	서울 구로구
+Shalom Hotel Jeju	h70	150243	253339	제주 서귀포
+Shamrock Okpo	c70	289126	469009	경남 거제
+Shanghae2010	f70	572611	270104	경기 파주
+Shanghai	f70	530035	339792	경기 이천
+Shanghai Noodles	f70	547825	298380	서울 서초구
+Shangri-La Hotel	h50	146446	245412	제주
+Shangria Hotel	h90	279707	243344	전남 목포
+Shangrila Restautant	f90	527878	304405	경기 수원
+Shanti Restaurant	f90	555546	292499	서울 마포구
+Shantytowns Workshop	m70	309745	501061	부산 사하구
+Shape Seoul	f70	555886	299989	서울 중구
+Shape of Time Seoul	m80	547431	303607	서울 서초구
+Share Table	f80	322798	487965	경남 김해
+Sharky's	f72	316038	516752	부산 해운대구
+Sharky's	f72	316176	516041	부산 해운대구
+Sharon Flower Farm	m70	498234	302496	경기 평택
+Sharp PC Cafe	c60	337431	314318	전북 순창
+Sharp and Flat	c90	534787	268932	경기 시흥
+Shawnino	f90	552637	296336	서울 용산구
+She's Bagel	f62	555344	292439	서울 마포구
+Sheagod	c70	138547	288232	제주 서귀포
+Sheem Lounge	f70	555575	292202	서울 마포구
+Sheep Coffee	c90	316019	506467	부산 부산진구
+Shein	m80	317455	511013	부산 수영구
+Shelley Cake	f70	540817	297373	경기 안양
+Shelly's Coffee	f90	584021	487672	강원 강릉
+Shelter	f50	369274	446094	대구 대구
+Shelter	s70	569373	302257	서울 도봉구
+Shelter Burger	f70	554847	286526	서울 양천구
+Shelter Coffee Roasters	c62	549890	278301	경기 부천
+Shelter Coffee Roasters	c62	550052	275609	경기 부천
+Shelter Vinyl Pub	f90	387266	459852	대구 중구
+Shenanigans	f90	553469	299178	서울 용산구
+Shensegi Mall	m50	316884	512986	부산 해운대구
+Sheobul	f90	315597	515398	부산 해운대구
+Sheraton Club Lounge	f50	550901	288914	서울 구로구
+Sheraton Grand Incheon Hotel	h90	539024	264550	인천 연수구
+Sheraton Grande Walkerhill	h80	555534	311079	서울 광진구
+Sheraton Jeju Hotel	h90	151843	251780	제주 서귀포
+Sherwood	f90	555604	293018	서울 마포구
+Shift 66	c90	463923	348890	충북 청주
+Shifttt	c50	556587	292191	서울 마포구
+Shiheung Premium Outlets	m90	537924	273615	경기 시흥
+Shila 이란 식당	f70	555667	293462	서울 서대문구
+Shilla Court	f70	383983	528588	경북 경주
+Shilla Stay Cheonan	h90	482568	314307	충남 천안
+Shilla Stay Dongtan	h90	520268	307333	경기 화성
+Shilla Stay Haeundae	h90	315985	515873	부산 해운대구
+Shilla Stay Seobusan	h60	309707	490545	부산 강서구
+Shilla Stay Seocho	h90	548942	303013	서울 서초구
+Shilla Stay Seodaemun	h80	556518	296674	서울 중구
+Shilla Stay Ulsan	h90	353723	532914	울산 남구
+Shilla Stay Yeoksam	h90	550480	304128	서울 강남구
+Shilla Stay Yeosu	h70	274419	374862	전남 여수
+Shilla Stay 광화문	h90	557265	298114	서울 종로구
+Shim's Tapas	f60	555600	292768	서울 마포구
+Shin Easy Ang	f70	551185	308126	서울 송파구
+Shin Jang Shopping Mall	m90	508015	304993	경기 평택
+Shin Kal	f70	311762	504145	부산 동구
+Shin Migyeong Hongdae Dakgalbi	f80	555209	292186	서울 마포구
+Shin Shin Hotel	h90	315980	505897	부산 부산진구
+Shin Yang Park Hotel	h60	315393	294323	광주 동구
+Shin-myung Jeong-ja Beach	s50	361859	544509	울산 북구
+ShinChon Hostel	h60	555789	294418	서울 서대문구
+Shinchon Ever8 Serviced Residence	h80	555760	294278	서울 마포구
+Shinchon Vogue Hotel Seoul	h60	555308	293596	서울 마포구
+Shindonga Market	m60	309682	502915	부산 중구
+Shinevalley Pension & Hotel	h70	537030	439300	강원 평창
+Shineville Luxury Resort	h90	130550	279182	제주 서귀포
+Shingaemul Park	s70	134275	217448	제주
+Shingawon Oxbone Soup	f70	556648	297981	서울 중구
+Shinheungsa Temple, Seoraksan	s72	617280	449415	강원 속초
+Shinheungsa Temple, Seoraksan	s72	617397	448728	강원 속초
+Shinhuengsa Temple, South Korea	s60	548534	289641	서울 구로구
+Shinhwa Cinema	s70	130762	231775	제주 서귀포
+Shinhwa Shopping Street	m70	130722	231746	제주 서귀포
+Shinhwa Terrace	f70	130580	231693	제주 서귀포
+Shinhwa Water Park	s90	130556	231569	제주 서귀포
+Shinil Central Zai 111	s50	550238	290773	서울 영등포구
+Shinni Coffee Company	c70	316106	516126	부산 해운대구
+Shinsegae Centum Valet Lounge	m80	316830	513023	부산 해운대구
+Shinsegae Duty Free Myeongdong	m90	556032	298081	서울 중구
+Shinsegae E-Mart Jukjeon Branch B	m50	532529	311000	경기 용인
+Shinsegae Factory Store	m80	564798	289740	경기 고양
+Shinsegae Gimhae GNC	m80	322895	487252	경남 김해
+Shinsegae Gwangju Department Store	m90	316046	288254	광주 서구
+Shinsegae Market	m70	550480	300451	서울 서초구
+Shinsegae Members Bar	c80	556034	298088	서울 중구
+Shinsegae Members Lounge	f70	554568	322231	경기 하남
+Shinsegae, Seoul, Korea	h60	550596	300280	서울 서초구
+Shinshin Hotel Seogwipo	h70	124553	256254	제주 서귀포
+Shinyoung GoodStay Motel	h70	551758	290643	서울 영등포구
+Shin’s House	c50	316001	505949	부산 부산진구
+Shipbuilding Marine Museum	s60	283437	470129	경남 거제
+Shirring	c70	152352	258415	제주
+Shixing Hotel	h80	533785	275015	경기 시흥
+Shmonga	f80	124907	256396	제주 서귀포
+Shoe Store	f60	551902	265784	인천 서구
+Shojin	f90	316332	515960	부산 해운대구
+Shoku	f70	495357	393404	충북 충주
+Shokuji Godeok	f90	505285	304916	경기 평택
+Shoom Records	f80	315930	506734	부산 부산진구
+Shooters	f70	508051	305173	경기 평택
+Shop oyk	m60	557920	298570	서울 종로구
+Shopping US	f50	556007	283701	서울 강서구
+Shopping s2	m50	557052	298460	서울 종로구
+Shoreditch	f80	385812	460123	대구 중구
+Short And	c90	362848	247156	전북 부안
+Shortblack	c70	148279	248323	제주 서귀포
+Shortcut Roasters	c90	569667	279870	경기 고양
+Shortlist	f60	556875	298738	서울 중구
+Shot Bar	f72	559430	313000	경기 구리
+Shot Bar	f72	560004	313772	경기 구리
+Shot Bar Boire	f90	586622	375114	강원 춘천
+Shot+	c6x	560442	291843	서울 은평구
+Shoten	f72	554341	297353	서울 용산구
+Shoto	f92	552380	302428	서울 강남구
+Shoto Patisserie	f70	551763	290502	서울 영등포구
+Should have coffee	c90	381441	453552	대구 달서구
+Shourin	h80	482404	316642	충남 천안
+Show Hotel	h80	316230	515756	부산 해운대구
+Shrimper kimchunbae	f60	555507	292600	서울 마포구
+Shuck	f80	550182	305216	서울 강남구
+Shucos	f70	554718	298392	서울 용산구
+Shutter	f60	573783	304890	경기 의정부
+Shutter 54	f90	551007	310914	서울 송파구
+Shy Bana	f50	550611	305614	서울 강남구
+Sh금호동 대우아파트	s70	554691	302146	서울 성동구
+Slam Coffee Roastery & Bake Shop	c70	539050	308979	경기 성남
+Slow Life Barber Shop	s90	548367	291604	서울 관악구
+Small dish big show	f50	552183	302116	서울 강남구
+Sogong Underground Shopping	m70	556444	298009	서울 중구
+Sonata Cafe & Nami Shop	c70	578953	352537	강원 춘천
+Songdo The Sharp Central Park I	s50	539677	263774	인천 연수구
+Songhwa Shanxi Daoxiao Mian	f70	553782	306652	서울 광진구
+Sorak Shoppette	m50	494828	302174	경기 평택
+Start of Myeondong Shopping Street	m70	556418	298611	서울 중구
+Steamers Factory Shop	f80	370455	357893	서울 중구
+Stellaria Gift Shop	m70	315514	506487	부산 부산진구
+Steve Sherk Photography	s70	549813	302769	서울 강남구
+Sunshine Bake Shop	f70	520777	306157	경기 화성
+Sushi Show	f70	560593	304503	서울 성북구
+Swallow Liquor Shop	m70	557874	297076	서울 종로구
+THE CAFE SheenBang	c70	556239	303542	서울 성동구
+TK Shuki shabu	f80	478194	300415	충남 아산
+Take a Shower	c70	550751	310440	서울 송파구
+Tap Shop Bar	f70	557978	289138	서울 마포구
+Tax Free Shopping Big Market	m60	149984	246191	제주
+Terra Flower Ikebana School & Shop	m70	548418	302972	서울 서초구
+The Body Shop	m50	556215	303795	서울 성동구
+The Cafe Sheenbang	c90	548450	303213	서울 서초구
+The Devil Wears Prada 2 Showroom	m70	554409	305446	서울 성동구
+The Jihyun Shop	m50	555513	292712	서울 마포구
+The Malt Shop	m70	551036	304443	서울 강남구
+The Sharp ADELES	s70	315409	514631	부산 해운대구
+The Sharp Centum Star	s70	317776	512447	부산 해운대구
+The Sharp Gallery	s70	547515	310577	서울 강남구
+The Shelter	f90	435073	337498	대전 서구
+The Sherlock Holmes	f50	315682	506019	부산 부산진구
+The Shilla Duty Free Shop	m70	544871	244910	인천 중구
+The Shilla Jeju	h90	124734	240802	제주 서귀포
+The Shilla Seoul	h72	555623	300537	서울 중구
+The Shilla Seoul	h82	555886	299989	서울 중구
+The Snack Shack Korea	f90	322001	467599	경남 창원
+The Souvenir Shop	m70	554371	306331	서울 광진구
+The Wine Shop	m70	551210	305585	서울 강남구
+Tintin Shop Korea	m60	555396	292504	서울 마포구
+Ulsan Vape Shop Kettle Vape	m80	349948	542759	울산 동구
+Urban shepherd 어반셰퍼드	c60	309871	502981	부산 중구
+VERSACE Seoul Shinsegae Main	s90	556037	298083	서울 중구
+Vacant Shop 베이컨트샵	c80	555884	290382	서울 마포구
+Venus Shoes Cs47	m50	573814	345789	경기 가평
+WAGLE WAGLE BAKE SHOP	f70	556741	300696	서울 중구
+Waffle Shop	f70	549539	302881	서울 강남구
+Waryongmyo Shrine	s70	555524	298646	서울 중구
+Wasteupso: The Zero Waste Shop	m62	549055	299218	서울 서초구
+Wasteupso: The Zero Waste Shop	m62	551483	301598	서울 강남구
+White Tiger Phone Shop	s70	556517	300661	서울 중구
+White shop	m80	557950	297251	서울 종로구
+Windroad and Flower Sharehouse	h60	558419	299651	서울 종로구
+Woosung Butcher Shop	f70	310216	502596	부산 중구
+Yakitori Shomon	f70	554508	294576	서울 마포구
+Yeongung Butcher Shop & Restaurant	f70	521175	310310	경기 화성
+Yeoyeo Happy Sharing	c70	551406	305793	서울 강남구
+Yoonkie Bake Shop	f70	555726	308151	서울 광진구
+bvbb Croissant Shop	f70	556658	298820	서울 중구
+cafe two shot	c60	555893	296394	서울 중구
+chilsungro shopping town	m70	151355	252379	제주 서귀포
+duda Cafe & Shop	c70	353873	531060	울산 남구
+keiko shoten	c90	556048	298752	서울 중구
+seafood shangri-la	f60	124334	241650	제주 서귀포
+shabu	f73	550873	305787	서울 강남구
+shabu hyang	f80	320534	508205	부산 동래구
+shakercoffee	c70	551082	312478	서울 송파구
+sharp 사주카페	s70	556111	298332	서울 중구
+shelterbyjeju	f60	154054	266647	제주 서귀포
+sherlock	f90	552553	304819	서울 강남구
+shift66	f90	353723	533334	울산 남구
+shim	f86	550813	303638	서울 강남구
+shim	f86	551131	303185	서울 강남구
+shin441.jeju	f70	149965	252889	제주 성남
+shinsehwa	f60	309829	499284	부산 사하구
+shisha nuevo hookah bar	f70	556188	292476	서울 마포구
+shoopen 신촌점	m70	555516	293632	서울 마포구
+shop lcdc & 카페 이페메라	m70	551154	309832	서울 송파구
+shun 슌	f70	541336	312623	경기 성남
+shyman	m50	315500	505692	부산 부산진구
+the sharp hotel	h70	576106	490063	강원 강릉
+viviON BLUE SHOP with ILLUSTAR	m70	555670	293665	서울 서대문구
+withal coffee shop	c70	553979	296239	서울 용산구
+神仙ソルロンタン shinsun seolnongtang	f90	556392	298531	서울 중구
+감계힐스테이트 3차 아파트	s80	330294	458863	경남 창원
+갓갈비	f70	521003	283212	경기 화성
+갓갈비	f70	549780	292184	서울 동작구
+갓갈비	f70	553849	320403	경기 하남
+갓갈비 대구혁신점	f80	387758	472018	대구 동구
+개 편한 시바 -SHIBA	c70	553413	299590	서울 용산구
+관덕정	s94	151334	252153	제주 서귀포
+관덕정분식	f80	351211	371242	서울 마포구
+관덕정분식	f90	151257	252434	제주 서귀포
+관덕정카페 어반브루잉	c90	150970	252200	제주 서귀포
+교동부영 3차아파트	s50	576039	487443	강원 강릉
+구퉁이 논현점	f70	550811	302436	서울 강남구
+귀정사지	s50	351243	345564	전북 남원
+길농원	f70	550786	306618	서울 강남구
+까페 삼랑	c50	338810	483054	경남 밀양
+꽃세겹살	f60	559282	305145	서울 동대문구
+남촌풍림 3차 아파트	s60	542875	271621	인천 남동구
+노노샵 Nono Shop Seoul	c92	555741	297742	서울 중구
+노노샵 Nono Shop Seoul	m82	553073	299522	서울 용산구
+더팩토리	f70	149875	253131	제주 성남
+덕적상회 젓갈닷컴	f50	545424	260703	인천 중구
+델픽 Delphic Shop	c80	551502	301649	서울 강남구
+동수원 자이 3차 아파트	s50	523688	305810	경기 수원
+동해안 젓갈 콤플렉스 센터	s70	617588	459644	강원 속초
+돼지국밥전문 한백정	f70	323925	486753	경남 김해
+듬직	f70	315889	505405	부산 부산진구
+듬직한	f70	309591	492359	부산 강서구
+래미안그레이튼 3차	h40	549645	304821	서울 강남구
+런던다락 Cafe & Shop	c92	138776	222684	제주
+런던다락 Cafe & Shop	m72	139370	224023	제주
+레츠고가라오케 듬직부장01055925883	f50	554736	306895	서울 광진구
+말똥도나스 동해	f70	555272	511794	강원 동해
+말똥도넛	f60	573153	270406	경기 파주
+무슈부부커피스탠드 관덕정	c70	151301	252149	제주 서귀포
+박하사탕 촬영지	s60	509097	406101	
+배종관동래삼계탕	f90	320526	508472	부산 동래구
+백련산 힐스테이트 3차	s80	558799	292409	서울 서대문구
+뱃길따라	f70	548605	303117	서울 서초구
+뱃머리	f50	309354	481988	경남 창원
+뱃머리	f90	620903	459341	강원 속초
+뱃머리회대게	f50	399121	555666	경북 포항
+뱃머리횟집	f90	388060	461414	대구 동구
+베니플라워 :: Flower Studio & shop	m60	463667	348467	충북 청주
+베이크샵 다이브 bake shop. DIVE	f80	433048	334106	대전 서구
+벳남구쁘	f50	332795	500988	경남 양산
+벳남미식	f72	549940	303461	서울 강남구
+벳남미식	f7x	548339	289513	서울 구로구
+벳남미식 경희궁직영점	f70	557287	297096	서울 종로구
+벳남미식 선릉직영점	f80	550670	305374	서울 강남구
+벳남미식 시청직영점	f70	556365	297516	서울 중구
+벳남미식 종로직영점	f70	556981	297887	서울 중구
+벼랑내포국	f70	563446	303597	서울 강북구
+벼랑순대국	f90	563428	303724	서울 강북구
+부산 춤 공간 Shin	s50	314325	505949	부산 부산진구
+쁘랭땅	c80	541506	265720	인천 연수구
+사북만두	f70	522711	481663	강원 정선
+사북역	t90	522611	481708	강원 정선
+사북읍 사북리	s50	520863	482653	강원 정선
+사북칼국수	f80	316298	516296	부산 해운대구
+삼랑성 꽁보리밥집	f90	564088	248148	인천
+삼랑성시골밥상	f80	563398	249068	인천
+삼랑진	f50	489446	367107	충북 음성
+삼랑진교	s70	338238	482899	경남 김해
+삼랑진소머리곰탕	f80	339619	483611	경남 밀양
+삼랑진역	t80	339917	484306	경남 밀양
+삼랑진짬뽕	f50	338938	483306	경남 밀양
+삼랑진커피	c90	340948	487498	경남 밀양
+삼송 3차 아이파크	s50	565036	286942	경기 고양
+샘밭 숯불 닭갈비 막국수	f80	593029	378415	강원 춘천
+샘밭 숯불구이	f70	535007	394992	강원 원주
+샘밭막국수	f90	549533	301650	서울 서초구
+샘밭막국수	f90	552243	313277	서울 강동구
+샘밭막국수	f90	592958	378105	강원 춘천
+샘밭막국수 판교점	f90	539083	309914	경기 성남
+샘밭숯불닭갈비	f92	592947	378146	강원 춘천
+샘밭장터	m50	592584	374668	강원 춘천
+샘밭촌놈	f60	585851	375762	강원 춘천
+샤부리 shaburi jeju	f90	124419	240549	제주 서귀포
+샤브올데이 SHABUALLDAY	f70	332774	503332	경남 양산
+샤브향 Shabu Hyang	f80	323358	490291	경남 김해
+샤브향 Shabu-Hyang	f70	289387	469192	경남 거제
+샷다 Shatta	f62	385488	449412	대구 달서구
+샷다 Shatta	f72	385327	449224	대구 달서구
+섈위재즈 Shall We Jazz?	c70	558088	302187	서울 성북구
+센트럴비즈타워 3차	s70	543279	317482	경기 성남
+쇼미더크랩 명동점 Show Me The Crab	f50	556171	298394	서울 중구
+쇼미더크랩 압구정점 Show Me The Crab	f90	552522	302702	서울 강남구
+쇼미더크랩 용산점 Show Me The Crab	f70	553236	297360	서울 용산구
+쇼미더크랩 잠실점 SHOW ME THE CRAB	f80	550923	310597	서울 송파구
+쇼케이스 Showcase	f80	553679	299477	서울 용산구
+수국 수국 물회 범어점	f50	385777	462894	대구 수성구
+수국사	s90	561579	290435	서울 은평구
+수국쌀복	f70	553727	289429	서울 영등포구
+수국쌀복	f80	558367	291168	서울 은평구
+수국작가촌	h60	283633	438039	경남 통영
+수국칼 남양주다산점	f70	561317	316544	경기 남양주
+수상한발효실 수국suguk	f80	553773	307486	서울 광진구
+순곱이네	f70	547922	295586	서울 관악구
+순곱이네 동성로 대구종로점	f90	386984	459350	대구 중구
+순곱이네 서울건대점	f60	554257	307018	서울 광진구
+순곱이네 시흥배곧점	f70	536886	272765	경기 시흥
+순곱이네동래본점	f60	320286	508292	부산 동래구
+쉬리니케이크 Shirinicake	f90	143851	232812	제주
+슈라인 Shuline	f70	535921	293381	경기 군포
+스타벅스 스타필드 위례 1f R점	c80	548060	314780	서울 송파구
+스페이스신선 Space Shinseon	s80	553735	300114	서울 용산구
+슬로비생활가게 Slobbielife shop	m80	578783	270054	경기 파주
+신반포 3차 아파트	h60	550637	299771	서울 서초구
+신천 Shincheon	s50	384337	460699	대구 수성구
+심양 청담본점 Shimyang BBQ	f90	552736	303853	서울 강남구
+안동 호수상 레저 마린 핫빠지	s80	469052	480938	경북 안동
+어라운드 스터디카페 임학역점	c50	554499	273881	인천 계양구
+영암 활성산	s70	280737	242209	전남 목포
+외포항 젓갈수산시장	m70	569239	241942	인천
+운향 ShabuShabu	f80	526077	322309	경기 용인
+웰컴투동막골 촬영지	s60	570723	473946	평창
+유래동산 Share House	h70	125410	256001	제주 서귀포
+이디야 촬영소 사거리점	c60	557223	306947	서울 동대문구
+이튼타워리버 3차 아파트	s80	553300	306802	서울 광진구
+인웍스	c70	383752	461524	대구 수성구
+일일공칠 Design shop	m60	554781	286395	서울 양천구
+임학공원	s50	554837	273257	인천 계양구
+임학순 전통 웰빙파김치 강화갯벌 장어 민물장어	f60	539169	298753	경기 의왕
+임학순원주추어탕	f80	539173	298764	경기 의왕
+전자신발 Electric shoes	f90	552399	303853	서울 강남구
+제주관광공사 지정면세점	m90	124127	242439	제주 서귀포
+제주신화월드 Jeju Shinhwa World	s90	130193	231976	제주 서귀포
+중랑구 묵1동 뱃길따라 이백리 Kirakira	s60	561682	308133	서울 중랑구
+지강낙곱새	f90	552635	302931	서울 강남구
+지강한식당	f70	554548	322266	경기 하남
+지박사낭만식당	f60	567285	470652	강원 평창
+지박사막국수	f50	532499	392250	강원 원주
+지박스	f90	432674	343031	대전 중구
+지산 Ski Shop	h60	527200	343501	경기 이천
+지정환 임실치즈피자	f60	382976	317439	전북 전주
+지정환 임실치즈피자 평촌점	f70	539276	295628	경기 안양
+지정환임실치즈피자	f40	343489	269993	전북 고창
+지정환임실치즈피자	f50	469163	283105	충남 예산
+지정환임실치즈피자 전민점	f70	439770	340297	대전 유성구
+청해포구 촬영장	s80	232313	266991	전남 완도
+춘천 샘밭 닭갈비	f70	549593	313523	서울 송파구
+카페 SHOOP	c80	554744	291730	서울 마포구
+카페달리아 삼랑진	c70	340982	486883	경남 밀양
+카페빌 임학점	c50	554576	273827	인천 계양구
+커피문화원 Choi Espresso Coffee Shop	c80	548034	299451	서울 서초구
+커피소 Coffee shelter	c70	557020	299472	서울 종로구
+케이샵 K SHOP	m70	556337	298521	서울 중구
+필그림커피 쇼룸 Pilgrimcoffee Showroom	c90	548915	285164	서울 구로구
+하멜상선전시관Hamel Ship Exhibition	s70	123336	231365	제주 서귀포
+하청 야구장	s60	295901	464619	경남 거제
+하청식당	f70	295403	465499	경남 거제
+한강신도시 반도유보라 3차	s50	563742	264221	경기 김포
+한백김치	m70	538225	295231	경기 안양
+한백김치노형점	m70	148125	247347	제주 서귀포
+한백레저	h80	604303	420672	인제
+한백수산	f80	320176	457671	경남 창원
+현동역	t72	494220	501426	경북 봉화
+현동역	t92	493778	501243	경북 봉화
+힐스테이트 평택 3차	s80	500922	308903	경기 평택

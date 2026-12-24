@@ -1,0 +1,826 @@
+09XX INK	s70	315950	285101	광주 동구
+151 Incheon Tower	s70	545759	270569	인천 남동구
+1984 in the pub	f80	618777	459229	강원 속초
+24 Guesthouse Insadong	h70	556921	298718	서울 중구
+2nd Infantry Division Museum	s60	494856	302545	경기 평택
+64 Inn Hotel	h80	354832	533042	울산 남구
+88 In Miami	f70	316102	516607	부산 해운대구
+Aank Hotel Incheon Guwol, Incheon	h70	545233	270237	인천 남동구
+Aeropuerto Internacional de Gimhae	t72	317333	494735	부산 강서구
+Aeropuerto Internacional de Gimhae	t72	317945	493833	부산 강서구
+Aic Incheon	s70	541645	267860	인천 연수구
+Air in the cafe	c50	549296	308584	서울 강남구
+Alaska In Jeju	f50	139311	224037	제주
+Alaska in Jeju	f50	151874	248896	제주 여수
+Alive Museum Insadong	s70	557179	298724	서울 종로구
+All Day in the Kitchen	f50	547254	262485	인천 중구
+All In Cafe 올인카페	c60	382600	462942	대구 수성구
+All in One&Stone Gray	f70	136238	219282	제주
+Amiga Inn Seoul Hotel	h80	557275	299943	서울 종로구
+AmmA Indian Restaurant	f60	547924	295320	서울 관악구
+Amma Indian Restaurant	f90	555348	292024	서울 마포구
+Ancient Tombs in Noseo-ri	s70	384061	520875	경북 경주
+Angel In Us	c70	537562	300853	경기 의왕
+Angel In Us Coffee	c70	591626	428796	강원 인제
+Angel In Us Coffee Heukseok	c80	317894	280765	광주 광산구
+Angel in-us Coffee	c70	530228	286462	경기 안산
+Angle in-us Coffee	c70	449744	343054	충북 청주
+Arati Indian Restaurant Humphreys	f90	495961	304372	경기 평택
+Art Cafe Ink	f90	332617	527567	부산
+Art in Dongsan	s70	556419	297940	서울 중구
+Art in art	s70	552737	304583	서울 강남구
+Asiana Lounge Incheon Airport	f70	545448	244098	인천 중구
+Auto Insurance Consultation Center	c80	557380	298964	서울 종로구
+BHC Suwon Ingye Branch	f80	526463	303108	경기 수원
+BISTRO in NEWYORK	f70	540846	297321	경기 안양
+BS86 Cafe and Indoor Car Wash	c70	429148	356844	충북 옥천
+Baba Indian Restaurant	f70	556647	300761	서울 중구
+Baby Guinness in Gwanggyo	f90	529441	305350	경기 수원
+Back In The Church	f70	603010	310792	경기 연천
+Back In The Day Seoul	f60	554839	291970	서울 마포구
+Backpackers INSIDE	h80	558458	299773	서울 종로구
+Backpackers in Yeosu	h80	274520	374291	전남 여수
+Bali Indah	f50	385179	450286	대구 달서구
+Bali in Mangwon	f90	555326	290597	서울 마포구
+Bandar Udara Internasional Incheon	t70	546250	243917	인천 중구
+Bandara Incheon Korea Selatan	t70	546808	243330	인천 중구
+Banobagi Indonesia	s80	550130	303635	서울 강남구
+Bar Ingrid	f70	398898	271014	전북 군산
+Bar in House	f50	545466	312767	경기 성남
+Bavaria Cafe in Itaewon	c60	553367	299212	서울 용산구
+Best Western Incheon	h72	538856	264111	인천 연수구
+Best Western Incheon Airport Hotel	h70	541406	265484	인천 연수구
+Best Western Insadong Hotel	h90	557245	298953	서울 종로구
+Bliss in Siam	f60	538425	311282	경기 성남
+Bloom in Garden	m60	315470	291599	광주 서구
+Blue Cafe in	c50	383223	457108	대구 남구
+Bombay Indian Restaurant	f70	310219	502963	부산 중구
+Bread In Da House	f80	386771	459824	대구 대구
+Bread in Heaven	f90	523701	330090	경기 용인
+Brothers In Springhill	f70	552841	292158	서울 영등포구
+Browndot Incheon Airport New City	h70	549478	248891	인천 중구
+Budapest Inn	h80	120153	228130	제주 서귀포
+Bugudang in Dangsan-dong	s70	553357	290603	서울 영등포구
+Bupyeong, Incheon	c62	550700	272199	인천 부평구
+Burger In Newyork 부산역점	f70	311316	504076	부산 동구
+Burger in	f90	554364	297002	서울 용산구
+Busan International Airport	t72	317293	494613	부산 강서구
+Busan International Airport	t72	317945	493833	부산 강서구
+By In Season	f70	556733	293031	서울 마포구
+CASA de INJE	f60	596050	407258	강원 인제
+CGV Drive In 용인 크랙사이드	s70	524809	319206	경기 용인
+CLUB INNER	h70	583150	351000	경기 가평
+COFFEE IN GLOVE	c70	549262	300945	서울 서초구
+CUTIE STREET POPUP in Korea	s70	554752	305341	서울 성동구
+Cafe Daheeyeon In the Cave	c70	148709	270639	제주
+Cafe IN	c50	268197	290864	전남 장흥
+Cafe In	c80	294994	369025	전남 광양
+Cafe In	c80	544142	316406	경기 성남
+Cafe In Our Time	c70	384593	521401	경북 경주
+Cafe In Pinacl Land	c60	487472	292748	충남 아산
+Cafe In Station	c70	553955	296967	서울 용산구
+Cafe In Station	c70	556890	297701	서울 중구
+Cafe Inizio	c70	557448	295908	서울 종로구
+Cafe Inside	c60	549194	303233	서울 강남구
+Cafe Insom	f80	398367	439878	경북 칠곡
+Cafe Inspiration D	c90	388323	464906	대구 동구
+Cafe Tree In Blue	c80	351250	485830	경남 밀양
+Cafe i:n	c80	531936	311511	경기 용인
+Cafe in	c50	537909	297369	경기 안양
+Cafe in Danyang	c50	498643	437116	충북 단양
+Cafe in 수다	c50	382013	314490	전북 전주
+Cafe' Glen, Incheon South Korea	c60	549413	248964	인천 중구
+Cafe, INOUF	f90	315989	506426	부산 진구
+Caffe In	c9x	564499	300513	서울 강북구
+Cali in the Bowl	f90	556160	292726	서울 마포구
+Calypot sujebi Insadong-10-gil	f60	557405	298592	서울 종로구
+Cambridge International Bookstore	m70	126008	227048	제주 서귀포
+Chakra Authentic Indian Restaurant	f90	553448	300967	서울 용산구
+Chakraa Indian Restaurant	f72	525899	305760	경기 수원
+Chakraa Indian Restaurant	f82	524680	305365	경기 수원
+Check Inn Hotel	h90	151635	252782	제주 서귀포
+Chengna International City Station	t70	555633	262454	인천 서구
+Cheongju International Airport	t80	474566	345901	충북 청주
+Chicken In The Kitchen	f90	555517	292923	서울 마포구
+Chicken in the kitchen	f70	557799	297182	서울 종로구
+China town information	f60	547331	261931	인천 중구
+Chungwoo Insectarium	s80	553945	284174	서울 강서구
+Cocky Pub Ingye	f50	526429	303106	경기 수원
+Coffee In Baekseok	c70	564444	279214	경기 고양
+Coffee In Dong	c70	553006	287590	서울 양천구
+Coffee Industry	c80	534820	295470	경기 군포
+Coffee Interview	c70	432427	250524	충남 보령
+Coffee Interview	f80	436450	334131	대전 유성구
+Coffee in Kona -커피인코나	c60	478227	300421	충남 아산
+Coffee in space	c70	565030	279314	경기 고양
+Come inn guesthouse	h80	555279	292271	서울 마포구
+Corona Bar In Gumi	f90	412991	433276	경북 구미
+Cozyplace In Itaewon	h80	553537	299125	서울 용산구
+DONG BO CHAIN IND Co Ltd	m70	332423	519410	부산 금정구
+Daegu International Airport	t70	389417	465888	대구 동구
+Daewoo Inn	h90	556274	297787	서울 중구
+Ddeul in the Grill	f90	547265	516418	강원 삼척
+Dialogue in the Dark	s90	558330	298488	서울 종로구
+Dinning The Indra	f70	448387	329349	세종 연기
+Dolmen In Jeomgol Bugeon-Ri	s70	576600	242506	인천
+DongHae International Port	s70	549251	512525	강원 동해
+Durga Indian Restaurant and Bar	f90	557072	297985	서울 종로구
+EUDAIMONIA Pool Villa in Jeju	h70	153555	265400	제주 서귀포
+Earth In Time	f70	317453	414565	경남 진주
+Ehwa in Myeongdong	h90	556372	298777	서울 중구
+Ekonomy Hotel Incheon	h90	551852	272626	인천 부평구
+Elisha International Dental Clinic	s80	538645	264407	인천 연수구
+Emma Mobile Điện Thoại Hàn Quốc	s70	384007	475518	경북 경산
+English Cafe in Chongshin	c60	594810	305627	서울 동작구
+Evure in terrace 에브르 인 테라스	c70	314836	292210	광주 동구
+Facade in Facade	c70	551622	303413	서울 강남구
+Fall In Coffee	c80	547387	310768	서울 강남구
+Fall in lemiu 폴인레미유 대전	c60	432024	328072	대전 유성구
+Fortune Hongdae Hostel in Seoul	h70	555692	293443	서울 마포구
+Four Inch Tiger Coffee	c70	539544	263169	인천 연수구
+Friendly Indifference	c70	316972	519710	부산 해운대구
+Furniture cafe interlaken	c80	532248	325708	경기 용인
+G Guest House In Seoul, Itaewon	h90	553332	299498	서울 용산구
+G Tower Incheon	s80	547816	261870	인천 중구
+G Valley Industrial Museum	s90	548026	289545	서울 구로구
+GSC International Green Coffee	c70	555363	290951	서울 마포구
+Gandhi Indian Restaurant	f50	554942	291497	서울 마포구
+Ganges Indian Restaurant	f90	532113	310924	경기 용인
+Gangnam Inandin	s60	549317	302868	서울 강남구
+Gangnam Myeonok Insadong	f90	557240	298679	서울 종로구
+Gcf Liaison Office In Seoul	s70	557445	297892	서울 종로구
+Gimpo International Airport	t60	571958	257877	경기 김포
+Gimpo International Airport	t70	555805	279055	서울 강서구
+Global Inn Busan Nampodong Hotel	h70	309799	503339	부산 중구
+Gm Korea, Bupyeong, Incheon 21334	f70	551408	271553	인천 부평구
+Golden Hotel Incheon	h90	546559	270865	인천 남동구
+Google Hotel In Korea	h70	547397	259851	인천 중구
+Grand Hyatt Incheon	h90	544050	245746	인천 중구
+Greed in greek	f70	528722	301640	경기 수원
+Greek restaurant in seoul	f80	523196	314542	경기 용인
+Grilled beef intestines 구미곱창 신사본점	f80	551954	302199	서울 강남구
+Guesthouse Myeongdong in Seoul	h50	556075	298659	서울 중구
+Guesthouse The Insa	h50	557082	298619	서울 종로구
+Gurkha Indian Restaurant	f90	556304	298518	서울 중구
+Gyeongjujang Inn	h70	384136	521540	경북 경주
+HELLO INDIA Restaurant	f70	289219	469135	경남 거제
+HOTEL STAY INN	h72	556703	300636	서울 중구
+HOTEL STAY inn	h72	555190	297385	서울 용산구
+Habana Indie Club	c80	554644	294324	서울 마포구
+Haeundae Beach in Busan	s70	316022	516148	부산 해운대구
+Hagosudong Beach In U-Do	s60	151360	295753	제주
+Hello India	f80	313658	510000	부산 남구
+Hello India	f90	316198	516058	부산 해운대구
+Hello India	f90	556122	292197	서울 마포구
+Hello India Al-Waha	f90	289420	461446	경남 거제
+Hi Asia Indonesian Restaurant	f90	316139	516102	부산 해운대구
+Hiker Haus in Jeju	c90	127437	265698	제주 서귀포
+Hilton Garden Inn Seoul Gangnam	h90	548580	303245	서울 서초구
+Himalaya Garden Indian Restaurant	f90	526349	303387	경기 수원
+Holiday Inn Express Seoul Hongdae	h90	555757	292668	서울 마포구
+Holiday Inn Express Suwon Ingye	h70	526736	303021	경기 수원
+Holiday Inn Gwangju, Korea	h90	314771	283810	광주 서구
+Holiday Inn Incheon Songdo	h90	539319	263290	인천 연수구
+Holiday Inn Resort Hotel	h80	565687	467362	강원 평창
+Hongdae Lazy Fox Hostel In Seoul	h70	555352	291394	서울 마포구
+Hongstay in Hongdae 홍대 게스트하우스	h90	555744	292451	서울 마포구
+Hop Inn Myeongdong	h70	556349	299255	서울 중구
+Hostel in Seoul	h50	558338	299880	서울 종로구
+Hot In Here	f60	551435	302910	서울 강남구
+Hotel Biz Inn	h90	534113	392379	강원 원주
+Hotel Biz Jongno Insadong	h60	557328	298850	서울 종로구
+Hotel Elle Inn	h80	554031	297217	서울 용산구
+Hotel Hu Incheon Airport	h90	543889	246105	인천 중구
+Hotel Inter Burgo Daegu	h90	387445	465971	대구 동구
+Hotel Inter-Burgo Exco	h90	390707	461132	대구 북구
+Hotel Interciti	h90	435426	334784	대전 유성구
+Hotel Intercontinental @ Alpensia	h70	565817	466979	강원 평창
+Hotel Intro	h80	315903	515347	부산 해운대구
+Hotel Parkwood Incheon Airport	h90	542622	242183	인천 중구
+Hotel Savoy Incheon	h50	544952	238918	인천 중구
+Hotel Tong Andante Insadong	h70	557123	298523	서울 종로구
+Hotel in 9	h90	551553	306004	서울 강남구
+Human Inn Shangri-a	h50	523610	320100	경기 용인
+Hwa Gye Sa international seon	s60	558223	288570	서울 마포구
+Hybe Insight Museum	s70	552461	296414	서울 용산구
+IL MARE In 동편마을	f60	540763	297044	경기 안양
+IN GALLERY	s70	552174	302573	서울 강남구
+INC COFFEE	c70	551033	305995	서울 강남구
+INC COFFEE	c70	555643	320654	경기 하남
+INC Coffee	c70	528742	299155	경기 수원
+INDIA Durbar Restaurant	f50	551660	301556	서울 강남구
+INEAT	m70	496162	305257	경기 평택
+INFP 시바의 하루	c70	550240	305195	서울 강남구
+ING Chicken	f70	555195	296289	서울 중구
+ING Terrace Pub	f90	552644	303649	서울 강남구
+ING핫요가	s80	350007	542817	울산 동구
+INHOUSE	c70	557611	299754	서울 종로구
+INSPIRE Forest Tower	h90	546588	238720	인천 중구
+INSPIRE Main Lobby	f80	546542	238781	인천 중구
+INSPIRE Mall	m80	546647	238805	인천 중구
+INSPIRE Pavilon	f60	546511	238557	인천 중구
+INSPIRE Splash Bay	s80	546668	238810	인천 중구
+INSPIRE Sun Tower	h90	546542	238856	인천 중구
+INTERNOS	f80	434090	338705	대전 서구
+INTRO	f50	317960	507600	부산 부산진구
+INU Dining Bar	f80	557403	299067	서울 종로구
+INUFF COMPANY	s70	550893	304370	서울 강남구
+In August	f80	385971	464033	대구 수성구
+In Beige	c70	449099	332458	세종
+In Depth Drink Shop	c90	321872	508736	부산 금정구
+In Dessert	f70	323003	508566	부산 금정구
+In Earth Coffee	c70	349179	543194	울산 동구
+In My Humble Coffee	c70	555922	307728	서울 광진구
+In Stay Guesthouse	h70	124228	256563	제주 서귀포
+In Style	f90	553177	296310	서울 용산구
+In Sydny	c70	575093	276865	경기 파주
+In Table	f50	532956	306995	경기 용인
+In That Coffee	c70	540117	297717	경기 안양
+In The Air	c80	561191	293192	서울 은평구
+In The Bowl	c70	533529	309059	경기 용인
+In The Grey	f70	541284	267786	인천 연수구
+In Two Minds	c60	550452	272680	인천 부평구
+In and out	m70	547197	262440	인천 중구
+In the Moment	c60	478494	244812	충남 서산
+In the Pastry	f70	549627	302040	서울 서초구
+In the Rain	f90	432756	342605	대전 중구
+In&out	f70	551971	302049	서울 강남구
+In's Mill	c90	123845	222937	제주 서귀포
+In.Is	c7x	552395	262952	인천 서구
+InOut	s80	312198	289594	광주 남구
+InOut	s80	315470	291599	광주 남구
+Inall	c50	481726	315326	충남 천안
+Inamjang	f70	551359	306434	서울 강남구
+Inase	f90	550911	306068	서울 강남구
+Inblack	c70	354209	533608	울산 남구
+Inblank,인블랭크	c60	554499	273141	인천 계양구
+Inc Coffee	c70	547916	287798	서울 금천구
+Inc Coffee	c70	561347	315148	경기 남양주
+Inc Coffee	c70	572714	276419	경기 파주
+Inca Motel	h50	316148	515707	부산 해운대구
+Incanto Kitchen	f90	557704	289140	서울 마포구
+Inchan Airport	t80	545590	244466	인천 중구
+Incheon Airport	t72	538779	268467	인천 연수구
+Incheon Airport Beach Hotel	h90	545104	237174	인천 중구
+Incheon Airport Guest House	h80	543911	245995	인천 중구
+Incheon Airport Hotel June	h90	549438	249254	인천 중구
+Incheon Airport Hotel Queen	h80	545406	248956	인천 중구
+Incheon Airport Ocean View Hotel	h80	544187	237871	인천 중구
+Incheon Airport Oceanside Hotel	h90	542649	242120	인천 중구
+Incheon Airport Transit Hotel	h72	544721	244828	인천 중구
+Incheon Airport Transit Hotel	h72	545062	245425	인천 중구
+Incheon Ariport	t70	545011	244636	인천 중구
+Incheon Departures K	t50	545321	244231	인천 중구
+Incheon Grand Park, 인천대공원	s80	545903	275599	인천 남동구
+Incheon Guwol Hotel Bay	h60	544417	270244	인천 남동구
+Incheon Hotel Cacao	h90	540069	273638	인천 남동구
+Incheon Hyatt Hotel	h40	537464	294661	경기 안양
+Incheon International Airport	t70	556056	299109	서울 중구
+Incheon International Airport	t80	538946	264471	인천 연수구
+Incheon International Airport	t82	545867	244196	인천 중구
+Incheon International Airport 귀빈실	f70	545193	245200	인천 중구
+Incheon KTX Station	t70	544730	245247	인천 중구
+Incheon Namdong Asiad Rugby Field	s80	543775	273379	인천 남동구
+Incheon Pension Guesthouse	h60	550183	254876	인천 중구
+Incheon Seaside	s60	543972	240401	인천 중구
+Incheon Stay Hotel	h90	541923	264952	인천 연수구
+Incheon The Hotel Yeongjong	h72	549482	249169	인천 중구
+Incheon The Hotel Yeongjong	h92	549425	248901	인천 중구
+Incheon guest house	h90	543874	246046	인천 중구
+Incheonairport Hotel	h92	543843	245983	인천 중구
+Inches	c80	554733	304095	서울 성동구
+Inchoen Airport	t80	546455	243308	인천 중구
+Inchon Memorial Hall	s70	541925	265244	인천 연수구
+Incomplete Table	f70	555525	290380	서울 마포구
+Indeed Coffee	c82	316927	280260	광주 광산구
+Indeed Coffee	c82	318656	282934	광주 광산구
+Indeosup	c70	340326	514214	경남 양산
+Independence Hall	s63	478300	322388	충남 천안
+Independence Hall of Korea	s72	478357	322325	충남 천안
+Independent Coffee	c50	552141	302151	서울 강남구
+Index Caramel	c90	557107	297893	서울 종로구
+IndexCaramel	f70	554166	305689	서울 성동구
+Indi Brand	m70	550612	300527	서울 서초구
+Indi Kitchen	f70	322967	508834	부산 금정구
+India Gate	f50	555639	297426	서울 중구
+India Mahal	f93	481780	315489	충남 천안
+India Yasijang	f70	550007	302802	서울 강남구
+Indiamahal Restaurant	f62	480640	315199	충남 천안
+Indiamahal Restaurant	f62	481430	315004	충남 천안
+Indian Church in South Korea	s80	585674	315928	경기 포천
+Indian Cuisine Masala 마살라- 인도 음식점	f80	381681	314798	전북 전주
+Indian Curry No. 9	f70	436049	335214	대전 유성구
+Indian Kitchen	f90	145043	233078	제주
+Indian Nepal Restaurant	f90	568974	260056	경기 김포
+Indian Restaurant	f7x	538562	264562	인천 연수구
+Indic Slow	f70	552193	302035	서울 강남구
+Indica	f70	553545	301011	서울 용산구
+Indica	f80	554147	305694	서울 성동구
+Indie Beer Factory	f90	556723	297069	서울 중구
+Indigo Guesthouse	h80	381970	315222	전북 전주
+Indigoterie	f80	126402	263448	제주 서귀포
+Indipress gallery	s60	553673	301170	서울 용산구
+Indipress gallery	s60	556890	297701	서울 중구
+Indoor Swimming Pool	s73	553924	299792	서울 용산구
+Indoor Swimming Pool	s73	555303	300355	서울 중구
+Indoor Swimming Pool at Seoul Club	s50	555230	300296	서울 중구
+Indra	f90	400485	533726	경북 포항
+Indy	f9x	442692	338908	대전 유성구
+Iner Coffee	c72	554469	294830	서울 마포구
+Iner Coffee	c92	556533	293002	서울 마포구
+Infeeld	c90	590163	377835	강원 춘천
+Infinite Practice Studio	s80	562410	307377	서울 노원구
+Infinity Bar 8	f60	543566	245707	인천 중구
+Infinity Pool	s70	383722	468232	대구 수성구
+Infinity Pool	s70	580432	490772	강원 강릉
+Infinity8bar	f70	551312	302548	서울 강남구
+Inflora	f60	559773	291366	서울 은평구
+Influx	f90	552955	328291	경기 남양주
+Ing 레코드	m70	547763	293630	서울 관악구
+Ingahee Gallery	s90	554154	299300	서울 용산구
+Inglass cafe	f70	572457	271842	경기 파주
+Ingleside	f90	555498	307842	서울 광진구
+Ingreve	f50	318680	455012	경남 창원
+Ingrid	s70	387161	460746	대구 대구
+Ing필라테스만리점	s60	554976	295982	서울 마포구
+Inha University Station	t72	544847	264964	인천 미추홀구
+Inha University Station	t72	546486	268021	인천 미추홀구
+Inihi	c80	549494	272399	인천 부평구
+Initial Study Cafe	c70	549745	305570	서울 강남구
+Initio	c60	279204	238511	전남 목포
+Inje Auto Theme Park	s70	600289	429478	서울 서초구
+Inje English Town	h50	324770	490182	경남 김해
+Inje Speedium Classic Car Museum	s70	600182	428976	서울 서초구
+Inje Speedium Hotel	h90	600294	429543	서울 서초구
+Inje-gun	s70	606667	416666	강원 인제
+Inka Motel	h50	316813	504995	부산 부산진구
+Inland Island in Hadong	s70	340161	484986	경남 밀양
+Inmamang flower	m62	309653	500999	부산 사하구
+Inmamang flower	m62	310280	504000	부산 해운대구
+Inn Coffee	c70	553186	297071	서울 용산구
+Inn The City Business Hotel	h70	551058	302339	서울 강남구
+Inn The City Chungmuro	h70	556261	299763	서울 중구
+Inn The Woong	h70	279324	238184	전남 목포
+Inn Yeongcheon	h60	390492	500996	경북 영천
+Innd	f7x	539435	296374	경기 안양
+Innear	c70	371325	323785	서울 중구
+Inner Gapyong	h50	576192	354202	경기 가평
+Inner Peace	f70	549497	272466	인천 부평구
+Innisfree Cafe Myeongdong	c80	556379	298301	서울 중구
+Innisfree Green Cafe	c60	130642	229070	제주 서귀포
+Inno Hostel & Pub Lounge Hongdae	h90	555365	291425	서울 마포구
+Inno Kitchen	f70	549048	303124	서울 강남구
+Insa-myeong	f80	557370	298530	서울 종로구
+Insadong Jemyunso	f70	557445	298375	서울 종로구
+Insadong People	f80	557468	298467	서울 종로구
+Insadong Tobang	f70	557349	298632	서울 종로구
+Insalata Pizza	f60	556548	298447	서울 중구
+Insamy's 낙산공원 광장	s70	558021	300700	서울 종로구
+Insan Inhae	f80	557202	298562	서울 종로구
+Inseason	f73	556733	293002	서울 마포구
+Inside Burger	f80	316021	516660	부산 해운대구
+Inside Busan Hostel	h90	311342	503620	부산 동구
+Insight korea	s50	550848	303204	서울 강남구
+Insightors Co.Lab	c70	548431	304009	서울 서초구
+Insole Coffee	c73	384379	312766	전북 전주
+Insole Coffee Jeonjuseosin	c82	383079	312304	전북 전주
+Insole Coffee Jeonjuseosin	c82	383946	312928	전북 전주
+Inspire Discovery Park	s90	546477	238715	인천 중구
+Inspired By Jojo 인스파이어드 바이 조조	m70	552847	304817	서울 강남구
+Inspirekorea	h70	546382	238750	인천 중구
+InstantFunk 인스턴트펑크	c80	552692	303794	서울 강남구
+Instantcoffeebar	c70	558907	321387	경기 남양주
+Instead	f90	553299	299408	서울 용산구
+Instep Coffee	c90	532161	310941	경기 용인
+Insu-bong	s50	565983	298078	경기 고양
+Intelligentsia Coffee	c70	550439	300455	서울 서초구
+Intelligentsia Coffee	c70	556029	298082	서울 중구
+Inter Burgo Hotel Annex Daegu	h60	386989	464828	대구 수성구
+Inter City 365	h70	555973	283574	서울 강서구
+Inter-Mission	c70	558056	300578	서울 종로구
+InterContinental Seoul COEX	h90	551331	305740	서울 강남구
+Interactive coffee bar	c90	565629	276988	경기 고양
+Intercontinental Hotel, Seoul	h80	551554	310980	서울 송파구
+Interfrenz3 House	h50	550768	303230	서울 강남구
+Internation hotel mujur	h70	322163	467704	경남 창원
+International Air Port	t73	544704	244793	인천 중구
+International Departures	t70	150635	249279	제주 여수
+International Hall	h50	410165	539140	경북 포항
+International Lounge 한국해양대학교	h50	307815	509028	부산 영도구
+International Macsabal Museum	s60	390653	306458	전북 완주
+International Market Busan, Korea	m70	309901	502944	부산 중구
+International Pub Changwon	f90	322004	467613	경남 창원
+International Restaurant	f60	554817	292274	서울 마포구
+International house	h72	558608	299439	서울 종로구
+Interview	c70	570784	501234	강원 강릉
+Inthehouse	f70	551191	421755	강원 횡성
+Inthemass	c80	382662	452915	대구 대구
+Inthemass	c90	556537	303982	서울 성동구
+Into Coffee	c80	548354	291399	서울 관악구
+Intr	f80	524861	304050	경기 수원
+Intraden	c80	435688	335865	대전 유성구
+Intro	s70	489109	262575	충남 당진
+Intro 8	f90	313941	291582	광주 동구
+Intro Hotel	h70	550282	304015	서울 강남구
+IntroWe Bakery Cafe	c60	318708	291522	광주 북구
+Intuitive	f80	382472	472080	대구 수성구
+Invited	c90	553141	297324	서울 용산구
+Inwang Mountain	s70	557890	296313	서울 종로구
+In’s mill	c60	140774	225815	제주
+Iris Hall in MVL Hotel	h60	566206	275093	경기 고양
+Itaewon Inn	h80	553365	298939	서울 용산구
+Itaewon Intersection	f90	553292	299327	서울 용산구
+J mini Hotel Jongno Insadong	h50	556981	299131	서울 중구
+JAJ International Cheonan	c70	483285	311942	충남 천안
+JC Inn Dongdaemun	h70	556107	300525	서울 중구
+JJ IN Gallery	s50	439849	261554	충남 보령
+JJ Inn Hotel	h80	316053	515827	부산 해운대구
+JR 인천공항 Incheon Airport	t80	545054	245143	인천 중구
+JSI International	m50	550487	311900	서울 송파구
+JUMP SHOP in SEOUL 팝업	m70	556471	297513	서울 중구
+Jo Guesthouse Incheon Airport	h60	549430	249868	인천 중구
+Jyoti Indian Restaurant	f90	555491	293790	서울 마포구
+KFC Incheon Airport Land 2 Store	f90	544898	245111	인천 중구
+KGCCI IDI International Co., Ltd	s80	558252	297228	서울 종로구
+KMU International Lounge	f90	386075	451356	대구 달서구
+KMU International Lounge	f90	387030	459100	대구 중구
+Kebab Inn	f80	554092	306821	서울 광진구
+Kitchen In Habio	f70	551483	301598	서울 강남구
+Kitchen India	f90	316905	406275	경남 진주
+Kitchen of India	f90	551536	310745	서울 송파구
+Korea Inchone	h72	546794	268568	인천 미추홀구
+Korea Inchone	h72	547290	267899	인천 미추홀구
+Korea Japan International Friends	c60	549495	302777	서울 강남구
+Korea post information Center	c60	556142	298209	서울 중구
+Korean Restaurant in Seoul	f80	557468	296976	서울 종로구
+Lanka India Restaurant	f90	532821	278974	경기 안산
+Lcp Institute 분당	c70	534369	310619	경기 성남
+Lee in young hanbok 이인영한복	m70	552367	304720	서울 강남구
+Lightness Insol	c70	556444	292331	서울 마포구
+Linger in mood Showroom	m70	550934	312826	서울 송파구
+Liszt Institute	s60	556342	298372	서울 중구
+Little India	f92	552080	302229	서울 강남구
+Little India Halal Restaurant	f80	557305	298605	서울 종로구
+Little India Seoul	f90	553324	299670	서울 용산구
+Live In 365	f90	380761	462145	대구 수성구
+Lotte Hotel Indoor Pool	s60	556544	298040	서울 중구
+Love In Bloom	m70	353970	533317	울산 남구
+Love in Busan Guesthouse	h50	323102	508633	부산 금정구
+Made In Chicago	f60	551997	293188	서울 영등포구
+Made In Chicago Pizza	f50	548239	299622	서울 서초구
+Made In Yangjae	c70	547624	303989	서울 서초구
+Made In j	f52	310280	504000	부산 중구
+Mainstreet Investment	s70	550506	303020	서울 강남구
+Man in Moon	f70	556028	296491	서울 서대문구
+Man in the Kitchen	f70	383951	470522	대구 수성구
+Mandala Indian Lounge	f70	556297	290975	서울 마포구
+Manila Internation Airport	t70	544805	245036	인천 중구
+Maruji house in hongdae	h70	556165	292023	서울 마포구
+Medzinárodné letisko Inčchon	t60	546333	243999	인천 중구
+Memoria In Itaewon	c70	553453	299180	서울 용산구
+Menu by Gordon Ramsay Incheon	f70	544251	270171	인천 남동구
+Midnight in Cubar	f70	351738	543063	울산 동구
+Midnight in Paris	f80	536254	310652	경기 성남
+Miffy in Busan	m70	315957	517020	부산 해운대구
+Milk Cow in Boots	f70	558365	298153	서울 종로구
+Mood Indigo	c50	382030	313985	전북 전주
+Mother In Law Bagels	f90	555832	294538	서울 마포구
+Mount Inwang	s60	557400	296127	서울 종로구
+Mt. Songak in Jeju	s70	119866	229390	제주 서귀포
+MyeongDong New Stay Inn	h80	556233	299058	서울 중구
+N285 Hotel Insadong	h70	557235	298740	서울 종로구
+NYC inspired Grill & Bar Izakaya	f90	551875	302133	서울 강남구
+Namaste Taste Of India	f60	557179	299755	서울 종로구
+Namdong Induspark Station	t90	540777	269524	인천 연수구
+Namdong Industrial Complex	f80	541700	270904	인천 남동구
+Namsan Forest in Myeongdong	h90	555914	298395	서울 중구
+Nanay's Chicken Inasal	f60	576730	277837	경기 파주
+New Delhi Indian Restaurant	f90	552753	303067	서울 강남구
+New Little India	f80	309897	502892	부산 중구
+New Little India & Nepal	f80	323498	488117	경남 김해
+New Stay Inn	h72	556244	299065	서울 중구
+Nexon Intelligence Labs	s70	540216	310368	경기 성남
+Nine Tree By Parnas Seoul Insadong	h70	557455	298312	서울 종로구
+Nine Tree Premier Hotel Insadong	h90	557458	298349	서울 종로구
+Nirvana Halal Indian Kitchen	f90	557509	298378	서울 종로구
+Now In Busan	s70	316438	505155	부산 부산진구
+OPERA Plastic Surgery In Korean	f80	551483	301598	서울 강남구
+Oakwood Premier Incheon	h90	538926	264419	인천 연수구
+Oh! India	f70	551059	308450	서울 송파구
+Ohmy Inn Dongdaemun	h50	557198	301347	서울 종로구
+Okkudak In Oryukdo SK View	f50	310447	512005	부산 남구
+Om Indian Restaurant and Cafe	f90	557046	297610	서울 종로구
+One in a Million	c90	553697	300193	서울 용산구
+Orakai Insadong Suites	h90	557296	298733	서울 종로구
+Osaka-Kansai International Airport	t60	559775	290802	서울 은평구
+Otsal Authentic Indian Cuisine	f90	547971	295276	서울 관악구
+PARKING IN PLATE	f70	556280	298498	서울 중구
+PH GROUP innovation center	s60	560835	296329	서울 종로구
+PIG IN THE GARDEN	f70	557060	297881	서울 종로구
+PIT IN	s80	482251	311791	충남 천안
+Pain in Dining	f70	449181	330344	세종 연기
+Pak India Restaurant	f90	553275	299830	서울 용산구
+Panda Express in Korea	f60	556464	298120	서울 중구
+Petercat Hotel Insadong	h90	557506	298959	서울 종로구
+Pie In The Shop	f70	556490	292161	서울 마포구
+Pig In The Garden	f90	549496	302969	서울 강남구
+Platform Inc	m60	551532	302782	서울 강남구
+Play In The Box	m70	554336	305262	서울 성동구
+Port of Incheon	s50	546547	245055	인천 중구
+Port of Incheon	s70	546010	262489	인천 중구
+Prime in Seoul Hotel	h50	561682	292397	서울 은평구
+Proof In The Coffee	c70	554240	299029	서울 용산구
+Pullman Lobby Lounge in Korea	f60	323974	465513	경남 창원
+Pusan Inn	h80	311642	504176	부산 동구
+Pusan International Airport	t72	317320	494733	부산 강서구
+Pusan International Airport	t72	317945	493833	부산 강서구
+Raga Indian Restaurant and Bar	f90	383848	470963	대구 수성구
+Raj Indian Restaurant	f80	543914	246267	인천 중구
+Raj Indian Restaurant 전남대점	f70	317498	291322	광주 북구
+Raj indian resturent라즈인도요리	f80	549251	249221	인천 중구
+Rajmahal Indian Restaurant	f90	148823	249023	제주 청주
+Ramada Incheon Hotel	h80	540022	273527	인천 남동구
+Raon Stay in Perla Hotel Classic	h80	317808	413957	경남 진주
+Rapsody In Blue	c80	384005	528950	경북 경주
+Rest In Mood	c80	554802	308977	서울 광진구
+Rgogi in Jeju	f90	150324	246516	제주 여수
+Ribbon In The Sky	c50	532129	311007	경기 용인
+Riglet Park in JISAN	s50	527200	343501	경기 이천
+Robert Bosch Korea in Daejeon	s70	444151	340173	대전 대덕구
+Roll In Jamsil	f70	551752	310089	서울 송파구
+Roll in Ikseon	f60	557430	298976	서울 종로구
+RoomMate in DMC	h60	555871	294587	서울 마포구
+Royal India	f80	566198	276752	경기 고양
+Royal Indian Restaurant	f90	554186	306644	서울 광진구
+Royal Indian Restaurant	f90	557238	301276	서울 종로구
+SHUBH Indo Curry House	f90	539937	292355	경기 안양
+SY International	s80	429574	337836	대전 서구
+SY International 펠트박스	m50	564827	324180	경기 남양주
+Salt bread in Yeonam	f70	555968	292438	서울 마포구
+Samsung Innovation Museum	s90	525763	305551	경기 수원
+Sangam indian restaurant	s60	417294	505047	울산 남구
+Scent In Cup	c80	558483	320994	경기 남양주
+Seochon For Intelligentsia	c70	557908	297173	서울 종로구
+Seorak Morning Inn	h50	616861	451514	강원 속초
+Seoul Inn Hotel	h70	550087	303908	서울 강남구
+Seoul Insam Togyechon	f90	556644	291230	서울 마포구
+Seven Pub in Seoul	f80	556231	308267	서울 광진구
+Shalimar Indian Halal Restaurant	f90	349727	542750	울산 동구
+Sheraton Grand Incheon Hotel	h90	539024	264550	인천 연수구
+Sky Island Guest House In Nampo	h80	309985	503538	부산 중구
+Slowly in Forest	f60	532680	267441	경기 시흥
+Slowly in Muhak	c80	383168	462927	대구 수성구
+Slyfox in Baker street, 슬라이폭스	f80	314338	283566	광주 서구
+Sokcho Infinity Pool	s90	618071	461369	강원 속초
+Solpine International Restaurant	f90	433561	344435	대전 동구
+Songdo International City	s60	538236	265121	인천 연수구
+Sonlight Inn	f60	391856	262083	전북 군산
+Space Coffee in Gimhae	c70	323319	488276	경남 김해
+Space Innolife	h70	564814	451440	평창
+Stanford Inn Busan	h70	309796	502979	부산 중구
+Star Hostel Insadong	h80	557284	299053	서울 종로구
+Stay Inn Hotel	h70	402503	536774	경북 포항
+Step Inn Myeongdong	h90	556409	298536	서울 중구
+Still in the mood	f70	384424	462083	대구 수성구
+Studio INGAM 유적 박물관	s50	357444	519001	울산
+Sungkyunkwan Univ. Ingwan	h50	529709	297349	경기 수원
+Sunny Day in Jandari	c70	555521	291580	서울 마포구
+Sushi Box Incheon	f80	542605	267882	인천 연수구
+Sushi In Sushi	f80	526724	300262	경기 수원
+Suyeon International	h80	556469	298384	서울 중구
+Sweet India	f80	398591	271210	전북 군산
+THE 티미 in China	f50	286796	473048	경남 거제
+TROPICAL FISH IN ARCTIC	c70	554914	305436	서울 성동구
+Taco n Tequila Incheon	f90	548949	256241	인천 중구
+Taj Mahal Halal Indian Restaurant	f80	322257	467655	경남 창원
+Taj Mahal Indian Restaurant	f90	323495	488232	경남 김해
+Taj Palace Indian Restaurant	f90	553370	299543	서울 용산구
+Talk in Coffee	c80	550886	305976	서울 강남구
+Tbh Department Store In Seoul	m70	554100	306111	서울 성동구
+Thai In Plate	f80	554555	307639	서울 광진구
+Thai Restaurant in Korea	f80	508771	294160	경기 화성
+The A In Fradia	f70	551921	300778	서울 서초구
+The Chef -Injelkoba	f90	539025	308282	경기 성남
+The Daily Cafe in Euljiro	c70	556410	299237	서울 중구
+The Independence Hall of Korea	s90	478521	323067	충남 천안
+The India	f70	295127	351610	전남 순천
+The Infinity Pool & Bar	s90	125448	240289	제주 서귀포
+The Royal Indian Restaurant	f80	499262	308759	경기 평택
+The Terrace in okpo	f70	288963	469443	경남 거제
+Thinking Inside the Box	c90	555891	293812	서울 마포구
+Thunder Inn	f60	592250	308714	서울
+Tokoyo Inn	h90	549182	302992	서울 강남구
+Top guest house in seoul	h70	555275	296698	서울 용산구
+Toyoko Inn Busan Haeundae No.1	h80	316121	516602	부산 해운대구
+Toyoko Inn Busan Jungang Station	h90	310908	503666	부산 중구
+Toyoko Inn Changwon	h90	322342	467886	경남 창원
+Toyoko Inn Seoul Dongdaemun	h90	556468	300893	서울 중구
+Twosome Place Incheon Munhak	c80	543822	268761	인천 남동구
+Ulsan Industrial Center Monument	s70	353225	530753	울산 남구
+Unwritten Ink	c70	554562	298366	서울 용산구
+Veranda Industrial	s70	554161	305411	서울 성동구
+Vino in Villa	f80	548048	301176	서울 서초구
+WECO STAY Insadong	h70	556943	298989	서울 중구
+Warteg Bahari Indonesia	f60	322063	281976	광주 광산구
+Warung Indonesia	f50	312495	276727	광주 광산구
+Warung Indonesia	f50	341159	516866	경남 양산
+Warung Indonesia	f70	513420	291019	경기 화성
+Warung Indonesia In Sacheon Korea	s60	300380	406400	경남 사천
+Warung Indonesia Kartini	f70	532858	278956	경기 안산
+Warung Lea Indonesia	f90	532850	278955	경기 안산
+Way to India & Buffet	f80	288060	462099	경남 거제
+Way to India & Buffet	f80	289337	469115	경남 거제
+Western International Hotel	h80	549114	258122	인천 중구
+Y's House in Hongdae	h60	556051	292248	서울 마포구
+Yeongju Insam Museum	s60	488592	447977	영주
+Yudalsan Mountain in Mokpo City	s70	278983	238032	전남 목포
+Zeumes Hotel Incheon	h90	549435	249294	인천 중구
+Zooty in seoul	s90	556047	311626	서울 광진구
+cafe in the park	c80	355099	530030	울산 중구
+cafe infra	c80	553278	300562	서울 용산구
+ibis Ambassador Seoul Insadong	h90	557449	298941	서울 종로구
+in	f90	545965	277169	인천 남동구
+in a breeze	c70	398759	457516	경북 칠곡
+in oven	c50	544742	270365	인천 남동구
+in season	c83	556486	292249	서울 마포구
+in the ordinary	c50	483436	313565	충남 천안
+inabit	c70	463795	349274	충북 청주
+incense Hall	c50	435161	342766	대전 동구
+indent coffeeroom	c70	555564	290125	서울 마포구
+injung	m50	314770	503339	부산 부산진구
+insaeng	m50	382701	314439	전북 전주
+insano	c80	565028	303601	서울 도봉구
+insomniac	f70	553262	265366	인천 서구
+inspiring coffee	c80	279229	238489	전남 목포
+instant burger	f80	149995	245666	제주
+instant kafé	c50	387198	459750	대구 중구
+int	c72	147195	248478	제주 서귀포
+interlude coffee	c90	573415	275449	경기 파주
+inus	c6x	319213	408526	경남 진주
+in꼬마김밥	f70	447909	329527	세종 연기
+tap into	c70	541201	312637	경기 성남
+why in	f90	526381	303394	경기 수원
+ร้านอาหารไทยล้านนา Suwon in Korea	f70	526592	300246	경기 수원
+仁川空港 Incheon Airport	t86	546702	243556	인천 중구
+仁川空港 Incheon Airport	t97	544897	245109	인천 중구
+東横INNソウル東大門1	h80	556470	300901	서울 중구
+東横INNソウル東大門2	h80	556485	300803	서울 중구
+東橫inn 釜山海雲台2號店	h70	315943	515723	부산 해운대구
+가마솥 이천 쌀밥집	f70	529396	342278	경기 이천
+간격	s80	555686	290743	서울 마포구
+갈밭식당	f50	320141	490350	부산 강서구
+갈밭식당	f60	442769	346538	대전
+검향각	f80	556947	297144	서울 중구
+계란집 egg in picnic	f90	540087	311070	경기 성남
+고려대학교 CJ International House	h70	559229	302749	서울 성북구
+공간 시은 Space Sieon in 'The Orchard'	c90	380344	309510	전북 전주
+광나루 자전거공원 인증센터	s50	554513	311906	서울 강동구
+괴동역	t50	399738	537579	경북 포항
+굿후랜드	f50	561506	437803	강원 평창
+글램인스타 Glam in Star 정선 힐링 글램핑	h80	521909	485810	강원 정선
+김광분의 풀향기 손칼국수	f80	550130	293288	서울 동작구
+김우성 in 차이나	f70	319575	510876	부산 동래구
+김흥관힘센낙지	f50	533432	284868	경기 안산
+꽃갈비	f50	447997	325350	세종 연기
+나자르 케밥	f70	386800	459795	대구 중구
+누오보 제주 nuovo In Jeju	f60	136413	236118	제주 서귀포
+느러지 전망 관람대 인증센터	s50	291571	254176	나주
+다반 안국	f70	557712	298901	서울 종로구
+다잉아뜰리에	s70	530396	279960	경기 안산
+담솥 안국역점	f80	557981	298684	서울 종로구
+담양댐 인증센터	s70	337133	301838	전남 담양
+당진 안국사지 석조여래삼존입상	s60	483204	255746	당진
+대청댐 인증센터	f60	447469	348206	충북 청주
+대한불교조계종 안국선원	s80	326055	509310	부산 금정구
+더타코부스 Nyc 안국점	f80	557755	298608	서울 종로구
+더하우스이노 The house INNO	f70	553863	273775	인천 계양구
+동행 in 협재	h70	139768	224326	제주
+듀크스 by coffee in Kona	f60	554626	312243	서울 강동구
+등촌샤브칼국수 안국역점	f80	557791	298614	서울 종로구
+뚝섬 4대강 인증센타	s60	553115	306484	서울 광진구
+마치마치 안국 Machi Machi	c80	557869	298656	서울 종로구
+맥도날드 안국역점	f90	557625	298441	서울 종로구
+메타세쿼이아길 인증센터	s60	333159	301682	전남 담양
+멕시칼리-Mexicali in Seoul	f90	555265	308839	서울 광진구
+못 풀빌라	h70	382363	507279	경북 경주
+무드인디고 mood indigo	f70	557426	299206	서울 종로구
+미드나잇 인 행궁 Midnight In Haenggung	f70	528657	301323	경기 수원
+밀크로지커피 안국역점	c70	557664	298338	서울 종로구
+배덕장코다리찜	f60	308326	506715	부산 영도구
+배덕장코다리찜	f72	316958	511155	부산 수영구
+배덕장코다리찜	f72	317581	512589	부산 해운대구
+별다방 in 하늘별바다펜션	c70	291897	239632	무안
+별밤미술관 In 신창	s70	319457	284474	광주 광산구
+별밤미술관 In 첨단	s70	322327	284396	광주 광산구
+북천철교 인증센터	s60	640136	447431	
+비가오면 in 여의도	f70	552383	292416	서울 영등포구
+산츠키 Santsuki incheon	f70	545134	265584	인천 미추홀구
+세종보 인증센터	f60	447629	325951	세종 연기
+소성공자	f70	553992	306396	서울 광진구
+소성공자 샤브샤브	f80	551765	302129	서울 강남구
+소성면 기린리	s50	356838	277068	전북 정읍
+소성정	f62	539342	264246	인천 연수구
+소성정	f82	539793	265070	인천 연수구
+소소락하우스 in Jeju	h90	125410	256001	제주 서귀포
+수라온 쌀밥	f70	521838	353077	경기 여주
+수창청춘맨숀	s82	385066	461213	대구 중구
+수창청춘맨숀	s92	387501	458323	대구 중구
+스시상현 in 한강	f80	551905	300807	서울 서초구
+스시정인 Sushi Jung In	f80	556573	292351	서울 마포구
+스타벅스 안국역점	c70	557634	298437	서울 종로구
+스탠다드 브레드 안국	f70	557719	298565	서울 종로구
+스트링 인 String In	m40	548891	300877	서울 서초구
+승촌보 인증센터	s60	306530	276162	광주 남구
+시간을담다. A moment in time	s80	556272	299017	서울 중구
+신매대교 인증센터	s80	592038	371298	강원 춘천
+썬라이즈인 동대문 Sunrise Inn Dongdaemun	h70	557567	302199	서울 종로구
+쎄시봉 in 성수	f70	556338	303702	서울 성동구
+쏘렐라 in 제주	f70	145778	233203	제주
+씨제이푸드빌 몽중헌 안국점	f90	557960	298372	서울 종로구
+아르테파인 인천 artefine incheon	c80	555817	260606	인천 서구
+아티스트베이커리 안국	f70	557630	298436	서울 종로구
+안국	s80	557678	298646	서울 종로구
+안국게스트하우스	h80	557782	298416	서울 종로구
+안국고다	f70	557471	298460	서울 종로구
+안국국수	f90	557790	298628	서울 종로구
+안국사	s90	394494	369158	
+안국선원	s80	558307	298540	서울 종로구
+안국약방	f70	557735	298603	서울 종로구
+안국약품 갤러리AG	s90	548755	290473	서울 구로구
+안국역	t96	557644	298543	서울 종로구
+안국역 한끼	f40	557627	298598	서울 종로구
+알라딘 케밥&커리	f70	548707	278185	경기 부천
+알프스 In 소길	f80	143270	237819	제주
+엣모스피어	f50	555676	290288	서울 마포구
+여양로2111	c80	541314	353933	경기 여주
+여양커피	c50	540342	354778	경기 여주
+여의도 서울 마리나 인증센터	s90	553460	291334	서울 영등포구
+영산강하구둑 인증센터	s60	280206	244572	전남 목포
+오가다 안국점	f80	558099	298661	서울 종로구
+오창 무에타이 킥복싱 투엑스짐	s50	471887	342721	충북 청주
+용문장Dragon Gate Inn	s80	553611	296056	서울 용산구
+운학골	f60	520201	324917	경기 용인
+운학송어양어장	f70	522393	399906	충북 제천
+워크인커피바 Walk in coffee bar	c80	401948	557654	경북 포항
+원신 PC 라운지 in Seoul	c70	555776	292580	서울 마포구
+유즈라멘 안국점	f80	557791	298655	서울 종로구
+이디야 안국점	c50	557921	298689	서울 종로구
+이스트베이글 In 위례	f70	546758	314017	경기 성남
+인 천 별 미 Incheon Fast Food	f70	546748	243600	인천 중구
+인마치 cafe In March	c90	306939	375076	경남 광양
+인미공 Insa Art Space	s70	556890	297701	서울 중구
+인미공 Insa Art Space	s70	560911	301929	서울 성북구
+인싸 분식 Inssa Bunsik	f70	315406	506016	부산 부산진구
+인천 Incheon, South Korea	s50	545088	264765	인천 미추홀구
+인천 Incheon, South Korea	s50	547117	270677	인천 부평구
+인천공항 Incheon Airport	t92	544026	245667	인천 중구
+인트로아 Inteu Roa Gallery Cafe	c70	526278	308727	경기 수원
+자연도 소금빵 in 연남	f70	555965	292438	서울 마포구
+자이소 안국	f70	557780	298584	서울 종로구
+자전거길 종주 능내역 인증센터	s60	552244	329502	경기 남양주
+자전거길 종주 달성보 인증센터	s70	373642	442027	대구
+잭잭 안국점	f70	557649	298455	서울 종로구
+잼인서울.합주.녹음실 Jam in Seoul	s70	550425	311114	서울 송파구
+정원워케이션 in 순천	h70	292445	351315	전남 순천
+줄리어드악기 Juliard Music Instruments	s70	548429	301311	서울 서초구
+중문관광단지 인증센터	s52	124519	242131	제주 서귀포
+중문관광단지 인증센터	s52	125086	242481	제주 서귀포
+진황등대	s70	123136	237852	제주 서귀포
+카페 노티드 안국	f70	557753	298606	서울 종로구
+카페 누 대구 cafe noo in daegu	c90	386918	458677	대구 중구
+카페 누 서촌 cafe noo in seochon	f70	558114	297039	서울 종로구
+카페 민송	c50	464006	347788	충북 청주
+카페 청23 연희점	c90	556051	292653	서울 마포구
+커피공장 103 in Heyri	c50	571986	287157	경기 고양
+커피바이 Coffeebuy In Seoul	m90	551042	308491	서울 송파구
+커피빈 코리아 안국역점	c90	557632	298458	서울 종로구
+케밥빙	f70	556328	297199	서울 중구
+케밥웨이	f70	556605	300664	서울 중구
+콩카세 안국	f70	557824	298583	서울 종로구
+테라스포차 Ing	f50	552642	303639	서울 강남구
+토크인커피 울산점 Talk in Coffee Ulsan	c60	353949	533581	울산 남구
+투썸플레이스 안국점	c50	557591	298342	서울 종로구
+투엑스라지커피	c80	551961	305661	서울 강남구
+투엑스원대전점	s70	444698	342467	대전 대덕구
+티랩인제주 Tealab in JEJU	s60	155646	279417	제주
+폴인커피 FALL IN COFFEE	c70	383588	457410	대구 남구
+풀향기	f70	557480	297082	서울 종로구
+풀향기 보쌈칼국수	f80	552146	292495	서울 영등포구
+풀향기궁중칼국수	f90	498610	390173	충북 충주
+풀향기손수제비	f70	547862	298962	서울 서초구
+풀향기식당	f50	541104	313148	경기 성남
+플라네타리움 Planetarium In 송암스페이스센터	s60	573571	294292	경기 양주
+핀란드작은마을 in 양평	h80	549120	348801	경기 양평
+핌PLAY IN Museum	s70	551248	299490	서울 서초구
+학교괴담 In제주	s70	125476	240949	제주 서귀포
+함덕해변 인증센터	s60	154421	267253	제주 서귀포
+합강공원 인증센터	s80	451753	332109	세종
+해마실업 Haema Industry	f90	555358	292315	서울 마포구
+해솔제빵소 Coffee Industry	c70	517506	266615	경기 화성
+행복한 커피 Coffe in clover	c90	291019	243355	전남 무안
+향가유원지 인증센터	s70	333846	318871	
+헤븐마크 in 속초	h80	621899	459158	강원 속초
+호록	c90	457769	450292	경북 안동
+호록칼국수	f70	448934	325638	세종 공주
+홍대 in 파스타	f70	555240	292015	서울 마포구
+황칠가 안국점	f52	557733	298563	서울 종로구

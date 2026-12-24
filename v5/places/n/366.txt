@@ -1,0 +1,97 @@
+Boutique Kyungsung	f50	558230	298144	서울 종로구
+Cafe Kyungja	c60	313025	470406	경남 창원
+Joung Kyu Kim	f60	147406	235688	제주
+KYERI	f90	553333	299318	서울 용산구
+KYOBO Book Center	m50	436800	334315	대전 유성구
+KYOBO Book Centre	m70	315154	505929	부산 부산진구
+KYOBO Book Centre	m70	381941	314473	전북 전주
+KYOBO Book Centre	m70	545936	295091	서울 관악구
+KYOBO Book Centre	m70	551783	290337	서울 영등포구
+KYOBO Book Centre	m70	554547	296482	서울 용산구
+KYOBO Book Centre	m70	556880	300747	서울 중구
+KYOCHO	f7x	548340	299567	서울 서초구
+KY금영	f70	552416	296288	서울 용산구
+Kim Deok Kyu's Bakery	f70	324087	486596	경남 김해
+Kyedong Chicken	f70	556531	298390	서울 중구
+Kyegwan-san	s70	588310	360819	
+Kyejok-san	s70	516972	451833	
+Kyemyŏng-san	s70	310306	388833	경남 하동
+Kyeonggido South Korea	f62	535174	295459	경기 군포
+Kyeonggido South Korea	f62	535331	294209	경기 군포
+Kyeonghwa Station	s60	314875	506531	부산 부산진구
+Kyewol Gomtang	f70	553954	304758	서울 강남구
+Kylin Mountailn Villa	h70	132133	264190	제주 서귀포
+Kyo Bakery	f82	550337	302402	서울 강남구
+Kyo Bakery X Slow Bakery	f70	550480	299953	서울 서초구
+KyoBo Bookstore	m80	557096	297778	서울 종로구
+KyoChon 1991	f70	383985	457877	대구 남구
+KyoChon 1991	f70	549412	249017	인천 중구
+KyoChon Chicken	f80	151717	252246	제주 서귀포
+KyoChon Chicken Songdo No.1	f80	539673	265015	인천 연수구
+Kyoa	c70	556020	292268	서울 마포구
+Kyobo Book Centre	m70	481966	315556	충남 천안
+Kyobo Book Centre	m70	548426	278284	경기 부천
+Kyochon	f70	124754	256502	제주 서귀포
+Kyochon	f70	381873	314196	전북 전주
+Kyochon	f70	547452	314148	경기 성남
+Kyochon	f73	551575	301736	서울 서초구
+Kyochon	s93	553379	299374	서울 용산구
+Kyochon 1991	f50	496244	305108	경기 평택
+Kyochon 1991	f70	526939	300469	경기 수원
+Kyochon 1991	f70	556410	297769	서울 종로구
+Kyochon 1991	f70	559660	308817	서울 중랑구
+Kyochon 1991	f72	150379	246609	제주 여수
+Kyochon 1991	f82	148584	248389	제주 서귀포
+Kyochon Chicken	f72	519348	306715	경기 화성
+Kyochon Chicken	f72	520168	306047	경기 화성
+Kyochon Chicken	f73	557565	303920	서울 동대문구
+Kyochon Chicken	f74	556399	302962	서울 성동구
+Kyochon Chicken	f80	552750	303640	서울 강남구
+Kyochon Chicken	f90	555358	292015	서울 마포구
+Kyochon Chicken Daehakro	f90	558204	300029	서울 종로구
+Kyochon Chicken Dongdaemun No. 1	f90	557126	301069	서울 종로구
+Kyochon Chicken Gayang	f80	556121	285386	서울 강서구
+Kyochon Chicken Haeundae Station	f90	316247	515730	부산 해운대구
+Kyochon Fried Chicken	f70	554839	297790	서울 용산구
+Kyochon.unjeong	f80	576106	277491	경기 파주
+Kyodong Snack, 교동스낵	f80	387171	459847	대구 중구
+Kyongdusan	s60	305694	458056	경남 창원
+Kyoryu-san	s60	299531	437977	
+Kyoto Katsugyu	f60	550883	305853	서울 강남구
+Kyoto Marble	f90	552286	297362	서울 용산구
+Kyoto Marble Sandwich	f70	550234	305039	서울 강남구
+Kyoto Onimaru	f70	550486	300375	서울 서초구
+Kyoto Perfect Matcha	c70	539652	311332	경기 성남
+Kyoto Perfect Matcha	f70	550100	302515	서울 강남구
+Kyoto Perfect Matcha	s70	556143	282524	서울 강서구
+Kyoungseong Cuisine	f90	319138	510293	부산 동래구
+Kyouyuu	c72	556235	305276	서울 성동구
+Kyouyuu	c72	558216	302171	서울 성북구
+Kyoyang Siksa	f70	553589	299991	서울 용산구
+Kyrielle	c90	586370	372984	강원 춘천
+Kyril	c80	555452	285997	서울 강서구
+Kyung Hee Astronomical Observatory	s90	523868	308182	경기 용인
+Kyung Nam Tourist Hotel	h60	557027	307054	서울 동대문구
+Kyungdong Park Tower Building	s60	316048	505717	부산 부산진구
+Kyungdong University	s70	624974	455634	강원 고성
+Kyungsung museum	c70	480081	254443	서울 강남구
+Le restaurant LEE kyungmi	f50	385429	454920	대구 달서구
+Le restaurant LEE kyungmi	f50	387030	459100	대구 수성구
+Lee Kyung Soon Sound Museum	s80	508766	337398	경기 안성
+Mingalarpar Aung Kyaw Thu	f60	549068	272203	인천 부평구
+Yennal Kyeongseong Sundae-guk	f70	520518	307240	경기 화성
+ky heritage hotel	h80	556469	300736	서울 중구
+kya	c70	528340	301648	경기 수원
+kyochon chicken	f70	315918	506013	부산 부산진구
+kyss	c80	323004	524291	부산
+kyun	c7x	577797	324085	경기 포천
+kyungyang	f50	551969	302034	서울 강남구
+kyuno 큐노	f70	316272	518432	부산 해운대구
+갓육교	f70	555979	283549	서울 강서구
+경주 시내 Kyuya 닭꼬지	f50	384280	521200	경북 경주
+경호네 kyungho korean food restaurant	f60	555117	292226	서울 마포구
+교보문고 온라인 Kyobobook Online	m80	571641	268819	경기 파주
+교촌치킨 Kyochon 1991	f70	549764	305270	서울 강남구
+교토카츠규 Kyoto Katsugyu	f50	557199	318468	경기 하남
+스튜디오 킨드 ⎮ studio KYND	s70	550667	311384	서울 송파구
+여수 갓육고 학동점	f50	275812	366683	전남 여수

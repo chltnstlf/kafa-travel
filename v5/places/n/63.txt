@@ -1,0 +1,2661 @@
+089 Coffee & Bakery	c70	555322	285120	서울 강서구
+1059-3 Bagel & Coffee House	f80	525470	302193	경기 수원
+12 Basket	f50	549321	301361	서울 서초구
+135 Kitchen & Bar	f70	556841	297671	서울 중구
+1914 Lounge & Bar	f70	550283	304172	서울 강남구
+2Dots Bakery	f50	548352	292722	서울 관악구
+37 Grill & Bar 콘래드서울	f60	552552	292628	서울 영등포구
+3ten Lounge bar	f90	555024	292217	서울 마포구
+524 bar & coffee	f80	552212	302087	서울 강남구
+604 AVE Bakery & Cafe	c60	565490	268238	경기 김포
+715 Bagels	f70	549792	292986	서울 동작구
+828 Membership Lounge Bar	f90	316073	516315	부산 해운대구
+948kitchen Shabushabu & Slad Bar	f70	540491	268140	인천 연수구
+A.nook Bakers	c90	385634	462681	대구 수성구
+ABC Bakery	f80	151680	252334	제주 서귀포
+AOG Bakery	f60	555556	295798	서울 마포구
+AP Coffee & Bakery	c70	530084	283755	경기 안산
+AU Lounge Bar	f50	562702	307676	서울 노원구
+AURA Bar	f60	315536	291402	광주 동구
+AVANT+ Bakery	f70	554428	304409	서울 성동구
+AVANT+ Bakery	f70	556844	298234	서울 중구
+Abocodo Café & Bar Cambodia	c70	526651	300227	경기 수원
+Achroma Coffee Bar	c90	554608	292203	서울 마포구
+Adela Bailey	f90	559513	297015	서울 종로구
+Adult Only Bar	f80	552127	302317	서울 강남구
+Al Baraka	f70	460536	329330	세종 청주
+Al baraka halal	m80	553330	299707	서울 용산구
+Albedo Cafe & Bar 알베도 카페 & 바	c70	123550	236352	제주 서귀포
+Ali baba restaurant	f80	388502	455628	대구 서구
+Alice Bakery Cafe	f50	554244	288153	서울 양천구
+All Bar	f52	526843	300277	경기 수원
+All the Bap	f50	550211	303390	서울 강남구
+Allday Sound Bar	f90	551977	302252	서울 강남구
+Alto Coffee Bar	c70	557254	298701	서울 종로구
+Amy Bake Shop	c70	554315	295861	서울 마포구
+An's Bakery	f50	551630	290717	서울 영등포구
+An's Bakery	f90	539162	264494	인천 연수구
+Anderson Bagels	f70	536086	310655	경기 성남
+Ans Bakery	f90	566365	275365	경기 고양
+Ansan Bandi Hotel	h60	533257	280920	경기 안산
+Antiplan Bar	f80	554625	292000	서울 마포구
+Any Balloon	m70	356648	269431	서울 마포구
+An’s Bakery	f70	546988	266077	인천 미추홀구
+An’s Bakery	f70	554451	322394	경기 하남
+Art bakery gallery	s50	556130	292596	서울 마포구
+Artisan Bakery & Cafe, Panibelli	c90	315015	294415	광주 동구
+Artist Bakery	c70	557622	298427	서울 종로구
+Artist Bakery Yeouido	f80	552605	292828	서울 영등포구
+Assemble Coffee Bar	c50	337877	337631	전북 남원
+Atelier Pond Bake & More	f70	551392	310514	서울 송파구
+Auléte Bakery	f70	549193	301695	서울 서초구
+Auntie Pork Back-Bone Stew	f70	556464	298425	서울 중구
+Aura Bae	f50	532185	311052	경기 용인
+Aurora Bar	f90	546475	238987	인천 중구
+Avant Bakery	c72	550041	303243	서울 강남구
+Avant Bakery	f72	548636	302121	서울 서초구
+Avenuel Bar	c70	556415	298150	서울 중구
+B Plus Bar	f90	573893	304981	경기 의정부
+B'amu Hotel & Spa	h70	315541	511993	부산 수영구
+B.afe	c70	552956	287613	서울 양천구
+BAB = 밥 커피	c90	550888	311301	서울 송파구
+BABI 술술	f80	541036	294859	경기 안양
+BACHA COFFEE	c70	556492	298164	서울 중구
+BACHA COFFEE	m72	552056	302484	서울 강남구
+BACKEN	c70	556524	298721	서울 중구
+BACKSTREET PIZZA	f70	557230	298927	서울 종로구
+BAGELY	f70	556868	296487	서울 종로구
+BAGUETTE 샹도르	f70	553860	305504	서울 성동구
+BAILA	m70	549434	301492	서울 서초구
+BAKE CHEESE TART	f70	550523	300404	서울 서초구
+BAKE Cheese Tart	f80	539238	311198	경기 성남
+BAKE THINGS BETTER	f70	148817	250130	제주 청주
+BAKER BAKER	f70	551398	304311	서울 강남구
+BAKER'S CODE	f70	552684	296696	서울 용산구
+BAKERY 소로움	f70	324018	465241	경남 창원
+BALI BAM pub	f70	403291	538042	경북 포항
+BAMBOO'S	f70	299228	339502	전남
+BAMU Hotel	h8x	303145	306908	서울 수영구
+BANFF Coffee 밴프커피	c80	545277	271971	인천 남동구
+BANOI	f70	548164	301296	서울 서초구
+BAO Coffee	c50	520881	306611	경기 화성
+BAR	f99	552515	292908	서울 영등포구
+BAR CASE	f70	315571	505657	부산 부산진구
+BAR Catalyst	f80	556124	292517	서울 마포구
+BAR DI.LAN	f70	314871	511404	부산 수영구
+BAR FLAT	f80	434640	340099	대전 서구
+BAR GLOW	f80	576110	277501	경기 파주
+BAR MOJITO	f70	565629	306351	서울 노원구
+BAR UGLY	f90	549996	302753	서울 강남구
+BAR 고수부지	f70	552618	299961	서울 용산구
+BAR151	f80	384436	312642	전북 전주
+BAR417	f60	507748	304984	경기 평택
+BAR92	f60	557262	298937	서울 종로구
+BARAM	f72	553544	313036	서울 강동구
+BARAM	f82	553542	313411	서울 강동구
+BARBoon	f82	383455	521021	경북 경주
+BARDOT	c72	553933	307137	서울 광진구
+BARDOT	c82	551514	304803	서울 강남구
+BARG	f7x	562462	289127	경기 고양
+BARN Lounge	f90	553479	300880	서울 용산구
+BARVA Coffee	c80	548206	290112	서울 관악구
+BAR아람	f90	382700	314439	전북 전주
+BAS BURGER	f70	556051	293778	서울 서대문구
+BAS BURGER	f72	550861	306670	서울 강남구
+BATARD BREAD	f70	548481	302357	서울 서초구
+BATI	s80	148938	254284	제주 성남
+BAUGM	c80	553822	299381	서울 용산구
+BBanggo Bakery & Cafe	f70	549402	272704	인천 부평구
+BEBOP BAR	f80	574059	304858	경기 의정부
+BENEFICIAR BAKERY CAFE	f70	555310	292430	서울 마포구
+BILI Coffee BAR	f50	333860	503899	경남 양산
+BLAB BAR	f80	565704	306226	서울 노원구
+BOB Bar and Restaurant	f80	288060	462099	경남 거제
+BOUND BAR	f90	556216	298556	서울 중구
+BRESENT Boutique Bakery	f80	536871	310741	경기 성남
+BROWNIE BAR	f70	125159	242780	제주 서귀포
+BTM French Bakery Cafe	f80	537729	311610	경기 성남
+BUTTERCUP BAKERY	f70	556746	298425	서울 중구
+BUZZ BAR	f80	574050	304925	경기 의정부
+Ba Tư Quán 베트남쌀국수	f60	551567	267278	인천 서구
+Baa LAMB	f90	315534	505567	부산 부산진구
+Baaa	f80	553562	300047	서울 용산구
+Baan Khun Kwan	f80	556913	298431	서울 중구
+Baba Indian Restaurant	f70	556647	300761	서울 중구
+Babaasi Coffee	c70	555241	309506	서울 광진구
+Babalu	f70	558878	293423	서울 서대문구
+Baba’s	f90	564717	268298	경기 김포
+Babbo Pizza	f60	548844	301005	서울 서초구
+Babeans Coffee	c50	586852	484582	강원 강릉
+Babeans Coffee	c90	121853	225227	제주 서귀포
+Baby Bird	f70	551388	289265	서울 영등포구
+Baby Guinness	f70	551460	306351	서울 강남구
+Baby Guinness	f90	520793	306098	경기 화성
+Baby Guinness in Gwanggyo	f90	529441	305350	경기 수원
+Baby Lounge	f80	556063	298096	서울 중구
+Baby Pumpkin	f70	552415	296440	서울 용산구
+Baby angels SPA	s50	554543	322527	경기 하남
+Babylon Restaurant	f70	558273	298186	서울 종로구
+Bacaron Bagel	f70	556442	301896	서울 중구
+Baccarat Korea	m70	552813	304006	서울 강남구
+Baccarat Maison Seoul Korea	s90	552243	303552	서울 강남구
+Bacci Seoul	f70	554703	304710	서울 성동구
+Bacco	f80	145850	271086	제주
+Bacha Coffee	c72	551502	301649	서울 강남구
+Baci & Pane	f70	551577	313121	서울 송파구
+Bacio	f70	313867	291534	광주 남구
+Back Hin	f80	273909	373894	전남 여수
+Back In The Church	f70	603010	310792	경기 연천
+Back In The Day Seoul	f60	554839	291970	서울 마포구
+Back Porch	f80	495894	304434	경기 평택
+Back's Tennis Academy	s70	554915	308581	서울 광진구
+Backdon	f70	557314	298812	서울 종로구
+Backerin	f70	554306	305581	서울 성동구
+Backpacker's Home	h90	124711	255902	제주 서귀포
+Backpackers INSIDE	h80	558458	299773	서울 종로구
+Backpackers in Yeosu	h80	274520	374291	전남 여수
+Backstreet Gosung	f70	387163	459632	대구 중구
+Backstreet Rizza	f80	557223	298995	서울 종로구
+Backstreet9	f60	549384	288933	서울 구로구
+Backstube 27 바크슈투베 27	f80	539250	292699	경기 안양
+Backunok	c80	409736	443510	경북 구미
+Backyard Builder	c92	555145	304707	서울 성동구
+Backyard Builder Origin	c90	556373	305710	서울 동대문구
+Baco Coffee	c70	554376	304360	서울 성동구
+Bad, But Nice	f60	548485	312313	서울 송파구
+BadHabbits	c70	534960	297811	경기 의왕
+Bada Hotel & Resort	h80	362699	246911	전북 부안
+Bada Punggyeong	f80	151628	250695	제주 서귀포
+Badabyul guest n dive	h80	128866	274738	제주 서귀포
+Badang	c80	123844	243932	제주 서귀포
+Badang-Dishes	f60	147845	236276	제주
+Badd Bar	c70	554129	307087	서울 광진구
+Baddest	f80	386596	459921	대구 중구
+Badtaste Agit	f90	552674	303895	서울 강남구
+Baegam-myeon	s70	514117	337901	경기 용인
+Baegamsan	s60	346277	285083	부산
+Baegi San	s60	290028	330194	
+Baegundae	s80	565914	297755	경기 고양
+Baegunsan	s60	529917	457999	
+Baegunsan	s70	607464	344408	포천
+Baegyangsa Mahavira Hall	s80	343963	288287	전남 장성
+Baehuryeong	s70	599444	379000	춘천
+Baek Li Hyang	f80	551990	294041	서울 영등포구
+Baek San Do Yo	m50	529461	341232	경기 이천
+Baek's	f8x	402963	535757	경북 포항
+Baek's BBQ	f90	574144	305056	경기 의정부
+Baek-hyeon	s70	528806	317499	경기 용인
+Baekcheongaegok	s70	507113	497781	태백
+Baekdamsa Temple	s70	612326	420306	강원 인제
+Baekdeoksan	s50	539656	429340	
+Baekgu-myeon	s70	388411	296259	전북 김제
+Baekhyeon-dong Café Street	c70	538470	311123	경기 성남
+Baekje Military Museum	s90	419236	318126	충남 논산
+Baekje Samgyetang	f70	556325	298408	서울 중구
+Baekjeong-san	s50	543167	334611	경기 광주
+Baekjoksan	s60	509723	360416	경기 이천
+Baekmidang SK증권빌딩	c80	551989	292800	서울 영등포구
+Baeksa-myeon	s72	532282	348202	경기 이천
+Baeksa-myeon	s72	532923	349268	경기 이천
+Baeksangeo Susan	f70	527101	304653	경기 수원
+Baekseoksan	s70	626670	393301	
+Baeksu-eup	s60	328643	234131	
+Baeksu-eup	s60	329850	239896	
+Baekunsan	s60	359500	498400	경남 밀양
+Baekusaeng Makgeolli	f70	440527	493075	서울 수영구
+Baekusaeng Makgeolli	f70	555682	295248	서울 마포구
+Baemikkumi Garden Beach Art	s80	552883	240627	인천
+Baenamugol	s70	500418	433440	충북 단양
+Baengma-san	s70	536861	327728	경기 광주
+Baengmagoji Memorial	s70	626939	316535	강원 철원
+Baengnok Dam	s70	136113	253572	제주 서귀포
+Baengnokdam Lake, Jeju Island	s60	151550	252354	제주 서귀포
+Baengnyeonsa	s70	258772	274818	전남 강진
+Baengnyeonsan	s70	558944	292695	서울 서대문구
+Baenik	c80	385959	457714	대구 중구
+Baeogae Bakery	f60	557798	300809	서울 종로구
+Baesan	c60	554242	305730	서울 성동구
+Baezuan	m60	556422	292507	서울 마포구
+Baezuan	m60	556890	297701	서울 중구
+Bagdad	f70	151028	252321	제주 서귀포
+Bagel Bagel Bagel	f50	314747	292202	광주 동구
+Bagel Bageler	f90	383171	521374	경북 경주
+Bagel Land	f70	554279	305429	서울 성동구
+Bagelclub	f90	432580	342304	대전 중구
+Bagetti	f70	553007	297231	서울 용산구
+Baggage Claim 3	t70	556574	280177	서울 강서구
+Baguette K	f90	550026	304143	서울 강남구
+Baguettine	f80	548004	299896	서울 서초구
+Baguni Hostel	h90	294631	349836	전남 순천
+Bahamas	f80	553481	314039	서울 강동구
+Bahn Mi Lee	f50	554046	299387	서울 용산구
+BahnPho6	f70	558038	304865	서울 동대문구
+Baiksong Gallery 백송갤러리	s80	556890	297701	서울 종로구
+Baiton Seoul Dongdaemun Hotel	h90	556515	300270	서울 중구
+Bake & Bagel	f70	548750	298099	서울 서초구
+Bake Bake	f70	538199	296005	경기 안양
+Bake Bean	c52	555884	293973	서울 마포구
+Bake Bean	c52	555890	294308	서울 마포구
+Bake Garden	f70	548385	297968	서울 동작구
+Bake Hone	f70	317515	510351	부산 수영구
+Bake House Un Po Piu	f70	136426	236333	제주 서귀포
+Bake Knead	f70	556525	295257	서울 서대문구
+Bake Make Roast	c70	124947	241135	제주 서귀포
+Bake On	f80	555782	323612	경기 하남
+Bake Shu	c70	532419	312580	경기 용인
+Bake Town	c70	496602	304717	경기 평택
+Bake a day 베이크 어 데이	c70	559688	306092	서울 동대문구
+Bake off	f70	429551	333980	대전 서구
+Bake pottery	c80	565148	269509	경기 김포
+Bake29s	f90	560103	275009	경기 김포
+Bakeat	f70	554490	296880	서울 용산구
+Baked Mulan	f72	548741	299348	서울 서초구
+Baker & Co	f80	527274	297432	경기 수원
+Baker's Kitchen	c50	546583	239074	인천 중구
+Bakerrent	f60	552906	296679	서울 용산구
+Bakers Dozen	c70	534695	285673	경기 안산
+Bakers'	f7x	315502	506419	부산 부산진구
+Bakerstale	c80	549381	301656	서울 서초구
+Bakery	f70	279931	403995	경남 남해
+Bakery	f73	124867	256730	제주 서귀포
+Bakery	f73	125161	256117	제주 서귀포
+Bakery & Cafe	f7x	240015	232839	전남 진도
+Bakery & Café	c7x	608799	466624	강원 양양
+Bakery & Coffee by KUNDAL	f90	552583	303893	서울 강남구
+Bakery 1084	f70	537836	296010	경기 안양
+Bakery A Goong	f70	556970	298302	서울 종로구
+Bakery Cafe Desso	f90	555674	299342	서울 중구
+Bakery Cafe Jolly	c50	565505	324706	경기 남양주
+Bakery Cafe Ohana	f80	549063	350955	경기 양평
+Bakery GAROO	f70	575984	491747	강원 강릉
+Bakery Goosoo	f70	389111	463317	대구 동구
+Bakery Harue	f70	496329	305865	경기 평택
+Bakery LOCAL	f70	549618	299812	서울 서초구
+Bakery Maison	f70	313286	278870	광주 광산구
+Bakery Mui	f70	553964	296687	서울 용산구
+Bakery On	f60	572555	273489	경기 파주
+Bakery Sonyou	f70	553855	289305	서울 영등포구
+Bakery Theater	c90	567339	337595	경기 가평
+Bakery toad	f50	548306	304474	서울 강남구
+Bakery&Cafe	f7x	547133	516425	강원 삼척
+Baking Dough	f90	557882	298910	서울 종로구
+Bakodeu	f50	463270	345804	충북 청주
+Bakso Bejo	f90	555921	298595	서울 중구
+Bakso Bejo Korea	f70	385077	451412	대구 달서구
+Bakso Bejo Korea	f80	532834	278940	경기 안산
+Bakso Bejo Korea	f90	309903	502940	부산 중구
+Bakso Bejo Korea	m90	582961	314777	경기 포천
+Bakso Bejo Korea Gyeongju	f70	384191	521528	경북 경주
+Bakso Garuda	f50	532928	278835	경기 안산
+Bakso Rindu Kampung	f90	553384	299345	서울 용산구
+Balaji Restaurant	f90	387336	459565	대구 중구
+Balance	f74	557945	298676	서울 종로구
+Balance Coffee Roaster	c80	481737	310860	충남 천안
+Balance Patisserie	f60	554244	305402	서울 성동구
+Balance7	c60	557338	297417	서울 종로구
+BalanceButton 밸런스버튼	c52	550671	302618	서울 강남구
+BalanceButton 밸런스버튼	c62	550310	303652	서울 강남구
+Balantina Since 1981	f70	555994	299510	서울 중구
+Balcony M	s70	538553	312231	경기 성남
+Balguenbang 밝은방	c50	125748	252723	제주 서귀포
+Bali	f7x	386160	458233	대구 중구
+Bali Holiday Restaurant	f70	556208	298239	서울 중구
+Bali Indah	f50	385179	450286	대구 달서구
+Bali Resto	f60	432901	342860	대전 중구
+Bali Tourist Hotel	h90	552919	313500	서울 강동구
+Bali in Mangwon	f90	555326	290597	서울 마포구
+Baliida	c90	528151	255325	경기 안산
+Balios Country Club	h60	511382	287389	경기 화성
+Balkaymak Cafe 발카이막카페	c70	555395	291655	서울 마포구
+Ballet101	s50	555617	304102	서울 성동구
+Balling	f70	556018	290241	서울 마포구
+Ballroom Cafe & Dining	f80	550120	293353	서울 동작구
+Balmoawangjokbal	f60	555941	298579	서울 중구
+Balwangsan	s70	571555	401000	
+Balwangsan Mountain	s80	561201	467205	강원 평창
+Balwoo Gongyang	f60	550154	303924	서울 강남구
+Bamboo 15-8	f72	569701	266190	경기 김포
+Bamboo 15-8	f72	570356	266112	경기 김포
+Bamboo Forest, GeoJe Island	s70	296781	465043	경남 거제
+Bambu	c90	555054	291093	서울 마포구
+Bamgasi Burger	f70	564403	267368	경기 김포
+Bamseom	s70	553950	292879	서울 영등포구
+Bamu Hotel	s82	315456	512415	부산 수영구
+Bamvoo Bakery & Brewing	f70	549688	305311	서울 강남구
+Bamvoo Bakery and Brewing	c60	549315	299093	서울 서초구
+Ban Alyeman Restaurant	f70	541770	265224	인천 연수구
+Ban Ban Springs	c60	319497	408439	경남 진주
+Ban Ga	f72	553577	300013	서울 용산구
+Ban Pichai	f80	550934	302451	서울 강남구
+Bana Tiger	c72	551757	291072	서울 영등포구
+Bana Tiger Coffee	c70	551328	292237	서울 영등포구
+Banana Grill	f80	553357	300819	서울 용산구
+Banana Leaf	f90	533100	278740	경기 안산
+Banana Pocha PUB	f60	326707	508988	부산 금정구
+Banana Table	f80	539718	311330	경기 성남
+Banana backpackers hostel	h80	554643	297911	서울 용산구
+Banapresso	c70	540402	309943	경기 성남
+Banapresso	c70	559430	301604	서울 성북구
+Banapresso	c72	551962	292933	서울 영등포구
+Banapresso	c72	556276	299286	서울 중구
+Banapresso	c75	547821	303817	서울 서초구
+Banapresso	c75	550628	305859	서울 강남구
+Banapresso	c76	549210	305739	서울 강남구
+Banapresso	c76	550489	305553	서울 강남구
+Banapresso	f96	549488	303011	서울 강남구
+Banapresso	f96	550241	303683	서울 강남구
+Banapresso GranSeoul	c70	557073	298116	서울 종로구
+Banapresso 진주보건대점	c70	319744	406889	경남 진주
+Banban	f60	557614	298508	서울 종로구
+Banco	f90	311540	492220	부산 강서구
+Bandal Hotel	h90	310596	503530	부산 중구
+Bandal Park	s80	525064	307832	경기 수원
+Bandar Udara Internasional Incheon	t70	546250	243917	인천 중구
+Bandara Incheon Korea Selatan	t70	546808	243330	인천 중구
+Banditrazos	s70	559364	296607	서울 종로구
+Bando Katsu	f70	551425	310439	서울 송파구
+Bang Bang Vinvin	f90	554497	298490	서울 용산구
+Banga Traditional Restaurant	f90	553595	299995	서울 용산구
+Bangbae Kimbap	f80	564244	279273	경기 고양
+Bangbae-dong	s63	547151	299718	서울 서초구
+Bangbae-dong	s73	548209	299548	서울 서초구
+Bangbae-dong	s73	548693	299005	서울 서초구
+Bangcheon-gogae	s70	607111	383083	
+Bangchon-dong	s70	387537	466419	대구 동구
+Bangcook ร้านอาหารไทยดงแฮ	f80	549252	510671	강원 동해
+Bangeo-dong	s60	348296	541439	울산 동구
+Bangers	c50	542642	310255	경기 성남
+Banghak-dong	s70	566227	304266	서울 도봉구
+Banghwa Bridge	s70	558843	282707	서울 강서구
+Banghwa-dong	f62	557255	280984	서울 강서구
+Banghwa-dong	f62	557580	281386	서울 강서구
+Bangi-dong	f72	551600	312199	서울 송파구
+Bangi-dong	s62	550699	312157	서울 송파구
+Bangin Taco	f90	128876	228239	제주 서귀포
+Bangjangsan	s60	344778	276001	전북 장성
+Bangkok Bar & Restaurant	f60	387416	482322	경북 경산
+Bangkok Express	f40	558476	302950	서울 성북구
+Bangkok Express	f80	555715	294190	서울 마포구
+Bangkok Pub	f80	573758	303764	경기 의정부
+Bangkok Restaurant	f80	380126	550025	경북 경주
+Bangkok restaurants	f60	405539	537705	경북 포항
+Bangmolu	f70	155109	269338	제주
+Bangmunsan	s60	345000	274000	장성
+Bangokgwanseol-dong	s70	531331	398721	강원 원주
+Bangsan Market	m60	556870	300081	서울 중구
+Bangtae Makguksu	f70	555109	298843	서울 용산구
+Bangtaesan	s60	589485	435604	
+Bangteojae	s70	496203	493891	
+Bangu-dong	s70	355924	533894	울산 남구
+Bangudae Petroglyphs	s70	359910	518500	울산
+Bangyudang	f70	539401	311283	경기 성남
+Banh Mi 362	f70	554486	294817	서울 마포구
+Banh Mi Ha Phi 베트남반미	f52	532360	282201	경기 안산
+Banh Mi Ha Phi 베트남반미	f52	532670	279271	경기 안산
+Banh Pho 6	f80	539740	311068	경기 성남
+Banh Pho 6	f92	550580	304860	서울 강남구
+Banh Phõ 6	f70	551506	309911	서울 송파구
+Banh-mi Rico	f90	389467	461109	대구 북구
+BanhPho6	f72	551075	304355	서울 강남구
+Banhanashop	m50	564190	261879	경기 김포
+Banjak Banjak Bitnaneun	c70	557328	298610	서울 종로구
+Banjoo	f70	545148	245186	인천 중구
+Bank Creek Brewing 뱅크크릭브루잉	f90	508634	413955	제천
+Bank of Korea Fountain	s70	556141	298101	서울 중구
+Banker's Club By Banyan Tree	f90	556498	298545	서울 중구
+Bankers Irish Pub	f50	289431	461399	경남 거제
+Banobagi Indonesia	s80	550130	303635	서울 강남구
+Banpho 6	f90	556050	297205	서울 중구
+Banpho Six	f90	546687	310086	서울 강남구
+Banpo 6	f90	557331	299803	서울 종로구
+Banpo Bridge	s90	551571	299606	서울 서초구
+Banpo Hangang Park	s72	550427	299191	서울 서초구
+Banpo Hangang Park	s82	551031	299556	서울 서초구
+Banpo Park	s62	549838	299137	서울 서초구
+Banpo Six	f80	548557	289384	서울 구로구
+Bansong-dong	s72	322599	514790	부산 해운대구
+Bansong-dong	s72	323111	515250	부산 해운대구
+Bantai	f80	478209	358134	충북 증평
+Bantarr Dessert Cafe	f70	309880	503132	부산 중구
+Banu 바누	h70	567448	374379	강원 홍천
+Banwol-dong	s70	318831	456152	경남 창원
+Banwol-dong	s70	522420	305969	경기 화성
+Banwoldang	f82	384513	459510	대구 남구
+Banwoldang Dakgangjeong	f80	386552	459399	대구 중구
+Banwolseong	s70	383131	522333	경북 경주
+Banyabong	s50	327001	358000	전남 구례
+Banyan tree cub & spa seoul	h90	555009	300043	서울 중구
+Banyeo Agricultural Market Station	s70	321776	512405	부산 해운대구
+Bao Bao	f80	551318	305596	서울 강남구
+Bao Chai	f80	556586	298873	서울 중구
+Bao Seoul	f90	554058	306129	서울 성동구
+Baoato	f80	548630	306713	서울 강남구
+Baobab	f70	551000	288930	서울 영등포구
+Baobab Bakery Cafe	c90	524450	294849	경기 화성
+Baobab Coffee Roasters	c70	556562	303544	서울 성동구
+Baobab Kids Cafe	c50	548813	295885	서울 관악구
+Baon House	c70	556408	291753	서울 마포구
+Baozhen	f70	554521	305710	서울 성동구
+Bapabaro	c60	387791	465116	대구 동구
+Bape Bros	m40	314607	284489	광주 서구
+Bapuri Gimbab	f50	550717	296193	서울 동작구
+Bapuri Pho	f60	439171	335129	대전 유성구
+Bar	f50	369273	446082	대구 대구
+Bar	f53	561986	291868	서울 은평구
+Bar	f58	553877	312701	서울 강동구
+Bar	f59	551149	305698	서울 강남구
+Bar	f59	558172	300474	서울 종로구
+Bar	f66	315407	291530	광주 동구
+Bar	f86	547824	295652	서울 관악구
+Bar	f96	149944	252907	제주 성남
+Bar	f99	551483	301598	서울 강남구
+Bar	f99	552845	299309	서울 용산구
+Bar & Cafe LOCO	f50	553900	298854	서울 용산구
+Bar & Dining	f52	551841	302423	서울 강남구
+Bar 032	f80	547216	262357	인천 중구
+Bar 11자리	f90	315387	505593	부산 부산진구
+Bar 125	f60	536030	293245	경기 군포
+Bar 2nd Home	f80	477220	306729	충남 아산
+Bar 420	f90	556855	298906	서울 중구
+Bar 81	f90	551273	310255	서울 송파구
+Bar 99	f70	132151	284491	제주 서귀포
+Bar A.C.T	f90	556637	301665	서울 중구
+Bar AMG	f70	550866	305770	서울 강남구
+Bar Abyss	f70	557532	297129	서울 종로구
+Bar Animal	f80	386438	461005	대구 중구
+Bar Antler 바 앤틀러	f90	555115	292244	서울 마포구
+Bar Autumn	f70	550899	305721	서울 강남구
+Bar B&B	f90	554859	291658	서울 마포구
+Bar Backroom	f90	553948	296956	서울 용산구
+Bar Bb	f60	538988	264504	인천 연수구
+Bar Beyond The Kitchen	f80	556729	292886	서울 마포구
+Bar Blend	f70	552564	303751	서울 강남구
+Bar Boon 월정교점	f70	382958	521532	경북 경주
+Bar Bryon	f70	552294	302065	서울 강남구
+Bar By Ctg	f70	553593	300085	서울 용산구
+Bar Cambrè	f70	549492	303439	서울 강남구
+Bar Chapter One	f90	552266	302115	서울 강남구
+Bar Chaser	f80	539088	295479	경기 안양
+Bar Code	f90	555853	293523	서울 마포구
+Bar Coral	f90	555164	300763	서울 중구
+Bar Courtroom	f90	549131	301151	서울 서초구
+Bar Crow	f90	554818	292247	서울 마포구
+Bar Da	f90	555398	292225	서울 마포구
+Bar Dhowon22 Cocktail & Whisky	f80	556496	298968	서울 중구
+Bar Ebb & Flow	f90	552635	303612	서울 강남구
+Bar Elparadiso	f80	557868	305582	서울 동대문구
+Bar Favor	f70	555615	290878	서울 마포구
+Bar Foresta	f50	552690	303843	서울 강남구
+Bar Gaekjan 바 객잔	f80	555677	301301	서울 중구
+Bar Geranium	f90	552600	304080	서울 강남구
+Bar Glenwood	f90	552003	292987	서울 영등포구
+Bar Guilty	f90	549056	301060	서울 서초구
+Bar Heaven's Door	f70	555833	293639	서울 서대문구
+Bar Hedonism	f90	554255	297350	서울 용산구
+Bar HorseRabbit	f70	550706	302158	서울 강남구
+Bar House Cheongdam	f90	552454	304149	서울 강남구
+Bar Imbibe	f90	550928	302280	서울 강남구
+Bar Ingrid	f70	398898	271014	전북 군산
+Bar Jaerae	f70	555282	297658	서울 중구
+Bar Junk	f90	552536	303894	서울 강남구
+Bar K	f9x	315593	505716	부산 부산진구
+Bar Kino	f70	556510	299390	서울 중구
+Bar La Fine Bouche	f70	553390	299590	서울 용산구
+Bar Laurel	f60	314974	292363	광주 동구
+Bar Loft	f60	552658	303584	서울 강남구
+Bar Loft	f80	549490	302741	서울 서초구
+Bar Lupin	f90	552638	304076	서울 강남구
+Bar M	f7x	578475	492954	강원 강릉
+Bar Maja	f70	555721	292780	서울 마포구
+Bar Mario	f90	558242	299966	서울 종로구
+Bar Molinari	c80	553376	300777	서울 용산구
+Bar Musk	f90	552268	303481	서울 강남구
+Bar Myung	f80	553495	301028	서울 용산구
+Bar Noyu	f80	553575	306342	서울 광진구
+Bar Oasis	f70	315459	511977	부산 수영구
+Bar Oomph	f90	549794	295242	서울 동작구
+Bar Oriole	f70	550205	284137	서울 구로구
+Bar Out Of Time	f70	556578	299265	서울 중구
+Bar Paris	f80	148767	249103	제주 청주
+Bar Penna	f60	551064	310892	서울 송파구
+Bar Piknic	f80	555684	297812	서울 중구
+Bar Pivot	f60	554606	291425	서울 마포구
+Bar Pulse	f70	551957	302990	서울 강남구
+Bar Red Cinema	f70	552670	304170	서울 강남구
+Bar River Side	f70	553182	308606	서울 광진구
+Bar Rough	f90	556542	292364	서울 마포구
+Bar SINK 신당동241-6 지하1층	s80	556340	301434	서울 중구
+Bar Saint	f80	389459	461013	대구 북구
+Bar Seoulmate ソウルメイト	f50	557153	301096	서울 종로구
+Bar Shelter	f70	566288	276628	경기 고양
+Bar Shinsons	f90	524724	307707	경기 용인
+Bar Sookhee Myeongdong 明洞熟喜	f80	556335	298550	서울 중구
+Bar Soon	f70	556037	300291	서울 중구
+Bar String	f60	294302	369497	전남 광양
+Bar Sulloc	c80	558103	298444	서울 종로구
+Bar T2	f70	548115	242014	인천 영종구
+Bar Tango	f70	556138	291830	서울 마포구
+Bar Tea Scent	f90	552670	304162	서울 강남구
+Bar Thai	f80	386760	460882	대구 중구
+Bar Tilt	f90	555885	293526	서울 마포구
+Bar Time	f70	552359	302399	서울 강남구
+Bar Zeya	f90	556961	298404	서울 중구
+Bar del Mar	f70	552478	302578	서울 강남구
+Bar in House	f50	545466	312767	경기 성남
+Bar mila	f90	552319	304652	서울 강남구
+Bar mirogil	f70	556159	292667	서울 마포구
+Bar old man	f80	315311	505689	부산 부산진구
+Bar voyager	f90	552526	303747	서울 강남구
+Bar 고요	f90	554618	292239	서울 마포구
+Bar 만리향	f70	556349	299532	서울 중구
+Bar 열정의선창 Passion's Dock	f80	555821	291707	서울 마포구
+Bar 오밥나무	f80	555493	292419	서울 마포구
+Bar 차가운 새벽	f90	381225	314742	전북 전주
+Bar 풍경	f70	557931	298684	서울 종로구
+Bar&Cocktail 빠다몰&빠다샵 양재	m50	547194	304031	서울 서초구
+Bar&Kitchen YULL	f50	385714	460201	대구 중구
+Bar-Pro	f80	555842	293619	서울 마포구
+Bar. t w o m y e o n g	f70	555507	290741	서울 마포구
+Bar10der -바텐더	f90	585449	374480	강원 춘천
+Bar11club민구	f50	549327	302947	서울 강남구
+Bar1950S	f80	553865	312691	서울 강동구
+Bar658	f60	553857	298852	서울 용산구
+Bar658	f60	556890	297701	서울 중구
+Barabom	c50	322407	457102	경남 창원
+Baraebong	s60	343001	356000	남원
+Barakat Seoulㅣ바라캇 서울	s92	556890	297701	서울 중구
+Barakat Seoulㅣ바라캇 서울	s92	558091	298042	서울 종로구
+Baram Coffee	c90	556159	292532	서울 마포구
+Barangjae	h70	561921	464817	강원 평창
+Barangsan	s50	413001	327001	대전
+Barbara's Kitchen	f90	553498	300056	서울 용산구
+BarberWars 바버워즈 강릉점	s80	575553	489603	강원 강릉
+Barchef 쌍촌	f50	314776	285761	광주 서구
+Bardo 바르도	f70	557138	297385	서울 종로구
+Bareumi Sushi Buffet Dusan Branch	f90	382915	461750	대구 수성구
+Bareve Hotel	h90	125277	250668	제주 서귀포
+Barim	s50	314913	291905	광주 동구
+Baringo Beans	c90	520751	298895	경기 화성
+Barishocola	f50	554694	291834	서울 마포구
+Barista	c62	552540	302603	서울 강남구
+Barista Cha Hyun Soo	c70	554582	297745	서울 용산구
+Barister Conan & Lana	f80	556446	303542	서울 성동구
+Bark	c72	386435	460740	대구 중구
+Barment	f72	554805	292081	서울 마포구
+Barn 110	f90	566661	278334	경기 고양
+Barn and Papa	f60	501306	311137	경기 평택
+Baroato	h90	555867	292158	서울 마포구
+Baroh Village	h60	433320	261301	충남 보령
+Baron	f60	542510	268272	인천 연수구
+Barrel than yesterday	f80	556226	299525	서울 중구
+Barrel 배럴	m50	555465	296885	서울 용산구
+Barseulona	c70	551311	312287	서울 송파구
+Barsmore	f60	553592	297140	서울 용산구
+Bart Rice Racing Stables	f50	315669	487595	부산 강서구
+Bartos Coffee Lab	c70	528743	303252	경기 수원
+Bartz Coffee Shop	c70	522666	318738	경기 용인
+Barun Jjigae & Makchang	f70	521026	309705	경기 화성
+Barva Coffee	c70	528571	306385	경기 수원
+Bar보이드	f70	552268	304400	서울 강남구
+Bas Burger	f52	552484	292745	서울 영등포구
+Bas Burger	f70	540052	310673	경기 성남
+Bas Burger	f70	552880	297002	서울 용산구
+Bas Burger	f70	554545	304631	서울 성동구
+Bas Burger	f72	549478	301547	서울 서초구
+Bas Burger	f72	556210	297417	서울 중구
+Bas Burger	f92	552980	291930	서울 영등포구
+Bas Burger	f92	556806	297969	서울 중구
+Bas Burger	f93	549966	303578	서울 강남구
+Basak	f9x	125238	250530	제주 서귀포
+Basak Pork Cutlet	f60	148123	248828	제주 청주
+Basal BBQ	f50	538034	266024	인천 연수구
+Basalt	f70	123277	250990	제주 서귀포
+Base Camp	f60	566541	274214	경기 고양
+Base Note Cafe	c90	148765	249999	제주 청주
+Base is Nice	f80	553989	294910	서울 마포구
+Basecamp The Black	f70	127492	265479	제주 서귀포
+Basement	c72	552742	291944	서울 영등포구
+Basement	f70	386467	460798	대구 중구
+Basement	f90	323255	508552	부산 금정구
+Basement B1 Cafe	c70	558185	308540	서울 중랑구
+Basic Cafe	c60	499914	311504	경기 평택
+Basicment	c72	552183	303716	서울 강남구
+Basilur	f60	564726	289545	경기 고양
+Basilur Suites Gallery	f80	522481	312126	경기 용인
+Basilur Sunset Avenue	c90	551371	310415	서울 송파구
+Basique	f80	553540	306342	서울 광진구
+Bask	c97	560856	302255	서울 성북구
+Basket Table	c90	559352	301763	서울 성북구
+Baskin Rabbins	f70	309691	490691	부산 강서구
+Baskin Robbins	c90	321784	414599	경남 진주
+Baskin Robbins	f60	496518	299940	경기 평택
+Baskin Robbins	f70	316664	516830	부산 해운대구
+Baskin Robbins	f70	317092	406141	경남 진주
+Baskin Robbins	f70	382065	463990	대구 수성구
+Baskin Robbins	f70	385876	463425	대구 수성구
+Baskin Robbins	f70	387873	462919	대구 동구
+Baskin Robbins	f70	390004	463847	대구 동구
+Baskin Robbins	f70	434685	338842	대전 서구
+Baskin Robbins	f70	448667	325053	세종 공주
+Baskin Robbins	f70	534443	393086	강원 원주
+Baskin Robbins	f70	544836	267757	인천 미추홀구
+Baskin Robbins	f70	545738	244746	인천 중구
+Baskin Robbins	f70	547550	314187	경기 성남
+Baskin Robbins	f70	549084	290853	서울 구로구
+Baskin Robbins	f70	549262	302975	서울 서초구
+Baskin Robbins	f70	551849	302332	서울 강남구
+Baskin Robbins	f70	552154	287400	서울 양천구
+Baskin Robbins	f70	553396	283838	서울 강서구
+Baskin Robbins	f70	555505	297173	서울 중구
+Baskin Robbins	f70	556312	298471	서울 중구
+Baskin Robbins	f70	557907	298213	서울 종로구
+Baskin Robbins	f70	561115	293033	서울 은평구
+Baskin Robbins	f70	562369	283576	경기 고양
+Baskin Robbins	f70	563291	270417	경기 김포
+Baskin Robbins	f80	499296	359246	충북 음성
+Baskin Robbins	f90	315436	506040	부산 부산진구
+Baskin Robbins	f90	436192	335001	대전 유성구
+Baskin Robbins	f90	548630	278119	경기 부천
+Baskin Robbins	f90	549285	272481	인천 부평구
+Baskin Robbins	f90	552163	285953	서울 양천구
+Baskin Robbins	f90	552609	287035	서울 양천구
+Baskin Robbins	f90	553406	273818	인천 계양구
+Baskin Robbins	f90	561898	292024	서울 은평구
+Baskin Robbins 31	f70	322959	508808	부산 금정구
+Baskin Robbins 31	f70	499478	314720	경기 평택
+Baskin Robbins 31	f70	537732	313291	경기 성남
+Baskin Robbins 31	f70	551246	305203	서울 강남구
+Baskin Robbins 31	f70	556717	281917	서울 강서구
+Baskin Robbins 31	f70	561035	273205	경기 김포
+Baskin Robbins 31	f70	564962	307692	서울 노원구
+Baskin Robbins 31	f70	578678	299187	경기 양주
+Baskin Robbins 31	f70	579462	307931	경기 양주
+Baskin Robbins 31	f72	381416	452375	대구 달서구
+Baskin Robbins 31	f72	386716	469656	대구 동구
+Baskin Robbins 31	f72	531968	308352	경기 용인
+Baskin Robbins 31	f72	532605	310982	경기 용인
+Baskin Robbins 31	f72	537382	295744	경기 안양
+Baskin Robbins 31	f72	542024	290919	경기 안양
+Baskin Robbins 31	f72	553836	312704	서울 강동구
+Baskin Robbins 31	f72	553952	294750	서울 마포구
+Baskin Robbins 31	f72	555732	316874	서울 강동구
+Baskin Robbins 31	f72	556435	297671	서울 중구
+Baskin Robbins 31	f73	555313	315494	서울 강동구
+Baskin Robbins 31	f83	539532	293092	경기 안양
+Baskin Robbins 31 배스킨라빈스	f70	381843	453988	대구 달서구
+Baskin Robbins 31 배스킨라빈스	f70	391314	454790	대구 북구
+Baskin Robbins 31 배스킨라빈스	f72	387045	463654	대구 수성구
+Baskin Robbins 31 배스킨라빈스	f72	388120	466595	대구 동구
+Baskin Robbins Sanbon Kims Branch	f60	535807	293308	경기 군포
+Baskin Robbins 양평용문점	f70	529777	381767	강원 원주
+Baskin Robbins 울산남목점	f70	353961	542573	울산 동구
+Baskin-Robbins	f50	323832	458283	경남 창원
+Baskin-Robbins	f50	525740	305280	경기 수원
+Baskin-Robbins	f50	555543	292303	서울 마포구
+Baskin-Robbins	f50	557847	299908	서울 종로구
+Baskin-Robbins	f60	151943	257268	제주
+Baskin-Robbins	f60	356681	416332	경남 합천
+Baskin-Robbins	f60	435023	343722	대전 동구
+Baskin-Robbins	f70	307559	501632	부산 서구
+Baskin-Robbins	f70	308195	490386	부산 강서구
+Baskin-Robbins	f70	309882	502749	부산 중구
+Baskin-Robbins	f70	311618	504020	부산 동구
+Baskin-Robbins	f70	313918	510813	부산 수영구
+Baskin-Robbins	f70	317073	513409	부산 해운대구
+Baskin-Robbins	f70	319212	506658	부산 연제구
+Baskin-Robbins	f70	322271	468464	경남 창원
+Baskin-Robbins	f70	323128	508556	부산 금정구
+Baskin-Robbins	f70	323243	486649	경남 김해
+Baskin-Robbins	f70	323472	501076	부산 북구
+Baskin-Robbins	f70	323992	465397	경남 창원
+Baskin-Robbins	f70	324527	490371	경남 김해
+Baskin-Robbins	f70	324964	509109	부산 금정구
+Baskin-Robbins	f70	325479	461294	경남 창원
+Baskin-Robbins	f70	354254	525982	울산 남구
+Baskin-Robbins	f70	385548	520600	경북 경주
+Baskin-Robbins	f70	385845	464669	대구 수성구
+Baskin-Robbins	f70	386083	315096	전북 전주
+Baskin-Robbins	f70	396971	268452	전북 군산
+Baskin-Robbins	f70	434920	339554	대전 서구
+Baskin-Robbins	f70	439985	340665	대전 유성구
+Baskin-Robbins	f70	465760	268144	충남 홍성
+Baskin-Robbins	f70	478198	300330	충남 아산
+Baskin-Robbins	f70	479861	305790	충남 아산
+Baskin-Robbins	f70	496370	305962	경기 평택
+Baskin-Robbins	f70	499978	316985	경기 안성
+Baskin-Robbins	f70	514890	307536	경기 오산
+Baskin-Robbins	f70	515440	317168	경기 용인
+Baskin-Robbins	f70	520093	305312	경기 화성
+Baskin-Robbins	f70	520529	301579	경기 화성
+Baskin-Robbins	f70	520680	304142	경기 화성
+Baskin-Robbins	f70	527610	315271	경기 용인
+Baskin-Robbins	f70	527641	307138	경기 용인
+Baskin-Robbins	f70	528329	297039	경기 수원
+Baskin-Robbins	f70	528549	298090	경기 수원
+Baskin-Robbins	f70	528982	305093	경기 수원
+Baskin-Robbins	f70	529342	286252	경기 안산
+Baskin-Robbins	f70	529446	311955	경기 용인
+Baskin-Robbins	f70	529646	298298	경기 수원
+Baskin-Robbins	f70	529649	304798	경기 수원
+Baskin-Robbins	f70	530029	310689	경기 용인
+Baskin-Robbins	f70	530782	285060	경기 안산
+Baskin-Robbins	f70	532067	311530	경기 용인
+Baskin-Robbins	f70	532328	307775	경기 용인
+Baskin-Robbins	f70	532833	278960	경기 안산
+Baskin-Robbins	f70	533686	329446	경기 광주
+Baskin-Robbins	f70	533823	311535	경기 용인
+Baskin-Robbins	f70	535008	311131	경기 성남
+Baskin-Robbins	f70	535757	296866	경기 의왕
+Baskin-Robbins	f70	535879	293187	경기 군포
+Baskin-Robbins	f70	536142	293135	경기 군포
+Baskin-Robbins	f70	536509	311482	경기 성남
+Baskin-Robbins	f70	537830	278378	경기 시흥
+Baskin-Robbins	f70	538048	265578	인천 연수구
+Baskin-Robbins	f70	538490	295882	경기 안양
+Baskin-Robbins	f70	538811	263448	인천 연수구
+Baskin-Robbins	f70	538861	312434	경기 성남
+Baskin-Robbins	f70	538926	309012	경기 성남
+Baskin-Robbins	f70	539199	307577	경기 성남
+Baskin-Robbins	f70	539317	295035	경기 안양
+Baskin-Robbins	f70	539572	265179	인천 연수구
+Baskin-Robbins	f70	541058	312798	경기 성남
+Baskin-Robbins	f70	541147	313829	경기 성남
+Baskin-Robbins	f70	541396	267564	인천 연수구
+Baskin-Robbins	f70	543695	245812	인천 중구
+Baskin-Robbins	f70	543993	312840	경기 성남
+Baskin-Robbins	f70	544257	270995	인천 남동구
+Baskin-Robbins	f70	544322	279280	경기 시흥
+Baskin-Robbins	f70	544420	270122	인천 남동구
+Baskin-Robbins	f70	544503	279784	경기 시흥
+Baskin-Robbins	f70	545197	245175	인천 중구
+Baskin-Robbins	f70	545445	290065	서울 금천구
+Baskin-Robbins	f70	545858	263391	인천 중구
+Baskin-Robbins	f70	546301	288005	서울 금천구
+Baskin-Robbins	f70	546350	302466	서울 서초구
+Baskin-Robbins	f70	546426	272109	인천 남동구
+Baskin-Robbins	f70	546498	268001	인천 미추홀구
+Baskin-Robbins	f70	547148	270207	인천 부평구
+Baskin-Robbins	f70	547839	298171	서울 서초구
+Baskin-Robbins	f70	547959	314863	경기 성남
+Baskin-Robbins	f70	548097	288049	서울 금천구
+Baskin-Robbins	f70	548182	312253	서울 송파구
+Baskin-Robbins	f70	548210	294185	서울 관악구
+Baskin-Robbins	f70	548218	292960	서울 관악구
+Baskin-Robbins	f70	548350	297420	서울 동작구
+Baskin-Robbins	f70	548394	278309	경기 부천
+Baskin-Robbins	f70	548431	301380	서울 서초구
+Baskin-Robbins	f70	548850	274049	인천 부평구
+Baskin-Robbins	f70	548968	292663	서울 관악구
+Baskin-Robbins	f70	548984	289184	서울 구로구
+Baskin-Robbins	f70	549023	301424	서울 서초구
+Baskin-Robbins	f70	549104	308063	서울 강남구
+Baskin-Robbins	f70	549452	285907	서울 구로구
+Baskin-Robbins	f70	549480	289951	서울 영등포구
+Baskin-Robbins	f70	549593	284303	서울 구로구
+Baskin-Robbins	f70	549597	295377	서울 동작구
+Baskin-Robbins	f70	549702	291640	서울 동작구
+Baskin-Robbins	f70	549779	305269	서울 강남구
+Baskin-Robbins	f70	549921	290868	서울 영등포구
+Baskin-Robbins	f70	549942	306172	서울 강남구
+Baskin-Robbins	f70	549976	300510	서울 서초구
+Baskin-Robbins	f70	549976	302773	서울 강남구
+Baskin-Robbins	f70	550113	288261	서울 구로구
+Baskin-Robbins	f70	550248	267184	인천 서구
+Baskin-Robbins	f70	550287	301076	서울 서초구
+Baskin-Robbins	f70	550294	312624	서울 송파구
+Baskin-Robbins	f70	550424	275252	경기 부천
+Baskin-Robbins	f70	550475	300448	서울 서초구
+Baskin-Robbins	f70	550539	294173	서울 동작구
+Baskin-Robbins	f70	550710	295916	서울 동작구
+Baskin-Robbins	f70	550773	300400	서울 서초구
+Baskin-Robbins	f70	550778	289067	서울 구로구
+Baskin-Robbins	f70	550914	301189	서울 서초구
+Baskin-Robbins	f70	551785	290339	서울 영등포구
+Baskin-Robbins	f70	551905	297613	서울 용산구
+Baskin-Robbins	f70	551980	285313	서울 양천구
+Baskin-Robbins	f70	552192	303680	서울 강남구
+Baskin-Robbins	f70	552382	289638	서울 영등포구
+Baskin-Robbins	f70	552451	272288	인천 계양구
+Baskin-Robbins	f70	552474	305029	서울 강남구
+Baskin-Robbins	f70	552630	296782	서울 용산구
+Baskin-Robbins	f70	552695	313589	서울 강동구
+Baskin-Robbins	f70	552722	281688	경기 부천
+Baskin-Robbins	f70	552775	272276	인천 계양구
+Baskin-Robbins	f70	553168	284681	서울 강서구
+Baskin-Robbins	f70	553261	290434	서울 영등포구
+Baskin-Robbins	f70	553454	307153	서울 광진구
+Baskin-Robbins	f70	553536	309430	서울 광진구
+Baskin-Robbins	f70	553572	289919	서울 영등포구
+Baskin-Robbins	f70	553751	289481	서울 영등포구
+Baskin-Robbins	f70	554116	307151	서울 광진구
+Baskin-Robbins	f70	554226	294420	서울 마포구
+Baskin-Robbins	f70	554470	314291	서울 강동구
+Baskin-Robbins	f70	554752	304443	서울 성동구
+Baskin-Robbins	f70	554823	293166	서울 마포구
+Baskin-Robbins	f70	554913	293970	서울 마포구
+Baskin-Robbins	f70	555003	287493	서울 강서구
+Baskin-Robbins	f70	555123	295327	서울 마포구
+Baskin-Robbins	f70	555186	314412	서울 강동구
+Baskin-Robbins	f70	555240	308942	서울 광진구
+Baskin-Robbins	f70	555558	307706	서울 광진구
+Baskin-Robbins	f70	555778	303038	서울 성동구
+Baskin-Robbins	f70	555794	290830	서울 마포구
+Baskin-Robbins	f70	555827	293671	서울 마포구
+Baskin-Robbins	f70	555830	295622	서울 서대문구
+Baskin-Robbins	f70	556388	284963	서울 강서구
+Baskin-Robbins	f70	556464	305429	서울 성동구
+Baskin-Robbins	f70	556668	300763	서울 중구
+Baskin-Robbins	f70	556713	293016	서울 서대문구
+Baskin-Robbins	f70	556814	290751	서울 마포구
+Baskin-Robbins	f70	556965	298798	서울 종로구
+Baskin-Robbins	f70	557044	298059	서울 종로구
+Baskin-Robbins	f70	557135	296090	서울 서대문구
+Baskin-Robbins	f70	557145	302259	서울 중구
+Baskin-Robbins	f70	557153	297556	서울 종로구
+Baskin-Robbins	f70	557362	301553	서울 종로구
+Baskin-Robbins	f70	557441	303847	서울 동대문구
+Baskin-Robbins	f70	557685	297258	서울 종로구
+Baskin-Robbins	f70	558087	308855	서울 중랑구
+Baskin-Robbins	f70	558130	432836	강원 평창
+Baskin-Robbins	f70	558379	300159	서울 종로구
+Baskin-Robbins	f70	558859	308764	서울 중랑구
+Baskin-Robbins	f70	559289	301778	서울 성북구
+Baskin-Robbins	f70	559317	269789	인천 서구
+Baskin-Robbins	f70	559604	308511	서울 중랑구
+Baskin-Robbins	f70	559666	301543	서울 성북구
+Baskin-Robbins	f70	560103	293382	서울 은평구
+Baskin-Robbins	f70	560226	265736	인천 서구
+Baskin-Robbins	f70	560327	302361	서울 성북구
+Baskin-Robbins	f70	560504	302214	서울 성북구
+Baskin-Robbins	f70	560603	296701	서울 종로구
+Baskin-Robbins	f70	561140	303550	서울 강북구
+Baskin-Robbins	f70	561286	303081	서울 강북구
+Baskin-Robbins	f70	561400	283427	경기 고양
+Baskin-Robbins	f70	561575	306417	서울 노원구
+Baskin-Robbins	f70	562603	302632	서울 강북구
+Baskin-Robbins	f70	563741	302512	서울 강북구
+Baskin-Robbins	f70	564105	301666	서울 강북구
+Baskin-Robbins	f70	564604	323496	경기 남양주
+Baskin-Robbins	f70	564605	368174	강원 홍천
+Baskin-Robbins	f70	564758	303432	서울 도봉구
+Baskin-Robbins	f70	565172	277788	경기 고양
+Baskin-Robbins	f70	565390	279035	경기 고양
+Baskin-Robbins	f70	565665	277174	경기 고양
+Baskin-Robbins	f70	565866	303524	서울 도봉구
+Baskin-Robbins	f70	566487	304282	서울 도봉구
+Baskin-Robbins	f70	567050	276102	경기 고양
+Baskin-Robbins	f70	567737	276911	경기 고양
+Baskin-Robbins	f70	567962	276441	경기 고양
+Baskin-Robbins	f70	568290	277785	경기 고양
+Baskin-Robbins	f70	569120	276330	경기 고양
+Baskin-Robbins	f70	571629	317976	경기 남양주
+Baskin-Robbins	f70	573840	304475	경기 의정부
+Baskin-Robbins	f70	583685	306834	경기 양주
+Baskin-Robbins	f70	590762	373264	강원 춘천
+Baskin-Robbins	f80	315951	514423	부산 해운대구
+Baskin-Robbins	f80	384371	453750	대구 달서구
+Baskin-Robbins	f80	384640	528171	경북 경주
+Baskin-Robbins	f80	385557	450481	대구 달서구
+Baskin-Robbins	f80	498707	392436	충북 충주
+Baskin-Robbins	f80	499298	308681	경기 평택
+Baskin-Robbins	f80	506700	306303	경기 평택
+Baskin-Robbins	f80	529604	299432	경기 수원
+Baskin-Robbins	f80	553317	300557	서울 용산구
+Baskin-Robbins	f80	560136	277082	경기 김포
+Baskin-Robbins	f90	309922	502938	부산 중구
+Baskin-Robbins	f90	316142	516041	부산 해운대구
+Baskin-Robbins	f90	317277	517631	부산 해운대구
+Baskin-Robbins	f90	318763	289492	광주 북구
+Baskin-Robbins	f90	324166	487023	경남 김해
+Baskin-Robbins	f90	353869	533567	울산 남구
+Baskin-Robbins	f90	385572	455071	대구 달서구
+Baskin-Robbins	f90	385644	522405	경북 경주
+Baskin-Robbins	f90	387664	462910	대구 동구
+Baskin-Robbins	f90	396480	271510	전북 군산
+Baskin-Robbins	f90	435635	337862	대전 서구
+Baskin-Robbins	f90	450739	325880	세종 연기
+Baskin-Robbins	f90	463433	346014	충북 청주
+Baskin-Robbins	f90	492370	305434	충남 아산
+Baskin-Robbins	f90	508095	305145	경기 평택
+Baskin-Robbins	f90	517375	499102	강원 태백
+Baskin-Robbins	f90	519478	307450	경기 화성
+Baskin-Robbins	f90	520367	303658	경기 화성
+Baskin-Robbins	f90	521437	307972	경기 화성
+Baskin-Robbins	f90	523898	305551	경기 수원
+Baskin-Robbins	f90	527641	301648	경기 수원
+Baskin-Robbins	f90	528113	311176	경기 용인
+Baskin-Robbins	f90	528209	315945	경기 용인
+Baskin-Robbins	f90	529801	297096	경기 수원
+Baskin-Robbins	f90	530862	281574	경기 안산
+Baskin-Robbins	f90	533661	324971	경기 용인
+Baskin-Robbins	f90	537044	310609	경기 성남
+Baskin-Robbins	f90	537673	311229	경기 성남
+Baskin-Robbins	f90	540210	272203	인천 남동구
+Baskin-Robbins	f90	540566	312344	경기 성남
+Baskin-Robbins	f90	544127	278389	경기 시흥
+Baskin-Robbins	f90	547274	315026	경기 성남
+Baskin-Robbins	f90	547960	295216	서울 관악구
+Baskin-Robbins	f90	548224	295300	서울 관악구
+Baskin-Robbins	f90	549341	249150	인천 중구
+Baskin-Robbins	f90	549518	301766	서울 서초구
+Baskin-Robbins	f90	549571	268282	인천 서구
+Baskin-Robbins	f90	550206	302605	서울 강남구
+Baskin-Robbins	f90	550279	309492	서울 송파구
+Baskin-Robbins	f90	551222	311235	서울 송파구
+Baskin-Robbins	f90	552744	302953	서울 강남구
+Baskin-Robbins	f90	552978	296475	서울 용산구
+Baskin-Robbins	f90	553379	264866	인천 서구
+Baskin-Robbins	f90	553463	299373	서울 용산구
+Baskin-Robbins	f90	554130	283817	서울 강서구
+Baskin-Robbins	f90	555234	312814	서울 강동구
+Baskin-Robbins	f90	555952	283894	서울 강서구
+Baskin-Robbins	f90	556135	298294	서울 중구
+Baskin-Robbins	f90	556138	303844	서울 성동구
+Baskin-Robbins	f90	556547	267480	인천 서구
+Baskin-Robbins	f90	557704	298579	서울 종로구
+Baskin-Robbins	f90	564219	278753	경기 고양
+Baskin-Robbins	f90	620298	459055	강원 속초
+Baskin-Robbins 대구 침산점	f80	388874	459116	대구 북구
+Basn25 바샌25	f70	551202	308721	서울 송파구
+Bass	f78	549643	302917	서울 강남구
+Bassetts Icecream	f70	481300	310758	충남 천안
+Basta Pasta	f50	317475	406898	경남 진주
+Bastide	f70	552297	304390	서울 강남구
+Basum	c90	552266	287592	서울 양천구
+Bat	f90	385823	462960	대구 수성구
+Batas	f70	554610	304703	서울 성동구
+Batavia	f70	532846	278981	경기 안산
+Batt Turr	f90	552589	296212	서울 용산구
+Batwostay	h70	555899	292005	서울 마포구
+Bau Roastery Cafe	c70	535397	391788	강원 원주
+Bauhaus	h50	558516	286225	경기 고양
+Bauhaus	h70	556272	292568	서울 마포구
+Baum	c8x	536611	310539	경기 성남
+Baum Haus	f60	151774	248763	제주 여수
+Baum 제주커피박물관	c70	143982	289925	제주 서귀포
+Baumann Steakhouse	f80	386576	462635	대구 수성구
+Baunova Coffee	c90	309917	503553	부산 중구
+Bavaria Cafe in Itaewon	c60	553367	299212	서울 용산구
+Bawi Mussel Bar	f70	553906	306168	서울 성동구
+Bawi Pasta Bar	f70	550435	300407	서울 서초구
+Bawisum	h50	151462	251048	제주 서귀포
+Bawiwi	f70	554814	298232	서울 용산구
+Bay Breeze	h80	479421	214654	충남 태안
+Bay Club Beer	f70	379420	461805	대구 달서구
+Bay Hound Hotel	h90	309314	503846	부산 중구
+Bay breeze	c80	475640	229800	충남 태안
+Bay1	c7x	398410	462383	대구 대구
+Bay84	f50	318502	455991	경남 창원
+Bayclub	h82	286677	402544	경남 남해
+Bayclub	h82	288264	402360	경남 남해
+Bayerischer	f70	555737	289999	서울 마포구
+Bayhill Pool and Villa	h90	123720	237247	제주 서귀포
+Bayhouse	f70	480533	310474	충남 천안
+Bayment	f60	565142	279993	경기 고양
+Bayou	f50	559984	306687	서울 동대문구
+Bayreuth	f70	279994	403869	경남 남해
+Bazil Coffee Hertz	f50	385245	463891	대구 수성구
+Be.Meal Bakery	f70	565148	304654	서울 도봉구
+Bean to Bar	c90	528095	320771	경기 용인
+Beer Bang	f70	558959	305719	서울 동대문구
+Beer Bat	f70	316017	516633	부산 해운대구
+Behind Me Coffee Bar	c70	557629	299747	서울 종로구
+Below Espresso Bar	s80	552571	303525	서울 강남구
+Benthanh Villa baegot	f50	536894	272778	경기 시흥
+Berlin Espresso Bar	c90	380764	454449	대구 달서구
+Better than Bottle Shop & Bar	m70	315873	512344	부산 수영구
+Betty's Bake Shop	f70	147504	254641	제주
+Big Baby Donut	f70	316055	517080	부산 해운대구
+Birdman Bar	f80	552171	302246	서울 강남구
+Bistro & Bar tell me about it	f50	548707	300901	서울 서초구
+Bistro Bar La Grillia	f82	545232	245152	인천 중구
+Bistro Bar La Grillia	f92	545605	244504	인천 중구
+Bistro The Barn	f90	150970	252200	제주 서귀포
+Black Bar	f90	552757	291754	서울 영등포구
+Black Bar Jeju	f70	124202	256503	제주 서귀포
+Blenders Coffee Bar	f80	548277	292324	서울 관악구
+Bless Brunch Bar	c70	554114	298692	서울 용산구
+Bliss Bar	f80	289099	469053	경남 거제
+Blue Backpackers Hostel	h90	315248	505526	부산 부산진구
+Blue Monkey Country Bar	m70	508057	305029	경기 평택
+Blues Bar	f80	531850	283892	경기 안산
+Bob Dylan & The Band	f80	557643	297090	서울 종로구
+Bob's Barbie	f90	556020	292374	서울 마포구
+Bonanza Bakery	f70	554673	304438	서울 성동구
+Borie Bakery And Deli	f70	315681	515202	부산 해운대구
+Bosco Bar & Lounge	f70	617603	461001	강원 속초
+Bosco Espresso Bar	f70	554491	304893	서울 성동구
+Bourbon Bar	f90	557926	298737	서울 종로구
+Brady's Coffee Bar	f80	556618	292097	서울 마포구
+Brava Lounge Bar	f90	552576	303738	서울 강남구
+Bread Baker Smith	c60	558775	298159	서울 종로구
+Breeze Bay Hotel	h90	146652	293077	제주 서귀포
+Brick Bakers	f70	555924	511990	강원 동해
+Brown Bag	c70	557202	297444	서울 종로구
+Brown Hands Baekje Cafe	c90	311634	503915	부산 동구
+Bullansyeo Bakery	f70	556646	296652	서울 종로구
+Bunk Backpackers	h70	555487	292780	서울 마포구
+Buono Bakery House	c70	546489	312692	경기 성남
+Burger Bay	f70	328565	525576	부산
+Burn Cigar Bar & Lounge	f90	553863	298792	서울 용산구
+Busan Bada Sand	f70	315530	506396	부산 부산진구
+Busan Bada Sand	f70	316428	515777	부산 해운대구
+Butter & Bagel	f70	535144	310580	경기 성남
+Butter Bakery	f90	556001	292401	서울 마포구
+Butter Ball	c70	586451	372782	강원 춘천
+Byronic Espresso Bar	c70	554623	304879	서울 성동구
+Byronic Espresso Bar	c72	552358	292432	서울 영등포구
+Byronic Espresso Bar	c72	552521	291855	서울 영등포구
+Byronic Espresso Bar Jeju	c70	149738	244456	제주
+C Bar	f73	553366	300144	서울 용산구
+C.office Coffee bar2	c70	386163	460381	대구 중구
+C2 Bakery	f90	531743	306855	경기 용인
+CAFE Basil12	f80	556910	319350	경기 하남
+CAVE -Bar&Fusion Izakaya	f60	556087	292271	서울 마포구
+CHITTA BAGEL BAKERY	f70	573695	306799	경기 의정부
+CITY BAY	c70	321122	459866	경남 창원
+CLB Bakery	f90	279038	238451	전남 목포
+CLUB Hipster Barbershop	s60	315950	285101	광주 서구
+CODA Bar	f90	534582	392986	강원 원주
+COFFEE BAY	c50	528526	305982	경기 수원
+COFFEE BAY	c52	555984	303925	서울 성동구
+COFFEE BAY	c70	392852	295933	전북 익산
+COFFEE BAY	c70	549390	285790	서울 구로구
+COFFEE BAY	c72	553984	305464	서울 성동구
+COFFEE BAY, Simgokdong, Bucheon	c50	548405	277634	경기 부천
+COHEN LP Music Bar & Lounge	f80	536776	310586	경기 성남
+CORNER BAKESHOP	f70	315582	288991	광주 서구
+CROWN BAR	f90	574027	304964	경기 의정부
+Cabinet Bagel 캐비넷베이글	f70	528349	301466	경기 수원
+Cafe Baba	c50	527546	307142	경기 수원
+Cafe Bach	f60	600202	463099	
+Cafe Bae	c70	549589	274305	경기 부천
+Cafe Baewoosesang	c50	556602	301547	서울 중구
+Cafe Baikal	f90	556508	300372	서울 중구
+Cafe Balance	c60	551170	308764	서울 송파구
+Cafe Bari E	c90	314611	291343	광주 동구
+Cafe Base	c90	321515	522395	부산
+Cafe Base	f50	435271	333173	대전 유성구
+Cafe Basicment	c50	551991	303171	서울 강남구
+Cafe Bau	c90	621367	451571	강원 속초
+Cafe Bauhaus	c70	293251	351442	전남 순천
+Cafe Baum	c80	577306	316005	경기 포천
+Cafe Cloud Bam	c80	309837	502667	부산 중구
+Cafe Five Bar	c90	552684	303906	서울 강남구
+Cafe and Bakery Meliora	c90	545305	263647	인천 미추홀구
+Cafe 너를담다 bar 인미유	c80	315468	513221	부산 수영구
+Cake Bar	c70	554696	304291	서울 성동구
+California Bakery & Cafe	f72	437384	335947	대전 유성구
+Camp Walker Katusa Snack Bar	f60	383820	459179	대구 남구
+Caribbean Bay	s50	529747	320062	경기 용인
+Carpenters Lp Bar	f80	552520	304855	서울 강남구
+Casa de bali	h70	274478	394530	경남 남해
+Centennial Bar	f70	555322	300358	서울 중구
+Chamber Barbershop Seoul	s90	555992	290270	서울 마포구
+Chan's Espresso Bar	c70	551857	288786	서울 영등포구
+Chandler Coffee Bar	c80	433456	333692	대전 유성구
+Che Bar	f70	554537	298518	서울 용산구
+Cheongju Baseball Stadium	s60	463874	347015	충북 청주
+Cherim Holdem Bar	f80	495238	393446	충북 충주
+Chicago Bar and Pizza	f70	315185	466230	경남 창원
+Chicken Baengi	f90	555584	292397	서울 마포구
+Chicken Baengi Jongno Myo-dong	f70	557214	299157	서울 종로구
+Chill Coffee Bar	c70	552867	291965	서울 영등포구
+Cho Cho Bakeshop	f70	548184	301482	서울 서초구
+Choco Barista	c70	555699	292628	서울 마포구
+Choi Yeonghwa Bakery	f70	384149	521523	경북 경주
+Chokoon bar	f80	555461	290393	서울 마포구
+Chuncheon Uiam Baseball Stadium	s70	585339	369015	강원 춘천
+Chungsun Bangi	f70	551516	311043	서울 송파구
+Chunil Bakery	f80	381495	314843	전북 전주
+Churro Bar	c90	578858	269640	경기 파주
+Cinderella Bar	f70	554620	305486	서울 성동구
+Classic Milk Bar	c50	555143	304706	서울 성동구
+Cloud 32 Dining Bar	f70	315424	514481	부산 해운대구
+Cloud Hookah Bar	f80	552577	303678	서울 강남구
+Clover Coffee Roasters & Bakers	c70	528521	315157	경기 용인
+Club Barista	c80	554774	292274	서울 마포구
+Clumsy Bakery	f90	553247	297330	서울 용산구
+Codd Pasta Bar	f70	555489	290540	서울 마포구
+Coffe Baro Bean	c50	302830	271699	전남 나주
+Coffe Baro Bean	c80	302035	279212	전남 나주
+Coffee And Bar	c50	564825	468609	강원 평창
+Coffee Banilla	c50	314706	291798	광주 동구
+Coffee Bann	c80	574695	349808	경기 가평
+Coffee Bar K	f70	553407	300820	서울 용산구
+Coffee Bay	c50	534743	269280	경기 시흥
+Coffee Bay	c50	539236	305851	경기 성남
+Coffee Bay	c60	495790	304541	경기 평택
+Coffee Bay	c70	545065	270491	인천 남동구
+Coffee Bay	c70	549993	289812	서울 영등포구
+Coffee Bay	c80	499030	308446	경기 평택
+Coffee Bay	c90	555353	297240	서울 중구
+Coffee In Baekseok	c70	564444	279214	경기 고양
+Concent Coffee and bar	c80	551839	302118	서울 강남구
+Constant bakery cafe	f90	477620	298016	충남 아산
+Corona Bar In Gumi	f90	412991	433276	경북 구미
+Corona Sunset Bar	f80	602869	471694	강원 양양
+Costco Snack Bar	f70	503522	306955	경기 평택
+Cotta Bagel	f70	525140	319108	경기 용인
+Coupe Coffee Bar	c70	552870	303284	서울 강남구
+Cozy Japanese Bar Dining	f50	553487	301012	서울 용산구
+Crazy Gun Bar	f70	548772	298101	서울 동작구
+Cream restaurant & dessert bar	f90	565239	289674	경기 고양
+Crossroad Backpackers	h70	555493	292784	서울 마포구
+CrownB Bar	f50	553358	299355	서울 용산구
+Cry Baby	f80	552744	303522	서울 강남구
+Crystal Bar	f90	496068	304491	경기 평택
+Cup Anne Ball	c70	555179	298086	서울 중구
+DCT Bar	f50	529898	297075	경기 수원
+DCT Bar	f70	532403	312498	경기 용인
+DDA BU ROASTERS & BAKERY	c70	273674	371928	전남 여수
+DJ Remix Pub & Bar 1987	f60	477939	246348	충남 서산
+DOYO COFFEE BAR	c70	556451	302075	서울 중구
+DUMB BAR	f50	620830	459100	강원 속초
+Daegu Bar GOGO PUB	f70	386782	459902	대구 중구
+Daegu Citizen Baseball Stadium	s70	388090	458642	대구 북구
+Daemyung Resort Baveldi Park	h50	565231	368728	강원 홍천
+Dalbitse Bakery&Cafe	f70	569420	316349	경기 남양주
+Dallas Barbecue	f60	551241	309833	서울 송파구
+Danim Backpackers	h80	386295	459785	대구 중구
+Darts Bar Thor	f70	555832	293681	서울 마포구
+Dawn Bagel	f90	554215	298749	서울 용산구
+Day One Coffee Bar	c90	554223	297373	서울 용산구
+Days Like This Espresso Bar	c90	548113	290166	서울 구로구
+Decoy Bar	f70	556098	295551	서울 서대문구
+Delfin Coffee Bar	c70	554573	291442	서울 마포구
+Deli Bag	f90	549558	301934	서울 서초구
+Delight Music Bar	f80	315429	506718	부산 부산진구
+Den Hookah Bar	f80	553366	299118	서울 용산구
+Deomdeom Coffee Bar	f70	386957	449660	대구 달서구
+Detail Bar	f90	528466	301068	경기 수원
+Dining bar 고우니	f90	386651	460209	대구 중구
+Dio dining bar	f90	386521	461146	대구 중구
+Dionysos Cafe&Bar	f80	314765	283839	광주 서구
+Dobong Hotel Bay	h90	566780	304361	서울 도봉구
+Dochae-bi-do Ban-han Chatjib	c70	557419	298441	서울 종로구
+Dom Pub & Bar	f80	551043	305759	서울 강남구
+Don Gol Yag Ban	f70	554613	305320	서울 성동구
+Donum Solis Bar	f90	559154	305070	서울 동대문구
+Double Bay Cafe	c60	291212	471121	경남 거제
+Draw Espresso Bar	c70	555982	296792	서울 중구
+Duree Bakery	f90	463899	351140	충북 청주
+Durga Indian Restaurant and Bar	f90	557072	297985	서울 종로구
+ENVY BAR	f80	279814	243163	전남 목포
+EPIC ESPRESSO THE COFFEE BAR	c70	555357	294603	서울 마포구
+ESPRESSO BAR SI	c70	551147	305009	서울 강남구
+ETF BAKERY	f70	552581	292834	서울 영등포구
+Earthquake Bake Shop	f70	554852	304952	서울 성동구
+Edge Bar	f70	551348	294009	서울 동작구
+Eert Bakeshop	c90	555515	292899	서울 마포구
+Eert bar	f60	551483	301598	서울 강남구
+Eert bar	f80	555493	292957	서울 마포구
+Eight Ball Bar and Grill	f80	495925	304451	경기 평택
+El Cafecito Bar	c70	555275	300831	서울 중구
+Elliot Bakery	f70	551202	312206	서울 송파구
+Epic Espresso The Coffee Bar	c90	556755	302702	서울 성동구
+Espresso Bar	c52	538413	312259	경기 성남
+Eulji Lewis Bar	f90	556293	299044	서울 중구
+Everland Carribean Bay Theme Park	s70	556226	306164	서울 동대문구
+Everything Bagel	f90	556777	292967	서울 마포구
+Experimental Coffee Bar by SAANG	c50	554218	300292	서울 용산구
+FATHER'S BAGEL	f70	411561	418148	경북 김천
+FEEL BAR	f80	576385	277502	경기 파주
+FIKA Espresso Bar	c90	538348	264248	인천 연수구
+FLAT NINE Jazz Bar	f80	550039	302492	서울 서초구
+FLOUR Artisan Bakery Cafe	f90	551888	302109	서울 강남구
+FOX Bar	f70	589165	305466	경기 동두천
+Father's Bagel	f50	314958	292096	광주 동구
+Father's Bagel	f70	547693	288091	서울 금천구
+Fathers Bagel	f70	537114	310666	경기 성남
+Father’s Bagel	f50	539739	298701	경기 안양
+Feb Coffee bar, 페브 커피 바	c80	315713	506506	부산 부산진구
+Festin Dining Bar	f60	382600	462266	대구 수성구
+Finland Banana	c50	545194	265686	인천 미추홀구
+Flame Coffee Bar	f90	319091	512482	부산 해운대구
+Flash Back	f50	555985	292451	서울 마포구
+Fol Coffee Bar	c90	319158	510461	부산 동래구
+Fondue Bakery	f80	546480	271423	인천 남동구
+Forepeak Bakery	c70	556154	292766	서울 마포구
+Four Barrel Coffee	c70	554427	304435	서울 성동구
+Fourb Bagel	f70	130562	238694	제주 서귀포
+Frank Coffin Bar	c70	435491	337727	대전 서구
+Frank Coffin' Bar	c70	322951	468787	경남 창원
+Frog Highball Bar	f70	555280	290634	서울 마포구
+G2 Pub and Bar	f90	508094	305177	경기 평택
+GENTZ BAKERY	f70	387764	462855	대구 동구
+GLUE BAR	f80	463368	345933	충북 청주
+GOURMET BAR	f70	556648	300442	서울 중구
+Ga sân bay quốc tế Gimhae	t80	317200	494900	부산 강서구
+Ga sân bay quốc tế Gimpo	t62	555942	280315	서울 강서구
+Ga sân bay quốc tế Gimpo	t62	556250	280083	서울 강서구
+Gaeng Go Banjiha	c70	315331	461012	경남 창원
+Gaewon Youngjae Baduk	c70	547523	305311	서울 강남구
+Gallery @ Banyan Tree Club & Spa	s70	555067	300115	서울 중구
+Gallery Baton	s90	553650	301215	서울 용산구
+Garage Cocktail Bar	f50	288989	469414	경남 거제
+Genius Coffee Bar	c80	554791	302142	서울 성동구
+Get back	c50	529595	303025	경기 수원
+Geunje Bakery	f70	552649	292796	서울 영등포구
+Gigi Coffee Bar	c70	551088	305817	서울 강남구
+Gimhae Mi Ba Myit tar	f70	323456	488219	경남 김해
+Giveon Caffeine bar	c90	555982	299662	서울 중구
+Glamping Garden Barbecue 글램핑가든 바베큐	f60	571424	269658	경기 파주
+Glenfiddich The Original Bar	f60	552233	302214	서울 강남구
+Gloucester Valley Battle Monument	s73	594280	293900	경기 파주
+Gloucester Valley Battle Monument	s73	594555	292889	경기 파주
+Gloucester Valley Battle Monument	s73	594750	293317	경기 파주
+Glove Bar	f90	557264	298993	서울 종로구
+Golden Bay Golf & Resort	h90	471099	217253	
+Gom Ba Wie	f90	551485	305877	서울 강남구
+Good Beans Ballios Branch	c70	512193	286464	경기 화성
+Gooddaddy barbershop	s80	565484	304116	서울 도봉구
+Gooey Brunch Bar	f70	554013	296223	서울 용산구
+Goofy Foot Surf And Bar	f70	149893	252899	제주 성남
+Gorae Bar	f80	553414	308227	서울 광진구
+Gorae Bar	f80	557785	306656	서울 동대문구
+Goto Coffee Bar	c80	148150	237798	제주
+Gourmet Bagel	f60	537132	310781	경기 성남
+Gr8 Hookah Bar Gangnam	f60	550098	302505	서울 강남구
+Grabber Bistro&Bar	f80	481916	310869	충남 천안
+Grain Bakery	f80	550267	311225	서울 송파구
+Grasshopper Bake Shop	f70	548458	301270	서울 서초구
+Great Hookah Bar	f80	555004	292183	서울 마포구
+Green Barn	s70	555047	301917	서울 중구
+Grigo Grigo Bar	f70	556584	299284	서울 중구
+Groover Bar	f60	497060	393201	충북 충주
+Guinness Bar	f50	545181	245184	인천 중구
+Gun Bar	f50	549024	275274	경기 부천
+Gwangalli Hotel Ryokan Bada	h70	315505	512431	부산 수영구
+Gyoza Bar	f40	553898	298869	서울 용산구
+H. Bar	f72	557053	297562	서울 종로구
+HANNA Bar	f60	574110	304717	경기 의정부
+HAYES MILL BAKERY	f70	552199	302328	서울 강남구
+HAZ BAKERY	f70	554336	305441	서울 성동구
+HONOHONO bakeshop	c70	524766	304233	경기 수원
+HOTEL Banana	h80	321965	284973	광주 광산구
+Haiba HIGHBALL BAR	f70	353747	533379	울산 남구
+Halal Bada Janchi Restaurant	f70	151771	251688	제주 서귀포
+HalliGalli Barbershop Seoul	s70	555464	290571	서울 마포구
+Handle Bar	f90	289027	469195	경남 거제
+Hankook-ui Bapsang	f70	520621	311338	경기 화성
+Hanla Katusa Snack Bar	f70	496744	303410	경기 평택
+Hanna Bakery	f70	551662	311212	서울 송파구
+Harmony Restaurant & Bar	f50	353720	531699	울산 남구
+Haroo Music Bar	f90	555756	292551	서울 마포구
+Hasook Bar	f80	555098	293752	서울 마포구
+Haus Bakery	f70	554257	298749	서울 용산구
+Haus Bakery	f90	559880	335329	경기 양평
+Hayes mill Bakery	f80	550886	305981	서울 강남구
+Haz Bakery	f70	556477	298173	서울 중구
+Heineken Lounge Bar	f70	317326	494614	부산 강서구
+Helsinki Espresso Bar	c90	536954	310567	경기 성남
+Hemian Brunch Bar	f90	553984	298754	서울 용산구
+Hergé Bakery	f80	554383	305891	서울 성동구
+Hex Board Game Bar	f70	556241	292600	서울 마포구
+Hey Espresso Bar	f50	321126	287064	광주 북구
+Hidden Barrel-hannam	f60	553451	300617	서울 용산구
+Hidden Bay Hotel	h70	356910	535917	울산 북구
+Hidden Bay Hotel	h90	272164	369943	전남 여수
+Hidden Cafe & Bar	c70	554983	292407	서울 마포구
+Hideout Cocktail Bar	f90	323171	508717	부산 금정구
+Highness Cafe Bar	f90	554565	291486	서울 마포구
+Hippies Bagel	f70	565004	301362	서울 도봉구
+Ho Bar	f70	463324	345990	충북 청주
+Ho bar	f70	316035	516184	부산 해운대구
+Hofmann Bakery	f70	552273	302135	서울 강남구
+Holic Babe	f70	386024	459994	대구 중구
+Holland & Barrett	m60	549596	302763	서울 강남구
+Hong Bar	f80	556220	298579	서울 중구
+Hong Kong Banjeom 0410	f90	555479	292368	서울 마포구
+Hong Rice Bakery	f70	316899	513055	부산 해운대구
+Honggyedong Bapsang	f70	327412	522732	부산
+Hongkong Banjum 0410	f80	522341	306187	경기 화성
+Hongkong Banjum 0410	f90	315539	506144	부산 부산진구
+Hotel Bali	h70	525265	307620	경기 수원
+Hotel Bay204	h70	566783	304366	서울 도봉구
+Howling Hookah bar	f70	555038	292094	서울 마포구
+Hub Bar	f70	552021	293034	서울 영등포구
+Humboldt Coffee & Bakery	c60	553219	299488	서울 용산구
+Humming Bella BAKERY	f70	557407	300130	서울 종로구
+Hungry Butcher Steak & Bar	f80	558882	300412	서울 종로구
+Hyoja Bakery	f70	558095	296861	서울 종로구
+I Am Bao	f70	539280	311229	경기 성남
+I am bagel	f70	552540	296757	서울 용산구
+I'M Barista	c70	524697	304086	경기 수원
+INSPIRE Splash Bay	s80	546668	238810	인천 중구
+INU Dining Bar	f80	557403	299067	서울 종로구
+Ikseon Banju	f90	557366	299028	서울 종로구
+Il Barista Coffe	f80	544492	314166	경기 성남
+Imperia Bakery	f50	317313	280646	광주 광산구
+Incheon Guwol Hotel Bay	h60	544417	270244	인천 남동구
+Infinity Bar 8	f60	543566	245707	인천 중구
+Interactive coffee bar	c90	565629	276988	경기 고양
+IntroWe Bakery Cafe	c60	318708	291522	광주 북구
+It's Bagel	f70	524697	304089	경기 수원
+Itaewon Backpackers	h80	553402	300004	서울 용산구
+J's Barn	c80	480676	379235	충북 괴산
+JH Texas Bar	f90	556878	297953	서울 중구
+JJ Western Bar	f60	534972	392624	강원 원주
+JJ's Bar	f70	355603	531987	울산 중구
+JL Dessert Bar	f90	553383	300578	서울 용산구
+JS Coffee Bar	c80	464067	343170	충북 청주
+Jack's Bar	f80	553503	299236	서울 용산구
+Jackson Bill Bar	f50	587948	372788	강원 춘천
+Jay’s Bakery, Daegu	f80	384467	454189	대구 달서구
+Jazz It Up & White Base	f70	552381	304579	서울 강남구
+Jazz It Up & White Base	f70	556890	297701	서울 중구
+Jeju Baseball Stadium	s50	150917	252879	제주 서귀포
+Jeong Bakery	f70	549144	348915	경기 양평
+Jinju Unseok Bakery	c70	318826	407714	경남 진주
+Jinny Bakery	f70	316747	513284	부산 해운대구
+Jogabi Seafood Bar	f90	556503	298418	서울 중구
+Johnny Bar	f50	554264	295099	서울 마포구
+Jong's Bakery	f50	150706	252460	제주 서귀포
+Jungle Bar	f70	557427	299003	서울 종로구
+Just Baam	f80	567110	278571	경기 고양
+Just Bakery	f70	386886	459539	대구 중구
+Justice Bao	f60	551879	297692	서울 용산구
+K. Hemingway Bakery Cafe Dining	c90	534863	310249	경기 성남
+KAFE TONE. coffee&bake	f90	555924	290800	서울 마포구
+KATUSA Snack Bar	f72	383795	459203	대구 남구
+KINKA sushi bar izakaya Cheongdam	f60	552337	303622	서울 강남구
+KOPI BALI	c70	591014	299816	경기 양주
+KOTA Kitchen & Bar	f80	555577	290726	서울 마포구
+Katsuya Base Chow Hall	f70	496056	303912	경기 평택
+Katusa Snack Bar	f6x	552473	297617	서울 용산구
+Kiio Bakeshop	f70	565365	289411	경기 고양
+Kiki Bali	c70	552074	302738	서울 강남구
+Kim Deok Kyu's Bakery	f70	324087	486596	경남 김해
+Kim's BAGEL	f70	499136	308254	경기 평택
+King's노래 BAR	f70	314081	279501	광주 광산구
+Kinoka Bakery	f70	553983	296902	서울 용산구
+Kirin Ichiban beer bar	f70	552952	293368	서울 영등포구
+Knickerbocker Bagel	f70	550982	310572	서울 송파구
+Knockout Barbershop	s80	551794	298204	서울 용산구
+Kokkili Bagel	f70	554604	305949	서울 성동구
+Kokkili Bagel	f70	557359	298517	서울 종로구
+Kompakt Record Bar Showroom	m90	552221	302630	서울 강남구
+Kopi Bali Om Kusuma	c80	557701	298479	서울 종로구
+Korea Baptist Theological Uni	s60	438468	332262	대전 유성구
+Korean National Ballet	s60	547911	301392	서울 서초구
+Korean barbecue	f70	543929	246032	인천 중구
+Krabi Coffee Barista Academy	c60	540838	267149	인천 연수구
+Kyo Bakery	f82	550337	302402	서울 강남구
+Kyo Bakery X Slow Bakery	f70	550480	299953	서울 서초구
+L Bar	f7x	565017	330286	경기 남양주
+L'amant Bakery	f70	554626	305744	서울 성동구
+L.I.D Bar	f80	551390	289267	서울 영등포구
+LA BAB	f8x	557008	299041	서울 종로구
+LA Bar & Grill	f90	314804	511433	부산 수영구
+LAB OF PARIS BAGUETTE	f70	539586	311179	경기 성남
+LAKE COFFEE BAR	c70	316527	515838	부산 해운대구
+LEVEL Sports bar	f80	508128	305312	경기 평택
+LK Newyork Badatgajae	f60	553386	273695	인천 계양구
+LONDON BAGEL MUSEUM Suwon	f80	528756	299133	경기 수원
+LOTS O BAGELS	f72	552685	303661	서울 강남구
+LP Bar CREAM	f60	554830	291935	서울 마포구
+LP bar	f7x	520112	307198	경기 화성
+La Bamba	f70	555114	292281	서울 마포구
+La Bar	c80	557921	297369	서울 종로구
+La Blanc Bakery	f70	320012	522099	부산 해운대구
+La Crème bakery café	f50	548632	303149	서울 서초구
+La bab 라밥	f70	549045	303052	서울 강남구
+Las Bagle	f60	553627	297665	서울 용산구
+Lava Hookah Lounge Bar	f80	551379	310871	서울 송파구
+Le Bar La Table	f90	556428	298287	서울 중구
+Le Cafe Bas	f50	386949	469244	대구 동구
+Le Style Bar	f90	556168	298935	서울 중구
+Leporem Ballet Shop	m80	565000	279999	경기 고양
+Levain Bakery	f70	326296	486921	경남 김해
+Lilis cocktail bar	f80	150970	252201	제주 서귀포
+Link Salad&Bar	f50	323326	508240	부산 금정구
+Lion Baker No Bread No Life	c70	565341	290088	경기 고양
+Lionheart Coffee Brew Bar	c70	432805	342354	대전 중구
+Lit Coffee Bar	c70	562105	307821	서울 노원구
+Live Jazz Bar Groove	f70	551266	301837	서울 강남구
+Live Music Bar Bartican	f90	551377	310913	서울 송파구
+Loar Coffee Bar	c50	556360	298008	서울 중구
+Local Villa Bagel	f90	553418	299139	서울 용산구
+London Bagel Museum	f90	557919	298618	서울 종로구
+London Bagel Museum Dosan	f90	552607	303644	서울 강남구
+Look At The Barista	c70	315507	512099	부산 수영구
+Loui Ruth’s Bakery	f70	528670	306281	경기 수원
+Lounge & Bar	f7x	125218	240780	제주 서귀포
+Lounge and Bar	f92	556444	298000	서울 중구
+Lovin' Her Flower Cafe & Bar	c80	555639	292979	서울 마포구
+Lowflow Coffee&bar	c80	353658	533422	울산 남구
+Lp Bar Coda 코다	f90	537843	311537	경기 성남
+Lucchetto Jazz Bars	f80	313202	290960	광주 남구
+Lusso Barista Lab, Cheongdam	c90	552531	304128	서울 강남구
+Lust Coffee Bar	c70	584006	310145	경기 양주
+Lux Bar	f70	555510	311024	서울 광진구
+MAM Bakery Café	f80	532079	283309	경기 안산
+MIGO Bakery	f70	556428	298165	서울 중구
+MJ23 Sports Bar & Grill	f82	546620	238753	인천 중구
+MJ23 Sports Bar&Grill	f72	546504	238999	인천 중구
+MODAC TEXAS Barbecue	f70	385402	461034	대구 대구
+MOMO BAGEL	f72	550977	305500	서울 강남구
+MTL Cafe & Bakery Hannam	c90	553724	299918	서울 용산구
+MZK Muzik Bar 뮤지크 바	f80	553404	299153	서울 용산구
+Macizo Army Base Stew Budaejigae	f70	554354	305559	서울 성동구
+Maillard Coffee & Bakery	f90	576164	311173	경기 의정부
+Maj & Bazyli	m50	554369	305151	서울 성동구
+Malt Bar	f70	556563	296588	서울 중구
+Malt Bar Barrel	f90	551073	305548	서울 강남구
+Malt Bar Soma	f90	540103	310728	경기 성남
+Mamy Blue Jazz Bar	f90	554320	307198	서울 광진구
+Manhattan Grill & Bar	f90	558227	288686	서울 마포구
+Marble Bake	f60	552914	296931	서울 용산구
+Marcel Cafe&bar	c80	552115	291849	서울 영등포구
+Marina bay cafe	f50	578530	304600	경기 양주
+Marron Bakery	c70	519013	297846	경기 화성
+Mars Bakery	f70	524823	305726	경기 수원
+Maybell Bakery	f60	553578	299934	서울 용산구
+McQueen's Bar	f90	319762	522840	부산
+Members Bar	c70	317003	512762	부산 해운대구
+Mercury Espresso Bar	c80	552566	296216	서울 용산구
+Meridione Bakery Cafe	f70	270375	402520	경남 남해
+Mf Bar	f70	386774	459849	대구 중구
+Micro Lot Coffee Bar & Roastery	c60	549120	348801	경기 양평
+Milgot Bakery	f70	310174	502586	부산 중구
+Milk And Honey Bakery	f80	552902	296644	서울 용산구
+Milk Bar	c72	557863	297079	서울 종로구
+Mils Bakery Cafe Seongsu	f90	553893	305085	서울 성동구
+Min's Bar East & West	f90	553407	299656	서울 용산구
+Miners Bar	f80	553371	300628	서울 용산구
+Mini Bagel House	f70	315854	511485	부산 수영구
+Minimale Bakery & Coffeebar	c70	547628	304967	서울 강남구
+Minu Bar	f80	520656	307425	경기 화성
+Mio Bre Bakery & Cafe	c70	556104	298550	서울 중구
+Mixx Lounge Bar	f80	554237	307056	서울 광진구
+Modac texas barbeque	f80	387691	463091	대구 대구
+Mojito Bar	f80	315477	512057	부산 수영구
+Mokpojin Naval Base Site	s70	278509	238451	전남 목포
+Mom's Touch Ilsan Baekseok	f80	564556	278521	경기 고양
+Momo Bagel	f72	552842	304001	서울 강남구
+Mona Bakery X Coffee M Stable	c70	564415	467921	강원 평창
+Monk to Bach	f70	552116	302746	서울 강남구
+Monster Bar	f70	508042	305029	경기 평택
+Montauk Café & Highball Bar	c50	552658	303584	서울 강남구
+Montauk bangbae branch	c70	549013	299309	서울 서초구
+Month Coffee Bar	c90	315818	506791	부산 부산진구
+Montreal Bagel	f70	317720	511781	부산 수영구
+Moon Bar	f50	556052	304085	서울 성동구
+Moonggoojeom Vegan Bakery	f70	315890	506399	부산 부산진구
+Moontan Bar	f60	315865	517434	부산 해운대구
+Mori N @ Banyan Tree Club & Spa	f70	555012	300204	서울 중구
+Mosaïque Bakery	f70	557903	298549	서울 종로구
+Mosploythai Bar	f70	508217	290452	경기 화성
+Mosploythai Bar	f80	511570	291329	경기 화성
+Mother In Law Bagels	f90	555832	294538	서울 마포구
+Mount Batten	f70	315497	506603	부산 부산진구
+Moya Bakery	f70	538394	311169	경기 성남
+Mr. Bartender	f50	315709	506152	부산 부산진구
+Mr. Zebra Bar	f90	552528	304914	서울 강남구
+Mt. Baegun	s60	549421	249296	인천 중구
+Mt. Balwangsan	s80	568296	469563	강원 평창
+Mudeung Baseball Stadium	s80	316889	288721	광주 서구
+Mulino espresso bar 용산아이파크몰점	c90	552841	296519	서울 용산구
+Mullae Banga	f70	556513	292377	서울 마포구
+Munhak Baseball Stadium	s80	543703	269312	인천 남동구
+Muse Bakery	f70	326856	486455	경남 김해
+Music Bar Cocaine	f50	555606	292704	서울 마포구
+Music Bar GOGO'S	f70	555006	292236	서울 마포구
+Music-Analog Bar Seoul	f90	550990	305691	서울 강남구
+My Boon Juice Bar	c80	552349	304407	서울 강남구
+Myedonga Barbecue	f60	556154	298650	서울 중구
+Mystic Bar	f50	556775	293083	서울 마포구
+N Sweet Bar	c70	555148	298820	서울 중구
+N.Y. Bagel n' Cream Cheese	f70	539334	264689	인천 연수구
+N237 Cafe and Bakery	f70	550898	303644	서울 강남구
+NOAH BAKERY	f72	550035	303656	서울 강남구
+NOTEA BAR	f70	553437	299701	서울 용산구
+NUAGE BAKERY	f70	552796	303074	서울 강남구
+NYC inspired Grill & Bar Izakaya	f90	551875	302133	서울 강남구
+Nach Bar	c70	557979	296881	서울 종로구
+Naked Bakery	f72	535113	394501	강원 원주
+Naked Bakery	f92	532571	393951	강원 원주
+Naksan Balcony	h90	557917	301000	서울 종로구
+Nami Island the Steel Bakery	f70	580584	352573	경기 가평
+Namil Bar	f70	314277	505106	부산 부산진구
+Nana Bangkok	f70	536080	310571	경기 성남
+Nana Bangkok	f70	546913	314982	경기 성남
+Napoleon Bakery Cafe	f80	552426	302916	서울 강남구
+Nar Bar	f70	406068	537969	경북 포항
+Nari Basin	s50	552688	687246	경북 울릉
+Natural wine bar Koln 내추럴와인바 콜른	f70	556478	301181	서울 중구
+Neat Bake	c70	562087	314899	경기 남양주
+Negroni Italian Bar	f70	553355	300629	서울 용산구
+Nest Gastro Bar	f80	552453	304404	서울 강남구
+New Balance	m60	556240	298564	서울 중구
+New Balance	m62	524266	361276	경기 여주
+New Balance	m62	524564	361220	경기 여주
+New Classic Espresso Bar	f80	481746	315202	충남 천안
+New York Bagel	f70	555525	290643	서울 마포구
+Newyork lotso bagels	f70	552676	303661	서울 강남구
+Next Level Bar	f80	509186	345367	서울 강남구
+Nga Tun Gyi Bar & Barbecue	f80	549213	272219	인천 부평구
+No Bad Vibes	c70	551068	301981	서울 강남구
+Noah Bakery	f72	554481	305313	서울 성동구
+Noah Bakery	f83	552595	302904	서울 강남구
+Noah’s Roasting Coffee & Bakery	f70	551279	310243	서울 송파구
+Nocturn Bar	f70	573606	304385	경기 의정부
+Noumea Coffee Bar	c50	551555	304964	서울 강남구
+Nuage Bakery	c70	549262	302918	서울 서초구
+Nuit Blanche Bakery	f70	556963	292979	서울 서대문구
+Nutrition Bar	m70	553627	312839	서울 강동구
+O BAR ne Studio	f70	553807	300266	서울 용산구
+O'Briens Irish Bar & Restaurant	f90	322233	467692	경남 창원
+OBB bakery	f70	550886	310689	서울 송파구
+OELS Espresso bar	c80	316633	518098	부산 해운대구
+ORTN Bakery	f70	550167	310452	서울 송파구
+OUR BAKERY	f72	554249	301648	서울 성동구
+OUR Bakery	c72	553929	309309	서울 광진구
+OUR Bakery	f70	554527	322555	경기 하남
+OUR Bakery	f72	553000	296418	서울 용산구
+OUR Bakery	f73	552084	302153	서울 강남구
+OUVRIR BAKERY	f70	556356	299218	서울 중구
+OVENPAL The Baking Club	f80	528444	305627	경기 수원
+OZ Bar	f70	553364	299611	서울 용산구
+OZ LP Bar	f50	555581	292587	서울 마포구
+Oak Restaurant & Bar	f60	551101	305832	서울 강남구
+Objktt Record Bar	f70	556176	298825	서울 중구
+October Bakery	f70	555728	294572	서울 서대문구
+Oddity Bar	f70	381906	313874	전북 전주
+Off Course Bakery Cafe	c50	315461	506355	부산 부산진구
+Off the Record Vinyl Music Bar	f90	553486	299456	서울 용산구
+Oh Banjang	f80	316152	515917	부산 해운대구
+Oh sun coffee & bakery	c70	528719	257420	경기 안산
+Oiling Bar	f50	551927	302163	서울 강남구
+Okba cafe&bar	c70	557295	295996	서울 종로구
+Okpo Gentleman bar	f80	289004	469103	경남 거제
+Okpo Honey Bar	f90	289045	469172	경남 거제
+Old Banyard	c70	540564	302729	경기 의왕
+Old Mont Bagel	f70	555172	315456	서울 강동구
+Old Music Bar 지음	f80	557238	297955	서울 종로구
+OldSkool05 Bar	f80	386803	459831	대구 중구
+Ollae Bar	f70	124694	240810	제주 서귀포
+Olol Bakery	c70	381862	315096	전북 전주
+On Bagel	f72	550860	305980	서울 강남구
+OnE Band 연습실	s60	534221	280772	경기 안산
+Onore Restaurant&Bar	f80	528283	301775	경기 수원
+Opera Bean Espresso Bar	c70	549539	303728	서울 강남구
+Opin Bakery	f90	571859	297202	경기 양주
+Orange Bagel	f70	524414	297459	경기 수원
+Original Backpackers	h80	557243	301254	서울 종로구
+Osan Air Base Commissary	m90	507929	304239	경기 평택
+Osan Air Base Enlisted Club	f60	508254	303698	경기 평택
+Osan Air Base Exchange	m80	508337	303404	경기 평택
+Osan Air Base Food Court	f70	508334	303414	경기 평택
+Oshi Black Okonomiyaki Bar	f70	554678	304305	서울 성동구
+Oui Bakery	c80	539102	308116	경기 성남
+Our Bakery	c72	556874	297178	서울 중구
+Our Bakery	f72	557448	298376	서울 종로구
+Our Bakery	f80	448335	326354	세종 연기
+Our Bakery	f82	551267	304279	서울 강남구
+Our Bakery 용리단길점	f70	553034	297039	서울 용산구
+Outlet Bar 비어퐁당	f80	553082	296783	서울 용산구
+Ouvert Coffee Bar Seochon	c70	557648	296903	서울 종로구
+Ouya Espresso Bar	c70	122162	225072	제주 서귀포
+Oven Baked Chicken	f80	309804	503324	부산 중구
+Oyster Bae	f70	556524	297792	서울 중구
+P.P. BAKERY	f70	551799	303037	서울 강남구
+PACO BAR	f90	555047	291167	서울 마포구
+PANET BAKERY	f70	556250	292429	서울 마포구
+PARIS BAGUETTE	c70	527786	307383	경기 수원
+PARIS BAGUETTE	c70	549161	285597	서울 구로구
+PARIS BAGUETTE	f70	150469	249199	제주 여수
+PARIS BAGUETTE	f70	307892	409611	경남 사천
+PARIS BAGUETTE	f70	310211	502512	부산 중구
+PARIS BAGUETTE	f70	312526	287824	광주 서구
+PARIS BAGUETTE	f70	315166	284753	광주 서구
+PARIS BAGUETTE	f70	315601	284787	광주 서구
+PARIS BAGUETTE	f70	317592	287608	광주 북구
+PARIS BAGUETTE	f70	322641	509206	부산 금정구
+PARIS BAGUETTE	f70	351258	542645	울산 동구
+PARIS BAGUETTE	f70	354326	526205	울산 남구
+PARIS BAGUETTE	f70	385861	464071	대구 수성구
+PARIS BAGUETTE	f70	386718	462287	대구 수성구
+PARIS BAGUETTE	f70	412864	433170	경북 구미
+PARIS BAGUETTE	f70	478550	311321	충남 천안
+PARIS BAGUETTE	f70	479407	310451	충남 천안
+PARIS BAGUETTE	f70	481337	310536	충남 천안
+PARIS BAGUETTE	f70	520144	307098	경기 화성
+PARIS BAGUETTE	f70	520607	304033	경기 화성
+PARIS BAGUETTE	f70	521501	304442	경기 화성
+PARIS BAGUETTE	f70	522203	305101	경기 화성
+PARIS BAGUETTE	f70	526735	300114	경기 수원
+PARIS BAGUETTE	f70	527328	310987	경기 용인
+PARIS BAGUETTE	f70	527514	297404	경기 수원
+PARIS BAGUETTE	f70	528944	311171	경기 용인
+PARIS BAGUETTE	f70	529207	286665	경기 안산
+PARIS BAGUETTE	f70	529558	315227	경기 용인
+PARIS BAGUETTE	f70	530267	299432	경기 수원
+PARIS BAGUETTE	f70	530507	304720	경기 수원
+PARIS BAGUETTE	f70	531317	308841	경기 용인
+PARIS BAGUETTE	f70	531762	306870	경기 용인
+PARIS BAGUETTE	f70	531995	294974	경기 군포
+PARIS BAGUETTE	f70	532409	307755	경기 용인
+PARIS BAGUETTE	f70	532690	291795	경기 군포
+PARIS BAGUETTE	f70	532755	278956	경기 안산
+PARIS BAGUETTE	f70	534973	310931	경기 성남
+PARIS BAGUETTE	f70	535841	293279	경기 군포
+PARIS BAGUETTE	f70	536003	310683	경기 성남
+PARIS BAGUETTE	f70	536319	312080	경기 성남
+PARIS BAGUETTE	f70	537944	264732	인천 연수구
+PARIS BAGUETTE	f70	538216	292999	경기 안양
+PARIS BAGUETTE	f70	539237	264915	인천 연수구
+PARIS BAGUETTE	f70	539611	298524	경기 의왕
+PARIS BAGUETTE	f70	540379	293296	경기 안양
+PARIS BAGUETTE	f70	542698	299636	경기 과천
+PARIS BAGUETTE	f70	546979	268378	인천 미추홀구
+PARIS BAGUETTE	f70	547101	286578	서울 금천구
+PARIS BAGUETTE	f70	547548	310547	서울 강남구
+PARIS BAGUETTE	f70	547614	296652	서울 관악구
+PARIS BAGUETTE	f70	547947	276547	경기 부천
+PARIS BAGUETTE	f70	548021	295311	서울 관악구
+PARIS BAGUETTE	f70	548120	279289	경기 부천
+PARIS BAGUETTE	f70	548132	299689	서울 서초구
+PARIS BAGUETTE	f70	548220	297323	서울 동작구
+PARIS BAGUETTE	f70	548362	303498	서울 서초구
+PARIS BAGUETTE	f70	548469	285812	서울 구로구
+PARIS BAGUETTE	f70	548520	303728	서울 강남구
+PARIS BAGUETTE	f70	548617	298249	서울 서초구
+PARIS BAGUETTE	f70	549007	303135	서울 강남구
+PARIS BAGUETTE	f70	549295	312861	서울 송파구
+PARIS BAGUETTE	f70	549679	302490	서울 강남구
+PARIS BAGUETTE	f70	549726	273873	경기 부천
+PARIS BAGUETTE	f70	550437	300405	서울 서초구
+PARIS BAGUETTE	f70	550465	293783	서울 동작구
+PARIS BAGUETTE	f70	550584	305290	서울 강남구
+PARIS BAGUETTE	f70	550630	302430	서울 강남구
+PARIS BAGUETTE	f70	550710	301351	서울 서초구
+PARIS BAGUETTE	f70	550715	271440	인천 부평구
+PARIS BAGUETTE	f70	550719	275349	경기 부천
+PARIS BAGUETTE	f70	550735	303400	서울 강남구
+PARIS BAGUETTE	f70	550838	273582	인천 부평구
+PARIS BAGUETTE	f70	550894	289452	서울 영등포구
+PARIS BAGUETTE	f70	550904	288953	서울 구로구
+PARIS BAGUETTE	f70	551006	313099	서울 송파구
+PARIS BAGUETTE	f70	551035	306263	서울 강남구
+PARIS BAGUETTE	f70	551070	308589	서울 송파구
+PARIS BAGUETTE	f70	551196	311328	서울 송파구
+PARIS BAGUETTE	f70	551204	292241	서울 영등포구
+PARIS BAGUETTE	f70	551280	301174	서울 서초구
+PARIS BAGUETTE	f70	551283	303142	서울 강남구
+PARIS BAGUETTE	f70	551357	294378	서울 동작구
+PARIS BAGUETTE	f70	551395	291846	서울 영등포구
+PARIS BAGUETTE	f70	551462	310931	서울 송파구
+PARIS BAGUETTE	f70	551787	290611	서울 영등포구
+PARIS BAGUETTE	f70	552109	286900	서울 양천구
+PARIS BAGUETTE	f70	552228	284298	서울 양천구
+PARIS BAGUETTE	f70	552326	291037	서울 영등포구
+PARIS BAGUETTE	f70	552752	303359	서울 강남구
+PARIS BAGUETTE	f70	553110	285296	서울 강서구
+PARIS BAGUETTE	f70	553193	312576	서울 강동구
+PARIS BAGUETTE	f70	553278	290381	서울 영등포구
+PARIS BAGUETTE	f70	553373	295029	서울 용산구
+PARIS BAGUETTE	f70	553538	309411	서울 광진구
+PARIS BAGUETTE	f70	553751	289412	서울 영등포구
+PARIS BAGUETTE	f70	553814	320449	경기 하남
+PARIS BAGUETTE	f70	554014	282750	서울 양천구
+PARIS BAGUETTE	f70	554030	294630	서울 마포구
+PARIS BAGUETTE	f70	554252	309968	서울 광진구
+PARIS BAGUETTE	f70	554312	288123	서울 양천구
+PARIS BAGUETTE	f70	554678	287139	서울 양천구
+PARIS BAGUETTE	f70	554919	291368	서울 마포구
+PARIS BAGUETTE	f70	554940	307497	서울 광진구
+PARIS BAGUETTE	f70	554955	301044	서울 중구
+PARIS BAGUETTE	f70	555168	315395	서울 강동구
+PARIS BAGUETTE	f70	555349	317290	서울 강동구
+PARIS BAGUETTE	f70	555574	302486	서울 성동구
+PARIS BAGUETTE	f70	555786	303534	서울 성동구
+PARIS BAGUETTE	f70	555882	275676	인천 계양구
+PARIS BAGUETTE	f70	555928	298301	서울 중구
+PARIS BAGUETTE	f70	555959	280336	서울 강서구
+PARIS BAGUETTE	f70	556155	299871	서울 중구
+PARIS BAGUETTE	f70	556175	299598	서울 중구
+PARIS BAGUETTE	f70	556382	292208	서울 마포구
+PARIS BAGUETTE	f70	556403	303023	서울 성동구
+PARIS BAGUETTE	f70	556432	296803	서울 중구
+PARIS BAGUETTE	f70	556495	308341	서울 광진구
+PARIS BAGUETTE	f70	556574	280174	서울 강서구
+PARIS BAGUETTE	f70	556673	296720	서울 종로구
+PARIS BAGUETTE	f70	556762	302660	서울 성동구
+PARIS BAGUETTE	f70	556963	297637	서울 종로구
+PARIS BAGUETTE	f70	557017	307455	서울 동대문구
+PARIS BAGUETTE	f70	557022	298520	서울 종로구
+PARIS BAGUETTE	f70	557047	298110	서울 종로구
+PARIS BAGUETTE	f70	557202	297269	서울 종로구
+PARIS BAGUETTE	f70	557364	301550	서울 종로구
+PARIS BAGUETTE	f70	557604	291314	서울 서대문구
+PARIS BAGUETTE	f70	557929	306806	서울 동대문구
+PARIS BAGUETTE	f70	558237	306857	서울 동대문구
+PARIS BAGUETTE	f70	559110	306567	서울 동대문구
+PARIS BAGUETTE	f70	559848	305765	서울 동대문구
+PARIS BAGUETTE	f70	559897	301900	서울 성북구
+PARIS BAGUETTE	f70	560111	314098	경기 구리
+PARIS BAGUETTE	f70	561124	303491	서울 성북구
+PARIS BAGUETTE	f70	561158	316379	경기 남양주
+PARIS BAGUETTE	f70	561279	303094	서울 강북구
+PARIS BAGUETTE	f70	561440	303439	서울 강북구
+PARIS BAGUETTE	f70	561808	284783	경기 고양
+PARIS BAGUETTE	f70	561928	292135	서울 은평구
+PARIS BAGUETTE	f70	562752	307976	서울 노원구
+PARIS BAGUETTE	f70	563645	306535	서울 노원구
+PARIS BAGUETTE	f70	563907	293489	서울 은평구
+PARIS BAGUETTE	f70	564975	278617	경기 고양
+PARIS BAGUETTE	f70	565008	279312	경기 고양
+PARIS BAGUETTE	f70	565568	324396	경기 남양주
+PARIS BAGUETTE	f70	566258	303295	서울 도봉구
+PARIS BAGUETTE	f70	566526	304309	서울 도봉구
+PARIS BAGUETTE	f70	567524	274732	경기 고양
+PARIS BAGUETTE	f70	567878	305509	서울 노원구
+PARIS BAGUETTE	f70	571466	304726	경기 의정부
+PARIS BAGUETTE	f70	572734	304318	경기 의정부
+PARIS BAGUETTE Cafe	f70	311322	496409	부산 사하구
+PARIS BAGUETTE Cafe	f70	526871	300508	경기 수원
+PARIS BAGUETTE Café	c70	540237	291074	경기 안양
+PARIS BAGUETTE Café	f70	383816	460181	대구 수성구
+PARIS BAGUETTE Café	f70	537171	310586	경기 성남
+PARIS BAGUETTE Café	f70	549422	306351	서울 강남구
+PARIS BAGUETTE Café	f70	558355	300089	서울 종로구
+PARIS BAGUETTE Café	f72	552565	290301	서울 영등포구
+PARIS BAGUETTE Café	f72	555541	301013	서울 중구
+PARIS BAGUETTE Café	f73	548052	295269	서울 관악구
+PARIS BAGUETTE Café	f73	549166	301379	서울 서초구
+PARIS BAGUETTE Café	f73	549543	295506	서울 동작구
+PARIS BAGUETTE Café	f73	555289	293354	서울 마포구
+PARIS BAGUETTE Café	f73	555702	293695	서울 서대문구
+PARIS BAGUETTE Café	f74	549927	299840	서울 서초구
+PARIS BAGUETTE Café	f74	550059	294058	서울 동작구
+PARIS BAGUETTE Café	f74	552207	302826	서울 강남구
+PARIS BAGUETTE Café	f74	552499	292563	서울 영등포구
+PARIS BAGUETTE Café	f74	553388	300861	서울 용산구
+PARIS BAGUETTE Café	f74	554728	295294	서울 마포구
+PARIS BAGUETTE Café	f75	551491	301959	서울 서초구
+PARIS BAGUTTE	f70	472252	349560	충북 청주
+PICK BAKE	f70	547360	314221	경기 성남
+POSE Lounge Bar	f70	553498	299271	서울 용산구
+PROUD Backbone Pub	f70	548864	268212	인천 서구
+PS Coffee & Bakery	c72	386564	459710	대구 중구
+Pachamama Bakery	f90	553334	297411	서울 용산구
+Pacino Espresso Bar Ver.2	c90	552074	302143	서울 강남구
+Paint Coffee & Bar	c90	556607	303335	서울 성동구
+Paint Coffee and Bar	c90	556460	299938	서울 중구
+Paired bar	f70	554617	304729	서울 성동구
+Pande Batang	f50	495874	301142	경기 평택
+Panorama Lounge & Bar	f82	556138	297643	서울 중구
+Panorama Lounge&Bar Central	f90	556259	296984	서울 중구
+Paris Baguette	f40	379950	288721	전북 김제
+Paris Baguette	f50	146194	293471	제주 서귀포
+Paris Baguette	f50	317275	518185	부산 해운대구
+Paris Baguette	f50	436244	334999	대전 유성구
+Paris Baguette	f50	550270	283164	서울 구로구
+Paris Baguette	f50	558293	303010	서울 동대문구
+Paris Baguette	f60	315357	465581	경남 창원
+Paris Baguette	f60	549183	278417	경기 부천
+Paris Baguette	f60	555914	291263	서울 마포구
+Paris Baguette	f70	284251	442190	경남 통영
+Paris Baguette	f70	313838	506385	부산 동구
+Paris Baguette	f70	316739	513355	부산 해운대구
+Paris Baguette	f70	317005	517721	부산 해운대구
+Paris Baguette	f70	317816	517431	부산 해운대구
+Paris Baguette	f70	383694	475414	경북 경산
+Paris Baguette	f70	383865	520383	경북 경주
+Paris Baguette	f70	384287	469292	대구 수성구
+Paris Baguette	f70	384292	476505	경북 경산
+Paris Baguette	f70	385906	462897	대구 수성구
+Paris Baguette	f70	387037	463644	대구 수성구
+Paris Baguette	f70	387886	462847	대구 동구
+Paris Baguette	f70	432047	334441	대전 서구
+Paris Baguette	f70	460354	329251	세종 청주
+Paris Baguette	f70	477141	244791	충남 서산
+Paris Baguette	f70	499273	308714	경기 평택
+Paris Baguette	f70	544878	288347	경기 광명
+Paris Baguette	f70	547535	314217	경기 성남
+Paris Baguette	f70	549121	272913	인천 부평구
+Paris Baguette	f70	549265	302962	서울 서초구
+Paris Baguette	f70	549466	292767	서울 동작구
+Paris Baguette	f70	550104	303675	서울 강남구
+Paris Baguette	f70	553339	306817	서울 광진구
+Paris Baguette	f70	553435	297771	서울 용산구
+Paris Baguette	f70	555286	287015	서울 강서구
+Paris Baguette	f70	555504	297171	서울 중구
+Paris Baguette	f70	556904	267413	인천 서구
+Paris Baguette	f70	557117	302312	서울 중구
+Paris Baguette	f70	557214	297772	서울 종로구
+Paris Baguette	f70	557658	297224	서울 종로구
+Paris Baguette	f70	561894	269105	인천 서구
+Paris Baguette	f70	562468	302708	서울 강북구
+Paris Baguette	f70	565012	323868	경기 남양주
+Paris Baguette	f70	572855	305963	경기 의정부
+Paris Baguette	f70	581782	304600	경기 양주
+Paris Baguette	f70	590567	305380	경기 동두천
+Paris Baguette	f80	150729	249543	제주 여수
+Paris Baguette	f80	313953	505967	부산 동구
+Paris Baguette	f80	317646	291260	광주 북구
+Paris Baguette	f80	323386	485430	경남 김해
+Paris Baguette	f80	328476	509545	부산 금정구
+Paris Baguette	f80	407573	440595	경북 칠곡
+Paris Baguette	f80	502085	350002	충북 음성
+Paris Baguette	f80	546636	289556	서울 금천구
+Paris Baguette	f80	546864	243364	인천 중구
+Paris Baguette	f80	550231	303123	서울 강남구
+Paris Baguette	f80	550349	304702	서울 강남구
+Paris Baguette	f80	553464	299378	서울 용산구
+Paris Baguette	f80	556864	318475	경기 하남
+Paris Baguette	f80	562947	270375	경기 김포
+Paris Baguette	f90	149599	252708	제주 성남
+Paris Baguette	f90	279754	243044	전남 목포
+Paris Baguette	f90	306236	406716	경남 사천
+Paris Baguette	f90	309841	503120	부산 중구
+Paris Baguette	f90	311519	504139	부산 동구
+Paris Baguette	f90	313664	510011	부산 남구
+Paris Baguette	f90	315672	514694	부산 해운대구
+Paris Baguette	f90	323237	488193	경남 김해
+Paris Baguette	f90	447576	325153	세종 연기
+Paris Baguette	f90	526894	300459	경기 수원
+Paris Baguette	f90	534519	268841	경기 시흥
+Paris Baguette	f90	541637	288488	경기 광명
+Paris Baguette	f90	542960	325900	경기 광주
+Paris Baguette	f90	545606	244501	인천 중구
+Paris Baguette	f90	545999	312650	경기 성남
+Paris Baguette	f90	549435	307967	서울 강남구
+Paris Baguette	f90	549440	312281	서울 송파구
+Paris Baguette	f90	549504	302869	서울 강남구
+Paris Baguette	f90	549610	284355	서울 구로구
+Paris Baguette	f90	551550	301936	서울 서초구
+Paris Baguette	f90	552486	312901	서울 강동구
+Paris Baguette	f90	554792	292319	서울 마포구
+Paris Baguette	f90	555713	294595	서울 서대문구
+Paris Baguette	f90	555750	291910	서울 마포구
+Paris Baguette	f90	555948	283887	서울 강서구
+Paris Baguette	f90	556051	298486	서울 중구
+Paris Baguette	f90	556377	297520	서울 중구
+Paris Baguette	f90	564237	278790	경기 고양
+Paris Baguette	f90	566296	276779	경기 고양
+Paris Baguette	f90	570342	290176	경기 고양
+Paris Baguette	f90	620643	321892	강원 철원
+Paris Baguette Cafe	f70	148787	249007	제주 청주
+Paris Baguette Cheonan Terminal	f70	481858	315626	충남 천안
+Paris Baguette 거여우성어반	f70	548446	314845	서울 송파구
+Paris Baguette 파리바게트	f70	385450	450555	대구 달서구
+Pasteur Milk Bar	f70	522531	312182	경기 용인
+Paul Basett	c50	565416	277576	경기 고양
+Paul Bassett	c50	555821	294576	서울 마포구
+Paul Bassett	c70	150707	249269	제주 여수
+Paul Bassett	c70	313031	510177	부산 남구
+Paul Bassett	c70	315700	505622	부산 부산진구
+Paul Bassett	c70	315878	506562	부산 부산진구
+Paul Bassett	c70	316085	515951	부산 해운대구
+Paul Bassett	c70	316897	512994	부산 해운대구
+Paul Bassett	c70	318957	281925	광주 광산구
+Paul Bassett	c70	338949	515733	경남 양산
+Paul Bassett	c70	349751	258137	전북 고창
+Paul Bassett	c70	381546	472515	경북 경산
+Paul Bassett	c70	383449	312181	전북 전주
+Paul Bassett	c70	387686	466285	대구 동구
+Paul Bassett	c70	406346	538204	경북 포항
+Paul Bassett	c70	413922	431284	경북 구미
+Paul Bassett	c70	464509	342651	충북 청주
+Paul Bassett	c70	479756	316464	충남 천안
+Paul Bassett	c70	499434	314816	경기 평택
+Paul Bassett	c70	516460	306632	경기 오산
+Paul Bassett	c70	520027	309718	경기 화성
+Paul Bassett	c70	522489	306980	경기 화성
+Paul Bassett	c70	522504	312106	경기 용인
+Paul Bassett	c70	527633	312106	경기 용인
+Paul Bassett	c70	528521	305737	경기 수원
+Paul Bassett	c70	528837	305251	경기 수원
+Paul Bassett	c70	528969	303493	경기 수원
+Paul Bassett	c70	531117	299014	경기 수원
+Paul Bassett	c70	531319	308128	경기 용인
+Paul Bassett	c70	537983	266075	인천 연수구
+Paul Bassett	c70	538474	312341	경기 성남
+Paul Bassett	c70	538605	264497	인천 연수구
+Paul Bassett	c70	539013	295049	경기 안양
+Paul Bassett	c70	539295	264259	인천 연수구
+Paul Bassett	c70	544844	245091	인천 영종구
+Paul Bassett	c70	545497	270215	인천 남동구
+Paul Bassett	c70	546582	238670	인천 영종구
+Paul Bassett	c70	546804	243232	인천 영종구
+Paul Bassett	c70	547582	286419	서울 금천구
+Paul Bassett	c70	547792	298212	서울 서초구
+Paul Bassett	c70	548046	289549	서울 구로구
+Paul Bassett	c70	548562	289644	서울 구로구
+Paul Bassett	c70	549017	300623	서울 서초구
+Paul Bassett	c70	549244	288432	서울 구로구
+Paul Bassett	c70	549441	302920	서울 서초구
+Paul Bassett	c70	550247	301126	서울 서초구
+Paul Bassett	c70	550450	276132	경기 부천
+Paul Bassett	c70	550925	306065	서울 강남구
+Paul Bassett	c70	550956	300750	서울 서초구
+Paul Bassett	c70	551275	309834	서울 송파구
+Paul Bassett	c70	551347	310353	서울 송파구
+Paul Bassett	c70	551362	305963	서울 강남구
+Paul Bassett	c70	551738	304153	서울 강남구
+Paul Bassett	c70	551805	290445	서울 영등포구
+Paul Bassett	c70	551938	304968	서울 강남구
+Paul Bassett	c70	552154	303436	서울 강남구
+Paul Bassett	c70	552184	292812	서울 영등포구
+Paul Bassett	c70	552560	304569	서울 강남구
+Paul Bassett	c70	552608	289168	서울 영등포구
+Paul Bassett	c70	552981	296441	서울 용산구
+Paul Bassett	c70	554529	322520	경기 하남
+Paul Bassett	c70	555683	285088	서울 강서구
+Paul Bassett	c70	555686	286219	서울 강서구
+Paul Bassett	c70	556016	296714	서울 중구
+Paul Bassett	c70	556058	298128	서울 중구
+Paul Bassett	c70	556299	280312	서울 강서구
+Paul Bassett	c70	556336	296887	서울 중구
+Paul Bassett	c70	556444	298150	서울 중구
+Paul Bassett	c70	556802	297669	서울 중구
+Paul Bassett	c70	556862	298088	서울 중구
+Paul Bassett	c70	558074	304839	서울 동대문구
+Paul Bassett	c70	558318	300227	서울 종로구
+Paul Bassett	c70	559853	278571	경기 김포
+Paul Bassett	c70	560836	302875	서울 성북구
+Paul Bassett	c70	561621	315126	경기 남양주
+Paul Bassett	c70	563738	291791	서울 은평구
+Paul Bassett	c70	564640	289314	경기 고양
+Paul Bassett	c70	565031	264166	경기 김포
+Paul Bassett	c70	573760	304635	경기 의정부
+Paul Bassett	c80	309808	503608	부산 중구
+Paul Bassett	c80	317023	512849	부산 해운대구
+Paul Bassett	c80	554973	291239	서울 마포구
+Paul Bassett	c80	555766	292677	서울 마포구
+Paul Bassett	c80	556966	297189	서울 중구
+Paul Bassett	c80	557084	298255	서울 종로구
+Paul Bassett	c80	576915	269663	경기 파주
+Paul Bassett	c90	353990	533611	울산 남구
+Paul Bassett	c90	434067	338924	대전 서구
+Paul Bassett	c90	548378	308406	서울 강남구
+Paul Bassett	c90	549369	301300	서울 서초구
+Paul Bassett	c90	549587	302742	서울 강남구
+Paul Bassett	c90	550006	303666	서울 강남구
+Paul Bassett	c90	550405	302409	서울 강남구
+Paul Bassett	c90	550514	300408	서울 서초구
+Paul Bassett	c90	552794	303136	서울 강남구
+Paul Bassett	c90	552873	292011	서울 영등포구
+Paul Bassett	c90	556583	298810	서울 중구
+Paul Bassett	c90	556694	298422	서울 중구
+Paul Bassett	c90	557465	297891	서울 종로구
+Paul Bassett	c90	558064	289074	서울 마포구
+Paul Bassett	f80	316049	288227	광주 서구
+Paul Bassett	f80	526629	300066	경기 수원
+Paul Bassett	f90	315703	514219	부산 해운대구
+Paul Bassett	f90	319203	521253	부산 해운대구
+Paul Bassett	f90	532529	310815	경기 용인
+Paul Bassett NC Tower Samseong	c90	550771	305825	서울 강남구
+Paul Bassett Paradise City	c90	543695	245793	인천 중구
+Paul Bassett Points	c80	554965	317456	서울 강동구
+Paul Bassett Yeouido	c90	552449	292371	서울 영등포구
+Paul Bassett 청주방서Dt점	c70	460313	350305	충북 청주
+Paul Bassett 폴바셋	c90	387900	463177	대구 동구
+Pauline COFFEE BAR	c70	554484	305164	서울 성동구
+Pause X Melt Bakery	f70	389940	462508	대구 북구
+Pave Espresso Bar	c70	439085	335188	대전 유성구
+Pavox Bar	f90	315332	506084	부산 부산진구
+Peak PC Bang Yeoksam	c80	550044	304139	서울 강남구
+Peanut Butter Banana	c80	554672	305451	서울 성동구
+Pear Berry Banana	f70	555612	292485	서울 마포구
+Peninsula Lounge and Bar	f90	556530	298099	서울 중구
+Perment Bake Shop	f70	557938	298717	서울 종로구
+Perment Bakeshop	f80	554662	304269	서울 성동구
+Pfiff Espresso Bar	c72	556278	296809	서울 중구
+Pfiff Espresso Bar	c72	556501	299267	서울 중구
+Pho Bac	f90	520372	307207	경기 화성
+Pho Bay	f50	435866	335479	대전 유성구
+Pho Bay	f50	561517	306390	서울 노원구
+Pho Bay	f70	534575	392751	강원 원주
+Pho Bay	f80	316090	287959	광주 서구
+Pho Bay	f80	551172	305905	서울 강남구
+Pho Bay	f80	552759	296889	서울 용산구
+Pho Bay	f80	556657	300678	서울 중구
+Pho Bay	f92	540631	268310	인천 연수구
+Phỏ Bay	f70	545164	245198	인천 중구
+Piazza Espresso Bar	f50	554724	310362	서울 광진구
+Pick Bake	f70	309850	503400	부산 중구
+Pick Bake	f70	554693	304098	서울 성동구
+Pierre's bar	f70	556572	298136	서울 중구
+Piggy Bank	f70	555689	292032	서울 마포구
+Pimm's Barbershop	s80	527097	313013	경기 용인
+Pinch Brunch Bar	c70	552147	302058	서울 강남구
+Pink Butter Bakery & Cafe	f70	559396	294566	서울 서대문구
+Pinoy Bar and Grill	f60	496001	304318	경기 평택
+Pitch Bakery	f60	554645	304138	서울 성동구
+Pizza Pizza by Starving Bae	f70	550692	303689	서울 강남구
+Plan.B Bar	f90	552613	303857	서울 강남구
+Plant Bakery Cafe	f90	554125	298628	서울 용산구
+Plastic Music Bar	f70	552356	303790	서울 강남구
+Playground Rooftop Cafe & Bar	f80	555246	292313	서울 마포구
+Podo Bakery	f70	552874	303586	서울 강남구
+Poolside Bar	f90	124697	240805	제주 서귀포
+Poolside Barbeque	f70	553928	299805	서울 용산구
+Port Soller Bakery	f70	554031	295155	서울 마포구
+Poster Bakery	f70	555479	291889	서울 마포구
+Prakey Bakey	f80	383523	462115	대구 수성구
+Primo Bacio Baci	f80	555481	292366	서울 마포구
+Print Bakery	m70	551277	310167	서울 송파구
+Print Bakery	s50	564636	289281	경기 고양
+Print Bakery Hannam Flagship Store	s90	553466	301008	서울 용산구
+Proper Coffee Bar	c92	550732	312304	서울 송파구
+Proper Coffee Bar	c92	550966	313111	서울 송파구
+Proper Coffee Bar Roastery	c70	550696	316941	서울 송파구
+Prêt Bakery	c80	538369	314976	경기 성남
+Ps Coffee & Bakery	f72	386651	459029	대구 중구
+Puff Cigar Bar	f70	538993	308444	경기 성남
+Puxxy Berry Cafe Bar	c50	554619	292010	서울 마포구
+Q BAR seoul	f60	553474	299634	서울 용산구
+Q BAR seoul	f60	553888	292654	서울 영등포구
+QB Lounge & Bar	f90	289600	461231	경남 거제
+QQQQ Coffee and Bar	c70	550935	311323	서울 송파구
+QUESTO GELATO BAR	f70	554685	304710	서울 성동구
+Qooqoo Sushi&roll&salad Bar	f70	574235	305035	경기 의정부
+Queen Bakery	f90	556107	297911	서울 중구
+Queens Crown Bakery Cafe	f80	386851	455553	대구 서구
+R Bar	f96	552600	304540	서울 강남구
+RADIO BAY	f90	539757	311069	경기 성남
+ROUX BAKE	f70	554477	298609	서울 용산구
+Radio Bay	f60	543731	245782	인천 중구
+Raga Indian Restaurant and Bar	f90	383848	470963	대구 수성구
+Rama & Bavana	f80	315977	516129	부산 해운대구
+Rama And Babana	f70	382592	461926	대구 수성구
+Rang Bagel	f70	553925	304815	서울 성동구
+Ranka House Pub and Bar	f80	556960	298679	서울 중구
+Rave Espresso Bar	c90	556066	290647	서울 마포구
+Raw & Sweet Bakery Cafe	c70	316421	515768	부산 해운대구
+Re'my barbershop	s80	315544	506472	부산 부산진구
+Recovery Coffee Bar	c90	555030	304486	서울 성동구
+Red Stripe Bar	f82	551483	301598	서울 강남구
+Red Stripe Bar	f82	553741	300291	서울 용산구
+Regrub burger bar	f70	498301	393984	충북 충주
+Ri Bake	f70	521368	310049	경기 화성
+River North Bakery	f70	552143	299680	서울 용산구
+Road to Windmill Bakery and Cafe	c80	134222	217464	제주
+Roadstar Coffee&Bakery	c70	313252	510938	부산 남구
+Rocky Beer Bar	f50	556913	298517	서울 중구
+Roll&Bake	f70	278642	238326	전남 목포
+Rolling Hills Bar	f70	519033	283843	경기 화성
+Rolling Pin Bakery and Cafe	f80	538115	265672	인천 연수구
+Rollin’ Balloon	m70	555646	293256	서울 마포구
+Romis Bakery	f70	553459	298803	서울 용산구
+Ronnenfeldt Tea Bar	c90	550937	306000	서울 강남구
+Rooftop Bar Diamante	f70	552705	304675	서울 강남구
+Rooftop Bar Floating	f70	556129	298685	서울 중구
+Rooftop Bar Floating	f90	555576	292168	서울 마포구
+Rope Bakery	f80	546734	313921	경기 성남
+Rough bake shop	f80	386062	463445	대구 수성구
+Roun Shabu Shabu & Salad Bar	f70	387505	459615	대구 중구
+Royal Ballet & Fit	s60	556890	297701	서울 중구
+Rue De Paris Bake House	f70	551884	290644	서울 영등포구
+Rust Coffee Bar	c80	584004	310136	경기 양주
+Ryoyu Bakery	f80	387940	462841	대구 동구
+S Bar	f82	551067	308214	서울 송파구
+S Flair Bar	f80	405988	537930	경북 포항
+S&S Cocktail Bar	f90	381723	310911	전북 전주
+SF Bagels	f90	556223	292638	서울 마포구
+SHE’S BAGEL COFFEE	c70	554919	290690	서울 마포구
+SHY BANA	f50	539750	311327	경기 성남
+SIWOL Dining & Record Bar	f90	315869	506324	부산 부산진구
+SODIS ESPRESSO BAR	c70	552154	302072	서울 강남구
+SS Bar	f50	554864	292227	서울 마포구
+STABLE-D Espresso bar & Bakery	c70	538250	266074	인천 연수구
+SUEDE BAKERY Cheongdam	c70	552177	304281	서울 강남구
+SUM hookah bar	f80	551863	302004	서울 강남구
+SWEET BALANCE	f70	557467	297954	서울 종로구
+Saignee Cucina e Bar	f70	554002	296775	서울 용산구
+Saint Otter Bar	f80	557201	299343	서울 종로구
+Salsa bar Turn	f50	555839	292543	서울 마포구
+Sam's Bagel & Coffee	c70	588958	274007	경기 파주
+Sams Bakery	f60	494946	300708	경기 평택
+Samsong Bakery	f70	551296	305877	서울 강남구
+Samsong Bakery	f70	552902	296502	서울 용산구
+Samul Bakery Cafe	f70	557532	298357	서울 종로구
+Satie Coffee Bar	c70	554291	294782	서울 마포구
+Sea Bay Hotel	h70	588924	482548	강원 강릉
+Sea View Bakery	c70	613318	462096	강원 양양
+Self Bar	f50	558173	300375	서울 종로구
+Self Bar	m40	386754	459182	대구 중구
+Seongsu Baking Studio	f70	553649	305492	서울 성동구
+Seoul Banana	c70	554722	304415	서울 성동구
+Seul Bakery	s70	531913	295461	경기 의왕
+Seven Bar	f80	315384	506071	부산 부산진구
+Shadow bar	f80	587287	374543	강원 춘천
+Shake Bar	f90	412815	433492	경북 구미
+She's Bagel	f62	555344	292439	서울 마포구
+Shinsegae Members Bar	c80	556034	298088	서울 중구
+Shot Bar	f72	559430	313000	경기 구리
+Shot Bar	f72	560004	313772	경기 구리
+Shot Bar Boire	f90	586622	375114	강원 춘천
+Shy Bana	f50	550611	305614	서울 강남구
+Sindonggung Pork Back Bone Stew	f70	556571	298412	서울 중구
+Sky Blue Bar	f60	322037	468292	경남 창원
+Slam Coffee Roastery & Bake Shop	c70	539050	308979	경기 성남
+Slat Expresso Bar	c70	524122	331628	경기 용인
+Slow Bakery	c72	552855	299310	서울 용산구
+Slow Life Barber Shop	s90	548367	291604	서울 관악구
+Slyfox in Baker street, 슬라이폭스	f80	314338	283566	광주 서구
+Small Batch	c70	552721	291775	서울 영등포구
+Small Batch Seoul	c70	552606	303406	서울 강남구
+Smalls Record Bar	f90	387183	459765	대구 중구
+Smart Bay	s90	536864	293499	경기 군포
+Smith Barney	c80	547451	304076	서울 서초구
+Sms Residence. Babcock Tower Ulsan	s70	349077	542701	울산 동구
+Snow Bank	s70	552373	304150	서울 강남구
+Social Bar K100	f70	148778	248985	제주 청주
+Soil Baker	m70	556614	297212	서울 중구
+Solbangul Bakery	f70	557420	299178	서울 종로구
+Solo Drinking Bar	f70	555032	292141	서울 마포구
+Somac Bakery	f70	314538	292064	광주 동구
+Some Kind of Bar	f70	553649	313438	서울 강동구
+SommJ Wine Bar	f90	551361	301983	서울 서초구
+Songdo Bay Station	s80	317793	507848	부산 부산진구
+Songdo City Bar & Restaurant	f90	539281	264578	인천 연수구
+Songdo LNG Baseball Stadium	s60	546318	266087	인천 미추홀구
+Sonsoo Bansang	f80	545144	245200	인천 중구
+Sorry Not Sorry Bakeshop	c80	313162	511977	부산 남구
+Soup & Bagel	f70	549108	303138	서울 강남구
+Spill Out . Pizza Bar	f90	556174	292486	서울 마포구
+Stable Moment Banseok Branch	c80	389716	462600	대구 동구
+Standard Coffee Bar	c80	550276	302766	서울 강남구
+Station Bar	f70	499210	311301	경기 평택
+Stay Coffee and Bar	c80	556112	283934	서울 강서구
+Stein Und Baum	f70	554348	298803	서울 용산구
+Stonebon Bakeshop	f80	444710	342202	대전 대덕구
+Suncheon Bay Gardens	s70	292902	351099	전남 순천
+Suncheon Bay National Garden	s70	292955	350854	전남 순천
+Sunday Bagel	f50	564090	302464	서울 강북구
+Sunny Bar	f80	553857	312615	서울 강동구
+Sunshine Bake Shop	f70	520777	306157	경기 화성
+Susanghan Bagel	f72	554963	292184	서울 마포구
+Susanghan Bagel	f72	555713	292311	서울 마포구
+Sushi Bar Mimi	f70	147292	235241	제주
+Suyeong bay	s50	315896	515989	부산 해운대구
+Suyeongman Bay Yachting Center	s70	316071	514094	부산 해운대구
+Sweet Balance	f72	551502	301649	서울 강남구
+Sweet Balance	f80	547777	295789	서울 관악구
+Sweet Balance	f82	550143	303512	서울 강남구
+Sweet Bay Mart	m80	351524	543227	울산 동구
+Swells Bakeshop	f80	564745	312209	경기 남양주
+SwingTime Bar	f90	550448	304538	서울 강남구
+Sân bay quốc tế Gimhae	t72	318055	493806	부산 강서구
+Sân bay quốc tế Jeju	t72	150680	249319	제주 여수
+Sân bay quốc tế Jeju	t92	151222	249278	제주 여수
+T1 Basecamp Busan	f70	316102	516137	부산 해운대구
+TAG Brunch and Bar	f80	555520	291581	서울 마포구
+TARTINE Coffee Bar @ Ryse Hotel	c70	555406	292092	서울 마포구
+TASCHEN Book Cafe & Bakery	c50	558254	300376	서울 종로구
+TAVS Espresso Bar	c82	548788	302805	서울 서초구
+TBR The Back Room	f90	316248	516013	부산 해운대구
+THE BAKER'S TABLE	f72	555606	297339	서울 중구
+THE BAKERS TABLE	f72	553945	298734	서울 용산구
+THE BAR	f42	549605	302067	서울 서초구
+THE BARN BERLIN	c72	552105	302408	서울 강남구
+THE BARN Coffee Roasters Berlin	c90	555886	299989	서울 중구
+TLC Bar	f70	556070	304018	서울 성동구
+TaTa bakery	f70	552141	302331	서울 강남구
+Tab Espresso Bar	c70	274070	373453	전남 여수
+Tabshop Bar	f70	551808	302525	서울 강남구
+Tacolo Ssam Bar	f80	552061	303774	서울 강남구
+Takeaway Coffee Espresso Bar	c80	555667	297673	서울 중구
+Tales of Bartensta	c80	528254	305852	경기 수원
+Tampa Sandwich Bar	f72	552659	303405	서울 강남구
+Tampa Sandwich Bar	f82	552668	304121	서울 강남구
+Tanz Bar	f80	551483	301598	서울 강남구
+Tanz Bar	f80	555029	292212	서울 마포구
+Tap Shop Bar	f70	557978	289138	서울 마포구
+Tartine Bakery	f92	553450	300858	서울 용산구
+Tartine Bakery Cheongdam	f80	552461	303986	서울 강남구
+Tartine Bakery 용산 아이파크 몰	f70	552952	296578	서울 용산구
+Tata Espresso Bar	c90	316403	511791	부산 수영구
+Tavs Espresso Bar	c72	549182	303756	서울 강남구
+Tebasaki Bancho	f72	551483	301598	서울 강남구
+Tebasaki Bancho	f72	551800	302278	서울 강남구
+Tenants Coffee Bar	f70	315271	506641	부산 부산진구
+Tender Bar Seoul	f70	557588	297173	서울 종로구
+Tenne Bakery	f70	552488	302567	서울 강남구
+Terminal Bakery and Cafe	f60	531712	284792	경기 안산
+Texas Barbecue	f70	151646	252594	제주 서귀포
+The 22 Namdaemun Bakery	c70	556134	297704	서울 중구
+The B Restaurant & Bar	f50	555868	292458	서울 마포구
+The Bacco	f80	553449	299256	서울 용산구
+The Bake	f73	558235	301005	서울 성북구
+The Bake	f74	556730	298272	서울 중구
+The Bake	f74	557252	298421	서울 종로구
+The Bakery	f70	322063	508276	부산 동래구
+The Bakery Joon	f70	555210	306696	서울 광진구
+The Baking Sister's	f70	494295	319279	충남 천안
+The Balvenie	f70	557162	297633	서울 종로구
+The Bar	f74	555828	293484	서울 마포구
+The Bar	f83	149838	253034	제주 성남
+The Barbecue 051더바베큐051	f90	318485	521102	부산 해운대구
+The Baresso Café	c70	526781	300035	경기 수원
+The Barn Berlin	c70	556707	292692	서울 서대문구
+The Barn Berlin Busan	c70	315679	517911	부산 해운대구
+The Barn Berlin Korea	c80	554207	305763	서울 성동구
+The Barn Coffee Roasters	c70	151362	252862	제주 서귀포
+The Barn Coffee Roasters Berlin	c70	386642	459092	대구 중구
+The Barn Coffee Roasters Berlin	c70	554077	306023	서울 성동구
+The Bar’s	f70	582014	309281	경기 양주
+The Basement at Phillies	f50	551483	301598	서울 강남구
+The Basement at Phillies	f50	554597	291556	서울 마포구
+The Basic Coffee	c50	554976	309189	서울 광진구
+The Bay 101	f92	315716	515159	부산 해운대구
+The Bay Jeju Resort	h80	124116	259341	제주 서귀포
+The Beer Batter	f50	436294	334966	대전 유성구
+The Big Banana	c50	555732	292831	서울 마포구
+The Black Whale Bar	f90	554581	297389	서울 용산구
+The Block Bar	f70	496140	304524	경기 평택
+The Block Bar	f70	499210	311301	경기 평택
+The Cinder Bar	f90	539862	265237	인천 연수구
+The Cinder Bar	f90	543923	246026	인천 중구
+The Cream Bagels	f70	554685	304185	서울 성동구
+The Edge Cafe and Bar	f90	556589	299108	서울 중구
+The Forest Bakery&Coffee	f70	564286	337476	경기 양평
+The Griffin Bar	f90	557038	300887	서울 종로구
+The Gundam Base	m70	539285	311204	경기 성남
+The Infinity Pool & Bar	s90	125448	240289	제주 서귀포
+The Loft Bar Songtan	f80	499270	308701	경기 평택
+The London Bar	f80	553965	299548	서울 용산구
+The Lounge Bar	f90	323342	486674	경남 김해
+The Money bar	f90	513337	291104	경기 화성
+The Monkey Bar	f70	561203	306551	서울 성북구
+The Old Bar	f70	556130	299165	서울 중구
+The Paris Bar	f60	553918	299702	서울 용산구
+The Suncheon Bay National Garden	s70	543971	245593	인천 중구
+The T Bar	f60	553567	300002	서울 용산구
+The Truffle Bakery	f70	553510	300052	서울 용산구
+The bay	f7x	281033	469045	경남 거제
+Thea Bakery Cafe	f70	564871	257972	경기 김포
+Thello Pasta Bar	f70	447726	328661	세종 연기
+Thomas Bakery	f70	553821	305837	서울 성동구
+Three Stooges Bar	f80	496128	304580	경기 평택
+TiNi Pub & Lounge BAR	f70	320673	499735	부산 북구
+TnT American Dining Bar	f60	557603	289559	서울 마포구
+Top Bar	f70	562347	315277	경기 남양주
+Touch Sky Rooftop Bar	f50	539317	263278	인천 연수구
+Town House Bar	f70	437502	338312	대전 유성구
+Towners Espresso Bar	c90	549843	303982	서울 강남구
+Tribe record bar	f80	317503	291495	광주 북구
+Trig coffee bar	c50	520693	306079	경기 화성
+Triple Bagel	f90	555214	291916	서울 마포구
+Truly Baker	f70	548005	304288	서울 강남구
+Turn Bar × Heather	f70	527382	303166	경기 수원
+Turtle Turn Bake	c70	387135	458891	대구 중구
+Twelve Wonder Bar	c70	550523	300425	서울 서초구
+U2 Lounge Bar	f90	316072	516311	부산 해운대구
+UGLY BAKERS BAGEL	f70	556401	301710	서울 중구
+UN Forces First Battle Memorial	s90	518434	304902	경기 오산
+URBAN Vintage bar	f80	478189	245116	충남 서산
+Ugly Bakery	f80	555499	290604	서울 마포구
+Uncle Brew Cafe & Bakery	c70	550812	305353	서울 강남구
+Unity Record Bar	f90	554609	292214	서울 마포구
+Unnamed Bar	f70	537909	311442	경기 성남
+Uovo Pasta Bar	f70	554967	305449	서울 성동구
+Upenn Barun Dental Clinic	s90	551208	308428	서울 송파구
+Urban Bake	f70	549749	302415	서울 서초구
+VEZZLY Bakery & Deli	f70	552735	302756	서울 강남구
+VEZZLY Bakery&Deli	f70	553882	312448	서울 강동구
+VIP BAR	c70	551136	309956	서울 송파구
+VIP Lounge Bar	f80	555990	283532	서울 강서구
+VIPS Premier Banpo Station	f90	550856	301192	서울 서초구
+Venezia Bakery	f70	496138	304705	경기 평택
+Veteran Barbeque	f50	349827	543038	울산 동구
+Veteran Barbeque	f50	353576	533778	울산 남구
+Vezzly Bakery	f70	555689	293660	서울 서대문구
+Vezzly Bakery	f92	552639	310841	서울 송파구
+Vi Ses Bageri	f70	554678	297554	서울 용산구
+Villa Coffee Bar	c70	554470	298492	서울 용산구
+Vintagrance Brewing Bar	c50	556400	319009	경기 하남
+Vitas Bar	f50	559119	301706	서울 성북구
+Viva Bar	f90	557057	299069	서울 종로구
+Viện da Banobagi	s90	550129	303637	서울 강남구
+Vy Bar	f70	544082	245720	인천 중구
+W Bar	f70	549072	300948	서울 서초구
+W Beer Bar	f70	552764	296674	서울 용산구
+W XYZ Bar	f80	556240	298184	서울 중구
+WA BAR	f70	324017	465246	경남 창원
+WAGLE WAGLE BAKE SHOP	f70	556741	300696	서울 중구
+WAVE Bar	f70	554716	307275	서울 광진구
+Wa Bar	f70	565533	306299	서울 노원구
+Wa Bar	f80	413771	441976	경북 구미
+Wa Bar	f90	525226	307570	경기 수원
+Waffle Bant	f70	551320	294412	서울 동작구
+Waffle Bant	f70	555713	292501	서울 마포구
+Wake & Bake	f70	554670	304166	서울 성동구
+Warteg Bahari Indonesia	f60	322063	281976	광주 광산구
+Western BAR DAO	f90	499188	309034	경기 평택
+Western Bay Marina Hotel	h90	497698	284227	경기 평택
+Westside Pasta bar	f80	575924	277205	경기 파주
+White Balance	c60	551210	312438	서울 송파구
+White Bar	f70	552457	304443	서울 강남구
+Whose Bakery	f70	547957	294859	서울 관악구
+Wine Bar Continuum	f70	550349	304193	서울 강남구
+Wine Bar SITO	f70	551692	302852	서울 강남구
+Wooders Coffee Bar	c70	557373	304152	서울 동대문구
+Woodz Bar	f70	536797	310603	경기 성남
+Wooz Bakery Ikseon	f80	557408	299007	서울 종로구
+Woo’z Premium Bakery Cafe	f70	554204	323571	경기 하남
+Wow Baguette	f70	555492	293327	서울 마포구
+Wunder Coffee Bar	c90	548799	281382	경기 부천
+Xenis Bar	f60	508118	305059	경기 평택
+Y Bar	f5x	304971	496546	부산 사하구
+Yakitori Baektan	f50	315618	512159	부산 수영구
+Yasumi Japanese Bar	f50	315113	511578	부산 수영구
+Yaya Bar	f70	151346	252374	제주 서귀포
+Yeast & Bacteria	m70	528795	301602	경기 수원
+Yega807 BAKE CAFE	c60	459290	329518	세종 청주
+Yellow Basket	m70	552165	302187	서울 강남구
+Yeolmae Bakery	f70	554354	306702	서울 광진구
+Yeon Bakeshop	f70	556411	292490	서울 마포구
+Yo Bagel	f70	537185	311311	경기 성남
+Yolo Club & Bar	f80	496162	305257	경기 평택
+Yongma Mountain Top 용마산	s80	557112	309580	서울 중랑구
+Yoonkie Bake Shop	f70	555726	308151	서울 광진구
+Youngchūn Cafe&bar 영춘커피바 at 헤이그라운드	c60	554433	304771	서울 성동구
+Yunseul Bakery	f70	544509	316209	경기 성남
+ZIZEL Bakery Cafe & Lounge	f50	548612	301343	서울 서초구
+ZUZU Bar	f70	554224	295093	서울 마포구
+Zaza Backpackers Hostel	h90	555879	298637	서울 중구
+Zelkova bakery 젤코바베이커리	s70	147960	239990	제주
+Zoe Bar	f70	551369	303543	서울 강남구
+Zucchero Espresso Bar	c70	565350	290102	경기 고양
+a bamboo, songjoeng main branch	f60	317371	519660	부산 해운대구
+autour bakery	f70	553891	312416	서울 강동구
+baba bar	f80	386722	459509	대구 중구
+babeans coffee	c60	525401	310950	경기 용인
+babidabida	f50	552512	292548	서울 영등포구
+babyleague	s70	553952	296388	서울 용산구
+badroom	f70	553398	299347	서울 용산구
+baecksanfarm	m60	377734	472639	경북 경산
+baekdugangsan	c60	555556	292164	서울 마포구
+baekdugangsan	c60	556313	299075	서울 중구
+baekeokhanu	f70	481182	258401	서울 수정구
+baekgeumdang.ulsan	c90	353395	529145	울산 남구
+baere	f50	148622	241457	제주
+bake back	f70	311673	503808	부산 동구
+baked mulan	f72	550488	299953	서울 서초구
+bakerary	f80	515983	310379	경기 화성
+bakery	f69	551180	305216	서울 강남구
+bakery	f73	533344	304969	경기 용인
+baketakebite	f60	561033	302318	서울 강북구
+bali coffee	c60	525158	307667	경기 수원
+ban	f70	586833	275188	경기 파주
+banapresso	c72	549940	292062	서울 동작구
+banapresso	c75	550843	306259	서울 강남구
+bar	f79	556926	298630	서울 종로구
+bar	f89	386469	460082	대구 중구
+bar	f89	386693	459483	대구 중구
+bar mong	f80	555287	292311	서울 마포구
+bar 백석	f80	323229	508713	부산 금정구
+bar.chicha	f50	550764	311573	서울 송파구
+barabar	f60	554497	298396	서울 용산구
+barataria.bookstore	m80	589303	372487	강원 춘천
+barboo	f9x	553416	299146	서울 용산구
+bareunggagga	f80	309353	504462	부산 영도구
+barment 바먼트	f60	555486	291768	서울 마포구
+basak	f6x	148391	237829	제주
+basilisk	c60	381019	462008	대구 수성구
+baskin robbins 31	f70	308186	408637	경남 사천
+baskin robbins 31 김해 이마트	f70	322958	487205	경남 김해
+bawi pasta bar	f70	553719	300255	서울 용산구
+cafe Backyard Builder	c90	551483	301598	서울 강남구
+california bakery & cafe	f62	436115	334410	대전 유성구
+coffee bar yaya	c70	154409	267345	제주 서귀포
+coffee bay	c40	544821	290295	서울 금천구
+coffee bay	c70	549397	301867	서울 서초구
+coffee bay 부천테크노점	c50	552224	276846	경기 부천
+de Ballon	c90	581231	286726	경기 파주
+hoohoo Bake	f70	554506	304874	서울 성동구
+ii RESEARCH Bar	c70	554184	304844	서울 성동구
+komfy bar	f70	553087	296992	서울 용산구
+le bar	f7x	550532	305681	서울 강남구
+london bagel museum	f90	552605	292830	서울 영등포구
+london bagle museum 汝矣島	f70	552686	292763	서울 영등포구
+london bar	f50	311639	503989	부산 동구
+mariola bakery	f50	565622	277007	경기 고양
+muse lounge bar 뮤즈라운지바	f50	138577	222473	제주
+nibs bar	f90	539230	307849	경기 성남
+o’pato bakery	f70	554349	298795	서울 용산구
+phantom Bar	f60	508072	305219	경기 평택
+pho bay	f50	556316	296885	서울 중구
+russian blue bar 러시안블루	f80	553336	265068	인천 서구
+shisha nuevo hookah bar	f70	556188	292476	서울 마포구
+so:s bar	f70	579109	492117	강원 강릉
+soap coffee & bar	f70	554204	298725	서울 용산구
+spring bakery	f70	556241	292715	서울 마포구
+tapas bar	f70	553488	299250	서울 용산구
+the Barm 더밤	f90	555058	292085	서울 마포구
+the burger bar	f80	581176	489867	강원 강릉
+volt Coffee Bar	c90	554986	297831	서울 용산구
+vonzrr bakery	f70	557486	297009	서울 종로구
+À Nouveau Ballet 아누보발레	s70	528748	305774	경기 수원
+ÊTRE BAKE HOUSE	f70	554332	305347	서울 성동구
+原價BAR	f49	549955	302940	서울 강남구
+月松 Euro Bakery & Roastery	c70	584382	355244	강원 춘천
+갑기회관	f50	385258	310427	전북 전주
+갑기회관	f70	383697	305647	전북 완주
+갑기회관	f80	381636	310831	전북 전주
+갑기회관 강남본점	f80	551890	302897	서울 강남구
+강어물회	f60	321617	522399	부산
+경륜훈련원	s70	490582	455943	경북 영주
+계동 배렴 가옥 Bae Ryum's House	s80	558129	298671	서울 종로구
+고성 송지호 해수욕장	s70	555483	307680	서울 광진구
+공실 Bar	f70	309961	503027	부산 중구
+교집합 hongdae cocktail bar	f90	554846	291493	서울 마포구
+국찌족발	f80	556952	298495	서울 중구
+기원 바 Ki One Bar	f50	552460	304599	서울 강남구
+길식당 Bazaar	f50	386764	461141	대구 중구
+내외 naeoe bar	f70	552490	303857	서울 강남구
+넌슬립 Nonsleep espresso bar	c70	321459	468998	경남 창원
+뉴욕 라츠오 베이글 Newtork Lots O Bagels	f70	437492	338206	대전 유성구
+뉴욕2012 BAR	f70	550283	308836	서울 송파구
+대한불교조계종 석림사	s90	570120	306600	경기 의정부
+더팥바 THE POT BAR	f70	552727	303908	서울 강남구
+도나티베이커리 donaughty bakery	c50	555031	291871	서울 마포구
+동래 목마	f80	321979	509386	부산 동래구
+동립 coffee bar	c70	155041	269460	제주
+돼지빠 pig bar	f50	403220	536500	경북 포항
+레일사이드 Bar Railside	f90	318001	519901	부산 해운대구
+로스트포스트 커피바 RoastPost Coffee Bar	c70	563816	283589	경기 고양
+롤린우드 Rollinwood Bakeshop & Cafe	c90	552180	304284	서울 강남구
+롯데아울렛수완점 Basso	s72	318993	282016	광주 광산구
+롯데아울렛수완점 Basso	s72	319050	281183	광주 광산구
+룩앳 Lounge Bar	f80	559147	301686	서울 성북구
+마곡동 소울트레인 Lp Bar	f80	556039	283464	서울 강서구
+맥주 BARKET	f70	573894	304842	경기 의정부
+모리베이커리 MORI Bakery	f80	381919	451164	대구 달서구
+모텔캠프 Motelcamp Lounge Bar	f70	553473	299230	서울 용산구
+모티프제주 카페앤바 Motif Jeju Cafe & Bar	c90	128033	228511	제주 서귀포
+목마	f90	568331	277037	경기 고양
+목마공원	s90	553822	288537	서울 양천구
+목마루	f70	399110	439951	경북 칠곡
+목마르다	c80	516854	312032	경기 화성
+목마름	m90	558407	267546	인천 서구
+몽리 wine bar	f70	315590	506135	부산 부산진구
+무무101 Moomoo101 Cafe & Bar	f80	543216	313463	경기 성남
+문 MOON Bar	f60	531088	283130	경기 안산
+문학 다실, 배냇 Baenet	c60	557739	281900	서울 강서구
+민베이크 Min Bake	c90	500737	325279	경기 안성
+바 사뭇 BAR Sumut	f80	555434	290696	서울 마포구
+바 어텀, bar autumn	f80	553855	296907	서울 용산구
+바 크레딧 Bar Credit	f50	434514	339270	대전 서구
+바 키안 Bar Kian	f90	554928	291888	서울 마포구
+바게리 Bageri	c90	386008	463129	대구 대구
+바네스타코 BANES TACO	f70	540492	272407	인천 남동구
+바레스트 barrest	f90	553740	298735	서울 용산구
+바르벳 barbet	c70	400979	533334	경북 포항
+바른체형경락 Bareun Body Meridian System	s80	565334	289922	경기 고양
+바리 BARI	f90	553977	299116	서울 용산구
+바바렐라 barbarella 청담	f80	552544	304083	서울 강남구
+바스터드 Barstird	f70	315803	512133	부산 수영구
+바연옥 Bar Yeonok	f80	553365	300645	서울 용산구
+바오바오펜션 baobao pension	h50	583150	351000	경기 가평
+바오츠 baoch	f80	435107	338089	대전 서구
+바이하이 BAIHI	f80	555379	301249	서울 중구
+바카 BACA	f60	554980	291711	서울 마포구
+바카 Barcar	f70	532048	283302	경기 안산
+바티토 battito	s80	556663	319686	경기 하남
+반작 BANJAK	f60	540043	310677	경기 성남
+반창고 Bandage	f90	553907	298907	서울 용산구
+반포식스 Banhpho6	f90	557061	297617	서울 종로구
+밥도둑	f70	551194	304704	서울 강남구
+밥도둑	f80	383910	461726	대구 수성구
+밥도둑 1번지	f70	320237	508392	부산 동래구
+밥도둑 갈치고등어조기	f60	554971	286484	서울 양천구
+밥도둑김치찜	f70	409382	436073	경북 구미
+밥도둑놈	f80	274177	373197	전남 여수
+밥도둑돌게장	f60	273281	372025	전남 여수
+밥도둑술도둑쭈꾸미	f80	564699	303213	서울 도봉구
+밥도둑연구소	f70	561953	292211	서울 은평구
+밥도뚝	f70	562748	302570	서울 강북구
+밧포슈아 Bat Pho Xua	f70	317023	481313	경남 김해
+백룸 BackRoom	f70	387275	459740	대구 중구
+백목가든 Baekmok Garden	f80	316411	511529	부산 수영구
+백야드커피 Backyard Coffee	c60	564807	268292	경기 김포
+백팩커스 펍&카페 Backpackers Pub&Cafe	m90	274515	374313	전남 여수
+밴보시부티크 banbossy boutique	c50	554933	292154	서울 마포구
+밴보시부티크 banbossy boutique	c50	556890	297701	서울 중구
+버터앤베이글 butter&bagel	f70	539093	308273	경기 성남
+베이커리 라누 Bakery LANU	f90	379983	452883	대구 달서구
+베이커리 선스랩 Bakery Suns Lab	f70	564825	303553	서울 도봉구
+베이크샵 다이브 bake shop. DIVE	f80	433048	334106	대전 서구
+베이크샵스니프 bakeshop sniff	f70	124872	250906	제주 서귀포
+베이크샵스니프 bakeshop sniff	f90	129255	228535	제주 서귀포
+베이킹코너 baking corner	f70	566446	307343	서울 노원구
+베즐리 VEZZLY Bakery&Deli	f70	560874	303014	서울 성북구
+봉차이나	f80	384229	459823	대구 남구
+부릿팝	f80	540165	310683	경기 성남
+부산수제어묵공장 Fish Cake Bakery	f60	309298	504281	부산 중구
+브리얀떼 Brillante coffee & bakery	c80	411950	434499	경북 구미
+브리얀떼 Brillante coffee & bakery	c80	414950	430910	경북 구미
+블렌디스튜디오 Baking Class & Dessert	f70	548319	304462	서울 강남구
+블렌딩바 망원 blending bar mangwon	f70	555331	290821	서울 마포구
+블렌딩바 연남 blending bar yeonnam	f70	556164	292600	서울 마포구
+블루라운지 Blue Lounge Bar	f50	483372	313525	충남 천안
+비니베이커리 Binny Bakery	f80	554909	304576	서울 성동구
+비에이블 B.Able	s60	555100	297297	서울 용산구
+빅매치 닭강정&호프	f50	603303	307214	경기 연천
+사월바버샵 , Sawol Babershop	s50	550312	276211	경기 부천
+삭 Bar	f80	554823	292092	서울 마포구
+삼촌coffe&bakery	c80	565576	283490	경기 고양
+서면 One Bar	f60	310280	504000	부산 중구
+서순금류 복요리전문점	f80	557335	297320	서울 종로구
+석림옛집	f80	549802	328262	경기 여주
+석림왕족발보쌈	f70	564061	301589	서울 강북구
+석림정	f70	396472	541441	경북 포항
+센티크 Bar Scentique	f90	552674	303613	서울 강남구
+소리골 LP Bar	f70	557119	297523	서울 종로구
+손수반상 Sonsu bansang	f70	544937	244764	인천 중구
+송지검도관	s80	396930	272714	전북 군산
+송지국수식당	f60	339706	483703	경남 밀양
+송지부대찌개	f80	309868	502557	부산 중구
+송지시장	m60	339706	483703	경남 밀양
+송지호	s76	633730	451052	강원 고성
+송지호 마린파크 리조트	h80	632688	452844	강원 고성
+송지호 모네블루 수영장	s70	633173	452715	강원 고성
+송지호 오토캠핑장	h90	634244	451354	강원 고성
+송지호관망타워	s70	633621	451757	강원 고성
+송지호철새관망타워	s60	632837	452775	강원 고성
+송지호해변	s90	633253	452766	강원 고성
+송지호해수욕장	s70	633024	452766	강원 고성
+수 BAR	f70	555609	307982	서울 광진구
+수원 The Ho bar	f70	526818	300334	경기 수원
+순천 주짓수 Gracie Barra	s70	293221	355308	전남 순천
+순천 주짓수 Gracie Barra	s70	296343	357355	전남 광양
+스모키베어 금정역 Smokeybear grill&bar	f60	537203	294292	경기 군포
+스시노 백쉐프	f50	538103	265656	인천 연수구
+스시노 백쉐프 춘천점	f80	587470	373399	강원 춘천
+스시바 얼 Sushi Bar Earl	f70	548128	288243	서울 금천구
+스칼렛 바 Scarlet BAR	f90	554119	308496	서울 광진구
+심드렁 Cookie BAR	f80	557652	293108	서울 서대문구
+쌍리	c90	432610	342519	대전 중구
+아담집 Yakitori & Oden bar	f80	557367	299052	서울 종로구
+안동 레옹 Leon pub&bar	f80	455936	474824	경북 안동
+안트레밀 베이크하우스 Antremill Bakehouse	f70	143805	253833	제주
+야식해주는 남자 Murphy Bar	f70	550960	308124	서울 송파구
+양평해장국 석림점	f80	476996	247151	충남 서산
+에레날 L&R bar	f60	315565	512038	부산 수영구
+에쿵 egg kung bakery cafe	c50	548897	301356	서울 서초구
+엘 방코 El BANCO	f60	575553	489605	강원 강릉
+역동 B Bar	f60	540854	325886	경기 광주
+옛날에 먹던 떡볶이	f70	556419	298241	서울 중구
+오무오무 omuomu vegan bakery	f90	555890	307786	서울 광진구
+오쿠쿠베이커리 okuku bakery	c80	551170	311274	서울 송파구
+오투 Bar	f70	525907	304466	경기 수원
+온ON Bar	f60	432564	343105	대전 중구
+와룽발리 Warung Bali	f50	123539	251395	제주 서귀포
+용마가든	f90	563029	319486	경기 남양주
+용마갈비	f80	559548	310025	서울 중랑구
+용마랜드	s70	559441	310548	서울 중랑구
+용마랜드	s90	548641	313058	서울 송파구
+용마루	f90	548080	318295	경기 광주
+용마루 손짜장	f70	531303	286962	경기 안산
+용마루 횟집	f40	309359	481959	경남 창원
+용마루2공원	s70	472959	467323	경북 영주
+용마루굴다리껍데기	f90	554913	295808	서울 마포구
+용마루숯불가든	f70	330875	498718	경남 양산
+용마루식당	f50	309359	481959	경남 창원
+용마루집	f70	550611	271481	인천 부평구
+용마산	s76	556611	310249	서울 광진구
+용마산 깔딱고개	s60	557682	310190	서울 중랑구
+용마산등산로	s62	557811	310246	서울 중랑구
+용마산등산로	s62	559494	311990	서울 중랑구
+용마산역	t92	557343	308685	서울 중랑구
+용마산용암사	s90	556723	308997	서울 광진구
+용마쉼터	f52	559794	310656	서울 중랑구
+용마쉼터	f72	559757	310197	서울 중랑구
+용마왕곱창	f70	556325	308006	서울 광진구
+용마초교	f70	555801	308585	서울 광진구
+용마커피	c80	547878	295498	서울 관악구
+용마폭포공원	s90	557340	308910	서울 중랑구
+용마해장국	f90	559443	310153	서울 중랑구
+용마횟집	f50	320227	457687	경남 창원
+용허리근린공원	s90	549408	302284	서울 서초구
+우수 베이커리 Usu Bakery	f70	437600	339322	대전 유성구
+우주하이볼바 Woojoo Highball BAR	f70	526483	303139	경기 수원
+워크인커피바 Walk in coffee bar	c80	401948	557654	경북 포항
+윤영호 Bakery Cafe	c50	537963	466296	강원 정선
+이호테우 목마등대	s80	150171	245300	제주
+잭슨빌 MusicPub&Bar	f60	279961	239195	전남 목포
+잼이과자점 jamyi bakeshop	f70	369736	446007	대구 대구
+전주 신시가지 엉클죠 Bar	f70	381744	310949	전북 전주
+전포 소설담 , basic	f60	465094	444706	서울 부산진구
+제너두레코드바 Xanadu record bar	f70	553567	307622	서울 광진구
+제이드바Jade Bar	f50	563590	302273	서울 강북구
+족슐랭 양재시민의숲역점	f50	546826	304085	서울 서초구
+찰스앤바비-Charlesandbobby-cnb bar	f90	124596	242915	제주 서귀포
+책바 Chaeg bar	m90	556683	293018	서울 마포구
+청음이비인후과의원	s80	550947	316177	서울 송파구
+카페 바로 Baroh	c70	563440	291816	서울 은평구
+카페 바움 cafe baum	c50	589490	320001	경기 포천
+코이누르 Dining wine bar	f90	435791	334900	대전 유성구
+쿠우쿠우 Sushi Roll & Salad Bar	f60	315970	280971	광주 광산구
+탕면	f60	564024	291989	서울 은평구
+투썸플레이스 용마산역점	c70	557519	308556	서울 중랑구
+트헝뜨 french bar	f70	551412	304473	서울 강남구
+트헝뜨 french bar	f70	554628	306612	서울 광진구
+파스퇴르 MILK BAR	f70	526440	299774	경기 수원
+파스퇴르 Milk Bar	c60	309823	503635	부산 중구
+파스퇴르 Milk Bar	f70	556412	298222	서울 중구
+파인베이 pine bay	c70	587786	378412	강원 춘천
+포메인 마곡발산점 Magok Balsan	f60	555930	283524	서울 강서구
+폴바셋 Paul Bassett	c80	555619	297514	서울 중구
+폴섬 bar	f70	558418	299747	서울 종로구
+플럼피 Plumpy Cafe and Bar	f70	317793	507848	부산 해운대구
+피쉬방 실내낚시카페 Fish bang Fishing Cafe	c60	519745	282999	경기 화성
+피어커피 Bar	c70	550429	300440	서울 서초구
+피프에스프레소바 Pfiff Espresso Bar	c90	556430	292265	서울 마포구
+피프티피프티 FIFTY FIFTY Espresso Bar	c70	600128	381898	서울 마포구
+하남돼지집 이태원 Dining bar	f60	553440	299325	서울 용산구
+행남자기	m40	548792	302875	서울 서초구
+행남해안산책로	s70	548157	690990	경북 울릉
+향아축산물프라자 유천점	m60	385402	461034	대구 중구
+허블 hubble bar	f70	553443	298991	서울 용산구
+현실 whisky coffee bar	f60	461716	351733	충북 청주
+홍대 Gold Bar	f70	555007	292335	서울 마포구
+홍종흔 Artisan Bakery	f70	534032	307051	경기 용인
+후카바 데비존스 Hookah bar davyjones	f80	549212	272559	인천 부평구

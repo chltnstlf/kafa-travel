@@ -1,0 +1,276 @@
+Alpensia Ski Jumping Centre	s80	566313	468194	강원 평창
+Another Jun신동백점	m70	528248	314165	경기 용인
+Bar Junk	f90	552536	303894	서울 강남구
+Bistro Jura	f90	555400	292459	서울 마포구
+Brotgasse Juli	f52	556533	298428	서울 중구
+Brotgasse Juli	f52	556890	297701	서울 중구
+Cafe By Jun	c70	519013	297311	경기 화성
+Cafe Jungle Camp	c80	529178	320426	경기 용인
+Cafe The Jum	c60	540726	297253	경기 안양
+Cafe de Jura	c60	534002	312206	경기 성남
+Cafe051 Jung-gu Jeodong Branch	c90	556389	299033	서울 중구
+Cheongju Jungang Park	s80	463266	348739	충북 청주
+Chez Jumeaux	f60	551191	292157	서울 영등포구
+Chopra Juniorgolf	s80	315814	515034	부산 해운대구
+Chungju Jungangtap Park	s70	501669	386650	충북 충주
+Daepo Jusangjeollidae	s60	123715	242738	제주 서귀포
+Dongducheon Jungang Station	t70	590222	305640	경기 동두천
+Donut Jungsu	f90	557827	301086	서울 종로구
+Enjoy the Juice	f70	552596	313390	서울 강동구
+Flapjack's Juice Café	f80	128416	227634	제주 서귀포
+GS The Fresh Pohang Jukdo Branch	m70	402483	536021	경북 포항
+Gucci Hyundai Jungdong	s80	550470	276231	경기 부천
+Gyeongseong Jumak 1929 Suyu Branch	f50	563895	302425	서울 강북구
+Ha Jung-woong Museum of Art	s70	315490	288850	광주 서구
+Handmade Coffee & Fresh Juice	c70	540055	310700	경기 성남
+Happy June Café	c60	473837	213354	충남 태안
+Heeyanae Seoksoe Jukkumi	f70	315524	505550	부산 부산진구
+Hey Juli	f70	557548	299591	서울 종로구
+Hi Jun Guesthouse	h80	556457	292496	서울 마포구
+Hollys Coffee Ansan Jungang Branch	c70	531454	283860	경기 안산
+Hyundai Jumulleok	f70	557118	297525	서울 종로구
+Incheon Airport Hotel June	h90	549438	249254	인천 중구
+Izakaya Junmu	f90	551997	289497	서울 영등포구
+JOE & THE JUICE	c70	552571	292786	서울 영등포구
+JOE & THE JUICE	c70	552968	296470	서울 용산구
+JOE & THE JUICE	c82	550913	306086	서울 강남구
+JOE & THE JUICE	c90	386691	459058	대구 중구
+JOE & THE JUICE	c90	566773	275104	경기 고양
+JOE & THE JUICE	c92	552539	302891	서울 강남구
+JUGO	f8x	385807	452151	대구 달서구
+JUICY	c70	556034	304108	서울 성동구
+JUICY	c70	556298	285093	서울 강서구
+JUICY	c72	552572	302686	서울 강남구
+JUICY	c73	549263	302882	서울 서초구
+JUICY	c73	549804	302799	서울 강남구
+JUICY BROS	c70	550050	303662	서울 강남구
+JUJU	f60	300380	406400	경남 사천
+JULA	f50	555535	307896	서울 광진구
+JUMBO Seafood Korea	f60	540021	271091	인천 남동구
+JUMBO 수제돈까스	f70	310325	503526	부산 중구
+JUMP	s82	556459	299323	서울 중구
+JUMP SHOP in SEOUL 팝업	m70	556471	297513	서울 중구
+JUST BLACK GUINNESS	f70	548947	301318	서울 서초구
+JUST FRESH	f60	316797	512048	부산 수영구
+JUST PIZZA	f70	129160	228434	제주 서귀포
+JUST TENDONG	f70	528335	301464	경기 수원
+JUST TENDONG	f70	563244	270229	경기 김포
+JUST coffee	c60	317828	481817	경남 김해
+Jamba Juice	c70	535114	312419	경기 성남
+Jamba Juice	c70	556312	280254	서울 강서구
+Jamba Juice	c72	549590	302747	서울 서초구
+Jamba Juice	c72	552638	302741	서울 강남구
+Jamba Juice	c72	556866	300890	서울 중구
+Jamba Juice	c73	544870	245124	인천 중구
+Jamba Juice	c73	545703	244675	인천 중구
+Jamba Juice	c73	555404	297142	서울 중구
+Jamba Juice	c73	557924	300000	서울 종로구
+Jamba Juice	c82	556136	293914	서울 서대문구
+Jamba Juice	c83	551211	306030	서울 강남구
+Jamba Juice	c93	546918	243332	인천 중구
+Jeju Jukwang Resort	h80	154473	265676	제주 서귀포
+Joe & The Juice	c90	538138	265756	인천 연수구
+Joe & The Juice	c90	539264	311215	경기 성남
+Joe & The Juice	c90	553877	312433	서울 강동구
+Ju.coro	f50	525859	301598	경기 수원
+Juan Station	t80	546488	267978	인천 남구
+Jubalbong	s50	577612	349473	경기 가평
+Jubang. Ryu	f90	550942	302490	서울 강남구
+Jubog	f90	295490	347970	전남 순천
+Jubongsan	s60	617246	454221	강원 속초
+Judiday	c70	477775	246152	충남 서산
+Jueeyipida	m50	556413	291572	서울 마포구
+Juen	f90	556016	283141	서울 강서구
+Jueun	f90	557276	296992	서울 종로구
+Jugeumsan	s70	578437	326914	서울 마포구
+Juice	c55	557133	300861	서울 종로구
+Juice Saloon	f80	274735	374315	전남 여수
+Juicy	c50	523708	307298	경기 수원
+Juicy	c70	317529	414726	경남 진주
+Juicy	f70	547714	296448	서울 관악구
+Juicy Burger and Fries	f60	495943	304353	경기 평택
+Juicy Chayam	c70	528464	306393	경기 수원
+Juj Pc Cafe	c70	534474	273730	경기 시흥
+Jujeonja	f70	309948	502720	부산 중구
+Jujube Seoul	f70	551407	305064	서울 강남구
+Jukbaengmyeonok	f70	501918	312959	경기 평택
+Jukbyeonsan	s70	629361	446223	
+Jukdo Fish Market	m70	403661	536936	경북 포항
+Jukdo Surf Beach 죽도 서프 해변	s70	597536	475958	강원 양양
+Jukdohaesuyokjang	s50	597500	475945	강원 양양
+Jukjeon Cafe Street	c80	532158	311006	경기 용인
+Julie Ok 줄리옥	s60	554649	292036	서울 마포구
+Juliennechip	f80	432367	344659	대전 동구
+Juliette	f70	549401	300104	서울 서초구
+Julio	f92	554879	292119	서울 마포구
+Julio Mexican Cuisine	f60	555758	292635	서울 마포구
+Julio-훌리오 AK수원점	f90	526626	300032	경기 수원
+Julio-훌리오AK평택점	f90	499111	308578	경기 평택
+Julliard	f70	386764	459895	대구 중구
+July	f90	549470	299996	서울 서초구
+July 1st	c50	524706	304024	경기 수원
+Jul서시오1950	f80	591595	305743	경기 동두천
+Jumbo 37	f90	549347	272390	인천 부평구
+Jumbo, 프레지던트 호텔	f70	556544	297935	서울 중구
+Jun Guesthouse	h80	555849	298583	서울 중구
+June궁물떡볶이	f70	556155	267342	인천 서구
+Jung Hang Koo Cake	c80	309795	502844	부산 중구
+Jung Sung Bon Shabu Suki	f90	556263	298394	서울 중구
+Jung-Un Bulgigi House	f60	508024	305145	경기 평택
+Jung-ri Station	s70	325034	451783	경남 창원
+Jungang Ansan City	t70	531424	283855	경기 안산
+Jungang Haejang	f70	557097	297280	서울 종로구
+Jungang Park	s60	471490	341873	충북 청주
+Jungang Park	s70	545481	270094	인천 남동구
+Jungang Station	t72	310400	503600	부산 중구
+Jungang-gongwon	s50	543059	299476	경기 과천
+Jungang-gongwon	s70	536167	292999	경기 군포
+Jungang-gongwon	s70	537694	312444	경기 성남
+Jungang-gongwon	s70	539000	295918	경기 안양
+Jungangno Station	t70	432843	342583	대전 중구
+Jungbu Dried Seafoods Market	m70	556534	300045	서울 중구
+Jungchon-san	s50	545612	302833	서울 서초구
+Jungdongzip	f80	556405	298547	서울 중구
+Junghwayori Chen	f80	550180	278769	경기 부천
+Jungkook & Jimin Mural	s70	309876	500931	부산 사하구
+Jungle Bar	f70	557427	299003	서울 종로구
+Jungle Bbq	f60	541913	307938	경기 성남
+Jungle Gym	f70	435078	337424	대전 서구
+Jungmisan	s50	559491	347167	서울
+Jungmun Beach	s80	124442	241438	제주 서귀포
+Jungmun Log Pension and Resort	h90	126334	245104	제주 서귀포
+Jungmun Resort	h90	126256	241573	제주 서귀포
+Jungmun Saekdal Beach	s70	124518	241124	제주 서귀포
+Jungnammi Myeonggwa	f70	579604	491752	강원 강릉
+Jungnang-gu	s60	560639	309264	서울 중랑구
+Jungnimsan	s60	505988	346432	충북 안성
+Jungwonsan	s60	556667	360001	
+Jung’s Café	c70	332265	300176	전남 담양
+Junia	f70	551507	270413	인천 부평구
+Junibin HOTEL	h90	554842	291156	서울 마포구
+Junki	f70	556631	292750	서울 마포구
+Junmohome	f60	556890	297701	서울 중구
+Junsu’s Azit	m70	554737	305324	서울 성동구
+Juntos Latinos	f70	553516	299496	서울 용산구
+Jupaca	f90	553742	300301	서울 용산구
+Jupasu	f90	563928	283282	경기 고양
+Juritgolgogae	s40	573472	320637	경기 남양주
+Jusanji Lake	s70	437667	511033	경북 청송
+Jusanji Lake	s80	436281	518876	경북
+Just Baam	f80	567110	278571	경기 고양
+Just Bakery	f70	386886	459539	대구 중구
+Just Be CrossFit	s70	382184	303229	전북 완주
+Just Bean	c70	323525	501034	부산 북구
+Just Beer	f70	556982	318124	경기 하남
+Just Coffee	c90	436274	337688	대전 서구
+Just Comma	c80	529229	306722	경기 수원
+Just Flower	m70	542560	268625	인천 연수구
+Just Guinness	f70	539674	311194	경기 성남
+Just Guinness 2	f70	551909	302075	서울 강남구
+Just Romantic	c70	547163	293484	서울 관악구
+Just Sandwich	f70	552301	293196	서울 영등포구
+Just Tendong	f80	556279	292521	서울 마포구
+Just run eat	c50	553299	306807	서울 광진구
+Justcoffee,해리단길	c70	316492	515809	부산 해운대구
+JusteUne	f80	384556	521293	경북 경주
+Justeer	c70	552240	262673	인천 서구
+Justice Bao	f60	551879	297692	서울 용산구
+Juteas	c60	547850	286401	서울 금천구
+Juven Cuba	f70	547760	295740	서울 관악구
+Juwangsan National Park	s62	436710	515139	경북 청송
+Juwangsan National Park	s62	438833	516666	
+King Kong Juice & Coffee	c70	306121	502000	부산 서구
+L7 Gangnam	h90	550566	305161	서울 강남구
+L7 Myeongdong	h90	556131	298698	서울 중구
+L7 hotel Hongdae	h90	555572	292162	서울 마포구
+L7 해운대	h70	316006	516006	부산 해운대구
+Le Paradis by Juice	f80	543872	278776	경기 시흥
+Lee Jung Won	f70	556498	298367	서울 중구
+Lotteria Pyeongtaek Jungang	f50	499181	308820	경기 평택
+Loving Julia	f50	412565	433472	경북 구미
+Lucy & Jung	f40	561195	297572	서울 종로구
+MY JUICE	c82	554118	298714	서울 용산구
+Mon Juillet	c80	545524	322572	경기 광주
+Moon Juice	f90	548941	299388	서울 서초구
+My Boon Juice Bar	c80	552349	304407	서울 강남구
+My Juice	f70	539703	311334	경기 성남
+My Juice	f82	557061	297601	서울 종로구
+My juice	c63	556800	297811	서울 중구
+Mydee Juice Gangnam	c70	550189	302576	서울 강남구
+Myeongdong Jungang Hoegwan	f70	556117	298394	서울 중구
+Nam June Paik Art Center	s90	526917	311039	경기 용인
+Osteria Juyeon	f70	559366	308844	서울 중랑구
+Rusty Junkers	f80	508077	305226	경기 평택
+Samhwan Chuksan, Jung-Dong	f70	316419	516827	부산 해운대구
+Seed Nua Junggok Branch	c90	555442	309106	서울 광진구
+Shinsegae E-Mart Jukjeon Branch B	m50	532529	311000	경기 용인
+Song Jung Hotel	h90	318107	520307	부산 해운대구
+St Julian'S	f80	438907	330656	대전 유성구
+Sushi Jun	f80	386713	459789	대구 중구
+Toyoko Inn Busan Jungang Station	h90	310908	503666	부산 중구
+Twosome Place Seomyeon Jungang	c80	315434	506193	부산 부산진구
+Uijeongbu Jung-ang Station	t60	574370	304981	경기 의정부
+Yo.kr jungchon	c50	433693	341228	대전 중구
+Yuga Jungga, Gwanan	f60	315618	512090	부산 수영구
+cafe mimi&juju 미미앤쥬쥬	c50	550612	302263	서울 강남구
+jubilee Chocolatier	f70	552413	292548	서울 영등포구
+jubilee Chocolatier	f70	556908	298264	서울 종로구
+judabang	c80	550710	280922	경기 부천
+jun5508	c50	316981	413267	경남 진주
+jupiter	c82	576106	277014	경기 파주
+jupiter	c82	576339	277454	경기 파주
+大浦海岸柱状節理帯 Jusangjeollidae	s82	123683	242548	제주 서귀포
+구 네 식품	m60	475640	229800	충남 태안
+그냥꽃 justflower	m80	554900	315310	서울 강동구
+꽁크 Conques	f90	552771	303951	서울 강남구
+동현식당	f70	121802	225204	제주 서귀포
+동현아파트	h80	551927	303614	서울 강남구
+등발	f80	479775	305799	충남 아산
+롯데백화점 광복점 식품관	m80	309800	503611	부산 중구
+롯데백화점 식품관	m70	551198	309966	서울 송파구
+명지대 성표체육관	s60	318466	279776	광주 광산구
+목월	f50	556045	290661	서울 마포구
+목월빵집	f90	321488	346600	전남 구례
+몽HOTEL	h70	556887	298835	서울 종로구
+버핏그라운드 판교	s90	539280	311060	경기 성남
+버핏그라운드 한티	s70	549993	305142	서울 강남구
+빵선생	f60	527390	282636	경기 안산
+빵선생	f70	564320	278972	경기 고양
+빵선생	f80	489717	302830	충남 아산
+빵선생 김포운양점-본점	f70	561520	271600	경기 김포
+빵선생 모악산점	c60	372977	311056	전북 완주
+빵선생 팔당점	f60	549735	328207	경기 여주
+샵펠로톤	m50	537295	292890	경기 안양
+수 cafe	c70	550773	305441	서울 강남구
+스시정인 Sushi Jung In	f80	556573	292351	서울 마포구
+식품관	m70	556503	298150	서울 중구
+신세계백화점 식품관	m80	532523	310805	경기 용인
+안산마카롱 Jujur 주주르입니다	c80	531017	282916	경기 안산
+안양천 철산 징검다리	s80	547813	287357	서울 금천구
+양삼탕	f80	464238	347641	충북 청주
+옥원역	t70	518392	532395	강원 삼척
+왕관식당	f70	433358	342756	대전 동구
+왕관치킨	f80	554167	306696	서울 광진구
+용월사	s90	270365	378978	전남 여수
+우리동네 식품관	m70	526961	299696	경기 수원
+울산 현대백화점 식품관	m50	353292	530897	울산 남구
+점프노리- Jump Nori	c60	496320	306423	경기 평택
+정담옥 JungDamOk Korean Pork Soup	f80	551044	308055	서울 송파구
+정대 Jungdae	f80	557285	296999	서울 종로구
+정식당 Jungsik Seoul	f90	552565	304108	서울 강남구
+정움	c50	317523	510438	부산 수영구
+주문진해변 Jumunjin Beach	s72	588358	482546	강원 강릉
+주문진해변 Jumunjin Beach	s82	587968	483392	강원 강릉
+주브리제 Jubrise Flower	m70	464583	346351	충북 청주
+준브로수성못 Junbro	f80	382754	462316	대구 수성구
+줄라이멧톰 July Met Tom	f90	556325	303741	서울 성동구
+줄리어드악기 Juliard Music Instruments	s70	548429	301311	서울 서초구
+중심 종로 Jungsim Jongno	f80	551483	301598	서울 강남구
+징검다리 연구소	c80	372610	426299	경북 고령
+커피볶는 집 Juni Cafe	c70	549029	301965	서울 서초구
+쿡플	f70	381508	315237	전북 전주
+포은 정몽주선생 묘역 Tomb of Jeong Mong Ju	s80	533939	317786	경기 용인
+한양대학교 목월시비	s70	555761	304349	서울 성동구
+해우리 설릉 L7	f70	550566	305154	서울 강남구
+홍제천 징검다리	s70	557070	291982	서울 서대문구
+훈토스커피 로스터스 JUNTOS	c70	441716	340968	대전 유성구

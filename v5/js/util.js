@@ -120,6 +120,13 @@
     if (!navigator.geolocation) return no(App.friendly('이 브라우저는 현재 위치를 지원하지 않아요.'));
     navigator.geolocation.getCurrentPosition(p => ok(App.here = { lat: p.coords.latitude, lng: p.coords.longitude }), () => no(App.friendly('현재 위치를 켜야 쓸 수 있어요. 브라우저 설정에서 위치를 허용해 주세요.')), { enableHighAccuracy: false, maximumAge: 300000, timeout: 9000 });
   });
+  /* 처음 잡힌 위치는 몇백 미터씩 틀리기도 해서, 오차가 25m 안으로 줄 때까지 6초쯤 더 봄. 답의 err 는 오차(m) */
+  App.locateFine = () => new Promise((ok, no) => {
+    if (!navigator.geolocation) return no(App.friendly('이 브라우저는 현재 위치를 지원하지 않아요.'));
+    let best = null, id = 0, over = false; const end = () => { if (over) return; over = true; clearTimeout(t); navigator.geolocation.clearWatch(id); best ? ok(App.here = best) : no(App.friendly('현재 위치를 켜야 쓸 수 있어요. 브라우저 설정에서 위치를 허용해 주세요.')); };
+    let t = setTimeout(() => { if (best) end(); else t = setTimeout(end, 6000); }, 6000);
+    id = navigator.geolocation.watchPosition(p => { const c = p.coords; if (!best || c.accuracy < best.err) best = { lat: c.latitude, lng: c.longitude, err: c.accuracy }; if (best.err <= 25) setTimeout(end); }, e => { if (e.code === 1) end(); }, { enableHighAccuracy: true, maximumAge: 0 });
+  });
   App.away = p => App.here ? Math.min(...[p, ...(p.stops || [])].filter(x => x.lat != null).map(x => App.km(App.here, x))) : Infinity;
   App.dist = km => km < 1 ? `${Math.max(10, Math.round(km * 100) * 10)}m` : km < 10 ? `${km.toFixed(1)}km` : `${Math.round(km).toLocaleString('ko')}km`;
   App.month = v => { const m = /^(\d{4})-(\d{2})$/.exec(v || ''); return m ? `${m[1]}년 ${+m[2]}월` : ''; };

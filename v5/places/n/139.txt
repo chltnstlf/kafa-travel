@@ -1,0 +1,937 @@
+24 Guesthouse Dongdaenum Market	h80	557058	301032	서울 종로구
+39 Donkatsu	f90	559561	306108	서울 동대문구
+79founyard Dongtan North Square	c70	520487	307355	경기 화성
+7th Door	f90	552238	305432	서울 강남구
+808 West Door	f90	314385	506544	부산 부산진구
+ALL That MEAT DOME	f90	552666	303579	서울 강남구
+Amado coffee & donut	c70	385325	460444	대구 중구
+Anook Edition Seoul Dongdaemun	h70	557014	300353	서울 종로구
+Ardere Dosan	s90	552572	303468	서울 강남구
+Arirang Hill Hotel Dongdaemun	h90	559358	301648	서울 성북구
+Art Dock 1018	s80	538613	274069	인천 남동구
+Art in Dongsan	s70	556419	297940	서울 중구
+Asian Family Restaurant Dongmoon	f90	579006	352618	강원 춘천
+Atelier Park Dong-Soo	s60	467195	258836	충남 서산
+BOSS DOG	s70	570534	261144	경기 김포
+BROWN DOT HOTEL	h70	387155	462824	대구 동구
+Baek San Do Yo	m50	529461	341232	경기 이천
+Baiton Seoul Dongdaemun Hotel	h90	556515	300270	서울 중구
+Bakers Dozen	c70	534695	285673	경기 안산
+Baking Dough	f90	557882	298910	서울 종로구
+Bar Heaven's Door	f70	555833	293639	서울 서대문구
+Bar 열정의선창 Passion's Dock	f80	555821	291707	서울 마포구
+Bbawoo Donass	f70	551175	306036	서울 강남구
+Bedradio Dongmoon	h90	151625	252934	제주 서귀포
+Big Baby Donut	f70	316055	517080	부산 해운대구
+Bing Dong Dang	f70	556689	305856	서울 동대문구
+Biryong Dormitory	h60	517723	419686	충북 제천
+Bistro DOMA	f92	539226	306180	경기 성남
+Brioche Dore	f90	552176	292356	서울 영등포구
+Brioche Doree	f70	544252	270122	인천 남동구
+Brioche Dorée	f50	532557	310829	경기 용인
+Brioche Dorée	f50	555661	297515	서울 중구
+Brioche Dorée	f80	550621	303430	서울 강남구
+Brioche Dorée	f80	558071	288998	서울 마포구
+Brooklyn Burger Joint Dongbu Ichon	f90	552162	296726	서울 용산구
+Brown Dot Hotel Gun	h60	528100	297034	경기 수원
+Brown Dot Hotel Songdo	h70	541611	265138	인천 연수구
+Brown Dot 호텔	h70	532682	267440	경기 시흥
+Brown Front Door	f80	555543	290520	서울 마포구
+Bukchon Dodam	f70	557733	298531	서울 종로구
+Bukchon Dol Hareubang Park	s70	153908	268930	제주
+Bunny Coffee and Donut	c50	545069	270621	인천 남동구
+Busan Dock Port, Korea	s60	308173	500105	부산 사하구
+CAFE Docking	f60	556890	297701	서울 중구
+Cafe DONO	c70	407247	540485	경북 포항
+Cafe Doan	c90	526371	303619	경기 수원
+Cafe Dodo C	c70	312559	287929	광주 서구
+Cafe Dol	c70	550330	309113	서울 송파구
+Cafe Dolce	c90	551185	299503	서울 서초구
+Cafe Dongnae	c50	550886	286494	서울 구로구
+Cafe Door	c70	294493	433404	경남 고성
+Cafe Dorrell	c90	144994	291843	제주 서귀포
+Cafe Doux Reve	c90	546689	309847	서울 강남구
+Cafe Open the Door	c80	564937	303477	서울 도봉구
+Caffe D'oro	c50	320406	470940	경남 창원
+Calm Down Party	c60	320797	346760	전남 구례
+Camp Humphrey's Dog Park	s50	494684	302027	경기 평택
+Ceci Cela Dosan Park	c90	552313	303616	서울 강남구
+Cheese & Dough	f70	549022	300623	서울 서초구
+Cobra Dogs	f70	550064	309677	서울 송파구
+Coffee Doo	c80	550629	314140	서울 송파구
+Coffee Doux	c50	555281	295702	서울 마포구
+Coffee In Dong	c70	553006	287590	서울 양천구
+Coffee N Do	c60	561052	301461	서울 강북구
+Crema D'oro	c70	546537	302181	서울 서초구
+D.Other	f70	556159	292571	서울 마포구
+DO COFFEE	c50	564800	324282	경기 남양주
+DOAT	f70	552938	293367	서울 영등포구
+DOCKING	f82	557194	298910	서울 종로구
+DOD CAFE by Fruiterie Forest	f70	318952	520396	부산 해운대구
+DOH	f70	315433	512403	부산 수영구
+DOITY	f50	551036	311048	서울 송파구
+DOKI덕	f50	587470	373399	강원 춘천
+DOMINO PIZZA	f7x	530405	310658	경기 용인
+DOMO 횡성	h80	551140	414535	강원 횡성
+DONAR	f72	552478	302692	서울 강남구
+DONAR	f73	553223	299227	서울 용산구
+DONG BO CHAIN IND Co Ltd	m70	332423	519410	부산 금정구
+DOOTA	m93	556903	300877	서울 중구
+DORAN DORAN cafe	f80	553800	313586	서울 강동구
+DORE DORE	c70	531235	308137	경기 용인
+DORE DORE	c73	553851	307291	서울 광진구
+DORE DORE	f52	551330	310298	서울 송파구
+DORE DORE	f80	556394	280324	서울 강서구
+DORE DORE	f92	552079	302342	서울 강남구
+DORI	f74	552390	287707	서울 양천구
+DORÉ DORÉ	c90	316090	519357	부산 해운대구
+DORÉ DORÉ	f40	534062	310661	경기 성남
+DORÉ DORÉ	f70	564650	289436	경기 고양
+DORÉ DORÉ	f90	559870	278574	경기 김포
+DOSA by 백승욱	f70	552448	304452	서울 강남구
+DOSE 도제	f90	303145	306908	서울 중구
+DOS김밥	f80	525841	305733	경기 수원
+DOTZ	f90	553664	299911	서울 용산구
+DOUBLE DEEP COFFEE	c70	548140	299540	서울 서초구
+DOUGHBOY	f70	149070	279918	제주
+DOUGHNUT PLANT NEW YORK CITY	f70	552553	305099	서울 강남구
+DOUX	c6x	527710	304144	경기 수원
+DOVER VILLAGE	c70	548210	298580	서울 서초구
+DOVER the Flower Boutique	m80	552000	304862	서울 강남구
+DOWNTOWNER	f70	552484	292416	서울 영등포구
+DOWNTOWNER	f73	549939	302795	서울 강남구
+DOYO COFFEE BAR	c70	556451	302075	서울 중구
+DOZEN OYSTER	f70	553558	300133	서울 용산구
+DOZEN Oyster	f70	554726	304218	서울 성동구
+DOZO Roastery Coffee	c70	552589	292779	서울 영등포구
+DO놈버거앤비어	f80	564001	301289	서울 강북구
+DUNKIN' DONUTS	f70	554011	307072	서울 광진구
+DUNKIN' DONUTS	f70	561126	291703	서울 은평구
+Dae Ryu Do	f70	549351	303226	서울 강남구
+Daepae Doldolmari Speciality Store	f70	447734	328908	세종 연기
+Datzzang Donkatsu	f80	547861	299916	서울 서초구
+Devil's Door	f90	551188	305976	서울 강남구
+Devil's Door Brewery	f70	550488	300901	서울 서초구
+Dirty Dough	f70	561194	315240	경기 남양주
+Dishroom BY Doredore	c50	552228	302334	서울 강남구
+Dishroom BY Doredore	c50	556832	297817	서울 중구
+Do It 192	c90	650454	442344	강원 고성
+Do Not Disturb	c80	414462	539726	경북 포항
+Do Not Disturb	f70	548042	314818	서울 송파구
+Do Not Hesitate	c80	394310	456054	대구 북구
+Do What You Love 두왓유럽	c80	381353	314436	전북 전주
+Do You Like Eat	f70	556520	292184	서울 마포구
+Do cafe강원대점	c60	587397	374460	강원 춘천
+Do go 두고	c80	316150	511065	부산 수영구
+Do-Re Korean Restaurant	f80	495439	304974	경기 평택
+Do:on	f90	326330	487460	경남 김해
+DoDo Delizioso 도도델리지오조	f50	538276	264275	인천 연수구
+Dobject	m52	539477	312017	경기 성남
+Dobject	m52	541105	311800	경기 성남
+Dobong Hotel Bay	h90	566780	304361	서울 도봉구
+Dobongsan	s70	570029	301559	서울 종로구
+Dobry Den	c70	571500	274070	경기 파주
+Docentcoffee	c60	555309	297667	서울 중구
+Dochae-bi-do Ban-han Chatjib	c70	557419	298441	서울 종로구
+Dochi Pizza	f72	556930	297545	서울 중구
+Dochi Pizza	f92	556050	300517	서울 중구
+Dochi Pizzeria	f70	549453	303314	서울 강남구
+Doco	c82	315228	506051	부산 부산진구
+Dodam	f70	540014	273604	인천 남동구
+Dodam	h70	316172	516212	부산 해운대구
+Dodam	h80	553511	299279	서울 용산구
+Dodambakery	f80	315790	506348	부산 부산진구
+Dodang Park	s50	551541	279144	경기 부천
+Dodeokbong	s70	425889	359833	충북 옥천
+Dodeokbong	s70	436611	379666	대전
+Dodeoksan	s60	505361	338139	경기 안성
+Dodo	f72	553740	298711	서울 용산구
+Dodo House	h70	150970	252200	제주 서귀포
+Doengogae	s40	555833	341528	경기 양평
+Dof	f72	555249	300825	서울 중구
+Dog Brothers	f50	382659	462287	대구 수성구
+Dog Cafe Dingo	c90	523504	305518	경기 수원
+Dog M.euro	s70	334148	525439	부산
+Dogentle	f60	550535	294289	서울 동작구
+Dogok Kkachi Park	s40	548301	304517	서울 강남구
+Dogok Mongnyeon Park	s80	548484	304430	서울 강남구
+Dogok Rexle Apartments	s80	549337	304947	서울 강남구
+Dogwansan	s50	581056	408833	강원 홍천
+Doheenae	f90	316249	519428	부산 해운대구
+Doho	f70	549016	295005	서울 동작구
+Doho	f70	555414	302013	서울 중구
+Doho	f90	550402	302625	서울 강남구
+Dohwa Apt	c70	552622	296362	서울 용산구
+Dojangsan	s60	603372	464924	
+Doje	f80	526576	300063	경기 수원
+Dojo Seoul	s70	428559	457626	서울 용산구
+Doka Korea Ltd	s80	501070	315905	경기 안성
+Dokdabang	c40	555877	293722	서울 마포구
+Dokdo 16 Celsius	f70	557853	297282	서울 종로구
+Dokebi cottage 도깨비 코티지	c90	555333	297684	서울 중구
+Dokgapsusan	s50	587861	324278	경기 포천
+Dokkaebi Bulgogi	f90	556769	300764	서울 중구
+Dokkeb Coffee	c82	369577	448869	대구
+Dokkeb Coffee	c82	370273	446159	대구 대구
+Dokyo Ramen	f60	565458	277267	경기 고양
+Dol	f85	557922	293666	서울 서대문구
+Dol	f95	556778	293151	서울 마포구
+Dolbagisan	s50	516055	353223	경기 여주
+Dolce Coffee Harbor	c50	387531	375330	전북 무주
+Dolce Dolce	f70	554219	305612	서울 성동구
+Dolce Vita	f80	553458	299223	서울 용산구
+Dolce Vita Pension	h70	594184	334536	경기 포천
+Dolce di Anne	f70	555470	290766	서울 마포구
+Dolcorom Kitchen	f40	552948	296491	서울 용산구
+Doldam B&B	h80	123768	236253	제주 서귀포
+Doldol Pie	f50	385534	310487	전북 전주
+Dole Korea	f70	497443	283910	경기 평택
+Dole Korea	m50	551033	306104	서울 강남구
+Dolgoji	s70	561067	305623	서울 성북구
+Dolmen In Jeomgol Bugeon-Ri	s70	576600	242506	인천
+Dolmirong	f80	125224	240773	제주 서귀포
+Dolpanjang	f70	553361	297024	서울 용산구
+Dolsan Tourist Haesu Town	h80	272708	374031	전남 여수
+Dom Pub & Bar	f80	551043	305759	서울 강남구
+Doma	f7x	548108	299837	서울 서초구
+Doma 29	f90	386584	459571	대구 중구
+Doma22	f80	555227	285323	서울 강서구
+Domansa	s80	554423	304506	서울 성동구
+Domaru	f70	531907	305833	경기 용인
+Domestic Arrival Lobby	t70	317449	494245	부산 강서구
+Domino Korea 중부지점	f50	444499	340546	대전 대덕구
+Domino Pizza 잠원점	f52	551576	301739	서울 강남구
+Domino Pizza 잠원점	f52	552092	301545	서울 강남구
+Domino's Pizza	f70	471490	342197	충북 청주
+Domino's Pizza	f70	514214	306902	경기 오산
+Domino's Pizza	f70	520777	311049	경기 화성
+Domino's Pizza	f70	526127	310448	경기 용인
+Domino's Pizza	f70	533102	310147	경기 용인
+Domino's Pizza	f70	538535	296094	경기 안양
+Domino's Pizza	f70	552913	303496	서울 강남구
+Domino's Pizza	f70	555425	285416	서울 강서구
+Domino's Pizza	f70	571535	304766	경기 의정부
+Domino's Pizza	f72	550184	305566	서울 강남구
+Domino's Pizza	f72	550458	308728	서울 송파구
+Domino's Pizza	f73	555783	301263	서울 중구
+Domino's Pizza Myeongdong	f60	556463	299325	서울 중구
+Domino’s Pizza	f70	549598	290799	서울 영등포구
+Domino’s Pizza	f70	564624	368177	강원 홍천
+Domino’s Pizza	f73	557614	300397	서울 종로구
+Domus Deca	c60	572062	276775	경기 파주
+Don Café	c60	560859	300733	서울 성북구
+Don Charly	f70	554559	322572	경기 하남
+Don Chicken Premium Oven Chicken	f70	557475	302052	서울 종로구
+Don Gol Yag Ban	f70	554613	305320	서울 성동구
+Don N Don	f90	383229	462176	대구 수성구
+Don-Woli	f50	317603	291595	광주 북구
+Donam Market	m50	559173	301595	서울 성북구
+Donar's Bread & Delicatessen	m82	551483	301598	서울 강남구
+Donar's Bread & Delicatessen	m82	553227	299225	서울 용산구
+Donas Day	f70	524282	297034	경기 수원
+Donas Donut	f70	354727	532626	울산 남구
+Donato's	f90	139254	224039	제주
+Donducheon South Korea	t60	591385	305683	경기 동두천
+Donecoffee	c70	385677	458146	대구 남구
+Donenu	f90	311724	503915	부산 동구
+Doneos	f80	435161	334023	대전 유성구
+Doneos	f90	386779	459812	대구 중구
+Dong-A Univ. museum 동아대학교 박물관	s70	310479	501949	부산 서구
+Dong-Amsa	s80	146156	293583	제주 서귀포
+Dong-Gam	f80	556018	297208	서울 중구
+Dong-Gyeong	f50	557135	297568	서울 종로구
+Dong-gu, Daegu	s70	389000	464001	대구 동구
+DongHae International Port	s70	549251	512525	강원 동해
+DongHwa Duty Free	m80	556964	297614	서울 중구
+DongMyung Bearing	s70	314859	497387	부산 사상구
+DongNimMun Culture Park	s60	557156	296040	서울 종로구
+DongYang-dong Park	s60	556152	275781	인천 계양구
+Donga’s	f70	146299	230990	제주
+Dongbaek 104	c70	315778	517365	부산 해운대구
+Dongbaek Samgyetang	f80	315666	514690	부산 해운대구
+Dongbyeok Archery	m50	315950	285101	광주 서구
+Dongchang-Ri Village Rest Area	s70	497201	303420	경기 평택
+Dongcheon Station	t70	393770	455669	대구 북구
+Dongchon Amusement Park	s70	388417	464976	대구 동구
+Dongchon Amusement Park	s70	388870	454636	대구 서구
+Dongchun Station	t70	540415	268013	인천 연수구
+Dongdaemum Guesthouse	h80	557700	302344	서울 종로구
+Dongdaemun Shopping Complex	m70	557040	300812	서울 종로구
+Dongdaemun Station	t80	557055	300834	서울 종로구
+Dongdaemun Stay Garden	h70	557217	301434	서울 종로구
+Dongdaemun Yeopgi Tteokbokki	f70	523918	305794	경기 수원
+Dongdaemun gate	s60	557065	301004	서울 종로구
+Dongdaemun hwashin hostel	h80	556534	300352	서울 중구
+Dongdaemun-Gu, Seoul, South Korea	s70	557961	307079	서울 동대문구
+Dongdaesan	s70	363600	537901	울산 북구
+Dongducheon Brewery	f90	590773	305440	경기 동두천
+Dongducheon G7 Hotel	h80	590333	305456	경기 동두천
+Dongducheon Jungang Station	t70	590222	305640	경기 동두천
+Dongducheon Stadium	s90	590048	307054	경기 동두천
+Dongducheon Station	t90	592778	305472	경기 동두천
+Donggo-ryeong	s50	523001	212500	인천
+Dongguk University Station	t80	555892	300545	서울 중구
+Donggung Palace and Wolji Pond	s70	383476	522649	경북 경주
+Donggyeong Hotel	h70	556906	306892	서울 동대문구
+Donghae Hilden Tourist Hotel	h50	552469	510212	강원 동해
+Donghae Port	s70	549944	513615	강원 동해
+Donghae Port	s70	554026	511321	강원 동해
+Donghak-san	s60	521611	306584	경기 화성
+Donghapsan	s60	497834	290195	경기 평택
+Donghwa	s70	143557	273225	제주
+Donghwasa	s90	399296	470406	대구 동구
+Dongja-Dong, Seoul, Korea	f70	555251	297226	서울 중구
+Dongjak Station	t70	550273	298036	서울 서초구
+Dongjin Trading	c70	571670	483100	강원 강릉
+Dongmaesan	s50	522944	375167	강원 원주
+Dongmak Station	t80	539784	267394	인천 연수구
+Dongmaksan	s50	570806	415612	
+Dongmun Fish Market	m70	151262	252625	제주 서귀포
+Dongmuroreum	s70	135945	238083	제주
+Dongmyeong Dakjip	f70	533618	281146	경기 안산
+Dongmyo Station	t70	557197	301417	서울 종로구
+Dongnam Fisheries	m60	390252	454037	대구 북구
+Dongnam flower&coffee	c60	384833	449155	대구 달서구
+Dongnam-gu	s60	480699	315033	충남 천안
+Dongnamjip	f70	549345	249074	인천 중구
+Dongnimmun Gate	s70	557139	295808	서울 종로구
+Dongnimmun Seolleongtang	f60	555776	293746	서울 마포구
+Dongrak Coffee EXP	c60	549773	302937	서울 강남구
+Dongrak Park Gumi	s70	410489	440214	경북 구미
+Dongsaengmal Observatory	s50	315927	514304	부산 해운대구
+Dongsan	s6x	502473	422666	제천
+Dongsan Gowa 東山高臥	c70	561042	295673	서울 종로구
+Dongsang-ri	s70	341820	529639	울산 종로구
+Dongsung Gallery	s60	558468	299760	서울 종로구
+Dongtan Dol Jjamppong	f70	522345	306176	경기 화성
+Dongtan Family Pool	s70	521092	308415	경기 화성
+Dongtan Lotte Castle Albatross	s90	519585	311331	경기 화성
+Dongtan Q	h50	520562	307355	경기 화성
+Dongtan Yeoul Park	s70	519850	308656	경기 화성
+Donhwamun Dakhanmari	f90	557160	299079	서울 종로구
+Donibal 도니발	f50	386356	462853	대구 수성구
+Donkey Coffee	c90	534149	268642	경기 시흥
+Donkin' Donuts 삼척점	f60	544406	516402	강원 삼척
+Donmatkkul	f70	557116	298958	서울 종로구
+Donnaeko Waterfalls	s80	130043	257971	제주 서귀포
+Dono	c7x	519789	307684	경기 화성
+Dono Beato	f70	556953	297504	서울 종로구
+Dono Coffee	c70	548248	282391	경기 부천
+Dono Hotel 1796	h90	528709	301391	경기 수원
+Donovero	h60	561520	271600	경기 김포
+Donsadon	f70	554162	312431	서울 강동구
+Donsubaek 돈수백 홍대직영점	f70	554851	291986	서울 마포구
+Donum Solis Bar	f90	559154	305070	서울 동대문구
+Donut Drawing	f80	535264	310090	경기 성남
+Donut Jungsu	f90	557827	301086	서울 종로구
+Don’t Tell Mama	f70	552426	304045	서울 강남구
+Doo Doo Fancy	m70	555607	290351	서울 마포구
+Doo Du	f70	532502	280177	경기 안산
+Doo Guesthouse 두 게스트하우스	h70	558181	298631	서울 종로구
+Doo-baki Guesthouse	h90	384447	520896	경북 경주
+Doodoong	c90	554743	298389	서울 용산구
+Doojin Hwang Architects	s70	558740	298662	서울 종로구
+Dookki	f90	547758	312552	서울 송파구
+Doonggle House	h80	547731	296542	서울 관악구
+Door	f86	554153	299106	서울 용산구
+Door 401	f80	552728	303895	서울 강남구
+Door Coffee	c70	476183	329955	충남 천안
+Door Coffee Roasters	c70	528019	315411	경기 용인
+Door of Happiness	s70	142969	292860	제주 서귀포
+Dooroomi	f90	556611	292013	서울 마포구
+Doosan Guest House	h90	318989	459942	경남 창원
+Dooson Kalguksoo	f70	559417	261439	인천 서구
+Doota Shopping Mall	m80	556205	297643	서울 중구
+Doota 東大門	m6x	526274	303363	경기 수원
+Dopamine	f90	386516	459849	대구 중구
+Dopamine Seoul	f90	552534	303858	서울 강남구
+Dope	f70	480815	310534	충남 천안
+Dope Coffee	c80	558131	288876	서울 마포구
+Dope Coffee Stand	c90	386791	460679	대구 중구
+Dope Records	m70	554733	293724	서울 마포구
+Doppio	c70	385820	519640	경북 경주
+Doppio	c80	293332	349573	전남 순천
+Doppio Coffee	c70	315215	515150	부산 해운대구
+Doppio Coffee	c70	566518	274229	경기 고양
+Doppio Coffee	c90	577287	267721	경기 파주
+Dora Bowl	f70	557975	298202	서울 종로구
+Dora Bowl	f90	315570	506399	부산 부산진구
+Dora Observatory	s80	590893	270478	경기 파주
+Dora Theatre	s70	591087	270609	경기 파주
+Dorae Knot	c90	556010	290344	서울 마포구
+Dorazi17	f60	553483	300803	서울 용산구
+Dore Dore	f50	322922	487211	경남 김해
+Dore Dore	f70	538112	265726	인천 연수구
+Dore Dore	f92	555553	297055	서울 중구
+Dore Dore Brunch and Coffee	c90	560709	242440	인천
+Dore dore	c72	554131	306598	서울 광진구
+Doredore	f70	551134	305897	서울 강남구
+Doreen	c50	384218	307997	전북 전주
+Dorf	f70	558091	300332	서울 종로구
+Dorimgolsan	s60	519195	371889	경기 여주
+Dorimurando	f80	554525	292574	서울 마포구
+Dormer	f90	316288	515981	부산 해운대구
+DormyInn Seoul Hotel	h90	550577	302939	서울 강남구
+Dorn Channak	s70	563362	300874	서울 강북구
+DoroMall	m70	532809	279003	경기 안산
+Doronggol Butcher Restaurant	f70	520591	277374	경기 화성
+Dorothy GuestHouse	h70	125410	256001	제주 서귀포
+Dorothy Picnic	c70	577029	487647	강원 강릉
+Dorrell	c72	144991	291852	제주 서귀포
+Dorrell	c8x	554245	305542	서울 성동구
+Dorrell 6z4	c60	551211	309741	서울 송파구
+Doré Doré	f60	544958	245367	인천 중구
+Dos Locos	f60	550316	302732	서울 강남구
+Dos Tacos	f50	548024	288664	서울 금천구
+Dos Tacos	f72	551215	308472	서울 송파구
+Dos Tacos	f72	554500	294795	서울 마포구
+Dos Tacos	f73	557275	298591	서울 종로구
+Dos Tacos	f74	556334	297404	서울 중구
+Dos Tacos	f90	547921	295283	서울 관악구
+Dos Tacos	f92	550281	302451	서울 강남구
+Dos Tacos	f93	558330	299831	서울 종로구
+Dos Tacos Hannam-dong	f80	553454	300864	서울 용산구
+Dos Tacos Seolleung	f90	550655	305269	서울 강남구
+Dosae	c70	555966	320378	경기 하남
+Dosan Butchers	f70	552548	303884	서울 강남구
+Dosan Hoikwan	f90	552302	303638	서울 강남구
+Dosan Seowon	s90	472712	484329	경북 안동
+Dosim Coffee Lab	c70	551801	302068	서울 강남구
+Dosmas	f70	548662	289278	서울 구로구
+Dosoon	f70	552008	302525	서울 강남구
+Dosuhyang	f70	552718	303848	서울 강남구
+Dot 1983	f90	548934	312439	서울 송파구
+Dot Blanket	f90	557703	298410	서울 종로구
+Dot Dot Dot	c70	561834	291717	서울 은평구
+Dotje	f80	556274	299078	서울 중구
+Dotline	f90	559307	267453	인천 서구
+Dotonbori	f80	549026	301373	서울 서초구
+Dotori Garden	c70	557811	298637	서울 종로구
+Dotori Garden	f80	496162	305257	경기 평택
+Dotori Oven	f70	554359	305370	서울 성동구
+Dott Hotel Myeongdong	h70	556194	298779	서울 중구
+Dottie Roti	f70	555414	292241	서울 마포구
+Dotumisan	s40	508334	359139	경기 이천
+Double	c5x	534925	392529	강원 원주
+Double A Coffee	c70	316354	515836	부산 해운대구
+Double Bay Cafe	c60	291212	471121	경남 거제
+Double Coffee	c70	526142	306020	경기 수원
+Double Eggs-더블에그	f80	551483	301598	서울 강남구
+Double Eggs-더블에그	f80	555544	292436	서울 마포구
+Double Flat	c70	553602	289613	서울 영등포구
+Double Happiness	c90	550327	300449	서울 서초구
+Double S	c50	575645	296883	경기 양주
+Double T Dining	f70	579198	491357	강원 강릉
+Double Taco	f70	556948	282689	서울 강서구
+Double Terrace	f70	539964	309523	경기 성남
+Double Tone	c70	556250	299719	서울 중구
+Double Trouble Gangnam	f60	550338	302653	서울 강남구
+Double.D	f70	547806	304163	서울 서초구
+Double.U	f50	302830	271699	전남 나주
+DoubleTree by Hilton Seoul Pangyo	h90	538047	310422	경기 성남
+Doublearms Dosan	f80	550982	305148	서울 강남구
+Doubleplot	c70	315397	292321	광주 동구
+Doudou	c50	564278	262360	경기 김포
+Dough & Loaf	f90	317287	517864	부산 해운대구
+Dough Daddy	f90	555869	301202	서울 중구
+Dough Garage	f80	315732	506474	부산 부산진구
+Dough Society	f80	554344	306064	서울 성동구
+Dough's	f72	556064	296407	서울 서대문구
+Dough's Pizza and Craft Beer	f80	555707	296819	서울 중구
+Doughcument	f70	556197	299166	서울 중구
+Doughnut Plant	f70	309811	503509	부산 중구
+Doughroom Gwanghwamun 도우룸 광화문	f90	557214	297796	서울 종로구
+Doughroom by Soigne	f90	549382	299339	서울 서초구
+Douglas Coffee	c80	386368	460746	대구 중구
+Douglas House	h90	555591	310899	서울 광진구
+Doumo	f90	437227	333976	대전 유성구
+Doustbakingstudio	f60	552251	304485	서울 강남구
+Doutor Gourmet coffee	c50	554668	306332	서울 광진구
+Doux Foret	c80	151854	250005	제주 서귀포
+Douze Coffee	c80	547917	289349	서울 금천구
+Downt Espresso	c80	555952	298492	서울 중구
+Downtime, 다운타임	f70	574597	309573	경기 의정부
+Downtown	f9x	289004	469178	경남 거제
+Downtown C27	c70	542758	241889	인천 중구
+Downtown Guesthouse Seoul	h70	557323	298607	서울 종로구
+Downtown Seoul	c80	552368	288266	서울 양천구
+Downtown, Ulsan, South Korea	m70	353748	532964	울산 남구
+Downtowner	f70	528511	305759	경기 수원
+Downtowner Anguk	f90	557741	298621	서울 종로구
+Downtowner Burger	f70	549727	305465	서울 강남구
+Downtowner Cheongdam	f90	552402	303849	서울 강남구
+Downtowner Hannam	f90	553484	300085	서울 용산구
+Downtowner Jamsil	f90	550901	311064	서울 송파구
+Downunder	f80	481888	315372	충남 천안
+Doya Jjamppong	f70	484163	310383	충남 천안
+Doyak Center	s50	400646	377879	전북 무주
+Doyoutable	f90	553283	300594	서울 용산구
+Dozo	c70	557082	298659	서울 종로구
+Dozo Coffee	c70	537683	311228	경기 성남
+Dozo Sushi&Cuisine	f70	499140	308573	경기 평택
+Dunkin Donuts	c80	521448	297820	경기 화성
+Dunkin Donuts	c90	532757	280035	경기 안산
+Dunkin Donuts	c90	538865	297079	경기 안양
+Dunkin Donuts	f60	565520	324406	경기 남양주
+Dunkin Donuts	f70	549713	302811	서울 강남구
+Dunkin Donuts	f80	382085	464011	대구 수성구
+Dunkin Donuts 던킨도너츠	f70	550270	304308	서울 강남구
+Dunkin' Donuts	c50	556962	298679	서울 중구
+Dunkin' Donuts	f50	320210	480860	경남 김해
+Dunkin' Donuts	f60	546294	413422	강원 횡성
+Dunkin' Donuts	f60	548946	256286	인천 중구
+Dunkin' Donuts	f70	432351	339367	대전 중구
+Dunkin' Donuts	f70	526603	299989	경기 수원
+Dunkin' Donuts	f70	549172	348965	경기 양평
+Dunkin' Donuts	f70	575231	306970	경기 의정부
+Dunkin' Donuts	f80	557944	300241	서울 종로구
+Dunkin' Donuts	f90	385434	450767	대구 달서구
+Dunkin' Donuts	f90	530350	312350	경기 용인
+Dunkin' Donuts	f90	550528	305284	서울 강남구
+Dunkin' Donuts	f90	555447	297112	서울 중구
+Dunkin' Donuts	f90	556366	297778	서울 중구
+Dunkin' Donuts 던킨도너츠	f70	383672	471569	대구 수성구
+Dunkin' Donuts 던킨도너츠	f70	384355	453950	대구 달서구
+Dunkin’ Donuts	f70	314654	506582	부산 남구
+Dunkin’ Donuts	f70	548441	293290	서울 관악구
+Dunkin’ Donuts	f70	558975	306078	서울 동대문구
+Dunkin’ Donuts	f90	546775	243956	인천 중구
+Dunkin’s Donuts	f70	557764	289793	서울 마포구
+E7 Place Dongdaemun	h80	557271	301643	서울 종로구
+Earth Dome	c70	555766	299538	서울 중구
+East Dosan	c70	552480	303625	서울 강남구
+Every Dough	f70	315685	512054	부산 수영구
+F1.8	f60	324660	468127	경남 창원
+F1963	s93	317681	511524	부산 해운대구
+Fluffy Doughnut	f50	556480	292409	서울 마포구
+Food Does Matter	f72	551483	301598	서울 서초구
+Food Does Matter	f82	549624	299737	서울 서초구
+Four Brothers Dogok	f90	548402	304527	서울 강남구
+Fritz Dongnimmun	c70	557379	296071	서울 종로구
+Gaga Hotel Dongdaemun	h70	557369	301996	서울 종로구
+Garage of Dominick	f80	530805	363608	경기 여주
+Gelateria DODO	f90	550733	310596	서울 송파구
+Gelateria Dodo	f62	552537	303238	서울 강남구
+Gelateria Dodo	f62	552541	303713	서울 강남구
+Get Some Coffee Downstairs	c80	550306	302726	서울 강남구
+Gimgane Dongdaemun 김가네 동대문역점	f70	557172	301000	서울 종로구
+Gimpo Domestic Airport	t70	556001	280090	서울 강서구
+Go Korea Dongdaemun	h70	556104	300321	서울 중구
+Go Ssine Donghae Makguksu	f70	557446	298466	서울 종로구
+Gochang Dolmen Museum	s62	344606	264529	전북 고창
+Gochang Dolmen Museum	s72	344806	265027	전북 고창
+Golden City Hotel Dongdaemun	h90	556224	306097	서울 동대문구
+Gong Cha Dongseong-ro Branch	c50	386897	459587	대구 중구
+Goodstay Dove Hotel	h50	321906	507967	부산 동래구
+Green Chicken Doctor	f70	559610	306016	서울 동대문구
+H Avenue Hotel Dongdaemun Sungshin	h80	559421	301910	서울 성북구
+Haeundae Doosan We've the Zenith	s60	315690	514518	부산 해운대구
+Hannam Berg dosan	c70	552498	303696	서울 강남구
+Hanokhotel Dongnakwon	h70	381686	315269	전북 전주
+Hansot Dosirak	f50	552975	291898	서울 영등포구
+Herge Dosan park	c90	552690	303619	서울 강남구
+Hi, Dojo	f70	556240	319308	경기 하남
+Hongdae Donburi	f70	556056	297379	서울 중구
+Hongdae Donburi World Tower Branch	f50	551366	310389	서울 송파구
+Hostel Vanilla 2 Dongdaemun	h80	557489	301633	서울 종로구
+Hostel Vanilla 3 Suite Dongdaemun	h80	557239	301166	서울 종로구
+Hot Dog & Chips	f70	457061	311227	충남 공주
+Hotel Brown Dot Hotel Terrace	h70	405353	537612	경북 포항
+Hotel Brown Dot Waterpark	h80	319333	479907	경남 김해
+Hotel Dong Seoul	h60	553432	309181	서울 광진구
+Hotel Douce	f90	549954	299887	서울 서초구
+Hotel Douce	f90	556828	297881	서울 중구
+Hotel QB Seoul Dongdaemun	h90	557178	301341	서울 종로구
+Hotel Skypark Dongdaemun I	h90	556415	300210	서울 중구
+Hotel The Designers Dongdaemun	h90	556367	300562	서울 중구
+Hugo Dosan	f70	552482	303686	서울 강남구
+Hyo Ja Dong Bbq	f70	556132	298425	서울 중구
+Hyundai Mipo Dockyard	t70	350528	540084	울산 동구
+HÔTEL DOUCE	f70	556348	297966	서울 중구
+I'm Donut ?	f70	554365	305393	서울 성동구
+I'm Dount?	f70	555243	292321	서울 마포구
+Isabu Dokdo Memorial Center	s70	544228	518734	강원 삼척
+JC Inn Dongdaemun	h70	556107	300525	서울 중구
+Jardin doux	f70	550851	310509	서울 송파구
+Jeju Dombe Gomtang	f70	546831	243250	인천 영종구
+Jeju Dombeok	f70	521408	310192	경기 화성
+Jeju Domestic Departure Gate 2	t70	150644	249354	제주 여수
+K Guesthouse Dongdaemun Premium	h70	556370	300703	서울 중구
+K-Guesthouse Dongdaemun 1	h70	556530	300227	서울 중구
+K-Hot Dog	f70	556983	300143	서울 중구
+K-POP Hotel Dongdaemun	h90	556641	300655	서울 중구
+K-Stay Guesthouse Dongdaemun	h80	557141	301100	서울 종로구
+KDI School Dormitory	h50	448291	331033	세종 연기
+KSPO DOME	s90	551933	312734	서울 송파구
+Ka San Do	f70	558091	300421	서울 종로구
+Kevin's Cream Donut	f70	550900	289134	서울 구로구
+Kimchee Busan Downtown Guesthouse	h70	309704	503101	부산 중구
+Knockin' on heaven's door	f80	386636	460055	대구 중구
+Korean Restaurant Dongnyeok	f90	551949	302252	서울 강남구
+Korean Restaurant Doore	f80	557326	298663	서울 종로구
+Korean bbq Doma Hongdae	f70	555305	292140	서울 마포구
+Krispy Kreme DOUGHNUTS	f70	444426	392272	경북 상주
+Krispy Kreme Donuts	f50	385114	460128	대구 중구
+Krispy Kreme Doughnuts	c82	556152	303883	서울 성동구
+Krispy Kreme Doughnuts	f52	480951	314695	충남 천안
+Krispy Kreme Doughnuts	f70	315444	291230	광주 동구
+Krispy Kreme Doughnuts	f70	386805	459386	대구 중구
+Krispy Kreme Doughnuts	f70	481250	310786	충남 천안
+Krispy Kreme Doughnuts	f70	499056	308522	경기 평택
+Krispy Kreme Doughnuts	f70	528605	305565	경기 수원
+Krispy Kreme Doughnuts	f70	531309	308164	경기 용인
+Krispy Kreme Doughnuts	f70	541721	288413	경기 광명
+Krispy Kreme Doughnuts	f70	574537	309307	경기 의정부
+Krispy Kreme Doughnuts	f72	481898	315596	충남 천안
+Krispy Kreme Doughnuts	f72	520019	309573	경기 화성
+Krispy Kreme Doughnuts	f72	520591	311097	경기 화성
+Krispy Kreme Doughnuts	f72	545004	244611	인천 영종구
+Krispy Kreme Doughnuts	f72	558054	304668	서울 동대문구
+Krispy Kreme Doughnuts	f80	315703	505668	부산 부산진구
+Krispy Kreme Doughnuts	f92	544840	245018	인천 중구
+Kyochon Chicken Dongdaemun No. 1	f90	557126	301069	서울 종로구
+LES MAINS DOREES	f70	549976	299901	서울 서초구
+LES MAINS DOREES	f70	556736	297903	서울 중구
+La Dolce Vita	c50	534980	401055	강원 원주
+La Main Douce	f70	555438	292704	서울 마포구
+La Vie D'or Resort	h90	519045	298337	경기 화성
+Le Cabaret DOSAN	f80	552067	303007	서울 강남구
+Le Coin Doux	c70	557019	296137	서울 서대문구
+Le Four Doré	f40	532541	310962	경기 용인
+Le Four Doré	f90	551071	305804	서울 강남구
+Lee Do Coffee	f90	447478	329496	세종 연기
+Lee Do Hee Korean Beef Ribs	f70	498781	393082	충북 충주
+London Bagel Museum Dosan	f90	552607	303644	서울 강남구
+Lotte Cinema Dongtan	s70	520080	309744	경기 화성
+MAINZ DOM	f60	550576	300589	서울 서초구
+MAINZ DOM	f60	563763	306473	서울 노원구
+MD Hotel Doksan	h90	556699	299124	서울 중구
+MTL Dongtan	c50	520022	309733	경기 화성
+Mad Dogs	f70	315456	511974	부산 수영구
+Mahogany Coffee By Doredore	c90	562942	286229	경기 고양
+Malddong Doughnut Dessert Town	f80	573030	270450	경기 파주
+Masan Dotseom Marine Park	s50	317713	456342	경남 창원
+Maya mart dongdemun	m60	557175	301141	서울 종로구
+Mayplace Seoul Dongdaemun	h90	557613	299869	서울 종로구
+Megabox Dongdaemun	s70	556648	300741	서울 중구
+Merry Dog Haus	h80	552046	372987	경기 양평
+Mini Donut Studio	f50	552681	303840	서울 강남구
+Mom's Touch Dongdaegu Branch	f70	387603	462682	대구 동구
+Myeong Dong Biz Hotel Seoul	h70	556549	299159	서울 중구
+Myung Dong Coffee	c70	556439	298661	서울 중구
+NOTRE DON	f70	554736	304002	서울 성동구
+Naju Dongsin University	s70	305644	271953	전남 나주
+Namdo Doejichon	f70	553159	297249	서울 용산구
+Next door	f80	141132	226698	제주
+Nine Tree Hotel Dongdaemun	h90	556663	300300	서울 중구
+No Doubt	c72	385422	449264	대구 달서구
+Not Dogs & Fry Night	f40	554625	291537	서울 마포구
+Novotel Ambassador Doksan	h80	546735	289804	서울 금천구
+Numero Dos	f80	554633	304733	서울 성동구
+OTTO Donut	f70	154136	266775	제주 서귀포
+Oh My Donut	f50	324111	469083	경남 창원
+Ohmy Inn Dongdaemun	h50	557198	301347	서울 종로구
+Old Ferry Donut	f70	536209	310577	경기 성남
+Old Ferry Donut	f72	552040	302133	서울 강남구
+Old Ferry Donut	f72	553966	300298	서울 용산구
+Olle 7 Don	f80	124361	245961	제주 서귀포
+Oveneu Dongtan	c90	518507	310315	경기 화성
+PROTEINER DOSAN	f70	552655	303464	서울 강남구
+Padaria Do Paulo	f70	481553	310614	충남 천안
+Pane Dolce	f70	553565	294426	서울 마포구
+Papa John's Dogok Branch	f70	548708	304655	서울 강남구
+Pasta&Dough Italian cuisine 파스타&도우	f50	549744	305393	서울 강남구
+Pasta, Don	f70	521086	309053	경기 화성
+Perfumer H Dosan Flagship Store	s80	552498	303617	서울 강남구
+Perrotin Dosan Park	s70	552294	303579	서울 강남구
+Philstay Dongdaemun Avenue	h60	556446	300810	서울 중구
+Philstay Dongguk University	h60	556443	300804	서울 중구
+Philstay Economic Dongdaenum	h50	556601	300378	서울 중구
+Piggy's Donut	f70	328396	525664	부산
+Public Dowon	f80	557421	299204	서울 종로구
+PÂTISSERIE L'AGE D'OR	f70	551320	301747	서울 서초구
+Queensberry Donut House	f70	548180	304530	서울 강남구
+Queensberry Donut House	f70	555738	301023	서울 중구
+Quán Ăn Dào	f70	552010	297279	서울 용산구
+RANDY'S DONUTS	f70	551929	302404	서울 강남구
+Ramada Encore Seoul Dongdaemun	h70	557645	302597	서울 동대문구
+Ramada Seoul Dongdaemun	h90	556595	300269	서울 중구
+Ramada by Wyndham Dongtan	h90	520583	307468	경기 화성
+Randy's Donuts	f90	146120	231166	제주
+Randy's Donuts	f90	556203	292420	서울 마포구
+Randy’s Donuts	f70	557722	298583	서울 종로구
+Raracost Dongtan	f60	519306	307323	경기 화성
+Red Door	f70	539742	265072	인천 연수구
+Rich House Dongdaemun	h70	557788	302241	서울 종로구
+Rocka Doodle	f70	553496	298811	서울 용산구
+Rocka Doodle	f72	550641	305625	서울 강남구
+Rocka Doodle	f72	554225	305210	서울 성동구
+Rocka Doodle	f73	552560	303646	서울 강남구
+Ronnie's Dough	f90	387121	459878	대구 중구
+SALON d'O	s50	553563	297495	서울 용산구
+Sartoria Filo d'oro	s90	549397	298525	서울 서초구
+Seoul Dalbit Dongdaemun Guesthouse	h90	557190	301453	서울 종로구
+Seoul N Hotel Dongdaemun	h90	557328	302080	서울 종로구
+Shake Shack Dongseongro	f90	386882	459852	대구 중구
+Shake Shack Doota	f80	556903	300912	서울 중구
+Shilla Stay Dongtan	h90	520268	307333	경기 화성
+Siempre Como Domingo	c90	555127	297780	서울 중구
+Sinh Doi	f70	554322	307050	서울 광진구
+Small House Big Door	h80	556691	298195	서울 중구
+Sogeum Dohwa	f70	481691	310908	충남 천안
+Solar Sea Do	h50	123416	251327	제주 서귀포
+Songjeong-Dong Hot Dog	f70	318931	522112	부산 해운대구
+Star Hostel Seoul Dongdaemun	h90	557166	300333	서울 종로구
+Stay Dooroo	h70	294699	349046	전남 순천
+Staz Hotel Dongtan	h90	521817	307890	경기 화성
+Sun's Donut	f80	548254	304523	서울 강남구
+Super Dog	f70	555917	297716	서울 중구
+Surf Dog	f90	539774	311356	경기 성남
+Sweet Doux	c70	548182	299246	서울 서초구
+TWO DOLLARS COFFEE	c70	554445	306454	서울 성동구
+Tani Next Door	f90	556419	298165	서울 중구
+Tap Dog	f40	315415	506232	부산 부산진구
+Tazza Doro	c90	520903	309447	경기 화성
+Tazza d’oro	c92	550257	302395	서울 강남구
+The Blue Door Hostel	h80	618208	460690	강원 속초
+The Dog House	f60	289315	461028	경남 거제
+The Donated Collection Gallery	s70	552393	298106	서울 용산구
+The Doors	f90	558423	299708	서울 종로구
+The Dot	m40	529307	338453	경기 이천
+The Flair @ Myung Dong	f70	556079	298536	서울 중구
+The Hottest dog	f70	313634	510412	부산 남구
+The Original Pancake House Dogok	f70	548742	304705	서울 강남구
+The Recenz Dongdaemun	h70	556206	306164	서울 동대문구
+Three Doors	f80	556713	298895	서울 중구
+TiBa Douma-Ri Chicken	f60	508069	305073	경기 평택
+Tkii Dosan	f70	552307	303595	서울 강남구
+Tom N Toms Yeosu Dolsan Branch	c50	273289	373910	전남 여수
+Tomato Dosirak	f70	588623	373776	강원 춘천
+Toujours Dolgama	f90	477322	313921	충남 천안
+Toyoko Inn Seoul Dongdaemun	h90	556468	300893	서울 중구
+Travelodge Dongdaemun	h90	556642	300202	서울 중구
+Two Two Chicken Dongdaemun	f70	556649	300596	서울 중구
+WECO STAY dongdaemun	h70	556409	300393	서울 중구
+Walki Donki Coffee	f70	315244	511620	부산 수영구
+Western Coop Residence Dongdaemun	h80	556650	300333	서울 중구
+Western Dom	m80	565502	277251	경기 고양
+Whitestone DOME KOREA	m50	480761	315881	충남 천안
+Wine & More Dongpangyo Branch	m70	539748	311362	경기 성남
+Winehouse Dogok	m50	549150	304108	서울 강남구
+Woojung Dolsot Bibimbap	f90	315482	506158	부산 부산진구
+Yakorea Hostel Dongdaemun	h90	555973	301308	서울 중구
+Yongsan Dog Park, Seoul S. Korea	s50	552200	297608	서울 용산구
+You Song University Dormitory	h70	433823	345036	대전 동구
+Young Dong Hotel Seoul	h80	551766	302440	서울 강남구
+bistro DOMA	f92	539097	309208	경기 성남
+cafe doll	c50	462698	342916	충북 청주
+dodoikku	c70	340070	484495	경남 밀양
+dodoocafe	c80	532522	398762	강원 원주
+dogot	c90	146449	244926	제주
+dohwa	f7x	315843	506399	부산 진구
+dojanggol	c80	498359	392517	충북 충주
+dokripgoon vintage	m70	552190	302417	서울 강남구
+dolly 9	f80	550550	300671	서울 서초구
+don	f79	551502	301649	서울 강남구
+donggeune	f70	280444	239793	전남 목포
+donggool185	f80	560165	292834	서울 은평구
+dongsan	f92	561045	295681	서울 종로구
+doni burger	f60	151318	252446	제주 서귀포
+dontdo coffee	c90	315678	506446	부산 부산진구
+doosonthesoap	s80	547351	262034	인천 중구
+doppio coffee	c70	552094	312710	서울 강동구
+dorasan peace park	s70	589930	270946	경기 파주
+dorimari	f50	322107	508476	부산 동래구
+dorobo donut	f70	554525	291470	서울 마포구
+dorossy salon	s90	558226	298152	서울 종로구
+dotopda	c70	556582	299287	서울 중구
+doughroom	f70	554584	322591	경기 하남
+dwell Dongdaemun	h80	558949	305682	서울 동대문구
+hot dog house	c70	415767	430679	경북 구미
+hotel don	h7x	322896	468020	경남 창원
+hotel skypark kingstown dongdaemun	h70	556123	298780	서울 중구
+kitchen dongbaek	f90	315780	517876	부산 해운대구
+krispy kreme Doughnuts & Coffee	f80	311564	504324	부산 동구
+krispy kreme doughnuts	f70	557073	291289	서울 서대문구
+mister Donut	f50	536555	310785	경기 성남
+mister Donut	f70	556926	298587	서울 종로구
+u can do eat	c70	560545	296612	서울 종로구
+yakiniku myong dong	f60	556486	298405	서울 중구
+火Dough	f5x	565452	277062	경기 고양
+거제 정글돔	s62	285658	457948	경남 거제
+거제 정글돔	s72	286173	457685	경남 거제
+경일대학교 목련관 KIU Mokryeon Domitory	h60	390714	479746	경북 경산
+경주 정글미디어파크	s70	384280	521200	경북 경주
+공신의숲스터디카페송촌점	c80	436644	343732	대전 대덕구
+광일호횟집	f70	518262	266517	경기 화성
+구리시 장자못	s70	558747	314016	경기 구리
+궁짬뽕전골	f80	578828	492466	강원 강릉
+녹다	f80	553214	300605	서울 용산구
+녹다메이크업	c70	315223	292570	광주 동구
+녹다카페	c60	546886	293712	서울 관악구
+농푸꼬지기	f80	558081	304836	서울 동대문구
+누리마을감자탕 동아대부민점	f60	310461	502030	부산 중구
+다기야 석금산점	f60	331070	502445	경남 양산
+닷 Dot	c80	555130	304731	서울 성동구
+더착한커피 동아대점	c70	311304	496488	부산 사하구
+도나티베이커리 donaughty bakery	c50	555031	291871	서울 마포구
+도너스데이 DONAS DAY	f70	529160	312637	경기 용인
+도니버거 DoniBurger	f70	550639	270849	인천 부평구
+도도관광호텔 HOTEL DODO	h70	552002	291222	서울 영등포구
+도로시 Cafe Dorothy	c60	585668	278555	경기 파주
+도로시커피 Dorothy.c 부산온천천맛집	f80	319205	510032	부산 동래구
+도미노피자 Domino's	f70	533194	312146	경기 용인
+도미노피자 Domino's Pizza	f70	554695	312663	서울 강동구
+도미노피자 Domino's Pizza	f70	564407	292130	서울 은평구
+도산트 DOSSANT	c70	384811	315446	전북 전주
+도산포차 l Dosan Pocha	f90	552648	303893	서울 강남구
+도스마스 Dos mas	f70	555839	304040	서울 성동구
+도야진가 Doyajinga	f90	549969	299901	서울 서초구
+도우 DOUGH	c80	382190	314899	전북 전주
+도운,The Dowoon	m90	552104	302891	서울 강남구
+도프커피 doap	c90	548296	359161	경기 양평
+돈신당 Donsindang	f60	382336	462431	대구 대구
+돌고래 횟집 Dolgore	f50	315658	512487	부산 수영구
+돌피노, Port Dolfino	f60	382598	462215	대구 수성구
+돔:베 DOMBE	f80	571639	276208	경기 파주
+동래이층 비스트로 레스토랑 dongnae2f	f90	320674	508184	부산 동래구
+동베이 Dongbei	f70	557075	297510	서울 종로구
+동부레저파크 DongBu LeisurePark	s70	281518	462403	경남 거제
+동설 Dong-Seol	f70	542979	313900	경기 성남
+동아	f80	382105	464016	대구 수성구
+동아 약수하이츠아파트	s80	555455	301475	서울 중구
+동아 풍천장어	f80	554945	287798	서울 양천구
+동아 호텔	h80	575361	489503	강원 강릉
+동아골뱅이	f70	556297	299178	서울 중구
+동아그린프라자	m70	554923	287746	서울 강서구
+동아낙지마당	f70	536805	273079	경기 시흥
+동아냉면	f72	555626	292396	서울 마포구
+동아냉면	f73	553399	299219	서울 용산구
+동아냉면	f73	554512	294924	서울 마포구
+동아냉면	m94	554449	296945	서울 용산구
+동아대학교 박물관	s92	310485	501940	부산 중구
+동아루	f60	412014	434895	경북 구미
+동아리	f60	559541	301627	서울 성북구
+동아리	f75	556274	297842	서울 중구
+동아리	f75	556748	296979	서울 중구
+동아리	f85	556712	298061	서울 중구
+동아리대방서현점	f70	318302	281755	광주 광산구
+동아리조트	h70	453093	233250	충남 태안
+동아리즉석떡볶이	f90	527680	304407	경기 수원
+동아무침회	f60	386223	456959	대구 서구
+동아문구	m80	548801	313172	서울 송파구
+동아반점	f80	556197	297319	서울 중구
+동아백화점	m70	386594	459196	대구 중구
+동아백화점 구미점	m70	411964	434840	경북 구미
+동아분식	f50	311302	496574	부산 사하구
+동아분식	f80	553003	291983	서울 영등포구
+동아비빔국수	f70	530815	281561	경기 안산
+동아빌라트1	s50	549508	301942	서울 서초구
+동아서점	m70	620101	458082	강원 속초
+동아서점 영등점	m50	395610	297051	전북 익산
+동아솔레시티	s90	531469	311313	경기 용인
+동아쇼핑센타	m60	437539	332085	대전 유성구
+동아수산	f40	386878	311796	전북 전주
+동아스포츠센터	s80	572518	305389	경기 의정부
+동아스포츠센터	s90	382601	462940	대구 수성구
+동아식당	f70	552645	303751	서울 강남구
+동아식당	f90	320906	346832	전남 구례
+동아식당	f90	387103	459893	대구 중구
+동아아울렛	m70	393318	454922	대구 북구
+동아에코빌	s50	560787	304542	서울 성북구
+동아유통	m50	434121	345122	대전 동구
+동아전복	f70	386854	458694	대구 중구
+동아청솔아파트	s50	565730	304829	서울 도봉구
+동해초장집 Donghea	f60	353720	531699	울산 남구
+두레 식당 Doure Restaurant	f80	496061	304340	경기 평택
+두소녀 Do So Nyeo	c70	315839	511741	부산 수영구
+두호텔 Doohotel	h90	619649	458169	강원 속초
+둠칫커피바 doomchit coffeebar	c70	553962	308858	서울 광진구
+드렁큰 정글	f70	554924	291866	서울 마포구
+디오니 동탄 Diony Dongtan	m70	520734	309420	경기 화성
+복순도가 F1963	f80	317687	511495	부산 수영구
+복순도가 F1963	f80	317960	507600	부산 수영구
+살롱드도화 Salon De Dohwa	c80	553813	294682	서울 마포구
+생마차	f70	520571	307330	경기 화성
+생마차	f70	548569	298085	서울 동작구
+생마차	f70	549881	306843	서울 강남구
+생마차	f70	550138	302521	서울 서초구
+생마차	f70	553885	308514	서울 광진구
+생마차	f70	556328	319131	경기 하남
+생마차	f70	556965	298721	서울 종로구
+생마차	f70	565586	306532	서울 노원구
+생마차	f72	526559	303207	경기 수원
+생마차	f72	551075	288925	서울 영등포구
+생마차	f72	554779	291943	서울 마포구
+생마차	f72	555951	283727	서울 강서구
+생마차	f73	552677	286080	서울 양천구
+생마차	f73	555288	285128	서울 강서구
+생마차 광주동명점	f80	314864	292257	광주 동구
+생마차 수원역점	f90	526794	300294	경기 수원
+생마차 제주일도점	f70	150297	254267	제주 서귀포
+생마차 한양대점	f70	555892	304007	서울 성동구
+생마차 홍대입구역점	f70	555663	292595	서울 마포구
+샤르망드도사-Charmant de dosa	c50	621136	458944	강원 속초
+서신동 생마차	f70	383648	310906	전북 전주
+썬라이즈인 동대문 Sunrise Inn Dongdaemun	h70	557567	302199	서울 종로구
+양민회관	c50	554608	298483	서울 용산구
+옆집	f70	551936	292873	서울 영등포구
+옆집땡초떡볶이 중동점	f50	550467	276722	경기 부천
+옆집떡볶이	f70	553054	284856	서울 강서구
+옆집오빠커피	c50	318874	469378	경남 창원
+예스24 중고매장 수영 F1963점	m70	317700	511518	부산 해운대구
+오니기리 동아리	f72	556857	297006	서울 종로구
+오니기리 동아리	f72	557263	297439	서울 종로구
+응봉리버그린 동아아파트	s50	555297	303741	서울 성동구
+이두림 Lee Do Rim	c70	557964	297137	서울 종로구
+이잌 Gye Dong	f80	557917	298650	서울 종로구
+이태원 동아냉면	s90	553358	300324	서울 용산구
+장자도호떡마을	f70	381189	239825	전북 군산
+장자마을금호베스트빌1차아파트	s60	558656	313349	경기 구리
+장자못호수공원	s90	558914	313432	경기 구리
+장자방	c50	399111	304969	전북 익산
+장자산 장산봉	s80	311713	512031	부산 남구
+장자호수공원	s83	557319	313541	경기 구리
+장자호수공원	s93	558509	314188	경기 구리
+정글 게스트하우스	h70	145294	230804	제주
+정글낚시카페	c50	551360	310860	서울 송파구
+정글독	c70	548187	292980	서울 관악구
+정글돼지	f80	353452	533662	울산 남구
+정글바베큐	f60	541720	265738	인천 연수구
+정글바베큐	f80	546320	303687	서울 서초구
+정글반	c80	565172	311318	경기 남양주
+정글밥	f50	482587	462028	경북 영주
+정글비	c90	308161	490333	부산 강서구
+정글수산	f80	481182	258401	서울 용산구
+정글시티	f70	552496	287390	서울 양천구
+정글애갑오징어	f9x	545400	270263	인천 남동구
+정글애갑오징어-부천	f82	549890	278301	경기 부천
+정글애갑오징어-부천	f92	550428	280547	경기 부천
+정글카페	c80	478849	248305	충남 서산
+정글키친	f80	549865	360407	경기 양평
+정글포차	f72	553288	300569	서울 용산구
+정글포차	f80	557445	303040	서울 동대문구
+정글포차	f82	553475	299593	서울 용산구
+정글환타지	f50	589544	319511	경기 포천
+주구장창 석쇠불판 동아대부민점	f80	310256	501963	부산 서구
+중일가든	f90	554747	310748	서울 광진구
+중일회관	f70	556416	298357	서울 중구
+쭈꾸미도사 동아대점	f50	311222	496352	부산 사하구
+청래화	f80	563671	287410	경기 고양
+칭하이	f80	543235	312869	경기 성남
+칭하이	f90	548546	302015	서울 서초구
+카페도화 연무대점 Cafe Dohwa Yeonmudae	c90	528782	302367	경기 수원
+카페베네 동아대병원점	c60	311934	501617	부산 중구
+카페베네 동아대부민점	c80	310626	502036	부산 중구
+크래프톤 정글캠퍼스	s70	526973	320783	경기 용인
+클라란스 동아백화점수성점	m60	382122	464063	대구 수성구
+클라크어학원 동아대점	s80	311356	496610	부산 사하구
+킨포크도산 Kinfolk Dosan	s70	552596	303557	서울 강남구
+킴스클럽 동아수성점	c70	382110	464039	대구 수성구
+킹 오브 이스케이프	s60	403787	536626	경북 포항
+투썸플레이스 동아대	c50	311141	496508	부산 사하구
+풍인골프아카데미	s50	148204	249881	제주 청주
+피코로도노 Piccolo Dono	f70	322679	487408	경남 김해
+현죽 부산 동아대병원점	f80	312044	501820	부산 서구
+형가네콩나물국밥	f70	527403	309102	경기 용인
+형가원보쌈족발	f70	547720	298105	서울 동작구

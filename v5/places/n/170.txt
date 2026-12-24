@@ -1,0 +1,27 @@
+Cafe EO	c60	461155	334923	충북 청주
+EOE Seoul	c70	557943	298473	서울 종로구
+EOEOHWA	f70	552413	304082	서울 강남구
+Eocheon Station	t70	524972	290917	경기 화성
+Eongttopokpo	s50	126895	249999	제주 서귀포
+Eonkwan Thai Restaurant	f70	372845	444581	대구 대구
+Eoraebawisan	s60	504861	355360	충북 이천
+Eoreumgol	s70	349993	475001	경남 밀양
+Eorini-gongwon	s62	534611	292529	경기 군포
+Eorini-gongwon	s62	536139	292055	경기 군포
+Eorini-gongwon	s70	525616	307554	경기 수원
+Eorini-gongwon	s70	539083	296890	경기 안양
+Eoseungsaengak Trail	s60	139658	248910	제주
+G1클라이밍	c70	315896	281175	광주 광산구
+Goraesa Eomuk	f73	310173	502624	부산 중구
+Goraesa Eomuk	f83	309897	502915	부산 중구
+Goraesa Eomuk	f83	309911	500899	부산 사하구
+Gourmet Eo	f50	552534	304603	서울 강남구
+Haeundae Eonyang Bulgogi	f80	316199	516059	부산 해운대구
+Han gill gang eop	m50	481291	306705	충남 아산
+Mega MGC Coffee Yongin Eonnam	c70	529366	312073	경기 용인
+Poong Chun Jang Eo	f60	555961	292162	서울 마포구
+Ristorante Eo	f70	552608	292790	서울 영등포구
+Sokcho Sutbul Saengseon Gui Eos	f70	621133	459406	강원 속초
+Trey Lorenz. cafe G12	c50	550497	300108	서울 서초구
+갤러리카페 G1	c60	548535	301623	서울 서초구
+오장동 함흥면 옥숯불갈비	f70	341731	339591	전북 남원

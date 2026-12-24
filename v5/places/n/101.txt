@@ -1,0 +1,2130 @@
+11 chesterfield way	f90	384746	520499	경북 경주
+12 Chair	f80	553394	299201	서울 용산구
+37.5 삼송	f70	563003	282519	경기 고양
+72420 Chili Saigon	f50	550746	295966	서울 동작구
+A Twosome Place Chungbuk.univ	c90	463377	345981	충북 청주
+Aiden by Best Western Cheongdam	h90	552004	303045	서울 강남구
+Aile chocolat	f70	310280	502973	부산 중구
+Alain Ducasse Chocolat	f70	569626	489240	강원 강릉
+Alice Cheongdam	f90	552665	304096	서울 강남구
+Alien Chicken	f70	552687	296455	서울 용산구
+All That Cheese	f70	555422	318681	서울 강동구
+Allday Christmas	c80	533296	304992	경기 용인
+Ama Chewy Chocolate	f70	146261	232666	제주
+American Chinese Jeffrey's Wok	f60	549285	298855	서울 서초구
+Ancien Chocolaterie	f90	557752	298667	서울 종로구
+Art Chosun Space	s70	556786	297578	서울 중구
+Arthouse yeon chung	s60	558164	297108	서울 종로구
+Artistro ChaeWoon	s60	556972	292980	서울 서대문구
+August 15 Charcoal Grill	f60	409249	435574	경북 구미
+August 8 Chicken	f70	554721	295242	서울 마포구
+August Chicken	f70	555624	303911	서울 성동구
+August Chicken	f80	548640	299464	서울 서초구
+Avek Cheri	f70	551122	309753	서울 송파구
+Avèk Chéri	f70	553704	300053	서울 용산구
+BAKE CHEESE TART	f70	550523	300404	서울 서초구
+BAKE Cheese Tart	f80	539238	311198	경기 성남
+BBQ Chichen & Beer	f70	551887	302263	서울 강남구
+BBQ Chicken	f60	547113	516431	강원 삼척
+BBQ Chicken	f70	316108	516119	부산 해운대구
+BBQ Chicken	f70	363175	247038	전북 부안
+BBQ Chicken	f70	487011	288387	충남 아산
+BBQ Chicken	f90	548575	312066	서울 송파구
+BBQ Chicken & Beer	f70	550352	302165	서울 서초구
+BBQ Chicken & Beer	f72	556217	298235	서울 중구
+BBQ Chicken & Beer	f80	553795	307252	서울 광진구
+BBQ Chicken & Beer	f92	556586	300655	서울 중구
+BBQ Chicken Jeju Samhwa Branch	f50	151722	258829	제주
+BBQ Chicken and Beer	f90	310759	503683	부산 중구
+BBQ Chicken and Beer	f90	555618	292448	서울 마포구
+BBQ Chicken 북정점	f70	336151	504789	경남 양산
+BBQ Chicken 천안휴게소	f50	473049	326388	충남 천안
+BBQ Chiken&Beer	f80	552567	291984	서울 영등포구
+BBQ Chungju Angseong Branch	f50	510768	375339	충북 충주
+BBQ chicken 강남	f50	550083	302750	서울 강남구
+BBQ 수락산점	f70	567665	305466	서울 노원구
+BHC CHICKEN	f70	546530	264505	인천 미추홀구
+BHC Chicken	f50	399010	439843	경북 칠곡
+BHC Chicken	f60	330182	397443	경남 산청
+BHC Chicken	f70	477334	306880	충남 아산
+BHC Chicken	f72	550419	305476	서울 강남구
+BHC Chicken	f72	553614	297178	서울 용산구
+BHC Chicken	f80	555276	285253	서울 강서구
+BHC Chicken	f82	551430	310954	서울 송파구
+BHC Chicken	f92	551743	310343	서울 송파구
+BHC Chicken Beer Plate	f60	564636	368224	강원 홍천
+BHC Chicken Beer Plate	f70	556206	297473	서울 중구
+BHC Chicken Eumseong Daeso Branch	f60	496883	348578	충북 음성
+BHC Chicken Haeundae Marina	f70	315885	514330	부산 해운대구
+BHC Chicken Hongdae Seogyo	f70	555391	292086	서울 마포구
+BHC Chicken and Pizza	f60	564509	468223	강원 평창
+BHC Chicken 성덕점	f50	575529	492059	강원 강릉
+BHC Chicken 압구정로데오점	f60	552531	303877	서울 강남구
+BHC Chicken 이도점	f70	149086	254398	제주 서귀포
+BOME CheongDam	f70	556551	302279	서울 중구
+BRAVO chicken&pizza 청주성안길점	f50	463729	348981	충북 청주
+BSJ CHICKEN	f70	555392	292265	서울 마포구
+Back In The Church	f70	603010	310792	경기 연천
+Bao Chai	f80	556586	298873	서울 중구
+Bar Chapter One	f90	552266	302115	서울 강남구
+Bar Chaser	f80	539088	295479	경기 안양
+Bar House Cheongdam	f90	552454	304149	서울 강남구
+Barista Cha Hyun Soo	c70	554582	297745	서울 용산구
+Bean Chouette	c80	564348	262424	경기 김포
+Bee Cheng Hiang	m70	556486	298116	서울 중구
+Belair Cheongdam 벨레어 청담	f80	552420	304197	서울 강남구
+Best Louis Hamilton Hotel Changwon	h90	321955	468072	경남 창원
+Bobo China	f80	556581	301945	서울 중구
+Bok Chicken	f60	561033	299433	서울 성북구
+Bokrok Chinese restaurant	f60	549898	303450	서울 강남구
+Bon Porridge Cheonan	f70	484107	310313	충남 천안
+Bong-ee Chicken	f70	520689	309839	경기 화성
+Boston Chamber	c70	552130	302499	서울 강남구
+Brown Cherry	c70	557380	291917	서울 서대문구
+Bsj Chicken & Wok	f70	556087	298434	서울 중구
+Bubble Chemistry	f60	562681	330151	경기 남양주
+Bukchang Chicken	f70	556349	297770	서울 중구
+Bun Cha Ra Boom	f42	549201	303181	서울 강남구
+Bun Cha Ra Boom	f72	539258	311208	경기 성남
+Bun Cha Ra Boom	f72	550036	302490	서울 서초구
+Bun Cha Ra Boom	f82	536738	310781	경기 성남
+Busan Children's Grand Park	s60	318463	504353	부산 부산진구
+Busan Chinatown	f70	311383	503841	부산 동구
+C27 Cheesecake &Coffee	c70	535763	270642	경기 시흥
+C27 cheesecake&coffee	c50	547783	288867	서울 금천구
+CAFE CHOY	c70	316619	465838	경남 창원
+CENTRAL Chinese pub	f50	553684	300002	서울 용산구
+CGV Cheongdam Cinecity	s90	552284	303701	서울 강남구
+CH 1985	m90	552517	292600	서울 영등포구
+CH 1985	s70	386576	458488	대구 중구
+CH Coffee House	c90	467899	284468	충남 예산
+CHA'cha coffe house	f70	534554	294400	경기 군포
+CHACHA	f72	556492	298742	서울 중구
+CHAGEE	c72	549899	302660	서울 서초구
+CHAGEE	c7x	556468	297658	서울 중구
+CHAGEE Yeoksam	c70	550168	303907	서울 강남구
+CHAI 797	f70	552224	292558	서울 영등포구
+CHAI 797 PLUS	f70	553854	307333	서울 광진구
+CHAI 797 plus	f70	566807	275092	경기 고양
+CHAI797	f70	499141	308575	경기 평택
+CHAI797	f75	557083	298122	서울 종로구
+CHAI797Plus	f70	555586	293580	서울 서대문구
+CHANEL FRAGRANCE & BEAUTY	m90	566036	277218	경기 고양
+CHANG CLUB	f70	301514	271510	전남 나주
+CHANG GO Jazz PUB	s90	549484	272337	인천 부평구
+CHARARI	f50	552648	303889	서울 강남구
+CHARLIE‘S CAFE	c70	550918	305663	서울 강남구
+CHARLOTTE Lounge	f70	551393	310484	서울 송파구
+CHA’S CAFE	c80	460403	329143	세종 청주
+CHEEBUCK	f80	555942	292438	서울 마포구
+CHEZ SIMON	f80	558331	298193	서울 종로구
+CHIARO Gelateria	f60	556721	296415	서울 중구
+CHIBA	f7x	547948	287893	서울 금천구
+CHILDISH	f70	554048	306159	서울 성동구
+CHINA TOWN	f8x	553097	292306	서울 영등포구
+CHITTA BAGEL BAKERY	f70	573695	306799	경기 의정부
+CHOCO SUP	f70	319250	408033	경남 진주
+CHOI & CHOI Gallery	s80	563180	323405	경기 남양주
+CHOI espresso coffee shop	c70	551122	291406	서울 영등포구
+CHOPPY-kr	f80	435789	334634	대전 유성구
+CHOÉ & KIM Gallery	s50	549461	248836	인천 중구
+CHUKA	f50	552640	303659	서울 강남구
+CHURRO 101	c80	558429	298187	서울 종로구
+CHURRO 101	f72	555642	304033	서울 성동구
+CHUTEDE	c70	315805	512763	부산 수영구
+CREAM CHIC	c70	556439	298354	서울 중구
+Cafe C.HILL	c90	145030	245319	제주
+Cafe Changee	c70	553914	306324	서울 광진구
+Cafe Cheobangjeon	f92	587256	371883	강원 춘천
+Cafe Cheobangjeon	f92	587743	372765	강원 춘천
+Cafe Cherbourge 백수해안도로	c80	334967	238753	전남 영광
+Cafe Chez Nous	c70	550777	306368	서울 강남구
+Cafe Chloe	c70	554062	309417	서울 광진구
+Cafe De Mon Chouchou	f70	550974	304288	서울 강남구
+Cafe Lisian 3호점	c60	370041	389771	경남 거창
+Cafe Next Chapter 넥스트챕터	c60	317960	507600	부산 부산진구
+Cafe chois	c70	538323	295200	경기 안양
+Cakery Chou	c50	550985	301865	서울 강남구
+Calfoni Chicken&beer	f70	520961	306625	경기 화성
+Camp Casey Crack Chicken	f70	591647	305814	경기 동두천
+Casa Churro	f70	554586	298317	서울 용산구
+Casa Di Chacha	c70	527923	344289	경기 이천
+Casa Di Chef	f90	557920	297049	서울 종로구
+Ch'anamdong-gol	s60	415424	369601	
+Ch'ilbatchae-gul	s70	539176	511954	삼척
+Ch'ilbo-san	s70	465090	535360	
+Ch'ilgapsan-doripkongwŏn	s70	441020	287071	충남 청양
+Ch'ilgapsan-doripkongwŏn	s70	442090	291090	충남 청양
+Ch'ilsimni-gul	s70	536862	464433	강원 정선
+Ch'immu	s60	531770	430750	
+Ch'o-bong	s60	551530	682741	경북 울릉
+Ch'oae-sŏm	s70	306750	463889	경남 창원
+Ch'orae-bong	s70	390170	474329	대구 동구
+Ch'orak-to	s60	498333	251666	당진
+Ch'oran-do	s70	288056	216833	
+Ch'u-san	s70	385019	424523	
+Ch'ugyung-bong	s70	430970	278059	
+Ch'ujinamu-gol	s70	425689	358305	
+Ch'unŭi-san	s70	551222	278999	경기 부천
+Ch'wigae-gogae	s70	472356	240653	충남 서산
+Ch'ŏl-san	s60	293153	326897	순천
+Ch'ŏnch'uk-san	s70	493090	529830	
+Ch'ŏngbyŏk-san	s70	439416	381895	
+Ch'ŏnjam-san	s60	379758	306419	전북 전주
+Ch'ŏnjang-bong	s60	380830	308182	전북 전주
+Ch'ŏnje-bong	s70	438420	471661	
+Ch'ŏnma-san	s70	530778	468562	
+Ch'ŏnma-san	s70	567860	260780	경기 김포
+Ch4알콜뉴스	f80	589226	305341	경기 동두천
+Cha Chai Thé	f70	553536	300102	서울 용산구
+Cha Masineun Tteul	f50	558261	298140	서울 종로구
+Cha R	f64	551259	310254	서울 송파구
+Cha R	f72	556551	282885	서울 강서구
+Cha R	f76	550287	304221	서울 강남구
+Cha R	f76	556476	299084	서울 중구
+Cha R	f85	539395	310890	경기 성남
+Cha R	f93	539764	311359	경기 성남
+Cha R	f96	550376	300542	서울 서초구
+Cha R 용산점	f90	552884	296860	서울 용산구
+Cha Sun Cheak	c70	552555	303863	서울 강남구
+Cha Sun Cheak 포레스트원	c70	315469	512000	부산 수영구
+Cha Tra Mue	c70	562668	285819	경기 고양
+Cha Yam	c70	558295	305340	서울 동대문구
+Cha'R	f72	551760	290282	서울 영등포구
+Cha'r	f70	313284	287621	광주 서구
+ChaCha	c80	148597	248824	제주 청주
+ChaPanda	c70	554109	307085	서울 광진구
+ChaPanda	c70	555799	294591	서울 서대문구
+ChaPanda	c72	549906	305193	서울 강남구
+ChaPanda	c72	550293	302625	서울 강남구
+Chabaekdo Busan Haeundae Branch	c70	316141	516120	부산 해운대구
+Chacafe	f70	456792	472181	경북 안동
+Chacha	f50	557925	305244	서울 동대문구
+Chacha Coffee Co	c70	332678	500724	경남 양산
+Chacha Kitchenware	m70	556141	298432	서울 중구
+Chadamjeong	c70	544457	270494	인천 남동구
+Chade	s70	532937	272382	경기 시흥
+Chadol 49	f80	548506	304344	서울 강남구
+Chadolpoong	f80	555599	292380	서울 마포구
+Chadong Jo	c50	575130	335976	경기 가평
+Chadŏk-san	s70	539719	429136	
+Chaedamhwa	f70	554388	294762	서울 마포구
+Chaek Out Books	m80	436926	333712	대전 유성구
+Chaeng-do	s70	308167	456250	경남 창원
+Chaesundang	f80	556444	298340	서울 중구
+Chaeum Cakeshop	f70	550725	288468	서울 구로구
+Chaeum158	c50	321011	289140	광주 북구
+Chaeun-myeon	s70	415798	305376	논산
+Chag.oB	f70	551547	311396	서울 송파구
+Chaghandwaeji	f50	463628	348790	충북 청주
+Chagot'i-gol	s70	429777	360053	충북 옥천
+Chagwido	s70	131137	214866	
+Chagŭndallangswi	s70	147472	283083	제주
+Chagŭnsol-sŏm	s70	233667	247694	
+Chahu-san	s70	542518	483659	
+Chai	f9x	386673	459710	대구 중구
+Chai 797	f70	550924	306084	서울 강남구
+Chai 797	f80	315650	505607	부산 부산진구
+Chai 797 Plus	f70	549899	285846	서울 구로구
+Chai 797 Plus	f90	556370	280370	서울 강서구
+Chai797	f70	528777	299267	경기 수원
+Chai797	f70	537975	266083	인천 연수구
+Chai797	f75	556754	298856	서울 중구
+Chai797	f75	556848	297784	서울 중구
+Chai797	f80	560838	302867	서울 성북구
+Chai797	f92	551351	310309	서울 송파구
+Chai797 Plus	f70	556852	300773	서울 중구
+Chai797 광화문점	f90	557300	297436	서울 종로구
+Chai797 이태원점	f90	553848	300205	서울 용산구
+Chaihnang Chinese Restaurant	f90	495851	304582	경기 평택
+Chailin	f90	551457	305328	서울 강남구
+Chains Coffee	c70	449579	326510	세종 연기
+Chajin-gol	s60	271766	305808	
+Chak Han Pig Self Cafe	c80	315502	506158	부산 부산진구
+Chak Han Pig Self Cafe	f80	555844	293877	서울 마포구
+Chakhan Jeju Mackerel	f70	151443	253033	제주 서귀포
+Chakra Authentic Indian Restaurant	f90	553448	300967	서울 용산구
+Chakraa	f52	553497	299471	서울 용산구
+Chakraa Indian Restaurant	f72	525899	305760	경기 수원
+Chakraa Indian Restaurant	f82	524680	305365	경기 수원
+Chakyoung	f80	315859	517499	부산 해운대구
+Chally Coffee	c40	296968	352247	전남 순천
+Chamber Barbershop Seoul	s90	555992	290270	서울 마포구
+Chamber Coffee	c70	553869	296898	서울 용산구
+Chamberry	f90	550741	304539	서울 강남구
+Chambit Hall	h50	385079	312636	전북 전주
+Chamelo Coffee Roasters	f60	433548	334006	대전 유성구
+Chamjin-do	s70	541806	241389	인천 중구
+Champ Coffee	c70	548970	302222	서울 서초구
+Champ Coffee	c70	553964	305572	서울 성동구
+Champ Coffee	c72	553119	300176	서울 용산구
+Champ Coffee	c72	553940	296765	서울 용산구
+Champ Coffee 2nd Workroom	c80	553249	299281	서울 용산구
+Champa	f70	520985	306692	경기 화성
+Champion	h8x	150917	251946	제주 서귀포
+Champion 1250	s50	564657	289368	경기 고양
+Champion 1250	s80	524532	306168	경기 수원
+Champion 1250	s90	552870	296371	서울 용산구
+Champlus+ food&shopping	f50	548792	253634	인천 중구
+Chamsaegol	s70	503890	485819	
+Chamsuchgol	f60	556447	298259	서울 중구
+Chan	f85	550773	311121	서울 송파구
+Chan Chan Coffee Roasters	c90	555977	290217	서울 마포구
+Chan's Espresso Bar	c70	551857	288786	서울 영등포구
+Chandler Coffee Bar	c80	433456	333692	대전 유성구
+Chanel 갤러리아백화점 진주점	m50	319671	408238	경남 진주
+Chang 2020 Mart	m70	299762	270555	전남 나주
+Chang Chang Restaurant	f90	557838	301092	서울 종로구
+Chang Surin	f90	554599	297817	서울 용산구
+Chang-do	s7x	279096	345322	
+Chang-san	s70	477740	251839	충남 서산
+Changari-gol	s70	546510	493920	
+Changasil-gol	s70	431306	356960	충북 옥천
+Changbok-san	s70	317528	465833	경남 창원
+Changbong-do	s70	553556	234029	인천
+Changgogae-san	s70	531888	324500	경기 용인
+Changgu-ryŏng	s70	498820	527840	
+Changgun-san	s70	446583	319943	세종
+Changgundae-san	s70	319083	419694	경남 진주
+Changgye-san	s70	255880	313287	
+Changgyeonggung Palace	s80	557880	299499	서울 종로구
+Changhak-san	s70	456150	288779	충남 천안
+Changhŭng-ch'i	s70	276998	448347	통영
+Changja-do	s60	217316	256154	전남 완도
+Changjagol-gogae	s70	484320	226341	
+Changjooland	f80	552507	296018	서울 용산구
+Changko43	f80	549525	302961	서울 강남구
+Changmak-san	s60	289218	435844	경남 통영
+Changmi-san	s70	547590	436056	
+Changnae Shrimp Farm	m70	498245	302406	경기 평택
+Changneung-dong	s70	562861	289162	경기 고양
+Changnyeong	s72	354145	449506	경남 창녕
+Changnyeong Tteokjip	f70	310192	502590	부산 중구
+Changnyeong-eup	s70	352073	451910	경남 창녕
+Changnyeong-gun	s70	350822	449020	경남 창녕
+Changpoga	f70	552448	302673	서울 강남구
+Changpyeong-myeon	s70	322808	301434	전남 담양
+Changsa-do	s70	270972	456139	통영
+Changsan-do	s70	264222	215527	신안
+Changsin Station	t70	557944	301528	서울 종로구
+Changsin-dong	s60	557615	301241	서울 종로구
+Changsu	s70	364706	351635	전북 장수
+Changsu-myeon	s70	601975	317570	경기 포천
+Changttuk-san	s70	370425	426707	경북 고령
+Changwon Marine Park	s90	309018	472056	경남 창원
+Changwon Sangnamdong Jeta	h60	322307	468430	경남 창원
+Chanyang House	f70	557283	299031	서울 종로구
+Chan’s Kitchen	f60	562445	283891	경기 고양
+Chaobella	f82	288865	469361	경남 거제
+Chaobella	f82	289119	469312	경남 거제
+Chaok-san	s70	401150	514384	경북 영천
+Chaon	f70	550469	277716	경기 부천
+Chaoul	s70	527972	209084	인천
+Chap'uji-jae	s70	265611	292165	전남 장흥
+Chapanda	c70	553334	300581	서울 용산구
+Chapanda	c70	556215	298573	서울 중구
+Chapeau Blanc	f70	559292	300232	서울 성북구
+Chapter II	s80	556022	292122	서울 마포구
+Chapter1 edit	m90	551540	301701	서울 서초구
+ChapterThree	f80	552736	304116	서울 강남구
+Chapumjib	c90	552446	296479	서울 용산구
+Chap’s 챕스	f70	554764	292131	서울 마포구
+Charcoal Dakgalbi	f50	549503	249025	인천 중구
+Charing Cross 84 채링크로스 84번지	f70	528760	305691	경기 수원
+Charlee Coffee	c80	549674	300027	서울 서초구
+Charles Charcoal Fire Roll	f80	555717	292200	서울 마포구
+Charles H	f90	557052	297545	서울 종로구
+Charleys Cheesesteaks	f90	499002	294009	경기 평택
+Charleys Cheesesteaks	f90	514994	307981	경기 오산
+Charleys Cheesesteaks	f90	557142	297589	서울 종로구
+Charleys Cheesesteaks	f90	592028	306065	경기 동두천
+Charlie's Burger	f70	536866	311218	경기 성남
+Charlie's Grocery	m90	554031	298683	서울 용산구
+Charlotte Cinema	s70	551350	310422	서울 송파구
+Charlotte Cinema	s80	556408	298158	서울 중구
+Charlotte Theatre Jamsil	s60	556132	297607	서울 중구
+Charm Hotel	h70	555801	294392	서울 마포구
+Charmant Hotel	h80	280424	242663	전남 목포
+Charr	f90	555445	292122	서울 마포구
+Chase Lounge	f60	508143	305138	경기 평택
+Chason Hotel	h80	125285	251019	제주 서귀포
+Chateau Chocolat	f72	557899	297156	서울 종로구
+Chateau Chocolate	f80	557490	299081	서울 종로구
+Chatime 차타임	c50	386762	459673	대구 중구
+Chatser	c50	436089	325040	충남 공주
+Chawol	f70	315666	506599	부산 부산진구
+Chayam	c70	549903	306110	서울 강남구
+Chayhana	f90	433788	345267	대전 동구
+Chayŏng-jae	s70	516350	459800	강원 영월
+Che Bar	f70	554537	298518	서울 용산구
+Chean-kogae	s70	268639	268362	
+Cheating Day	f90	382019	313810	전북 전주
+Chebong-san	s70	540777	360278	경기 여주
+Chebu-do	s70	517081	262416	경기 화성
+Chebu-haesuyokchang	s70	516694	261777	경기 화성
+Check Ai 002	f80	319296	411886	경남 진주
+Check Inn Hotel	h90	151635	252782	제주 서귀포
+Check-in Counter C	t70	544906	245283	인천 영종구
+Checkertails	f70	508255	303554	경기 평택
+Cheerful Tiger	f70	563845	302768	서울 강북구
+Cheers Premium Res Pub	f50	520775	306392	경기 화성
+Cheerstester	c60	558616	300152	서울 종로구
+Cheerstester	c70	551483	301598	서울 강남구
+Cheese & Dough	f70	549022	300623	서울 서초구
+Cheese Flo	f90	553696	299943	서울 용산구
+Cheese Forest	f80	554104	304935	서울 성동구
+Cheese Room X Tasting Room	f90	551421	310478	서울 송파구
+Cheese Wave	f50	556358	297820	서울 중구
+Cheesus	f80	146842	277404	제주
+Chef CHO BOULANGERIE PÂTISSERIE	f70	551943	289280	서울 영등포구
+Chef K Wine Bistro	f80	581714	309737	경기 양주
+Chef K 이탈리안 포차	f90	558090	308859	서울 중랑구
+Chef Lee	f60	318444	510955	부산 연제구
+Chef Lee	f90	315970	515397	부산 해운대구
+Chef Short Ribs Soup Hallasan Pork	f50	549357	249174	인천 중구
+Chef's Kitchen	c72	546503	238552	인천 중구
+Chef's Noodles and Beef Soup	f80	551275	305997	서울 강남구
+Chef's Palette	f50	550506	302732	서울 강남구
+Chef's Tavolo	f60	298977	247104	전남 무안
+Chefflé	f70	552632	292873	서울 영등포구
+Cheftaionr	f90	553690	299462	서울 용산구
+Chef’s Aidul	f70	552368	289645	서울 영등포구
+Chef’s Kitchen	f70	274248	375499	전남 여수
+Chef’s Kitchen	f70	497751	436243	충북 단양
+Chef’s Kitchen	f70	547107	516449	강원 삼척
+Chef’s Kitchen	f70	621089	449929	강원 고성
+Chef’s Kitchen	f72	546576	239067	인천 중구
+Chef’s Kitchen	f90	566213	275110	경기 고양
+Chef’s Kitchen@Sol Beach	f70	239994	232843	전남 진도
+Cheil Jemyunso	f70	555110	298851	서울 용산구
+Cheju-do	s70	136667	253334	제주 서귀포
+Cheleuni	f80	520657	307320	경기 화성
+Chellina	c80	556524	305546	서울 동대문구
+Chengna International City Station	t70	555633	262454	인천 서구
+Chenongdam WOOHOO	f60	552587	304116	서울 강남구
+Cheolgiwa Jeon	f80	385657	310500	전북 전주
+Cheolma-myeon	s70	327862	515234	부산
+Cheolsan-dong	s73	546979	286240	경기 광명
+Cheolsan-dong	s73	548068	286626	서울 금천구
+Cheolsan-dong	s73	548627	286897	서울 금천구
+Cheomseongdae	s83	383473	521903	경북 경주
+Cheomseongdae Chocolate	f90	383881	520620	경북 경주
+Cheomseongdae Pink Muhly	s70	383555	521938	경북 경주
+Cheonan Central Tourist Hotel	h50	482742	314447	충남 천안
+Cheonan Stadium	s80	481872	311515	충남 천안
+Cheonbosan	s60	576390	306670	경기 의정부
+Cheondeung San	s70	254227	327882	
+Cheong Ho	f70	555931	292436	서울 마포구
+Cheong Onchae 헝온해	f70	383758	520876	경북 경주
+Cheong Yeon Jae Hanok Hotel	h80	558044	298575	서울 종로구
+Cheongan-myeon	s70	474623	368143	
+Cheongangogae	s70	520763	367242	경기 여주
+Cheongbuk-myeon	s70	504213	293381	경기 평택
+Cheongbuk-myeon	s70	504726	289911	경기 평택
+Cheongcheon-dong	s70	551575	269389	인천 부평구
+Cheongdaesan	s70	617787	456960	강원 속초
+Cheongdam Bridge	s80	552656	306446	서울 강남구
+Cheongdam Noodle	f70	521182	310313	경기 화성
+Cheongdamdong Manyeo Gimbap	f70	557038	297659	서울 종로구
+Cheongdamyui 청담유이	f70	552180	304267	서울 강남구
+Cheongdeok-myeon	s70	355891	433215	경남 합천
+Cheongdo Wine Tunnel	s60	558375	266017	인천 서구
+Cheongdo-gun	s70	367166	478509	
+Cheongdon-Og	f90	555198	291961	서울 마포구
+Cheonggan Ock	f70	549584	302734	서울 강남구
+Cheongganjeong Pavilion	s50	626441	455833	강원 고성
+Cheonggi-myeon	s70	472218	504111	
+Cheonggye Haus	h80	556923	299863	서울 중구
+Cheonggye-myeon	s70	292829	242757	전남 무안
+Cheonggyecheon	s83	557001	300638	서울 종로구
+Cheonggyecheon Hue	f70	556871	298556	서울 중구
+Cheonggyecheon Stream	s60	556910	297867	서울 중구
+Cheongha-myeon	s70	388424	285059	서울
+Cheongil-myeon	s70	560698	417820	
+Cheongjinok	f80	557169	297942	서울 종로구
+Cheongju Baseball Stadium	s60	463874	347015	충북 청주
+Cheongju Early Printing Museum	s70	464406	347152	충북 청주
+Cheongju International Airport	t80	474566	345901	충북 청주
+Cheongju Jungang Park	s80	463266	348739	충북 청주
+Cheongju-si	s72	463527	346768	충북 청주
+Cheongju-si	s72	463722	348972	충북 청주
+Cheongmyeong Kalguksu	f70	525460	307330	경기 수원
+Cheongmyeong-san	s70	525889	308305	경기 수원
+Cheongna-myeon	s70	440439	265179	충남 보령
+Cheongnamdae	s80	474983	354756	충북 청주
+Cheongnyang-myeon	s70	349604	526905	울산
+Cheongnyang-san	s70	547917	317529	경기 광주
+Cheongnyeonsa	s70	438844	523232	
+Cheongnyong-dong	s70	477778	316103	충남 천안
+Cheongnyong-dong	s70	547941	294582	서울 관악구
+Cheongnyongnopo-dong	s70	328255	507848	부산 금정구
+Cheongok Cave	s80	551741	510983	강원 동해
+Cheongoksan	s70	526000	516500	
+Cheongpa-dong	s70	554500	296999	서울 용산구
+Cheongparang	f90	555382	296639	서울 중구
+Cheongpung-myeon	s70	287295	295297	화순
+Cheongpyeong Dam	s72	571981	343237	경기 가평
+Cheongpyeong Dam	s72	572541	342117	경기 가평
+Cheongpyeong-myeon	s70	573674	341834	경기 가평
+Cheongpyeongsa Temple	s80	597879	381810	춘천
+Cheongpyeongyuwonji	s70	570982	344488	경기 가평
+Cheongsan-myeon	s70	217334	287296	전남 완도
+Cheongsan-myeon	s72	434302	381383	
+Cheongsan-myeon	s72	434442	379592	충북 옥천
+Cheongsapo Bunsik	f70	316063	519259	부산 해운대구
+Cheongsapo Daritdol Observatory	s60	316400	519666	부산 해운대구
+Cheongsapo Daritdol Skywalk	s60	316481	519695	부산 해운대구
+Cheongsapo Ricenoodles	f80	316078	519230	부산 해운대구
+Cheongseong-myeon	s70	432925	372247	
+Cheongseongsan	s70	589472	321834	경기 포천
+Cheongso-myeon	s70	445235	262875	충남 보령
+Cheongsong-gun	s70	443288	505160	경북 청송
+Cheongtong-myeon	s70	399163	481487	경북 영천
+Cheongun-myeon	s70	554542	375175	
+Cheongunhyoja-dong	s70	558182	296963	서울 종로구
+Cheongusan	s70	578330	341701	
+Cheongwadae	s72	558650	297490	서울 종로구
+Cheongwadae Sarangchae	s50	558253	297312	서울 종로구
+Cheongwon-gun	s70	464337	356679	충북 청주
+Cheongyang-gun	s70	444586	284287	충남 청양
+Cheongyeonsan	s70	571940	316019	경기 남양주
+Cheonho Station	t70	553819	312388	서울 강동구
+Cheonho-dong	s60	554353	313779	서울 강동구
+Cheonhwangsan	s70	356000	496999	밀양
+Cheonhyangbu Lamb Skewer & Hot Pot	f70	520979	306422	경기 화성
+Cheonjangsan Mt	s70	561200	306359	서울 노원구
+Cheonjinhaesuyokjang	s70	625844	456000	강원 고성
+Cheonjiyeon Falls	s80	149086	248615	제주 경산
+Cheonjiyeon Waterfall	s80	124705	255459	제주 서귀포
+Cheonjusan	s60	591833	324723	경기 포천
+Cheonmachong	s70	383778	521250	경북 경주
+Cheonmasan	s60	495490	463171	영주
+Cheonmasan	s60	568055	327277	경기 남양주
+Cheonmasan Sculpture Park	s70	308807	501603	부산 서구
+Cheonmyeonok	f70	535807	270536	경기 시흥
+Cheonnyeongak	s70	464170	347173	충북 청주
+Cheonsang Gaok	f70	554156	305730	서울 성동구
+Cheonseongjinseong	s50	303038	481853	부산 강서구
+Cheonsugyo	s50	318483	407687	경남 진주
+Cheontaesan	s72	415349	360546	
+Cheontaesan	s72	415889	360001	
+Cheoram-dong	s70	512237	505959	강원 태백
+Cheorwon Yangpyeong Haejangguk	f70	564760	276119	경기 고양
+Cheorwon-gun	s70	624391	344521	강원 철원
+ChereVile House	h70	555876	293064	서울 마포구
+Chereville Spa Tourist Hotel	h80	546832	353092	경기 양평
+Cherim Holdem Bar	f80	495238	393446	충북 충주
+Cherokee.coffee.house	c90	396452	269955	전북 군산
+Cherry	c70	526568	303600	경기 수원
+Cherry Garden	f70	557321	298597	서울 종로구
+Cherry Tailor	c70	538527	385983	강원 원주
+Cherry Tomato 체리 토마토	c90	383914	461471	대구 수성구
+Chess154	s60	317793	507848	부산 해운대구
+Chestertons Naksan	h80	575819	496265	강원 강릉
+Chew Chew	f70	556263	296661	서울 서대문구
+Chewang-san	s70	568766	478535	강릉
+Chewytie	c50	315659	506696	부산 부산진구
+Cheyuk-gongwon	s70	534694	298251	경기 의왕
+Chez Jumeaux	f60	551191	292157	서울 영등포구
+Chez Laurent	f90	553369	298953	서울 용산구
+Chez Nico 프랑스 분식	f50	547360	296945	서울 관악구
+Chez Nicolas B&B	h70	553083	301086	서울 용산구
+Chez Nous Private Kitchen	f90	553638	298738	서울 용산구
+Chez Simon	f70	554022	299380	서울 용산구
+Chez Simon	f90	555537	291320	서울 마포구
+Chez lui	f50	310311	503414	부산 중구
+Chi Kitchen	f50	554341	298757	서울 용산구
+Chi mc	f60	539386	264120	인천 연수구
+Chi-Town	f70	578605	344899	경기 가평
+Chi-bong	s70	387495	380180	
+Chi-san	s60	399000	427750	경북 성주
+Chiaksan	s60	537169	405050	
+Chiaksan National Park	s60	541286	313615	경기 성남
+Chibong-san	s70	540083	360027	경기 여주
+Chiboyaki Tap	f70	553266	297384	서울 용산구
+Chic:Dang 싴당	f70	528531	301343	경기 수원
+Chicago	f83	553485	299303	서울 용산구
+Chicago Bar and Pizza	f70	315185	466230	경남 창원
+Chicago Pizza	f60	551844	302248	서울 강남구
+Chicago Pizza & Pub	f70	536999	310604	경기 성남
+Chick By Chick	f70	556457	298372	서울 중구
+Chick Gimbap Myeongdong	f70	556304	298565	서울 중구
+Chick Peace	f92	550465	300375	서울 서초구
+Chick Peace	f92	554441	305286	서울 성동구
+Chick Peace Garosugil	f90	551910	302474	서울 강남구
+Chick by chick	f60	549954	302866	서울 강남구
+Chickadee	f70	556723	284017	서울 강서구
+Chicken & Beer	f52	545308	245139	인천 중구
+Chicken & Beer	f82	546653	243428	인천 중구
+Chicken Baengi	f90	555584	292397	서울 마포구
+Chicken Baengi Jongno Myo-dong	f70	557214	299157	서울 종로구
+Chicken Camp	f80	555928	297974	서울 중구
+Chicken Farmers	f70	562347	315281	경기 남양주
+Chicken Holic	f50	589268	305686	경기 동두천
+Chicken In The Kitchen	f90	555517	292923	서울 마포구
+Chicken Storm	f40	309321	503908	부산 중구
+Chicken in the kitchen	f70	557799	297182	서울 종로구
+Chicken noodle restaurant	f70	556118	298299	서울 중구
+Chicken on a Stick	f60	496006	304477	경기 평택
+Chickenism	f70	553327	306879	서울 광진구
+Chickenmania	f80	557440	302058	서울 종로구
+Chicory hotel	h80	552108	299603	서울 용산구
+Chijang-san	s70	520940	482771	강원 정선
+Chijin-do	s70	289139	376640	
+Chikachikashop	c90	554226	304708	서울 성동구
+Chikenism	f70	552827	290670	서울 영등포구
+Chilbo-san	s70	544361	360722	경기 양평
+Chilboksanghoe	c90	564017	302528	서울 도봉구
+Chilbongsan	s70	587123	309315	경기 동두천
+Chilbosan	s70	589472	435555	
+Chilbuk-myeon	s70	335179	453864	
+Children's Grand Park	s82	318154	504934	부산 부산진구
+Children's Grand Park Station	t82	554799	307446	서울 광진구
+Children's Grand Park Station	t82	554821	308109	서울 광진구
+Children's Grand Park, Seoul	s70	554600	307999	서울 광진구
+Children's Hall Station	t70	384510	462400	대구 수성구
+Children's Park	s60	540027	295833	경기 안양
+Chilgama-gol	s70	413780	365550	충북 영동
+Chilgapsan	s63	441337	288429	
+Chilgok-gun	s70	401512	446137	
+Chili's	f92	508324	303624	경기 평택
+Chilis restaurant	f60	508316	303598	경기 평택
+Chiljangsan	s70	503096	339002	경기 안성
+Chill Beer	f60	383727	475343	경북 경산
+Chill Coffee Bar	c70	552867	291965	서울 영등포구
+Chill Coffeebar & Lounge	c60	347999	541521	울산 동구
+Chill Corner Lounge	c70	565349	290006	경기 고양
+Chill Pub	f80	556330	292609	서울 마포구
+Chill coffee	c82	551921	292859	서울 영등포구
+Chillak Mountain	s70	407770	345883	충남 금산
+Chillchillchill	f90	554105	305953	서울 성동구
+Chillhops Brewing Co	f80	553468	298846	서울 용산구
+Chillhops Itaewon Project	f70	553504	298834	서울 용산구
+Chilli GuestHouse	h50	555614	291936	서울 마포구
+Chillin	c60	407791	441280	경북 칠곡
+Chillin	c70	548394	303885	서울 서초구
+Chillin	c90	558218	299937	서울 종로구
+Chillin'31 칠링31	f80	459888	330165	세종 청주
+Chilling Hannam 칠링 한남점	f90	553714	300156	서울 용산구
+Chilling out	f60	544403	270535	인천 남동구
+Chillyang-myeon	s70	257122	282922	
+Chilma-jae	s70	535080	387270	강원 원주
+Chilseong-dong	s70	387668	459640	대구 중구
+Chimac Life	f90	554307	298779	서울 용산구
+Chimasan	s60	511751	377361	충북 충주
+Chimney Mansion	c70	555202	291994	서울 마포구
+Chimney Pub	f70	557671	297418	서울 종로구
+Chimnŏmŏ-gol	s70	435367	362524	충남 옥천
+Chimsan-dong	s73	388437	459551	대구 북구
+Chimsan-dong	s73	388942	458749	대구 북구
+Chimsan-dong	s73	389667	458366	대구 북구
+Chin'gane-gol	s60	410379	364668	충북 영동
+ChinChin iHouse	h70	556400	291861	서울 마포구
+China Garden	f50	576920	269643	경기 파주
+China Gate	f60	547893	261959	인천 중구
+China Gong	f90	436575	338244	대전 서구
+China House	f70	148558	248085	제주 서귀포
+China Moon	f50	520735	306315	경기 화성
+China Plane	f70	552240	292013	서울 영등포구
+China Tang	f80	547711	295882	서울 관악구
+China Town	s63	547653	261930	인천 중구
+China town information	f60	547331	261931	인천 중구
+Chinaplane	f70	554346	304651	서울 성동구
+Chinatown, Davao City	s60	561281	266084	인천 서구
+Chinch'ŏn-gol	s60	429144	355482	충북 옥천
+Chindŭng-san	s70	285583	445194	경남 통영
+Chinee	f80	557245	297610	서울 종로구
+Chinese Club	f50	555501	293592	서울 마포구
+Chinese Hot Pot	f70	548217	295274	서울 관악구
+Chinese cuisine YUELIANG 월량	f90	548456	298341	서울 서초구
+Chingmis-san	s50	481472	226417	충남 태안
+Chingol-san	s70	498472	256944	당진
+Chinguya and Kiyo	f80	311377	504038	부산 동구
+Chinji-do	s70	271361	344379	
+Chinnal-san	s70	443276	321802	세종 공주
+Chinyang-jae	s70	350613	364062	서울 강남구
+Chipotle	f72	550025	302606	서울 강남구
+Chipotle Mexican Grill	f70	550438	300346	서울 서초구
+Chir Chir	f5x	315511	506086	부산 부산진구
+Chir Chir	f82	556464	298395	서울 중구
+Chir Chir Fusion Chicken Factory	f70	556159	298546	서울 중구
+ChirChir 치르치르	f50	535081	310965	경기 성남
+Chiri-san	s72	333694	373056	
+Chiri-sanmaek	s70	332444	370417	
+Chirigol-gogae	s70	544750	341055	
+Chiriki-san	s70	244638	215112	
+Chirumi-san	s70	489056	250916	충남 당진
+Chirun-san	s70	519619	471729	
+Chirwon-myeon	s70	329186	452706	경남 함안
+Chisim-do	s70	281972	475167	거제
+Chisot	f70	550330	303670	서울 강남구
+Chisun Hotel Seoul Myeongdong	h70	556416	299847	서울 중구
+Chisyullaeng	f80	553356	299216	서울 용산구
+Chit'i-gogae	s70	428540	272440	서울 서초구
+ChitChat 칫챗	f90	550697	309486	서울 송파구
+Chiz	f70	543129	313216	경기 성남
+Chloe Guest House	h80	551713	301971	서울 강남구
+Chloris	c9x	555774	293878	서울 마포구
+Chloris Tea & Coffee	c50	464332	342777	충북 청주
+Chloris Tea & Coffee	c70	552188	292567	서울 영등포구
+Chloris Tea & Coffee	c72	551283	305378	서울 강남구
+Chloris Tea & Coffee	c82	550035	303609	서울 강남구
+Chloris Tea Loaf	c60	552470	292597	서울 영등포구
+Chloris Tea Museum	c70	550303	303580	서울 강남구
+Cho Cho Bakeshop	f70	548184	301482	서울 서초구
+Cho-bong	s60	312222	290389	광주 남구
+Cho-do	s7x	269639	405473	경남 남해
+Chobal-sudo	s70	263889	356445	여수
+Chobal-to	s60	263309	356257	여수
+Chochon-myeon	s70	427735	301089	충남 부여
+Choco Barista	c70	555699	292628	서울 마포구
+ChocoMint	h62	580024	363909	강원 춘천
+Chocolat Dj	f92	557440	297060	서울 종로구
+Chocolat dj 쇼콜라디제이	f50	555886	299989	서울 종로구
+Chocolatier Zino	c80	580150	268703	경기 파주
+Chocolatique	f80	556729	292887	서울 마포구
+Chocolatyum	f80	555235	292253	서울 마포구
+Chocomint Resort	f80	579964	364246	강원 춘천
+Chocomint and Sun&Moon Resort	h70	587470	373399	강원 춘천
+Chodang Station	t70	526090	316000	경기 용인
+Chodangmeal	c70	578697	490771	강원 강릉
+Choe Bong-Jo Memorial	s70	578114	493401	강원 강릉
+Choebanjang Spicy Sausage Stew	f70	496405	306391	경기 평택
+Choedaegamne	f70	557396	298618	서울 종로구
+Choeup-dong	s70	318251	504012	부산 부산진구
+Choffee	c70	386480	459080	대구 중구
+Chogul-san	s70	337666	420333	
+Chogun-san	s70	543495	388026	원주
+Chogye-san	s60	257887	328964	
+Choi	f74	556082	299397	서울 중구
+Choi Yeonghwa Bakery	f70	384149	521523	경북 경주
+Choi's Hamburg	f70	556646	296497	서울 서대문구
+Choicoffee 커피문화원	c80	551129	291403	서울 영등포구
+Choigae Milmyeon	f70	316468	515852	부산 해운대구
+Choigojip Sutbul Dak-galbi	f60	556288	298515	서울 중구
+Choimija Branch 1 Somori-gukbap	f70	534634	333465	경기 광주
+Choji Station	t80	532057	280592	경기 안산
+Chojun Textile & Quilt Art Museum	s50	555814	298432	서울 중구
+Chok The Chocolat Kitchen 6043	c60	547022	263410	인천 연수구
+Chokoon bar	f80	555461	290393	서울 마포구
+Chokseoknu Pavilion	s60	318943	408187	경남 진주
+Chol-gok-san	s70	488139	251055	당진
+Chollasan	s60	482084	258749	서울 용산구
+Chome	f90	554101	298722	서울 용산구
+Chomin-gol	s70	415763	361424	
+Chomyeong-san	s70	423777	435416	경북 구미
+Chong Gye Plaza	m70	556824	299592	서울 중구
+Chongam-san	s70	392084	274333	전북 군산
+Chongge-san	s60	555362	340277	경기 양평
+Chonggeyon	f70	556920	297833	서울 중구
+Chonghyon-san	s60	598037	312337	경기 포천
+Chongja-san	s70	566270	363509	강원 홍천
+Chongnamsan	s70	344889	472251	밀양
+Chongs Breakfast Place	f50	591421	305647	경기 동두천
+Chonma-san	s60	308972	501417	부산 중구
+Choo Choo's Tapas Dining	f90	539504	264544	인천 연수구
+Chool Chool	f60	319363	408010	경남 진주
+ChooseValue Co., Ltd	c60	432765	341905	대전 중구
+Chop Chop	f70	552760	303532	서울 강남구
+Chop Chop	f90	556517	299000	서울 중구
+Chop Chop Chaak	f70	481776	310912	충남 천안
+Chop chop chop	f70	332991	501087	경남 양산
+Chopchisan	s70	427697	310779	논산
+Chopra Juniorgolf	s80	315814	515034	부산 해운대구
+Chopyeong-myeon	s70	482693	353033	
+Choryang Garden Tongdak	f70	311922	504009	부산 동구
+Choryang Milmyeon	f70	311706	504090	부산 동구
+Choryang-dong	s73	311182	503648	부산 동구
+Choryang-dong	s73	311683	504433	부산 동구
+Choryang-dong	s73	312077	502991	부산 동구
+Choryong-san	s50	476666	405001	경북 문경
+Choryŏng-san	s70	477170	404420	충북 문경
+Chosun Deli	f70	551060	306001	서울 강남구
+Chosun Deli	f80	556402	298020	서울 중구
+Chosun Deli	f90	315639	515426	부산 해운대구
+Chosun Tourist Hotel	h70	484555	399393	충북 충주
+Chou Cake House	f50	555241	292141	서울 마포구
+Chouchou Bonbon kids cafe	c70	289588	462600	경남 거제
+Choucre	f90	464173	350926	충북 청주
+Chouxbjet	c70	557279	301934	서울 종로구
+Chowder.S	f50	553394	300781	서울 용산구
+Chowudang Makguksu	f70	578512	491529	강원 강릉
+Choyeon	c80	555954	291843	서울 마포구
+Chris	c80	550316	276110	경기 부천
+Chris Kang	f80	537259	296381	경기 안양
+Christmas Jamong	c60	542633	299236	경기 과천
+Christmas Village	f70	493021	280716	충남 당진
+Christo	c70	553500	305529	서울 성동구
+Chromite Coffee	c90	542127	265057	인천 연수구
+Chu Chu	c70	527723	306017	경기 수원
+Chu Plus	f70	556187	292326	서울 마포구
+Chu-Sa Memorial 추사기념관	s90	474694	279900	
+Chu-do	s70	232639	197778	
+Chu-san	s60	459620	518960	
+Chub Chub	c70	547503	297671	서울 관악구
+Chubby	f70	555745	301344	서울 중구
+Chubby Brothers	f80	556589	297336	서울 중구
+Chubby Fingers Burger Diner	f80	542157	289031	경기 광명
+Chucks Tap House	f90	554290	301562	서울 성동구
+Chueok Motel	h62	619089	458953	강원 속초
+Chueok Motel	h72	619409	458091	강원 속초
+Chuja Port	s70	194557	232917	제주
+Chuja-myeon	s70	195442	231834	제주
+Chujak-san	s70	250583	269750	전남 강진
+Chujaro 557	f50	555015	291617	서울 마포구
+Chuji-do	s70	248833	208279	
+Chuk-to	s60	244333	329501	
+Chuk-to	s70	272861	453110	
+Chukche-san	s70	247916	233334	
+Chukchŏn-gol	s70	523300	520541	
+Chukhang-do	s70	226556	210445	
+Chukkul-to	s70	222944	242110	
+Chuksan-myeon	s72	450415	539135	
+Chuksan-myeon	s72	451342	537411	
+Chumun-do	s70	564056	224889	인천
+Chumunjin-dan	s70	590000	483334	강원 강릉
+Chun Ji Sugar	c80	556484	298359	서울 중구
+Chuncheon Civic Stadium	s70	586941	371778	강원 춘천
+Chuncheon Dak-galbi 1985	f80	386906	459409	대구 중구
+Chuncheon Dam Sam	s70	596857	366830	춘천
+Chuncheon National Museum	s90	586429	375375	강원 춘천
+Chuncheon Stir-Fried Chicken	f50	580597	352488	경기 가평
+Chuncheon Uiam Baseball Stadium	s70	585339	369015	강원 춘천
+Chuncheon Vida Feliz Pension	h60	579596	358159	강원 춘천
+Chuncheon's Myeong-dong Street	s62	588097	372807	강원 춘천
+Chuncheon's Myeong-dong Street	s62	588588	374114	강원 춘천
+Chuncheonjip Dakgalbi & Makguksu	f90	555699	293605	서울 마포구
+Chuncraft	m40	558350	309016	서울 중랑구
+Chundo	s70	345000	535001	울산
+Chuneop Sundae-guk	f70	540357	309975	경기 성남
+Chung	f95	553550	300992	서울 용산구
+Chung Chung 청청	c60	551820	290578	서울 영등포구
+Chung Lab	c90	554633	291625	서울 마포구
+Chung-san	s70	525060	400950	
+Chungang-gongwŏn	s70	313611	286500	광주 서구
+Chungbong-san	s70	510786	516958	
+Chungbuk Sikdang	f80	554763	283549	서울 강서구
+Chungdal-san	s60	290888	245695	무안
+Chunggwang-san	s70	446059	329172	세종 연기
+Chungjeongno NANTA Theatre	s70	556077	297736	서울 중구
+Chungju Dam	s72	500482	399070	충북 충주
+Chungju Dam	s72	502016	397057	충북 충주
+Chungju Jungangtap Park	s70	501669	386650	충북 충주
+Chungju Lake	s60	497344	401049	충북 충주
+Chungju-si	s70	497030	388125	충북 충주
+Chungju-si	s70	501791	387714	충북 충주
+Chungjuk-to	s60	301389	476749	
+Chungma-do	s70	243694	243250	
+Chungma-san	s70	236112	259723	
+Chungmae-san	s70	508611	386945	충북 충주
+Chungmu-dong	s70	309456	502221	부산 중구
+Chungmudongsan	s70	562333	335472	경기 양평
+Chungmuro Residence & Hotel	h80	556256	299905	서울 중구
+Chungnyeolsa Shrine	s70	322828	514826	부산 해운대구
+Chungnyuk-to	s70	509000	245695	
+Chungnyungsan	s60	575288	333305	경기 남양주
+Chungsoojang	f70	560535	301071	서울 성북구
+Chungsun Bangi	f70	551516	311043	서울 송파구
+Chungt'ae-do	s70	242501	128722	
+Chungunoncheon	s70	510112	379611	충북 충주
+Chungwoo Insectarium	s80	553945	284174	서울 강서구
+Chungye Stream	s70	556840	298529	서울 중구
+Chunil Bakery	f80	381495	314843	전북 전주
+Chunk of Cheese	m50	554816	291476	서울 마포구
+Chunk of Cheese	m70	553952	299030	서울 용산구
+Chunked	f70	554728	305493	서울 성동구
+Chunli Malatang	f70	554439	295281	서울 마포구
+Chunpo-myeon	s70	392658	301945	전북 익산
+Chunsan-myeon	s70	423749	481204	
+Chunui-dong	s70	549965	280157	경기 부천
+Chunyang-myeon	s70	293819	294907	
+Chunyang-myeon, Bonghwa County	s70	493233	493005	경북 봉화
+Chup'a-ryŏng	s70	526667	366666	경기 여주
+Chupungnyeong	s73	420423	400533	경북 김천
+Chupungnyeong	s73	420667	400500	경북 김천
+Chupungnyeong-myeon	s70	422849	400236	충북 상주
+Chupungryeong Kal Samgyeopsal	f70	552595	303822	서울 강남구
+Church Retreat Center	h70	609193	347316	강원 화천
+Church and Dancehall	c90	432772	342658	대전 중구
+Churro 101	f72	553789	305124	서울 성동구
+Churro Bar	c90	578858	269640	경기 파주
+Churucks	f70	555500	290520	서울 마포구
+Churŏt-chae	s60	288075	325913	서울 성동구
+Chusan-jae	s70	435380	522100	
+Chuwolsan	s60	339922	297561	전남
+Chuwŏl-san	s60	281224	321156	
+Chwa-do	s70	270000	141666	
+Chwadaegong-nyŏng	s70	383820	403053	
+Chwai-san	s70	292251	418806	
+Chyap Chyap Cake Shop	f70	549150	301393	서울 서초구
+Chè Ngon NYC Kwangju	f60	316840	281100	광주 광산구
+Chéri	f70	556551	299100	서울 중구
+Chùa Cát Tường	s70	377735	319257	경기 고양
+Chŏksŏk-san	s70	310940	436954	경남 고성
+Chŏngdŏk-chae	s70	352860	407136	
+Chŏnggae-do	s70	240167	290138	완도
+Chŭngmok-kol	s70	431816	359409	충북 옥천
+Chợ Hải Sản,Gia Cầm Hàn Quốc	f50	437164	338433	대전 유성구
+Cine de Chef	s90	552439	302914	서울 강남구
+Cinē De Chef	s70	552967	296491	서울 용산구
+City HOF Chicken	f90	556220	297767	서울 중구
+Coffee Cherry	c70	620303	459419	강원 속초
+Comme Chez Toi	f60	552296	302686	서울 강남구
+Creams Chicken	f70	558438	302953	서울 성북구
+Crown Hotel Changwon	h90	323781	464005	경남 창원
+Cry Cheese Burger	f52	548812	277940	경기 부천
+Cry Cheese Burger	f9x	548725	303194	서울 서초구
+Cry Cheese Burger Yeokgok	f90	548539	280601	경기 부천
+DASARANG Chicken	f70	556962	298649	서울 종로구
+DD Chicken	f60	550203	305978	서울 강남구
+DONG BO CHAIN IND Co Ltd	m70	332423	519410	부산 금정구
+DQ grill&chill	f70	522526	312149	경기 용인
+Daebak Chicken	f50	554409	306962	서울 광진구
+Daily Cheongdam	c90	552448	304145	서울 강남구
+Davich Optical Chain Store	m40	551701	301354	서울 강남구
+De Chocolate Coffee	c70	530720	284907	경기 안산
+De Chocolate Coffee	c70	555962	298176	서울 중구
+De Chocolate Coffee	c80	541354	267822	인천 연수구
+Dello Chef	f80	549761	277831	경기 부천
+Denbasta Cho-eup	h70	318154	504768	부산 부산진구
+Diver Chu!	f70	553961	305677	서울 성동구
+Dochae-bi-do Ban-han Chatjib	c70	557419	298441	서울 종로구
+Don Charly	f70	554559	322572	경기 하남
+Don Chicken Premium Oven Chicken	f70	557475	302052	서울 종로구
+Dorn Channak	s70	563362	300874	서울 강북구
+Downtowner Cheongdam	f90	552402	303849	서울 강남구
+Dr. Yoo Chinese	f70	495807	304526	경기 평택
+Dr. Yoo's Chinese Kitchen	f70	497057	304153	경기 평택
+Dr. Yoo's Chinese Kitchen	f90	508073	305065	경기 평택
+Dragon Chai	f70	533220	397415	강원 원주
+Dumb Chicken	f70	552513	285624	서울 양천구
+ESPACE de Gontran Cherrier	f70	552498	303706	서울 강남구
+Egg Maca Chou	f70	555852	297713	서울 중구
+English Cafe in Chongshin	c60	594810	305627	서울 동작구
+Esprit Chef's	f90	547375	304015	서울 서초구
+Ferien Seoul Cheesecake	f70	554278	304816	서울 성동구
+Fingers & Chat	f90	315660	515205	부산 해운대구
+Fish & Chips	f70	450118	325927	세종 연기
+Fish & Chips	f70	559204	294112	서울 서대문구
+Flour Tomato Cheese	f70	554138	305855	서울 성동구
+Flower Child 플라워차일드	f80	549371	299276	서울 서초구
+Food Café Kimbap Cheonguk	f70	556978	298738	서울 중구
+Foodies’ Pub Beer & Chips	f80	546754	243588	인천 중구
+Fortune Chicken & Pub	f50	531672	282443	경기 안산
+Four Chairs	f60	547807	297913	서울 서초구
+Four Chairs	f90	551483	301598	서울 강남구
+Four Chairs	f92	554127	294599	서울 마포구
+Four Chairs Selection	f80	554765	292400	서울 마포구
+GODIVA Chocolate	f80	557057	297631	서울 종로구
+GODIVA Chocolate	f80	559699	278594	경기 김포
+GONG CHA	c50	325807	508936	부산 금정구
+GONG CHA	c70	354120	533929	울산 남구
+GONG CHA	c70	386159	462725	대구 수성구
+GONG CHA	c70	528038	301488	경기 수원
+GONG CHA	c70	540150	310674	경기 성남
+GONG CHA	c70	551288	305990	서울 강남구
+GONG CHA	c70	560100	293263	서울 은평구
+GONTRAN CHERRIER	f70	548236	306171	서울 강남구
+GONTRAN CHERRIER	f74	550889	300765	서울 서초구
+GS Champions Park	s80	556640	311774	서울 강동구
+Gagahouse Chungmu	h70	556256	299223	서울 중구
+Gallery Chiro	s70	550355	302813	서울 강남구
+Gallery Choi	s90	554602	291292	서울 마포구
+Gallery Chosun	s90	557987	298148	서울 종로구
+Gare de Cheorwon	t70	627680	319701	강원 철원
+Glace Chaud	f70	315394	512714	부산 수영구
+Gojib Chicken	f60	309906	502894	부산 중구
+Gong Cha	c50	314841	291363	광주 동구
+Gong Cha	c60	271000	326701	대전 서구
+Gong Cha	c60	318008	455810	경남 창원
+Gong Cha	c60	552975	296434	서울 용산구
+Gong Cha	c60	565080	307600	서울 노원구
+Gong Cha	c60	577186	494805	강원 강릉
+Gong Cha	c70	312085	501662	부산 서구
+Gong Cha	c70	315356	512647	부산 수영구
+Gong Cha	c70	315446	511970	부산 수영구
+Gong Cha	c70	315976	516895	부산 해운대구
+Gong Cha	c70	316311	516222	부산 해운대구
+Gong Cha	c70	317039	494862	부산 강서구
+Gong Cha	c70	319135	506284	부산 연제구
+Gong Cha	c70	319178	521223	부산 해운대구
+Gong Cha	c70	322586	488354	경남 김해
+Gong Cha	c70	328475	509541	부산 금정구
+Gong Cha	c70	333685	502669	경남 양산
+Gong Cha	c70	359436	476957	경북 청도
+Gong Cha	c70	383972	470695	대구 수성구
+Gong Cha	c70	385239	456715	대구 달서구
+Gong Cha	c70	387109	463660	대구 수성구
+Gong Cha	c70	387774	462868	대구 동구
+Gong Cha	c70	411380	433894	경북 구미
+Gong Cha	c70	448210	326006	세종 공주
+Gong Cha	c70	501355	314500	경기 평택
+Gong Cha	c70	513834	421160	충북 제천
+Gong Cha	c70	519735	309837	경기 화성
+Gong Cha	c70	520027	311451	경기 화성
+Gong Cha	c70	520449	306895	경기 화성
+Gong Cha	c70	522545	307061	경기 화성
+Gong Cha	c70	527698	315227	경기 용인
+Gong Cha	c70	537558	301032	경기 의왕
+Gong Cha	c70	537686	310591	경기 성남
+Gong Cha	c70	538064	265991	인천 연수구
+Gong Cha	c70	542864	299329	경기 과천
+Gong Cha	c70	544385	314128	경기 성남
+Gong Cha	c70	546314	243323	인천 중구
+Gong Cha	c70	546580	239075	인천 영종구
+Gong Cha	c70	547568	286925	서울 금천구
+Gong Cha	c70	547641	304994	서울 강남구
+Gong Cha	c70	547769	288754	서울 금천구
+Gong Cha	c70	548040	314814	서울 송파구
+Gong Cha	c70	548066	312359	서울 송파구
+Gong Cha	c70	548092	288359	서울 금천구
+Gong Cha	c70	548145	301469	서울 서초구
+Gong Cha	c70	548970	256273	인천 중구
+Gong Cha	c70	549302	301392	서울 서초구
+Gong Cha	c70	549776	303294	서울 강남구
+Gong Cha	c70	549780	305243	서울 강남구
+Gong Cha	c70	549899	306124	서울 강남구
+Gong Cha	c70	549918	286764	서울 구로구
+Gong Cha	c70	549988	303700	서울 강남구
+Gong Cha	c70	550196	302501	서울 서초구
+Gong Cha	c70	550268	303803	서울 강남구
+Gong Cha	c70	550350	300507	서울 서초구
+Gong Cha	c70	550358	304672	서울 강남구
+Gong Cha	c70	550544	300607	서울 서초구
+Gong Cha	c70	550716	309200	서울 송파구
+Gong Cha	c70	551373	310755	서울 송파구
+Gong Cha	c70	551607	290748	서울 영등포구
+Gong Cha	c70	551747	290382	서울 영등포구
+Gong Cha	c70	552101	288979	서울 영등포구
+Gong Cha	c70	552432	302409	서울 강남구
+Gong Cha	c70	552503	292660	서울 영등포구
+Gong Cha	c70	552673	289708	서울 영등포구
+Gong Cha	c70	552736	287446	서울 양천구
+Gong Cha	c70	552737	303862	서울 강남구
+Gong Cha	c70	553281	290364	서울 영등포구
+Gong Cha	c70	553459	314495	서울 강동구
+Gong Cha	c70	553468	299478	서울 용산구
+Gong Cha	c70	553609	309529	서울 광진구
+Gong Cha	c70	554480	322353	경기 하남
+Gong Cha	c70	554611	304485	서울 성동구
+Gong Cha	c70	554951	292088	서울 마포구
+Gong Cha	c70	555007	291249	서울 마포구
+Gong Cha	c70	555108	309000	서울 광진구
+Gong Cha	c70	555120	298848	서울 중구
+Gong Cha	c70	555470	293041	서울 마포구
+Gong Cha	c70	555524	301063	서울 중구
+Gong Cha	c70	555536	297317	서울 중구
+Gong Cha	c70	555568	293565	서울 서대문구
+Gong Cha	c70	555825	283691	서울 강서구
+Gong Cha	c70	555879	280391	서울 강서구
+Gong Cha	c70	556008	298009	서울 중구
+Gong Cha	c70	556038	293761	서울 서대문구
+Gong Cha	c70	556041	297391	서울 중구
+Gong Cha	c70	556080	298423	서울 중구
+Gong Cha	c70	556125	299837	서울 중구
+Gong Cha	c70	556382	303025	서울 성동구
+Gong Cha	c70	556383	280351	서울 강서구
+Gong Cha	c70	556679	297972	서울 중구
+Gong Cha	c70	556783	296886	서울 중구
+Gong Cha	c70	556803	282734	서울 강서구
+Gong Cha	c70	556841	300773	서울 중구
+Gong Cha	c70	557065	298157	서울 종로구
+Gong Cha	c70	558216	304731	서울 동대문구
+Gong Cha	c70	558376	300156	서울 종로구
+Gong Cha	c70	558862	294553	서울 서대문구
+Gong Cha	c70	559934	278563	경기 김포
+Gong Cha	c70	561398	303037	서울 강북구
+Gong Cha	c70	561759	291967	서울 은평구
+Gong Cha	c70	565602	306233	서울 노원구
+Gong Cha	c70	565707	277159	경기 고양
+Gong Cha	c70	570208	354661	경기 가평
+Gong Cha	c80	309891	502822	부산 중구
+Gong Cha	c80	553939	312242	서울 강동구
+Gong Cha	c80	554304	297246	서울 용산구
+Gong Cha	c80	559823	309020	서울 중랑구
+Gong Cha	c90	435022	343749	대전 동구
+Gong Cha	c90	539021	295043	경기 안양
+Gong Cha	c90	548430	292844	서울 관악구
+Gong Cha	c90	550722	295895	서울 동작구
+Gong Cha	c90	556428	298445	서울 중구
+Gong Cha	c90	558538	302949	서울 성북구
+Gong Cha	c90	558991	305677	서울 동대문구
+Gong Cha	c90	562019	305867	서울 노원구
+Gong Cha	f50	380540	289176	전북 김제
+Gong Cha	f50	528821	305213	경기 수원
+Gong Cha	f50	552206	511382	강원 동해
+Gong Cha	f60	394398	295402	전북 익산
+Gong Cha	f70	395067	294092	전북 익산
+Gong Cha	f80	480039	310462	충남 천안
+Gong Cha	f80	481937	315655	충남 천안
+Gong Cha	f80	500777	327019	경기 안성
+Gong Cha	f80	520470	307331	경기 화성
+Gong Cha	f80	529813	297206	경기 수원
+Gong Cha	f80	546362	268259	인천 미추홀구
+Gong Cha	f90	319073	281791	광주 광산구
+Gong Cha	f90	435225	337754	대전 서구
+Gong Cha	f90	436182	335019	대전 유성구
+Gong Cha	f90	442509	338971	대전 유성구
+Gong Cha	f90	527936	344347	경기 이천
+Gong Cha	f90	535999	293216	경기 군포
+Gong Cha Dongseong-ro Branch	c50	386897	459587	대구 중구
+Gong Cha 공차	f70	385616	460222	대구 중구
+Gong Chicken	f60	545173	245203	인천 중구
+Gong cha	c70	385610	455344	대구 서구
+Gong cha	c70	523307	318825	경기 용인
+Gong cha	c70	529979	304357	경기 수원
+Gong cha	c70	544948	245378	인천 중구
+Gong cha	c70	548911	305199	서울 강남구
+Gong cha	c70	555580	293826	서울 서대문구
+Gong cha	c70	556689	296526	서울 서대문구
+Gong cha	c90	547326	314271	경기 성남
+Gong cha	c90	557946	289114	서울 마포구
+Gong cha	f70	149806	253022	제주 성남
+Gontran Cherrier	f60	481114	310756	충남 천안
+Gontran Cherrier	f60	532700	306889	경기 용인
+Gontran Cherrier	f70	520240	307330	경기 화성
+Gontran Cherrier	f70	536673	310721	경기 성남
+Gontran Cherrier	f70	542980	299000	경기 과천
+Gontran Cherrier	f70	551995	292806	서울 영등포구
+Gontran Cherrier	f70	556273	283125	서울 강서구
+Gontran Cherrier	f72	554630	306583	서울 성동구
+Gontran Cherrier	f72	557074	298360	서울 종로구
+Gontran Cherrier	f72	565412	277605	경기 고양
+Gontran Cherrier	f73	549671	301405	서울 서초구
+Gontran Cherrier	f74	550038	302579	서울 서초구
+Gontran Cherrier	f82	556800	297842	서울 중구
+Gontran Cherrier	f82	564186	279118	경기 고양
+Gontran Cherrier	f90	551980	296990	서울 용산구
+Goobne Chicken	f70	554894	302612	서울 성동구
+Goobne Chicken	f73	555993	295322	서울 마포구
+Goobne Chicken	f73	556950	298704	서울 중구
+Goobne Chicken Myeongdong	f70	556169	298538	서울 중구
+Goodstay Chowon Tesortel	h60	616558	452847	강원 속초
+Grand Mercure Ambassador Changwon	h90	323940	465528	경남 창원
+Green Chicken Doctor	f70	559610	306016	서울 동대문구
+Greenhof Hof & Chicken Special	f70	556094	299155	서울 중구
+Guggong Chicken	f70	557434	295846	서울 종로구
+Gurumsan Chueotang	f70	535801	270531	경기 시흥
+Gyeonggi Children's Museum	s70	526744	310988	경기 용인
+Gyeongseong Chicken	f70	556995	297541	서울 종로구
+HO CHICKEN	f70	550833	308329	서울 송파구
+HO CHICKEN	f70	560960	301997	서울 성북구
+HO CHICKEN 호치킨 광교중흥어뮤즈점	f70	528251	305747	경기 수원
+HOP CHOU CREAM 홉슈	f70	551608	290720	서울 영등포구
+Haeng Gung Chicken Restaurant	f60	527945	301824	경기 수원
+Hangane Charcoal Grilled Chicken	f70	498681	284662	경기 평택
+Hanwoo Cham Sarang	f70	316114	516212	부산 해운대구
+Happy Chinese Restaurant	f70	521024	309712	경기 화성
+Heon Cha Haus	c70	558186	298183	서울 종로구
+Hero Play Park Cheonan	s80	479966	310118	충남 천안
+Hi-Fi Chicken & Beer	f90	546566	238724	인천 중구
+Ho Chicken	f50	550715	273352	인천 부평구
+Ho Chicken	f70	554198	295167	서울 마포구
+Ho Chicken	f70	558405	287983	서울 마포구
+Ho Lee Chow	f70	556423	298512	서울 중구
+Hometown Katsu Cheongsapo Branch	f70	316079	519169	부산 해운대구
+Hong Chun Cheon	f70	492363	305706	충남 아산
+Hongdae Choidaepo	f80	555762	292679	서울 마포구
+Hoolala Chicken	f50	496302	305846	경기 평택
+Hosigi Dumari Chicken	f90	391014	481460	경북 경산
+Hostel Chloe	h80	556870	298860	서울 중구
+Hot Dog & Chips	f70	457061	311227	충남 공주
+Hotel CHOWON	h80	315485	505491	부산 부산진구
+Hotel Charis	h90	552631	272303	인천 계양구
+Hotel Charlot Castle	h90	497642	284292	경기 평택
+Hotel Namoo Cheong-ju	h50	465680	352816	충북 청주
+House Of Choi	c70	383039	521703	경북 경주
+Hôtel Paris Chill	m70	557668	297128	서울 종로구
+I Wanna Chicken	f50	555712	292806	서울 마포구
+IL Chiasso 일 키아쏘	f90	553729	300011	서울 용산구
+ING Chicken	f70	555195	296289	서울 중구
+Ikseon Chwihyang	f70	557361	298948	서울 종로구
+Il Chiasso	f72	553456	298890	서울 용산구
+Imperia Chaihona Lounge	c72	532982	279082	경기 안산
+Imperia Chaihona Lounge	f50	530046	284017	경기 안산
+Imperia Chaihona Lounge	f52	533985	279508	경기 안산
+Imperia Chaihona Lounge	f80	556449	300605	서울 중구
+Imperia Chaihona Lounge	f90	311414	503828	부산 동구
+Indian Church in South Korea	s80	585674	315928	경기 포천
+Inn The City Chungmuro	h70	556261	299763	서울 중구
+International Pub Changwon	f90	322004	467613	경남 창원
+Iron Chef	f50	551772	310325	서울 송파구
+JAJ International Cheonan	c70	483285	311942	충남 천안
+James Chicago Pizza	f90	556179	298390	서울 중구
+Jeju Chereville Pension	h50	125914	241032	제주 서귀포
+Jeju Garlic Chicken	f70	125031	256290	제주 서귀포
+Jeju zamong Guest House 자몽자몽 & 사랑채	h60	145544	245796	제주
+Jin Si Huang Chinese Restaurant	f60	289270	469180	경남 거제
+Jola Chatok	f50	556774	300872	서울 중구
+Juicy Chayam	c70	528464	306393	경기 수원
+Junghwayori Chen	f80	550180	278769	경기 부천
+K-Pop Residence Chungmuro	h60	556439	299396	서울 중구
+KAIST 사랑관	h60	437374	335837	대전 유성구
+KINKA sushi bar izakaya Cheongdam	f60	552337	303622	서울 강남구
+KKANBU Chicken	f70	553789	296750	서울 용산구
+Kang Ho-dong Chicken 678	f50	466698	347897	충북 청주
+Katsuya Base Chow Hall	f70	496056	303912	경기 평택
+Kids Sports Club Champion	s70	537996	265631	인천 연수구
+Kimbap Cheonkuk	f70	556106	298319	서울 중구
+Kimbap Cheunguk	f60	148783	249023	제주 청주
+Kimchi and Chips	s60	572855	269127	경기 파주
+Kkanbu Chicken	f62	537937	311587	경기 성남
+Kkanbu Chicken	f70	550699	310104	서울 송파구
+Kkanbu Chicken	f72	539045	307624	경기 성남
+Kkanbu Chicken	f75	552257	303945	서울 강남구
+Kkanbu Chicken	f76	549823	303502	서울 강남구
+Kkanbu Chicken	f76	550071	303413	서울 강남구
+Kkanbu Chicken	f90	555025	292135	서울 마포구
+Kkanbu Chicken	f95	549550	302068	서울 서초구
+Kkanbu Chicken	f95	552397	302339	서울 강남구
+Kkanbu Chicken Cheongdam	f50	552568	305111	서울 강남구
+Kkanbu Chicken Seocho Samsung Town	f90	549412	302789	서울 강남구
+Korea Ginseng Chicken Soup	f70	558120	298125	서울 종로구
+Korean Chicken Club	f70	552833	296512	서울 용산구
+Kungfu Panda Chinese Restaurant	f50	556178	298920	서울 중구
+Kyedong Chicken	f70	556531	298390	서울 중구
+KyoChon Chicken	f80	151717	252246	제주 서귀포
+KyoChon Chicken Songdo No.1	f80	539673	265015	인천 연수구
+Kyochon Chicken	f72	519348	306715	경기 화성
+Kyochon Chicken	f72	520168	306047	경기 화성
+Kyochon Chicken	f73	557565	303920	서울 동대문구
+Kyochon Chicken	f74	556399	302962	서울 성동구
+Kyochon Chicken	f80	552750	303640	서울 강남구
+Kyochon Chicken	f90	555358	292015	서울 마포구
+Kyochon Chicken Daehakro	f90	558204	300029	서울 종로구
+Kyochon Chicken Dongdaemun No. 1	f90	557126	301069	서울 종로구
+Kyochon Chicken Gayang	f80	556121	285386	서울 강서구
+Kyochon Chicken Haeundae Station	f90	316247	515730	부산 해운대구
+Kyochon Fried Chicken	f70	554839	297790	서울 용산구
+LG Champion's Park	s90	522971	350652	경기 이천
+La Main de Chef	f90	549044	303303	서울 강남구
+La Maison Du Chocolat	f50	556060	298122	서울 중구
+Lara Jjimdak and Lara Chicken	m70	315519	506309	부산 부산진구
+Le Bleu Naksan by Chestertons	h70	611612	463248	강원 양양
+Le Chaim Jeju	h70	150970	252200	제주 서귀포
+Le Chalet	f80	524417	310104	경기 용인
+Le Chamber	f92	552621	304105	서울 강남구
+Le Chat Pie Shop	c50	555665	290139	서울 마포구
+Le Chef Bleu	f90	555858	296867	서울 중구
+Le Chemin	f70	554498	298455	서울 용산구
+Le Chien Blanc	f90	554031	298682	서울 용산구
+Le Chinois	f70	130744	231766	제주 서귀포
+Le Grand Chef 그랑쉐프	f70	323023	508646	부산 금정구
+Lee Chef House	f70	381811	314359	전북 전주
+Leo Chow	f90	383712	457856	대구 남구
+Lim Chun	f70	439380	340550	대전 유성구
+Linus' BBQ and Chicken	f60	554216	298726	서울 용산구
+LocoMoco China-로꼬모꼬	c70	543988	317246	경기 성남
+Lost Cherry	c70	550341	305785	서울 강남구
+Lost Cherry	c70	554006	306802	서울 광진구
+Lusso Barista Lab, Cheongdam	c90	552531	304128	서울 강남구
+Läderach Chocolatier Suisse	f80	552575	302840	서울 강남구
+Lại chén	f90	386794	458979	대구 중구
+M Chereville	h60	549821	302572	서울 강남구
+MCM Shinsegae Cheonan	m60	481918	315542	충남 천안
+MON CHOIX	f70	548537	300983	서울 서초구
+MYMY Chicken	f50	555036	294456	서울 마포구
+Ma Cherie	c70	556825	297876	서울 중구
+Made In Chicago	f60	551997	293188	서울 영등포구
+Made In Chicago Pizza	f50	548239	299622	서울 서초구
+Madfry Chicken	f60	537142	310598	경기 성남
+Madfry Chicken	f80	525421	311036	경기 용인
+Maehyang Whole Chicken	f80	528240	301829	경기 수원
+Majo Chicken	f90	521842	307782	경기 화성
+Majo Chicken	f90	525858	305812	경기 수원
+Mallihwa Chinese Restaurant	f70	314629	292276	광주 동구
+Mano Di Chef	f80	551557	309911	서울 송파구
+Mano Di Chef	f92	549994	303232	서울 강남구
+Mano di Chef	f72	549829	302958	서울 강남구
+Mano di Chef	f90	556344	298374	서울 중구
+Mansu Chae	f80	548818	255839	인천 중구
+Mapo Charcoal Grilled Short Ribs	f70	315478	511875	부산 수영구
+Mattacco Chicken	f70	553349	299419	서울 용산구
+Mattacco Chicken	f72	554436	305710	서울 성동구
+Mattacco Chicken	f82	554132	306840	서울 광진구
+Mexicana Chicken	f60	492332	305924	충남 아산
+Mexicana Chicken	f70	499210	311301	경기 평택
+Mint Choco World	f70	553838	305775	서울 성동구
+Modern Chicken	f70	288060	462099	경남 거제
+Mon Chouchou	f70	556481	298152	서울 중구
+Mon chouchou	f70	536182	310621	경기 성남
+Mono Cheese	c72	551584	310339	서울 송파구
+Mono Cheese	f72	549405	307962	서울 강남구
+Mono Cheese	f80	552127	292368	서울 영등포구
+Moonlit chocolate	f50	322064	469753	경남 창원
+Moonlit chocolate	f50	323000	464783	경남 창원
+Moonya Moonya Chummy	m70	534922	317069	경기 용인
+Mr. Chang Pub and Restaurant	f80	275475	245380	전남 영암
+Mr. Children	f90	552642	304099	서울 강남구
+Mr. Chubby	f70	548945	299390	서울 서초구
+Mubanna Fried Chicken	f70	309885	503110	부산 중구
+My Chef	f80	558521	303038	서울 성북구
+N.Y. Bagel n' Cream Cheese	f70	539334	264689	인천 연수구
+NC Wave Chungjang Branch	m90	314864	291331	광주 동구
+NH ROYAL CHAMBER	f70	556562	296761	서울 중구
+Nam Chon Ok Korean Restaurant	f80	556410	299826	서울 중구
+Nammun Chicken	f70	146692	257600	서울 강남구
+Namsan Chemistry	f70	553975	299041	서울 용산구
+Nanay's Chicken Inasal	f60	576730	277837	경기 파주
+Naughty Child 너티차일드	s60	388353	459506	대구 북구
+Neo Chicken	f90	554577	293216	서울 마포구
+New Cheonji Hotel	h90	556589	300335	서울 중구
+Noguldae Chaam	f70	484016	310036	충남 천안
+Nolboo Budaejjigae & Chulpangui	f90	550232	302647	서울 강남구
+Nollan Chicken	f80	548072	288055	서울 금천구
+Noumin coffee chinatown	c50	547786	261929	인천 중구
+Ocean Adventure Cheonan	s70	475724	322388	충남 천안
+Octopus & Chicken	f90	551113	305664	서울 강남구
+Oh Moon Chang Sundae-gukbap	f70	435925	342662	대전 대덕구
+Orange Chill	c60	449198	330386	세종 연기
+Original Chicago Pizza	f70	544122	270995	인천 남동구
+Original Chicago Pizza	f70	557960	298207	서울 종로구
+Original Chicago Pizza	f90	555004	291985	서울 마포구
+Otaesik Haebaragi Chicken	f60	547758	297812	서울 서초구
+Otaesik Haebaragi Chicken	f60	555540	292617	서울 마포구
+Out Chicken Bucheon Hyundai Branch	f80	550328	276360	경기 부천
+Outdark Chicken, Gwangan Branch	f90	315453	511842	부산 수영구
+Oven Baked Chicken	f80	309804	503324	부산 중구
+Oveneu Chuncheon	c60	585578	375150	강원 춘천
+P. Chokko	f50	554813	304221	서울 성동구
+P.F. Chang's	f70	552987	296448	서울 용산구
+P.F. Chang's	f90	316969	512830	부산 해운대구
+P.F. Chang's	f90	532501	310825	경기 용인
+P.F. Chang's	f90	551280	305901	서울 강남구
+P.F. Chang's China Bistro	f90	387826	462894	대구 동구
+PICO CHINA	f80	548798	277974	경기 부천
+PURADAK CHICKEN	f70	554995	303104	서울 성동구
+Pain De Écho	f80	554269	305415	서울 성동구
+Paladar by Chevalier Academy	f80	548685	278142	경기 부천
+Palais de Chine	f90	555995	297961	서울 중구
+Paris Baguette Cheonan Terminal	f70	481858	315626	충남 천안
+Park Chung-Hee's House	s70	556146	301988	서울 중구
+Patagonia Chilgok store	m70	392952	454758	대구 북구
+Patisserie Chat-Blanc	f80	544600	269571	인천 남동구
+Pelicana Chicken	f70	549559	304575	서울 강남구
+Pelicana Chicken	f70	616677	452726	강원 속초
+Pelicana Chicken Taepyeong	f80	432626	339745	대전 중구
+Pho Chi Minh	f70	557122	297900	서울 종로구
+Poong Chun Jang Eo	f60	555961	292162	서울 마포구
+Public Chocolatory	f80	585375	374740	강원 춘천
+Puff Choux	f90	331947	294487	전남 담양
+Punjab Changwon Halal Restaurant	f90	322259	467664	경남 창원
+Puradak Chicken	f70	316503	516930	부산 해운대구
+Puradak Chicken	f70	555490	292306	서울 마포구
+Puradak Chicken	f70	572823	311043	경기 의정부
+Puradak Chicken	f72	148548	248483	제주 서귀포
+Puradak Chicken	f72	149191	248785	제주 가시버
+Puradak Chicken	f90	315174	466280	경남 창원
+Ran Chanthaburi ร้านจันทบุรี	f80	553090	312446	서울 송파구
+Reggae Chicken	f80	555903	292531	서울 마포구
+Rex Hotel Cheonan	h80	481073	313973	충남 천안
+Rice Chef	f70	556944	289823	서울 마포구
+Rocky Mountain Chocolate Factory	f40	550306	303928	서울 강남구
+Rokstar Chicken	f70	550355	302349	서울 강남구
+Rotary Chicken	f60	555217	292098	서울 마포구
+SCOPA The Chef	f70	552537	305084	서울 강남구
+SKB Fried Chicken & Pizza	f60	582885	314834	경기 포천
+SMT China Room	f90	552893	299331	서울 용산구
+SMT China Room Cheongdam	f80	552529	305084	서울 강남구
+SONO Belle Cheonan	h70	475679	322404	충남 천안
+STREET CHURROS	f70	550384	300404	서울 서초구
+SUEDE BAKERY Cheongdam	c70	552177	304281	서울 강남구
+Saebyeokjip Cheongdam-dong Branch	f80	552554	305286	서울 강남구
+Saku Saku Chicken	f50	513282	290913	경기 화성
+Samduk Chicken	f70	554115	294772	서울 마포구
+Samhwan Chuksan, Jung-Dong	f70	316419	516827	부산 해운대구
+Samsung Chereville	s70	553976	309390	서울 광진구
+Samsung Michelan Cherevil	s70	535903	310707	경기 성남
+Scopa The Chef	f50	553450	298914	서울 용산구
+Second Chance Coffee	c60	545210	266124	인천 미추홀구
+Sejong Hotel Chunchon	h90	588658	373133	강원 춘천
+Sejong Mauel Chicken	f80	557639	297166	서울 종로구
+Seo Chon Buk Chon	f70	557825	297132	서울 종로구
+Seoji Chogateul Restaurant	f70	579106	488074	강원 강릉
+Seoul Cheese Pizza	f50	559823	305893	서울 동대문구
+Seoul Children's Museum	s90	555043	307750	서울 광진구
+Seoul Childrens Park	s70	555011	291820	서울 마포구
+Seven China	f70	565199	293752	서울 은평구
+Seyasushi Chungdam	f90	552229	304277	서울 강남구
+Shilla Stay Cheonan	h90	482568	314307	충남 천안
+Slow Cheese	f90	552236	304699	서울 강남구
+Small Cheese Box	f70	552280	302600	서울 강남구
+Smash Cheese Burger	f70	550099	303439	서울 강남구
+Smith's Chicken	f70	386604	459750	대구 중구
+Sochu Quan Xin Chao	f50	480922	276865	충남 당진
+Sohn Sohn Chicken	f70	554023	299378	서울 용산구
+Song Chef	f90	550489	310565	서울 송파구
+Star China	f60	556421	298182	서울 중구
+Starbucks Jang Chung Lounge	c70	558743	299873	서울 종로구
+Street Churros	c70	556375	280353	서울 강서구
+Street Churros	f60	551348	310422	서울 송파구
+Street Churros	f70	526465	299825	경기 수원
+Street Churros	f70	551708	290335	서울 영등포구
+Street Churros	f70	556138	303830	서울 성동구
+Street Churros	f70	570208	354699	경기 가평
+Subyeon choigoe pork soup	f80	316082	516151	부산 해운대구
+Sulbing Chungmuro Branch	f90	556119	299504	서울 중구
+Sun Chamber Society	c80	548689	267823	인천 서구
+Suwolbong Peak and Chagwi Beach	s50	129818	216380	제주 서귀포
+Suối Cheonggye	s70	557000	300639	서울 종로구
+TACO CHAMPION	f70	557190	297781	서울 종로구
+THE 티미 in China	f50	286796	473048	경남 거제
+TIME CH@AMBER by STEM COFFEE	c70	572839	276505	경기 파주
+Taco & Chili	f70	551978	302040	서울 강남구
+Taco&Chip's	f70	435913	334640	대전 유성구
+Tangdong Ch'eyuk Kongwon	s60	535427	294248	경기 군포
+Tartine Bakery Cheongdam	f80	552461	303986	서울 강남구
+Terra13 by chef Santino Sortino	f80	552356	304900	서울 강남구
+Texas Chicken	f70	315973	516869	부산 해운대구
+Thai Zaap Changwon	f60	322377	467902	경남 창원
+Thank You Chicken	f70	383618	520969	경북 경주
+The B Cup Chicken	f70	546934	293641	서울 관악구
+The Chae Gallery	h70	558280	297099	서울 종로구
+The Chai	f90	558089	289030	서울 마포구
+The Chalet	f90	564553	468079	강원 평창
+The Chariot	f70	547841	297929	서울 서초구
+The Chariot 더 채리엇	f80	554724	292412	서울 마포구
+The Cheeseshop 더치즈샵	f90	551469	304199	서울 강남구
+The Chef	f70	315144	287495	광주 서구
+The Chef -Injelkoba	f90	539025	308282	경기 성남
+The Chicken	f50	555462	292326	서울 마포구
+The Childhood Home	m80	553034	296941	서울 용산구
+The Chimac And Pub	f50	549770	302913	서울 강남구
+The House of Changwon	s80	324446	468165	경남 창원
+The Pinnacle Chamber	c70	551732	304077	서울 강남구
+The Swiss Chalet 샬레스위스	s60	323233	508698	부산 금정구
+Things Change	c90	556286	296217	서울 서대문구
+Thomson and Choi	s80	557471	297124	서울 종로구
+TiBa Douma-Ri Chicken	f60	508069	305073	경기 평택
+Tokyo Milk Cheese Factory	f50	564676	289392	경기 고양
+Tommy's Chicken House	f70	554610	304703	서울 성동구
+Toyoko Inn Changwon	h90	322342	467886	경남 창원
+Ttangttang Chicken	f60	311611	503956	부산 동구
+Tteottta Andong steamed chicken	f50	555906	283699	서울 강서구
+Tteurak Cheongdam	f80	552439	305558	서울 강남구
+Ttobongee Chicken	f80	496597	304813	경기 평택
+Two Two Chicken Dongdaemun	f70	556649	300596	서울 중구
+Two Two Chicken- Bogwang	f50	552616	299912	서울 용산구
+T袁 Chinese Bistro	f50	555435	297344	서울 중구
+Ulsan Jeongja Daege Chongpan	f60	361672	544901	울산 북구
+Uncle Cho Sausage Restaurant	f90	555483	297691	서울 중구
+VIPS Cheiljedang Center	f80	556386	300305	서울 중구
+Venchi Chocolate	f80	539263	311198	경기 성남
+Vibiqu Chicken and Beer	f80	558415	300096	서울 종로구
+Villa De Chalottle Cafe	c70	150627	249271	제주 여수
+Villa Di Chef	f60	466438	349741	충북 청주
+Villa de Charlotte	c70	555864	280246	서울 강서구
+Villa de charlotte	f70	548043	301315	서울 서초구
+Vint Cheongdam	f80	552523	304871	서울 강남구
+Vivian Choi Gallery	s80	552630	304948	서울 강남구
+Von's Oven Chicken 본스치킨	f50	556442	300689	서울 중구
+Vons Chicken	f70	558796	293667	서울 서대문구
+Weihnachten Christmas Museum	s80	129164	232783	제주 서귀포
+Western Chapter	f70	554715	303970	서울 성동구
+Western China	f90	553417	300859	서울 용산구
+What A Chef	f70	552601	303788	서울 강남구
+White Chocola	c90	547229	303928	서울 서초구
+Whittard of Chelsea KR	m70	552469	303781	서울 강남구
+Wine Cheewawa	f50	551483	301598	서울 강남구
+Xin Chao	f60	386716	459780	대구 중구
+Xin Chao Korea	m60	548332	274647	인천 부평구
+Yae Chef	f60	384525	453725	대구 달서구
+Yae Chef	f60	385655	462112	대구 수성구
+Yakitori Chori	f90	552708	303913	서울 강남구
+Yang Cheonha	f70	520656	306028	경기 화성
+Yang Pang Chicken	f80	555792	294441	서울 마포구
+Yell-o! Chicken	f50	553384	299553	서울 용산구
+Yeonseo-ne Cheolmun-jib	f70	555829	296915	서울 중구
+Yoogane Chicken Galbi	f70	556324	298350	서울 중구
+Yoogane Chicken Galbi	f90	555470	292264	서울 마포구
+Yoogane Chicken Gallbi	f70	316219	515984	부산 해운대구
+Yoogane Chicken Ribs Hongdae 2	f80	555304	292164	서울 마포구
+Your Naked Cheese	f70	316497	515920	부산 해운대구
+Yum China	f70	566921	274441	경기 고양
+Zion Christianity Mission Center	s50	433454	343748	대전 동구
+bhc Chicken	f70	520658	307381	경기 화성
+bhc chicken	f70	309879	502863	부산 중구
+cafe christmas	c70	551876	293898	서울 영등포구
+chaesanggung	f50	547511	279349	경기 부천
+chagok	f80	555640	290231	서울 마포구
+chairman	f50	295023	451878	거제
+chango	c70	281334	246328	전남 무안
+chans	c60	567865	275309	경기 고양
+charis0090	m70	550875	313615	서울 송파구
+chark	f80	561400	316621	경기 남양주
+charlie.bunny	f60	384469	313871	전북 전주
+charlie.yun	m50	560261	300909	서울 성북구
+charming	f90	547866	295718	서울 관악구
+chavit cuisine	f70	551246	299592	서울 서초구
+check.in.cheese	f70	382591	462258	대구 수성구
+cheese	f6x	322310	468287	경남 창원
+chesed	c80	286504	463477	경남 거제
+chicken maru	f60	549576	284364	서울 구로구
+chili pop	f70	549322	284497	서울 구로구
+chilichillitaco	f60	316461	515807	부산 해운대구
+chilsungro shopping town	m70	151355	252379	제주 서귀포
+china ora	f80	540093	310692	경기 성남
+chinese dining 시앙	f40	550577	303313	서울 강남구
+chodang110	f70	579232	491720	강원 강릉
+chogazipgamasottongdak	f50	281356	246477	전남 무안
+choi. 쵸이닷	f70	552442	304656	서울 강남구
+choin cheff New York	f80	447928	326262	세종 연기
+chouette	f60	559595	308768	서울 중랑구
+chungkingesso	c90	565764	277293	경기 고양
+jubilee Chocolatier	f70	552413	292548	서울 영등포구
+jubilee Chocolatier	f70	556908	298264	서울 종로구
+krispy kreme cheomdan	f70	321798	284309	광주 광산구
+kyochon chicken	f70	315918	506013	부산 부산진구
+ma chance	c60	557937	297160	서울 종로구
+mono cheese	f60	535164	310735	경기 성남
+poulet chicken	f50	555233	292280	서울 마포구
+puff room x Cheese Room	f70	551373	310437	서울 송파구
+sogadam 소가담 3호점	f70	386748	459069	대구 중구
+von's chicken 본스치킨	f70	550225	285570	서울 구로구
+ร้าน Look chin mai ka ฮงแด	f70	555258	292163	서울 마포구
+ไทเฮา사랑 restaurant사랑타이하우스레스토랑	m80	275550	245517	전남 영암
+Ẩm Thực Chị Dậu	m50	321332	494723	부산 강서구
+貢茶 GONG CHA	c70	309766	503616	부산 중구
+갈비예찬 삼송점	f80	564689	290485	경기 고양
+감일근린공원 3호 물놀이장	s70	550652	317035	서울 송파구
+강남 Chicago-시카고	f90	550043	302723	서울 강남구
+강짚탄	f70	536910	272602	경기 시흥
+경복궁 삼계탕 삼송점	f90	565455	288049	경기 고양
+경주시 천북면	s80	391121	528895	경북 경주
+고수짬뽕 3호점	f70	569646	312756	경기 남양주
+곤드레 사랑	f90	552181	318931	경기 하남
+국회 사랑재	s50	553295	291564	서울 영등포구
+굽네치킨 수락점	f80	567929	305708	서울 노원구
+굿누리	f70	553783	305524	서울 성동구
+궷물오름	s92	140289	240841	제주
+궷물오름 정상	s50	139804	240758	제주
+금국	f70	555704	297344	서울 중구
+금국	f90	556131	297298	서울 중구
+금자네 사랑방	f70	477521	213310	충남 태안
+김밥을 사랑한 라면	f70	553823	294734	서울 마포구
+깐부치킨 kkanbu Chicken	f70	521860	307806	경기 화성
+깐부치킨 kkanbu chicken	f70	435232	338760	대전 서구
+깐부치킨 kkanbu chicken	f72	548725	302876	서울 서초구
+깐부치킨 kkanbu chicken	f72	549359	306127	서울 강남구
+깐부치킨 kkanbu chicken	f90	539024	308939	경기 성남
+꼬숑돈까스	f80	555764	293726	서울 마포구
+꼰대꽈배기 삼송점	f50	564523	288741	경기 고양
+꾸석지 돌판한우	f70	382605	462344	대구 수성구
+꾸석지 돌판한우	f70	553918	308477	서울 광진구
+꾸석지돌판한우	f70	312602	287927	광주 서구
+꾸석지돌판한우	f70	400596	533559	경북 포항
+꾸석지돌판한우	f70	466546	349690	충북 청주
+꾸석지돌판한우 위례점	f70	546654	314036	경기 성남
+꾸석지돌판한우 인천당하완정역점	f90	546317	266084	인천 서구
+내리계곡 사랑나무캠핑장	h80	507157	474558	강원 영월
+넛츠비어	f70	553991	305030	서울 성동구
+넛츠비어 발산점	f70	555931	283523	서울 강서구
+넛츠앤베리스	m80	551483	301598	서울 강남구
+녹청물산 Knock Chung	m60	545049	259892	인천 중구
+농부의 카페 사랑새봄	c90	342562	272546	전북 고창
+느티나무의 사랑 카페	c50	330713	510618	부산 금정구
+다슬기 사랑	f60	295110	348801	전남 순천
+다시 사랑한다면	f72	547894	303999	서울 서초구
+단홍갈비	f70	369116	445466	대구 대구
+달봉이치킨 대흥점	f70	432788	342613	대전 중구
+달빛걷기 대흥점	f70	432646	342499	대전 중구
+달집게스트하우스	h80	149371	290099	제주
+달콤한 인생	c50	432080	334647	대전 서구
+닭스 Chiken & Beer	f50	557725	302937	서울 동대문구
+당신이 선택한 인생치킨	f70	523592	304933	경기 수원
+대둔산도립공원 수락캠핑장	h80	414181	330196	충남 논산
+대손관 대흥점	f60	432594	342878	대전 중구
+대전 대흥동 퀸카페	c70	434640	340131	대전 서구
+대흥 숯불 고추장 불고기	f50	590098	305260	경기 동두천
+대흥가든	f70	300971	429758	경남 고성
+대흥각	f70	320110	507432	부산 동래구
+대흥각	f70	379934	289040	전북 김제
+대흥갈비	f50	561941	302175	서울 강북구
+대흥갈비	f72	565040	279343	경기 고양
+대흥갈비	f82	566198	276940	경기 고양
+대흥갈비	f90	260478	328114	전남 고흥
+대흥갈비	f90	522859	329865	경기 용인
+대흥공원	s60	432555	342847	대전 중구
+대흥농원	f80	318652	423856	경남 진주
+대흥당	f50	527694	343843	경기 이천
+대흥동 김덕후의곱창조	f70	432646	342499	대전 중구
+대흥동 낭만술공방-알콜팩토리	f60	432690	342462	대전 중구
+대흥동 태영아파트	h60	554447	294280	서울 마포구
+대흥동얼큰이칼국수	f70	429926	333987	대전 서구
+대흥동오뎅빠	f80	432619	342390	대전 중구
+대흥동원조황소집	f80	432634	342960	대전 중구
+대흥동커피	c80	432645	342545	대전 중구
+대흥떡집	f50	560213	303319	서울 성북구
+대흥매운순대국밥	f70	432754	342369	대전 중구
+대흥명가	f80	383005	468443	대구 수성구
+대흥모텔	h80	322890	488418	경남 김해
+대흥사	s50	485652	434596	충북 단양
+대흥사	s82	247793	261301	전남 해남
+대흥생막창	f60	387584	456989	대구 서구
+대흥설농탕	f60	556702	306261	서울 동대문구
+대흥소머리곰탕	f70	554623	510731	강원 동해
+대흥손칼국수	f70	554708	294245	서울 마포구
+대흥수산	m60	433000	343372	대전 동구
+대흥식당	f40	537928	466384	강원 정선
+대흥식당	f50	513647	402567	서울 양천구
+대흥식당	f60	465682	262066	충남 예산
+대흥식당	f62	463978	281314	
+대흥식당	f70	406148	465534	대구
+대흥식당	f70	559530	291365	서울 은평구
+대흥식당	f90	306491	252292	전남 함평
+대흥식당	f90	515219	306987	경기 오산
+대흥식당딸	f90	462918	281480	
+대흥식육점	f90	473401	410786	경북 문경
+대흥양다리바베큐	f70	553890	306656	서울 광진구
+대흥역	t93	554746	294246	서울 마포구
+대흥오리	f80	279961	239195	전남 목포
+대흥정	f70	548616	309949	서울 강남구
+대흥정육식당	f90	553410	299500	서울 용산구
+대흥정육식당	m90	548956	398708	강원 횡성
+대흥정육점	f80	554990	304396	서울 성동구
+대흥정육점	m80	518344	446571	강원 영월
+대흥칼국수	f70	431790	343237	대전 중구
+대흥토탈바스	m50	587973	318916	경기 포천
+대흥할인마트	m70	553984	287215	서울 양천구
+대흥호식당	f60	439032	541045	경북 영덕
+대흥훠궈 샤브샤브	f70	558228	304431	서울 동대문구
+더 park churros	c90	559434	299286	서울 종로구
+던킨도너츠 삼송하나로점	f60	564856	289878	경기 고양
+도심공항 수락터미널	t90	567854	305373	서울 노원구
+동성로 린정	f80	387030	459100	대구 대구
+돼순이네 왕족발 영등포구청역 3호점	f60	552631	289740	서울 영등포구
+두륜산 대흥사	s70	247675	261600	전남 해남
+드링코 안동점	f60	456283	470026	경북 안동
+드링콩	f80	138591	222481	제주
+드링크리스트	c72	432663	342306	대전 중구
+드링크리스트	c72	432744	341866	대전 중구
+드링킹드로잉 아틀리에	c60	550387	311176	서울 송파구
+드링킹랩	f80	517997	312343	경기 화성
+땡칠이 꽃뽈살	f80	392621	454682	대구 북구
+뚜레주르 수락점	f70	567717	305559	서울 노원구
+뜯어뜯어	f70	550174	303405	서울 강남구
+라본느베이커리 삼송점	f80	576110	277499	경기 파주
+로빈실내양궁장 대전 대흥동	s80	432735	342577	대전 중구
+롯데리아 삼송신원점	f80	566291	288985	경기 고양
+롯데시네마 수락산	s90	567656	305566	서울 노원구
+루아르커피바 대흥	c90	554620	293887	서울 마포구
+류몽민	f80	551399	302884	서울 강남구
+리틀파파포 3호점	f60	556121	292022	서울 마포구
+마장동 인생한우	m90	556998	303868	서울 성동구
+만월호텔 대흥점	h50	432645	342926	대전 중구
+만화는 사랑	c70	435376	337777	대전 서구
+면가락 수락산	f70	567469	306160	서울 노원구
+명가통닭 대흥점	f70	555469	294610	서울 마포구
+명자 애 인생매운갈비찜	f60	560700	303585	서울 성북구
+명지각 사랑채	c70	340519	337928	전북 남원
+모퉁이우 사랑방	f60	551883	305581	서울 강남구
+문덕 인생식당	f70	396735	540189	경북 포항
+배꼽없는 열매 찐빵 만두	f70	339558	483648	경남 밀양
+배스킨라빈스 고양 삼송점	f90	565087	288435	경기 고양
+보리빵남과 찐빵녀	f70	151370	253392	제주 서귀포
+보배반점 명동점 Korean Chinese Food	f70	556423	298369	서울 중구
+본스치킨 대흥점	f80	554734	294123	서울 마포구
+부어 치킨 Boor Chicken	f90	555998	298572	서울 중구
+븟스시	f80	439154	335141	대전 유성구
+비엔나커피하우스 삼송점	c60	565631	289800	경기 고양
+뽀장마차	f50	415135	431425	경북 구미
+사)자연을 사랑하는 문학의 집 서울	s90	555835	298931	서울 중구
+사랑 자유 평화 낭만	c80	372740	283621	서울 중구
+사랑zip	h70	315967	512546	부산 수영구
+사랑각	f80	314486	291736	광주 동구
+사랑각 게스트하우스	h60	145826	271280	제주
+사랑각 대구 동성로점	f80	385402	461034	대구 중구
+사랑각 목포평화광장점	f60	279836	243126	전남 목포
+사랑각 수완점	f80	318742	283185	광주 광산구
+사랑각 용봉점	f70	317667	290411	광주 북구
+사랑각 조례점	f50	295143	345364	전남 순천
+사랑각 첨단점	s60	322077	284712	광주 광산구
+사랑과 평화	c70	558830	294297	서울 서대문구
+사랑과 평화	f70	554474	294826	서울 마포구
+사랑과 희망이 넘치는 롯데아울렛광교점	m70	528625	305630	경기 수원
+사랑과사랑	f70	554279	297293	서울 용산구
+사랑그림숲 북카페 문산	f70	316624	416688	경남 진주
+사랑김밥	f70	552692	289535	서울 영등포구
+사랑꽃떡	f80	383224	313123	전북 전주
+사랑나무	s62	419644	290031	충남 부여
+사랑나무돈까스	f80	419062	289186	충남 부여
+사랑담은 묵은지 찜찌개	f50	308640	491061	부산 강서구
+사랑담은 묵은지찜찌개	f50	286656	468893	경남 거제
+사랑담은 묵은지찜찌개	f70	559992	313450	경기 구리
+사랑담은묵은지찜찌개	f50	552926	265602	인천 서구
+사랑담은해물	f50	149237	249371	제주 가시버
+사랑대게	f70	608991	466082	강원 양양
+사랑도참치	f70	553079	265148	인천 서구
+사랑도참치	f80	540257	272288	인천 남동구
+사랑도횟집	f60	323430	500899	부산 북구
+사랑루 게스트하우스	h80	381147	315421	전북 전주
+사랑마루	f60	403265	533291	경북 포항
+사랑바위휴게소	f80	493825	525832	경북 울진
+사랑밥상	f70	556306	303519	서울 성동구
+사랑방	c70	314387	292390	광주 동구
+사랑방	f50	248175	226553	전남 진도
+사랑방	f70	461764	344146	충북 청주
+사랑방	f70	500122	333844	경기 안성
+사랑방	f70	574759	318746	경기 남양주
+사랑방	f73	125002	256373	제주 서귀포
+사랑방	f73	554711	293444	서울 마포구
+사랑방	f73	557516	297117	서울 종로구
+사랑방	f83	550543	302489	서울 강남구
+사랑방	h50	383841	520565	경북 경주
+사랑방 막걸리	f90	536564	310767	경기 성남
+사랑방 손칼국수	f72	548977	275790	경기 부천
+사랑방 칼국수	f70	317375	517393	부산 해운대구
+사랑방 화로구이	f70	573316	305821	경기 의정부
+사랑방다실	c70	315792	506620	부산 부산진구
+사랑방맛집	f60	497728	435641	충북 단양
+사랑방메기탕	f70	314768	500132	부산 사상구
+사랑방서원	m60	557255	301539	서울 종로구
+사랑방손 칼국수 부천점	f80	548254	277746	경기 부천
+사랑방손칼국수	f8x	497101	278155	충남 당진
+사랑방식당	f70	523916	357920	경기 여주
+사랑방식당	f72	518756	446549	강원 영월
+사랑방식당	f82	517937	445789	강원 영월
+사랑방참숯화로구이	f80	554643	298174	서울 용산구
+사랑방칼국수	f70	555380	300937	서울 중구
+사랑방칼국수	f70	558259	297273	서울 종로구
+사랑방칼국시	f90	435583	333536	대전 유성구
+사랑방한정식	f70	550206	303678	서울 강남구
+사랑방화로구이	f80	507051	306409	경기 평택
+사랑별	c70	315070	410451	경남 진주
+사랑별키즈풀	h50	521165	356260	경기 여주
+사랑병원 장례식장 꽃집	m70	313424	279740	광주 광산구
+사랑분식	f90	151259	252796	제주 서귀포
+사랑빛 오라소마센터	s80	538808	308793	경기 성남
+사랑빵	f70	313860	510871	부산 남구
+사랑손팥죽	f60	297158	352767	전남 순천
+사랑수산	m70	432641	250888	충남 보령
+사랑식당	f80	134710	218299	제주
+사랑싸개	c92	403220	536500	경북 포항
+사랑싸개 카페 레스토랑	c80	403758	536398	경북 포항
+사랑아트홀	s70	549124	300778	서울 서초구
+사랑애미로가맥포차	f80	382963	316189	전북 전주
+사랑예감 김포점	m80	563235	271275	경기 김포
+사랑오리	f80	380008	309254	전북 전주
+사랑왕순대집	f70	589100	482717	강원 강릉
+사랑을 주세요	f90	566286	276885	경기 고양
+사랑을만드는가게	s80	565000	279999	경기 고양
+사랑을말하는 스튜디오	m70	407750	538619	경북 포항
+사랑을말하는 스튜디오	s50	403220	536500	경북 포항
+사랑의고기	f70	557523	296870	서울 종로구
+사랑의낙조공원	s80	368298	253132	전북 부안
+사랑의베이커리	f70	549025	300790	서울 서초구
+사랑의불고기	f70	553726	299983	서울 용산구
+사랑의씨앗호떡	f70	523661	320643	경기 용인
+사랑이 뭐길래	f60	552877	297013	서울 용산구
+사랑이그린세상	c80	320712	457551	경남 창원
+사랑이네 생선구이	f70	543386	308386	경기 성남
+사랑이네김밥	f70	544518	270596	인천 남동구
+사랑이머무는집	h60	466837	228854	충남 태안
+사랑이야기	c80	389883	552529	포항
+사랑이야기 스튜디오 포항점	c80	402856	536687	경북 포항
+사랑이야기 중랑점	s80	558464	307994	서울 중랑구
+사랑이야기스튜디오 홍대점	s60	550241	298053	서울 서초구
+사랑인	f80	585481	372693	강원 춘천
+사랑자유평화낭만	c70	150092	253288	제주 서귀포
+사랑채	f50	276649	395040	경남 남해
+사랑채	f60	546083	277112	인천 소사구
+사랑채	f70	315360	368926	경남 하동
+사랑채	f70	563268	243259	인천 강서구
+사랑채	f72	551745	310180	서울 송파구
+사랑채	f72	553808	309165	서울 광진구
+사랑채	f73	557492	298413	서울 종로구
+사랑채	f80	551640	303406	서울 강남구
+사랑채	f80	566415	303462	서울 도봉구
+사랑채	f90	581580	351489	경기 가평
+사랑채	h70	398802	521938	경북 경주
+사랑채 게스트하우스	h80	383624	521201	경북 경주
+사랑채 밥상	f50	579285	268598	경기 파주
+사랑채 숯불갈비	f70	579208	308673	경기 양주
+사랑채 정육식당	f70	562429	284678	경기 고양
+사랑채갈비	f80	385218	526315	경북 경주
+사랑채나주곰탕	f70	547972	287914	서울 금천구
+사랑채막국수	f70	578628	491637	강원 강릉
+사랑채보쌈	m70	546659	270582	인천 남동구
+사랑채얼음막걸리	f70	552448	289681	서울 영등포구
+사랑채한우참숯구이	f80	552102	511948	강원 동해
+사랑터울	f50	559779	335331	경기 양평
+사랑하기전	f80	430000	337791	대전 서구
+사랑하는 카페	c80	549016	302113	서울 서초구
+사랑하다커피	c60	310278	504028	부산 동구
+사랑해 Kona Pub and Cafe	c50	555403	291432	서울 마포구
+사랑해꽃돼지	f70	523636	319562	경기 용인
+사랑해베이글	f50	324064	468824	경남 창원
+사랑해베이글	f70	308854	481446	경남 창원
+사랑해베이글	f70	544526	270532	인천 남동구
+사랑해베이글	f70	557178	298218	서울 종로구
+사랑해베이글 동탄신도시점	f70	517414	311338	경기 화성
+사랑해사랑회	f70	554284	273147	인천 계양구
+사랑해카페	c60	295361	352659	전남 순천
+사랑해펜션	h80	270787	403605	경남 남해
+사랑호 수산포차 압구정 본점	f70	552584	303814	서울 강남구
+사랑회수산	f70	565689	306629	서울 노원구
+삼송 1957	f60	385402	461034	대구 중구
+삼송 3차 아이파크	s50	565036	286942	경기 고양
+삼송 우미 라피아노	s90	566053	290340	경기 고양
+삼송 호반 베르디움 22단지 아파트	s50	564626	289008	경기 고양
+삼송1957 와인비스트로	f60	382531	462409	대구 수성구
+삼송갈비	f50	549722	512575	강원 동해
+삼송공룡파크	s70	567219	288953	경기 고양
+삼송꾼만두	f53	396692	493063	경북 영천
+삼송꾼만두	f70	401299	534789	경북 포항
+삼송꾼만두	f73	397259	493444	경북 영천
+삼송꾼만두	f73	397559	494199	경북 영천
+삼송꾼만두	f80	391208	482542	경북 경산
+삼송리아저씨	f50	565398	289586	경기 고양
+삼송마을	s53	564967	288819	경기 고양
+삼송마을16단지	s72	565130	288356	경기 고양
+삼송마을16단지	s72	565338	288688	경기 고양
+삼송빵집	f40	316893	513017	부산 해운대구
+삼송빵집	f50	548563	278199	경기 부천
+삼송빵집	f60	555037	291229	서울 마포구
+삼송빵집	f70	383501	472478	대구 수성구
+삼송빵집	f70	461916	332867	충북 청주
+삼송빵집	f70	539323	311217	경기 성남
+삼송빵집	f70	550445	302447	서울 강남구
+삼송빵집	f70	551329	310014	서울 송파구
+삼송빵집	f70	554541	322386	경기 하남
+삼송빵집	f70	560260	314341	경기 구리
+삼송빵집	f70	564683	289465	경기 고양
+삼송빵집	f70	619000	459405	강원 속초
+삼송빵집	f80	538173	265811	인천 연수구
+삼송빵집	f80	556867	300771	서울 중구
+삼송빵집	f90	386836	459383	대구 중구
+삼송빵집	f90	387582	462827	대구 동구
+삼송빵집	f90	559910	278598	경기 김포
+삼송빵집 상남점	f82	309912	502927	부산 중구
+삼송빵집 상남점	f82	310280	504000	부산 중구
+삼송빵집 신제주점	f70	148469	248026	제주 서귀포
+삼송빵집 이시아폴리스점	f70	392260	463898	대구 동구
+삼송빵집 프리미엄 경주점	f70	384280	521200	경북 경주
+삼송송커피탁	c60	564416	287719	경기 고양
+삼송역	t95	565304	289545	경기 고양
+삼송초밥	f90	309968	502987	부산 중구
+삼송하루애	f70	565247	289593	경기 고양
+삼송화성파크드림파티오	s50	564401	288300	경기 고양
+삼송횟집	f70	289429	462620	경남 거제
+삼송힐스테이트	s62	565150	289606	경기 고양
+삼송힐스테이트	s62	566338	288799	경기 고양
+상무지구 사랑각	f60	314176	285741	광주 서구
+새들브라운 청라 Saddle Brown Cheongna	s70	553229	265625	인천 서구
+새밭계곡	h80	498819	446212	충북 단양
+새밭산골	f70	498814	445829	충북 단양
+샬롯정원, Charlotte Garden	s70	309783	503649	부산 중구
+서영수산	m70	378918	310536	전북 전주
+서영이네	f70	510924	374857	충북 충주
+서영이네생고기	f50	321100	500707	부산 북구
+서영진참치초밥	f90	528240	301829	경기 수원
+서영홍합밥	f90	386820	458862	대구 중구
+서영횟집	f70	125148	256228	제주 서귀포
+서우 샤브샤브 삼송점	f50	564556	289641	경기 고양
+서울둘레길 1코스 수락, 불암산 코스	s50	566830	308350	서울 노원구
+석관 인생곱창 성신여대점	f80	559181	301678	서울 성북구
+석관동 치킨앤칩스 Chicken N Chips SG	f50	560590	306764	서울 성북구
+설봉	f70	566506	470460	강원 평창
+설봉골	f80	527881	343538	경기 이천
+설봉공원	s74	527807	342881	경기 이천
+설봉공원	s94	527538	342739	경기 이천
+설봉농장	f70	553118	321521	경기 하남
+설봉돼지국밥	f70	323984	508680	부산 금정구
+설봉돼지국밥	f70	349597	474909	경남 밀양
+설봉돼지국밥	f80	320581	500109	부산 북구
+설봉산	f70	528089	341307	경기 이천
+설봉산 약수터집	f50	521352	335862	경기 이천
+설봉설렁탕	f70	558071	289098	서울 마포구
+설봉설렁탕	f80	540000	296976	경기 안양
+설봉한우	f70	513047	417584	충북 제천
+설봉해장국	f80	528153	343751	경기 이천
+설봉호	s60	527768	343094	경기 이천
+설악 배꽃마을 양조장 ㅡ Sok Cho	f50	618474	458143	강원 속초
+소롱골식당	f50	432148	340789	대전 중구
+소문난 옛날 손 찐빵•만두	f70	383342	458520	대구 남구
+소문난 찐빵&손만두	f70	549552	304586	서울 강남구
+손의손 대흥직영점	f80	432609	342356	대전 중구
+수락	f70	551805	298019	서울 용산구
+수락	f70	552615	296867	서울 용산구
+수락가든	f60	568291	305801	서울 노원구
+수락간횟집	f70	626679	455704	강원 고성
+수락계곡	s50	414264	330396	충남 논산
+수락리버시티2단지	s60	568987	305397	서울 노원구
+수락문	s50	567627	305575	서울 노원구
+수락산	s68	569919	308137	서울
+수락산	s75	570068	309945	경기 의정부
+수락산 기차바위	s60	570280	308285	의정부
+수락산 치유명상의 숲	s70	568291	306021	서울 노원구
+수락산 할매집	f70	567469	306130	서울 노원구
+수락산명동찌게마을	f70	567622	305588	서울 노원구
+수락산빈대떡	f60	567464	305924	서울 노원구
+수락산숯불닭갈비	f70	569981	305509	서울 도봉구
+수락산스파빌사우나	s80	570773	311857	경기 남양주
+수락산시래기 화덕생선구이	f70	567475	306173	서울 노원구
+수락산양갈비	f70	573574	307175	경기 의정부
+수락산역	t93	567810	305498	서울 노원구
+수락산장어	f70	570499	310620	경기 남양주
+수락산참치	f80	567556	305692	서울 노원구
+수락원	f70	477172	299262	충남 아산
+수락이오냉면 노원본점	f90	567383	305265	서울 노원구
+수락파크빌아파트	s50	567923	305692	서울 노원구
+수락펜션	h80	414421	330542	충남 논산
+수락폭포	s80	334758	345902	전남 구례
+수락해신탕	f80	567611	305617	서울 노원구
+수원 화령전	s90	528381	301247	경기 수원
+쉘브르카페 Cherbourg Cafe	c70	284992	437214	경남 통영
+스케줄 청담 Schedule Cheongdam	f80	498889	359779	서울 강남구
+스타벅스 삼송역점	c80	565170	289703	경기 고양
+스타킹 노래빠 Chung Thao	f70	514500	306899	경기 오산
+스튜디오 당신의 인생사진	s60	500780	327599	경기 안성
+슬로우 드링크	c90	567307	277552	경기 고양
+슬지네 찐빵 슬지제빵소	f90	359474	261829	전북 부안
+식껍&인생극장 청양점	f60	444673	280020	충남 청양
+신경섭의 인생참치	f80	555965	283621	서울 강서구
+신바람난 찐빵집	f70	574780	342900	경기 가평
+신바람난 찐빵집 손만두 부산대연점	f70	313023	509852	부산 남구
+신바람난 찐빵집 손만두 전촌점	f70	378869	549065	경북 경주
+신비의 사랑	c90	144861	248627	제주 서귀포
+신천동 올리브 Pc방 3호점	f52	543186	278991	경기 시흥
+신천동 올리브 Pc방 3호점	f62	543898	278615	경기 시흥
+심순녀 안흥 찐빵	f72	541337	415714	강원 횡성
+쎄콩데 LIVE	c90	554656	304228	서울 성동구
+쏠뱅	f80	533830	317705	경기 용인
+아날로그 3호점	c90	544400	270589	인천 남동구
+안흥 찐빵	f7x	372633	273360	전북 부안
+알모책방 Children's Bookstore ALMO	m80	560582	282900	경기 고양
+압구정 카페 치즈앤 Chizn	c70	552564	303455	서울 강남구
+애견동반식당 사랑봄	f92	547988	290521	서울 관악구
+애견동반식당 사랑봄	f92	548127	292774	서울 관악구
+양재역 3호선	t70	548447	303406	서울 서초구
+양평 사랑펜션	h70	558851	341718	
+어라운드치킨거두점 Around Chicken	f70	585650	375860	강원 춘천
+어펙션	c60	388730	460229	대구 북구
+어펙트커피	c90	526169	304713	경기 수원
+연금주사 The Alc. Chemist	f70	309912	502792	부산 중구
+오, 한복한 인생	s80	555590	292551	서울 마포구
+왈왈이 애견카페 3호점	c50	527200	343501	경기 이천
+왕만두랑 찐빵타운	f50	433249	343188	대전 동구
+우리가 사랑하는 동네커피	c70	526375	304778	경기 수원
+우리안치킨 Uri An Chicken	f70	556167	299738	서울 중구
+운멜로키친 3호점	f70	528608	301648	경기 수원
+원조 조박집 3호점	f90	554170	294473	서울 마포구
+유 가 네 Chicken Kalbi	f50	492055	305737	충남 아산
+유가 손 찐빵 만두	f70	370207	443955	대구 대구
+윤스김밥 삼송꾼만두 구미점	f70	412930	433146	경북 구미
+은장건어물	m50	575441	487960	강원 강릉
+이륙	f60	401506	535416	경북 포항
+이륙커피	c80	563391	304071	서울 강북구
+이자카야 진진 대흥동점 술집	f80	432694	342575	대전 중구
+이천 설봉 Kcc 스위첸 아파트	s50	528926	345040	경기 이천
+이천 설봉공원	s52	528091	344054	경기 이천
+이춘봉 인생치킨	f62	382173	451904	대구 달서구
+이춘봉 인생치킨	f72	380453	449810	대구 대구
+이춘봉 인생치킨 남해점	f62	284094	389560	경남 남해
+이태원통닭 Itaewon Fried Chicken	f50	553423	299323	서울 용산구
+이학갈비	f60	545610	281574	경기 부천
+이학갈비	f70	557963	308796	서울 중랑구
+이학갈비	f70	565008	265711	경기 김포
+이학갈비	f72	549699	276183	경기 부천
+이학갈비 계산본점	f80	553755	272821	인천 계양구
+이학갈비중동점	f80	549696	276177	경기 부천
+이학돌솥	f50	481733	313051	충남 천안
+이학설농탕	f70	314364	292399	광주 동구
+이학순 베이커리	f70	550863	288905	서울 구로구
+이학순 베이커리 동편마을점	f60	540870	297281	경기 안양
+이학순베이커리	f70	528929	299291	경기 수원
+이학순베이커리	f90	541614	288171	경기 광명
+이학숯불갈비	f90	541594	267735	인천 연수구
+이학식당	f50	465734	349089	충북 청주
+이학식당	f70	300101	213963	신안
+인생 마카롱	f70	457293	449752	경북 안동
+인생2막창	f90	551297	311070	서울 송파구
+인생PUB	f80	556784	289553	서울 마포구
+인생갈비탕	f60	337637	471072	경남 밀양
+인생감성술집 응암오거리점	f90	558928	291519	서울 서대문구
+인생객잔	f70	396684	540093	경북 포항
+인생객잔	f70	556307	318958	경기 하남
+인생건어물	f70	545165	270284	인천 남동구
+인생건어물노형점	m50	148613	247476	제주 서귀포
+인생고기집	f50	529823	340167	경기 이천
+인생고기집	f80	553703	313910	서울 강동구
+인생고기집 발산점	f70	555884	283769	서울 강서구
+인생곱창	f70	463282	345162	충북 청주
+인생곱창	f70	549921	292996	서울 동작구
+인생과자점	c70	316062	517063	부산 해운대구
+인생교복 동부산 롯데월드점	m80	319202	521789	부산 해운대구
+인생구이	f70	560900	313780	경기 구리
+인생극장	f50	549659	311987	서울 송파구
+인생극장	f60	506419	305883	경기 평택
+인생극장	f70	398779	271407	전북 군산
+인생극장	f70	437488	331999	대전 유성구
+인생극장	f70	447315	314308	충남 공주
+인생극장	f80	559825	309671	서울 중랑구
+인생극장 다대포점	s60	304981	496511	부산 사하구
+인생극장 둔산점	f60	435080	337647	대전 서구
+인생극장 방학점	f70	566830	304495	서울 도봉구
+인생극장 의정부점	s80	574360	305650	경기 의정부
+인생극장 쪽갈비	f80	381359	475835	경북 경산
+인생극장 홍성점	f70	460120	266100	충남 홍성
+인생극장쪽갈비수성못역점	f70	383250	462176	대구 수성구
+인생꼬치	f60	529619	299488	경기 수원
+인생꽃갈비찜경남양산점	f50	333860	503899	경남 양산
+인생꽃집	m60	383267	310965	전북 전주
+인생냉면	f70	446246	328064	세종 연기
+인생냉면구운점	f50	528255	297299	경기 수원
+인생네컷 거제디큐브	h90	288060	462099	경남 거제
+인생네컷 용인기흥구청점	c70	528034	311225	경기 용인
+인생네컷 평택소사벌점	s60	499888	311402	경기 평택
+인생닭강정	f60	429661	333849	대전 서구
+인생닭발	f40	554888	286433	서울 양천구
+인생닭발	f50	480181	315477	충남 천안
+인생닭발	f70	575850	277228	경기 파주
+인생닭발	f80	531076	283073	경기 안산
+인생담은식당	f70	555215	292035	서울 마포구
+인생돈가스	f70	541649	288174	경기 광명
+인생돈가스	f90	520741	306174	경기 화성
+인생돼지	f80	313500	285785	광주 서구
+인생돼지 다산점	f80	561354	316567	경기 남양주
+인생돼지 송파본점	f80	548062	312156	서울 송파구
+인생막창	f80	576019	489831	강원 강릉
+인생맥주	f70	383872	460451	대구 수성구
+인생밥상	f70	533965	392305	강원 원주
+인생밥집	f70	141131	226466	제주
+인생버거	f70	473814	213385	충남 태안
+인생불고기	f70	561129	303262	서울 강북구
+인생산꼼	f50	393315	456437	대구 북구
+인생삼겹	f80	529715	297012	경기 수원
+인생삼막	f70	529780	307404	경기 용인
+인생설렁탕	f70	546830	270760	인천 남동구
+인생설렁탕 수원인계점	f80	526347	303172	경기 수원
+인생소곱창	f80	559188	305307	서울 동대문구
+인생술집	f70	539692	311250	경기 성남
+인생술집	m70	317803	409483	경남 진주
+인생술집오늘	f80	554685	310317	서울 광진구
+인생식당	f60	354096	533634	울산 남구
+인생식당	f70	357744	531815	울산 중구
+인생식당	f80	546949	269981	인천 부평구
+인생식당 이대본점	f90	555888	294610	서울 마포구
+인생아구찜	f70	520966	310287	경기 화성
+인생아구찜 관평점	f70	442824	338621	대전 유성구
+인생역전	f70	520751	306500	경기 화성
+인생역전	f70	558758	291412	서울 은평구
+인생역전	f80	620415	458991	강원 속초
+인생역전포장마차	f50	556381	284114	서울 강서구
+인생연어	f80	490069	264703	충남 당진
+인생오징어	f80	391078	481510	경북 경산
+인생온면	f90	435833	333829	대전 유성구
+인생와플	f70	545813	268045	인천 미추홀구
+인생은 고기서 고기다 -그릴캠프	f50	581850	305299	경기 양주
+인생은고기서고기	f70	321457	458798	경남 창원
+인생은아름다와라	f50	558237	299927	서울 종로구
+인생의 쓴맛	f70	553850	298748	서울 용산구
+인생의 하이라이트	f80	552052	297495	서울 용산구
+인생의단맛	f90	558417	299706	서울 종로구
+인생전집	f70	559149	301457	서울 성북구
+인생정육점	m70	519638	308997	경기 화성
+인생제육	f70	519400	307404	경기 화성
+인생제육	f70	554557	305454	서울 성동구
+인생짬뽕	f70	483132	310574	충남 천안
+인생짬뽕	f80	123206	229523	제주 서귀포
+인생추어탕	f70	316719	513369	부산 해운대구
+인생크레페	f70	555593	292683	서울 마포구
+인생타코	f80	563361	283209	경기 고양
+인생포차	f70	547928	285249	경기 광명
+인생피자	f60	273855	374450	전남 여수
+인생피자	f70	553615	298859	서울 용산구
+인생한입	f50	546895	302740	서울 서초구
+인생한잔	f70	548294	303823	서울 강남구
+인생회집	f60	436529	337634	대전 서구
+인생횟집	f70	550246	277174	경기 부천
+인생횟집	f70	553309	300652	서울 용산구
+인생횟집 종각본점	f80	556963	298450	서울 중구
+작살치킨 Jaksal Chicken	f50	550261	292103	서울 영등포구
+전류리 사랑호	f72	570337	266093	경기 김포
+전류리 사랑호	f82	569812	266199	경기 김포
+전복만세 대흥점	f60	432496	342776	대전 중구
+전주가족사진 사랑이야기	m70	381792	314714	전북 전주
+절구시 레기 수락산 직영점	f60	567483	306150	서울 노원구
+점빵	f50	381712	314052	전북 전주
+조안 사계절 찐빵 만두	f70	553507	330263	경기 남양주
+주방류 Chu Fang Ryu	f50	552252	303419	서울 강남구
+직화 인생 쪽갈비	f80	541869	327747	경기 광주
+집 밖으로	h70	560031	360751	경기 양평
+쪽갈비 맛집 인생극장 성남점	m70	541043	313715	경기 성남
+찐빵 땟거리	f70	620497	458985	강원 속초
+찐빵브라더스	f70	580557	325032	경기 포천
+차백도 명동점 Chabaekdo Myeongdong	c90	556206	298563	서울 중구
+차씨네 Chassi	f70	547409	296655	서울 관악구
+참프루 Champloo	f80	556565	299219	서울 중구
+창경궁 Changgyeonggung	s80	557751	297671	서울 종로구
+책바 Chaeg bar	m90	556683	293018	서울 마포구
+척도 chuckdo	f90	430808	335464	대전 서구
+천궁	f60	276122	365121	전남 여수
+천궁	f70	544003	317769	경기 성남
+천궁	f70	549137	300861	서울 서초구
+천궁	f70	553430	296348	서울 용산구
+천궁	f70	557448	297362	서울 종로구
+천궁송어	f50	522022	441968	
+천궁수라상	f60	449399	321040	세종
+천궁전마라탕	f60	556717	298274	서울 중구
+천궁조수지	s80	552033	318659	경기 하남
+천북갯마을	f70	444393	252274	충남 보령
+천북갯마을굴구이	f70	450773	248507	보령
+천북굴단지	m70	450748	248456	보령
+천북수산	f72	449690	251530	충남 보령
+천북수산	f72	450686	248395	보령
+천북양념통닭	f70	384561	521662	경북 경주
+천북양조장카페	c60	448162	252570	충남 보령
+천제연 제2폭포 Cheonjeyeon 2nd Waterfall	s80	125239	241708	제주 서귀포
+청와대 사랑채	s80	558259	297317	서울 종로구
+체스터톤스 속초 Chestertons Sokcho	h70	619414	458070	강원 속초
+쳌앤칠 Check and Chill	m80	620830	459100	강원 속초
+초난 chonan	m50	554275	304543	서울 성동구
+초원 Chowon	f80	548712	278409	경기 부천
+초원의집 chowon	f80	556129	298862	서울 중구
+촉팜 Chalk Farm	f90	315322	506792	부산 부산진구
+쵸디 Chowdy	c80	558196	290925	서울 서대문구
+쵸우라맨 Chow Ramen	f60	544685	288317	경기 광명
+축령산 사랑가득 국밥	f80	329174	277471	전남 장성
+충장체육공원 Choongjang Sports Park	s70	561389	283021	경기 고양
+취호가 • Chwihoga	h80	563830	459727	
+치버킹 chiber king	m70	555886	299989	서울 중구
+치즈 Cheese	m50	539256	311168	경기 성남
+치즈를 사랑한 찜닭	f70	527889	344437	경기 이천
+카페 사랑	c70	556544	297678	서울 중구
+카페 사랑채	c50	558214	302198	서울 성북구
+카페동이 3호점	c80	388356	459580	대구 북구
+카페앤펍 단홍	c70	558218	304398	서울 동대문구
+커피니 대흥점	c60	432604	342402	대전 중구
+커피를 사랑한 소믈리에	f80	555392	297668	서울 중구
+커피문화원 Choi Espresso Coffee Shop	c80	548034	299451	서울 서초구
+커피베이 수락산역점	c50	568252	305578	서울 노원구
+커피에반하다 삼송역점	c70	565294	289491	경기 고양
+컬투치킨 Cultwo Chicken	f70	555221	292094	서울 마포구
+코다차야 대흥점	f72	432729	342587	대전 중구
+코다차야 대흥점	f72	434640	340131	대전 중구
+쿠마키친 수락산점	f50	567473	305859	서울 노원구
+쿠우쿠우 삼송원흥점	f90	564995	287505	경기 고양
+투썸플레이스 마포 대흥점	c70	555538	294449	서울 마포구
+트래블카페 샬레 Travel Cafe Chalet	c80	555681	292423	서울 마포구
+티하우스 청담 Teahouse Cheongdam	c90	551895	305465	서울 강남구
+펍앤펍스 대흥점	f80	372740	283621	서울 중구
+페스타 바이 충후 Festa by Choonghu	f90	555024	300227	서울 중구
+포레스트 청담 Forest Cheongdam	c90	552388	303911	서울 강남구
+하몽하몽이베리코	f80	550330	302293	서울 강남구
+하숙집 벡스코 3호점	f90	316721	513209	부산 해운대구
+한어부의 고등어 사랑	f90	316190	515669	부산 해운대구
+한옥 게스트하우스 달집 북촌	h60	558406	298342	서울 종로구
+한옥마을 사랑채	c70	556035	299324	서울 중구
+향기가득 Cafe Chon	c70	532191	309719	경기 용인
+헬로홈셰프 Hello Home Chef	f70	537156	310613	경기 성남
+현우네 양꼬치 3호점	f70	554873	317220	서울 강동구
+홍라드 3호점	c60	526989	300750	경기 수원
+화령	f70	556307	292490	서울 마포구
+화천 사랑나무	s52	607279	368762	
+화천 사랑나무	s52	607436	368838	
+후용공연예술센터	s70	527398	380212	강원 원주
+히닭발	f50	525859	301598	경기 수원
+히닭발	f60	529791	296959	경기 수원
+힐스테이트 삼송역	s92	565253	289665	경기 고양
+힐스테이트 삼송역 스칸센 오피스텔	s90	565229	290045	경기 고양

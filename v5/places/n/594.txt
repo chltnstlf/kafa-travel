@@ -1,0 +1,1260 @@
+0000 Seoul	f80	551911	301951	서울 강남구
+032c Gallery Seoul	s60	554018	305677	서울 성동구
+153 gupo guksu seolleung branch	f70	550308	305051	서울 강남구
+17 Seoul	c90	555876	292448	서울 마포구
+1842 Seoul	f90	553656	300047	서울 용산구
+187 Sentiment	f70	144068	227704	제주
+2 Section	f72	528729	306081	경기 수원
+202 House Seoul Station	h70	555516	296831	서울 중구
+24 Guesthouse Seomyun	h70	315281	505859	부산 부산진구
+24 Guesthouse Seoul City Hall	h90	556478	297629	서울 중구
+24 Guesthouse Seoul Jamsil	h60	550330	308935	서울 송파구
+24guesthouse Seoul Jongno	h60	557301	299237	서울 종로구
+29cm Seongsu	m70	554258	305579	서울 성동구
+31 Dried Seafood	f70	579489	491550	강원 강릉
+3CE Seoul,korea	m70	556214	298525	서울 중구
+502 Seconds Cafe	c80	563685	306639	서울 노원구
+502 Seconds Cafe	c90	551140	302810	서울 강남구
+6-3 Seoul	f70	552330	304703	서울 강남구
+63 Seaworld	s70	551979	294031	서울 영등포구
+809 Table Service	c80	550328	277811	경기 부천
+A Twenty Second	f70	552224	302192	서울 강남구
+ABC Seoul House	h80	555559	293359	서울 마포구
+ACT4 SEOUL	f90	551910	302407	서울 강남구
+AEV Architectures Seoul	s60	538651	311498	경기 성남
+ALL DAY brunch service	f60	547653	304041	서울 서초구
+AP Seoul Guesthouse	h90	555487	291923	서울 마포구
+APE SEOUL	f9x	558725	300124	서울 종로구
+APT SEOUL	f90	553185	299470	서울 용산구
+ARCH SEOUL	f70	553198	297289	서울 용산구
+Acov Sejong	c70	449742	323367	세종 장수
+Acro Seoul Forest	s80	554441	304389	서울 성동구
+Again Seoul Guesthouse	h70	555571	292905	서울 마포구
+Air Hostel Seoul	h90	557163	300354	서울 종로구
+Airport Icheon Seoul	t60	544945	245087	인천 중구
+Akasaka @Grand Hyatt Seoul	f70	553945	299792	서울 용산구
+Alloc Seoul	c70	556862	299754	서울 중구
+Aloft Seoul Gangnam	h90	552359	305597	서울 강남구
+Aloft Seoul Myeongdong	h90	556242	298194	서울 중구
+Alter ego seoul	f50	556647	292990	서울 서대문구
+Amanti Hotel Seoul	h90	555704	291848	서울 마포구
+Amiga Inn Seoul Hotel	h80	557275	299943	서울 종로구
+Ananti Penthouse Seoul	h90	562491	348036	경기 가평
+Andam Seoul Eunpyeong	h70	563598	291809	서울 은평구
+Andaz Seoul Gangnam	h92	552547	302883	서울 강남구
+Anook Edition Seoul Dongdaemun	h70	557014	300353	서울 종로구
+Answer Seoul	c70	551045	305685	서울 강남구
+Anthracite Coffee Seogyo	c90	555541	291167	서울 마포구
+April Coffee Seoul	c80	553808	300243	서울 용산구
+Arabica Seoul Magazine B	c70	553833	296555	서울 용산구
+Aria Seafood Buffet & Convention	f50	309697	503050	부산 중구
+Art Archives Seoul Museum Of Art	s70	560771	297186	서울 종로구
+Art Works Paris Seoul Gallery	s70	557913	298599	서울 종로구
+Artbox Seogwipo	m70	124813	256354	제주 서귀포
+Artisee Sejong Center Branch	c70	557204	297586	서울 종로구
+Arts Club Seoul	f60	552273	304379	서울 강남구
+Asiana Airlines Medical Services	s70	544815	245065	인천 중구
+Atelier September	m70	554224	300273	서울 용산구
+B28 Seoul	f70	552512	304056	서울 강남구
+BEER Season	f80	516876	310744	경기 화성
+BHC Chicken Hongdae Seogyo	f70	555391	292086	서울 마포구
+BURNT SEOUL	c70	556876	299517	서울 종로구
+BY The SEA	f70	556196	298536	서울 중구
+Baccarat Maison Seoul Korea	s90	552243	303552	서울 강남구
+Bacci Seoul	f70	554703	304710	서울 성동구
+Back In The Day Seoul	f60	554839	291970	서울 마포구
+Baiton Seoul Dongdaemun Hotel	h90	556515	300270	서울 중구
+Bandara Incheon Korea Selatan	t70	546808	243330	인천 중구
+Banyan tree cub & spa seoul	h90	555009	300043	서울 중구
+Bao Seoul	f90	554058	306129	서울 성동구
+Bar Seoulmate ソウルメイト	f50	557153	301096	서울 종로구
+Barakat Seoulㅣ바라캇 서울	s92	556890	297701	서울 중구
+Barakat Seoulㅣ바라캇 서울	s92	558091	298042	서울 종로구
+Bean Brothers Coffee House Seoul	c70	554529	292447	서울 마포구
+Ben Hur Hotel Seoul	h40	553038	292039	서울 영등포구
+Benikea Seowon Tourist Hotel	h90	530211	285001	경기 안산
+Berg Seoul Forest	c70	554698	304370	서울 성동구
+Bern Shop Seoul	m50	553874	305307	서울 성동구
+Best Western Plus Hotel Sejong	h70	459245	329224	세종 청주
+Big Guy’s Seafood	f60	555573	292181	서울 마포구
+Birch Seoul	f70	554104	298727	서울 용산구
+Blue Elephant Space Seongsu	m70	554267	305537	서울 성동구
+Blue Seagull	f70	315401	514549	부산 해운대구
+Bodeum Guest House Seoul Tower	h80	555770	298350	서울 중구
+Bon Appetit, Seoul	f90	556170	298588	서울 중구
+Bonda Vinci Museum Seoul Forest	s60	554569	304288	서울 성동구
+Bonpoint Flagship Boutique Seoul	s80	552301	303509	서울 강남구
+Borjomi Boutique Seoul Hotel	h50	556610	306709	서울 동대문구
+Boucheron Seoul Hyundai Coex	s90	550802	306014	서울 강남구
+Boucheron Seoul Shinsegae Gangnam	s90	550500	300423	서울 서초구
+Brobellcoffee Seongsu	c90	553849	305647	서울 성동구
+Bucheon, Seoul	s70	550502	274950	인천 원미구
+Bukchon Hanok Village, Seoul	s60	555460	296916	서울 중구
+Buona Seosan	f60	477327	244487	충남 서산
+By In Season	f70	556733	293031	서울 마포구
+By the Sea	c50	139895	290469	제주 서귀포
+Byronic Seongsu	c70	554634	304905	서울 성동구
+CELINE SEOUL SHINSEGAE GANGNAM	s80	550287	299288	서울 서초구
+CELL SEOUL	f70	554366	298723	서울 용산구
+CGV Seongnam Moran	s70	543129	312977	경기 성남
+CONAN Season 3	f82	385697	460204	대구 중구
+CONAN Season 3	f82	386109	460473	대구 중구
+Cactus Sewing Club	s80	309383	506765	부산 영도구
+Cafe 3 Stripes Seoul	m70	554132	305512	서울 성동구
+Cafe Collection SEOUL	c70	552151	302214	서울 강남구
+Cafe Come and See Me	c90	315346	511507	부산 수영구
+Cafe IMT Seoul Station	c80	555336	297429	서울 중구
+Cafe Onion Seongsu	c80	554479	305796	서울 성동구
+Cafe Sea Aat	c60	581294	489732	강원 강릉
+Cafe Second Home	f50	550324	294360	서울 동작구
+Cafe Second House	c80	555707	301337	서울 중구
+Cafe See Star	f70	610072	464730	강원 양양
+Cafe Seom	f60	503054	322846	경기 안성
+Cafe Seoul	c90	564459	255118	경기 김포
+Cafe Seoul Hour	c70	556685	297681	서울 중구
+Cafe Sep30	c60	536996	272860	경기 시흥
+Cafe124 & Sewing	c80	590600	306454	경기 동두천
+Café Kitsuné Seoul	c90	551958	302275	서울 강남구
+Café SeeSea Sokcho 카페씨씨	c80	621435	459861	강원 속초
+Cali Soft Serve	f70	146271	293517	제주 서귀포
+Caption Seoul	s80	553934	296720	서울 용산구
+Carnivore Seongsu	f90	554719	304320	서울 성동구
+Casa Corona Seoul	f70	553401	299451	서울 용산구
+Celebrate seoul	f50	552173	303127	서울 강남구
+Central Seoul, South Korea	s70	557156	300298	서울 종로구
+Chak Han Pig Self Cafe	c80	315502	506158	부산 부산진구
+Chak Han Pig Self Cafe	f80	555844	293877	서울 마포구
+Chamber Barbershop Seoul	s90	555992	290270	서울 마포구
+Children's Grand Park, Seoul	s70	554600	307999	서울 광진구
+Chisun Hotel Seoul Myeongdong	h70	556416	299847	서울 중구
+Circle Hotel Seoul	h90	554885	291074	서울 마포구
+Clarte Seoul	c60	556139	292657	서울 마포구
+Cms-Inn,Seoul	h70	558939	305662	서울 동대문구
+Co-Op City Hotel Seongsan	h70	146590	293193	제주 서귀포
+Coffee Sentimental	c50	389699	485047	경북 경산
+Complete coffee seoul	f90	559832	305679	서울 동대문구
+Concede Seoul	c70	554633	294431	서울 마포구
+Conceive Seoul	c90	552561	296751	서울 용산구
+Confections By Four Seasons	f90	557069	297540	서울 종로구
+Confier Selection	f70	551335	310503	서울 송파구
+Confier Selection	f70	557074	298161	서울 종로구
+Courtyard by Marriott Sejong	h90	449605	326664	세종 연기
+Crybaby Seoul	c80	553435	300050	서울 용산구
+Cucciolo Seoul	f90	552888	296863	서울 용산구
+Cul Sec	f70	553929	298738	서울 용산구
+D8NE Seongsu	s80	554466	305137	서울 성동구
+Dangsan Seoul korea	h80	553844	289317	서울 영등포구
+Daniel Campanella Seoul	h70	563744	302582	서울 강북구
+Dasique Seongsu Flagship Store	c70	554352	305236	서울 성동구
+De La Mano Seoul Cigar Lounge	f90	550586	304234	서울 강남구
+Depot Seoul	f70	554404	305015	서울 성동구
+Detachment Seoul	f60	552015	302671	서울 강남구
+Dic Seoul Office	s70	552026	303304	서울 강남구
+Dojo Seoul	s70	428559	457626	서울 용산구
+Dongdaemun-Gu, Seoul, South Korea	s70	557961	307079	서울 동대문구
+Dongja-Dong, Seoul, Korea	f70	555251	297226	서울 중구
+Dongnimmun Seolleongtang	f60	555776	293746	서울 마포구
+Dopamine Seoul	f90	552534	303858	서울 강남구
+DormyInn Seoul Hotel	h90	550577	302939	서울 강남구
+Dos Tacos Seolleung	f90	550655	305269	서울 강남구
+Dosan Seowon	s90	472712	484329	경북 안동
+DoubleTree by Hilton Seoul Pangyo	h90	538047	310422	경기 성남
+Downtown Guesthouse Seoul	h70	557323	298607	서울 종로구
+Downtown Seoul	c80	552368	288266	서울 양천구
+Duty-Free Midam @ Seoul	m70	554544	294376	서울 마포구
+Dynasty Hotel Seoul	h60	550670	302972	서울 강남구
+EL SEÑOR DULCE	f70	552627	305296	서울 강남구
+EOE Seoul	c70	557943	298473	서울 종로구
+EXXIT Seoul	f80	552312	302324	서울 강남구
+Eagle Seoul	f80	553363	299639	서울 용산구
+Eid Muslim Guesthouse Seoul	h90	553186	299998	서울 용산구
+Elements Seongsu	c70	554176	305670	서울 성동구
+Elfbar Seongsu Flagship	m70	554145	305834	서울 성동구
+Empress Sea	c60	552695	303027	서울 강남구
+Esther Schipper Seoul	s80	553667	298951	서울 용산구
+Etba Seoul	c90	554766	304384	서울 성동구
+Etba Seoul	m70	557929	298183	서울 종로구
+Etc Seoul	m60	552675	303934	서울 강남구
+Etc Seoul	m60	556890	297701	서울 중구
+FC SEOUL FAN PARK	m70	556943	289918	서울 마포구
+FOTO Seongbuk	c60	559088	301714	서울 성북구
+Fabrik Seoul	f80	553168	300597	서울 용산구
+Fairmont Ambassador Seoul	h90	552518	292907	서울 영등포구
+Fairmont Seoul Hotel	h70	552654	292835	서울 영등포구
+Family Oville Suite Seoul Station	s80	555500	296719	서울 중구
+Favor Seoul	c60	554353	305363	서울 성동구
+Feliz Hostel at Seoul	h50	555472	296764	서울 용산구
+Fendi Seoul Hyundai Parc 1	s80	552590	292842	서울 영등포구
+Ferien Seoul Cheesecake	f70	554278	304816	서울 성동구
+Fickle Pickle Seoul	c80	558454	301870	서울 성북구
+Fim Seoul	s70	553392	301019	서울 용산구
+First Cabin Seoul Myeongdong	h60	556330	298289	서울 중구
+Five Guys Seoul Station	s90	555514	297099	서울 중구
+Flat Seoul Gangnam	h90	550648	302712	서울 강남구
+Florim Flagship Store Seoul	s70	551502	301649	서울 강남구
+Flugen Seoul	c70	554043	305572	서울 성동구
+Flux Seoul	f90	552639	304153	서울 강남구
+Forest, Seongsu	f70	554771	304317	서울 성동구
+Forno Seoul	f92	552356	299792	서울 용산구
+Forno Seoul	f92	554205	298737	서울 용산구
+Fortune Hongdae Hostel in Seoul	h70	555692	293443	서울 마포구
+Foundry Seoul	s80	553543	299858	서울 용산구
+Four Chairs Selection	f80	554765	292400	서울 마포구
+Four Season	f50	525193	321101	경기 용인
+Four Season	f72	565000	279999	경기 고양
+Four Season	f72	566076	277365	경기 고양
+Four Seasons Hotel Seoul	h80	557065	297540	서울 종로구
+Four Seasons House	h70	555134	291017	서울 마포구
+Four Seasons Pension	h70	124851	258335	제주 서귀포
+Fox Hotel Seoul	h50	548307	295451	서울 관악구
+Frank Seoul	f80	538102	312875	경기 성남
+Frank Seoul 잠실 신천점	f70	550622	308920	서울 송파구
+Fraser Place Central Seoul	h90	556256	296976	서울 중구
+Frieze House Seoul	s80	555609	300871	서울 중구
+Fringe Group Seoul	f90	554847	291868	서울 마포구
+Fritz Coffee Company Jeju Seongsan	c90	145952	293019	제주 서귀포
+Fruits Seoul	f70	552513	303854	서울 강남구
+Fuglen Seoul	c90	554840	292282	서울 마포구
+Furoa Seoul	f90	556179	298795	서울 중구
+Futura Seoul	s80	558225	298473	서울 종로구
+G Guest House In Seoul, Itaewon	h90	553332	299498	서울 용산구
+GAK Seoul	f90	556873	298735	서울 중구
+GML Seoul	c70	552515	303655	서울 강남구
+Gallery Sejul	s60	560913	301926	서울 성북구
+Gallery Sejul	s80	561324	297492	서울 종로구
+Ganghwa Seaside Resort	h60	561727	249921	인천
+Garden Service	c70	547433	303651	서울 서초구
+Gcf Liaison Office In Seoul	s70	557445	297892	서울 종로구
+Gebang Sikdang Seongsu	f70	554351	305798	서울 성동구
+Gejangmun Seongsu	f80	554360	305541	서울 성동구
+Geoje Sea World	s90	283590	470158	경남 거제
+George seoul	c80	554162	286377	서울 양천구
+Ggogigupneun Namja, Seomyeon	f70	315709	506145	부산 부산진구
+Gladstone Seoul	s90	552310	304870	서울 강남구
+Gloryinn, Seoul	h90	556506	300209	서울 중구
+Golden Seoul Hotel	h90	554787	287807	서울 양천구
+Gom Guest House Seoul Station	h60	555174	297420	서울 중구
+Good9 Seoul Guesthouse	h60	557339	301586	서울 종로구
+Goodbetterbest seoul	f60	551952	302249	서울 강남구
+Grain Seoul	c90	556626	292744	서울 마포구
+Grand Hilton Seoul	h60	558877	293449	서울 서대문구
+Grand Hyatt Seoul	h92	553945	299740	서울 용산구
+Grand Kensington Seorak Beach	h70	624509	456394	강원 고성
+Grand Walkerhill Seoul	h90	555521	311089	서울 광진구
+Greek restaurant in seoul	f80	523196	314542	경기 용인
+Guesthouse Myeongdong in Seoul	h50	556075	298659	서울 중구
+Gyeongbok Palace, Seoul	s50	551740	290421	서울 영등포구
+Gym Club Seoul	f90	553344	299575	서울 용산구
+H Avenue Hotel Kondae Seongsoo	h90	554606	306647	서울 광진구
+HAUS NOWHERE SEOUL	m70	553781	305941	서울 성동구
+HILO Seoul	f80	552481	303684	서울 강남구
+HYPE Seoul	f80	552615	303857	서울 강남구
+HalliGalli Barbershop Seoul	s70	555464	290571	서울 마포구
+Han River Sea Seoul City	s70	557338	302088	서울 종로구
+Hanggang Yeoido Park, Seoul	s60	553038	292819	서울 영등포구
+Hanhwa Resort Seorak Annex	h60	620394	453588	강원 속초
+Hanhwa Resort Seorak Sorano	h90	621041	452840	강원 속초
+Hanmi Gallery Seoul	s70	550946	304762	서울 강남구
+Happy Sexy Enjoy	f80	553820	300055	서울 용산구
+Hautegallery, Seoul	s80	555691	292748	서울 마포구
+Heave and set 히브앤셋	c70	544446	270293	인천 남동구
+Heeyanae Seoksoe Jukkumi	f70	315524	505550	부산 부산진구
+Hergé Seongsu	f70	554389	305900	서울 성동구
+Heyy, Seogwipo hotel	h80	124635	256005	제주 서귀포
+Hi Guest House, Seoul Korea	h50	557435	289923	서울 마포구
+Hide & Seek	f50	551483	301598	서울 강남구
+Higher Ground Seoul 하이어그라운드 서울	f80	555886	299989	서울 중구
+Hilton Garden Inn Seoul Gangnam	h90	548580	303245	서울 서초구
+Holiday Inn Express Seoul Hongdae	h90	555757	292668	서울 마포구
+Holiday Seoul	f80	552571	303734	서울 강남구
+Holy Seat Coffee Supply	c80	149482	254141	제주 서귀포
+Honeybee Seoul	f70	553510	300095	서울 용산구
+Hongdae Lazy Fox Hostel In Seoul	h70	555352	291394	서울 마포구
+Hopers Seoul	f70	552676	303883	서울 강남구
+Hostel in Seoul	h50	558338	299880	서울 종로구
+Hotel Anteroom Seoul	h90	551883	302520	서울 강남구
+Hotel Crescendo Seoul	h90	551094	304687	서울 강남구
+Hotel DaeYoung Seoul	h90	555836	298035	서울 중구
+Hotel Denim Seoul	h90	547614	304661	서울 서초구
+Hotel Dong Seoul	h60	553432	309181	서울 광진구
+Hotel Four Seasons Jeju	h50	148641	248402	제주 서귀포
+Hotel GMS, Seoul	h70	551737	290891	서울 영등포구
+Hotel Gracery Seoul	h90	556161	297691	서울 중구
+Hotel La Casa Seoul	h80	552114	303513	서울 강남구
+Hotel Manu Seoul	h90	555710	297484	서울 중구
+Hotel Migliore Seoul	h80	556799	300835	서울 중구
+Hotel Naru Seoul	h80	553719	294427	서울 마포구
+Hotel Prince Seoul	h90	556066	298625	서울 중구
+Hotel QB Seoul Dongdaemun	h90	557178	301341	서울 종로구
+Hotel S Seoul	h70	553025	284467	서울 강서구
+Hotel Secret	h90	547455	260053	인천 중구
+Hotel Skypark Central Seoul Pangyo	h70	538631	312132	경기 성남
+Hotel Soo, Seoul	h80	551802	290975	서울 영등포구
+Hotel Sunshine Seoul	h90	552056	302875	서울 강남구
+Hotel the Designers Seoul Station	h90	554556	297159	서울 용산구
+Hotelette Seoul Station	h80	555463	297380	서울 중구
+Hound Hotel Seomyeon-Bumcheon	h70	314826	506060	부산 부산진구
+Howard Johnson Jeju Seogwipo	h70	125473	255975	제주 서귀포
+Hungry Seoul	f90	557516	298439	서울 종로구
+Hwa Gye Sa international seon	s60	558223	288570	서울 마포구
+Hwang Seokyong	f70	554632	304372	서울 성동구
+Hyatt Place Seoul Pangyo	h72	539704	310716	경기 성남
+Hyatt Place Seoul Pangyo	h82	539660	311250	경기 성남
+Hypebeans Seoul	c80	550304	304158	서울 강남구
+Hyper Seoul	f90	549993	302827	서울 강남구
+IFC Seoul, Yeouido, Seoul	m80	552548	292545	서울 영등포구
+IP Boutique Hotel Seoul	h70	553514	299849	서울 용산구
+IWLT Seoul	c70	555308	308469	서울 광진구
+Illegal Seoul	f70	552836	299256	서울 용산구
+Incheon Seaside	s60	543972	240401	인천 중구
+Indoor Swimming Pool at Seoul Club	s50	555230	300296	서울 중구
+InterContinental Seoul COEX	h90	551331	305740	서울 강남구
+Intercontinental Hotel, Seoul	h80	551554	310980	서울 송파구
+I’m Serious	f70	429784	333655	대전 서구
+J Residence Seoul Station	h70	555506	296853	서울 중구
+J's cake seoul 제이스케익	f90	559453	298876	서울 종로구
+JK House Seoul	h70	555787	293442	서울 서대문구
+JUMBO Seafood Korea	f60	540021	271091	인천 남동구
+JUMP SHOP in SEOUL 팝업	m70	556471	297513	서울 중구
+Jacky's Seafood	f70	309666	503028	부산 중구
+Jade & Water Seoul Station	f70	555825	297312	서울 중구
+Jake Seoul	m70	553402	299232	서울 용산구
+Jeju R Hotel Seogwipo	h80	124729	255793	제주 서귀포
+Jogabi Seafood Bar	f90	556503	298418	서울 중구
+Joint Security Area	s70	595558	267666	서울
+Jujube Seoul	f70	551407	305064	서울 강남구
+Jungbu Dried Seafoods Market	m70	556534	300045	서울 중구
+K-Guesthouse Busan Seomyeon 1	h90	315270	505856	부산 부산진구
+K-POP GUESTHOUSE Seoul Station	h72	555320	297459	서울 중구
+K-POP GUESTHOUSE Seoul Station	h82	556464	300710	서울 중구
+KINZA SEOUL	f70	556483	300668	서울 중구
+KSB Seil Co., Ltd	s90	321229	498055	부산 강서구
+KUT SEOUL	f80	556983	298815	서울 종로구
+Kachi Seoul	f72	556478	298175	서울 중구
+Kachi Seoul	m72	558357	298282	서울 종로구
+Kenny Stay Seogwipo	h70	125010	256495	제주 서귀포
+Kensington Resort Seorak Beach	h90	624320	457236	강원 고성
+Kensington Resort Seorak Valley	h70	622824	449352	강원 고성
+King Sejong Memorial Hall	s70	558641	304511	서울 동대문구
+Kith Treats Seoul	f80	554176	305705	서울 성동구
+Kkanbu Chicken Seocho Samsung Town	f90	549412	302789	서울 강남구
+Klairs Seoul 클레어스서울	s60	579879	400002	서울 강남구
+Komfortabel Seogyo	c90	555519	291401	서울 마포구
+Korean BBQ Restaurant Seouljib	f80	556588	300650	서울 중구
+Korean Restaurant in Seoul	f80	557468	296976	서울 종로구
+Korstay Guesthouse Seoul Station	h90	554610	297244	서울 용산구
+Krispy Cream At Sentry Mini Mall	m70	494760	302548	경기 평택
+Krua Thai Cuisine Gran Seoul	f90	557064	298169	서울 종로구
+L'Amant Secret	f90	555984	297951	서울 중구
+LCDC Seoul	m90	554157	306146	서울 성동구
+LOFA SEOUL	s82	552531	296240	서울 용산구
+LOTTERIA Seoul Station	f90	555427	297068	서울 중구
+LUT Seoul	f90	557552	297115	서울 종로구
+La Luce. MyungDong, Seoul, Korea	f70	555938	298489	서울 중구
+La Planque Seoul	f90	553331	299352	서울 용산구
+La Seine	f70	315035	511208	부산 수영구
+La Seine	f70	551143	310009	서울 송파구
+La Seine	f90	315657	505560	부산 부산진구
+La Seine	f90	556546	298053	서울 중구
+La Seou Con Te	f70	528682	301273	경기 수원
+La Seulina	s70	555613	293197	서울 마포구
+Lador Seongsu	c60	554408	305901	서울 성동구
+Lahan Select Gyeongju	h90	385038	527714	경북 경주
+Laputa Seoul	f90	552640	303661	서울 강남구
+Latitude 37, Seoul, Korea	c70	550522	302693	서울 강남구
+Lavender Seoul	f90	552612	304147	서울 강남구
+Le Meridien Seoul	h70	550484	302715	서울 강남구
+Le Méridien Seoul, Myeongdong	h90	556186	298269	서울 중구
+Le Sel	f70	555717	304227	서울 성동구
+Le Sud Seoul	c70	551197	312186	서울 송파구
+Lee Seobang Wang Jokbal Bossam	f70	520935	306609	경기 화성
+LetsRun Park Seoul	s80	544649	301319	경기 과천
+Line and Segment Studio	s50	554812	304332	서울 성동구
+Little India Seoul	f90	553324	299670	서울 용산구
+Lobby The Four Seasons Seoul	h70	557027	297527	서울 종로구
+Lofa Seoul	m72	552002	293958	서울 영등포구
+Loft Seoul	f70	553503	299297	서울 용산구
+Loina Sejong	m60	448881	326055	세종 공주
+Lotte Hi-Mart Sejong Branch	s80	449616	326331	세종 연기
+Lotte Hotel Seoul Business Center	h60	556597	298195	서울 중구
+Lotte World Hotel Seoul Korea	h70	556173	297417	서울 중구
+LoungeX 24h Seongsu CFtower	c80	554738	305193	서울 성동구
+Lucky Seoul	c70	556285	299749	서울 중구
+Lucky Seven	f80	317943	280772	광주 광산구
+Luke's Seoul	f80	555053	292287	서울 마포구
+MARU Guest House Seoul Station	h70	554981	296925	서울 용산구
+MEGABOX Seongsu	s70	554192	304449	서울 성동구
+MET SEOUL	c70	281544	269431	서울 북구
+Make sense 메이크센스	f90	554308	298757	서울 용산구
+Makercity Sewoon	m80	557026	299516	서울 종로구
+Manor Blanc Seogwipo	c60	124909	256800	제주 서귀포
+Mapdal Seoul	s60	554129	305724	서울 성동구
+Mayplace Seoul Dongdaemun	h90	557613	299869	서울 종로구
+McDonald's Seoul Station	f90	555418	297053	서울 중구
+Mercure Ambassador Seoul Hongdae	h90	555510	292255	서울 마포구
+Mercure Ambassador Seoul Magok	h90	556614	282563	서울 강서구
+Merry King Seoul Northern	f90	560482	303120	서울 성북구
+Michin Seoul	f70	553365	299603	서울 용산구
+Miel de Sehwa	c90	152450	286188	제주
+Miffy House Seoul	m70	554214	305803	서울 성동구
+Milestone coffee Hyundai Seoul	f70	552569	292782	서울 영등포구
+Mils Bakery Cafe Seongsu	f90	553893	305085	서울 성동구
+Miu Miu Seoul Shinsegae YDP	s80	552205	290505	서울 영등포구
+Mocozi Seoul	f70	553617	312549	서울 강동구
+Mod Seoul	c70	552744	303844	서울 강남구
+Mohenic Hotel Seoul Myeongdong	h70	556084	298404	서울 중구
+Molteni&C Seoul Flagship Store	m90	551447	303112	서울 강남구
+Mondrian Seoul Itaewon	h90	552849	299311	서울 용산구
+Montebi Seoul	c80	556220	299136	서울 중구
+Monterrny Jeju Seogwipo-Si Villa	h70	129068	275586	제주 서귀포
+Mood Seoul	f90	551252	299494	서울 서초구
+Moritzplatz Seoul	c90	555612	293127	서울 마포구
+Mosu Seoul	f90	553652	299945	서울 용산구
+Motown Seoul	f70	551085	310815	서울 송파구
+Mount Seorak, Seoul	s70	617279	449389	강원 속초
+Moynat Seoul Shilla Hotel Store	m70	555624	300591	서울 중구
+Mt. Seopjikoji, Seogwipo, Jeju	s70	142361	293047	제주 서귀포
+Mt. Seorak, Sokcho, Korea	s70	616370	448498	강원 속초
+Music-Analog Bar Seoul	f90	550990	305691	서울 강남구
+My Friend Sergio	f72	554363	297269	서울 용산구
+My Secret Mate	c90	555819	293909	서울 마포구
+Myeong Dong Biz Hotel Seoul	h70	556549	299159	서울 중구
+Myex' Seoul	f60	555674	291889	서울 마포구
+N Guest House Itaewon, Seoul	h80	553231	299312	서울 용산구
+N Seoul Tower. 오리엔탈 루	s62	555663	298417	서울 중구
+N Seoul Tower. 오리엔탈 루	s62	556044	298534	서울 중구
+NFourseason Seoul	h70	555705	297961	서울 중구
+Nampo Seolleongtang	f90	309838	503208	부산 중구
+Namsan Seoul Tower	s70	553445	299545	서울 용산구
+Namsan Tower, Seoul	s70	543856	245981	인천 중구
+Nelissen Seoul	f70	557292	297938	서울 종로구
+New Seoul Galbitang	f70	555942	298373	서울 중구
+New Seoul Hotel	h80	507939	305131	경기 평택
+New Seoul Hotel Songtan Korea	h60	499270	308701	경기 평택
+Newmix seongsu, 뉴믹스 성수	c90	554390	305128	서울 성동구
+Nine Block Seojong Branch	c90	560380	335767	경기 양평
+Nine Tree By Parnas Seoul Insadong	h70	557455	298312	서울 종로구
+Nine Tree by Parnas Seoul Pangyo	h70	541304	309812	경기 성남
+Nouvelle Seoul Itaewon	h70	553408	299629	서울 용산구
+Novotel Ambassador Seoul Gangnam	h90	550551	302891	서울 강남구
+Novotel Ambassador Seoul Yongsan	h90	553206	296307	서울 용산구
+OAO SEOUL	s80	553750	307488	서울 광진구
+OMG SEOUL	m70	428559	457626	서울 용산구
+OMYO Dining Seoul Station	f80	555180	297202	서울 중구
+Oakberry Seoul	f70	550239	302461	서울 강남구
+Oakwood Premier Coex Center Seoul	h90	551114	305834	서울 강남구
+Oakwood Yeouido Park Seoul	h70	552824	292007	서울 영등포구
+Oase Seafood Buffet-자갈치 시장	f50	309635	503001	부산 중구
+Oliental Noodle seobiseu	f60	386339	460764	대구 중구
+Olive Better Seongsu Branch	m70	554361	304923	서울 성동구
+Olympic Park, Seoul	s62	551754	312650	서울 송파구
+On A Season	f90	315452	506681	부산 부산진구
+One Love Seoul 원러브서울	f70	556609	291695	서울 마포구
+Opera Gallery Seoul	s80	552541	303548	서울 강남구
+Outback Steakhouse Seomyeon	f80	315295	505958	부산 부산진구
+Ouvert Coffee Bar Seochon	c70	557648	296903	서울 종로구
+Ouvert Seoul	c70	555211	291872	서울 마포구
+Ouvert Seoul	c70	555735	300906	서울 중구
+Over The Sense	c80	125113	261536	제주 서귀포
+Owl Lounge Seoul	f90	553499	299470	서울 용산구
+Oyster Seoul	c80	554865	298212	서울 용산구
+POTLER SEOUL	f70	552746	304792	서울 강남구
+PUNCH Seoul	f80	553412	299207	서울 용산구
+Pacific Standard Seoul	m80	552163	302088	서울 강남구
+Palace Cooking Seoul	f50	554904	291991	서울 마포구
+Pancake Epidemic Seoul 해운대점	c50	315953	515954	부산 해운대구
+Paper Seoul	s90	553485	299309	서울 용산구
+Parc Seoul	f90	553746	299971	서울 용산구
+Parched Seoul	c90	553516	298854	서울 용산구
+Park Hyatt Seoul	h90	550858	306416	서울 강남구
+Pascucci Ulsan Seongnam Branch	c50	355372	531812	울산 중구
+Peach seoul	f90	552602	303629	서울 강남구
+Perbacco Seoul	f70	554433	307471	서울 광진구
+Pheromone Seoul	c70	554595	304951	서울 성동구
+Photo SeMA	s70	565311	305132	서울 노원구
+Picniq Seoul Han-ok Café	c60	553790	289443	서울 영등포구
+Ping Seoul	f70	553476	299564	서울 용산구
+Pizza Slice Seoul	f80	554310	306167	서울 성동구
+Plant Cafe Seoul	f90	553313	299423	서울 용산구
+Plant Cafe Seoul	f90	555971	292315	서울 마포구
+PnA. Seochon	c70	557876	297337	서울 종로구
+Pokemon Secret Forest	s70	554518	303732	서울 성동구
+Pompette Selection	f80	554783	302080	서울 성동구
+Poom Seoul	f80	551763	305188	서울 강남구
+Pork Cutlet Seong Su	f70	554635	304401	서울 성동구
+Porter Seoul Itaewon	f80	550184	302578	서울 강남구
+Prime in Seoul Hotel	h50	561682	292397	서울 은평구
+Psycle SEOUL	m70	555582	289709	서울 마포구
+Pullman Ambassador Seoul Eastpole	h90	553743	308818	서울 광진구
+Punto Blu Seoul	s80	554311	306390	서울 광진구
+Q BAR seoul	f60	553474	299634	서울 용산구
+Q BAR seoul	f60	553888	292654	서울 영등포구
+Qué Será	c70	550648	309221	서울 송파구
+Rakkojae Seoul Main Hanok	h90	558026	298598	서울 종로구
+Ramada Encore Seoul Dongdaemun	h70	557645	302597	서울 동대문구
+Ramada Seoul Dongdaemun	h90	556595	300269	서울 중구
+Ramada Seoul Jong-no	h60	557183	299810	서울 종로구
+Ramada by Wyndham Seoul Sindorim	h90	550644	288533	서울 구로구
+Red Bttn Seoul	s50	551483	301598	서울 강남구
+Regular Services	c90	555784	290436	서울 마포구
+Renaissance Seoul Hotel	h50	550318	304152	서울 강남구
+Ro Seoul	f70	553900	298830	서울 용산구
+Robataya Seoul	f70	552703	304571	서울 강남구
+Roland Berger Seoul	s90	557084	297787	서울 종로구
+Rosso Seoul	f70	553408	300575	서울 용산구
+Royal Hotel Seoul	h90	556427	298559	서울 중구
+Royal Tomb of King Sejong	s82	530487	361167	경기 여주
+Royal Tomb of King Sejong	s82	530789	360351	경기 여주
+Roynet Hotel SEOUL MAPO	h70	554186	294833	서울 마포구
+S-MANIA SEONGSU	m70	554268	305844	서울 성동구
+SE COFFEE	c72	540190	310689	경기 성남
+SEA	c45	313809	510105	부산 남구
+SEA LIFE Busan Aquarium	s90	315934	516100	부산 해운대구
+SEA-ROAD	c70	120073	227730	제주 서귀포
+SEAARI 시아리	f70	550428	300456	서울 서초구
+SEAMARQ Hotel	h90	579797	491535	강원 강릉
+SEASON	c7x	460822	335574	충북 청주
+SEASON	f7x	549335	299146	서울 서초구
+SECTOR COFFEE ROASTERS	c72	556442	299277	서울 중구
+SEFC Leoul Park	s50	551269	295210	서울 용산구
+SEFC Leoul Park	s50	556890	297701	서울 중구
+SEIO macaron	f70	446383	241608	충남 태안
+SEIZEON	c50	532732	398241	강원 원주
+SELECTO COFFEE	c70	555890	292060	서울 마포구
+SELECTO COFFEE	c72	521738	307890	경기 화성
+SEN+	f97	556158	297890	서울 중구
+SEOBO 서보	s70	533010	306922	경기 용인
+SEONHEULGOT	f70	151067	269003	제주
+SEOUL MARINA Club & Yacht	s50	553480	291144	서울 영등포구
+SEOUL PASTRY	f70	556287	292414	서울 마포구
+SEPHORA IFC MALL	m80	552599	292690	서울 영등포구
+SEPHORA PARNAS MALL 세포라 파르나스 몰	m90	550913	306084	서울 강남구
+SEPTEMBER	h70	332713	501453	경남 양산
+SETT	c7x	535984	306132	경기 용인
+SK Securities Ulsan Branch	m70	353826	533413	울산 남구
+SMT Lounge The Hyundai Seoul	f90	552642	292805	서울 영등포구
+SOHO Lounge Seoul	f70	552568	303714	서울 강남구
+SZIMPATIKUS Restaurant Seongsu	f90	554781	304507	서울 성동구
+Sabre Seoul	m80	547580	303917	서울 서초구
+Salad Seller	f90	553544	300037	서울 용산구
+Sam Ryan's Seoul	f90	553505	299252	서울 용산구
+Samick Mall Seoul Namdemun	m80	556010	297894	서울 중구
+Samyang Seawater Sauna	s60	152450	258628	제주
+Sanbang-San, Seogwipo, Jeju	s70	123631	231251	제주 서귀포
+Sand pebbles seoul	s80	554859	301987	서울 성동구
+Sangju Hotel Seoul	h80	551013	308070	서울 송파구
+Sapid Seoul 사피드 서울	f90	553569	299421	서울 용산구
+Saturdays. Seoul	f90	548960	299330	서울 서초구
+Saunamee Seoul Forest 사우나미 서울숲	f70	554660	304145	서울 성동구
+Saunamee seongsu 사우나미성수	f80	554338	305379	서울 성동구
+Sav Seoul	f90	552628	302786	서울 강남구
+Schedule Seongsu	c70	554450	305539	서울 성동구
+Se7en Patty Burger	f70	552492	303986	서울 강남구
+SeMA CAFE+	c70	556408	297377	서울 중구
+SeMA 벙커	s80	552516	292433	서울 영등포구
+SeMA 창고	s70	560926	293424	서울 은평구
+Sea & Sky 리조트	h70	281510	470481	경남 거제
+Sea Bay Hotel	h70	588924	482548	강원 강릉
+Sea Dragon Pension	h50	146530	293529	제주 서귀포
+Sea Moon Tourist Hotel	h90	547356	259807	인천 중구
+Sea New York	m70	550438	300346	서울 서초구
+Sea Spa Pension	h60	625285	456531	강원 고성
+Sea Stay Hotel	h80	146752	233915	제주
+Sea View Bakery	c70	613318	462096	강원 양양
+Sea Wind Pension & Cafe	h80	359629	248899	전북 부안
+Sea and Hotel	h90	149368	244704	제주
+Sea&Tree	c90	331261	526147	부산
+Seacole	f70	529267	304985	경기 수원
+Seaeshotel.official	h80	125410	256001	제주 서귀포
+Seafood	f5x	560981	292863	서울 은평구
+Seafood Island	f50	315854	517191	부산 해운대구
+Seafood Market	f70	620492	459052	강원 속초
+Seafood Table	f70	240035	232886	전남 진도
+Sealala 워터파크	s80	551814	289993	서울 영등포구
+Seamaeul Sikdang	f80	555643	292586	서울 마포구
+Sean's Awesome Pizza	f70	548633	293922	서울 관악구
+Search88	m70	461743	345303	충북 청주
+Searchhall	f80	555968	291810	서울 마포구
+Seasee Guesthouse	h70	315141	511668	부산 수영구
+Seaside	c70	148505	240767	제주
+Seaside Arden	h70	124668	241627	제주 서귀포
+Seaside GYM CrossFit	s80	317960	507600	부산 해운대구
+Seaside Park	s70	548211	256596	인천 중구
+Seaside Pharmacy	c70	314807	511449	부산 수영구
+Seasol	f50	576567	495274	강원 강릉
+Season green Cafe	c70	574129	362411	강원 춘천
+Season's Table	f70	555338	297339	서울 중구
+Seasonality	c70	123876	243938	제주 서귀포
+Seasoner 시:즈너	f80	384964	307448	전북 전주
+Seasonfive	f50	451125	324290	세종 연기
+Seasoning	f90	383548	521246	경북 경주
+Seasonmoment	f70	559537	308404	서울 중랑구
+Seat Bookstore	m50	466395	345040	충북 청주
+Seattle Espresso	c90	552576	296658	서울 용산구
+Seattle's Best Coffee	c70	552721	298190	서울 용산구
+Seaweed Coffee	c70	559238	305677	서울 동대문구
+Seawith	s70	542417	288686	경기 광명
+Seccoffee 세크커피	c50	295110	348801	전남 순천
+Seccoffee 세크커피	c70	294879	352481	전남 순천
+Sechawan by Kim-Q-Ndy	c70	555877	298367	서울 중구
+Sechon Tteumaeu Gopchang Town	f70	557655	297157	서울 종로구
+Second Breath	c90	547607	303973	서울 서초구
+Second Chance Coffee	c60	545210	266124	인천 미추홀구
+Second Clock 세컨클락	c70	544862	305859	서울 서초구
+Second Coffee	c90	557675	299087	서울 종로구
+Second Cup	c70	552147	302753	서울 강남구
+Second Floor	f60	558334	300000	서울 종로구
+Second Ground Coffee	c70	540122	311051	경기 성남
+Second Home	f50	552620	303715	서울 강남구
+Second House	c72	556089	301186	서울 중구
+Second Kitchen	f72	553375	300208	서울 용산구
+Second Kitchen	f72	553447	300848	서울 용산구
+Second Room	f80	396569	271639	전북 군산
+Second pantry	f90	528644	312202	경기 용인
+Second paper	m60	315950	285101	광주 동구
+Second silver	c70	315814	512180	부산 수영구
+Second;plan	f70	395041	297606	전북 익산
+Secret Garden	c70	550050	303220	서울 강남구
+Secret Garden	c80	540766	297040	경기 안양
+Secret Garden	f50	551909	307676	서울 송파구
+Secret Garden	f70	556980	294522	서울 서대문구
+Sector Coffee Roasters	c92	556090	299390	서울 중구
+Sector Jeonju	f50	382190	314899	전북 전주
+Securities Museum	s70	314859	506527	부산 부산진구
+Sedec-쎄덱	s70	318414	282233	광주 광산구
+Sederhana Restaurant 스들하나 레스토랑	f90	532969	279060	경기 안산
+Sedokka-san	s60	367639	426000	경북 고령
+Sedona valley	s50	123799	230513	제주 서귀포
+See Sea	c82	621448	459888	강원 속초
+See Sea with BOOK	m90	307908	504466	부산 영도구
+See Sew Seen	c60	557691	300777	서울 종로구
+See U bean	c50	548423	299200	서울 서초구
+See's CANDIES	f70	550413	300524	서울 서초구
+Seed Coffee	c70	548436	312138	서울 송파구
+Seed Nua Junggok Branch	c90	555442	309106	서울 광진구
+Seed Salad	f50	552574	291892	서울 영등포구
+Seed925	c70	558742	300333	서울 종로구
+Seednoir Coffee	c80	565630	306427	서울 노원구
+Seeds And Berry	c60	550426	304931	서울 강남구
+Seee sunn coffee stall	c70	386701	460865	대구 중구
+Seeik	c80	552247	302105	서울 강남구
+Seekdang Minhong	f70	551834	302993	서울 강남구
+Seekers coffee	c70	386525	458997	대구 중구
+Segaji	c90	542931	312579	경기 성남
+Sehee Flower Studio	m70	552572	303427	서울 강남구
+Sehwa Museum Of Art 세화미술관	s80	556981	297226	서울 중구
+Sehwa Picnic	f70	152428	286141	제주
+Sehwa's English Bookstore	m80	560464	302466	서울 성북구
+Seiomacaron	f70	475640	229800	충남 태안
+Seiten	f70	550906	304352	서울 강남구
+Seize The Flower	m70	554667	291316	서울 마포구
+Seize the day	h40	138890	223021	제주
+Seizerodue Coffee	f40	553338	296396	서울 용산구
+Seizeyourday	c60	317960	507600	부산 부산진구
+Sejong Daero	f80	556229	297399	서울 중구
+Sejong Hotel	h90	556134	298792	서울 중구
+Sejong Hotel Chunchon	h90	588658	373133	강원 춘천
+Sejong Mauel Chicken	f80	557639	297166	서울 종로구
+Sejong 신세계점	c60	316124	288262	광주 서구
+SejongCity	h80	486284	338538	경기 청주
+Sekibutsuzan	s50	373416	263917	전북 부안
+Selahs	c90	327036	508535	부산 금정구
+Selec The Table	f70	557956	299901	서울 종로구
+Select The Table	f50	554617	322389	경기 하남
+Select The Table	f70	530547	310568	경기 용인
+Selecto Coffee	c43	556383	298910	서울 중구
+Selecto Coffee	c60	532166	311010	경기 용인
+Selecto Coffee	c60	543928	246110	인천 중구
+Selecto Coffee	c70	548451	303970	서울 서초구
+Selecto Coffee	c73	555497	297166	서울 중구
+Selecto Coffee	c82	522508	307338	경기 화성
+Selecto coffee	c50	557351	304694	서울 동대문구
+Selecto coffee	c63	556890	297701	서울 중구
+Selecto coffee 미아 트리베라	c50	408030	269099	충남 서천
+Self Bar	f50	558173	300375	서울 종로구
+Self Bar	m40	386754	459182	대구 중구
+Self Esteem	c52	545123	271113	인천 남동구
+Sellene	c80	398222	270969	전북 군산
+Sellier	c70	550355	309709	서울 송파구
+Semegae	f70	553348	300195	서울 용산구
+Semollina Club	f70	554366	298731	서울 용산구
+Sempre bene	f70	526375	303283	경기 수원
+Sendwich	m50	463788	348837	충북 청주
+Senedong Coffee	c70	555270	290688	서울 마포구
+Senmin	f80	550274	303494	서울 강남구
+Senog	c90	548489	298133	서울 서초구
+Sense Motel	h70	316138	498664	부산 사상구
+Sensi	c70	559620	290944	서울 은평구
+Sensitiveseoul	f60	555465	296885	서울 중구
+Sensob	c80	481836	315733	충남 천안
+Senson-wan	s50	265445	142750	
+Senti Met	f70	548393	304613	서울 강남구
+Sentinel	c90	552179	302162	서울 강남구
+Senzairyoku	f80	552669	303876	서울 강남구
+Seo Chon Buk Chon	f70	557825	297132	서울 종로구
+Seoak Seowon	h70	382764	518873	경북 경주
+Seobu Square Soup	f60	540591	268361	인천 연수구
+Seochang Station	t80	341279	517652	경남 양산
+Seocho Artnouveau City lll	h80	549601	302056	서울 서초구
+Seocho Garak Tower East	s70	549788	302596	서울 강남구
+Seocho-gu	s70	548753	301054	서울 서초구
+Seochon Central I-Park	s70	548695	301163	서울 서초구
+Seochon For Intelligentsia	c70	557908	297173	서울 종로구
+Seochon Guest House	h90	557905	297064	서울 종로구
+Seochon Kitchen	f70	558088	296689	서울 종로구
+Seochulji Pond	s50	379643	524232	경북 경주
+Seodaegu Stn. KTX	t70	388148	453997	대구 서구
+Seodaemun Prison History Hall	s80	557432	295612	서울 종로구
+Seoga & Cook	f50	314912	284850	광주 서구
+Seoga & Cook	f50	489917	263374	충남 당진
+Seoga & Cook	f50	550489	276269	경기 부천
+Seoga & Cook	f60	402196	534032	경북 포항
+Seoga & Cook	f90	555522	297103	서울 중구
+Seoga And Cook	f90	520405	307151	경기 화성
+Seoga and Cook	f60	538588	312251	경기 성남
+Seoga and Cook	f80	315975	469759	경남 창원
+Seoga and Cook	f80	544827	264909	인천 미추홀구
+Seoga and Cook	f90	565586	306229	서울 노원구
+Seoga&Cook	f50	460610	348512	충북 청주
+Seoga&Cook	f50	531824	283372	경기 안산
+Seoga&Cook	f70	539875	292345	경기 안양
+Seoga&Cook	f90	387719	473243	대구 동구
+Seogalbi	f70	556451	298305	서울 중구
+Seogam Salt Gui Konkuk U	f70	554092	306701	서울 광진구
+Seogang Bridge	s70	553702	292506	서울 영등포구
+Seogwipo	h5x	124123	242449	제주 서귀포
+Seogwipo Dawa Pool Villa Pension	h90	124222	236816	제주 서귀포
+Seogwipo Heukdon	f80	124790	258214	제주 서귀포
+Seogwipo Narsha Resort	h50	123390	229378	제주 서귀포
+Seohan Meat Shop	m70	520165	305759	경기 화성
+Seoho Park	s60	528037	299049	경기 수원
+SeohoPie	f90	557540	290545	서울 서대문구
+Seohwaseong Stn	t70	524878	278644	경기 화성
+Seohyun 170	f90	538837	312242	경기 성남
+Seojeong 818	f50	506782	306103	경기 평택
+Seojeong-ri Market	m80	505714	305666	경기 평택
+Seojeong-ri Station	t70	505639	305389	경기 평택
+Seoji Chogateul Restaurant	f70	579106	488074	강원 강릉
+Seojung Art	s70	551047	304122	서울 강남구
+Seokchon Lake	s80	550959	310226	서울 송파구
+Seokchon Station	t70	550528	310695	서울 송파구
+Seokguramgrot en Bulguksatempel	s70	376667	533334	경북 경주
+Seokgyosan	s40	494834	305862	경기 평택
+Seokmuneo	f70	556573	296522	서울 서대문구
+Seokmunsan	s50	504638	252251	충남 당진
+Seoknamsa Temple	s80	353934	534888	울산 남구
+Seokpo-san	s50	545473	302583	서울 서초구
+Seoksu Station	t70	543462	290250	경기 안양
+Seoktusan	s50	564277	455113	강원 평창
+Seokyo Cafe	c70	555428	292722	서울 마포구
+Seolaehaemultang	f70	316042	516087	부산 해운대구
+Seolbongsan	s60	528117	341334	경기 이천
+Seolgyeongsan	s60	515861	317306	경기 용인
+Seolhanwok	f70	619036	458822	강원 속초
+Seolhee	f70	414095	393941	충북 청주
+Seolhwarang	f70	555959	283797	서울 강서구
+Seolleung Residence A	h80	550316	304770	서울 강남구
+Seolleung and Jeongneung	s70	550720	305200	서울 강남구
+Seolmac Casual Pub	f50	557219	298902	서울 종로구
+Seolmacheon	s70	593331	293330	경기 파주
+Seolseongsan	s50	514358	355643	경기 이천
+Seom	f6x	554603	301642	서울 성동구
+Seomhyanggi	f90	579092	352541	강원 춘천
+Seomkkuji	s70	525590	248351	인천
+SeomunMarket 서문시장	m80	388235	458700	대구 대구
+Seomyeon	f68	315431	506051	부산 부산진구
+Seomyeon Residence Mumum Hotel	h80	315880	506191	부산 부산진구
+Seomyeon Station	t82	315778	505917	부산 부산진구
+Seomyeon Station Exit 12	t70	315916	506037	부산 부산진구
+Seonam Lake Park	s80	351685	532629	울산 남구
+Seonambong	s50	438556	365388	충북 옥천
+Seonamsa	s90	299658	333112	전남 순천
+Seonangdaengisan	s50	521138	323750	경기 용인
+Seonanggogae	s70	502167	387277	충북 충주
+Seonbawi Museum of Art	s60	545175	299923	경기 과천
+Seonbun	f70	555170	290792	서울 마포구
+Seonchang Susan	f70	521419	306338	경기 화성
+Seondalmitsan	s60	520000	352194	경기 이천
+Seong-Wol	f80	323087	508463	부산 금정구
+SeongSu80	f80	551483	301598	서울 강남구
+Seongbok Station	t70	531320	308020	경기 용인
+Seongeup Folk Village 성읍민속마을	s70	149348	244724	제주
+Seonghwang Mountain	s60	521722	300472	경기 화성
+Seonghwangdanggogae	s60	510500	366833	충북 음성
+Seonghwangdanggogae	s70	587167	281750	경기 파주
+Seonghwanggogae	s40	519361	362888	여주
+Seonghwanggogae	s70	507972	350917	이천
+Seongjibawi-san	s60	533643	306795	경기 용인
+Seongju-bong	s60	615388	390861	
+Seongnam FC Official Store	m70	541069	312031	경기 성남
+Seongnam, Gyeonggi, South Korea	h60	544507	314901	경기 성남
+Seongnyongsan	s70	600000	348334	
+Seongnyugul Cave	s60	495597	537943	경북 울진
+Seongsan Art Buffet	f50	322932	468323	경남 창원
+Seongsan Bridge	s50	555283	289163	서울 마포구
+Seongsan Ilchulbong	s70	146210	293620	제주 서귀포
+Seongsan Ilchulbong	s70	149145	248937	제주 가시버
+Seongsan Mountain, Jeju	s80	148964	249284	제주 청주
+Seongsan Siyeong apt	s50	556964	290253	서울 마포구
+Seongsan Sunrise Peak	s70	146037	293930	제주 서귀포
+Seongsanbong	s50	554306	315723	서울 강동구
+Seongsanri 140	c80	146102	293433	제주 서귀포
+Seongsu Baking Studio	f70	553649	305492	서울 성동구
+Seongsu Bridge	s50	553847	303524	서울 강남구
+Seongsu Darak 성수다락	f70	549859	303224	서울 강남구
+Seongsu Station	t70	554438	305632	서울 성동구
+Seongteosan	s50	475861	304555	충남 아산
+Seonhak Station	t80	542705	269888	인천 연수구
+Seonhyu Coffee	c90	557675	292033	서울 서대문구
+Seonjae	f90	548852	305267	서울 강남구
+Seonjeongneung	s70	550877	304584	서울 강남구
+Seonsooreum	s70	137306	228973	제주
+Seonunsan	s52	350805	257112	전북 고창
+Seonunsan Provincial Park	s70	350119	258423	전북 고창
+Seopirang	s60	285440	443301	경남 통영
+Seopjikoji Beach	s70	143521	292446	제주 서귀포
+Seoradang	f70	548817	291550	서울 관악구
+Seorae Village, Seoul	s60	549788	299831	서울 서초구
+Seoraeok	f70	555215	291302	서울 마포구
+Seorak Beach	s5x	613028	462312	강원 양양
+Seorak Morning Inn	h50	616861	451514	강원 속초
+Seorak Mountain	s60	616407	448685	강원 속초
+Seorak Sikdang	f70	612873	462304	강원 양양
+Seorak Sunrise Park	s50	616334	460850	강원 속초
+Seorak Waterpia	s90	620815	452729	강원 속초
+Seoraksan	s6x	611950	446554	양양
+Seoraksan National Park	s90	617272	449381	강원 속초
+Seoraksan Tower	s50	507797	304057	경기 평택
+Seoraksan 설악산	s80	621215	449354	강원 고성
+Seoranjae-bong	s60	608056	385361	
+Seoripul Park	s52	549729	300773	서울 서초구
+Seoripul Park	s82	549061	299972	서울 서초구
+Seorisan	s40	576833	331563	경기 남양주
+Seorojae	h80	631607	451788	강원 고성
+Seosan Mart	m80	478404	245869	충남 서산
+Seosan Neotel	h50	477860	245119	충남 서산
+Seosan Stadium	s60	479772	243432	충남 서산
+Seoseolmisan	s50	521722	353915	경기 여주
+Seosomun Park	s90	556068	296941	서울 중구
+Seou	h69	555371	296672	서울 중구
+Seoul	h59	559775	296304	서울 종로구
+Seoul	h89	554413	297353	서울 용산구
+Seoul Airport Railroad	t70	544756	245069	인천 중구
+Seoul Angmusae	f70	553245	297343	서울 용산구
+Seoul Auction	m92	552744	303386	서울 강남구
+Seoul B	h75	555241	296804	서울 용산구
+Seoul Banana	c70	554722	304415	서울 성동구
+Seoul Blues	h80	555002	297359	서울 중구
+Seoul Botanic Park	s90	556951	283501	서울 강서구
+Seoul Brewery	f90	553460	300846	서울 용산구
+Seoul Brewery	f90	554592	291464	서울 마포구
+Seoul Cheese Pizza	f50	559823	305893	서울 동대문구
+Seoul Children's Museum	s90	555043	307750	서울 광진구
+Seoul Childrens Park	s70	555011	291820	서울 마포구
+Seoul City Hotel	h90	555876	298091	서울 중구
+Seoul City South Korea	s80	555403	297131	서울 중구
+Seoul City Wall Museum	s80	557271	300859	서울 종로구
+Seoul Coffee	c80	637910	447240	강원 고성
+Seoul Crown 88皇冠小屋	h90	556299	292628	서울 마포구
+Seoul Cube Ewha	h70	555602	294690	서울 마포구
+Seoul Cube Myeongdong	h70	556384	297996	서울 중구
+Seoul Dalbit Dongdaemun Guesthouse	h90	557190	301453	서울 종로구
+Seoul Dining	f72	555923	300414	서울 중구
+Seoul Dragon City	h90	553193	296244	서울 용산구
+Seoul Dream Forest	s60	562290	304914	서울 강북구
+Seoul Forest Park	s70	556890	297701	서울 중구
+Seoul Forest Stay	h90	554735	304475	서울 성동구
+Seoul Gallery	s72	556666	297801	서울 중구
+Seoul Gil Guesthouse	h60	550775	295239	서울 동작구
+Seoul Global Cultural Center	s80	556245	298501	서울 중구
+Seoul Grand Hostel Ehwa Univ	h70	555678	294337	서울 서대문구
+Seoul Grand Park	s85	542158	302196	경기 과천
+Seoul Grand Park Meeting Plaza	s70	543409	301054	경기 과천
+Seoul Grand Park Station	t72	543409	301044	경기 과천
+Seoul Grand Park Station	t72	543639	301412	경기 과천
+Seoul Grand Park Zoo	s50	542859	301590	경기 과천
+Seoul Grand Park Zoo	s80	545820	301865	서울 서초구
+Seoul Guesthouse	h73	557463	301638	서울 종로구
+Seoul Guesthouse	h93	556850	298898	서울 중구
+Seoul Gypsy	f70	553587	300049	서울 용산구
+Seoul Gypsy Fermenteria Seochon	f80	558164	297114	서울 종로구
+Seoul Homebrew	m70	554644	304429	서울 성동구
+Seoul Homebrew	m70	556890	297701	서울 중구
+Seoul Hoseo Art Hall	s70	558451	300116	서울 종로구
+Seoul Hostel	h70	557186	298111	서울 종로구
+Seoul Hotel ShinShin Myeongdong	h90	556231	297890	서울 중구
+Seoul Inn Hotel	h70	550087	303908	서울 강남구
+Seoul Insam Togyechon	f90	556644	291230	서울 마포구
+Seoul Isu Coffee	c70	548716	298104	서울 서초구
+Seoul Jongno Hostel	h70	556919	298642	서울 중구
+Seoul Kebab	f90	553250	296475	서울 용산구
+Seoul Kimchi Academy House	f90	556182	298650	서울 중구
+Seoul Kkakdugi	f70	322135	508320	부산 동래구
+Seoul Land	s70	532908	278999	경기 안산
+Seoul Light DMC Tower	s70	557458	288841	서울 마포구
+Seoul Loft Apartments SLA	h90	557643	299745	서울 종로구
+Seoul Ludens	f90	554039	299425	서울 용산구
+Seoul Mansion	h90	555947	292602	서울 마포구
+Seoul Metro Station	t70	553329	299172	서울 용산구
+Seoul Metro Subway	f70	551244	301138	서울 서초구
+Seoul Mom Guesthouse	h90	556685	299406	서울 중구
+Seoul Motel	h70	310590	503571	부산 중구
+Seoul Museum of Art	s90	556408	297385	서울 중구
+Seoul My Soul Shop	m72	556528	298496	서울 중구
+Seoul My Soul Shop	m72	556857	298712	서울 종로구
+Seoul Myondong	s70	556194	298521	서울 중구
+Seoul N Hostel	h90	556546	300610	서울 중구
+Seoul N Hotel Dongdaemun	h90	557328	302080	서울 종로구
+Seoul Nakshan park 駱山公園	s80	556368	297675	서울 중구
+Seoul National Park	s60	552657	297669	서울 용산구
+Seoul National University Stadium	s70	546468	294997	서울 관악구
+Seoul Olympic Park	s62	551792	311449	서울 송파구
+Seoul Olympic Parktel	h60	551286	311855	서울 송파구
+Seoul Olympic Stadium	s70	550795	311520	서울 송파구
+Seoul Pastry	f70	539284	311198	경기 성남
+Seoul Racecourse	s72	544632	301348	경기 과천
+Seoul Racecourse Park Station	t70	544397	300790	경기 과천
+Seoul Record	m70	557031	299455	서울 종로구
+Seoul Residence Hotel	h80	550333	304732	서울 강남구
+Seoul Rex Hotel	h70	555876	298091	서울 중구
+Seoul Seoul 3080	f70	551357	310360	서울 송파구
+Seoul Sikpum	f90	556883	299116	서울 중구
+Seoul Sky 123 Lounge	f90	551256	310274	서울 송파구
+Seoul Sky Cafe	f70	551261	310239	서울 송파구
+Seoul South korea	s60	564510	301646	서울 강북구
+Seoul Star City	f70	554223	312048	서울 강동구
+Seoul StarSamarkand	f90	556537	300581	서울 중구
+Seoul Station	t76	552620	296520	서울 용산구
+Seoul Station Guesthouse	h60	556076	296500	서울 중구
+Seoul Station Pencil Hostel	h60	554410	296792	서울 용산구
+Seoul Station SS Guesthouse	h50	555156	296911	서울 중구
+Seoul Sticker Shop	m60	551483	301598	서울 강남구
+Seoul Sticker Shop	m60	558166	298132	서울 종로구
+Seoul Stir Fried Bibimbap	f70	550944	305905	서울 강남구
+Seoul Street	f70	544939	245260	인천 중구
+Seoul Student Housing 42share	h60	554675	293960	서울 마포구
+Seoul Sundaeguk	f70	549494	303919	서울 강남구
+Seoul Sweet Guesthouse	h40	555811	292001	서울 마포구
+Seoul Taiwan Guesthouse	h80	555815	298006	서울 중구
+Seoul Tower	s52	555999	304105	서울 성동구
+Seoul Tower Family Guesthouse	h70	554407	297364	서울 용산구
+Seoul Tower Plaza	s90	555150	298826	서울 중구
+Seoul Tower Ville	h90	555802	298560	서울 중구
+Seoul Tower, Nam San, S. Korea	s60	555130	298956	서울 중구
+Seoul Trail	s60	546822	294627	서울 관악구
+Seoul Truck 서울트럭	f50	553190	291418	서울 영등포구
+Seoul Vinyl	f90	554102	298718	서울 용산구
+Seoul Yajasu 서울야자수	f50	553391	299458	서울 용산구
+Seoul Yanggye	f70	579530	491688	강원 강릉
+Seoul Zip 서울집 주엽역점	f70	567055	276163	경기 고양
+Seoul Zoo	s90	542612	301927	경기 과천
+Seoul city	s65	557093	297770	서울 종로구
+Seoul forest guesthouse	h70	554702	304274	서울 성동구
+Seoul my Seoul	m70	557598	298396	서울 종로구
+Seoul 明洞	s79	556808	297849	서울 중구
+Seoul, Myeongdong, South Korea	s70	556447	298259	서울 중구
+Seoul,Korea	f80	555080	308897	서울 광진구
+Seoul,Korea	f80	559728	314736	경기 구리
+Seoul- Iya	f70	555932	292442	서울 마포구
+SeoulAuction Blue	m50	552261	303605	서울 강남구
+Seoulchips서울칩	f60	547373	314314	경기 성남
+Seouldining	f72	556890	297701	서울 중구
+Seoulism	c80	550964	311163	서울 송파구
+Seoulista	f90	555709	297485	서울 중구
+Seoulite	f70	556741	299096	서울 중구
+Seouljang Motel	h70	311683	503988	부산 동구
+Seouloratorio-서울오라토리오	s70	547804	295232	서울 관악구
+Seoundongsan	s50	577083	321166	경기 포천
+Seoung-Su Jjigae	f60	554343	305444	서울 성동구
+Seounsan	s70	493333	329999	서울 영등포구
+Seowondongsan	s50	500333	387251	충북 충주
+Seowoongardenandforest	s60	577280	320242	경기 포천
+September Coffee	c50	296814	352290	전남 순천
+Septième	f70	550824	305986	서울 강남구
+Septième	f70	552631	292769	서울 영등포구
+Seren	f90	538985	308367	경기 성남
+Serendip	f90	540229	264031	인천 연수구
+Serendipity	h70	555986	292542	서울 마포구
+Serphinity Vape	m70	554935	290936	서울 마포구
+Seryun	f90	550942	311046	서울 송파구
+Sesame Street Learn & Play	c80	517067	310635	경기 화성
+Seul Bakery	s70	531913	295461	경기 의왕
+Seul Yunus Emre Enstitüsü	s70	594033	312285	서울
+Seullabeu	c80	555479	290505	서울 마포구
+Seungdaesan	s60	507555	371333	충주
+Seunghaksan	s80	311674	497976	부산 사하구
+Seungil Park	s50	618625	330220	강원 철원
+Seungjae	f60	432059	342763	대전 중구
+Seupeongki	f70	315609	506605	부산 부산진구
+Seusiba	f80	556031	298083	서울 중구
+Seusigen	f50	555159	291560	서울 마포구
+Seutaedeul	c80	500480	310158	경기 평택
+Seutonmil	f60	548610	312920	서울 송파구
+Seven Bar	f80	315384	506071	부산 부산진구
+Seven China	f70	565199	293752	서울 은평구
+Seven Coffee	c50	556210	298531	서울 중구
+Seven Eleven Korea	f70	558042	292810	서울 서대문구
+Seven Factory	c80	435905	334293	대전 유성구
+Seven Luck Casino Hilton Hotel	h90	555568	297568	서울 중구
+Seven Pub in Seoul	f80	556231	308267	서울 광진구
+Seven Season Coffee	c50	555846	291805	서울 마포구
+Seven Square	f90	556524	297796	서울 중구
+Seven Ways	f80	541166	267872	인천 연수구
+SevenA	f50	315595	505932	부산 부산진구
+Sevenkorea	m70	553593	309570	서울 광진구
+Seventh Avenue	c50	541524	314913	경기 성남
+Seving Pub	f70	432758	342632	대전 중구
+Sevit Cuisine	f90	551235	299600	서울 서초구
+Sevva	f70	552174	303167	서울 강남구
+Sew Coffee	c80	501096	311883	경기 평택
+Sewing dabang	m60	386175	458309	대구 중구
+Seyasushi Chungdam	f90	552229	304277	서울 강남구
+Shake Shack Seomyeon	f90	314840	506010	부산 부산진구
+Shake Shack Seomyeon	f90	317960	507600	부산 부산진구
+Shape Seoul	f70	555886	299989	서울 중구
+Shape of Time Seoul	m80	547431	303607	서울 서초구
+Shilla Stay Seobusan	h60	309707	490545	부산 강서구
+Shilla Stay Seocho	h90	548942	303013	서울 서초구
+Shilla Stay Seodaemun	h80	556518	296674	서울 중구
+Shinchon Ever8 Serviced Residence	h80	555760	294278	서울 마포구
+Shinchon Vogue Hotel Seoul	h60	555308	293596	서울 마포구
+Shinheungsa Temple, Seoraksan	s72	617280	449415	강원 속초
+Shinheungsa Temple, Seoraksan	s72	617397	448728	강원 속초
+Shinsegae, Seoul, Korea	h60	550596	300280	서울 서초구
+Shinshin Hotel Seogwipo	h70	124553	256254	제주 서귀포
+Signiel Seoul	h90	551259	310251	서울 송파구
+Siheung Seoul Tourist Hotel	h80	534516	273335	경기 시흥
+Singsadong Gangnamgu, Seoul	f60	552173	303462	서울 강남구
+Sita Seoul	f60	552462	303630	서울 강남구
+Skygarden Seoul	s70	555619	297225	서울 중구
+Slice Pizza Market Seocho	f80	549524	301968	서울 서초구
+Slice Pizza Market Seocho	f80	556848	306857	서울 동대문구
+Small Batch Seoul	c70	552606	303406	서울 강남구
+Sober seoul	f90	553328	297147	서울 용산구
+Social Club Seoul	c80	555654	290646	서울 마포구
+Solar Sea Do	h50	123416	251327	제주 서귀포
+Solen Seoul	f70	553920	295745	서울 용산구
+Songkang Canoe School Seoul	s80	552700	307982	서울 광진구
+Sooyoungro, Busan Korea Selatan	h70	316872	511726	부산 수영구
+Sorae Seafood Market	f70	539983	273610	인천 남동구
+South Korea, Seoul Airport	t82	546496	243271	인천 중구
+South Korea, Seoul Airport	t82	546778	243856	인천 중구
+Spectrum Fairmont Seoul	f70	552521	292915	서울 영등포구
+Split Second	c80	556327	293017	서울 마포구
+Spring Garden Seongsu 봄의정원 성수점	f70	554162	305822	서울 성동구
+Stan Seoul	f80	554312	305327	서울 성동구
+Stance SEOUL	m60	552014	303922	서울 강남구
+Stanford Hotel Seoul	h90	558228	288670	서울 마포구
+Star Hostel Seoul Dongdaemun	h90	557166	300333	서울 종로구
+Starbucks, Olympic Park, Seoul	c80	552230	311637	서울 송파구
+Starfield Coex Mall,.seoul	m70	555945	319765	경기 하남
+Starhostel Seoul	h72	557850	302245	서울 종로구
+Statue of King Sejong the Great	s90	557284	297688	서울 종로구
+Stay Aall Seoul	h70	555324	297464	서울 중구
+Stay See	f60	570935	270460	경기 파주
+Stroll Seoul	h70	557326	301865	서울 종로구
+Studio Taste Seoul	m80	556175	297887	서울 중구
+Sulyamyeok Seomyeon	f70	315796	506281	부산 부산진구
+Sumiyaki Sen	f70	575411	489132	강원 강릉
+TAPE SEOUL	f80	553435	299550	서울 용산구
+TED SEOUL	f90	553580	297186	서울 용산구
+TENT SEOUL	f90	554960	292074	서울 마포구
+TODE SEOUL	f70	550283	288519	서울 구로구
+TWG Tea at Andaz Seoul Gangnam	c90	552526	302883	서울 강남구
+Tang Contemporary Art Seoul	s90	552639	304700	서울 강남구
+Tanino Seongsu	f60	554264	305505	서울 성동구
+Tap Security Place	f70	315313	511787	부산 수영구
+Tart Seongsu	f70	554390	305141	서울 성동구
+Tasty Seoul Market	m70	552597	292841	서울 영등포구
+Tbh Department Store In Seoul	m70	554100	306111	서울 성동구
+Tender Bar Seoul	f70	557588	297173	서울 종로구
+Thaddaeus Ropac Seoul	s80	553682	301265	서울 강남구
+The Ambassador Seoul	h70	556035	300242	서울 중구
+The Coffee Seongsu	c70	554659	304263	서울 성동구
+The Flying Angel Seafarer's Centre	m90	311171	509576	부산 남구
+The Grand Lotte Seoul	h90	556515	298082	서울 중구
+The Han River, Seoul	s70	550411	310040	서울 송파구
+The Home Seoul	c90	558890	301735	서울 성북구
+The Lounge, Lotte Hotel, Seoul	h70	556525	298058	서울 중구
+The Mignon Seoul	f70	550268	302756	서울 강남구
+The Party Seomyeon	f70	316419	505070	부산 부산진구
+The Place Seoul	h92	557965	298735	서울 종로구
+The Roof Seoul	f90	556374	298543	서울 중구
+The Secret Cafe	c60	551483	301598	서울 강남구
+The Seol	f70	559927	314159	경기 구리
+The Seven Wine & Hof	f50	554138	295064	서울 마포구
+The Shilla Seoul	h72	555623	300537	서울 중구
+The Shilla Seoul	h82	555886	299989	서울 중구
+The Sister Seoul	c70	553586	299966	서울 용산구
+The Westin Seoul Parnas	h80	551285	305726	서울 강남구
+The-K Seoul Hotel	h60	546609	303267	서울 서초구
+Thursday Party, Seomyeon	f80	315417	506073	부산 부산진구
+Thweet Seongsu	f80	554466	305178	서울 성동구
+Tháp N Seoul Tower	s70	557598	302530	서울 동대문구
+Tll Seoul 한남 본점	m80	553417	300287	서울 용산구
+ToKiNo SeongSu	f70	554415	305356	서울 성동구
+Top guest house in seoul	h70	555275	296698	서울 용산구
+Toyoko Inn Seoul Dongdaemun	h90	556468	300893	서울 중구
+Travertine Segment	c70	550870	305984	서울 강남구
+Two hundred Seongsu 투헌드레드 성수	c80	554911	305602	서울 성동구
+Twoowt Seoul	f70	556474	298437	서울 중구
+Twosome Place Seomyeon Jungang	c80	315434	506193	부산 부산진구
+UH Suite Central Seoul	h90	556726	297829	서울 중구
+UH Suite Seoul Square	h70	556307	297721	서울 중구
+UH Suite The Seoul	h90	555623	296825	서울 중구
+Ulsan Seafarers Welfare Center	c80	351675	537515	울산 남구
+Uplift Seoul	f60	553878	298729	서울 용산구
+VERSACE Seoul Shinsegae Main	s90	556037	298083	서울 중구
+Value Hotel Worldwide Seogwipo JS	h70	125136	251037	제주 서귀포
+Vi Ses Bageri	f70	554678	297554	서울 용산구
+Vista Walkerhill Seoul	h90	555438	311121	서울 광진구
+Vuur Seoul	f70	550677	303122	서울 강남구
+W Seoul	m60	557493	292458	서울 서대문구
+WWAH! Seoul	f70	553330	300679	서울 용산구
+Wall Seoul	c72	554103	305566	서울 성동구
+Wall Seoul	c82	554398	304378	서울 성동구
+West Seoul Lake Park	s80	552767	282985	서울 양천구
+Wig Seongsu	c70	554699	304029	서울 성동구
+Wine & More Seorae	m70	549745	299850	서울 서초구
+Wip Seongsu	f70	554954	305433	서울 성동구
+Wisma Duta KBRI Seoul	s80	551824	293200	서울 영등포구
+Wood Seoul	f70	553330	299136	서울 용산구
+World Golf History Museum Seoul	s80	550814	306203	서울 강남구
+World Seashell Museum	s90	124751	255171	제주 서귀포
+Wynyard Seongsu	c90	554391	305051	서울 성동구
+Y Seoul	f95	557368	299100	서울 종로구
+YMC Seoul -서울	m80	550087	295497	서울 동작구
+YMC Seoul -서울	m80	553735	300083	서울 용산구
+YMCA Hotel Seoul	h70	557026	298570	서울 종로구
+Yard Seoul	f80	554641	304254	서울 성동구
+Yenmat Seoul Bulgogi	f90	556095	298335	서울 중구
+Yeouido, Seoul, Korea	s70	551860	292672	서울 영등포구
+Yong Sushi Seomyeon Branch	f70	315509	506181	부산 부산진구
+Yongpyong All Seasons Resort	h62	564433	467960	강원 평창
+Yongpyong All Seasons Resort	h62	564564	468125	강원 평창
+Yongsan Dog Park, Seoul S. Korea	s50	552200	297608	서울 용산구
+Yonsei Severance Hospital 6층 옥상 정원	s60	556197	294150	서울 서대문구
+Young Dong Hotel Seoul	h80	551766	302440	서울 강남구
+Zacaffè Seoul	c70	550350	302459	서울 강남구
+Zen Seoul Stay	h70	557292	299003	서울 종로구
+Zeroje Seerose	c50	551381	360388	경기 양평
+Zetta Ramen Seomyeon	f70	315543	506013	부산 부산진구
+Zio Zzang Seafood BBQ	f80	555719	293578	서울 마포구
+Zney Seoul	m80	551687	286639	서울 양천구
+Zooty in seoul	s90	556047	311626	서울 광진구
+aff seoul	f72	556501	299012	서울 중구
+blushaak SEJONGBANGOK 블루샥 세종반곡점	c80	449206	330361	세종 연기
+boot cafe seoul	c90	558013	297153	서울 종로구
+busan seomyeon hotel artwork	h70	315476	505680	부산 부산진구
+comfort seoul	c70	554929	298331	서울 용산구
+danil seoul	c80	554296	304549	서울 성동구
+hetras Seongsu	s80	554190	305675	서울 성동구
+ibis Ambassador Seoul Insadong	h90	557449	298941	서울 종로구
+ibis Ambassador Seoul Myeongdong	h90	556432	298263	서울 중구
+in season	c83	556486	292249	서울 마포구
+itewon,seoul city	s60	551924	291215	서울 영등포구
+keller squatter seoul 케일러	f50	552674	304162	서울 강남구
+lemur coffee seoul	c70	551737	303606	서울 강남구
+rough seoul	c70	555564	290804	서울 마포구
+seafood shangri-la	f60	124334	241650	제주 서귀포
+seasony	c70	554742	304317	서울 성동구
+seeyouagain.11	c50	354460	530949	울산 남구
+sehwa	c53	152433	286139	제주
+seigoow	f50	313509	510001	부산 남구
+selfesteem	m52	543181	269930	인천 연수구
+semisphere	f50	322950	508883	부산 금정구
+seo	f83	546693	313917	경기 성남
+seo	f89	553497	294385	서울 마포구
+seoga & cook	f50	549371	272497	인천 부평구
+seoul station residence	h50	555086	297277	서울 중구
+seoulblossom	m60	555892	297292	서울 중구
+sep	c72	557830	304918	서울 동대문구
+serase	f90	543734	245659	인천 중구
+serenita	f80	577300	489022	강원 강릉
+serious coffee	c70	547581	297871	서울 서초구
+set them free coffee	c70	556613	268008	인천 서구
+voco Seoul Gangnam, an IHG Hotel	h82	551843	304795	서울 강남구
+voco Seoul Gangnam, an IHG Hotel	h92	551790	302438	서울 강남구
+voco Seoul Myeongdong by IHG	h90	555845	297865	서울 중구
+ร้านเอิ้นขวัญ Seokjeok	f70	407757	441348	경북 칠곡
+วัดภาวนาโซล Wat Bhavana Seoul	s90	573482	304926	경기 의정부
+วัดโชเกซา Seoul Korea	s76	556890	297701	서울 중구
+วัดโชเกซา Seoul Korea	s86	557390	298247	서울 종로구
+仁川機場,seoul	t66	544782	245068	인천 중구
+新沙、狎鷗亭@Seoul	f79	551850	302322	서울 강남구
+束草seacruise	h80	620128	458721	강원 속초
+沒有設計 HOTEL MMMIO Myeongdong Seoul	h80	556548	299159	서울 중구
+神仙ソルロンタン shinsun seolnongtang	f90	556392	298531	서울 중구
+首爾S.A. Seoul	f80	555489	296848	서울 중구
+곳 The Place Seoul	c90	557965	298735	서울 종로구
+그레뱅 뮤지엄 Grevin Seoul Museum	s90	556621	298038	서울 중구
+김진호호떡 at SEVERANCE HOSPITAL	c60	556241	294042	서울 서대문구
+너울주막 서촌, Neouljumak Seochon	s80	558073	296734	서울 종로구
+노노샵 Nono Shop Seoul	c92	555741	297742	서울 중구
+노노샵 Nono Shop Seoul	m82	553073	299522	서울 용산구
+리제로 서울 Rezero Seoul	c90	557294	296807	서울 종로구
+마이 프렌드 쎄르지오 my friend sergio	f90	554537	297281	서울 용산구
+마티뇽서울 Matignon Seoul	f80	552742	303815	서울 강남구
+멕시칼리-Mexicali in Seoul	f90	555265	308839	서울 광진구
+모노룸 서촌 MONOROOM Seochon	s70	557864	296885	서울 종로구
+무브촬영스튜디오 MU:V Studio SEOUL	s60	553258	285644	서울 양천구
+미묘 Meemyo Seoul	f80	552477	302573	서울 강남구
+바이닐펍 씨사이드 vinyl pub Seaside	f80	584251	487385	강원 강릉
+부산 자갈치시장 Oase Seafood Buffet	f90	309659	503024	부산 중구
+불끈 Korea Seafood Restaurant	f90	554053	294393	서울 마포구
+븨브 서울숲 VIV seoulsup	f80	554691	304036	서울 성동구
+비바서울 Biba Seoul	f72	551518	301516	서울 강남구
+비바서울 Biba Seoul	f72	551550	301903	서울 강남구
+빠네파스타 서촌 Pane Pasta Seochon	f90	557836	297095	서울 종로구
+서교포차 Seokyo Pocha	s80	555076	292253	서울 마포구
+서로상점 seorosangjum	c60	557616	295454	서울 서대문구
+서로히 Seorohi Roastery Cafe	f90	435081	338721	대전 서구
+서산버거 Seosan Burger	f60	477571	244370	충남 서산
+서울래빗 Seoul Rabbit	c70	557780	297167	서울 종로구
+서울브루어리 성수 Seoul Brewery Seongsu	f80	554306	305242	서울 성동구
+서울비건 Seoul Vegan	f80	561658	283337	경기 고양
+서울촌닭 Seoulchondak	f80	550091	302341	서울 강남구
+서울큐브 종로 Seoul cube Jongro	h70	556921	298449	서울 종로구
+서울탄츠스테이션 seoul tanz station	s70	417905	439767	서울 중구
+서울특별시 서초동 Seoul, Seochodong	s72	548546	301575	서울 서초구
+서울특별시 서초동 Seoul, Seochodong	s72	548590	301022	서울 서초구
+선남 SEA	f90	553500	307645	서울 광진구
+성립 Seong lib	f70	555660	291058	서울 마포구
+성수동 Pizza Season	f70	554148	305692	서울 성동구
+성종대왕릉 Royal Tomb of King Seongjong	s80	550873	304641	서울 강남구
+세밀 Se Meal	c70	553091	297154	서울 용산구
+세빵스 Seppang’s	f70	152515	256769	제주
+세예클리닉 Seye Clinic	s80	550199	302452	서울 강남구
+세요도자기공방 SEYO ceramic studio	s80	434964	329855	대전 유성구
+세웅지씨 Sewoonggc	m50	552433	303252	서울 강남구
+센드미 sendme	f90	551775	302028	서울 강남구
+송계옥 성수점 Song.Gye.ok Seongsu	f90	554479	305956	서울 성동구
+스윕 서울 Sweep Seoul	s50	532048	315714	경기 용인
+시애틀 핫도그 Seattle Hotdog	f80	553240	313261	서울 강동구
+쎄비 SEVY	m70	554313	305557	서울 성동구
+쎄서미 아카데미 Sesame Academy	s80	546317	266084	인천 미추홀구
+씨타운다이어리 seatowndiary	h80	153787	267654	제주 서귀포
+압구정 Apgujung Gangnam Seoul Korea	f70	556826	297784	서울 중구
+앰배서더 서울 풀만 The Ambassador Seoul	h80	424427	516076	
+얼라이크 ALIKE Seoul	m50	556311	298405	서울 중구
+에스이에스유 Sesu	m50	566398	276689	경기 고양
+예누 Coffee & Seminar	c60	315366	410705	경남 진주
+오트 성수 Oatt Seongsu	c80	477960	495039	서울 마포구
+용인 카페 SETT	c90	523610	320100	경기 용인
+용평 Self 한우마을	f90	564637	468131	강원 평창
+원신 PC 라운지 in Seoul	c70	555776	292580	서울 마포구
+이치 서울 ㅣ ichi seoul	c80	551924	302052	서울 강남구
+잼인서울.합주.녹음실 Jam in Seoul	s70	550425	311114	서울 송파구
+전주beauty secret	s80	382700	314439	전북 전주
+정식당 Jungsik Seoul	f90	552565	304108	서울 강남구
+제주도 Seaes Hotel	h70	124257	241975	제주 서귀포
+카페 누 서촌 cafe noo in seochon	f70	558114	297039	서울 종로구
+카페 오뜨오트, Seoul	c80	554143	295583	서울 마포구
+카페성수 Cafe Seong Su	c90	554754	304239	서울 성동구
+커피바이 Coffeebuy In Seoul	m90	551042	308491	서울 송파구
+클래식고택 서촌 Classic Gotaek Seochon	h70	557982	296812	서울 종로구
+클럽하우스 선릉 clubhouse seolleung	f70	550653	304800	서울 강남구
+틴서울 tiiin seoul	f90	557764	297109	서울 종로구
+팔라초 펜디 서울 Palazzo Fendi Seoul	s80	552644	304533	서울 강남구
+하이수산, Hi Seafood	f80	318502	521108	부산 해운대구
+할아버지 아구찜 Grandpapa Seafood	f90	549619	298568	서울 서초구

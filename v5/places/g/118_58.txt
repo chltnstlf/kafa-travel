@@ -1,0 +1,13 @@
+Cafe Mitte	c70	593724	294460
+Gloucester Valley Battle Monument	s73	594280	293900
+Gloucester Valley Battle Monument	s73	594555	292889
+Gloucester Valley Battle Monument	s73	594750	293317
+Mugeonigogae	s40	590223	294555
+Nam-san	s70	592130	290479
+Seolmacheon	s70	593331	293330
+Suspension Bridge of Gamaksan Mt	s70	593731	294710
+개네집캠핑장	h70	593870	294515
+설촌순두부	f60	590291	291611
+영국군 전적비	s70	594724	293343
+운계전망대	s80	593898	294931
+운계폭포	s50	593944	294974

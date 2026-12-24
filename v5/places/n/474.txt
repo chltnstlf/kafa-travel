@@ -1,0 +1,29 @@
+Ga Oido	t50	536894	273607	경기 시흥
+Lounge Oic	f70	321590	284824	광주 광산구
+Midnight Oil Geoje	f60	289017	469177	경남 거제
+O:Island	m70	555560	292583	서울 마포구
+OI coffee	c90	434677	338174	대전 서구
+OIC COFFEE	c50	479841	313235	충남 천안
+OIKOS Korea	s70	575095	281673	경기 파주
+OITO	m70	559143	267768	인천 서구
+Oia Hotel Dadaepo, Busan	h90	305739	497274	부산 사하구
+Oido Station	s70	536894	273607	경기 시흥
+Oil Tank Culture Park	s82	556778	289703	서울 마포구
+Oil Tank Culture Park	s82	557134	289350	서울 마포구
+Oiling Bar	f50	551927	302163	서울 강남구
+Oily Burger	f83	387156	459890	대구 중구
+Oink Oink	f70	555044	291936	서울 마포구
+Oiso	f70	529817	304494	경기 수원
+Oite Espressobar	f90	588256	373083	강원 춘천
+West Raven Hotel Oido	h60	534782	269292	경기 시흥
+oil press	c70	567368	279798	경기 고양
+oillab	s70	535704	270831	경기 시흥
+oizi coffee	c70	553928	321047	경기 하남
+덮히장 히츠마부시 장어덮밥	f70	570821	275905	경기 파주
+범계 OIP	c80	539170	295438	경기 안양
+오아이오아이오아이 oioioi	c50	466026	268065	충남 홍성
+오이도 오션프런트 Oido Ocean Front	s70	534766	269101	경기 시흥
+오이뮤 북촌 OIMU bukchon	m80	557886	298308	서울 종로구
+오일리버거 OilyBurger	f62	387030	459100	대구 북구
+오일리버거 OilyBurger	f82	389403	460996	대구 북구
+카페 OII	c60	548980	281016	경기 부천

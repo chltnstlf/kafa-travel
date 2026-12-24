@@ -1,0 +1,898 @@
+#52 LAB	c72	556346	297310	서울 중구
+10000 Lab coffee	c60	555103	291228	서울 마포구
+3.4 Coffee LAB	c70	341597	339877	전북 남원
+3cats Coffee Lab	c70	465785	268163	충남 홍성
+517 Lab	c70	554316	305295	서울 성동구
+52 La Place	c50	462490	342973	충북 청주
+534 Labia	f80	549084	272223	인천 부평구
+A L'aise	f70	553478	301028	서울 용산구
+A L'ara	c80	147145	255203	제주
+A La View 알라뷰	c70	554164	299112	서울 용산구
+AMC Lab	s50	554391	300314	서울 용산구
+ASA Coffee LAB	c90	316018	284798	광주 서구
+Alaska Lab	f60	544859	244981	인천 중구
+Ansan Lake Park	s80	531883	282571	경기 안산
+Anspi Lasiong	f70	556280	301858	서울 중구
+Aqua Lab	s70	551113	309784	서울 송파구
+Art Lab Coffee	c50	439377	340540	대전 유성구
+Art Of Lamb	f70	435200	338101	대전 서구
+Artesanos Lab	c70	535875	299247	경기 의왕
+Asia Lakeside Hotel	h90	317617	403382	경남 진주
+Au Nom De La Rose	m70	553507	299699	서울 용산구
+Baa LAMB	f90	315534	505567	부산 부산진구
+Baengnokdam Lake, Jeju Island	s60	151550	252354	제주 서귀포
+Bagel Land	f70	554279	305429	서울 성동구
+Bar La Fine Bouche	f70	553390	299590	서울 용산구
+Bar Laurel	f60	314974	292363	광주 동구
+Barister Conan & Lana	f80	556446	303542	서울 성동구
+Bartos Coffee Lab	c70	528743	303252	경기 수원
+Be Lazy B&B	h80	127049	265167	제주 서귀포
+Benikea Laperouse Resort	h60	546535	686907	경북 울릉
+Bird Coffee Lab	c60	555891	291660	서울 마포구
+Bistro Bar La Grillia	f82	545232	245152	인천 중구
+Bistro Bar La Grillia	f92	545605	244504	인천 중구
+Bomun Lake Gyeongju S.korea	s70	384453	528596	경북 경주
+Bomun Lake, Gyeongju	s80	384327	518444	경북 경주
+Bottler La Cave	f70	532123	311069	경기 용인
+Bread Lab	f90	556350	292555	서울 마포구
+Brick Lane Burger	f72	556592	301760	서울 중구
+Burger Lab By Lotteria	f70	546789	243468	인천 중구
+C'EST LA VIE	c70	554500	296639	서울 용산구
+C'est la vie	c90	576724	487572	강원 강릉
+CAFE LA	c72	555781	300773	서울 중구
+CCC Art Lab	m70	553656	300215	서울 용산구
+COFFEE LABS ROASTERY	c70	555011	294489	서울 마포구
+CVL lab	c90	556102	292348	서울 마포구
+Cafe Aden Bomun Lake	c90	384316	528364	경북 경주
+Cafe De L'Ambre	c90	556999	298621	서울 중구
+Cafe De La Press 카페델라프레스	c50	560029	281888	경기 고양
+Cafe In Pinacl Land	c60	487472	292748	충남 아산
+Cafe LAB	c70	539424	296199	경기 안양
+Cafe LAB	c80	533115	283742	경기 안산
+Cafe LAPLAS	f60	552062	289212	서울 영등포구
+Cafe LATTEU	c70	354855	532543	울산 남구
+Cafe La Bueno	f70	552111	289106	서울 영등포구
+Cafe La Lee	f70	548396	301947	서울 서초구
+Cafe La Vida	c62	556057	292088	서울 마포구
+Cafe La Vista	c80	539162	305714	경기 성남
+Cafe Lac 카페 라끄	c70	606569	331454	경기 포천
+Cafe Lalas	f70	355262	529607	울산 중구
+Cafe Lalo	c90	539378	304754	경기 성남
+Cafe Lana	c70	558077	293633	서울 서대문구
+Cafe Lapine	f50	536015	311298	경기 성남
+Cafe Largo	c90	564098	239095	인천
+Cafe Lasomme	c60	551897	304172	서울 강남구
+Cafe Later	c90	333161	500442	경남 양산
+Cafe Lattice	c80	565076	301273	서울 도봉구
+Cafe Lavie	c70	548693	303155	서울 서초구
+Cafe Layer Studio	c70	550277	305495	서울 강남구
+Cafe Layered	c70	551883	302417	서울 강남구
+Cafe Layered Bukchon	c90	557771	298593	서울 종로구
+Cafe Layered Jeju Branch	c90	155360	271559	제주
+Cafe Layout	c70	556731	292741	서울 서대문구
+Cafe Terra Lab	c80	529572	299387	경기 수원
+Cafe' La vida	c52	555415	291751	서울 마포구
+Caffe Il Lago	c50	537691	284319	경기 시흥
+Caffè Nove Lafesta	c40	566167	276868	경기 고양
+Camillo Lasagneria	f90	555253	291295	서울 마포구
+Casa Latina	f90	555423	292867	서울 마포구
+Cheonhyangbu Lamb Skewer & Hot Pot	f70	520979	306422	경기 화성
+Chez Laurent	f90	553369	298953	서울 용산구
+Chung Lab	c90	554633	291625	서울 마포구
+Chungju Lake	s60	497344	401049	충북 충주
+Ciao Cafe lavita	c70	542665	265761	인천 연수구
+Coffee December Roasters & Lab	f80	543849	277676	경기 시흥
+Coffee Government LAB	c70	557887	304980	서울 동대문구
+Coffee Lab	c7x	320434	282045	광주 광산구
+Coffee Lab	c92	435886	337736	대전 서구
+Coffee Lab Keopilaeb Mapo	c90	555493	292922	서울 마포구
+Cozy And Lazy	c70	572042	340218	경기 가평
+Cream Label	f70	554664	304229	서울 성동구
+Cream Label	f72	550322	300372	서울 서초구
+Cream Label	f72	551847	302200	서울 강남구
+Cuisine La Cle	f90	557919	297028	서울 종로구
+Cuisine La Luce	c90	435977	325275	충남 공주
+DUTCH LAB	c72	552571	292828	서울 영등포구
+Daecheongho Lake	s70	447357	347104	충북 청주
+Dalin Laver Museum	s60	552671	296435	서울 용산구
+De La Mano Seoul Cigar Lounge	f90	550586	304234	서울 강남구
+Deep Blue Lake	c90	555579	290562	서울 마포구
+Dessert Lab	f60	556247	298398	서울 중구
+Dessert Lab 호두	f60	532113	311034	경기 용인
+Deux Lab	f70	315738	506455	부산 부산진구
+Dosim Coffee Lab	c70	551801	302068	서울 강남구
+Dyer Laboratory	c90	463288	349288	충북 청주
+ET Land	m50	319247	480453	경남 김해
+Eco Land Hotel	h72	145105	267253	제주
+Ediya Coffee Lab	c70	551042	303294	서울 강남구
+El Mariachi Coffee Lab	c70	533904	395647	강원 원주
+Element Lab Cafe	c70	434634	338800	대전 서구
+Elle est a la Catherine	f90	552323	297276	서울 용산구
+Eunpa Lake Park	s60	395134	269517	전북 군산
+Evonik Korea Ltd. Laboratory	s90	552301	276824	경기 부천
+First Coffee Lab	c70	528404	301566	경기 수원
+Fleurs sur la route 플르서라구뜨	f72	552471	303807	서울 강남구
+Fleurs sur la route 플르서라구뜨	f82	554705	304019	서울 성동구
+Fragrance lab Once32	c50	553174	299129	서울 용산구
+GSM Terrace Language Exchange	f90	550786	302376	서울 강남구
+Gelateria l'Albero di Ginkgo	f70	555799	298142	서울 중구
+Gentle Lady Cupcake	f70	552163	302239	서울 강남구
+Gimgiljin Coffee Lab	c90	554366	306343	서울 광진구
+Glad Coffee Lab	c50	321923	468496	경남 창원
+Gomtang LAB 곰탕LAB	f70	550860	305972	서울 강남구
+Gourmet Lamb GangNam	f90	549477	302860	서울 서초구
+Grape Lab. Sustainable Design Lab	m60	553505	300505	서울 용산구
+Graz Coffee Lab	c70	521091	309071	경기 화성
+Green Lab	c80	554679	304059	서울 성동구
+Gwanggyo Lake Park	s62	528307	306593	경기 수원
+Gwanggyo Lake Park	s82	528652	306287	경기 수원
+Gwangyo Lake Park	s60	527974	306307	경기 수원
+Gyeongpo Lake, Gyeongpo Beach	s80	579231	489678	강원 강릉
+Hanguk lanka machan	f60	382242	473499	경북 경산
+Hannam La Maison	c90	553489	300972	서울 용산구
+Hanok Langsom Ikseon	c70	557319	298983	서울 종로구
+Hanwha Resort Sanjeong Lake Annecy	h90	606562	331444	경기 포천
+Healingtime Music Lab	c70	546106	267968	인천 미추홀구
+Hollys Coffee Still Land Branch	c60	534699	270242	경기 시흥
+Homyeong Lake Park	s80	575079	347680	서울 강동구
+Hongdae Lai Lai House	h80	555489	292765	서울 마포구
+Hongdae Lazy Fox Hostel In Seoul	h70	555352	291394	서울 마포구
+Hongdae Ramen Salt Noodle Lab	f70	555018	292192	서울 마포구
+Hotel Hyundai by Lahan Mokpo	h90	273366	238720	전남 영암
+Hotel L'art City	h50	540190	270921	인천 남동구
+Hotel LAS.SA	h70	555611	293739	서울 서대문구
+Hotel La Casa	h72	552208	301968	서울 강남구
+Hotel La Casa Seoul	h80	552114	303513	서울 강남구
+Hotel Lala Vianco	h70	315888	505598	부산 부산진구
+Hotel Laon	h90	317766	519726	부산 해운대구
+Hotel Laonzena	h90	385356	462267	대구 수성구
+Hui Lau Shan	f50	552784	292287	서울 영등포구
+Hui Lau Shan	f50	555765	292643	서울 마포구
+IDEAL Coffee LAB	c70	575137	306069	경기 의정부
+Identity Coffee Lab	c62	555945	290608	서울 마포구
+Identity Coffee Lab	c72	555539	291748	서울 마포구
+Igane Lamb Skewers	f70	548864	301401	서울 서초구
+Ilsan Lake Park	s70	566171	275069	경기 고양
+Its Lamb	f60	289125	468993	경남 거제
+J's Flower Lab	m60	551264	302302	서울 강남구
+Jeju Shinhwa World Landing Resort	h90	130598	231741	제주 서귀포
+Jeongheung Lamb Skewers	f70	315529	505558	부산 부산진구
+Jimimoon Lake House	s70	528325	305801	경기 수원
+Jinyang Lake	s60	317195	403140	경남 진주
+Jirisan Spa Land	h70	331879	345731	전남 구례
+Joe Coffee Lab	c80	574767	248747	인천
+Juntos Latinos	f70	553516	299496	서울 용산구
+Jusanji Lake	s70	437667	511033	경북 청송
+Jusanji Lake	s80	436281	518876	경북
+KFC Incheon Airport Land 2 Store	f90	544898	245111	인천 중구
+Kangwon Land High 1 Resort	h70	521280	482143	강원 정선
+Kenneth lady 롯데 대전점	m50	434640	340099	대전 서구
+Kieso Coffee Lab	c80	479933	310732	충남 천안
+Kitchen Lab	f80	558239	300346	서울 종로구
+Kreat design lab	s60	549400	299052	서울 서초구
+L'Amant Secret	f90	555984	297951	서울 중구
+L'Amitié	f90	552593	304456	서울 강남구
+L'Art Hotel	h90	560269	276917	경기 김포
+L'a Mie Pop Up	f70	549690	305366	서울 강남구
+L'amant	c70	311501	504284	부산 동구
+L'amant Bakery	f70	554626	305744	서울 성동구
+L'amie Boulangerie	f70	553346	300251	서울 용산구
+L'angolo	f70	437595	339544	대전 유성구
+L'assiette	f70	549768	299850	서울 서초구
+L'atelier	f7x	549420	302902	서울 강남구
+L'atelier	f8x	553869	300198	서울 용산구
+L'atelier 라뜰리에	m70	553887	289487	서울 영등포구
+L'aubenuit , 로브니	c92	550274	304946	서울 강남구
+L'aubenuit , 로브니	c92	551660	302011	서울 강남구
+LA BAB	f8x	557008	299041	서울 종로구
+LA Bar & Grill	f90	314804	511433	부산 수영구
+LA Hof	f90	541933	290944	경기 안양
+LA LA coffee	c70	551714	288629	서울 영등포구
+LA MONTE ITALIANO	m70	565997	275494	경기 고양
+LA PATISSERIE KIM	f70	548449	304520	서울 강남구
+LA TERRACE	f70	124930	240830	제주 서귀포
+LA 닭발	f70	548440	303804	서울 서초구
+LA 북창동 순두부	f90	520114	307288	경기 화성
+LA 북창동순두부	f72	550902	288817	서울 구로구
+LA 북창동순두부	f73	548603	302015	서울 서초구
+LA 북창동순부두	f70	539060	295279	경기 안양
+LAB OF PARIS BAGUETTE	f70	539586	311179	경기 성남
+LABLE	f60	315984	516614	부산 해운대구
+LABPHISODE COFFEE	c70	556350	297302	서울 중구
+LAD Coffee	c80	435377	337769	대전 서구
+LADY M	f60	552331	304809	서울 강남구
+LAGO	f80	384416	516705	경북 경주
+LAGRILLIA	f73	545231	245152	인천 중구
+LAKAI KITCHEN	f70	580636	490522	강원 강릉
+LAKE COFFEE BAR	c70	316527	515838	부산 해운대구
+LAKE ON	c80	476198	296835	충남 아산
+LAKMON	m70	516691	310515	경기 화성
+LAPRAT	f70	559802	296191	서울 종로구
+LATEM	m60	550969	306135	서울 강남구
+LAVATREE	c72	552602	303725	서울 강남구
+LAVATREE	c72	554788	304482	서울 성동구
+LAVAZZA	c72	553656	297382	서울 용산구
+LAZIO BL	f70	578754	268819	경기 파주
+LAZY FARMERS	f70	554032	299343	서울 용산구
+LAZY MINT	c70	538388	311138	경기 성남
+LAmala	f70	548422	304673	서울 강남구
+LA농장	f90	435207	338903	대전 서구
+LA돈까스	f70	553717	314163	서울 강동구
+LA돈까스	f70	557738	302339	서울 종로구
+LA부대찌개	f90	548498	299459	서울 서초구
+LA북창동순두부	f50	555885	293935	서울 마포구
+LA북창동순두부	f62	552951	287512	서울 양천구
+LA북창동순두부	f70	561927	272030	경기 김포
+LA북창동순두부	f70	563209	283270	경기 고양
+LA북창동순두부	f72	550480	300460	서울 서초구
+LA북창동순두부	f80	513005	292300	경기 화성
+LA북창동순두부	f82	541119	312689	경기 성남
+LA북창동순두부 가산디지털점	f70	547307	288112	서울 금천구
+LA식당	f70	557731	289060	서울 마포구
+LIF Coffee LAB	m70	381819	310551	전북 전주
+LSY LAB	c50	551204	295418	서울 용산구
+La Bamba	f70	555114	292281	서울 마포구
+La Bar	c80	557921	297369	서울 종로구
+La Beaute	m50	384564	314696	전북 전주
+La Bella Citta	f70	315015	511526	부산 수영구
+La Bella Citta	f80	316154	518714	부산 해운대구
+La Bella Cucina	f90	383045	462528	대구 수성구
+La Bella Hotel	h60	282825	443241	경남 통영
+La Bellota	f70	557934	296864	서울 종로구
+La Blanc Bakery	f70	320012	522099	부산 해운대구
+La Bonne	f70	570639	268639	경기 파주
+La Bonne Table	f50	519961	311456	경기 화성
+La Bonne Table	f90	520385	307156	경기 화성
+La Bonne Tart	f80	556475	294537	서울 서대문구
+La Borne	c80	324191	287092	광주 북구
+La Boîte Bleue	f70	558095	296698	서울 종로구
+La Boîte L	f80	381745	464420	대구 수성구
+La Brune	f90	559343	322376	경기 남양주
+La Buona Cucina	f70	289518	469219	경남 거제
+La Buona Cucina	f70	532120	311066	경기 용인
+La Buona Cucina	f70	538196	315165	경기 성남
+La Bussola 라부솔라	f70	546829	313882	경기 성남
+La Callas	f90	548146	301301	서울 서초구
+La Calle	f90	556759	301975	서울 중구
+La Cantina	f90	556630	297990	서울 중구
+La Casa del Mexicano	f90	508077	305143	경기 평택
+La Casa del Sol	h70	310800	501690	부산 중구
+La Casita	f60	442452	339189	대전 유성구
+La Cave de Vinessen	m90	551483	301598	서울 강남구
+La Citta	m70	546361	303684	서울 서초구
+La Cocina	f70	579145	491456	강원 강릉
+La Collectora	m70	310056	502999	부산 중구
+La Colombe Coffee Roasters	c80	558025	300392	서울 종로구
+La Colombe Korea	c60	552686	303481	서울 강남구
+La Comte	f70	535853	312333	경기 성남
+La Concha	f70	551318	310229	서울 송파구
+La Coupe	f80	557787	298673	서울 종로구
+La Cruda	f90	553620	300053	서울 용산구
+La Crème bakery café	f50	548632	303149	서울 서초구
+La Cucchi	f70	551254	301122	서울 서초구
+La Cucina	f90	554051	299646	서울 용산구
+La Cucina Italiana	f90	495851	304392	경기 평택
+La Cuisine	f70	548116	242020	인천 영종구
+La Cuisine	f70	548401	304630	서울 강남구
+La Cuisine De Maman	f80	383542	457858	대구 남구
+La Cuisine Noel	f90	288928	469228	경남 거제
+La Detente	f50	539729	296615	경기 안양
+La Dolce Vita	c50	534980	401055	강원 원주
+La Dresser	f80	548400	304683	서울 강남구
+La Drogheria	f90	556644	292645	서울 마포구
+La Eskimo	f60	552209	302264	서울 강남구
+La Esquina	f60	386694	460966	대구 중구
+La Fattoria	c60	555770	293757	서울 마포구
+La Felice	f90	547881	295435	서울 관악구
+La Ferme	f90	553569	300165	서울 용산구
+La Feuille	f70	315483	512058	부산 수영구
+La Figlia del Presidente	f50	317394	512846	부산 해운대구
+La Fleur	m60	381393	309779	전북 전주
+La Folia	f70	549479	302044	서울 서초구
+La Fontina	f50	525925	303110	경기 수원
+La Foresta	c70	459534	328169	세종 연기
+La Foresta	f70	562240	303969	서울 강북구
+La Foret	c70	553138	322954	경기 하남
+La Foret	f70	562470	348052	경기 가평
+La Fuente	c80	545283	285820	경기 광명
+La Girafe	f80	556456	298043	서울 중구
+La Green	c80	556647	297075	서울 중구
+La Grillia	f73	554314	295084	서울 마포구
+La Grillia	f82	549434	302990	서울 강남구
+La Grillia	f82	550938	306177	서울 강남구
+La Grocery	f70	524621	304085	경기 수원
+La La Gamjatang	f80	534306	273679	경기 시흥
+La Loft Coffee	c90	531084	283244	경기 안산
+La Luce. MyungDong, Seoul, Korea	f70	555938	298489	서울 중구
+La Lucha Jeongja	f90	536215	310668	경기 성남
+La Lune De Paris	f70	520764	306089	경기 화성
+La Lune Violette	f90	555734	292070	서울 마포구
+La Main Douce	f70	555438	292704	서울 마포구
+La Main de Chef	f90	549044	303303	서울 강남구
+La Maison Boutique	f70	556021	297894	서울 중구
+La Maison Du Chocolat	f50	556060	298122	서울 중구
+La Marzocco Korea	f80	551385	304068	서울 강남구
+La Mer	f90	319940	522878	부산
+La Mer	m50	544794	245246	인천 중구
+La Mer Bleue	c80	611892	463186	강원 양양
+La Mia Casa	h60	581519	489445	강원 강릉
+La Mia Estate	f80	315473	511947	부산 수영구
+La Mode	f70	556179	298941	서울 중구
+La Morra	f90	549717	299966	서울 서초구
+La Nube	f90	553355	299291	서울 용산구
+La Ohn Bibimbop	f70	322445	468177	경남 창원
+La PASTO	f90	466308	347595	충북 청주
+La Palette Paris	f70	556167	298266	서울 중구
+La Pamas	f80	547206	263261	인천 중구
+La Patisserie Kim	c92	547656	300136	서울 서초구
+La Patisserie Kim	f72	548255	299510	서울 서초구
+La Patisserie YURAK	f50	549844	277777	경기 부천
+La Patte	f90	552179	302388	서울 강남구
+La Petit	f60	550203	310407	서울 송파구
+La Petite France	f70	553765	299478	서울 용산구
+La Petite Maison	f70	553157	297221	서울 용산구
+La Piazza	f70	557191	297683	서울 종로구
+La Piste	c70	324155	458588	경남 창원
+La Pizza Jip	f70	539041	264670	인천 연수구
+La Planque Seoul	f90	553331	299352	서울 용산구
+La Pleine	f70	554279	304807	서울 성동구
+La Pluma and Bohemian	c50	558704	302991	서울 성북구
+La Recyclerie	f60	355142	526705	울산 남구
+La STREET	m80	539549	310938	경기 성남
+La Saison	f70	448790	326054	세종 공주
+La Salud	f82	383009	461813	대구 수성구
+La Salud	f9x	496212	304217	경기 평택
+La Saulaie	f70	549049	299325	서울 서초구
+La Saveur	f90	549705	299845	서울 서초구
+La Scala	f90	543716	245630	인천 중구
+La Seine	f70	315035	511208	부산 수영구
+La Seine	f70	551143	310009	서울 송파구
+La Seine	f90	315657	505560	부산 부산진구
+La Seine	f90	556546	298053	서울 중구
+La Seou Con Te	f70	528682	301273	경기 수원
+La Seulina	s70	555613	293197	서울 마포구
+La Siestar	f90	547852	298136	서울 서초구
+La Sorae	f70	545152	278642	경기 시흥
+La Speranza	f70	322936	468028	경남 창원
+La Spes	f90	551731	302017	서울 강남구
+La Stella	f60	310758	503680	부산 중구
+La Storia 1001	f90	539102	308889	경기 성남
+La Suisse	f70	557847	297253	서울 종로구
+La Table	f70	568865	459760	강원 평창
+La Tapa	f80	319323	509164	부산 연제구
+La Taqueria	f70	547793	337260	경기 광주
+La Tarta	c90	588779	377634	강원 춘천
+La Terrasse De Paris	c72	565455	277249	경기 고양
+La Terrasse De Paris	c72	566837	275125	경기 고양
+La Terrasse195	c70	573791	269913	경기 파주
+La Tomatina	f80	549178	303176	서울 강남구
+La Touchante	f50	555192	292008	서울 마포구
+La Touchante	f70	548793	299020	서울 서초구
+La Tree Hotel	h90	551582	301820	서울 강남구
+La Trobe 151	c70	530214	309872	경기 용인
+La Trouville	f70	550261	300356	서울 서초구
+La Una	f90	147237	254806	제주
+La Valse Sky29 Rooftop	c70	309450	503915	부산 영도구
+La Venice	f80	551483	301598	서울 강남구
+La Ventana	f50	557059	298360	서울 종로구
+La Verita	f70	442635	338881	대전 유성구
+La Via Pizza & Pasta	f90	527813	301566	경기 수원
+La Viale	f70	530301	300754	경기 수원
+La Vida Loca	f90	386679	460198	대구 중구
+La Vie D'or Resort	h90	519045	298337	경기 화성
+La Vie En Rose	h80	553847	307133	서울 광진구
+La Vie en Coco	c80	553444	298862	서울 용산구
+La Vigne	c80	577587	316528	경기 포천
+La Vista	f50	521305	482166	강원 정선
+La Vita	c73	541544	265910	인천 연수구
+La Vita-라비타	f50	559972	308034	서울 중랑구
+La Vite	f90	539159	308965	경기 성남
+La bab 라밥	f70	549045	303052	서울 강남구
+La beaute	f70	384365	306441	전북 전주
+La cucina	f70	551033	309886	서울 송파구
+La farina	f70	557998	297151	서울 종로구
+La feuille	f70	386647	459081	대구 중구
+La fiesta 라피에스타	f70	147285	252910	제주
+La fleur 라플레르	m70	125512	255817	제주 서귀포
+La lipp'ee Cafe	c70	380480	341226	진안
+La luz	c60	553770	285992	서울 강서구
+La malina	f80	560099	279124	경기 김포
+La matinee	f70	315899	515444	부산 해운대구
+La moire	c70	555476	290823	서울 마포구
+La pause	f70	587232	373059	강원 춘천
+La plage Flower	m72	382268	462537	대구 수성구
+La plage Flower	m72	382603	461636	대구 수성구
+La vie	c8x	552143	289587	서울 영등포구
+La's Kitchen	f80	551002	305691	서울 강남구
+La-Edel	f80	315008	511350	부산 수영구
+La.Sand.Dog Osteria	f70	553547	300077	서울 용산구
+LaBoum	c50	557055	297200	서울 종로구
+LaGrillia	f72	552651	292783	서울 영등포구
+LaGrillia	f72	556910	297890	서울 종로구
+Lab CNC	m60	583150	351000	경기 가평
+Lab Oasis	f80	559119	294363	서울 서대문구
+Lab Oasis	f90	561912	291803	서울 은평구
+Laba:z	f70	555497	290937	서울 마포구
+Labab	f73	549871	292837	서울 동작구
+Labab Itaewon	f70	553453	299706	서울 용산구
+Label Coffee	c80	548661	303606	서울 강남구
+Labello	f60	547279	314242	경기 성남
+Labo	f7x	389311	460920	대구 북구
+Laboom Coffee	c60	539661	298381	경기 안양
+Labor	m70	554539	291180	서울 마포구
+Labri	f90	557120	297781	서울 종로구
+Labrick라브리크	f90	550238	302795	서울 강남구
+Lac	c50	504871	417075	충북 제천
+Lac De Miel	c90	516675	310356	경기 화성
+Lac Rose 라코즈	f80	550740	310334	서울 송파구
+Lacena 1907	f70	561344	306457	서울 노원구
+Lacha	c50	551853	302142	서울 강남구
+Lacion	s70	552035	305493	서울 강남구
+Lacky Boutique Hotel	h70	435204	338062	대전 서구
+Laconti	f70	316250	518890	부산 해운대구
+Lacoon Pizza 건대본점	f70	553399	306694	서울 광진구
+Lacracentra Mullaebon Branch	f80	551883	289218	서울 영등포구
+Lacrose	f72	551100	310743	서울 송파구
+Lacueze Flower Studio	s80	565256	286550	경기 고양
+Lacus Coffee	c70	384073	307352	전북 전주
+Ladakh.seoul	f60	559275	305594	서울 동대문구
+Laderach	f90	556817	297829	서울 중구
+Ladichi	f90	549850	299953	서울 서초구
+Ladies & Gentlemen	c50	325984	487243	경남 김해
+Ladies and Gentlemen	f80	554092	299315	서울 용산구
+Ladies and Gentlemen	f80	556890	297701	서울 중구
+Ladit Project	f50	550603	310647	서울 송파구
+Lador Seongsu	c60	554408	305901	서울 성동구
+Ladurée	f50	550520	300421	서울 서초구
+Laebis	c90	148886	252197	제주 성남
+Laemseu	f80	384863	462373	대구 수성구
+Lafete Flower Boutique	m50	552422	304443	서울 강남구
+Laffiar	m60	315843	515276	부산 해운대구
+Lafloraison	f60	555917	294148	서울 마포구
+Lafonte 라퐁트	s50	566713	276679	경기 고양
+Laforet	f70	549887	301276	서울 서초구
+Lafresco	f70	314968	292162	광주 동구
+Lagetom	f80	383290	457295	대구 남구
+Lagniappe	f90	536158	310459	경기 성남
+Lago	c50	369899	471981	경북 청도
+Lago	f72	529039	305066	경기 수원
+Lagom Stay	h70	554673	307037	서울 광진구
+Lagung	h80	383642	529426	경북 경주
+Lahan Hotel	h90	385028	527763	경북 경주
+Lahan Hotel Pohang	h90	406154	537974	경북 포항
+Lahan Select Gyeongju	h90	385038	527714	경북 경주
+Lahongbang Malatang	f70	520830	306294	경기 화성
+Lahyang-라향	m80	386113	519630	경북 경주
+Laika Cinema	s90	556513	293089	서울 마포구
+Laim	c60	589490	320001	경기 포천
+Lake 45 Hotel	h80	301878	278569	전남 나주
+Lake Beans	c60	499599	332791	경기 안성
+Lake Como	s90	517127	310511	경기 화성
+Lake Hills Hotel Songnisan	h90	453470	382536	충북 보은
+Lake Park	s82	566126	276231	경기 고양
+Lake Side Station	t90	144843	267317	제주
+Lake Tourist Hotel	h90	550671	310092	서울 송파구
+Lake sleep	c60	320435	287380	광주 북구
+Lakeside Cafe	f70	384005	528545	경북 경주
+Lakewood Country Club	s90	578400	308959	경기 양주
+Laku	f90	543736	245628	인천 중구
+Lala Asia	f60	551867	302364	서울 강남구
+Lala Bread	f80	562489	307781	서울 노원구
+Lala Flora	m60	353851	531306	울산 남구
+Lala Loodle	f70	556728	293005	서울 서대문구
+Lala Noodle	f70	556144	282556	서울 강서구
+Lalastay	h70	139914	224525	제주
+Laliguras Restaurant	f70	513204	290803	경기 화성
+Lalune	f70	322780	467941	경남 창원
+Laluz	c60	552187	302766	서울 강남구
+Lam taetae	f80	140604	225515	제주
+Lamare	c70	325939	523389	부산
+Lamb Cook	f70	551004	308166	서울 송파구
+Lamb Cook	f80	551489	301814	서울 강남구
+Lamb Nikuya	f70	532124	311033	경기 용인
+Lamb skewers	f72	555452	292293	서울 마포구
+Lamb+	f8x	560488	314115	경기 구리
+Lambplus	f70	529815	304599	경기 수원
+Lambplus	f80	555987	304069	서울 성동구
+Lambs Day	f90	567593	274593	경기 고양
+Lambsbury Blooms and Plants	m60	549263	312309	서울 송파구
+Lambsya	f90	554819	310879	서울 광진구
+Lameri	f90	528619	303602	경기 수원
+Lamia Hotel	h80	435314	338058	대전 서구
+Lamm Braten	f90	552210	302165	서울 강남구
+Lamouton	m50	533345	304385	경기 용인
+Lampang Mart	f90	322115	282339	광주 광산구
+Lamujin	f80	537942	311609	경기 성남
+Lamy	m70	564712	289584	경기 고양
+Lana'i 8.13	c70	551610	302230	서울 강남구
+Lanban	f72	536502	310783	경기 성남
+Lanban	f92	536094	311359	경기 성남
+Land Rover Hanyoung motors	s70	314489	509806	부산 남구
+Landing Dining	f90	130635	231883	제주 서귀포
+Landing coffee	c70	141805	288148	제주 서귀포
+Landmark 9	c80	315436	506454	부산 부산진구
+Lanecovecoffee	s70	588444	372507	강원 춘천
+Lanestreet	c50	315084	511321	부산 수영구
+Lanette Flower	m70	520702	303494	경기 화성
+Lang Coffee	c80	504126	312862	경기 안성
+Lang man	f80	553388	299123	서울 용산구
+Lang.StudyCafe Sillim	c80	548785	292892	서울 관악구
+Language Lab	c70	555463	293723	서울 마포구
+Language Studio 랭스영l영어회화스터디	c80	551502	301649	서울 강남구
+Lanka India Restaurant	f90	532821	278974	경기 안산
+Lanna Thai	f70	402038	534225	경북 포항
+Lanna Thai	f80	552012	293154	서울 영등포구
+Lanna Thai Food	f80	507976	305013	경기 평택
+Lanovo	f50	434967	344344	대전 동구
+Lanpo	f60	553621	299918	서울 용산구
+Lantana Hotel	h70	388787	463058	대구 동구
+Lao Beijing	f70	537991	266081	인천 연수구
+Laon	f50	550992	308357	서울 송파구
+Laon Convention	h80	435392	334739	대전 유성구
+Laotzu Resort	h60	123866	251845	제주 서귀포
+Lapero	f70	557327	299043	서울 종로구
+Lapia House	h70	139861	225255	제주
+Lapin	c70	554792	297205	서울 용산구
+Lapin Blanc	c70	530913	298472	경기 수원
+Lapino	f70	547727	304961	서울 서초구
+Lapis Hotel	h90	291903	402663	경남 남해
+Laputa Seoul	f90	552640	303661	서울 강남구
+Lara Jjimdak and Lara Chicken	m70	315519	506309	부산 부산진구
+Larchmont	c70	547810	295946	서울 관악구
+Largo	f7x	354248	525991	울산 남구
+Largo Coffee	f80	554162	297354	서울 용산구
+Largo Coffee	f80	558448	303728	서울 성북구
+Largo Ville	h90	564089	239092	인천
+LarkSun	f70	354160	533657	울산 남구
+Larose flower & school	m50	551022	302053	서울 서초구
+Lartz Coffee	c70	540381	294769	경기 안양
+Las Bagle	f60	553627	297665	서울 용산구
+Las Board Cafe	c60	552712	303669	서울 강남구
+Las Coffee	c90	545646	273003	인천 남동구
+Las Margaritas	f90	532205	310967	경기 용인
+Las Tortas	f50	146854	234006	제주
+Lasantha	c60	512334	304736	경기 평택
+Lasim	c80	393749	455721	대구 북구
+Lasoop	f70	315709	506214	부산 부산진구
+Lasoop	f70	321360	502767	부산 북구
+Last Night's Curry	f70	553464	298946	서울 용산구
+Last Piece	f70	550175	303706	서울 강남구
+Lastar	f90	522538	307288	경기 화성
+Lastella	c80	565899	312769	경기 남양주
+Lastra 3	c70	149679	290633	제주
+Latarte	c70	385014	446803	대구 달서구
+Latelier Lejiu	f90	551255	310183	서울 송파구
+Latement	f80	553313	299081	서울 용산구
+Latin	m80	545712	268620	인천 남구
+Latinos Restobar	f60	508143	305189	경기 평택
+Latitude 37, Seoul, Korea	c70	550522	302693	서울 강남구
+Latree Hotel	h70	551607	311374	서울 송파구
+Latt	f9x	565021	307629	서울 노원구
+Latte	c5x	315920	284415	광주 서구
+Latte Is Horse 라떼 이즈 홀스	c70	525853	305798	경기 수원
+Latte King	c70	316214	516280	부산 해운대구
+Latte King	c70	545002	245108	인천 중구
+Latte King	c73	554635	304488	서울 성동구
+Latte King	f53	552115	302284	서울 강남구
+Lattekingazit	c50	552141	302393	서울 강남구
+Lattette Coffee	c60	316328	515875	부산 해운대구
+Latteya Coffee	c70	526207	306072	경기 수원
+Laughing Fox	c90	556746	292834	서울 마포구
+Laumt	s70	555549	291516	서울 마포구
+Laundry project	c90	554503	298649	서울 용산구
+Laundryroom	m50	552568	304096	서울 강남구
+Laure	c70	536112	311301	경기 성남
+Lava Hookah Lounge Bar	f80	551379	310871	서울 송파구
+Lavatree	f80	548952	299419	서울 서초구
+Lavazza	c70	564566	368179	강원 홍천
+Lavazza	c72	555748	293706	서울 마포구
+Lavazza	c73	553236	297101	서울 용산구
+Laven	f9x	442570	338910	대전 유성구
+Lavender Seoul	f90	552612	304147	서울 강남구
+Lavi De Atlan Hotel 2	h90	316082	516099	부산 해운대구
+Lavion Cafe	c80	554892	304398	서울 성동구
+Lavish Coffee 라비쉬 커피	c80	565224	311504	경기 남양주
+Lavita Hotel	h90	552140	305689	서울 강남구
+Lawry's The Prime Rib	f90	549799	302602	서울 강남구
+Lay Bricks Coffee Roasters	c90	552051	302440	서울 강남구
+Lay Day Coffee	c60	384631	453268	대구 달서구
+Layback	f70	564249	288341	경기 고양
+Layer Project	c70	550255	305188	서울 강남구
+Layer57	f90	554212	306291	서울 광진구
+Layered Yeonnam	c90	556496	292417	서울 마포구
+Layover	c70	155849	281241	제주
+Layover	c70	551962	302616	서울 강남구
+Lazelatore 라젤라토레	f50	547796	295253	서울 관악구
+Lazio Pasta	f70	551197	308704	서울 송파구
+Lazmoo patio	f70	553454	298956	서울 용산구
+Lazy Ant	c60	550285	305916	서울 강남구
+Lazy Burger Club	f90	559252	296529	서울 종로구
+Lazy Burger Club 원흥	f90	564139	286348	경기 고양
+Lazy CUORE	f60	552370	303630	서울 강남구
+Lazy Caiman	c70	492399	404792	충북 충주
+Lazy Cat	f70	553492	299367	서울 용산구
+Lazy Cube	h70	555626	292181	서울 마포구
+Lazy Days	c90	558553	313341	경기 구리
+Lazy Dining	f60	490743	354188	충북 음성
+Lazy Garden	c90	533238	305854	경기 용인
+Lazy Moment Coffee Stand	f92	317960	507600	부산 부산진구
+Lazy Moment Coffee Stand	f92	319615	508573	부산 연제구
+Lazy Morning	c7x	400491	533695	경북 포항
+Lazy Morning	c90	387166	462865	대구 동구
+Lazy Morning Ariana Hotel Branch	c80	383280	462292	대구 수성구
+Lazy Off	f70	555515	290768	서울 마포구
+Lazy Small	c70	384168	520782	경북 경주
+Lazy Sunday	f70	383731	521044	경북 경주
+Lazy.z	s70	555886	299989	서울 강남구
+Lazylizard	f80	555691	294154	서울 서대문구
+Lazymama Jeju 레이지마마 제주	h80	150970	252200	제주 서귀포
+Lazzat	f70	553349	299542	서울 용산구
+Lazzi Hotel	h50	316318	498432	부산 사상구
+Lazzzy coffee	c90	150970	252200	제주 서귀포
+La북창동순두부 공항신도시점	f90	549476	249023	인천 중구
+La북창동순두부 부산역점	f80	311681	504018	부산 동구
+La북창동순두부 분당서현점	f80	538677	312202	경기 성남
+La북창동순두부 분당수내점	f80	538019	311615	경기 성남
+La북창동순두부 선릉역점	f80	550596	304972	서울 강남구
+La북창동순두부 송파점	f80	551383	310820	서울 송파구
+La북창동순두부 시흥능곡점	f70	536906	281202	경기 시흥
+La북창동순두부 인천송도신도시점	f80	539499	265025	인천 연수구
+La북창동순두부대구Mbc점	f60	386741	462617	대구 수성구
+Le Bar La Table	f90	556428	298287	서울 중구
+Lepak Laa Restaurant	f70	556088	298691	서울 중구
+Lite Lane	c80	554116	306601	서울 광진구
+Lobster Lab Restaurant	f80	316020	516659	부산 해운대구
+Lotte World Lake View Loft	h40	550657	310016	서울 송파구
+Love Lake	c70	451390	349672	충북 청주
+Lusso Barista Lab, Cheongdam	c90	552531	304128	서울 강남구
+Lúa Non Quán	f70	534896	392971	강원 원주
+L‘Art De La Vie	h70	515990	346828	경기 이천
+L‘amant	c70	355161	513871	울산
+MARK LANE Coffee	c70	552585	303773	서울 강남구
+MOVIE LAND	s72	553716	305413	서울 성동구
+MOVIE LAND	s82	554416	305030	서울 성동구
+MOi la 모이라	c90	378329	312079	전북 전주
+MUST COFFEE LAB	c70	355790	529255	울산 중구
+Maison de Lamb	f60	551957	303745	서울 강남구
+Majang Lake	s70	577539	293356	경기 파주
+MarcoWorks Roasting Lab	f80	554380	305790	서울 성동구
+Market Lane Coffee	c70	550428	300457	서울 서초구
+Meister Coffee Lab	c50	555889	283199	서울 강서구
+Mijin Lamer Palace	s50	288789	469344	경남 거제
+Milestone Roasting Lab	c70	552192	302537	서울 강남구
+Mom's Touch LAB	f70	543138	290340	경기 안양
+Mom's Touch Lab	f70	550298	305898	서울 강남구
+Moomin Land Jeju	c80	125410	256001	제주 서귀포
+Moon Landing	c90	552613	299730	서울 용산구
+Mother In Law Bagels	f90	555832	294538	서울 마포구
+Must coffee lab	f90	357564	523933	울산 중구
+Muzzy Lab	f90	398860	271103	전북 군산
+Myeongdeok Lake Park	s80	351763	543053	울산 동구
+Nammi Plant Lab	f90	548060	298325	서울 서초구
+Nang Lai	f70	553441	298861	서울 용산구
+Neato Coffee Lab	c70	549785	292281	서울 동작구
+Nerd Coffee Lab	c90	555081	297216	서울 용산구
+Nexon Intelligence Labs	s70	540216	310368	경기 성남
+Next Culture Lab	s62	555642	292873	서울 마포구
+Next Culture Lab	s72	556055	292491	서울 마포구
+Notte La Mia Hotel	h90	311175	503964	부산 동구
+Ochang Lake Park	s50	471488	342545	충북 청주
+Oh! Coffee Lab	c70	556737	298292	서울 중구
+Oodi Coffee Lab	c70	550352	284708	서울 구로구
+Osteria La Civetta	f90	315546	505691	부산 부산진구
+Osteria La Notte	f80	480488	309341	충남 아산
+Piccolo Latte	c90	322864	469683	경남 창원
+Piece Layer	m72	553847	305675	서울 성동구
+Pighead lab 피그헤드랩	s80	556182	306744	서울 동대문구
+Pinnacle Land	s80	487532	292819	충남 아산
+Pis Lab 피스랩	h70	572239	383004	강원 홍천
+Pis Lab 피스랩	h80	569700	388901	강원 홍천
+Pizzeria La Regina	f90	388289	459544	대구 북구
+Pizzeria Lago	f90	550896	310589	서울 송파구
+Pizzeria Lardo	f90	316179	517857	부산 해운대구
+Play Coffee Lab	c52	125060	255887	제주 서귀포
+Play Coffee Lab	c62	124639	256451	제주 서귀포
+Pocheon Lake	s72	606940	332010	경기 포천
+Pocheon Lake	s82	606909	332288	경기 포천
+Poopoo Land	s50	557182	298415	서울 종로구
+Pyeongtaek Lake	s80	492108	292344	경기 평택
+PÂTISSERIE L'AGE D'OR	f70	551320	301747	서울 서초구
+Quán Ăn Hai Lúa.Ansan	f62	532360	282201	경기 안산
+Quán Ăn Hai Lúa.Ansan	f62	532880	278864	경기 안산
+Quỳnh Lam	s70	436020	334674	대전 유성구
+Raise Up Coffee Lab	c50	149421	244652	제주
+Ralph Lauren Holiday Experience	m70	554424	305813	서울 성동구
+Ramen Truck Lab	f80	554748	292261	서울 마포구
+Reflect Coffee Roasting Lab	c70	548678	303091	서울 서초구
+Restaurant Lago	f70	530886	305192	경기 수원
+Retro60 Coffee and Lab	c90	567004	278181	경기 고양
+River Lane	c90	570709	339727	경기 가평
+Rostery Lahg On	c70	540200	310832	경기 성남
+STACK LAYER coffee	c80	559865	305807	서울 동대문구
+Sabor Latino	f80	591728	305615	경기 동두천
+Saint Laurent	m80	523880	361050	경기 여주
+Salon de Lavant	c90	145775	234907	제주
+Salt Land	f70	557819	298688	서울 종로구
+Sangdong Lake Park	s80	550408	274515	인천 원미구
+Sanjeong Lake	s70	587118	319548	경기 포천
+Sanjeong-Hosu Lake	s70	589490	320001	경기 포천
+Scar Latto	c70	551521	303526	서울 강남구
+Scent studio LASS	m70	404120	537400	경북 포항
+Seokchon Lake	s80	550959	310226	서울 송파구
+Seonam Lake Park	s80	351685	532629	울산 남구
+Seoul Land	s70	532908	278999	경기 안산
+Silver Lake Coffee Works	c92	315606	506625	부산 부산진구
+Silver Lake Coffee Works	c92	317960	507600	부산 부산진구
+SimKyeongHee LALA Land Gwanghwamun	f50	557254	298245	서울 종로구
+Spirit Core Labratory	f70	556074	292478	서울 마포구
+Stade de la Coupe du monde	s70	556998	289888	서울 마포구
+Standard Coffee Lab	c80	564655	323598	경기 남양주
+Stay lazy	f60	548203	297544	서울 서초구
+Stay lazy	f60	551483	301598	서울 강남구
+Style Lab	m50	478255	300100	충남 아산
+Suddenly Lamb Skewers	f70	555529	292326	서울 마포구
+Sugar Lane	c90	553735	298835	서울 용산구
+Summer Lane	c90	553633	299925	서울 용산구
+Suncheon Jorye Lake Park	s90	296672	352289	전남 순천
+Sun’s Lab	f72	564756	303632	서울 도봉구
+Suseong Land	s80	382854	461681	대구 수성구
+Sweet Lab	c80	314115	467127	경남 창원
+Synopsis Coffee Lab	f80	554755	292383	서울 마포구
+T La Felice	f80	556499	298136	서울 중구
+TENET Coffee Lab	c80	559090	306715	서울 동대문구
+THE DINING LAB	f70	555965	292532	서울 마포구
+Table Lay	f70	449281	324899	세종 공주
+Taco Lago	f70	448309	329340	세종 연기
+Tangeum Lake	s70	502194	386527	충북 충주
+The Boxing LAB	s70	550725	295956	서울 동작구
+The Boxing LAB	s70	556890	297701	서울 중구
+The Croissant Lab	f70	537085	310734	경기 성남
+The Famous Lamb	c92	555687	292039	서울 마포구
+The Famous Lamb	f72	555415	291608	서울 마포구
+The Jet Lagged Lizard	f90	543888	246077	인천 중구
+The Lab Gangnam	c60	550746	302468	서울 강남구
+The Ladu	c70	563695	252966	인천
+The Lakes at Osan	s70	508104	302480	경기 평택
+The Langos	f70	553934	298778	서울 용산구
+The Lani Pool	s70	580743	490421	강원 강릉
+The Last Drop	c70	552145	320160	경기 하남
+The Last Hotel	h90	309883	503376	부산 중구
+The Lazy Cat	c50	307824	504566	부산 영도구
+The Mix Lab	f80	551919	302297	서울 강남구
+The PIZZA LAB	f80	559340	296584	서울 종로구
+The Taco Booth Lab	f70	550110	301122	서울 서초구
+Thomas Coffee Lab	c60	555763	292873	서울 마포구
+Tokyo Lab	f70	551503	289484	서울 영등포구
+Towb lapis niger.g	c80	557388	299230	서울 종로구
+UH Suite Landscape	h90	315979	516112	부산 해운대구
+Unjeong Lake Park	s82	571912	275742	경기 파주
+Unjeong Lake Park 운정호수공원	s80	572023	274983	경기 파주
+VAN LANG	f52	549722	303167	서울 강남구
+Van Lang	f42	552253	302845	서울 강남구
+Vaping Laws	s70	313072	504122	부산 동구
+Venetian Hotel, Las Vegas	h70	551714	306332	서울 강남구
+Venetian Hotel, Las Vegas	h70	559850	304232	서울 동대문구
+Villa De La Vino	f90	553356	299146	서울 용산구
+Viva La Vida	f70	551071	308475	서울 송파구
+West Seoul Lake Park	s80	552767	282985	서울 양천구
+Woncheon Lake	s90	528516	305494	경기 수원
+Woo Lae Oak	f90	556819	299873	서울 중구
+Yaletown Coffee Lap	c80	552864	289561	서울 영등포구
+Yang Ja Coffee Lab 양자커피	c80	434640	340099	대전 서구
+Yongji Lake Park	s80	323226	468058	경남 창원
+Yongma Land	s72	559483	310543	서울 중랑구
+Yonsei University Maeji Lake	s60	527921	390657	강원 원주
+Yves Saint Laurent Beauty	m70	550860	305974	서울 강남구
+ZZZ Coffee Lab	c70	554665	305145	서울 성동구
+avec’s Lab	s70	550171	303976	서울 강남구
+bf lab	f60	552772	303765	서울 강남구
+by Gold Label	f70	386789	459792	대구 중구
+cafe lark	c50	515801	307888	경기 오산
+caffe La Vita	c50	539592	265183	인천 연수구
+graz coffee lab	c70	536216	310590	경기 성남
+l.am.a.forest	c70	605886	406422	강원 홍천
+la classe	f60	549643	299806	서울 서초구
+la eskimo	c80	556816	300781	서울 중구
+la grosso	f70	315353	292102	광주 동구
+la marguerite	f70	550031	306114	서울 강남구
+labambar	f70	547848	295614	서울 관악구
+labo steak house	f70	552587	304226	서울 강남구
+labrisa	f50	611262	463784	강원 양양
+laf coffee & bread	f60	318227	409296	경남 진주
+lalaif	h60	581327	489719	강원 강릉
+langosburger	f80	463730	348764	충북 청주
+laonthecoffee	c80	380368	290269	전북 김제
+laterrasse	s8x	553632	300414	서울 용산구
+lavarr	s90	124583	256190	제주 서귀포
+lavue	c70	557633	332831	경기 남양주
+laxxa	f50	554151	305697	서울 성동구
+lazy	c92	560061	295795	서울 종로구
+l’ATELIER LE PLI	f70	555197	290485	서울 마포구
+À la Papa	f90	147846	249096	제주 서귀포
+ล้านเล่า อุลซาน-LanLao Ulsan	f60	353680	533042	울산 남구
+拉菲安整形外科医院 Lavian plastic surgery	s70	552562	302831	서울 강남구
+釜山廣域市spa Land	s60	316886	512890	부산 해운대구
+광교 SK View Lake	s90	528741	306002	경기 수원
+구땡식당	f50	547842	295705	서울 관악구
+남석	f70	559753	314455	경기 구리
+널벅지	f70	556552	296484	서울 서대문구
+놀이똥산- Poopoo Land Busan	s80	315299	505952	부산 부산진구
+놋토코리아	s80	552058	302413	서울 강남구
+다동 황소막창	f70	556266	298213	서울 중구
+다동골	f82	556731	298212	서울 중구
+다동골뱅이치킨	f90	556685	298145	서울 중구
+다동공원	s80	556797	298075	서울 중구
+다동돈까스	f80	548840	301366	서울 서초구
+다동뼈감탕	f70	148969	252880	제주 성남
+다동칼국수	f70	556823	298151	서울 중구
+다동커피집	c90	556733	298064	서울 중구
+더 테라스 L.A	f60	539323	311011	경기 성남
+도킹 어라운드	f80	556591	290813	서울 마포구
+도킹시네마	s90	384392	315412	전북 전주
+디렉션커피	c80	386285	459553	대구 중구
+디렉터커피로스터즈	c90	543784	278746	경기 시흥
+디자인길드 3d Lab	f50	556890	297701	서울 중구
+라 카시타 La Casita	f50	435141	338806	대전 서구
+라뜰리에김가 Latelier kimga	f80	534474	394862	강원 원주
+라메종뒤땅 La Maison du Temps	f90	549626	301397	서울 서초구
+라밀 La Meal	f70	531077	308149	경기 용인
+라반타노 La Vantano	m70	555870	296420	서울 중구
+라밥 LaBab	f70	551237	294407	서울 동작구
+라밥 Labab	f90	547881	295204	서울 관악구
+라비오캄 la vie au calme	m50	551483	301598	서울 강남구
+라뽀뜨 La porte	f90	552435	303677	서울 강남구
+라스트춘선 수영 lastchunsun suyeong	f80	316613	511666	부산 수영구
+라케시스 플라워 Lachesis Flower	m70	556285	296983	서울 중구
+라쿠치 La Cucchi	f70	570422	316588	경기 남양주
+라쿤피자 LACOON PIZZA	f70	557690	289494	서울 마포구
+라크네 LAKNE	m60	477960	495039	서울 마포구
+라크루뜨 서울 lacroute	f80	555934	283365	서울 강서구
+라피듀뺑 La Fee Du Pain	f70	317263	482499	경남 김해
+라피에르 Lapierre	m50	550144	302874	서울 강남구
+라핀부쉬 La Fine Bouche	f80	553773	300042	서울 용산구
+램하우스 Lamb House	f60	459290	329201	세종 청주
+레리엇 Lariat	f80	553440	298876	서울 용산구
+레이지박스 Lazy box	h80	123073	229557	제주 서귀포
+리송	f70	556150	303816	서울 성동구
+베이커리 라누 Bakery LANU	f90	379983	452883	대구 달서구
+베이커리 선스랩 Bakery Suns Lab	f70	564825	303553	서울 도봉구
+비오토피아 수풍석 박물관	s90	130148	239134	제주 서귀포
+삼익 LA 갈비	f80	526555	302888	경기 수원
+서원 Coffee Lab	c90	577966	488268	강원 강릉
+소궁흑염소요리	f70	557064	305009	서울 동대문구
+소북경	f70	148369	248482	제주 서귀포
+수풍꽃게장	f70	362815	247379	전북 부안
+스위스 Lamb	f70	568533	474158	강원 평창
+스펙트라 유축기	m50	551317	289037	서울 영등포구
+스펙트럼	s6x	560260	277335	경기 김포
+스펙트럼갤러리	s70	553995	299232	서울 용산구
+스펙트럼시티	m90	388507	458972	대구 북구
+아라뱃길 La Mer	c90	557105	267127	인천 서구
+안산 LA갈비	f60	530118	286473	경기 안산
+알펜시아 트룬 Lake Course	s60	565208	458683	강원 평창
+알펜시아 트룬 Lake Course	s80	565175	465612	강원 평창
+에땅	f70	417167	318126	충남 논산
+여기가 좋겠네	f70	553712	306524	서울 광진구
+오아시스랩 Oasis Lab	c80	555086	291913	서울 마포구
+오카방고 LAB	c80	533967	312238	경기 용인
+요행	f60	315600	506741	부산 부산진구
+요행	f90	556254	292448	서울 마포구
+이테르 라클라스 Iter La Class	f70	556203	297875	서울 중구
+이황식당	f73	538018	311624	경기 성남
+이황식당	f80	404868	290233	전북 익산
+이황식당	f83	540134	311024	경기 성남
+이황식당2	f70	540196	310616	경기 성남
+이황연탄갈비	f70	385426	450269	대구 달서구
+청주 하복대 Land's End	f70	463275	343008	충북 청주
+카페 래티스 Lattice	c60	433816	334281	대전 유성구
+카페라파즈 Cafe Lapaz	c90	529407	305576	경기 수원
+콜핑	m50	337372	515733	경남 양산
+타이란나 Superthai Lanna	f70	493736	268327	충남 당진
+털랭이매운탕고향집	f50	574678	318877	경기 남양주
+털랭이매운탕고향집	f80	568249	280381	경기 고양
+토끼굴 Le Salon du Lapin	f90	554818	291869	서울 마포구
+포쿡	f70	557108	297890	서울 종로구
+푸닭꺼리 형곡본점	f40	411270	433857	경북 구미
+피스레이어 Piece Layer	m50	553937	305057	서울 성동구
+헤이라라 Hey LaLa	m60	490064	269012	충남 당진
+홍대 A Land	m80	555631	292264	서울 마포구

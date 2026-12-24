@@ -1,0 +1,976 @@
+032c Gallery Seoul	s60	554018	305677	서울 성동구
+232 Black Garden	f60	554974	304443	서울 성동구
+24 Guesthouse Namsan Garden	h80	555890	298505	서울 중구
+24-hour Bone Gamjatang	f90	553340	300620	서울 용산구
+24guesthouse Garosu-gil	h50	551603	302748	서울 강남구
+29CM Gallery	m80	552605	292829	서울 영등포구
+33 Gate	c70	315876	506399	부산 부산진구
+88 Ganbaji	f90	318451	512197	부산 해운대구
+A Garden Path	c80	309477	491872	부산 강서구
+A Gate	c80	479598	323682	충남 천안
+A15 Gallery Cafe	c50	564166	267744	경기 김포
+AIE Gallery	s60	550222	303538	서울 강남구
+Ahpuro Gallery	s60	548431	303420	서울 서초구
+Akunst Gallery	s90	550082	305434	서울 강남구
+Alloro gallery	m70	553639	299861	서울 용산구
+Aloft Seoul Gangnam	h90	552359	305597	서울 강남구
+Alver Coffee Gangnam	c90	550306	302811	서울 강남구
+Amorepacific Story Garden	s90	516365	303881	경기 오산
+Ananti at Gangnam	h80	551748	302949	서울 강남구
+Andaz Seoul Gangnam	h92	552547	302883	서울 강남구
+Andong Galbi	f70	552245	302631	서울 강남구
+Angie's coffee & antique gallery	c60	401623	469555	대구 동구
+Anmok Beach, Gangneung	s70	575181	489495	강원 강릉
+Anne of green gable 빨간머리 앤	c70	520686	306185	경기 화성
+Aqua Garden	c90	522350	311466	경기 용인
+Aqua Garden Cafe	c90	551369	310452	서울 송파구
+Arirang Galbi	f90	589056	305661	경기 동두천
+Arirang Galbi Korean BBQ	f90	497000	306587	경기 평택
+Arirang Garbitang Ansan아리랑갈비탕	f90	533155	279060	경기 안산
+Art Gallery 57th	s80	557642	298260	서울 종로구
+Art Works Paris Seoul Gallery	s70	557913	298599	서울 종로구
+Art bakery gallery	s50	556130	292596	서울 마포구
+Art gallery hidden palace	s60	555850	294609	서울 마포구
+Artbit Gallery	s80	557900	298295	서울 종로구
+Artside Gallery	s90	556518	292290	서울 마포구
+Artside Gallery	s90	557820	297291	서울 종로구
+Ashley Gangneung	f50	575572	489872	강원 강릉
+Auckland Pie Garage	f72	552712	303912	서울 강남구
+Auckland Pie Garage Eatery	f70	552343	303773	서울 강남구
+Aura gallery & Cafe	c50	333860	503899	경남 양산
+Avant Garde Cafe	c90	309708	501000	부산 사하구
+Avant Garde Official	c80	552874	296448	서울 용산구
+Avant Garde Official	c80	555256	303619	서울 성동구
+Azulejo Gallery	s70	552043	304790	서울 강남구
+BGN Gallery	s70	551256	310283	서울 송파구
+Baemikkumi Garden Beach Art	s80	552883	240627	인천
+Baiksong Gallery 백송갤러리	s80	556890	297701	서울 종로구
+Bake Garden	f70	548385	297968	서울 동작구
+Bakery GAROO	f70	575984	491747	강원 강릉
+Bakso Garuda	f50	532928	278835	경기 안산
+Ban Ga	f72	553577	300013	서울 용산구
+Bar Gaekjan 바 객잔	f80	555677	301301	서울 중구
+Basilur Suites Gallery	f80	522481	312126	경기 용인
+Be MY Gateau	f50	280809	236587	전남 목포
+Best Gamjatang Restaurant	f70	555468	296885	서울 중구
+Best Western Premier Gangnam	h70	550638	302976	서울 강남구
+Bills Gangnam	f90	549967	303504	서울 강남구
+Bistro gama	f70	557546	298375	서울 종로구
+Bless Garden	m82	552307	304685	서울 강남구
+Bliss Garden	f70	556006	299623	서울 중구
+Block & Mason Gallery Cafe	c60	552775	290842	서울 영등포구
+Bloom in Garden	m60	315470	291599	광주 서구
+Board Game Cafe	c50	313627	509904	부산 남구
+Bode Galerie	s70	391922	464031	대구 대구
+Bohm Art Gallery & Cafe	s60	435100	338500	대전 서구
+Booth Gallery	c40	558232	298694	서울 종로구
+Boucheron Seoul Shinsegae Gangnam	s90	550500	300423	서울 서초구
+Boulangerie GAMA	f70	549096	298588	서울 서초구
+Bukchon Gama-sot Sundubu	f70	557299	298589	서울 종로구
+Bukchon Garden	f80	558122	298696	서울 종로구
+Burgiz, Galma	f70	435096	337275	대전 서구
+Busan Jjok Jjok Galbi	f80	315572	505562	부산 부산진구
+Byeokje Galbi	f90	555770	293806	서울 마포구
+CAFE GABAEDO	c70	556103	297717	서울 중구
+CAFE GATE	c70	550984	302318	서울 강남구
+CAFE GATE	c90	554859	292052	서울 마포구
+CELINE SEOUL SHINSEGAE GANGNAM	s80	550287	299288	서울 서초구
+CGV Gangnam	s90	550155	302631	서울 강남구
+CHOI & CHOI Gallery	s80	563180	323405	경기 남양주
+CHOÉ & KIM Gallery	s50	549461	248836	인천 중구
+COEX Design Gallery	m70	551132	305997	서울 강남구
+Cabal Italian Gastro	f70	550255	305064	서울 강남구
+Cactus Garden	s90	500043	311395	경기 평택
+Cafe Gain	c80	546199	290823	서울 금천구
+Cafe Gallery 4978	c80	319193	407896	경남 진주
+Cafe Gaon77	c60	385964	451383	대구 달서구
+Cafe Garam	c90	553345	331592	경기 양평
+Cafe Gate	c70	556373	297523	서울 중구
+Cafe Gate	c70	563069	311716	경기 구리
+Cafe Gate 부천소사점	c70	548048	279188	경기 부천
+Cafe Gavi	c70	557955	297098	서울 종로구
+Cafe Hassome Gangneung	c60	578482	491901	강원 강릉
+Cafe Olive Garden	f90	381782	310620	전북 전주
+Cafe and Garden	c70	313585	510366	부산 남구
+Cafe de paris garosugil カロスキル	f70	552006	302279	서울 강남구
+Caffe Gather	c92	321249	507523	부산 동래구
+Caffe gather	f92	319658	508353	부산 연제구
+Café Kitsuné Garosu-Gil	c80	551502	301649	서울 강남구
+Calvados Garden	f90	552252	304372	서울 강남구
+Centrul de curling Gangneung	s60	577376	489253	강원 강릉
+Cheonsang Gaok	f70	554156	305730	서울 성동구
+Cherry Garden	f70	557321	298597	서울 종로구
+Chick Peace Garosugil	f90	551910	302474	서울 강남구
+China Garden	f50	576920	269643	경기 파주
+China Gate	f60	547893	261959	인천 중구
+Choryang Garden Tongdak	f70	311922	504009	부산 동구
+Cindyjung Art Gallery	s70	506514	301324	경기 평택
+Coex Mall, Gangnam	s70	550952	306200	서울 강남구
+Coffee Gaerock 2nd	c60	574353	488195	강원 강릉
+Coffee Gallery 39	c50	378999	311338	전북 전주
+Coffee Gate	c60	553814	287281	서울 양천구
+Comic Gallery	m70	554127	306666	서울 광진구
+Corner Gallery	s90	557946	298388	서울 종로구
+Cosmo Gallery	m70	554573	291268	서울 마포구
+Covent Garden	f90	551236	312595	서울 송파구
+Crystal Garden	f60	316018	516523	부산 해운대구
+Cuchara Gangnam	f90	549655	302698	서울 강남구
+DARE Dreamer Gallery-Cafe	c80	356741	285143	전북 정읍
+Daejeon Guesthouse Sky Garden	h70	432368	342501	대전 중구
+Dari Gallery Cafe	c50	150116	252943	제주 서귀포
+Darling Kitchen Galleria Gwanggyo	f90	528519	305744	경기 수원
+Diptyque Garosugil	h90	551885	302301	서울 강남구
+Dkunst Gallery	f80	549955	304833	서울 강남구
+Dongdaemun Stay Garden	h70	557217	301434	서울 종로구
+Dongdaemun gate	s60	557065	301004	서울 종로구
+Dongnimmun Gate	s70	557139	295808	서울 종로구
+Dongsung Gallery	s60	558468	299760	서울 종로구
+Dotori Garden	c70	557811	298637	서울 종로구
+Dotori Garden	f80	496162	305257	경기 평택
+Double Trouble Gangnam	f60	550338	302653	서울 강남구
+Dough Garage	f80	315732	506474	부산 부산진구
+ELGA Flower Gallery	f80	551011	306056	서울 강남구
+EXPO Digital Gallery	s70	275118	374741	전남 여수
+Earth and Sky Galbi House	f50	400030	441180	경북 칠곡
+East Gate	s70	547418	319374	경기 광주
+East by gate	f80	538167	265784	인천 연수구
+Eatanic Garden	f90	550305	304159	서울 강남구
+Ebadom Gamjatang	f80	316352	506419	부산 부산진구
+Eclair by Garuharu	f90	550317	303804	서울 강남구
+Eco Garden Restaurant	f70	574637	497594	강원 강릉
+Ediya Gangneung Naegok Branch	c50	574125	487995	강원 강릉
+Entry Gallery	s70	615820	396917	서울
+F45 Training Gagyeong	s80	463729	348981	충북 청주
+Far Beyond Gallery	s90	553181	297231	서울 용산구
+First Garden	s70	573237	279492	경기 파주
+Five Guys Gangnam	s90	550122	302569	서울 강남구
+Flat Seoul Gangnam	h90	550648	302712	서울 강남구
+Food Gallery Bin	f70	554584	304691	서울 성동구
+Food Garden	f70	544778	245007	인천 중구
+G Arche	c60	549708	302818	서울 강남구
+G Garden	c60	566840	274386	경기 고양
+G a n g g a n g s c h i e l e	f60	387030	459100	대구 중구
+GAB148	f60	314576	511517	부산 수영구
+GABIN Art Hall	s70	550962	305545	서울 강남구
+GAEHYUK	c70	554052	294060	서울 마포구
+GAK Seoul	f90	556873	298735	서울 중구
+GALLERYDEN	c60	551138	308017	서울 송파구
+GAMSUNG TACO & GRILL	f70	555105	291203	서울 마포구
+GANGNAM STYLE	s72	551280	306031	서울 강남구
+GAPARI 212	c70	117392	226996	제주 서귀포
+GAPPO ROBA	f60	552374	304146	서울 강남구
+GARAGE COFFEE GARAGE LOUNGE	c70	558178	298503	서울 종로구
+GARMONIA	f70	530834	285102	경기 안산
+GASP	c60	556299	292567	서울 마포구
+GATE 16	t70	555999	280127	서울 강서구
+GATE 9	f80	386648	459100	대구 중구
+GATHER	c7x	152515	258235	제주
+GATO	c60	556019	283422	서울 강서구
+GAZE	m72	550506	305856	서울 강남구
+GIAGAGA Gallery	s72	548915	299783	서울 서초구
+GLAD Gangnam COEX Center	h90	550884	306455	서울 강남구
+Ga Bãi đỗ xe dài hạn	t70	544385	245567	인천 중구
+Ga Gapyeong	h50	582423	351311	경기 가평
+Ga Jangjeon	t70	323790	508801	부산 금정구
+Ga Jijok	t60	438410	332001	대전 유성구
+Ga Magongnaru	t70	556722	282944	서울 강서구
+Ga Oido	t50	536894	273607	경기 시흥
+Ga Sindang	t70	556555	301944	서울 중구
+Ga Yeonsan	t70	318610	508199	부산 연제구
+Ga sân bay quốc tế Gimhae	t80	317200	494900	부산 강서구
+Ga sân bay quốc tế Gimpo	t62	555942	280315	서울 강서구
+Ga sân bay quốc tế Gimpo	t62	556250	280083	서울 강서구
+GaEunChae	h70	381551	315355	전북 전주
+Gabby’s Coffee	c70	557038	297205	서울 종로구
+Gabi 1935	c80	278663	238073	전남 목포
+Gabiano	f90	558200	300218	서울 종로구
+Gabie	c90	555442	292958	서울 마포구
+Gabiraon	c90	354052	526368	울산 남구
+Gabit Island	s80	551170	299490	서울 서초구
+Gableroof Coffee	c80	384217	446357	대구 달서구
+Gabong	s50	559027	340417	경기 양평
+Gabriel Orozco Garden	s70	553809	299921	서울 용산구
+Gacha X	m70	555532	292276	서울 마포구
+Gachi	f8x	554123	295261	서울 마포구
+Gachi Coffee	c92	275321	365573	전남 여수
+Gachi Gachi 같이, 가치	c50	556890	297701	서울 중구
+Gachicoffee	c92	276129	366949	전남 여수
+Gachilbong	s70	587972	445889	홍천
+Gachon University Station	t80	544778	312694	경기 성남
+Gadam	f9x	552638	303030	서울 강남구
+Gadeoksan	s70	594056	361222	
+Gaedongsan	s40	515028	354222	경기 이천
+Gaeggi	f70	557208	292904	서울 서대문구
+Gaegogae	s60	493333	465778	영주
+Gaehwa	c50	386643	459400	대구 중구
+Gaehwa	f90	556211	298179	서울 중구
+Gaehwaok	f80	552770	303858	서울 강남구
+Gaeinsan	s70	586670	440000	
+Gaejeong	f90	386769	459798	대구 중구
+Gaejusan	s40	580861	329472	
+Gaek guesthouse	h70	550904	308331	서울 송파구
+Gaeksan	s40	551361	321139	서울 송파구
+Gaemi-jip	f80	310068	503008	부산 중구
+Gaenagolsan	s60	519750	372167	경기 여주
+Gaenari SK View	s50	550136	304991	서울 강남구
+Gaeng Go Banjiha	c70	315331	461012	경남 창원
+Gaenso Coffee Roasters	c90	386194	459390	대구 중구
+Gaepo Station	t90	462692	432862	
+Gaesanjogak Hall	s70	573200	459209	강원 평창
+Gaesung Mandu	f70	557432	298547	서울 종로구
+Gaesung Son Mandu	f70	555117	291320	서울 마포구
+Gaewon Youngjae Baduk	c70	547523	305311	서울 강남구
+Gaga Hotel Dongdaemun	h70	557369	301996	서울 종로구
+Gaga House Euljiro	h70	556283	299218	서울 중구
+Gaga77page	m80	555009	292297	서울 마포구
+Gagaba	f82	557741	298638	서울 종로구
+Gagahouse Chungmu	h70	556256	299223	서울 중구
+Gagara	c70	384202	476202	경북 경산
+Gagarin General Store	s70	549109	302238	서울 서초구
+Gagas Pizza	f50	539470	324463	경기 광주
+Gagosipo Gallery	s90	558025	298215	서울 종로구
+Gail Art Museum	s60	580979	349643	경기 가평
+Gajania	f70	566871	277531	경기 고양
+Gajisan	s70	282032	290256	
+Gajisan	s70	362111	500306	울산
+Gajok	f70	550895	308243	서울 송파구
+Gajok Hoegwan	f70	555396	297266	서울 중구
+Gajokgogae	s50	584250	410166	
+Gajwa Station	t60	556875	291508	서울 마포구
+GakLee	h52	380550	526315	경북 경주
+GakLee	h52	382624	523724	경북 경주
+Gakheulbong	s60	609250	329055	경기 포천
+Gakwonsa Temple	s80	483428	319694	충남 천안
+Gal B	f6x	392148	263528	전북 군산
+Gal Sushi	f90	554262	294672	서울 마포구
+Gala Terrace Cafe	c90	322095	286513	광주 북구
+Galaxy Club	f60	400262	441209	경북 칠곡
+Galaxy Hotel	h80	150319	251257	제주 서귀포
+Galbitown	f60	340767	517188	경남 양산
+Galchigogae	s40	577278	350916	가평
+Galchon 126	c80	530976	396122	강원 원주
+Galdar	m60	558767	298213	서울 종로구
+Galerie HeA	s80	554740	296124	서울 마포구
+Galerie Perrotin	s80	551502	301649	서울 강남구
+Galerie Perrotin	s90	558287	298095	서울 종로구
+Galgogae	s40	577973	418055	
+Galilee Cafe	c90	559380	245239	인천
+Galjeongokbong	s50	589305	448138	
+Galleria Department Store	m80	435204	337811	대전 서구
+Galleria Foret	s70	554570	304243	서울 성동구
+Galleria Palace	s62	551111	309392	서울 송파구
+Galleria Palace 3	h60	551129	309350	서울 송파구
+Galleria Pocha 갤러리아포차	f50	552771	303949	서울 강남구
+Gallery	f79	553959	299761	서울 용산구
+Gallery 0914	s50	551910	302321	서울 강남구
+Gallery 1707	s70	552508	302814	서울 강남구
+Gallery 1898	s90	556409	298669	서울 중구
+Gallery 508	s80	552493	304450	서울 강남구
+Gallery 9	s70	558420	298212	서울 종로구
+Gallery @ Banyan Tree Club & Spa	s70	555067	300115	서울 중구
+Gallery ARTBN	s80	557779	298049	서울 종로구
+Gallery ARTO 갤러리 아르토	s70	390691	461095	대구 북구
+Gallery An	f50	271858	374574	전남 여수
+Gallery An'C	s50	549150	301562	서울 서초구
+Gallery Anna	c90	405272	451045	칠곡
+Gallery Ar C	s70	554414	298462	서울 용산구
+Gallery BK	s80	553385	300112	서울 용산구
+Gallery Baton	s90	553650	301215	서울 용산구
+Gallery Book Cafe	c80	579018	352614	강원 춘천
+Gallery Bundo	s80	385879	460592	대구 중구
+Gallery COLORBEAT	s70	549216	298820	서울 서초구
+Gallery Cafe ADAMAS253	c80	578823	269849	경기 파주
+Gallery Cafe Avium	c60	510531	318663	경기 용인
+Gallery Cafe En	c80	561321	297096	서울 종로구
+Gallery Cafe Gahoe Hankyunghun	c90	558316	298672	서울 종로구
+Gallery Cafe Old TV 커피	c70	567404	385626	강원 홍천
+Gallery Cafe 봄	c70	541602	298281	경기 과천
+Gallery Chiro	s70	550355	302813	서울 강남구
+Gallery Choi	s90	554602	291292	서울 마포구
+Gallery Chosun	s90	557987	298148	서울 종로구
+Gallery DM	s60	354460	449200	경남 창녕
+Gallery FM 98.5	s60	460242	320595	세종
+Gallery Factory	s70	557952	297244	서울 종로구
+Gallery Gazin	h70	637303	450619	강원 고성
+Gallery Geof	s60	284926	459260	경남 거제
+Gallery Giotta	s90	558288	298479	서울 종로구
+Gallery Goat Bean	c80	437526	339387	대전 유성구
+Gallery Gung	s70	316823	516938	부산 해운대구
+Gallery HOJAK	s60	313468	505308	부산 동구
+Gallery HYO	s50	554001	297058	서울 용산구
+Gallery HoM	s90	558646	298180	서울 종로구
+Gallery JAYU 갤러리자유	s70	480081	254443	서울 강남구
+Gallery Jayu	s80	553350	298929	서울 용산구
+Gallery Jin Hanok Guesthouse	h80	384349	520953	경북 경주
+Gallery Jinsun	s90	558121	298050	서울 종로구
+Gallery KNOT	s80	557721	298384	서울 종로구
+Gallery Kuzo	s80	553828	305734	서울 성동구
+Gallery LOA	s60	552560	305151	서울 강남구
+Gallery LVS	s60	552211	302740	서울 강남구
+Gallery Life	s60	548128	301316	서울 서초구
+Gallery Lim	s70	558142	298930	서울 종로구
+Gallery Lounge	f90	148593	248196	제주 서귀포
+Gallery MAF 갤러리 마프	s70	555961	299665	서울 중구
+Gallery MHK	s70	558236	298090	서울 종로구
+Gallery MUMO	s80	550270	311103	서울 송파구
+Gallery Mare	s70	316023	516495	부산 해운대구
+Gallery Minjung	s70	558302	298189	서울 종로구
+Gallery Miru	s70	556213	299068	서울 중구
+Gallery Moon FineArts	s50	548303	304664	서울 강남구
+Gallery Negative	s60	310277	502978	부산 중구
+Gallery Nomad	s80	276296	367528	전남 여수
+Gallery O	s80	566899	313348	경기 남양주
+Gallery ONUE	c90	549177	290917	서울 구로구
+Gallery P1	s70	357945	533826	울산 중구
+Gallery Pigment	f72	555592	297035	서울 중구
+Gallery Pigment	f72	557498	298217	서울 종로구
+Gallery Pub	f50	288060	462099	경남 거제
+Gallery RAHAN	s50	555468	293356	서울 마포구
+Gallery Royal	c90	551523	302981	서울 강남구
+Gallery RuacH 갤러리 르와흐	s70	551483	301598	서울 강남구
+Gallery SP	s90	552241	302164	서울 용산구
+Gallery SUN contemporary	s50	552052	304435	서울 강남구
+Gallery Sai	s70	558158	298467	서울 종로구
+Gallery Sejul	s60	560913	301926	서울 성북구
+Gallery Sejul	s80	561324	297492	서울 종로구
+Gallery Simon	s90	557807	297321	서울 종로구
+Gallery Sklo	s50	555628	301343	서울 중구
+Gallery SoSo	s70	627269	326562	서울 종로구
+Gallery T	c80	401131	306069	전북 익산
+Gallery TOMA	s60	387030	459100	대구 중구
+Gallery The Square	f80	558301	298682	서울 종로구
+Gallery U 유승주갤러리	s80	552510	304726	서울 강남구
+Gallery UHM	s50	554899	298380	서울 용산구
+Gallery Vit	s70	559875	295936	서울 종로구
+Gallery WHO	s70	544977	290083	서울 금천구
+Gallery WhiteOne	s70	552261	305248	서울 강남구
+Gallery Won	s80	552751	304584	서울 강남구
+Gallery Yedong	s60	328931	517042	부산
+Gallery Zeinxeno	s80	557521	289809	서울 마포구
+Gallery cafe 'monet'	c40	401575	532258	경북 포항
+Gallery marron	s90	558711	298275	서울 종로구
+Gallery the Blue	s80	387584	458891	대구 중구
+Gallery52	s50	556006	294474	서울 서대문구
+Gallery84 GuesthouseTown	h80	553103	251371	인천 중구
+Gallerybonart	s80	557599	318939	경기 하남
+Gallerygrappe	s50	550982	305148	서울 강남구
+Gallus	f80	554317	295780	서울 마포구
+Galmajagogae	s40	592500	336166	서울
+Galmegi Brewing	f72	316033	516077	부산 해운대구
+Galmegi Brewing Haeundae	f90	316033	516076	부산 해운대구
+Galmegi Brewing Nampo	f90	309952	502757	부산 중구
+Galmegi Brewing Pnu	f70	323158	508501	부산 금정구
+Galmibong	s70	494250	411111	
+Galo Cafe	c50	539551	265218	인천 연수구
+Galopin	f90	557914	298601	서울 종로구
+Galtalligogae	s50	607527	396223	
+Galvat	c70	356711	511211	울산
+Galwol-san	s50	537500	351277	경기 여주
+Gamabong	s60	561667	342751	경기 양평
+Gamachi	f60	550207	303587	서울 강남구
+Gamaksan	s72	594173	296896	
+Gamble Monster	f50	498415	394048	충북 충주
+Gamblerz Crew	s50	555976	300488	서울 중구
+Gamcheon Sagol Gomtang 감천사골소머리곰탕	f70	309547	500887	부산 사하구
+Gamchon	f70	557093	297981	서울 종로구
+Gamd	f70	554557	297359	서울 용산구
+Game & Life	m70	553161	295563	서울 용산구
+Gamemol	m70	553492	296107	서울 용산구
+Gamja Guesthouse	h90	555661	292934	서울 마포구
+Gamja Island	f70	586547	372453	강원 춘천
+Gamnae Cafe	c70	309535	501072	부산 사하구
+Gamnamujip Gisasikdang	f70	556190	292223	서울 마포구
+Gamoo	c90	556298	298364	서울 중구
+Gampo Port	s60	380438	550367	경북 경주
+Gamsang	f80	551081	310874	서울 송파구
+Gamsung Asia	f50	555096	291170	서울 마포구
+Gamsung Taco & Grill	f70	528692	305759	경기 수원
+Gamsung Taco and Grill	f72	556952	297617	서울 중구
+Gamsung Taco and Grill	f92	557242	297252	서울 종로구
+Gamtu-bong	s40	537445	336223	경기 광주
+Gamtubong	s40	508138	454528	
+Gamtubong	s70	419861	395278	
+Gamtubong	s70	606860	337131	경기 포천
+Gana Art Hannam	s70	553371	300260	서울 용산구
+Ganae Sugongeop Yangsikdang Vito	f80	316517	515856	부산 해운대구
+Ganderak Guesthouse	h90	148552	254391	제주 성남
+Gandhi Indian Restaurant	f50	554942	291497	서울 마포구
+Ganeungolsan	s50	519166	369807	경기 여주
+Gang Hwa Tong Tong	f70	556074	290614	서울 마포구
+Gang's Pub	f50	560317	304067	서울 성북구
+Gangbyeon Station	t70	553500	309473	서울 광진구
+Gangcheonsan	s60	340417	304889	
+Gangchon Rail Bike Park	s70	556188	292351	서울 마포구
+Gangchon Rail Park	s80	582276	366214	강원 춘천
+Gangchon Railpark	s70	563040	304926	서울 강북구
+Gangchon Sikdang	f70	496480	306409	경기 평택
+Gangdong Bridge	s70	557784	316135	서울 강동구
+Ganges	f90	520708	306193	경기 화성
+Ganges Indian Restaurant	f90	532113	310924	경기 용인
+Ganggaegolsan	s50	522417	365166	여주
+Ganggeumbong	s50	305139	484667	부산 강서구
+Ganghansa Shrine	s70	529950	363330	경기 여주
+Gangho	f90	316031	516134	부산 해운대구
+Ganghwa Seaside Resort	h60	561727	249921	인천
+Ganghwasanseong Fortress	s50	574771	247674	인천
+Gangjeongi Neomcjineun House	f70	551878	304855	서울 강남구
+Gangjin Korea	f72	268839	271267	서울 팔달구
+Gangjin Korea	f72	269096	270747	서울 팔달구
+Gangmungyo Bridge	s70	579681	491610	강원 강릉
+Gangnam Artnouveau Hotel	h70	547826	307864	서울 강남구
+Gangnam Family Hotel	h90	550642	303019	서울 강남구
+Gangnam Gyoza	f70	551159	305920	서울 강남구
+Gangnam Hills TM	h80	550306	302805	서울 강남구
+Gangnam Inandin	s60	549317	302868	서울 강남구
+Gangnam Monument	s70	550867	306194	서울 강남구
+Gangnam Myeonok	f92	556412	298450	서울 중구
+Gangnam Myeonok Insadong	f90	557240	298679	서울 종로구
+Gangnam Soba	f90	549816	302848	서울 강남구
+Gangnam Sq	s82	549864	302757	서울 강남구
+Gangnam Square	s60	549314	303043	서울 강남구
+Gangnam Stay Hill	h60	556741	297871	서울 중구
+Gangnam e-Square	m70	550124	302670	서울 강남구
+GangnamVilla	f50	549926	304829	서울 강남구
+Gangnamguesthouse	h50	551257	314748	서울 송파구
+Gangneung Beach	s70	579908	491419	강원 강릉
+Gangneung Hockey Centre	s90	577619	490093	강원 강릉
+Gangneung Ice Arena	s80	577925	489694	강원 강릉
+Gangneung Municipal Museum	s60	577827	487641	강원 강릉
+Gangneung Oval	s50	577880	489980	강원 강릉
+Gangneung Stadium	s50	577348	489744	강원 강릉
+Gangneung Sundubu Jangkalguksu	f70	576551	490228	강원 강릉
+Gangneung Unification Park	s80	571796	500501	강원 강릉
+Gangssibongnyeong	s50	595084	337834	포천
+Gangwali Beach, Busan	s80	315300	511808	부산 수영구
+Gangwon Province, South Korea	s70	550000	425000	강원 횡성
+Ganjeolgot Point	s80	336118	535949	울산
+Ganyang-gil Cafe	c90	472513	287405	충남 예산
+Gao Quan	f70	557308	301087	서울 종로구
+Gap9	f70	550026	310219	서울 송파구
+Gapa Island	s70	117444	227094	제주 서귀포
+Gapcheon Station	t70	435417	335473	대전 유성구
+Gapdunigogae	s50	586472	380639	강원 춘천
+Gapseonioreum	s70	136056	278110	제주 서귀포
+Gapyeong Egghouse	h50	582465	351510	경기 가평
+Gapyeong Mir Pension	h50	582879	348258	경기 가평
+Gapyeong Sledding Hills	s50	581384	351116	경기 가평
+Gapyeong Sorak Tourist Hotel	h50	567806	347378	경기 가평
+Gapyeong Station	t80	581402	351119	경기 가평
+Gapyeong The Stay Healing Park	h80	566186	352412	경기 가평
+Garaesan	s50	508139	354194	경기 이천
+Garage 981	m70	138989	236633	제주
+Garage Cocktail Bar	f50	288989	469414	경남 거제
+Garage Roster	c70	550060	295074	서울 동작구
+Garage of Dominick	f80	530805	363608	경기 여주
+Garak Market Station	t60	549305	311805	서울 송파구
+Garam Resort	h70	583632	401844	
+Garangsan	s50	592111	320112	경기 포천
+Garden Café	c80	543803	245614	인천 중구
+Garden Farm Café	f90	546640	238873	인천 중구
+Garden Of Gratitude	s70	557353	297663	서울 종로구
+Garden Service	c70	547433	303651	서울 서초구
+Garden Terrace	f80	551458	303555	서울 강남구
+Garden Terrace	h70	316132	516814	부산 해운대구
+Gardena	f90	438971	329981	대전 유성구
+Gardener Adria	f90	552393	303665	서울 강남구
+Gardening Market	m70	551560	290734	서울 영등포구
+Gare de Cheorwon	t70	627680	319701	강원 철원
+Gare de Jipyeong	t70	547650	362968	경기 양평
+Gare de Jipyeong	t70	548222	359457	경기 양평
+Garibongsan	s50	504666	369638	충북 충주
+Garisan	s50	587341	396093	춘천
+Garlic & Pepper	f70	549243	301651	서울 서초구
+Garosoo	f70	323609	468488	경남 창원
+Garrett Popcorn Shops	f70	551354	310347	서울 송파구
+Gars Coffee	f60	549393	303553	서울 강남구
+Garten Bier	f72	557028	299200	서울 종로구
+Garten Bier 가르텐비어	f70	556924	298721	서울 종로구
+Garten호프	f80	557004	299197	서울 종로구
+Garugogae	s60	563027	350388	경기 가평
+Gary Cooper Hotel	h90	316203	515906	부산 해운대구
+Garçon:가르송	c72	381260	310058	전북 전주
+Garçon:가르송	c92	381382	309692	전북 전주
+Gasan Digital Complex Station	t70	548049	288309	서울 금천구
+Gasmong 가츠몽	f60	550797	305534	서울 강남구
+Gastro Table	f70	552715	302753	서울 강남구
+GastroPub 5STreet	f60	548538	278123	경기 부천
+Gatbawi Bridge	s70	279182	242596	전남 목포
+Gate 103	t70	545806	244871	인천 중구
+Gate 125	t80	545491	244204	인천 중구
+Gate 247	t80	546515	243263	인천 중구
+Gate 249	t70	546676	243528	인천 중구
+Gate 263	t70	546700	244062	인천 중구
+Gate 3	t50	150738	249487	제주 여수
+Gate 36	t80	545024	244615	인천 중구
+Gate 40	t70	544986	244662	인천 중구
+Gate 42	c70	352631	525027	울산 남구
+Gate 49	t90	544652	244777	인천 중구
+Gate 9	f70	499372	314775	경기 평택
+Gate 9	f90	539237	311176	경기 성남
+Gate 9	t70	317177	494618	부산 강서구
+Gate Coffee	c70	550860	289608	서울 구로구
+Gate21	f70	554052	298671	서울 용산구
+Gate9	f90	550861	305978	서울 강남구
+Gateway Club	f60	591908	305939	경기 동두천
+Gateway Korea Guesthouse	h90	555033	291785	서울 마포구
+Gatgeurioreum	s60	137694	229333	제주
+Gather Ground Gangnam	c90	550077	302536	서울 서초구
+Gather and Assemble	m50	556858	297902	서울 중구
+Gatmobong	s40	426027	374694	
+Gato Rothko PUB	f60	323511	508912	부산 금정구
+Gatsby	f80	314695	291582	광주 동구
+Gatten Sushi COEX	f70	551039	305856	서울 강남구
+Gavi Wine Restaurant	f90	316922	517074	부산 해운대구
+Gavin's Sausages Korea	m60	556890	297701	서울 종로구
+Gawon	f50	522072	282675	경기 화성
+Gaya Mini Hotel	h80	384146	521609	경북 경주
+Gaya Tourist Hotel	h70	469234	266294	충남 예산
+Gayasan National Park	s70	381667	411666	대구
+Gayul	f60	559588	290946	서울 은평구
+Gaze Shop	m70	554589	322221	경기 하남
+Geojin-Ri, Gangwondo,korea	f70	644681	446343	강원 고성
+Geumsan Gallery	s60	555930	298318	서울 중구
+Giagaga gallery	s62	549668	300067	서울 서초구
+Gimhae Gaya Theme Park	s70	322816	488932	경남 김해
+Gimhae Gaya 테마파크	s90	325073	489306	경남 김해
+Glamping Garden Barbecue 글램핑가든 바베큐	f60	571424	269658	경기 파주
+Glasmic Gallery&Cafe	s60	148363	241227	제주
+GlassIsland MuseumᆞMacart Gallery	s90	521592	260490	경기 안산
+Gleen Garden	f80	520424	307085	경기 화성
+Golmok Gaejang	f80	310809	503799	부산 중구
+Gong Gam	f80	550027	302532	서울 강남구
+Gourmet Lamb GangNam	f90	549477	302860	서울 서초구
+Gr8 Hookah Bar Gangnam	f60	550098	302505	서울 강남구
+Green Carpet Tea Garden	c80	594073	330709	경기 포천
+Grimson Gallery	s70	557442	298607	서울 종로구
+Guest house at Gangneung Station	h80	576308	490430	강원 강릉
+Guesthouse Gangnam	h80	552604	303092	서울 강남구
+Gugu gallery	s70	553295	286665	서울 양천구
+Gukbo Garden	f70	551356	305338	서울 강남구
+Gurye Gamja-tang	f70	521117	309801	경기 화성
+Gwangan Galbi	f90	315634	511530	부산 수영구
+Gyeongdong Galbi	f70	557740	303800	서울 동대문구
+Gyeongnam Art Gallery	m50	557419	298489	서울 종로구
+H Contemporary Gallery	s70	539307	307712	경기 성남
+H Garden 999	f80	552968	296487	서울 용산구
+HArt Gallery	s70	557952	297166	서울 종로구
+Ha's gallery studio	s60	500321	327076	경기 안성
+Haeundae Gaya Milmyeon	f70	316897	516645	부산 해운대구
+Hakgojae Gallery Space 2	s70	558023	298017	서울 종로구
+Halff Coffee Gangnam	c80	550337	300497	서울 서초구
+Hallim Tropical Garden	s70	139017	223813	제주
+Han Yuk Gam	f80	557081	297976	서울 종로구
+Han gill gang eop	m50	481291	306705	충남 아산
+Hanmi Gallery Seoul	s70	550946	304762	서울 강남구
+Hans Gallery	f90	560377	299831	서울 성북구
+Happy Garden Guest House	h80	555798	298601	서울 중구
+Hearthstone Taphouse gastro pub	f50	553855	298736	서울 용산구
+Heavenly Garden	c70	550419	294585	서울 동작구
+Hedwig Gallery	s80	539061	308014	경기 성남
+Helen and Jae Gallery	s80	558287	298103	서울 종로구
+Heot Gaenamu Health Center	m50	147660	254962	제주
+Hex Board Game Bar	f70	556241	292600	서울 마포구
+Hidden M Gallery	s80	549976	303895	서울 강남구
+Highball Garden	f90	552286	302495	서울 강남구
+Hilton Garden Inn Seoul Gangnam	h90	548580	303245	서울 서초구
+Himalaya Garden Indian Restaurant	f90	526349	303387	경기 수원
+Hongdae Gaemi	f70	315621	505634	부산 부산진구
+Horn Garment 청담	s80	552203	303616	서울 강남구
+Hostel KW Gangnam	h60	550426	302204	서울 강남구
+Hotel ENTRA Gangnam	h90	552403	304851	서울 강남구
+Hotel Gaden	h80	525716	302138	경기 수원
+Hotel Gallery	h50	387361	459406	대구 중구
+Hotel Gallery	h50	390813	460886	대구 북구
+Hotel Gallery	h70	282908	443233	경남 통영
+Hotel Gallery	h70	464326	346052	충북 청주
+Hotel Gangneung	h9x	575159	489477	강원 강릉
+Hotel Gaon	h72	557152	301195	서울 종로구
+Hotel Gaon Golden Park	h70	557081	301457	서울 종로구
+Hotel Gaon Jay Stay	h60	124940	256039	제주 서귀포
+Hotel Peyto Gangnam	h90	548655	303262	서울 서초구
+Hotel Star Gangnam	h90	549953	303542	서울 강남구
+Hotel Tops Ten Gangneung -호텔탑스텐강릉	h80	564740	504128	강원 강릉
+Hwadam Botanic Garden	s70	533751	329355	경기 광주
+Hyeongje Galbi	f90	555773	293739	서울 마포구
+IN GALLERY	s70	552174	302573	서울 강남구
+Icheon Garden	f70	551175	305824	서울 강남구
+Ilinja Gamjatang	f70	519927	305660	경기 화성
+Immersive Digital Gallery	s70	552389	298143	서울 용산구
+India Gate	f50	555639	297426	서울 중구
+Indipress gallery	s60	553673	301170	서울 용산구
+Indipress gallery	s60	556890	297701	서울 중구
+Ingahee Gallery	s90	554154	299300	서울 용산구
+Inner Gapyong	h50	576192	354202	경기 가평
+Itaewon Club Gathering	f80	553493	299455	서울 용산구
+J.HOON Gallery	s50	556890	297701	서울 중구
+JIN's gallery	c50	384022	312305	전북 전주
+JJ Gallery	s50	571723	238533	인천
+JJ IN Gallery	s50	439849	261554	충남 보령
+JK Garden	f90	551761	289996	서울 영등포구
+JS Garden	f70	551262	310182	서울 송파구
+JS Garden	f80	386665	459078	대구 중구
+JS Garden	f90	538198	265748	인천 연수구
+JS Garden	f90	539287	311208	경기 성남
+JS Garden Wok	f70	552053	302096	서울 강남구
+Jaemini Galette	f70	555104	290604	서울 마포구
+Janet Oh Gallery	s50	552385	304668	서울 강남구
+Jeju Domestic Departure Gate 2	t70	150644	249354	제주 여수
+Jeju Garlic Chicken	f70	125031	256290	제주 서귀포
+Jeontongju Gallery	f90	550150	302782	서울 강남구
+Jeontongju Gallery	f90	557393	298420	서울 종로구
+Jiso Gallery	s90	435100	338500	대전 유성구
+Jiso Gallery	s90	436085	330824	대전 유성구
+Johyun Gallery	s70	317793	507848	부산 해운대구
+Johyun Gallery	s70	552525	304711	서울 강남구
+Johyun Gallery	s70	555599	300547	서울 중구
+Johyun Gallery Haeundae	s90	316093	516427	부산 해운대구
+KF Gallery	s70	556759	298493	서울 중구
+KP gallery	s50	555338	297720	서울 중구
+KUK Gallery	s50	385821	464671	대구 수성구
+Kidari Gallery	s80	384999	453973	대구 달서구
+Kim's Club Gangnam	m80	550921	300754	서울 서초구
+KimYounghwa Gallery	s60	548234	299438	서울 서초구
+Kimreeaa Gallery	s80	477960	495039	서울 강남구
+King's Garden	c80	555630	285686	서울 강서구
+Klamp Gallery	s70	548379	304541	서울 강남구
+Koh Garage	c50	600545	472921	강원 양양
+Kopi Gajah	c50	554584	297717	서울 용산구
+Korea Garden	f80	546745	243570	인천 중구
+Korean Gastropub Hap	f70	498805	392934	충북 충주
+Kum Sung Gallery	m50	557336	298566	서울 종로구
+Kyochon Chicken Gayang	f80	556121	285386	서울 강서구
+Kün’s Gallery	s80	557406	298534	서울 종로구
+L Gallery. 엘갤러리	s80	551502	301649	서울 강남구
+L Gallery. 엘갤러리	s80	553072	295921	서울 용산구
+L Gallery. 엘갤러리	s80	554886	292028	서울 마포구
+L Gallery. 엘갤러리	s80	560183	290842	서울 은평구
+L7 Gangnam	h90	550566	305161	서울 강남구
+LKATE Gallery	s70	555562	300663	서울 중구
+LKIF Gallery	s80	554006	300331	서울 용산구
+LOITER bread garden	f70	556014	299582	서울 중구
+LOTTE World Adventure South Gate	s70	550882	310030	서울 송파구
+LP Gallery	f90	574959	268890	경기 파주
+La La Gamjatang	f80	534306	273679	경기 시흥
+Lazy Garden	c90	533238	305854	경기 용인
+Le Collective Gangnam Sac Signity	h70	548696	301386	서울 서초구
+Le Petit Gateau	f50	309918	502947	부산 중구
+Lee Kang Ga Guesthouse	h80	556018	291528	서울 마포구
+LeeSeoul Gallery	s80	554948	291080	서울 마포구
+Leeahn Gallery	s70	557976	297199	서울 종로구
+Leeahn Gallery Daegu	s80	383011	461796	대구 수성구
+Leeahn Gallery Daegu	s90	385789	459916	대구 중구
+Leehwaik Gallery	s60	556890	297701	서울 종로구
+Line Friends Gangnam St	m80	550097	302573	서울 강남구
+London Flower & Garden	m72	553455	300929	서울 용산구
+London Flower & Garden	m82	552075	302228	서울 강남구
+Lotte Gallerium Centum	s90	316760	513107	부산 해운대구
+Lovesome Flower Garden and Aroma	m50	553693	307828	서울 광진구
+Loxid Gateau	c50	500002	311272	경기 평택
+Loxid Gateau	f90	528550	305984	경기 수원
+M543 Cafe. Gallery	c70	321680	504227	부산 북구
+MGFS100 Gallery	s80	558612	298180	서울 종로구
+MPX Gallery	s90	552577	292546	서울 영등포구
+Mad For Galic	f70	547775	288905	서울 금천구
+Mad For Garlic	f60	316068	288469	광주 서구
+Mad For Garlic	f73	549943	303387	서울 강남구
+Mad For Garlic	f73	556722	298524	서울 중구
+Mad For Garlic	f93	547779	298224	서울 서초구
+Mad for Garlic	f70	435570	338068	대전 서구
+Mad for Garlic	f70	520478	306902	경기 화성
+Mad for Garlic	f70	551363	310420	서울 송파구
+Mad for Garlic	f70	560816	302886	서울 성북구
+Mad for Garlic	f72	539511	310919	경기 성남
+Mad for Garlic	f72	551663	290501	서울 영등포구
+Mad for Garlic	f72	552809	287211	서울 양천구
+Mad for Garlic	f72	552960	296474	서울 용산구
+Mad for Garlic	f72	556085	303792	서울 성동구
+Mad for Garlic	f73	557130	297898	서울 종로구
+Mad for Garlic	f74	548289	301211	서울 서초구
+Mad for Garlic	f74	556703	300705	서울 중구
+Mad for Garlic	f90	322286	468078	경남 창원
+Mad for Garlic	f90	526437	299721	경기 수원
+Mad for Garlic	f90	558003	289152	서울 마포구
+Mad for Garlic	f92	538427	312288	경기 성남
+Mad for Garlic	f93	549612	302700	서울 강남구
+Mad for Garlic Uijeongbu	f90	573765	304624	경기 의정부
+Mad for Garlic 매드포갈릭	f70	386681	459113	대구 중구
+Mahogany Ganghwa	c90	560683	242489	인천
+Maison Gaudin	f70	549250	299106	서울 서초구
+Mapo Sutbul Galbi	f90	552078	303275	서울 강남구
+Mari garden	m50	397860	271101	전북 군산
+Mayjune Gallery	s70	552309	304913	서울 강남구
+Mek Gallery	s70	556645	291227	서울 마포구
+Mememi Garden	f90	552366	304130	서울 강남구
+Minseok Gallery	s80	306574	498232	부산 사하구
+Mo.j gallery	s60	316609	518832	부산 해운대구
+Mom's Touch Gajaeul	f90	557593	291179	서울 마포구
+Mom's Touch Gangdong Station	f50	553658	313475	서울 강동구
+Moss Garden	c90	551655	302837	서울 강남구
+Motor City Gangnam	f90	550052	302788	서울 강남구
+Mrs. Han's Ganjang Gejang	f70	549204	301006	서울 서초구
+Mulle Garden	f80	353864	533306	울산 남구
+Music Garden	s60	529351	319910	경기 용인
+My Garage	c50	554000	320599	경기 하남
+Mydee Juice Gangnam	c70	550189	302576	서울 강남구
+Myeongdong Gallery 명동 갤러리	s90	556085	298473	서울 중구
+Naengsutang Garden	f70	314444	502857	부산 부산진구
+Nam-I Garden	f82	579601	352578	강원 춘천
+Nam-I Garden	f82	580378	352550	경기 가평
+Nest Gastro Bar	f80	552453	304404	서울 강남구
+New Seoul Galbitang	f70	555942	298373	서울 중구
+No Brand Gangnam Yeoksam	m60	549207	303091	서울 강남구
+Nolbuhang-Ali Galbi	f90	508075	305157	경기 평택
+Nomadic Beer Garden	f90	381183	315270	전북 전주
+Nongwoo Bonsuwon Galbi	f70	527315	309000	경기 용인
+North Gate	s70	548159	318478	경기 광주
+Novotel Ambassador Seoul Gangnam	h90	550551	302891	서울 강남구
+O'NewWall Space Gallery	s70	558816	300459	서울 성북구
+ONE AND J. Gallery	s92	557950	298394	서울 종로구
+ONE AND J. Gallery 공개한옥 쉼터	s70	558160	298496	서울 종로구
+Ocean Galley	f70	617393	461031	강원 속초
+Okk Game-4	f70	315818	506748	부산 부산진구
+Onground Architecture Gallery	s90	556890	297701	서울 중구
+Onul 1307 Gajaeul	c70	557427	291691	서울 서대문구
+Opera Gallery	s82	551502	301649	서울 강남구
+Opera Gallery Seoul	s80	552541	303548	서울 강남구
+Oroom Gallery	s50	551810	303457	서울 강남구
+PIG IN THE GARDEN	f70	557060	297881	서울 종로구
+PKM Garden Restaurant and Cafe	f90	558402	298013	서울 종로구
+Pace Gallery	s72	551754	301922	서울 강남구
+Pace Gallery	s92	553841	300142	서울 용산구
+Paik Hae Young Gallery	s80	554531	307897	서울 광진구
+Paik Hae Young Gallery	s80	556890	297701	서울 중구
+Paper Garden	f70	554723	304335	서울 성동구
+Paper garden	m70	317960	507600	부산 해운대구
+Paragon 4th Floor Sky Garden	s70	536746	310719	경기 성남
+Parco Olimpico di Gangneung	s70	577676	489896	강원 강릉
+Parer Garden	m70	554335	305373	서울 성동구
+Patisserie by Garuharu	f90	550331	303816	서울 강남구
+Peyto Gallery	s80	555734	300916	서울 중구
+Pibi Gallery	s80	558707	298316	서울 종로구
+Picnic Garden Station	t80	144586	267371	제주
+Pierre Gagnaire	f90	556527	298101	서울 중구
+Pig In The Garden	f90	549496	302969	서울 강남구
+Plinths of Yeongeunmun Gate	s60	557231	295961	서울 종로구
+Pnc Gallery	s70	558368	298160	서울 종로구
+Princ's Milk Gamcheon Village	c70	309785	500875	부산 사하구
+Private Garden 몬스마리	h70	559778	337170	경기 양평
+Prunus Garden Cafe	c90	554604	304367	서울 성동구
+Public Garage	f80	319350	412127	경남 진주
+Public Garden	c70	556964	299970	서울 종로구
+Putter Gallery	m70	556890	297701	서울 중구
+Pyo Gallery	s90	554131	299605	서울 용산구
+Ramada Hotel Gangwon Sokcho	h70	617414	461030	강원 속초
+Renault Samsung Motors Gallery	s70	309400	488100	부산 강서구
+Rimini Garden	f60	540054	263824	인천 연수구
+Rimini Garden	f80	317012	517702	부산 해운대구
+Rimini Garden	f90	385270	456695	대구 달서구
+Ronnie's Garage	f90	386942	458971	대구 중구
+Runny Gallery	s90	556361	300041	서울 중구
+S Garden	s85	550490	300362	서울 서초구
+SKOLL Gastro Beer Pub	f90	315997	505619	부산 부산진구
+SL Hotel Gangneung	h70	588911	482529	강원 강릉
+SMP studio gangnam	s60	549273	303934	서울 강남구
+SOOHOH Gallery	s80	541091	313488	경기 성남
+SPERO gallery	s80	553932	273860	인천 계양구
+SUSU Garden Cafe	c90	538148	265737	인천 연수구
+Salon A Gangnam 살롱에이 강남점	s60	550304	302654	서울 강남구
+Salon de Moon Garden 살롱드문가든	c70	124671	256419	제주 서귀포
+Samsung Sutbul Galbi	f70	550912	305650	서울 강남구
+Samwon Garden	f90	552493	303258	서울 강남구
+Savage Garden	c70	554057	299352	서울 용산구
+Secret Garden	c70	550050	303220	서울 강남구
+Secret Garden	c80	540766	297040	경기 안양
+Secret Garden	f50	551909	307676	서울 송파구
+Secret Garden	f70	556980	294522	서울 서대문구
+Seocho Garak Tower East	s70	549788	302596	서울 강남구
+Seoul Gallery	s72	556666	297801	서울 중구
+Shake Shack Gangnam	f90	550008	302622	서울 강남구
+Siat Gallery	s80	553791	306935	서울 광진구
+Singsadong Gangnamgu, Seoul	f60	552173	303462	서울 강남구
+Sinpungnu Gate	s70	528189	301437	경기 수원
+Sinsagol Gamjatang	f70	551074	305537	서울 강남구
+Six Gallery at Comme des Garçons	s70	553820	300165	서울 용산구
+Sky Garden, G-Tower, Songdo	h80	539612	263421	인천 연수구
+Soar Gallery	s60	307575	295940	전남 화순
+Soho Gallery Cafe	c80	504567	315409	경기 안성
+Soju & Beer Garden City	f60	483140	313460	충남 천안
+Songdo galbi	f60	522373	307117	경기 화성
+Sophis Gallery	s50	549642	304099	서울 강남구
+Souimun Gate	s60	556228	297169	서울 중구
+Sounds Coffee Premier Gangnam	c70	549497	302988	서울 강남구
+South Gate	s70	547334	318130	경기 광주
+Spirited Garden	s70	132571	225527	제주 서귀포
+Sports Game	s60	323110	508599	부산 금정구
+Spring Garden Seongsu 봄의정원 성수점	f70	554162	305822	서울 성동구
+Square Garden	f70	559354	333793	경기 남양주
+SsangHwa Gallery Cafe	c80	494508	305291	경기 평택
+Starbucks Sinsa Garosugil Branch	c50	551842	302301	서울 강남구
+Statue of Gangnam Style	s60	551222	306068	서울 강남구
+Stay Gangnam	h70	551774	301834	서울 서초구
+Stone Gangneung	f80	575209	489642	강원 강릉
+Studio DSP Gallery	s50	317960	507600	부산 부산진구
+Su Garden & Cafe	c50	336799	527004	부산
+Subtropical Garden	s70	138992	223836	제주
+Suncheon Bay Gardens	s70	292902	351099	전남 순천
+Suncheon Bay National Garden	s70	292955	350854	전남 순천
+Sunjeong Galbi	f70	553436	297454	서울 용산구
+Sunny Garden	f60	147265	248474	제주 서귀포
+Suppoment Gallery	s80	549772	299778	서울 서초구
+Sushi Maiu Gangnam CGV	f90	550191	302702	서울 강남구
+Suspension Bridge of Gamaksan Mt	s70	593731	294710	경기 파주
+THE GARDEN	c44	556999	300909	서울 중구
+THREE GATE	c60	310151	503603	부산 중구
+TWG Tea at Andaz Seoul Gangnam	c90	552526	302883	서울 강남구
+TWOSOME 2.0 Gangnam	c70	550412	302514	서울 강남구
+Taco Bell Gangnam	f50	550146	302698	서울 강남구
+Taehwagang National Garden	s70	354776	529621	울산 남구
+Tarot & Gallery, Cafe	f60	553454	298824	서울 용산구
+Tasty Garden	f70	385755	462487	대구 수성구
+The Botanic Garden	s50	399617	365424	전북 무주
+The Chae Gallery	h70	558280	297099	서울 종로구
+The Donated Collection Gallery	s70	552393	298106	서울 용산구
+The Gagopang-Jeju	h62	150337	251312	제주 서귀포
+The Gagopang-Jeju	h62	150970	252200	제주 서귀포
+The Garden Of Tolstoy	s70	555862	298934	서울 중구
+The Garden Terrace	f90	557075	297555	서울 종로구
+The Garden 더가든	f70	480640	315199	충남 천안
+The Gardener 더가드너	c90	533723	298056	경기 의왕
+The H Gallery	s50	551842	301949	서울 강남구
+The Lab Gangnam	c60	550746	302468	서울 강남구
+The National Folk Museum Gallery	s50	555806	298409	서울 중구
+The Ninth Gate	f90	556440	297970	서울 중구
+The Page Gallery	s90	554547	304282	서울 성동구
+The Sharp Gallery	s70	547515	310577	서울 강남구
+The Suncheon Bay National Garden	s70	543971	245593	인천 중구
+The k gallery	s50	557371	298396	서울 종로구
+Tongin Gallery	s80	557329	298599	서울 종로구
+Tool & The Gang 툴앤더갱	m50	150880	252168	제주 서귀포
+Traditional Liqour Gallery 전통주갤러리	s70	557843	298593	서울 종로구
+UM Gallery	s80	552179	302632	서울 강남구
+Uh Flat Signature Gangnam	h70	549833	303259	서울 강남구
+Uiri Gamjatang	f70	521571	310239	경기 화성
+Uncommon Gallery	s90	551317	305595	서울 강남구
+United Gallery	s90	550354	302807	서울 강남구
+Urban Garden	f60	555365	292604	서울 마포구
+Urban Garden	f80	383350	457767	대구 남구
+VOID Gallery 보이드 갤러리	s80	385647	459777	대구 중구
+Vegetable Garden 더조와서	c80	366083	458263	
+Vidi Gallery	s72	556039	298562	서울 중구
+Vidi Gallery	s80	561288	303031	서울 강북구
+Vidi Gallery	s82	556890	297701	서울 중구
+Vince Garage	f80	552395	285586	서울 양천구
+Vivian Choi Gallery	s80	552630	304948	서울 강남구
+Wae Ga 외가	f70	383707	520924	경북 경주
+Warehouse 43 Gangnam Branch	f90	549525	302926	서울 강남구
+Warung Garuda Ansan	f82	532360	282201	경기 안산
+Warung Garuda Ansan	f82	532900	278922	경기 안산
+White K gallery	s70	560516	289243	경기 고양
+White Wine Garage	f90	552328	304703	서울 강남구
+Whitestone Gallery Korea	s80	555886	299989	서울 중구
+Wild Garden	s70	566159	352312	경기 가평
+Wine Gallery	m70	551222	309761	서울 송파구
+Wingstop Gangnam	f90	550338	302576	서울 강남구
+Winter Garden	s50	132523	284494	제주 서귀포
+Witch Garden	f90	557081	298314	서울 종로구
+Won ga	f70	500602	296448	경기 평택
+Wondang Gamjatang	f80	556457	298314	서울 중구
+Woo Jeonok Ganjang Gejang	f70	530853	300413	경기 수원
+Woori Garden 牛里	f70	556109	298605	서울 중구
+Wooson gallery	s90	386324	459731	대구 중구
+YJ Gallery Cafe	c70	556532	292203	서울 마포구
+YaKorea Hostel Gangnam	h80	550455	304369	서울 강남구
+Yanggu, Gangwon	s70	610806	398945	강원 양구
+Yeemock Gallery 이목갤러리	m80	551805	291439	서울 영등포구
+Yeemock Gallery 이목갤러리	m80	556680	298138	서울 종로구
+Yeomiji Botanical Garden	s90	125263	241438	제주 서귀포
+Yeon Art Of Gallery	s70	465094	444706	서울 중구
+Yido Gallery	s70	558319	298531	서울 종로구
+Yonsei University Main Gate	s70	527667	390661	강원 원주
+Yoogane Chicken Galbi	f70	556324	298350	서울 중구
+Yoogane Chicken Galbi	f90	555470	292264	서울 마포구
+Yoogane Chicken Gallbi	f70	316219	515984	부산 해운대구
+Yoon's Color Drama Gallery	s60	555006	292373	서울 마포구
+Yusung Garden	f80	401196	276162	전북 군산
+gabayoga	c80	567684	281293	경기 고양
+gachi	m6x	553513	306046	서울 성동구
+gagabar	f80	555886	299989	서울 중구
+galbitdae	f60	575553	489605	강원 강릉
+gallery PORTFOLIO	s90	557889	298219	서울 종로구
+gamabusan	c60	318579	520959	부산 해운대구
+gamegol food	f50	568762	320348	경기 남양주
+gangnamcommune	s90	549212	304191	서울 강남구
+garage	m85	550613	306586	서울 강남구
+gardenhan	f70	555559	307586	서울 광진구
+garret	c70	548638	303590	서울 강남구
+green gables 그린게이블스	f70	314838	284759	광주 서구
+jeju gaia hotel	h80	148944	249062	제주 청주
+js garden	f94	550347	304153	서울 강남구
+js garden	f94	552191	303640	서울 강남구
+js garden	f94	552856	303502	서울 강남구
+manoffin gallery	f70	557105	300848	서울 종로구
+nook gallery	s90	561364	297640	서울 종로구
+nuri gamja tang	f50	314891	511338	부산 수영구
+oneinamillion gangnam	c50	549933	302874	서울 강남구
+spicy beef galbizzim	f50	555578	292396	서울 마포구
+the gallerria	m70	552813	304017	서울 강남구
+voco Seoul Gangnam, an IHG Hotel	h82	551843	304795	서울 강남구
+voco Seoul Gangnam, an IHG Hotel	h92	551790	302438	서울 강남구
+ぶた Gangster	f70	315329	506223	부산 부산진구
+韓國仁川機場gate124hello Kitty機	t70	545486	244338	인천 중구
+가뉴 GaNeu	f80	462391	342930	충북 청주
+가야호텔 Gaya Hotel	h90	394682	423482	경북 성주
+가평레일바이크 Gapyeong Rail Bike	s70	582890	351594	경기 가평
+강만장 Gangmanjang	c70	578163	228065	인천
+개나리 Gaenari	f80	552234	302668	서울 강남구
+개러지사운드 도곡 Garage Sound	f70	548539	304427	서울 강남구
+개정 Gaejeung Korean Cuisine	f50	386666	458857	대구 중구
+갤러리 몸 Gallery MoM	s50	555726	292249	서울 마포구
+갤러리 인덱스 GalleryIndex	s70	496162	305257	경기 평택
+갤러리아쉬 gallery aHsh	s60	578848	269761	경기 파주
+갤러리어스 Gallery Earth	s70	556247	299871	서울 중구
+갤러리헤세드 Gallery Hesed	s90	548421	304677	서울 강남구
+고량주관 종로 본점 Gaoliangjiuguan Jongno	f90	556861	298626	서울 중구
+공근혜갤러리 KONG gallery	s90	558272	298120	서울 종로구
+공탄 Korean BBQ & Premium Galbi	f80	540207	297448	경기 안양
+그린피그갈비 Green Pig Galbi	f90	317246	517402	부산 해운대구
+다이린 광안점 Dairin Gawnanlli	f50	315625	512124	부산 수영구
+담양갤러리, Damyang Gallery	c80	328063	295853	담양
+더 퀸스가든, the Queen's Garden	m60	547800	251489	인천 중구
+더샘, Garden	c70	384280	521200	경북 경주
+더스퀘어즈 갤러리 THE SQUARES gallery	s60	555953	294456	서울 마포구
+뙤미뜨레 Flower&Garden	m60	125337	255003	제주 서귀포
+마망갸또 Maman Gateau	f70	437496	338205	대전 유성구
+매드포갈릭 Mad for Garlic	f50	550319	295663	서울 동작구
+무신사개러지 musinsa garage	s80	555118	291972	서울 마포구
+백목가든 Baekmok Garden	f80	316411	511529	부산 수영구
+밸류호텔 강릉-Value Hotel Gangneung	h70	588925	482569	강원 강릉
+벌스가든 VER'S Garden	c90	556525	292055	서울 마포구
+벨라한 갤러리 Bella Han Gallery	s80	550304	304405	서울 강남구
+보드카페클루 board game cafe clue	c80	558685	291651	서울 서대문구
+생어거스틴 FIRST GARDEN	f70	550897	306098	서울 강남구
+샬롯정원, Charlotte Garden	s70	309783	503649	부산 중구
+서면 Garage	f60	315405	506071	부산 부산진구
+세븐게러지-Seven Garage	s70	353276	533114	울산 남구
+숲속정원 The forest garden	c62	565000	279999	경기 고양
+숲속정원 The forest garden	c62	566981	277748	경기 고양
+신림 GATE	f80	548149	292938	서울 관악구
+아쿠아갤러리 aqua gallery	s90	593349	478964	강원 양양
+압구정 Apgujung Gangnam Seoul Korea	f70	556826	297784	서울 중구
+오픈갤러리 Open Gallery	s80	554789	304414	서울 성동구
+용문장Dragon Gate Inn	s80	553611	296056	서울 용산구
+우마린 갤러리 Woo Marine Gallery	s70	315817	515060	부산 해운대구
+이수보드게임카페 Isu Board Game Cafe	c40	556890	297701	서울 중구
+이스틀리 Easterly garden cafe	c90	145618	290816	제주 서귀포
+인트로아 Inteu Roa Gallery Cafe	c70	526278	308727	경기 수원
+조선 갈비탕 Joseon Galbi-tang	f80	316612	513128	부산 해운대구
+주신당 강남 Zoosindang Gangnam	f80	549987	302776	서울 강남구
+쥬디스펜션&gallery	h70	149338	244186	제주
+지앤갤러리G&Gallery-울산	s80	358644	523067	울산 중구
+지지투갤러리 GG2 Gallery	s70	554752	304356	서울 성동구
+청주 The Garden	f70	463729	348979	충북 청주
+카페 게더 Caffe Gather	c90	557061	297240	서울 종로구
+피앤씨갤러리 PNC Gallery	s70	552775	304985	서울 강남구
+피앤씨갤러리 풍국창고 PNC Gallery warehouse	s80	386095	460390	대구 중구
+헤세의 정원 Hesse Garden	s90	571614	298035	경기 양주
+호수갤러리 Hosu Gallery	s70	565517	276910	경기 고양

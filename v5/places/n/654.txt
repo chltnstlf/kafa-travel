@@ -1,0 +1,9 @@
+Hotel U-Castle	h80	274781	364123	전남 여수
+The Beans By Ucc	c70	273036	374159	전남 여수
+UC PIZZA	f50	566045	276981	경기 고양
+Uchang Haejangguk	f70	520964	309693	경기 화성
+Uchon	f7x	527286	310978	경기 용인
+Ucl	f90	549730	302480	서울 서초구
+u can do eat	c70	560545	296612	서울 종로구
+urban 3am	f80	554861	292163	서울 마포구
+Ở Đâu Coffee	c94	557259	301072	서울 종로구

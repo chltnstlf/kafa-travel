@@ -1,0 +1,233 @@
+123 GELATO	f72	551894	297751	서울 용산구
+123 Gelato	f70	551408	310445	서울 송파구
+123 Gelato	f70	557057	300160	서울 종로구
+123 Gelato	f72	553762	300269	서울 용산구
+29펍 germany orthdox 5호점	f70	550052	302488	서울 강남구
+A.Ga Gelato	f72	554298	305509	서울 성동구
+Aga Gelato	f82	552170	302709	서울 강남구
+Alkimia Gelato Cafe	f70	553157	299731	서울 용산구
+Bamboo Forest, GeoJe Island	s70	296781	465043	경남 거제
+Bar Geranium	f90	552600	304080	서울 강남구
+Beer for Geeks	f50	553926	298762	서울 용산구
+Birthday Gelato	f70	551109	310747	서울 송파구
+Blue House Generations	f70	496323	305248	경기 평택
+Bravo Gelato	f80	151521	252962	제주 서귀포
+Burger Gee	f70	315351	506126	부산 부산진구
+Busan National Geopark of Korea	s70	305156	509013	부산 영도구
+Busan National Geopark of Korea	s70	310738	503692	부산 중구
+CHIARO Gelateria	f60	556721	296415	서울 중구
+Cafe GENTLADY	c70	554623	297845	서울 용산구
+Cafe Gem	c50	556088	297815	서울 중구
+Cafe Geuni	c80	463554	333871	충북 청주
+Caffé Pascucci Geumjeong station	c90	537144	294295	경기 안양
+Café Gelateria	c90	315518	513084	부산 수영구
+Coffee Geeks	c50	319578	507690	부산 연제구
+Creamilk Gelato	f90	559919	313776	경기 구리
+Dae Jang Geum Theme Park	s70	556641	299998	서울 중구
+Daemyung Resort Geoje 1408호	h70	284327	470263	경남 거제
+Daerah Geumsan	s70	410306	348888	충남 금산
+EXIT6 general store	m50	553035	297478	서울 용산구
+Essere Gelato	f90	556325	298682	서울 중구
+Flying Geckos	f60	497063	304079	경기 평택
+GEA ROCK	c60	575536	488189	강원 강릉
+GEEHEY	m60	387223	459705	대구 중구
+GEEK DAEGU	f70	387286	459945	대구 중구
+GENTZ BAKERY	f70	387764	462855	대구 동구
+Gagarin General Store	s70	549109	302238	서울 서초구
+Gallery Geof	s60	284926	459260	경남 거제
+GeaR9 PC방 압구정로데오	c60	555886	299989	서울 강남구
+Geather	m60	381827	472433	경북 경산
+Gebang Sikdang Seongsu	f70	554351	305798	서울 성동구
+Gee Hotel	h90	471568	343084	충북 청주
+Geehey	m90	385573	465037	대구 수성구
+Geekstar Pc	c70	555161	292339	서울 마포구
+Geisha Coffee	c70	440527	493075	서울 수영구
+Gejangmun Seongsu	f80	554360	305541	서울 성동구
+Gela, Eat	f70	555860	292384	서울 마포구
+Gelacio	f70	544761	245241	인천 중구
+Gelacio	f70	550242	302721	서울 강남구
+Gelateria DODO	f90	550733	310596	서울 송파구
+Gelateria Dangdo	f90	555641	290479	서울 마포구
+Gelateria Dodo	f62	552537	303238	서울 강남구
+Gelateria Dodo	f62	552541	303713	서울 강남구
+Gelateria Torre	f70	554530	298492	서울 용산구
+Gelateria l'Albero di Ginkgo	f70	555799	298142	서울 중구
+Gelati Gelati	f70	522551	312188	경기 용인
+Gelati Gelati	f70	554468	322354	경기 하남
+Gelati Gelati	f70	556125	282543	서울 강서구
+Gelati Gelati	f90	317048	512852	부산 해운대구
+Gelati Gelati	f90	387786	462849	대구 동구
+Gelati Gelati	f90	550320	300452	서울 서초구
+Gelati Gelati	f90	553478	299194	서울 용산구
+Gelatiani Cafe	f70	557207	297792	서울 종로구
+Gelato Boo	f70	316184	516050	부산 해운대구
+Gelato Shop Noveo	f70	398832	270933	전북 군산
+Gelato Tutti	f70	551174	309415	서울 송파구
+Gemstone	c70	331566	516911	부산 남구
+Genburger	f70	539665	264705	인천 연수구
+General Drink Shop	c80	552495	303693	서울 강남구
+General Store Cafe	c70	316106	518218	부산 해운대구
+General Yong Yong Maradowon	f70	555008	305184	서울 성동구
+Genius Coffee Bar	c80	554791	302142	서울 성동구
+Genki	f70	537005	272817	경기 시흥
+Genoa Cafe	c70	310047	502686	부산 중구
+Genten	f80	573857	304820	경기 의정부
+Gentle Bob	f70	552009	302351	서울 강남구
+Gentle Coffee	c90	548476	304491	서울 강남구
+Gentle Kitchen	f90	556640	291992	서울 마포구
+Gentle Lady Cupcake	f70	552163	302239	서울 강남구
+Gentle Monster	s90	555012	292004	서울 마포구
+Gentle Rain	c60	565181	269460	경기 김포
+Gentybnb	h70	556447	291926	서울 마포구
+Genuine Coffee House	c80	568100	278819	경기 고양
+Geobuksan	s60	538083	344640	경기 여주
+Geochang-gun	s70	368333	389999	경남 거창
+Geocheu	f50	556093	292527	서울 마포구
+Geodae Gomtang	f70	315772	515073	부산 해운대구
+Geojae Queen Cruise Resotel	h40	277671	464260	경남 거제
+Geoje Belvedere 거제 한화 벨버디어	h90	300761	471212	경남 거제
+Geoje ElcruLandmark	h80	288797	469134	경남 거제
+Geoje Island Hotel	h70	289116	469607	경남 거제
+Geoje Legend Hotel	h60	289208	469630	경남 거제
+Geoje Oasis Hotel	h80	288574	460386	경남 거제
+Geoje Ocean Hotel	h90	289069	469634	경남 거제
+Geoje Sea World	s90	283590	470158	경남 거제
+Geoje View Country Club	h80	288310	459061	경남 거제
+Geoje Windy Hill	s60	326292	486510	경남 김해
+Geojebusiness HOTEL	h80	288060	462099	경남 거제
+Geojin Sipilli Haesuyokjang	s50	644228	445503	강원 고성
+Geojin-Ri, Gangwondo,korea	f70	644681	446343	강원 고성
+Geolleung Royal Tombs	s70	521327	298770	경기 화성
+Geollyeongsan	s50	399083	451916	경북 칠곡
+Geolsoeoreum	s70	141500	250333	제주
+Geomdanigogae	s70	577389	327334	서울 마포구
+Geomdansan	s60	545860	318401	경기 성남
+Geomdansan	s70	552146	324727	경기 하남
+Geomeong Noodles	f80	124421	230441	제주 서귀포
+Geomeundeulmeogoreum	s70	136330	240576	
+Geomeunoreum	s60	144278	249806	제주 서귀포
+Geommelle Beach	s70	149721	296761	제주 서귀포
+Geomoktuwis-san	s50	447139	367972	충북 보은
+Geomukbawi-san	s60	528362	305805	경기 수원
+Geonbongnyeong	s50	640694	434888	
+Geonbongsa	s70	573340	408050	강원 홍천
+Geondal-san	s60	519105	292114	경기 화성
+Geondeulbawi Station	t70	385540	460000	대구 중구
+Geongbukgong Palace	f60	551502	301647	서울 강남구
+Geonine Gukbap	f70	496395	305763	경기 평택
+Geonji Mountain	s50	544751	373861	경기 양평
+Geonjisan	s50	552723	346861	경기 양평
+Geonjisan	s60	521000	334083	경기 이천
+Geonjisan	s60	558084	334389	경기 남양주
+George seoul	c80	554162	286377	서울 양천구
+George’s burger	f90	556116	301297	서울 중구
+Georinjogeunoreum	s70	135056	266277	
+GerHouse	f50	559148	305315	서울 동대문구
+German Cafe der Stuhl	c90	556953	293183	서울 마포구
+Get Some Coffee	c70	551266	310194	서울 송파구
+Get Some Coffee Downstairs	c80	550306	302726	서울 강남구
+Get Your Coffees	c70	561356	315472	경기 남양주
+Get back	c50	529595	303025	경기 수원
+Get it Coffee	c60	548839	299665	서울 서초구
+GetSome	f50	318215	289754	광주 북구
+Geullengom	f80	435731	335135	대전 유성구
+Geum San	s5x	275584	398639	경남 남해
+Geumbyeongsan	s70	581250	374528	
+Geumbyeongsan	s70	581500	287917	경기 파주
+Geumcheon-gu	s72	545186	290203	서울 금천구
+Geumcheon-gu	s72	545508	289799	서울 금천구
+Geumchon Station	t80	576574	277396	경기 파주
+Geumdaesan	s50	558362	321806	경기 남양주
+Geumgang Park	s80	322386	506348	부산 금정구
+Geumgangsan	f50	553054	300713	서울 용산구
+Geumgangsan Mountain	s60	321939	507616	부산 동래구
+Geumgangsan.Train restaurant	f70	658636	437521	강원 고성
+Geumgwanchong Tomb	s82	384137	520332	경북 경주
+Geumgwanchong Tomb	s92	384116	520908	경북 경주
+Geumhaksan	s70	618666	320083	강원 철원
+Geumhwabong	s50	597174	322587	경기 포천
+Geumjangdae Pavilion	s60	386057	520078	경북 경주
+Geumjeongheon	c80	558225	298367	서울 종로구
+Geumjeonsan	s60	292475	335013	순천
+Geumjin Harbor	s62	565479	505296	강원 강릉
+Geumjin Harbor	s72	565102	505036	강원 강릉
+Geummabong	s50	437167	377389	
+Geumneung Beach	s70	124408	256029	제주 서귀포
+Geumosan Park	s80	412138	432501	경북 구미
+Geumsan Gallery	s60	555930	298318	서울 중구
+Geumsan-gun	s70	410306	348888	충남 금산
+Geumseong Diary	h70	383609	521870	경북 경주
+Geumseong Supermarket	f70	557066	297597	서울 종로구
+Geumseong-dong	s70	325330	505601	부산 금정구
+Geumseonsa Mokjeonggul	s80	561950	295344	서울 종로구
+Geumsusan	s70	498379	425668	
+Geumsusan	s70	572917	375835	강원 홍천
+Geumto-san	s50	539388	309360	경기 성남
+Geumui-gogae	s50	547862	365833	경기 양평
+Geumwang-san	s50	546806	375637	경기 양평
+Geunje Bakery	f70	552649	292796	서울 영등포구
+Gimhae The Gentle Hotel	h50	324572	490688	경남 김해
+Girls Generation Hostel	h50	556613	299304	서울 중구
+Good Morning General Store	s80	559305	299697	서울 종로구
+HOTEL ALL GEOJE	h70	284036	469956	경남 거제
+Hanshin Pocha Geondae	f70	554154	306815	서울 광진구
+Hidden Gem	f50	323751	508535	부산 금정구
+Historic Park of Geoje POW Camp	s50	287582	462429	경남 거제
+Hotel Geumosan	h60	411021	430973	경북 구미
+Hotel Riviera Geoje	h80	281123	470472	경남 거제
+Il Gelato	f80	556812	300777	서울 중구
+Il re del gelato	f50	556857	300776	서울 중구
+Jang Geum I	c80	435930	333907	대전 유성구
+Jeul Geop So	f80	554165	296249	서울 용산구
+J레스토랑	f70	551187	310401	서울 송파구
+Kiki Gelato	f70	547724	297955	서울 동작구
+Ladies & Gentlemen	c50	325984	487243	경남 김해
+Ladies and Gentlemen	f80	554092	299315	서울 용산구
+Ladies and Gentlemen	f80	556890	297701	서울 중구
+Lotteria Homeplus Geoje Branch	f80	289106	461640	경남 거제
+MAMAN GELATO	f70	554292	305598	서울 성동구
+Maisan Geumdangsa	s60	375776	339761	전북 진안
+Massim Gelato	f70	556829	282691	서울 강서구
+Midnight Oil Geoje	f60	289017	469177	경남 거제
+Mooroo Gelato	f70	557440	299159	서울 종로구
+Mrs. Han's Ganjang Gejang	f70	549204	301006	서울 서초구
+Namsun Gejang	f70	539817	265194	인천 연수구
+Nc해운대 7층 앤티앤스 프레즐	c50	317043	517687	부산 해운대구
+OTTO GELATO	f70	527765	315353	경기 용인
+Okpo Gentleman bar	f80	289004	469103	경남 거제
+Orosi Gelato	f70	540151	310826	경기 성남
+Patata Gelato	f70	566572	275650	경기 고양
+QUESTO GELATO BAR	f70	554685	304710	서울 성동구
+Samsung Hotel Geoje	h80	289619	461231	경남 거제
+Samsungdigitalplaza GeomDan	s60	545892	268713	인천 미추홀구
+Scoops Gelato	f70	551955	293112	서울 영등포구
+Sip D 싶디 바	f80	556466	299296	서울 중구
+Sole Gelato	f80	315792	506355	부산 부산진구
+Sono Calm Geoje	h90	284346	470281	경남 거제
+Sushi Geoje	f80	286511	468972	경남 거제
+Uiseong Geopark	s70	435270	469700	경북 의성
+Vial Gelato	f40	537794	311532	경기 성남
+Warteg Gembul	f50	323513	488143	경남 김해
+Windy Hill, Geoje	s70	274081	466296	경남 거제
+Woo Jeonok Ganjang Gejang	f70	530853	300413	경기 수원
+You Are My Gelato	f70	551388	289546	서울 영등포구
+del gelateria	f60	549041	299344	서울 서초구
+gedung KBIZ anseong south korea	f80	498638	334455	경기 안성
+genco coffee	c70	383551	461565	대구 수성구
+geoje	f74	291114	461779	경남 거제
+geonhwisim	m50	410649	463320	군위
+geumharo653.1	c90	545376	290326	서울 금천구
+거북선 호텔 Geobukseon hotel	h72	282805	440499	경남 통영
+거북선 호텔 Geobukseon hotel	h82	283204	440643	경남 통영
+경주자연향기펜션 jypension, Geongju city	h70	417905	439767	서울 중구
+꽃쟁반	m50	461225	346667	충북 청주
+미실란 밥cafe 반하다	c80	328080	329252	전남 곡성
+오네뜨장-Honnêtes Gens	f80	552604	304121	서울 강남구
+이마트본사 7층 사내식당	f60	554014	305295	서울 성동구
+잼짐 GEM GYM	s90	550099	301167	서울 서초구
+젤라또와 Gelatowa	f70	434936	338940	대전 서구
+젬스테이 Gemstay	h60	315937	506080	부산 부산진구
+지이즈,geez	c80	383722	457816	대구 남구
+카페긱 Geek	c72	395975	271660	전북 군산
+카페긱 Geek	c72	397216	274339	전북 군산
+해방촌 칵테일바 Genie Pub	f90	554178	298714	서울 용산구

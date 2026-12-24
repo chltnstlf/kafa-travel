@@ -1,0 +1,3 @@
+Bokgyesan	s50	620166	350102
+Daeseongsan	s50	623083	354278
+Jeolgolgogae	s70	621805	353861

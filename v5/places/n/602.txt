@@ -1,0 +1,134 @@
+Big smile Coffee	f50	548386	274512	인천 부평구
+Black Smith Coffee	c70	553424	306697	서울 광진구
+Bread Baker Smith	c60	558775	298159	서울 종로구
+Cafe Sming Studio	c70	554126	304630	서울 성동구
+Cafe smalltalk	c70	387179	459145	대구 대구
+Coffee Smith	c70	554596	304169	서울 성동구
+Coffee Smith	c74	549725	303216	서울 강남구
+Coffee Smith	c82	315089	511622	부산 수영구
+Coffee Smith	c92	382602	461857	대구 수성구
+Coffee Smith	f50	405599	537769	경북 포항
+Dutum 1Kg	f60	532218	310950	경기 용인
+Hammer Smith Coffee	c70	553010	292201	서울 영등포구
+Hammer Smith Coffee	c72	552629	302788	서울 강남구
+Hotel Smith	h60	322763	488177	경남 김해
+Jimmie's Smokehouse	f90	557549	299139	서울 종로구
+J분식	f50	560632	292165	서울 은평구
+Lazy Small	c70	384168	520782	경북 경주
+Lotte World Mall Smoking Room	m70	551304	310432	서울 송파구
+Manila Smoke	f70	551498	289484	서울 영등포구
+Manimal Smokehouse	f90	553451	298843	서울 용산구
+Pearl Smack	f70	556179	301893	서울 중구
+Pearl Smack Coffee	c50	523499	318848	경기 용인
+Pearl Smack Coffee	c70	555257	315497	서울 강동구
+Pippi's Small Cottage	h80	124069	238518	제주 서귀포
+RUSTIC SMOKE HOUSE	f70	532125	311231	경기 용인
+Red Smoke House	f70	564913	267107	경기 김포
+S'more Market	m70	557901	298238	서울 종로구
+S-MANIA SEONGSU	m70	554268	305844	서울 성동구
+S-Market 용인점	m50	523610	320100	경기 용인
+S.M.Entertainment 청담사옥 옥상	s70	552800	305086	서울 강남구
+SM Boutique Hotel	h80	556674	305353	서울 동대문구
+SM C&C	s70	554437	304433	서울 성동구
+SM Dutyfree	m70	545225	245161	인천 중구
+SM Ent. Communication Center	s80	551805	305086	서울 강남구
+SM coffee	c70	550060	303249	서울 강남구
+SM 당구랑탁구랑	f60	315328	285038	광주 서구
+SM 리조트	h80	355387	506678	울산
+SMASH BURGER 738	f70	435498	336056	대전 유성구
+SMASH BURGER by burger beit	f70	435566	335903	대전 서구
+SMASS	m50	546751	281583	경기 부천
+SMG Goods Store	m70	315297	505969	부산 부산진구
+SMG굿즈스토어 대구동성로스파크점	m70	386874	459862	대구 중구
+SMI espresso	c70	313925	292326	광주 동구
+SML	f50	555763	291425	서울 마포구
+SMP studio gangnam	s60	549273	303934	서울 강남구
+SMRUVILL	h70	579936	353053	강원 춘천
+SMT China Room	f90	552893	299331	서울 용산구
+SMT China Room Cheongdam	f80	552529	305084	서울 강남구
+SMT Korea Room	f90	552543	305203	서울 강남구
+SMT Lounge The Hyundai Seoul	f90	552642	292805	서울 영등포구
+SMTF	s70	551483	301598	서울 강남구
+SMTOWN Coex Artium	s80	550986	306171	서울 강남구
+SM면세점	m70	557201	298408	서울 종로구
+SM새마을 구판장	m70	553396	308036	서울 광진구
+SM새마을구판장	m80	556890	297701	서울 중구
+Salted Smoke	f70	554610	297440	서울 용산구
+Sm Town & Store	m80	550993	306118	서울 강남구
+Smacheondong Recreation Area	s50	586722	369305	강원 춘천
+Smakchangwon	f50	322715	467811	경남 창원
+Small Batch	c70	552721	291775	서울 영등포구
+Small Batch Seoul	c70	552606	303406	서울 강남구
+Small Big	f80	555345	291711	서울 마포구
+Small But Great	c50	547047	293449	서울 관악구
+Small Cheese Box	f70	552280	302600	서울 강남구
+Small Glass Texture	c60	554648	306536	서울 광진구
+Small Good Coffee	c82	556690	298198	서울 중구
+Small Good Coffee Flagship Store	c80	556276	297829	서울 중구
+Small House Big Door	h80	556691	298195	서울 중구
+Small Spicy Olive	f80	555809	282951	서울 강서구
+Small Talk	f70	552902	289737	서울 영등포구
+Small Talk Coffee	c70	550469	304405	서울 강남구
+Small dish big show	f50	552183	302116	서울 강남구
+Smallglass Small Lounge	f90	554233	304943	서울 성동구
+Smallpantry	f70	353999	533010	울산 남구
+Smalls	f80	553442	298870	서울 용산구
+Smalls Record Bar	f90	387183	459765	대구 중구
+Smalltowncoffee	c80	476329	308687	충남 아산
+Smart Bay	s90	536864	293499	경기 군포
+Smash Cheese Burger	f70	550099	303439	서울 강남구
+Smeltz	c90	536032	315836	경기 성남
+Smile	f80	552147	292963	서울 영등포구
+Smile Cafe	f90	435408	343368	대전 동구
+Smile House	c70	564388	310931	경기 구리
+Smilow	f80	481194	313361	충남 천안
+Smith Barney	c80	547451	304076	서울 서초구
+Smith meat & salad 간석점	f50	545594	272317	인천 남동구
+Smith&Wollensky	f90	553409	300839	서울 용산구
+Smith's Chicken	f70	386604	459750	대구 중구
+Smma Academy	s60	551163	302816	서울 강남구
+Smoke	f8x	547271	262288	인천 중구
+Smokehouse Gueok	f80	127078	227839	제주 서귀포
+Smokehouse512 스모크하우스512	f70	529268	305065	경기 수원
+Smoking Area	m60	549806	286708	서울 구로구
+Smoking Zone	m70	606540	331475	경기 포천
+Smokypurple	f80	555761	293484	서울 서대문구
+Smoothie King	c50	556180	298460	서울 중구
+Smoothie King	c60	150767	249192	제주 여수
+Smoothie King	c70	387894	462775	대구 동구
+Smoothie King	c70	479588	312723	충남 천안
+Smoothie King	c70	547900	311892	서울 송파구
+Smoothie King	c70	551146	309843	서울 송파구
+Smoothie King	c70	551860	290355	서울 영등포구
+Smoothie King	c70	569469	276244	경기 고양
+Smore	f62	553551	297221	서울 용산구
+Sms Residence. Babcock Tower Ulsan	s70	349077	542701	울산 동구
+Smt 서울 플레이그라운드	f80	552534	305204	서울 강남구
+Smtown Cafe	c80	551802	305087	서울 강남구
+Sm마트	m70	310577	290604	광주 남구
+Sm멀티짐	s70	500460	310361	경기 평택
+Sm호프	f70	435149	342738	대전 동구
+Sweet Smelling Flower	m50	550686	303784	서울 강남구
+Sweet Smelling Flower	m50	556890	297701	서울 중구
+Sâm Hàn Quốc	f70	555449	307715	서울 광진구
+Sämcheöndong	s70	558355	298122	서울 종로구
+Sŏm-jae	s40	509667	410500	제천
+To Go Smoky House	f80	565000	279999	경기 고양
+UJ Smokehouse	f90	288882	469408	경남 거제
+UJ Smokehouse Pyeongtaek	f80	500097	311144	경기 평택
+UJ Smokehouse Pyeongtaek	f90	495913	304234	경기 평택
+coffee smith 커피스미스	c50	379880	454931	대구 달서구
+coffee smith 커피스미스	c50	384469	461279	대구 수성구
+coffee&smoothie	c70	564502	368267	강원 홍천
+small	c5x	394602	491921	경북 영천
+smalleater	c70	554614	297890	서울 용산구
+smallthings.cafe	c50	593105	306187	경기 동두천
+smallthings.cafe	c60	589178	305887	경기 동두천
+smile	f60	561351	307712	서울 중랑구
+smoke.house.kk	f80	589785	282023	경기 파주
+sm모텔	s62	551903	511700	강원 동해
+sm모텔	s62	552076	511460	강원 동해
+스모키베어 금정역 Smokeybear grill&bar	f60	537203	294292	경기 군포
+스몰원더스 Small Wonders	c50	548966	301259	서울 서초구
+요넥스 대리점 Sm스포츠	s60	308926	489957	부산 강서구
+한판하이소 1kg	f50	534259	293805	경기 군포

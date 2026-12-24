@@ -1,0 +1,500 @@
+051 우리동네	f60	316051	515432	부산 해운대구
+051제비둥지	f50	585813	278419	경기 파주
+052buddy	c50	355326	531742	울산 중구
+05식당	f80	548710	289451	서울 구로구
+1984 in the pub	f80	618777	459229	강원 속초
+52nd street pub	f80	556041	292281	서울 마포구
+7BRAU PUB	f90	551352	310363	서울 송파구
+86 Pub	f70	547880	295247	서울 관악구
+A Pub	f62	555654	292749	서울 마포구
+A33 Cafe&Pub	f60	436111	334936	대전 유성구
+ARA Beer Pub	f70	553955	296590	서울 용산구
+Alabama Pub	f70	315600	514692	부산 해운대구
+Amber PureHill Hotels & Resorts	s80	142650	248731	제주
+Amby's Filipino Restaurant and Pub	f90	311536	503913	부산 동구
+Andong Punggyeong Guesthouse	h70	457843	468046	경북 안동
+Ann Pizza Pub	f70	550704	295934	서울 동작구
+Aqua Duck Pizza Pub	f90	556641	304298	서울 성동구
+Asap Pizza&pub	f70	555718	302611	서울 성동구
+Avenuel Purple	f70	551122	309818	서울 송파구
+Awesome Groove Pub	f80	547761	303977	서울 서초구
+BALI BAM pub	f70	403291	538042	경북 포항
+Baby Pumpkin	f70	552415	296440	서울 용산구
+Bada Punggyeong	f80	151628	250695	제주 서귀포
+Banana Pocha PUB	f60	326707	508988	부산 금정구
+Bangkok Pub	f80	573758	303764	경기 의정부
+Bankers Irish Pub	f50	289431	461399	경남 거제
+Bar Pulse	f70	551957	302990	서울 강남구
+Bear Paw Sports Pub and Grill	f90	495858	304374	경기 평택
+Bona Pub	f70	537901	263629	인천 연수구
+Bonny's Pizza Pub	f70	550604	309885	서울 송파구
+Bonny's Pub	f90	554115	298692	서울 용산구
+Boozy Cat Pub & Taphouse	f60	551960	302374	서울 강남구
+Bronsis Coffee and Pub	c80	556137	292637	서울 마포구
+Bunsik Pumda	f70	526432	302966	경기 수원
+Burger & Pub	f70	581213	489837	강원 강릉
+CENTRAL Chinese pub	f50	553684	300002	서울 용산구
+CHANG GO Jazz PUB	s90	549484	272337	인천 부평구
+COBA Pub	f70	151018	248219	제주 여수
+CUP pubcafe	f70	531085	282860	경기 안산
+CZECH PUB NA ZDRAVI	f70	550014	302769	서울 강남구
+Cafe & Pub	c6x	533293	286391	경기 안산
+Cafe 051	c60	315246	505981	부산 부산진구
+Cafe 051	c70	315502	513065	부산 수영구
+Cafe 051	c70	324046	465270	경남 창원
+Cafe 051 Yeouido station	c90	552136	292498	서울 영등포구
+Cafe the Puzzle	c90	555576	294597	서울 마포구
+Cheers Premium Res Pub	f50	520775	306392	경기 화성
+Chicago Pizza & Pub	f70	536999	310604	경기 성남
+Chill Pub	f80	556330	292609	서울 마포구
+Chimney Pub	f70	557671	297418	서울 종로구
+Cocky Pub	f50	315202	511718	부산 수영구
+Cocky Pub Hongdae	f80	555209	292289	서울 마포구
+Cocky Pub Ingye	f50	526429	303106	경기 수원
+Corner Pub	f8x	555141	292234	서울 마포구
+DJ Remix Pub & Bar 1987	f60	477939	246348	충남 서산
+Daegu Bar GOGO PUB	f70	386782	459902	대구 중구
+Dalmaji Pub	f70	520418	305275	경기 화성
+Dalpub Oak Grill + Pub	f90	551759	310337	서울 송파구
+Dangerous Sports Pub&Grill	f80	497239	393446	충북 충주
+Denver's PUB	f60	556074	296377	서울 중구
+Detox & Dessert Pumpkin	c70	556791	297587	서울 중구
+Dom Pub & Bar	f80	551043	305759	서울 강남구
+Dream Pub	f70	533208	393146	강원 원주
+Ellui Pizza and Pub	f80	554161	307054	서울 광진구
+Eric's Pub	f90	536545	310637	경기 성남
+Eurus Pub	f60	353787	533659	울산 남구
+Fasho Pub & Grill	f60	557151	298904	서울 종로구
+Fiddlers' Pub	f90	525236	307594	경기 수원
+Fine public art	s80	557653	298941	서울 종로구
+First Responders Irish Pub	f80	508108	305352	경기 평택
+Foodies’ Pub Beer & Chips	f80	546754	243588	인천 중구
+Fortune Chicken & Pub	f50	531672	282443	경기 안산
+Friends mongolian live pub	f70	546135	270898	인천 남동구
+Frozen Pupu	c80	551246	301887	서울 서초구
+Fun and Pub	m70	550353	305109	서울 강남구
+Funky Clover,American Diner&Pub	f80	315467	506298	부산 부산진구
+G2 Pub and Bar	f90	508094	305177	경기 평택
+GOGO Cabaret pub 고고카바레	f60	383582	455526	대구 달서구
+Gallery Pub	f50	288060	462099	경남 거제
+Gang's Pub	f50	560317	304067	서울 성북구
+Gato Rothko PUB	f60	323511	508912	부산 금정구
+Global Pub Monster	f90	322275	467719	경남 창원
+Gogos Pub & Izakaya	f50	551061	303273	서울 강남구
+Gold Pub	f50	403220	536500	경북 포항
+Goose Island Pub	f70	552084	302374	서울 강남구
+Grill&Pub OZ	f50	553437	298819	서울 용산구
+HUMER PUB	f60	558238	299953	서울 종로구
+Ha.b.b pub-하비비펍	f60	295110	348801	전남 순천
+Hearthstone Taphouse gastro pub	f50	553855	298736	서울 용산구
+Hee’s Pub	f70	557388	299246	서울 종로구
+Heimish Cafe and Pub	c80	556171	292555	서울 마포구
+Hello Pub	f60	315541	506014	부산 부산진구
+Higheast Cafe & Pub	f70	573492	303708	경기 의정부
+Hip Pub	f50	435074	337608	대전 서구
+I Love Puppy	c70	520952	305965	경기 화성
+ING Terrace Pub	f90	552644	303649	서울 강남구
+Iksan Public Stadium	h50	392287	294704	전북 익산
+Inno Hostel & Pub Lounge Hongdae	h90	555365	291425	서울 마포구
+International Pub Changwon	f90	322004	467613	경남 창원
+Iron Pub	f80	550288	298590	서울 서초구
+JJ Pub	f70	528808	305730	경기 수원
+JR Pub	f70	553399	299371	서울 용산구
+Jack Pub	f80	509186	345367	서울 강남구
+Japanese Dining Pub Ken Ken	f50	556759	297897	서울 중구
+Japanese Pub 담화	f80	559617	308813	서울 중랑구
+Jeonju Pungnammun	s90	381383	314757	전북 전주
+Jerry's Pub	f90	124317	256385	제주 서귀포
+Joy Pub	f70	553986	294353	서울 마포구
+K Pub 스테이크&치킨	f60	556455	298363	서울 중구
+KOS PUB	f90	403828	536524	경북 포항
+Kaka's PUB	f50	314568	291747	광주 동구
+Kathy Pub	f90	550391	302554	서울 강남구
+Ken N Min Pub	f72	550326	277795	경기 부천
+Ken N Min Pub	f82	549890	278301	경기 부천
+King Pub	f70	553388	299554	서울 용산구
+King's PUB	f60	314081	279501	광주 광산구
+Kingkong Pub	f70	555515	292310	서울 마포구
+Kkoji Pub	f60	555951	304054	서울 성동구
+Korean dinning & pub Yangsim	f70	524666	305926	경기 수원
+Le Blanc New Zealand Dining Pub	f50	553486	299194	서울 용산구
+Leon's Pub	f80	547104	289632	서울 금천구
+Lobster Public Lounge	f70	539178	264473	인천 연수구
+Lotte Hotel, Pusan, Korea	h50	320656	507899	부산 동래구
+Louis' Pizza Pub	f80	495929	304373	경기 평택
+Lounge 05	f80	596791	357906	강원 춘천
+Luxe Pub	f80	143953	227793	제주
+MGM Casino & Magic Pub	f60	310280	504000	부산 중구
+MGM Casino & Magic Pub	f60	315231	505798	부산 부산진구
+MUjUR Pub & Restaurant	f60	322225	467783	경남 창원
+Mafia Pizza&Pub	f60	548448	289968	서울 구로구
+Malty’s Brew Pub	f50	567429	278690	경기 고양
+MapieCafe&Pub	c60	507916	305115	경기 평택
+Mini Pub 충북혁신도시점	f80	492760	368800	충북 음성
+Monster PUB & DART	f90	386783	459795	대구 중구
+Moon's Pub	f90	532117	310969	경기 용인
+Mr. Chang Pub and Restaurant	f80	275475	245380	전남 영암
+Muddy Murphy's Irish Pub	f90	508145	305140	경기 평택
+Music Pub 풍경마루	f60	279201	237535	전남 목포
+My Little Veggie Pub	f70	146107	293356	제주 서귀포
+Myeongdong Pub	f70	556526	298399	서울 중구
+NEMO pub	f70	387030	459100	대구 중구
+NEO PUB	f90	548534	280733	경기 부천
+Nada Dining Pub	f90	310048	502898	부산 중구
+Namyoung Publisher	c70	554216	297374	서울 용산구
+New Orleans Lounge & Pub	f90	385391	520565	경북 경주
+Niner Pub 나이너펍	f70	553895	312703	서울 강동구
+No Public	f70	552169	302322	서울 강남구
+Noosa pub	f80	561991	291798	서울 은평구
+O'Malley's Pub	f70	544391	270317	인천 남동구
+O. Q Irish Pub	f50	551454	310922	서울 송파구
+Offline Company Cafe and Pub	c70	559166	294093	서울 서대문구
+Olbbaemi Brew Pub	f80	544617	270304	인천 남동구
+Owl Korean Pub	f70	551035	308220	서울 송파구
+P'ungmun-gol	s50	511084	526556	삼척
+PASSE PUB	f70	355866	534367	울산 중구
+POP Pub and Lounge	f70	551794	302133	서울 강남구
+PROUD Backbone Pub	f70	548864	268212	인천 서구
+PU Village	h80	384280	521200	경북 경주
+PUB The PARK	f50	550369	276093	경기 부천
+PUB 정	f70	547321	304752	서울 서초구
+PUB210	f80	538412	312176	경기 성남
+PUB41	f50	302215	279074	전남 나주
+PUBLIQUE Underground Factory	f70	554537	293243	서울 마포구
+PUBPIMC	f50	530901	285182	경기 안산
+PUB섬노예	f70	152320	285589	제주
+PUDAGI	f70	547734	295924	서울 관악구
+PUDAGI 푸다기	f70	558459	300099	서울 종로구
+PUDDLE HOUSE	c70	539310	327882	경기 광주
+PUNCH Seoul	f80	553412	299207	서울 용산구
+PUNGAK Myeong-Dong	f70	556308	298477	서울 중구
+PUNJU	f90	548271	312661	서울 송파구
+PUOS	f90	552878	303272	서울 강남구
+PURADAK CHICKEN	f70	554995	303104	서울 성동구
+PUSH COFFEE EULJI	c70	556539	299477	서울 중구
+PUSH coffee	c90	555230	309129	서울 광진구
+PUSIL 부산	f80	314677	511152	부산 수영구
+PUZZIT	f70	554630	319457	경기 하남
+Pasta and Pub	f40	545141	265705	인천 미추홀구
+Peter's Pub	f90	316343	516228	부산 해운대구
+Phillies Pub	f72	553399	298943	서울 용산구
+Phillies Pub	f92	554191	298717	서울 용산구
+Pop and Pub	f80	539546	264871	인천 연수구
+Prost Pub & Grill	f90	553506	299364	서울 용산구
+Pu;Ul Party	f50	553990	305619	서울 성동구
+Pua-san	s60	523222	315501	경기 용인
+Pub	f69	554738	295306	서울 마포구
+Pub & Grill Praha	f70	553492	299191	서울 용산구
+Pub 210	f90	496045	304471	경기 평택
+Pub 34th	f70	556280	292579	서울 마포구
+Pub Cozy	f70	314673	511381	부산 수영구
+Pub Flat	f70	383819	520989	경북 경주
+Pub For You	f90	538456	312136	경기 성남
+Pub Grizzly	f90	384327	312749	전북 전주
+Pub Island	f70	553860	308662	서울 광진구
+Pub Jack501	f90	322846	508784	부산 금정구
+Pub Jack501	m70	315127	511610	부산 수영구
+Pub Pimc	f52	552397	287706	서울 양천구
+Pub Pimc	f72	552635	286156	서울 양천구
+Pub PlayMonkey	c70	557038	300386	서울 종로구
+Pub Rookie	f60	531059	282921	경기 안산
+Pub Stage	f50	293960	369601	전남 광양
+Pub Whitney	c70	551071	308118	서울 송파구
+Pub and Grill	f70	551358	310420	서울 송파구
+Pub 보배	f70	151612	252465	제주 서귀포
+Pub&Lounge Fifty	f50	556792	297684	서울 종로구
+PubDiDiDa	f90	320945	500738	부산 북구
+PubQ	f80	587357	374409	강원 춘천
+Public	f9x	125117	242715	제주 서귀포
+Public Chocolatory	f80	585375	374740	강원 춘천
+Public Dowon	f80	557421	299204	서울 종로구
+Public Garage	f80	319350	412127	경남 진주
+Public Garden	c70	556964	299970	서울 종로구
+Public Mention	c70	567116	274840	경기 고양
+Public Mention	f70	554302	297338	서울 용산구
+Public Walkway	s70	550902	299880	서울 서초구
+Publico Hotel	h50	125284	250707	제주 서귀포
+Publico Taco	f90	547765	295822	서울 관악구
+Publyck 퍼블릭	f80	555041	292165	서울 마포구
+Pubpm6	f50	385374	461558	대구 수성구
+Puccafe	c60	550869	304334	서울 강남구
+Puccini Ristorante Italiano	f70	538984	308488	경기 성남
+Pudae-ak	s50	144639	270833	제주
+Puerco BBQ	f70	556542	282517	서울 강서구
+Puff	f72	315353	506242	부산 부산진구
+Puff Choux	f90	331947	294487	전남 담양
+Puff Cigar Bar	f70	538993	308444	경기 성남
+Puff Out	c90	554136	305851	서울 성동구
+Puff Room	c70	552394	304614	서울 강남구
+Puff Room & Melting Shop	f70	557107	297887	서울 종로구
+Puffbakery	f90	315359	506248	부산 부산진구
+Pugu Haesuyokchang	s40	509777	538000	경북 울진
+Puhŭng-san	s70	213583	265944	전남 완도
+Puhŭng-san	s70	336500	438056	
+Puindang	s40	311334	481500	경남 창원
+Pujok-san	s60	535583	355724	경기 여주
+Pujuok	f70	552363	312965	서울 강동구
+Puk-pawi	s40	216334	252943	
+Puk-san	s50	420862	426334	경북 구미
+Puk-san	s70	478083	538139	
+Pukpyong-san	s60	282251	465694	경남 거제
+Puktong-san	s50	476834	267138	충남 예산
+Puktu-san	s50	377710	416407	
+Pul 풀 발효부엌	f70	555502	290517	서울 마포구
+Pul-chae	s70	372166	314583	전북 전주
+Pulamsan	s50	305056	372667	경남 광양
+Pulau Jeju	s72	136556	252806	제주 서귀포
+Pulau Jeju	s72	136667	253334	제주 서귀포
+Pulgŭn-orŭm	s70	149361	259112	제주
+Pulk'andi-orum	s50	139722	259196	
+Pullim	c70	552164	302643	서울 강남구
+Pullman Ambassador Seoul Eastpole	h90	553743	308818	서울 광진구
+Pullman Lobby Lounge in Korea	f60	323974	465513	경남 창원
+Pullo-san	s50	505000	280055	경기 화성
+Pullong-san	s50	492666	237584	서산
+Pulmosan	s50	316723	473861	경남 창원
+Pulpoksan	s50	284695	448972	경남 거제
+Pulse	f70	554593	291509	서울 마포구
+Pultang-gol	s70	403666	371583	
+Pultang-san	s70	276639	238389	전남 영암
+Pultang-san	s70	373722	422639	
+Pultang-san	s70	384209	439845	
+Pultang-san	s70	390119	360335	
+Pultang-san	s70	482917	220305	충남 태안
+Puma kids	m70	560847	302909	서울 성북구
+Pumda	c80	478170	245200	충남 서산
+Pumpkin Bone Restaurant	f50	316733	513248	부산 해운대구
+Pumpkin Korean BBQ	f50	553405	300620	서울 용산구
+Pumpkin Train	c70	555356	296964	서울 용산구
+Pun'gol-san	s50	445612	365555	
+Pune	f70	556856	293200	서울 마포구
+Punjab Changwon Halal Restaurant	f90	322259	467664	경남 창원
+Punji-gogae	s40	534638	373445	여주
+Punjok-san	s50	309862	292000	광주 남구
+Punori-gogae	s50	559944	245833	인천
+Punt'ŏgol-gogae	s60	456501	352723	충북 청주
+Puntahouse	c80	552383	318745	경기 하남
+Punto 9	f50	553604	299931	서울 용산구
+Punto Blu Seoul	s80	554311	306390	서울 광진구
+Puong-san	s50	290194	208305	
+Puos	f70	549558	301908	서울 서초구
+Puppyworldjeju	s70	141229	239291	제주
+Pupus	f50	552114	303513	서울 강남구
+Pura Vida	c70	540156	297662	경기 안양
+Puradak	f60	433517	338403	대전 서구
+Puradak	f72	555002	293511	서울 마포구
+Puradak	f92	315700	514959	부산 해운대구
+Puradak Chicken	f70	316503	516930	부산 해운대구
+Puradak Chicken	f70	555490	292306	서울 마포구
+Puradak Chicken	f70	572823	311043	경기 의정부
+Puradak Chicken	f72	148548	248483	제주 서귀포
+Puradak Chicken	f72	149191	248785	제주 가시버
+Puradak Chicken	f90	315174	466280	경남 창원
+Pural-san	s50	496362	275778	충남 당진
+Pure over	f90	322713	487838	경남 김해
+Purearena 퓨어아레나	c52	554539	297190	서울 용산구
+Purearena 퓨어아레나	c52	557041	297906	서울 종로구
+Pureun Arboretum	s50	548399	282560	서울 구로구
+Pureunsan	s40	524945	372612	경기 여주
+Puritycafe7X7Kr	f90	324673	521386	부산
+Purpapa	c70	385868	462470	대구 수성구
+Purpapa	c70	548136	314271	서울 송파구
+Purple Wine Cellar	m90	555423	292344	서울 마포구
+Purung-nyong	s50	319362	502555	부산 부산진구
+Pusan Airport	t70	317083	512861	부산 해운대구
+Pusan Inn	h80	311642	504176	부산 동구
+Pusan International Airport	t72	317320	494733	부산 강서구
+Pusan International Airport	t72	317945	493833	부산 강서구
+Pusan National University Station	t70	322993	508936	부산 금정구
+Pushkin Plaza	s70	556582	298223	서울 중구
+Pusong-san	s50	487472	241833	충남 서산
+Pussyfoot Saloon	f90	553398	300560	서울 용산구
+Pusubong	s50	360261	430068	
+Put put put	f90	552664	303908	서울 강남구
+Putter Gallery	m70	556890	297701	서울 중구
+Putti	c70	549319	278040	경기 부천
+Puul	f90	313994	291573	광주 동구
+Puxxy Berry Cafe Bar	c50	554619	292010	서울 마포구
+PuzzleStay House	h90	561054	300449	서울 성북구
+Puŏng-san	s70	427055	282362	
+Puŏng-san	s70	445861	309334	충남 공주
+Puŏng-san	s70	481028	259416	서울 용산구
+Puŏngjae-san	s60	458862	248751	충남 홍성
+Rabbithole Arcade Pub	f90	554177	298717	서울 용산구
+Ranka House Pub and Bar	f80	556960	298679	서울 중구
+Roof11 PUB	f90	539781	311113	경기 성남
+Roxy LP Pub	f90	553869	298786	서울 용산구
+SHOT Pub and Coffee	f90	559977	313787	경기 구리
+SKOLL Gastro Beer Pub	f90	315997	505619	부산 부산진구
+SODIC Pub&Show room	f50	554121	289105	서울 영등포구
+SUGAR PUMPKIN 슈가펌킨	f70	386392	460523	대구 중구
+Sarah's Pizza Pub	f90	548072	288187	서울 금천구
+Seolmac Casual Pub	f50	557219	298902	서울 종로구
+Seven Pub in Seoul	f80	556231	308267	서울 광진구
+Seving Pub	f70	432758	342632	대전 중구
+Shelter Vinyl Pub	f90	387266	459852	대구 중구
+Song to me coffee Roasters & pub	c70	552529	289766	서울 영등포구
+Soultrain Disco Pub	f90	481728	315621	충남 천안
+Sound on the pub	f70	554700	310249	서울 광진구
+Stereotype Lounge and Pub	f50	383180	462228	대구 수성구
+Street Pub Duo House	f80	556823	282594	서울 강서구
+Studio Purefive	s70	315885	506618	부산 진구
+Sunny PUB	f80	564493	278974	경기 고양
+T&T Cafe&Pub 경주시	c70	385317	522208	경북 경주
+TORI PUB	f70	552965	292065	서울 영등포구
+Taco Maco Pub and Grill	f80	555873	298616	서울 중구
+Tap Public	f90	552318	292348	서울 영등포구
+Terrace Pub 85	f80	553574	273631	인천 계양구
+The Barbecue 051더바베큐051	f90	318485	521102	부산 해운대구
+The Chimac And Pub	f50	549770	302913	서울 강남구
+The Pub	f70	240004	232850	전남 진도
+The Pub Sound On	f70	548651	303816	서울 강남구
+The Ranch Pub	f90	436268	335230	대전 유성구
+The Real Pub	f70	548821	310207	서울 송파구
+The Street Pub&Lounge	m50	307705	407842	경남 사천
+The Value Pub	f70	540278	310678	경기 성남
+The Wolfhound IRISH PUB	f70	553398	299350	서울 용산구
+Thursday Pub	f70	353853	531335	울산 남구
+TiNi Pub & Lounge BAR	f70	320673	499735	부산 북구
+Travel cafe & pub	c90	575729	487067	강원 강릉
+Trip Asia 트립아시아	f50	525859	301598	경기 수원
+VIP Holde'm PUB	f50	463723	348904	충북 청주
+Vacancy, Cafe & Pub	f90	506241	305750	경기 평택
+Villain pub	f90	315354	506115	부산 부산진구
+Vino Puro	m50	369314	446104	대구 대구
+Vista Pub	f90	551170	299492	서울 서초구
+WHALE PUB	f90	554774	292145	서울 마포구
+Warung Purwokerto	f50	533098	279044	경기 안산
+Western Pub 2nd	f80	495882	304387	경기 평택
+XTC PUB	f92	405955	537937	경북 포항
+YOGURT PURPLE	f70	551096	308406	서울 송파구
+YUNIK Dining Pub	f90	549734	312038	서울 송파구
+Yang Puni	f80	554916	291988	서울 마포구
+fusion pub	f50	483253	313614	충남 천안
+melting pub	f70	436238	335393	대전 유성구
+pub 낮과밤	f60	555933	294498	서울 마포구
+puff room x Cheese Room	f70	551373	310437	서울 송파구
+pungmirang	f70	319142	510381	부산 동래구
+puntodolce	f70	554752	304345	서울 성동구
+puradak 푸라닥치킨	f70	538718	266421	인천 연수구
+pureunbadahoesjib	h50	317110	406438	경남 진주
+the IRISH red pub&grill	f70	551877	302181	서울 강남구
+ไทบ้าน Taibaan PUB	f80	480980	277594	충남 당진
+감정선 프로젝트 베이킹	f70	550928	311057	서울 송파구
+견성암	s70	567547	322130	경기 남양주
+공릉 플레이그라운드 Pub	f70	562624	307410	서울 노원구
+관저슈퍼볼Rock&Pub볼링장	s82	433916	342399	대전 중구
+관저슈퍼볼Rock&Pub볼링장	s82	434640	340099	대전 서구
+구례 사성암	s70	318245	340029	
+구례 사성암	s80	317994	348042	
+김반장 오리주물럭 & Pub	f70	563556	262239	경기 김포
+꽃골아트갤러리	s50	313111	410342	경남 진주
+낮달 Cafe & Pub	c60	322391	457301	경남 창원
+놀자 Nolja live pub	f60	549890	278301	경기 부천
+더블플레이 치킨 Pub	f70	555723	292197	서울 마포구
+더킹라운지앤펍 the king pub	m70	536170	293501	경기 군포
+덕소 파랑새 자동차 극장	s50	561953	327408	경기 남양주
+덤불펍 Dumbul pub	f80	148656	249050	제주 청주
+동대문 밀리오레 Pub	f60	556784	300830	서울 중구
+동방삭 옻고개 샤브샤브	f50	524723	344049	경기 이천
+뒷골목이태리 인계점 Pizza & Pub	f60	526457	303484	경기 수원
+디벙크 서교 세컨디점	c90	555539	293035	서울 마포구
+디벙크 서울.합정	c90	554970	291492	서울 마포구
+디벙크 서울.합정	c90	556128	296894	서울 중구
+레스트 펍<REST PUB>	f70	555846	293652	서울 마포구
+르 샹띠에	f70	511273	306365	경기 평택
+르샹스 케익공방	f80	554859	292256	서울 마포구
+마루이 Live Pub	f70	558741	294579	서울 서대문구
+만들다brunch house&pub	f80	549487	314928	서울 송파구
+매콩쭈꾸미세상	f70	549630	255012	인천 중구
+미쓰봉숙 japanese dining & pub	f72	555918	297871	서울 중구
+미쓰봉숙 japanese dining & pub	f72	556890	297701	서울 중구
+바이닐펍 씨사이드 vinyl pub Seaside	f80	584251	487385	강원 강릉
+백팩커스 펍&카페 Backpackers Pub&Cafe	m90	274515	374313	전남 여수
+브릿지 파노라마 Bridge Panorama Cafe&Pub	c80	556891	299097	서울 종로구
+빌펍 Biil Pub	f80	419411	345690	충남 금산
+빠삐용락볼링&pub	f80	566230	276768	경기 고양
+사랑해 Kona Pub and Cafe	c50	555403	291432	서울 마포구
+사성교	s70	549221	287068	서울 구로구
+상하 Cafe & Pub	c70	552925	291814	서울 영등포구
+설목원	f70	566836	275118	경기 고양
+세창 축산	m80	382580	311758	전북 전주
+세창대구탕	f80	310864	503561	부산 중구
+세창만두	f50	384214	460438	대구 수성구
+세창정육점	m50	383045	311455	전북 전주
+소백산 풍기온천 Sobaeksan Punggi Spa	s80	488830	447877	영주
+손축구아카데미	s70	590114	377810	강원 춘천
+수석가든	f70	574267	297658	경기 양주
+수석교	s70	558263	316276	경기 구리
+수석분식	f60	441032	536774	경북 영덕
+수석정	f90	382570	523730	경북 경주
+슬로우 트립	h80	146162	291461	제주 서귀포
+신천 MonStarz PUB	f90	551046	308126	서울 송파구
+심술집 Bistro Pub	f80	554243	307044	서울 광진구
+쎄봉 맹트넝	c70	539648	298384	경기 안양
+쎄봉 크루아상	f70	547900	298381	서울 서초구
+안녕소호 Cafe & Pub	c50	556230	298270	서울 중구
+안동 레옹 Leon pub&bar	f80	455936	474824	경북 안동
+안홍마오	f70	553904	305062	서울 성동구
+양양 파랑	h60	604967	468668	강원 양양
+엔학고레	c90	439807	326584	충남 공주
+엔학고레	m50	530905	282895	경기 안산
+오프라인컴퍼니cafe&pub	c70	555886	299989	서울 중구
+이당 미술관	s90	398844	271116	전북 군산
+이당 비스트로	f92	543619	272352	인천 남동구
+이당비스트로	f70	529881	310854	경기 용인
+이당비스트로	f82	545360	273199	인천 남동구
+일영가든	f80	571178	293634	경기 양주
+일영무두리캠핑장	h70	570041	294725	경기 양주
+일영산장가든	f50	569597	293393	경기 양주
+일영서울산장	h70	570411	293214	경기 양주
+일영역	t90	570070	292918	경기 양주
+일영유원지	s50	577457	304496	경기 양주
+일영유원지 라임하우스 펜션	h40	569903	293881	경기 양주
+임봉학왕가리	f70	525703	303988	경기 수원
+주안 G Pub	f60	546281	268151	인천 미추홀구
+중림공장 PUB	f90	555883	296586	서울 중구
+차오벨라 CiaoBella Pub	f50	549786	302952	서울 강남구
+청년샐러드 Cafe&Pub	c70	363145	460473	서울 중구
+청운골생태마을 파랑새	f50	556049	373484	경기
+츄잉라이스	f60	553970	265463	인천 서구
+카이스트 풀빛마루 KAIST Pulbitmaru	f60	434640	340099	대전 유성구
+카이스트 풀빛마루 KAIST Pulbitmaru	f70	437424	335987	대전 유성구
+카페 051	c50	322240	458729	경남 창원
+카페 051	c80	321019	469012	경남 창원
+카페 수석동 198	c90	558564	317084	경기 남양주
+키쏘커피 파랑헌	f90	552561	303677	서울 강남구
+트립레시피	h70	147155	239092	제주
+트립아시아	f72	526389	303376	경기 수원
+트립오어트릿	f70	555622	292773	서울 마포구
+티컵	c70	497629	392233	충북 충주
+파랑	c70	557258	304654	서울 동대문구
+파랑	c70	558454	305266	서울 동대문구
+파랑공방	m70	382711	444654	경북 고령
+파랑도횟집	f60	151622	250724	제주 서귀포
+파랑돌	f70	547465	262578	인천 중구
+파랑돌	f70	549972	292003	서울 영등포구
+파랑먹는치킨 바베큐파닭	f50	548716	275379	경기 부천
+파랑베이커리	f80	557330	291554	서울 서대문구
+파랑새	f80	386640	460082	대구 중구
+파랑새공원	s70	550512	299485	서울 서초구
+파랑새극장	s70	558151	300219	서울 종로구
+파랑새민박	h80	608855	373798	강원 화천
+파랑새야	f90	538998	295364	경기 안양
+파랑새협동조합파랑새카페	c50	315560	286089	광주 서구
+파랑숲	m80	155848	273434	제주
+파랑씨어터	s70	558255	300243	서울 종로구
+파랑카페	c60	142312	240469	제주
+파랑해녀집	f70	556957	298518	서울 종로구
+파작 북성수점	f70	554957	305410	서울 성동구
+퍼프 PUFF	h70	555460	296916	서울 마포구
+퍼피온 puppy on	c62	146139	235341	제주
+퍼피온 puppy on	c62	146821	234965	제주
+포롱	c80	544448	269786	인천 남동구
+포천 스테이 Coffee&pub	c90	582376	313631	경기 포천
+포항 영일대해수욕장 Xtc Pub	h90	403787	536626	경북 포항
+한쿡	f70	550698	296085	서울 동작구
+한쿡N 서울타워점	f80	555228	298740	서울 중구
+한쿡엔서울타워점	f80	554649	298660	서울 용산구
+핫또그	f70	538309	295969	경기 안양
+해방촌 칵테일바 Genie Pub	f90	554178	298714	서울 용산구

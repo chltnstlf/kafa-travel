@@ -1,0 +1,1209 @@
+101 Topwing	f80	555272	292195	서울 마포구
+151 Incheon Tower	s70	545759	270569	인천 남동구
+24 Guesthouse Myeongdong Town	h90	555931	297894	서울 중구
+2MAK	c70	555340	291584	서울 마포구
+2MoonCoffee	c60	557221	301141	서울 종로구
+5 to 7	c90	554609	304330	서울 성동구
+5 to 7 강릉	c70	581120	489922	강원 강릉
+A Twosome Place River Tower Branch	c90	499305	298119	경기 평택
+A to B	c92	554387	305889	서울 성동구
+Ace Town	s60	497035	305109	경기 평택
+Almond Tourist Hotel	h70	314390	467194	경남 창원
+American Tourister	m70	551092	309677	서울 송파구
+Ananti Town	m70	319699	522833	부산
+Anchorcoffee ToGo	c70	387126	460033	대구 중구
+Ancient Tombs in Noseo-ri	s70	384061	520875	경북 경주
+Arario Museum Topdong Cinema	s60	150462	249943	제주 여수
+Asan Green Tower	s70	479872	297888	충남 아산
+Asan Tower	s70	479413	298968	충남 아산
+Avenuel World Tower	m80	551286	310136	서울 송파구
+BCD Tofu House	f70	521302	309454	경기 화성
+BCD Tofu House	f70	554604	295586	서울 마포구
+Bake Town	c70	496602	304717	경기 평택
+Bakery toad	f50	548306	304474	서울 강남구
+Bali Tourist Hotel	h90	552919	313500	서울 강동구
+Bean to Bar	c90	528095	320771	경기 용인
+Bean to Z	c80	151867	252853	제주 서귀포
+Beans To Coffee	c70	317695	290263	광주 북구
+Beige tone	c60	571639	276455	경기 파주
+Benikea Seowon Tourist Hotel	h90	530211	285001	경기 안산
+Benikea Top Hotel	h60	497636	284222	경기 평택
+Bodeum Guest House Seoul Tower	h80	555770	298350	서울 중구
+Born To Be	f50	551106	305576	서울 강남구
+Born to Be Blue	c90	556598	300262	서울 중구
+Born to Standout	f70	553969	306033	서울 성동구
+Born to be blue	f80	549567	311721	서울 송파구
+Bread to meet you	c80	540159	311167	경기 성남
+Bukchon Handmade tofu	f70	556146	297912	서울 중구
+Bundang Mate Tourist Hotel	h80	538610	312153	경기 성남
+Burger Ton	f60	563925	306486	서울 노원구
+Burger Town	f70	551185	308704	서울 송파구
+Busan Lotte Tower	s70	309755	503730	부산 중구
+Busan Tourist Hotel	h90	311523	504224	부산 동구
+Busan Tower	s70	310120	503238	부산 중구
+Busan Tower	s80	440527	493075	서울 수영구
+Butter to butter 버터투버터	f70	545284	269868	인천 남동구
+C'est Toi	c70	560037	276978	경기 김포
+C'est tout	f72	496205	393962	충북 충주
+C'est tout	f72	496599	393237	충북 충주
+CAFE TOMO	c60	313126	509808	부산 남구
+CASS TOWN	f50	547694	296375	서울 관악구
+CHINA TOWN	f8x	553097	292306	서울 영등포구
+CU 중구인현점	m70	556450	299440	서울 중구
+Cafe Artisee Tower Palace	c40	548790	305242	서울 강남구
+Cafe Monday to Sunday	c70	552463	304425	서울 강남구
+Cafe TO	c7x	528363	301192	경기 수원
+Cafe TO:TEN	f70	532195	310957	경기 용인
+Cafe TONN	c90	531382	326225	경기 용인
+Cafe Toad	c50	308979	497623	부산 사하구
+Cafe Todah	c80	546749	302261	서울 서초구
+Cafe Tokiwa	c50	315485	512092	부산 수영구
+Cafe Tora-b	c90	555546	292557	서울 마포구
+Cafe Touch Wood	c70	153051	265871	제주 서귀포
+Cafe Touche	c70	554316	298781	서울 용산구
+Caffé Tony	c70	547279	259674	인천 중구
+Café Todac Todac	c80	387445	464989	대구 동구
+Campus Town Station	t70	538775	266164	인천 연수구
+Capital Tourist	h80	507754	305004	경기 평택
+Centrol Tourist Hotel	h50	539971	297662	경기 안양
+Cheonan Central Tourist Hotel	h50	482742	314447	충남 천안
+Chereville Spa Tourist Hotel	h80	546832	353092	경기 양평
+Cherry Tomato 체리 토마토	c90	383914	461471	대구 수성구
+China Town	s63	547653	261930	인천 중구
+China town information	f60	547331	261931	인천 중구
+Choryang Garden Tongdak	f70	311922	504009	부산 동구
+Chosun Tourist Hotel	h70	484555	399393	충북 충주
+City Air Tower Food Street	f70	550982	305915	서울 강남구
+Cochon Tonkatsu	f80	555794	293726	서울 마포구
+Coffee Tob	c70	545775	289420	서울 금천구
+Coffee Tour Roasters	c90	557537	297025	서울 종로구
+Coffee Tov	c70	546548	312763	경기 성남
+Come To Rest	c90	559119	305418	서울 동대문구
+Come Together	f70	386320	460409	대구 중구
+Comme Chez Toi	f60	552296	302686	서울 강남구
+Cook Together Hannam	f80	553589	300086	서울 용산구
+Cu 대전 용전타운점	c50	435289	343729	대전 동구
+Daedeok Science Town	s72	437437	339343	대전 유성구
+Daedeok Science Town	s72	437797	339358	대전 유성구
+Daegue Tower 스카이라운지	s60	384745	456846	대구 남구
+Danyang Tourist Hotel Edelweiss	h60	498202	434846	충북 단양
+Death Tower	s50	551259	310237	서울 송파구
+Diamond Tourist Hotel	h90	547540	259970	인천 중구
+Dining Toe	f70	385794	463326	대구 수성구
+Dolsan Tourist Haesu Town	h80	272708	374031	전남 여수
+Donghae Hilden Tourist Hotel	h50	552469	510212	강원 동해
+Double Tone	c70	556250	299719	서울 중구
+Dream Tower	s60	552916	295972	서울 용산구
+Drip and Touch	f60	561347	291739	서울 은평구
+Drop Top	c72	551188	309840	서울 송파구
+Drop Top	c80	451836	326283	세종 연기
+Drop Top	c80	524819	323820	경기 용인
+Drop Top	f50	395165	293918	전북 익산
+ENOLA TON	c70	548777	291486	서울 관악구
+Eastgate Tower Hotel	h60	556846	300758	서울 중구
+Eight to One	c80	317033	413042	경남 진주
+End to End	c90	578746	492606	강원 강릉
+FKI Tower	s70	552225	292011	서울 영등포구
+Famille Town 파미에타운	m90	387951	463280	대구 동구
+Flour Tomato Cheese	f70	554138	305855	서울 성동구
+French Tourist	c60	537380	387928	강원 원주
+Fudge Town	f80	547898	304961	서울 강남구
+G Tower Incheon	s80	547816	261870	인천 중구
+Gachi Gachi 같이, 가치	c50	556890	297701	서울 중구
+Gallery TOMA	s60	387030	459100	대구 중구
+Gang Hwa Tong Tong	f70	556074	290614	서울 마포구
+Gapyeong Sorak Tourist Hotel	h50	567806	347378	경기 가평
+Gaya Tourist Hotel	h70	469234	266294	충남 예산
+Gelateria Torre	f70	554530	298492	서울 용산구
+Geolleung Royal Tombs	s70	521327	298770	경기 화성
+Geumgwanchong Tomb	s82	384137	520332	경북 경주
+Geumgwanchong Tomb	s92	384116	520908	경북 경주
+Goryeo Tongdak	f70	572953	310880	경기 의정부
+Grand Tourist Hotel	h70	497026	391547	충북 충주
+Gyeongju Park Tourist Hotel	h90	383900	520441	경북 경주
+Han-A Tools	m50	315697	486152	부산 강서구
+Hands To Heart	c70	315442	506284	부산 부산진구
+Heaven On Top	c72	551915	297661	서울 용산구
+Heaven On Top	c92	552974	296469	서울 용산구
+Heaven On Top	f70	531340	308077	경기 용인
+Heaven On Top	f80	551993	292786	서울 영등포구
+Heaven on Top	f90	556392	280366	서울 강서구
+Heaven on Top	f90	557115	297901	서울 종로구
+Herington Tourist Hotel	h50	478250	299828	충남 아산
+High1 Top	s70	518281	481693	강원 영월
+Hill Top Club	f80	383729	459263	대구 남구
+Hobong Toastwich	f70	151320	252559	제주 서귀포
+Hongdae Donburi World Tower Branch	f50	551366	310389	서울 송파구
+Hostel Tommy	h90	557442	299114	서울 종로구
+Hotel Tong Andante Insadong	h70	557123	298523	서울 종로구
+Hotel Tong Jeju	h50	124935	256039	제주 서귀포
+Hotel Tong Yeondong	h90	148537	249270	제주 청주
+Hotel Top	h8x	385427	450842	대구 달서구
+Hotel Tops 10	h80	565524	505138	강원 강릉
+Hotel Tops Ten Gangneung -호텔탑스텐강릉	h80	564740	504128	강원 강릉
+Hwanggeum Tojongdak	f70	501474	301910	경기 평택
+Hyperion Tower	s70	552730	287452	서울 양천구
+INSPIRE Forest Tower	h90	546588	238720	인천 중구
+INSPIRE Sun Tower	h90	546542	238856	인천 중구
+Iksan Business Tourist Hotel	h50	393038	294978	전북 익산
+Inje English Town	h50	324770	490182	경남 김해
+Insadong Tobang	f70	557349	298632	서울 종로구
+Isaac Toast	f50	386974	459702	대구 중구
+Isaac Toast	f70	151345	252699	제주 서귀포
+Isaac Toast	f70	279029	238557	전남 목포
+Isaac Toast	f70	311996	503922	부산 동구
+Isaac Toast	f70	517019	306593	경기 오산
+Isaac Toast	f70	537913	297501	경기 의왕
+Isaac Toast	f70	539945	292408	경기 안양
+Isaac Toast	f70	549571	302721	서울 서초구
+Isaac Toast	f70	551330	270244	인천 부평구
+Isaac Toast	f74	555267	292426	서울 마포구
+Isaac Toast	f75	556511	301354	서울 중구
+Isaac Toast	f76	556022	297631	서울 중구
+Isaac Toast	f76	556118	299820	서울 중구
+Isaac Toast	f76	556377	296446	서울 서대문구
+Isaac Toast	f76	557180	297616	서울 종로구
+Isaac Toast	f96	555870	294469	서울 마포구
+Isaac Toast	f96	557709	297221	서울 종로구
+Isaac Toast & Coffee	c80	557480	302083	서울 종로구
+Isaac Toast & Coffee	c90	555634	293542	서울 마포구
+Isaac Toast & Coffee	f72	556290	298548	서울 중구
+Isaac Toast & Coffee	f92	555936	298575	서울 중구
+Isaac's Toast & Coffee	f70	588336	373851	강원 춘천
+Issac Toast	f50	557905	292356	서울 서대문구
+Issac Toast	f60	558141	298086	서울 종로구
+Issac Toast	f70	539552	293066	경기 안양
+Issac Toast	f80	549375	249196	인천 중구
+JM Cook Today's table	f70	521468	310098	경기 화성
+Jacksonville Town	f70	528690	301299	경기 수원
+Jeju Dream Tower	f90	148560	248145	제주 서귀포
+Jirisan Tower	s70	507998	303871	경기 평택
+K Top Pcbang & Coin Karaoke	c70	546906	290241	서울 금천구
+KAFE TONE. coffee&bake	f90	555924	290800	서울 마포구
+KH Tower	h70	559223	305705	서울 동대문구
+KOTA TOUR	h90	557133	301070	서울 종로구
+Kcc Weltz Tower	s70	553779	296873	서울 용산구
+Kimhae Tourist	h60	323118	488155	경남 김해
+Kkanbu Chicken Seocho Samsung Town	f90	549412	302789	서울 강남구
+Korea Tourist Hotel	h90	526428	302897	경기 수원
+Korean Traditional Tofu Restaurant	f70	556474	297632	서울 중구
+Kyung Nam Tourist Hotel	h60	557027	307054	서울 동대문구
+Kyungdong Park Tower Building	s60	316048	505717	부산 부산진구
+LS Tower	s70	537240	294723	경기 안양
+La Tomatina	f80	549178	303176	서울 강남구
+La Touchante	f50	555192	292008	서울 마포구
+La Touchante	f70	548793	299020	서울 서초구
+Lake Tourist Hotel	h90	550671	310092	서울 송파구
+Las Tortas	f50	146854	234006	제주
+Le Torte	c90	556047	292200	서울 마포구
+Leo Leo Krub Tomyum House	f70	552284	299093	서울 용산구
+Life Town	s70	535165	393070	강원 원주
+Lit It Tommy	f90	547832	298383	서울 서초구
+Lotte World Tower	s70	551259	310000	서울 송파구
+MOM'S TOUCH	f70	355169	529673	울산 중구
+MOM'S TOUCH	f70	386312	459244	대구 중구
+MOM'S TOUCH	f70	531757	283508	경기 안산
+MOM'S TOUCH	f70	543937	266078	인천 미추홀구
+MOM's TOUCH	f70	473341	345081	충북 청주
+MOM's Touch	f70	385517	459057	대구 남구
+MOM's Touch	f70	385825	461166	대구 수성구
+MOM’S TOUCH	f70	552588	302714	서울 강남구
+Malddong Doughnut Dessert Town	f80	573030	270450	경기 파주
+Manila Town	f70	355500	532023	울산 중구
+Maple Top Pancake Club	f90	554150	305695	서울 성동구
+Masan Tourist Hotel	h90	320607	458445	경남 창원
+Meal Top	f80	560830	302866	서울 성북구
+Megagen Tower	f70	551104	304351	서울 강남구
+Meriel Tourist Hotel	h50	316185	516495	부산 해운대구
+Metro Pol Tourist Hotel	h50	499270	308701	경기 평택
+Metro Pol Tourist Hotel	h50	506675	306105	경기 평택
+Meximal Town	f70	551536	289136	서울 영등포구
+Mid Town	f80	552004	302245	서울 강남구
+Mill And Bean Toast	f70	549909	292802	서울 동작구
+Millakhoe Town Live Fish Market	m60	315559	512380	부산 수영구
+Mom's Touch	f50	318968	281767	광주 광산구
+Mom's Touch	f50	496306	394161	충북 충주
+Mom's Touch	f60	314822	291403	광주 동구
+Mom's Touch	f60	379946	288872	전북 김제
+Mom's Touch	f60	481074	310860	충남 천안
+Mom's Touch	f60	492335	305830	충남 아산
+Mom's Touch	f60	498764	284541	경기 평택
+Mom's Touch	f60	552191	511349	강원 동해
+Mom's Touch	f70	129132	228426	제주 서귀포
+Mom's Touch	f70	284961	458613	경남 거제
+Mom's Touch	f70	311582	503968	부산 동구
+Mom's Touch	f70	313766	510053	부산 남구
+Mom's Touch	f70	317499	512682	부산 해운대구
+Mom's Touch	f70	323022	508427	부산 금정구
+Mom's Touch	f70	386790	459336	대구 중구
+Mom's Touch	f70	408858	435519	경북 구미
+Mom's Touch	f70	431579	340848	대전 중구
+Mom's Touch	f70	433301	341139	대전 중구
+Mom's Touch	f70	435187	337626	대전 서구
+Mom's Touch	f70	461134	346840	충북 청주
+Mom's Touch	f70	521076	309312	경기 화성
+Mom's Touch	f70	526410	303245	경기 수원
+Mom's Touch	f70	527629	307153	경기 수원
+Mom's Touch	f70	528476	299088	경기 수원
+Mom's Touch	f70	529894	306937	경기 수원
+Mom's Touch	f70	530785	308442	경기 용인
+Mom's Touch	f70	530789	285162	경기 안산
+Mom's Touch	f70	530985	283122	경기 안산
+Mom's Touch	f70	532086	294923	경기 의왕
+Mom's Touch	f70	532803	306760	경기 용인
+Mom's Touch	f70	533211	286340	경기 안산
+Mom's Touch	f70	537671	310494	경기 성남
+Mom's Touch	f70	540424	311531	경기 성남
+Mom's Touch	f70	540577	295782	경기 안양
+Mom's Touch	f70	540739	289900	경기 안양
+Mom's Touch	f70	547006	293935	서울 관악구
+Mom's Touch	f70	549355	301568	서울 서초구
+Mom's Touch	f70	549753	306123	서울 강남구
+Mom's Touch	f70	550012	275390	경기 부천
+Mom's Touch	f70	550164	302689	서울 강남구
+Mom's Touch	f70	550212	294855	서울 동작구
+Mom's Touch	f70	550441	308786	서울 송파구
+Mom's Touch	f70	551138	308363	서울 송파구
+Mom's Touch	f70	551453	301344	서울 서초구
+Mom's Touch	f70	551778	290597	서울 영등포구
+Mom's Touch	f70	552255	290520	서울 영등포구
+Mom's Touch	f70	552660	293317	서울 영등포구
+Mom's Touch	f70	552895	311702	서울 송파구
+Mom's Touch	f70	553621	297336	서울 용산구
+Mom's Touch	f70	553929	307147	서울 광진구
+Mom's Touch	f70	554052	306825	서울 광진구
+Mom's Touch	f70	554125	286487	서울 양천구
+Mom's Touch	f70	554802	302176	서울 성동구
+Mom's Touch	f70	555452	284215	서울 강서구
+Mom's Touch	f70	555548	290943	서울 마포구
+Mom's Touch	f70	555921	282343	서울 강서구
+Mom's Touch	f70	556118	285416	서울 강서구
+Mom's Touch	f70	556579	317390	서울 강동구
+Mom's Touch	f70	556597	319006	경기 하남
+Mom's Touch	f70	558382	305351	서울 동대문구
+Mom's Touch	f70	558488	302595	서울 성북구
+Mom's Touch	f70	558767	300669	서울 성북구
+Mom's Touch	f70	558855	299262	서울 종로구
+Mom's Touch	f70	558990	294280	서울 서대문구
+Mom's Touch	f70	559172	301789	서울 성북구
+Mom's Touch	f70	559278	305250	서울 동대문구
+Mom's Touch	f70	561181	299467	서울 성북구
+Mom's Touch	f70	561382	303077	서울 강북구
+Mom's Touch	f70	562500	283188	경기 고양
+Mom's Touch	f70	565118	311544	경기 남양주
+Mom's Touch	f70	565473	277243	경기 고양
+Mom's Touch	f70	565511	327545	경기 남양주
+Mom's Touch	f70	566594	311771	경기 남양주
+Mom's Touch	f70	568276	321046	경기 남양주
+Mom's Touch	f70	571012	304807	경기 의정부
+Mom's Touch	f70	571628	317947	경기 남양주
+Mom's Touch	f80	341392	516938	경남 양산
+Mom's Touch	f80	529690	298286	경기 수원
+Mom's Touch	f80	532198	395598	강원 원주
+Mom's Touch	f80	548093	288341	서울 금천구
+Mom's Touch	f80	577224	491520	강원 강릉
+Mom's Touch	f90	399228	439930	경북 칠곡
+Mom's Touch	f90	432701	342817	대전 중구
+Mom's Touch	f90	496434	305809	경기 평택
+Mom's Touch	f90	537741	311292	경기 성남
+Mom's Touch	f90	543180	312955	경기 성남
+Mom's Touch	f90	543660	314165	경기 성남
+Mom's Touch Dongdaegu Branch	f70	387603	462682	대구 동구
+Mom's Touch Gajaeul	f90	557593	291179	서울 마포구
+Mom's Touch Gangdong Station	f50	553658	313475	서울 강동구
+Mom's Touch Giheung Office	f90	528048	311146	경기 용인
+Mom's Touch Ilsan Baekseok	f80	564556	278521	경기 고양
+Mom's Touch Jangsan Station	f80	316970	517780	부산 해운대구
+Mom's Touch LAB	f70	543138	290340	경기 안양
+Mom's Touch Lab	f70	550298	305898	서울 강남구
+Mom's Touch Sangdong Station	f80	550699	275293	경기 부천
+Mom's Touch Uijeongbu Station	f60	573744	304482	경기 의정부
+Mom's Touch 금천시흥사거리점	f60	545213	290190	서울 금천구
+Mom's Touch 낙성대	f60	547768	296281	서울 관악구
+Mom's Touch 맘스터치	f50	388207	461788	대구 동구
+Mom's touch	f90	353965	538657	울산 북구
+Moms Touch	f90	315490	511787	부산 수영구
+Mom’s Touch	f70	125270	250405	제주 서귀포
+Mom’s Touch	f70	465148	348860	충북 청주
+Mom’s Touch	f70	519542	302335	경기 화성
+Mom’s Touch	f70	531160	290456	경기 안산
+Mom’s Touch	f70	537882	266308	인천 연수구
+Mom’s Touch	f70	538260	286150	경기 시흥
+Mom’s Touch	f70	548467	290215	서울 구로구
+Mom’s Touch	f70	550864	299403	서울 서초구
+Mom’s Touch	f70	555104	298846	서울 용산구
+Mom’s Touch	f70	555497	292079	서울 마포구
+Mom’s Touch	f70	555815	303394	서울 성동구
+Mom’s Touch	f70	556134	299831	서울 중구
+Mom’s Touch	f70	556567	284010	서울 강서구
+Mom’s Touch	f90	151330	252463	제주 서귀포
+Mom’s Touch	f90	556539	298412	서울 중구
+Monday to Sunday	f92	552470	304414	서울 강남구
+Monk to Bach	f70	552116	302746	서울 강남구
+Moon Toast	f80	315731	505596	부산 부산진구
+Moon Toast	f90	311163	501717	부산 중구
+Munhyeon Samsung Hill Tower Apt	s60	313917	506797	부산 남구
+My Blu Tomorrow	f70	553629	298859	서울 용산구
+My Town	c50	563839	283192	경기 고양
+Myeongin Sigol Tongdak	f70	520207	305969	경기 화성
+N Seoul Tower. 오리엔탈 루	s62	555663	298417	서울 중구
+N Seoul Tower. 오리엔탈 루	s62	556044	298534	서울 중구
+Nabi Hostel and Tour	h90	555790	292474	서울 마포구
+Namcheon Exllu Tower	s50	310293	511953	부산 남구
+Namsan Seoul Tower	s70	553445	299545	서울 용산구
+Namsan Tower, Seoul	s70	543856	245981	인천 중구
+Namwon Tongdak	f70	558023	304245	서울 동대문구
+Nansam Park Tower	s80	555178	298791	서울 중구
+Neo Tokyo	f80	554289	297419	서울 용산구
+New Rasung Tourist Hotel	h90	530212	286369	경기 안산
+Nice to Meat U	f70	566429	276525	경기 고양
+Nice to Meat u	f50	554832	291983	서울 마포구
+Noblesse Tourist Hotel	h80	565522	305930	서울 노원구
+Norang Tongdak	f52	550556	302949	서울 강남구
+Norang Tongdak	f52	550612	302473	서울 강남구
+Norang Tongdak	f70	315444	512641	부산 수영구
+Norang Tongdak	f70	315975	516756	부산 해운대구
+Norang Tongdak	f80	508112	305251	경기 평택
+Northeast Asia Trade Tower	s70	538917	264388	인천 연수구
+OLD TOWN	c70	554809	305193	서울 성동구
+Ocean Tower	h70	546503	239006	인천 중구
+Off to	m70	558227	296759	서울 종로구
+Omuto Tomato Dining	f70	544886	244982	인천 중구
+On days when I want to eat sashimi	f70	520637	309831	경기 화성
+Paper To Concrete	c90	315628	506025	부산 부산진구
+Para Todos	c90	138926	223241	제주
+Parc1 Tower	s80	552662	292801	서울 영등포구
+Park Tower Playground	s80	552384	297169	서울 용산구
+Paul Bassett NC Tower Samseong	c90	550771	305825	서울 강남구
+Petit Tong	f70	557854	297254	서울 종로구
+Pinoy Town	m50	387030	459100	대구 중구
+Posco Tower Songdo	s50	538919	264436	인천 연수구
+Prime Tourist Hotel	h80	313046	505032	부산 동구
+Queen's Town	f50	558134	300348	서울 종로구
+Rasung Tourist Hotel	h50	532696	280128	경기 안산
+Red Tongue	m70	549645	299809	서울 서초구
+Rio Tourist Hotel	h50	530987	286803	경기 안산
+Road to Hana	f50	542703	299604	경기 과천
+Road to Windmill Bakery and Cafe	c80	134222	217464	제주
+Rodeo Town	m60	434823	338809	대전 서구
+Roy Toast	f70	430825	334770	대전 서구
+Royal Tomb of King Sejong	s82	530487	361167	경기 여주
+Royal Tomb of King Sejong	s82	530789	360351	경기 여주
+Royal Tomb of King Suro	s80	323414	487858	경남 김해
+Royal Tomb of Queen Jeonghyeon	s70	550954	304718	서울 강남구
+Royal Tombs of the Joseon Dynasty	s70	519508	445504	강원 영월
+SAMIL Total Safety	m50	288060	462099	경남 거제
+SK-C Tower	s70	556259	299259	서울 중구
+SSOJA TOAST 쏘자 토스트	f70	535964	271495	경기 시흥
+Samick Fashion Town	m60	556010	297894	서울 중구
+Samsung Tower Palace 3	s72	548716	305325	서울 강남구
+Samsung Tower Palace 3	s72	548907	305473	서울 강남구
+Sea Moon Tourist Hotel	h90	547356	259807	인천 중구
+Sechon Tteumaeu Gopchang Town	f70	557655	297157	서울 종로구
+Seocho Garak Tower East	s70	549788	302596	서울 강남구
+Seoraksan Tower	s50	507797	304057	경기 평택
+Seoul Insam Togyechon	f90	556644	291230	서울 마포구
+Seoul Light DMC Tower	s70	557458	288841	서울 마포구
+Seoul Tower	s52	555999	304105	서울 성동구
+Seoul Tower Family Guesthouse	h70	554407	297364	서울 용산구
+Seoul Tower Plaza	s90	555150	298826	서울 중구
+Seoul Tower Ville	h90	555802	298560	서울 중구
+Seoul Tower, Nam San, S. Korea	s60	555130	298956	서울 중구
+Siheung Seoul Tourist Hotel	h80	534516	273335	경기 시흥
+Siheung Tourist Hotel	h90	533779	274993	경기 시흥
+Sin Woosung Town	f60	125003	241206	제주 서귀포
+Skyline Luge Tongyeong	s80	282410	442376	경남 통영
+Sm Town & Store	m80	550993	306118	서울 강남구
+Sms Residence. Babcock Tower Ulsan	s70	349077	542701	울산 동구
+Soft Tofu Stew Steam Kimchi	f70	555830	293859	서울 마포구
+Sokcho Tourist Fish Market	f50	620443	459019	강원 속초
+Some To Some Cafe	c60	311998	503982	부산 동구
+Song to me coffee Roasters & pub	c70	552529	289766	서울 영등포구
+Space Tour	s50	529132	320324	경기 용인
+Sport Tourist Hotel Yusimcheon	h70	297303	348495	전남 순천
+Stairway To Love	c60	414124	439617	경북 구미
+Stay here, today	f80	322922	508715	부산 금정구
+Studio Tong	h60	557187	301603	서울 종로구
+Studio Toro	s70	531466	323567	경기 용인
+Sungmin town	f70	552363	292720	서울 영등포구
+T'oemi-san	s60	459666	271028	서울 중구
+T'ogok-san	s50	337639	495139	양산
+T'ogok-san	s70	365334	414889	
+T'okki-bong	s40	297972	310223	
+T'okkol-san	s50	401694	525916	경북 경주
+T'ongjŏm-hyŏn	s50	426084	520501	경북 포항
+T'ongmae-san	s60	395972	274027	전북 군산
+T'ongmi-san	s50	476166	291223	충남 아산
+THE TOT	c70	559869	296122	서울 종로구
+TIME TO B	c70	532370	305485	경기 용인
+TOBY'S COFFEE	c70	553469	313515	서울 강동구
+TODE SEOUL	f70	550283	288519	서울 구로구
+TOI TOI TOI	f70	532896	306910	경기 용인
+TOL	f73	554992	294429	서울 마포구
+TOM N TOMS	c50	323148	450401	경남 창원
+TOM N TOMS	c70	394790	268499	전북 군산
+TOM N TOMS	c70	401890	279736	전북 군산
+TOM N TOMS	c70	501973	348064	충북 음성
+TOM N TOMS	c77	553991	305505	서울 성동구
+TOM N TOMS COFFEE	c70	275342	370579	전남 여수
+TOM N TOMS COFFEE	c70	309847	503094	부산 중구
+TOM N TOMS COFFEE	c70	315395	511907	부산 수영구
+TOM N TOMS COFFEE	c70	315702	284842	광주 서구
+TOM N TOMS COFFEE	c70	353918	533450	울산 남구
+TOM N TOMS COFFEE	c70	387046	459069	대구 중구
+TOM N TOMS COFFEE	c70	389139	373775	전북 무주
+TOM N TOMS COFFEE	c70	473046	326419	충남 천안
+TOM N TOMS COFFEE	c70	536853	310656	경기 성남
+TOM N TOMS COFFEE	c70	538217	315151	경기 성남
+TOM N TOMS COFFEE	c70	547671	298324	서울 서초구
+TOM N TOMS COFFEE	c70	548066	295267	서울 관악구
+TOM N TOMS COFFEE	c70	548270	300425	서울 서초구
+TOM N TOMS COFFEE	c70	549279	301105	서울 서초구
+TOM N TOMS COFFEE	c70	549363	308669	서울 강남구
+TOM N TOMS COFFEE	c70	550183	303659	서울 강남구
+TOM N TOMS COFFEE	c70	550609	300420	서울 서초구
+TOM N TOMS COFFEE	c70	551128	308302	서울 송파구
+TOM N TOMS COFFEE	c70	551323	293853	서울 동작구
+TOM N TOMS COFFEE	c70	551480	310882	서울 송파구
+TOM N TOMS COFFEE	c70	551535	311822	서울 송파구
+TOM N TOMS COFFEE	c70	553056	320569	경기 하남
+TOM N TOMS COFFEE	c70	554025	306939	서울 광진구
+TOM N TOMS COFFEE	c70	555366	297343	서울 용산구
+TOM N TOMS COFFEE	c70	556142	303850	서울 성동구
+TOM N TOMS COFFEE	c70	556307	297412	서울 중구
+TOM N TOMS COFFEE	c70	556336	297758	서울 중구
+TOM N TOMS COFFEE	c70	556821	306906	서울 동대문구
+TOM N TOMS COFFEE	c70	557091	299169	서울 종로구
+TOM N TOMS COFFEE	c70	557867	290105	서울 마포구
+TOM N TOMS COFFEE	c70	559394	307609	서울 중랑구
+TOM N TOMS COFFEE	c70	559795	309442	서울 중랑구
+TOM N TOMS COFFEE 진주하대점	c70	319223	412188	경남 진주
+TOM N TOMS Coffee	c40	539298	264467	인천 연수구
+TOM N TOMS Coffee	c70	563781	302613	서울 강북구
+TOMATO 김밥	f50	553522	289953	서울 영등포구
+TOMNTOMS COFFEE	c70	529792	381783	강원 원주
+TOMS N TOMS COFFEE	c70	523501	310451	경기 용인
+TONG 통	c80	412973	432487	경북 구미
+TONGUE	c7x	551361	310365	서울 송파구
+TOP Castle HOTEL	h80	314622	291444	광주 동구
+TOP Mart	m50	307814	507067	부산 영도구
+TORI PUB	f70	552965	292065	서울 영등포구
+TORi HOTEL	h70	555589	294591	서울 마포구
+TOULON	f72	538582	264523	인천 연수구
+TOUR de CAFÉ	c80	555775	292501	서울 마포구
+TOUR de Cafe	c50	555922	297958	서울 중구
+TOUR les JOURS	f70	522522	306979	경기 화성
+TOUR les JOURS	f70	555414	315550	서울 강동구
+TOURTIÈRE	f60	554279	304790	서울 성동구
+TOUS Les JOURS	f70	316350	498287	부산 사상구
+TOUS Les JOURS Cafe	f70	549233	304684	서울 강남구
+TOUS les JOURS	f50	520150	305988	경기 화성
+TOUS les JOURS	f50	547960	277878	경기 부천
+TOUS les JOURS	f60	565507	262492	경기 김포
+TOUS les JOURS	f60	565634	262286	경기 김포
+TOUS les JOURS	f70	316054	287772	광주 서구
+TOUS les JOURS	f70	316835	512055	부산 수영구
+TOUS les JOURS	f70	317001	517764	부산 해운대구
+TOUS les JOURS	f70	319055	282422	광주 광산구
+TOUS les JOURS	f70	319425	405976	경남 진주
+TOUS les JOURS	f70	401181	443047	경북 칠곡
+TOUS les JOURS	f70	501434	326662	경기 안성
+TOUS les JOURS	f70	514597	306744	경기 오산
+TOUS les JOURS	f70	514885	307594	경기 오산
+TOUS les JOURS	f70	520842	307428	경기 화성
+TOUS les JOURS	f70	523929	305424	경기 수원
+TOUS les JOURS	f70	527043	315374	경기 용인
+TOUS les JOURS	f70	531305	307807	경기 용인
+TOUS les JOURS	f70	533827	310747	경기 용인
+TOUS les JOURS	f70	536024	293018	경기 군포
+TOUS les JOURS	f70	536669	295599	경기 안양
+TOUS les JOURS	f70	536858	311247	경기 성남
+TOUS les JOURS	f70	537230	294286	경기 군포
+TOUS les JOURS	f70	547858	295513	서울 관악구
+TOUS les JOURS	f70	548445	290189	서울 영등포구
+TOUS les JOURS	f70	548891	256226	인천 중구
+TOUS les JOURS	f70	549004	303322	서울 강남구
+TOUS les JOURS	f70	549194	282452	경기 부천
+TOUS les JOURS	f70	549280	301078	서울 서초구
+TOUS les JOURS	f70	549395	285847	서울 구로구
+TOUS les JOURS	f70	549500	301571	서울 서초구
+TOUS les JOURS	f70	549513	301936	서울 서초구
+TOUS les JOURS	f70	549658	303049	서울 강남구
+TOUS les JOURS	f70	549783	295293	서울 동작구
+TOUS les JOURS	f70	549783	314658	서울 송파구
+TOUS les JOURS	f70	549801	302697	서울 서초구
+TOUS les JOURS	f70	549991	286729	서울 구로구
+TOUS les JOURS	f70	550342	286080	서울 구로구
+TOUS les JOURS	f70	550373	308924	서울 송파구
+TOUS les JOURS	f70	550897	302276	서울 강남구
+TOUS les JOURS	f70	551579	304198	서울 강남구
+TOUS les JOURS	f70	552323	290550	서울 영등포구
+TOUS les JOURS	f70	552868	311732	서울 송파구
+TOUS les JOURS	f70	552961	296469	서울 용산구
+TOUS les JOURS	f70	553099	292487	서울 영등포구
+TOUS les JOURS	f70	553372	314558	서울 강동구
+TOUS les JOURS	f70	553689	309605	서울 광진구
+TOUS les JOURS	f70	553765	312709	서울 강동구
+TOUS les JOURS	f70	553809	296690	서울 용산구
+TOUS les JOURS	f70	554340	305664	서울 성동구
+TOUS les JOURS	f70	554449	293120	서울 마포구
+TOUS les JOURS	f70	554673	307539	서울 광진구
+TOUS les JOURS	f70	554726	304878	서울 성동구
+TOUS les JOURS	f70	555378	297089	서울 용산구
+TOUS les JOURS	f70	555393	291979	서울 마포구
+TOUS les JOURS	f70	555475	301099	서울 중구
+TOUS les JOURS	f70	555493	313113	서울 강동구
+TOUS les JOURS	f70	555594	307752	서울 광진구
+TOUS les JOURS	f70	555647	294609	서울 마포구
+TOUS les JOURS	f70	555665	304383	서울 성동구
+TOUS les JOURS	f70	555747	286200	서울 강서구
+TOUS les JOURS	f70	555876	303352	서울 성동구
+TOUS les JOURS	f70	555912	303816	서울 성동구
+TOUS les JOURS	f70	556125	299129	서울 중구
+TOUS les JOURS	f70	556162	300620	서울 중구
+TOUS les JOURS	f70	556224	290465	서울 마포구
+TOUS les JOURS	f70	556534	301634	서울 중구
+TOUS les JOURS	f70	556593	299294	서울 중구
+TOUS les JOURS	f70	556724	305245	서울 동대문구
+TOUS les JOURS	f70	556812	290828	서울 마포구
+TOUS les JOURS	f70	557311	297280	서울 종로구
+TOUS les JOURS	f70	557467	295803	서울 종로구
+TOUS les JOURS	f70	557945	289093	서울 마포구
+TOUS les JOURS	f70	558244	304761	서울 동대문구
+TOUS les JOURS	f70	558507	301914	서울 성북구
+TOUS les JOURS	f70	559458	303542	서울 성북구
+TOUS les JOURS	f70	560926	315894	경기 남양주
+TOUS les JOURS	f70	561274	301956	서울 성북구
+TOUS les JOURS	f70	564109	292582	서울 은평구
+TOUS les JOURS	f70	565210	277882	경기 고양
+TOUS les JOURS	f70	567691	274805	경기 고양
+TOUS les JOURS	f70	572146	319549	경기 남양주
+TOUS les JOURS	f70	574857	304526	경기 의정부
+TOUS les JOURS	f80	125164	242456	제주 서귀포
+TOUS les JOURS	f80	323662	486630	경남 김해
+TOUS les JOURS	f80	491180	354449	충북 음성
+TOUS les JOURS	f80	564604	308190	서울 노원구
+TOUS les JOURS	f80	575960	491727	강원 강릉
+TOUS les JOURS	f90	553787	314019	서울 강동구
+TOUS les JOURS Café	f70	538218	295039	경기 안양
+TOUS les JOURS Café	f70	554045	307188	서울 광진구
+TOV BEAN	c80	552711	279655	경기 부천
+TOÅST	f80	434640	340099	대전 중구
+TWIN ÉTOILE	m72	315705	506002	부산 부산진구
+Table Top	c60	381920	452227	대구 달서구
+Tapas Tokki	f80	315741	512017	부산 수영구
+Thai To Go	f70	556075	283261	서울 강서구
+The Club Tourist Hotel	h40	315477	505656	부산 부산진구
+The Coffee Tower	c60	548551	298540	서울 서초구
+The Garden Of Tolstoy	s70	555862	298934	서울 중구
+The Top of Bukhansan Mt	s60	565842	297816	경기 고양
+The Town Mall Yeonsu	m70	540420	268112	인천 연수구
+Tháp N Seoul Tower	s70	557598	302530	서울 동대문구
+Time to tune	c70	556325	299354	서울 중구
+To All The Dreamers	c70	551972	302039	서울 강남구
+To Be Around You	c50	558190	302209	서울 성북구
+To Find Peter	f60	550293	276246	경기 부천
+To Find Peter	f70	536774	272839	경기 시흥
+To Find Peter	f70	544700	270348	인천 남동구
+To Find Peter	f70	554510	305504	서울 성동구
+To Find Peter	f70	558182	300372	서울 종로구
+To Go Smoky House	f80	565000	279999	경기 고양
+To More Low 투모로우	c90	124587	261867	제주 서귀포
+To Presso	c50	544383	516331	강원 삼척
+To-Go Coffee Roaster	c60	382190	314899	전북 전주
+To-go Salad	f90	559148	302037	서울 성북구
+ToGo 치킨	f70	547372	296644	서울 관악구
+ToKiNo SeongSu	f70	554415	305356	서울 성동구
+ToPresso	c60	554406	295520	서울 마포구
+ToPresso 쌍사점	c80	401639	535326	경북 포항
+ToPresso 토프레소	c50	386854	458106	대구 중구
+ToPresso 토프레소	c70	474802	230407	충남 태안
+Toast Coffee House	c70	555255	297676	서울 용산구
+Toastar	f60	555737	319272	경기 하남
+Toasty Days	f70	554521	298483	서울 용산구
+Tobeu	c50	381890	314232	전북 전주
+Tobia	c70	554745	310781	서울 광진구
+Toby Coffee	c80	548493	298424	서울 서초구
+Toc Toc	f90	552237	305431	서울 강남구
+Tod's	s80	556454	298167	서울 중구
+Tod-orum	s60	148194	279917	제주
+Todac Todac	c50	533775	293484	경기 군포
+Todaki Hanok Guesthouse	h70	558312	298705	서울 종로구
+Todang-san	s60	566223	267666	경기 김포
+Today At Roastery Cafe	c80	430849	335456	대전 서구
+Today Books	m70	557828	297197	서울 종로구
+Today’s Enough	c70	554610	304328	서울 성동구
+Today’s Weekend	f70	554720	304417	서울 성동구
+Todok-kol	s40	253611	288806	
+Todok-pong	s50	424306	350195	
+Todok-san	s70	398917	460416	대구 대구
+Todokpae-san	s50	542889	363001	경기 양평
+Todos 타코앤그릴	f90	323802	468383	경남 창원
+Todumulchaesan	s70	536917	369417	경기 여주
+Todŏk-san	s60	291472	437167	경남 통영
+Todŏk-san	s60	522972	436306	
+Toebat-chae	s50	534833	498112	
+Toemoesan	s50	569722	314501	경기 남양주
+Toenbong-san	s50	579527	486807	강원 강릉
+Toesil-bong	s50	391455	324515	전북 완주
+Tofu & Sago	c60	310007	502981	부산 중구
+Togam-san	s50	345167	460056	경남 창녕
+Togo OR	c90	555280	306758	서울 광진구
+Togu-san	s60	480722	338889	충남 천안
+Togu-san	s70	565862	404084	
+Togups Coffee	c60	556799	293204	서울 마포구
+Togyong-san	s50	253972	270139	
+Toh Lim	f70	556540	298106	서울 중구
+Tohamsan	s70	375667	537362	경북 경주
+Tohwa-san	s60	523250	507166	삼척
+Tojang-gol	s70	427528	361111	충북 옥천
+Tojang-gol	s70	430500	372333	
+Tojang-gongwon	s50	535601	292871	경기 군포
+Tojanggol-san	s60	391334	416265	경북 성주
+Tojanggol-san	s60	536583	306444	경기 성남
+Tok-kogae	s60	533972	328278	경기 용인
+Tok-san	s60	362128	435046	경남 합천
+Tok-san	s70	426970	488990	경북 청송
+Tokcha-bong	s50	138805	285333	제주 서귀포
+Tokchae-san	s60	358795	333760	전북 임실
+Toki	f90	556122	296390	서울 중구
+Tokkijung Project	m60	555514	297099	서울 중구
+Tokkum-san	s60	365455	307204	
+Tokkuri-mang	s50	272862	459472	경남 거제
+Tokkyong-san	s70	461530	524561	
+Tokoyo Inn	h90	549182	302992	서울 강남구
+Toksan-jae	s40	393861	389945	
+Toksim-san	s50	246083	232778	
+Toksong-bong	s60	363333	263334	
+Toktae-san	s60	368930	344734	전북 진안
+Toktuk-san	s50	644666	446694	강원 고성
+Tokujitsu-san	s50	207611	111277	
+Tokumama	f70	526446	299824	경기 수원
+Tokuyuzan	s50	376868	367942	장수
+Tokyo	f73	551272	305996	서울 강남구
+Tokyo Electron Korea Ltd	s80	521910	307101	경기 화성
+Tokyo Ichi-Bar	f70	551209	309842	서울 송파구
+Tokyo Jazz Club	f90	551121	305700	서울 강남구
+Tokyo Lab	f70	551503	289484	서울 영등포구
+Tokyo Milk Cheese Factory	f50	564676	289392	경기 고양
+Tokyo Saikabo	f70	386636	459173	대구 중구
+Tokyo Steak	f50	555108	298844	서울 중구
+Tokyo Steak	f60	481772	315560	충남 천안
+Tokyo Steak	f70	353695	533088	울산 남구
+Tokyo Table	f70	314826	511417	부산 수영구
+Tokyo sweets	f70	551824	304253	서울 강남구
+Tokyohana	f80	551033	301031	서울 서초구
+Tokyokitchen	f50	313826	509139	부산 남구
+Tol-gogae	s60	547139	393527	원주
+Tol-gogae	s70	473333	231222	충남 태안
+Tol-gogae	s70	515222	442278	
+Tol-san	s60	519001	307973	경기 화성
+Tolchik-san	s50	409111	358362	충남 금산
+Toledo 카페톨레도	c70	536298	310664	경기 성남
+Tolgori Gogae	s40	435945	358749	충북 옥천
+Tolma-gongwon	s60	538656	312869	경기 성남
+Tolmok-chae	s70	402667	429278	
+Tolstoy	c70	551446	289542	서울 영등포구
+Tolswiz	f80	553712	296195	서울 용산구
+Toltemi San	s50	335916	445972	경남 함안
+Tom Dixon Cafe	c90	552775	302737	서울 강남구
+Tom N Toms	c50	354133	332694	전북 임실
+Tom N Toms	c70	279861	243299	전남 목포
+Tom N Toms	c90	513931	420104	충북 제천
+Tom N Toms	c96	557103	299915	서울 종로구
+Tom N Toms Coffee	c40	320206	280422	광주 광산구
+Tom N Toms Coffee	c50	322129	468177	경남 창원
+Tom N Toms Coffee	c50	386644	458631	대구 중구
+Tom N Toms Coffee	c50	541011	325980	경기 광주
+Tom N Toms Coffee	c50	552320	302099	서울 강남구
+Tom N Toms Coffee	c50	554174	284055	서울 강서구
+Tom N Toms Coffee	c50	554746	307250	서울 광진구
+Tom N Toms Coffee	c50	556488	299116	서울 중구
+Tom N Toms Coffee	c50	575610	489907	강원 강릉
+Tom N Toms Coffee	c60	407978	539674	경북 포항
+Tom N Toms Coffee	c60	473437	256640	충남 서산
+Tom N Toms Coffee	c60	551494	302021	서울 강남구
+Tom N Toms Coffee	c60	551761	303965	서울 강남구
+Tom N Toms Coffee	c60	552812	287581	서울 양천구
+Tom N Toms Coffee	c60	553895	294751	서울 마포구
+Tom N Toms Coffee	c70	359464	476978	경북 청도
+Tom N Toms Coffee	c70	385577	449364	대구 달서구
+Tom N Toms Coffee	c70	500022	311310	경기 평택
+Tom N Toms Coffee	c70	526115	302477	경기 수원
+Tom N Toms Coffee	c70	548539	314108	서울 송파구
+Tom N Toms Coffee	c70	552412	304298	서울 강남구
+Tom N Toms Coffee	c70	552750	312064	서울 송파구
+Tom N Toms Coffee	c70	560737	301029	서울 성북구
+Tom N Toms Coffee	c70	591600	428761	강원 인제
+Tom N Toms Coffee	c80	324296	465113	경남 창원
+Tom N Toms Coffee	c80	384139	449064	대구 달서구
+Tom N Toms Coffee	c80	526691	300169	경기 수원
+Tom N Toms Coffee	c80	540027	263850	인천 연수구
+Tom N Toms Coffee	c80	550341	302542	서울 강남구
+Tom N Toms Coffee	c80	552022	303220	서울 강남구
+Tom N Toms Coffee	c80	552144	290524	서울 영등포구
+Tom N Toms Coffee	c80	552576	303964	서울 강남구
+Tom N Toms Coffee	c80	555087	292137	서울 마포구
+Tom N Toms Coffee	c80	555507	292134	서울 마포구
+Tom N Toms Coffee	c80	555593	307928	서울 광진구
+Tom N Toms Coffee	c80	566853	304555	서울 도봉구
+Tom N Toms Coffee	c80	567843	305466	서울 노원구
+Tom N Toms Coffee	c80	569946	268395	경기 파주
+Tom N Toms Coffee	c90	149866	253024	제주 성남
+Tom N Toms Coffee	c90	349460	543046	울산 동구
+Tom N Toms Coffee	c90	436735	343643	대전 대덕구
+Tom N Toms Coffee	c90	541609	288373	경기 광명
+Tom N Toms Coffee	c90	547185	262633	인천 중구
+Tom N Toms Coffee	c90	549542	303976	서울 강남구
+Tom N Toms Coffee	c90	550702	288992	서울 구로구
+Tom N Toms Coffee	c90	553708	296886	서울 용산구
+Tom N Toms Coffee	c90	556298	306595	서울 동대문구
+Tom N Toms Coffee	c90	559233	301778	서울 성북구
+Tom N Toms Coffee	c90	563880	306471	서울 노원구
+Tom N Toms Coffee	c90	565080	318115	경기 남양주
+Tom N Toms Coffee	f80	315647	505927	부산 부산진구
+Tom N Toms Coffee Black	c70	543162	241708	인천 영종구
+Tom N Toms Coffee 부산대점	c70	323182	508390	부산 금정구
+Tom N Toms Wangsan Beach Branch	c80	545585	237065	인천 중구
+Tom N Toms Yeosu Dolsan Branch	c50	273289	373910	전남 여수
+Tom N Toms coffee	c70	360134	286175	전북 정읍
+Tom n Toms	c77	552840	303492	서울 강남구
+Tom n Toms Coffee	c70	433251	343469	대전 동구
+Tom n Toms Coffee	c80	494298	319271	충남 천안
+Tom's	f56	556890	297701	서울 중구
+Tom's Pizza	f70	555689	292894	서울 마포구
+Toma-jae	s70	361695	316416	
+Tomatillo	f60	550635	305653	서울 강남구
+Tomatillo	f70	388367	459454	대구 북구
+Tomato	f70	565871	317764	경기 남양주
+Tomato Dosirak	f70	588623	373776	강원 춘천
+Tomb of King Ilseong	s50	381371	522160	경북 경주
+Tomb of Queen Jindeok, Gyeongju	s60	388683	520171	경북 경주
+Tombae Orum	s60	142750	266889	제주
+Tombeksan	s60	430695	281583	
+Tomeiru	f70	556334	303408	서울 성동구
+Tommy's Chicken House	f70	554610	304703	서울 성동구
+Tommy's TOY market	s50	557229	301396	서울 종로구
+Tomntoms Coffee	c90	539594	372660	경기 양평
+Tomo	f80	552482	302773	서울 강남구
+Toms	f68	551483	301598	서울 강남구
+Toms Kitchen	f90	550829	294658	서울 동작구
+Toms bistro	f50	562900	288616	경기 고양
+Tonai-kai	s50	203639	330972	전남 여수
+Tong Bok Market	m60	499645	308392	경기 평택
+Tong Hotel	h60	557148	300293	서울 종로구
+Tong Tong Petit Hotel	h90	557347	299184	서울 종로구
+Tong Yeong Marina Resort	h60	282755	443993	경남 통영
+Tong-san	s40	420833	439584	경북 구미
+Tong-san	s60	485722	266084	충남 당진
+Tong-san	s70	434639	470945	서울 강남구
+Tong-san	s70	455167	538139	
+Tongbangsan	s50	563336	345606	경기 가평
+Tongbok Traditional Market	m60	499719	308397	경기 평택
+Tongbuhwa-jae	s40	514638	421612	충북 제천
+Tongdae-san	s70	398889	411639	서울 마포구
+Tongdae-san	s70	430620	529211	
+Tongdae-san	s70	577444	459833	강릉
+Tongdalsan	s50	421334	266750	보령
+Tongdo-san	s60	288556	445806	경남 통영
+Tongdosa	s90	348797	506428	경남 양산
+Tongdosa Temple	s70	333860	503899	경남 양산
+Tongguji-san	s60	409444	401916	
+Tonggumak-san	s60	536056	306612	경기 성남
+Tongguraesan	s60	408639	355694	
+Tonghaeppuri-san	s60	487750	245694	충남 서산
+Tongiljeon Palace	s70	379820	524184	경북 경주
+Tongin Gallery	s80	557329	298599	서울 종로구
+Tongkeun Jogae	f70	498882	392944	충북 충주
+Tonglo	f80	553391	299216	서울 용산구
+Tongmaesan	s60	428834	272001	서울 서초구
+Tongmang-san	s50	278333	458334	경남 거제
+Tongmori-san	s60	484667	225166	
+Tongmu-san	s70	467333	270251	
+Tongmulsan	s60	519834	199527	인천
+Tongmyongsan	s60	320194	326221	
+Tongnim-san	s60	468500	330556	청주
+Tongsal-san	s50	491611	272888	당진
+Tongsan-gul	s60	357055	438000	경남 창녕
+Tongtongdwaejippolsal	f90	555576	292407	서울 마포구
+Tongue & Groove Joint	f90	553400	299448	서울 용산구
+Tongue Planet	c70	551943	302203	서울 강남구
+Tongue Planet	c90	554226	305653	서울 성동구
+Tongyeong Hansan Marina Resort	h70	280496	443453	경남 통영
+Tonji-bong	s50	388001	469639	대구 동구
+Tonkatsu Club	f80	587965	305630	경기 동두천
+Tonkatsu 서황	f90	143434	237955	제주
+Tonkatsu 정돈카츠	f80	549483	249892	인천 중구
+Tonnim-jae	s50	514000	409194	충북 제천
+Toog	f70	554103	305631	서울 성동구
+Tool	f80	557264	298933	서울 종로구
+Tool & The Gang 툴앤더갱	m50	150880	252168	제주 서귀포
+Toolz Coffee	c60	548452	311811	서울 송파구
+Top Bar	f70	562347	315277	경기 남양주
+Top Castle Hotel	h52	315316	285121	광주 동구
+Top Castle Hotel	h82	315950	285101	광주 동구
+Top Cloud 23	f90	554333	295155	서울 마포구
+Top Floor	f70	309877	503062	부산 중구
+Top Guest House	h72	555277	296697	서울 중구
+Top Hotel Myeongdong	h90	555901	297974	서울 중구
+Top Hotel Residence	h90	557353	298897	서울 종로구
+Top Mart	m60	323073	485819	경남 김해
+Top Mart	m70	405020	535908	경북 포항
+Top Mart Haeundae	m60	316893	517101	부산 해운대구
+Top Motel	h70	311323	504032	부산 동구
+Top guest house in seoul	h70	555275	296698	서울 용산구
+Top+ Mart	m70	287786	469297	경남 거제
+Topa	f8x	554577	291406	서울 마포구
+Topanga Coffee	c90	553084	312360	서울 강동구
+Topcloud Hotel	h70	322044	284820	광주 광산구
+Topnote Coffeebar	c70	430435	333420	대전 서구
+Toppresso	f50	529452	311874	경기 용인
+Topresso	c70	463197	345714	충북 청주
+Topten10 파인스타몰점	m70	563134	270287	경기 김포
+Toptier Coffee	c70	513037	291661	경기 화성
+Toptier Coffee	c70	550284	276749	경기 부천
+Tore포차	f50	434983	329749	대전 유성구
+Tori-bong	s50	352728	331680	전북 임실
+Tori-san	s60	259777	181862	신안
+Torigoya	f90	309936	502583	부산 중구
+Toristar특별한커피	c80	435100	338500	대전 서구
+Toro 토로	f70	149175	247813	제주 경산
+Toro-bong	s50	620166	437055	강원 인제
+Torotoro	c70	553888	305663	서울 성동구
+Torreo	c70	383485	306870	전북 전주
+Tortue	c70	553212	299222	서울 용산구
+Tortuga Coffee	c90	144282	229000	제주
+Toru	c70	565391	268227	경기 김포
+Tosanak	s40	132361	277139	제주 서귀포
+Toseongsan	s50	469334	287500	
+Tosokchon Samgyetang	f90	557767	297156	서울 종로구
+Tosol-bong	s70	236389	257223	
+Tosong-san	s50	416417	321388	충남 논산
+Tot	c70	315191	506747	부산 부산진구
+Totem.Ore	c80	133511	222697	제주
+Totes Coffee New York	c50	546699	320428	경기 광주
+TotheMoon	c50	549432	302784	서울 강남구
+Totot Coffee Roastery	c70	138925	222616	제주
+Tototo	m70	556251	292410	서울 마포구
+Tott	f70	554959	291816	서울 마포구
+Tottae-san	s60	324278	493334	경남 김해
+Tottae-san	s70	356222	470167	경남 밀양
+Touch Cafe	c80	549924	302548	서울 강남구
+Touch Five 전용관	s80	555128	292355	서울 마포구
+Touch Sky Rooftop Bar	f50	539317	263278	인천 연수구
+Touch the Sky	f90	551975	294008	서울 영등포구
+Touch183	f90	551235	312576	서울 송파구
+Toujours	f7x	481854	313959	충남 천안
+Toujours Dolgama	f90	477322	313921	충남 천안
+Toujours 뚜쥬루과자점	f70	477313	313934	충남 천안
+Toujours 뚜쥬루과자점	f70	480058	310415	충남 천안
+Toulon 툴롱	f90	538613	264358	인천 연수구
+Toum-san	s50	407631	527888	
+Tour Du Vin	f90	549701	299760	서울 서초구
+Tour Les Jours	f70	547953	244089	인천 중구
+Tour Les Jours	f70	552552	302612	서울 강남구
+Tour Les Jours	f90	528944	297862	경기 수원
+Tourbillon	f70	522513	310613	경기 용인
+Tourist Hotel	h82	551948	511724	강원 동해
+Tourist Restaurant	f60	549452	249262	인천 중구
+Tournesol	c50	554601	305741	서울 성동구
+Tours les Jours	f80	544935	245085	인천 중구
+Tous Le Jours	c70	527708	390253	강원 원주
+Tous Le Jours	f60	150025	252000	제주 서귀포
+Tous Les Jours	c50	497514	379824	충북 충주
+Tous Les Jours	f40	551122	308592	서울 송파구
+Tous Les Jours	f50	323869	458250	경남 창원
+Tous Les Jours	f50	330844	473058	경남 김해
+Tous Les Jours	f50	561216	293206	서울 은평구
+Tous Les Jours	f60	335874	504334	경남 양산
+Tous Les Jours	f70	311958	511182	부산 남구
+Tous Les Jours	f70	314905	505946	부산 부산진구
+Tous Les Jours	f70	316763	514059	부산 해운대구
+Tous Les Jours	f70	384430	521149	경북 경주
+Tous Les Jours	f70	385666	522411	경북 경주
+Tous Les Jours	f70	431930	334399	대전 서구
+Tous Les Jours	f70	435977	337768	대전 서구
+Tous Les Jours	f70	477392	307210	충남 아산
+Tous Les Jours	f70	536278	296106	경기 안양
+Tous Les Jours	f70	549325	314469	서울 송파구
+Tous Les Jours	f70	552247	286990	서울 양천구
+Tous Les Jours	f70	555046	312775	서울 강동구
+Tous Les Jours	f70	555810	295589	서울 서대문구
+Tous Les Jours	f70	556276	297407	서울 중구
+Tous Les Jours	f70	557226	317395	서울 강동구
+Tous Les Jours	f80	388215	461040	대구 북구
+Tous Les Jours	f80	539010	295358	경기 안양
+Tous Les Jours	f80	588314	373925	강원 춘천
+Tous Les Jours	f90	544988	245334	인천 중구
+Tous Les Jours	f90	548232	289362	서울 구로구
+Tous Les Jours	f90	554386	295007	서울 마포구
+Tous Les Jours	f90	556126	298605	서울 중구
+Tous Les Jours	f90	556390	300321	서울 중구
+Tous Les Jours 뚜레쥬르	f80	148808	248996	제주 청주
+Tous Tous Deli + Cafe	c70	555843	285433	서울 강서구
+Tous Tous 뚜스뚜스	f90	555814	285828	서울 강서구
+Tous les Jours	f70	548122	312383	서울 송파구
+Tous les Jours	f70	549919	303449	서울 강남구
+Tous les Jours	f70	550266	309729	서울 송파구
+Tous les Jours	f70	553712	308562	서울 광진구
+Tous les Jours	f70	554595	298538	서울 용산구
+Tous les Jours	f70	560741	313438	경기 구리
+Tous les jours	f70	550166	302638	서울 강남구
+TouslesJours	f70	154107	266806	제주 서귀포
+Tout Sweet	f70	567084	278172	경기 고양
+Tov Group	m80	553401	307865	서울 광진구
+Tov9	c70	541448	310997	경기 성남
+Towb lapis niger.g	c80	557388	299230	서울 종로구
+Tower 107	s70	556495	299129	서울 중구
+Tower A	h70	240070	232935	전남 진도
+Tower C, D	h70	547271	516488	강원 삼척
+Tower Gift	m70	555121	298811	서울 중구
+Tower Hill Hotel	h90	310119	503432	부산 중구
+Tower Palace One	s70	548800	305482	서울 강남구
+Towkatsu	f70	384291	521070	경북 경주
+Town House	f72	437505	338318	대전 유성구
+Town House Bar	f70	437502	338312	대전 유성구
+Towners Espresso Bar	c90	549843	303982	서울 강남구
+Townpond	c70	556257	300436	서울 중구
+Toyoko Inn Busan Haeundae No.1	h80	316121	516602	부산 해운대구
+Toyoko Inn Busan Jungang Station	h90	310908	503666	부산 중구
+Toyoko Inn Changwon	h90	322342	467886	경남 창원
+Toyoko Inn Seoul Dongdaemun	h90	556468	300893	서울 중구
+Trench Town	f60	553222	299449	서울 용산구
+Twin Tower 지하 구내서점	m50	552896	292757	서울 영등포구
+Twin ÉToile	m62	315643	506493	부산 부산진구
+Two IFC Office Tower	s80	552517	292523	서울 영등포구
+Ulsan Tower	s80	350181	540624	울산 동구
+V10	h82	570336	350797	경기 가평
+V10	h82	570739	349865	경기 가평
+V10클라이밍	s70	556228	319270	경기 하남
+Via Toledo	f70	554011	296780	서울 용산구
+W Tourist Hotel	h80	478189	300588	충남 아산
+Wando Tower	s60	231074	276661	전남 완도
+Way to India & Buffet	f80	288060	462099	경남 거제
+Way to India & Buffet	f80	289337	469115	경남 거제
+Welcome To My Home	c70	558938	306248	서울 동대문구
+Welcome To Utopia	s70	552021	303952	서울 강남구
+Welcome to Dubai, Halal restaurant	f80	526766	300283	경기 수원
+Winners Tourist Hotel	h90	546121	236867	인천 중구
+Wolmi Park Observation Tower	s70	546980	260530	인천 중구
+Woobang Tower	c70	385302	456655	대구 달서구
+Yakiniku Toraji	f80	550437	302555	서울 강남구
+Yangsan Tower	s70	332639	502445	경남 양산
+Yeosu Expo Town	s52	275127	374745	전남 여수
+Yeosu Expo Town	s82	275274	374142	전남 여수
+Yongma Mountain Top 용마산	s80	557112	309580	서울 중랑구
+Youyake Tokyo	f70	555794	294429	서울 마포구
+cafe TOSPIA	c50	348526	475910	경남 밀양
+cafe drop top	c70	311684	504842	부산 동구
+chilsungro shopping town	m70	151355	252379	제주 서귀포
+mom's touch 부산문현금융단지점	f70	314485	506504	부산 남구
+to	f80	399863	459333	경북 칠곡
+today	f7x	312707	287916	광주 서구
+today	f8x	548987	308283	서울 강남구
+tokyokurumi	f70	556124	292515	서울 마포구
+tomane	h90	336400	535374	울산
+tomntoms.jinjup	c80	571155	319878	경기 남양주
+tomtom	c90	525953	296270	경기 수원
+tonguidongclassic	s90	557921	297244	서울 종로구
+tonkatsu	f60	315667	506689	부산 부산진구
+tonsaku	f40	319626	506119	부산 동래구
+tonti	c90	557763	298629	서울 종로구
+toopark2	f90	462201	342612	충북 청주
+top 마트	m70	386038	459383	대구 중구
+toreoredongbak	m50	527671	314497	경기 용인
+tous les jours	c70	553468	299607	서울 용산구
+urban le toit	c70	149132	254179	제주 서귀포
+yakitori TOSAKA	f70	433979	338813	대전 서구
+zero to one	c50	558824	303482	서울 성북구
+Đào Tạo Lái Xe Sài Gòn	c60	544490	313901	경기 성남
+明洞住宿 Hotel Tong 首爾明洞店	h52	556217	297656	서울 중구
+가평 TOP랜드	s70	580596	352603	경기 가평
+같이 양조장	f72	557041	293076	서울 서대문구
+같이놀레오	s60	363822	543638	울산 북구
+같이산책	m70	562196	316022	경기 남양주
+같이살자지구카페	c50	147130	278442	제주
+같이양조장	f82	554747	291157	서울 마포구
+같이집밥	f70	127963	256377	제주 서귀포
+곡물집	c70	444946	311949	충남 공주
+공주칼국수 중구청점	f70	432770	342462	대전 중구
+곽성호교수 통 곡물빵	f70	551463	304318	서울 강남구
+광구식당	f50	461489	345236	충북 청주
+국빈	f50	275188	370784	전남 여수
+국빈	f50	396782	269884	전북 군산
+국빈	f70	548416	304437	서울 강남구
+국빈	f70	559931	305751	서울 동대문구
+국빈 반점	f80	549683	302944	서울 강남구
+국빈 한우전문점	f80	477960	495039	서울 마포구
+국빈관	f80	552826	291647	서울 영등포구
+국빈대반점	f80	149107	247201	제주 여수
+국빈식당	f60	385852	453361	대구 달서구
+국빈장	f50	523544	319767	경기 용인
+국제밀면 법조타운점	f70	318985	507378	부산 연제구
+그리디톰 Greedy TOM	f70	550834	311237	서울 송파구
+노블레스타워-Noblesse Tower	h70	560665	291262	서울 은평구
+다락방 TOS	c70	551469	289434	서울 영등포구
+대구 중구 국채보상로	s60	387039	459777	대구 대구
+대구 중구 대봉동	s70	386068	459843	대구 중구
+대전 중구오류동 홍명상회	f70	432271	341008	대전 중구
+대학로 TOM 2관	s70	558230	300346	서울 종로구
+더휴식 아늑호텔 대전 용전 1호점	h80	435145	344082	대전 동구
+뎁짜이	f70	531582	307141	경기 용인
+뎁짜이	f70	540700	298383	경기 과천
+뎁짜이	f70	561110	292851	서울 은평구
+뎁짜이	f72	548303	306085	서울 강남구
+뎁짜이 대학로점	f90	558238	299922	서울 종로구
+뎁짜이 양재역점	f70	548496	303216	서울 서초구
+도쿄스위츠 tokyosweets	f80	556890	297701	서울 중구
+도쿄스탠드 TOKYO STAND	f70	550131	302461	서울 강남구
+독토	f70	553017	291973	서울 영등포구
+동무밥상	f60	554837	291260	서울 마포구
+동무밥상	f70	571206	271491	경기 파주
+동휴	f70	554550	294109	서울 마포구
+디스코 팡야	f50	481772	315578	충남 천안
+뚜레쥬르 Tous Les Jours	f40	322833	490202	경남 김해
+락치미 레스토랑	f50	550574	292894	서울 동작구
+만화카페 TOON	m60	565594	324390	경기 남양주
+맘스터치 MOM'S TOUCH	f70	569144	276320	경기 고양
+맘스터치 Mom's Touch	f70	383917	470692	대구 수성구
+맛볶는시간	f60	326234	462721	경남 창원
+몽춘원	c70	340355	338079	전북 남원
+법조타운푸르지오시티	s70	548286	312254	서울 송파구
+병수손만두 용전직영점	f70	434814	343296	대전 동구
+부산시 중구 중앙동	c62	310470	503789	부산 중구
+부산시 중구 중앙동	c62	310572	502827	부산 중구
+서울 중구 덕수궁길	f70	439648	340681	대전 유성구
+서울 중구장애인복지관	s80	556510	302281	서울 중구
+성종대왕릉 Royal Tomb of King Seongjong	s80	550873	304641	서울 강남구
+세븐일레븐 중구연세점	m70	555765	297417	서울 중구
+수놓다진	m70	550115	309513	서울 송파구
+수놓다진	m70	551502	301649	서울 강남구
+수원 TOP PC	c50	523851	303001	경기 수원
+수원 TOP PC	c50	528240	301801	경기 수원
+스킨푸드 중구홈플러스점	f50	356443	533482	울산 중구
+스타벅스 광교 법조타운점	c70	529176	306701	경기 수원
+스트라이크존 중구청구장	s50	435100	338500	대전 서구
+쏘자토스트 Ssoja Toast 인천공항1터미널	f70	544995	245233	인천 중구
+아리 Things To Eat	f50	442546	338872	대전 유성구
+안스토스트-Ahn's Toast	f50	556783	291079	서울 마포구
+암튼커피 법조타운점	c50	319023	507345	부산 동래구
+애슐리 TO GO	f90	556013	284029	서울 강서구
+에버랜드 타운즈마켓 Town's Market	f70	529327	319957	경기 용인
+엑투복싱체육관	s60	555889	293461	서울 마포구
+오늘의초밥 법조타운점	f90	529242	306857	경기 수원
+옥가마추어탕	f60	545279	270615	인천 남동구
+왕기마라향과	f60	549258	289582	서울 구로구
+왕기오리	f70	557037	296164	서울 종로구
+용간짬뽕	f50	567258	275239	경기 고양
+용전고기마을	f50	435226	343604	대전 동구
+용전국수	f70	342860	483184	경남 밀양
+용전도매마트	m70	435542	343543	대전 동구
+용전동페리카나치킨	f40	435476	343243	대전 동구
+용전술집	f70	501744	382864	충북 충주
+용전식육식당	f80	323815	289577	광주 북구
+용전식육회관	f60	320490	290229	광주 북구
+용전타임터미널호텔2호점	h70	435265	343612	대전 동구
+용전한우마을	f80	435593	343775	대전 동구
+용전할인마트	m70	435257	343547	대전 동구
+우장산 Top	s62	555447	284589	서울 강서구
+우장산 Top	s72	555039	284207	서울 강서구
+우토포스 Ou Topos	c90	549447	298666	서울 서초구
+웍투고 Wok To Go	f70	549820	303690	서울 강남구
+읍천리382 중구점	c70	386245	459762	대구 중구
+이삭 토스트 isaac toast	f70	553383	290266	서울 영등포구
+장부다리기사식당	f60	288944	243066	
+장부순 곤지암소머리국밥	f70	548837	249290	인천 중구
+장부식육식당	f70	288452	243494	
+정다믄김밥천국 중구점	f70	556725	298068	서울 중구
+종로 중구 적십자봉사관	s80	557245	301877	서울 종로구
+준코 노래타운 용전점	f50	435039	343778	대전 동구
+줄라이멧톰 July Met Tom	f90	556325	303741	서울 성동구
+중구구민회관	f90	556849	300612	서울 중구
+중구기사식당	f70	311244	503196	부산 동구
+중구동성로2길81	f70	386942	459701	대구 중구
+중구문화원	s80	386345	459664	대구 중구
+중구문화원	s80	556764	298598	서울 중구
+중구성	f60	469371	217293	충남 태안
+중구청역	t90	432490	342001	대전 중구
+즉석떡볶이는 슈퍼스타떡볶이 Superstar Topokki	f90	552565	296483	서울 용산구
+책방 같이:가치	m72	382190	314899	전북 전주
+책방 같이:가치	m72	382637	316385	전북 전주
+처갓집 말뚝	f70	556632	268244	인천 서구
+처갓집 보리밥	f90	531898	305482	경기 용인
+처갓집 양념치킨	f54	550828	303259	서울 강남구
+처갓집 양념치킨	f70	381258	451861	대구 달서구
+처갓집 양념치킨	f70	531526	308057	경기 용인
+처갓집 양념치킨	f70	554655	292286	서울 마포구
+처갓집 양념치킨	f73	549406	304331	서울 강남구
+처갓집 양념치킨	f73	553386	314366	서울 강동구
+처갓집 양념치킨	f73	558833	302264	서울 성북구
+처갓집 양념치킨	f93	552376	303714	서울 강남구
+처갓집 양념치킨 창5점	f80	565407	304504	서울 도봉구
+처갓집 양념치킨 풍납점	f80	552738	311579	서울 송파구
+처갓집 양념통닭	f60	582117	350432	경기 가평
+처갓집 양념통닭	f70	550482	301076	서울 서초구
+처갓집 양념통닭	f70	553207	285792	서울 양천구
+처갓집 양념통닭	f70	556185	319026	경기 하남
+처갓집 양념통닭 천도리점	f50	622408	420946	강원 인제
+처갓집보리밥	f70	537922	283266	경기 시흥
+처갓집양념치킨	f50	413281	412067	경북 김천
+처갓집양념치킨	f50	442308	467315	경북 의성
+처갓집양념치킨	f70	372313	274106	전북 부안
+처갓집양념치킨	f70	429800	331938	대전 서구
+처갓집양념치킨	f70	436298	335737	대전 유성구
+처갓집양념치킨	f70	449824	331770	세종
+처갓집양념치킨	f70	519227	306709	경기 화성
+처갓집양념치킨	f70	548576	271875	인천 부평구
+처갓집양념치킨	f72	555047	297529	서울 용산구
+처갓집양념치킨	f73	552748	313110	서울 강동구
+처갓집양념치킨	f73	556405	300602	서울 중구
+처갓집양념치킨	f74	551895	301347	서울 서초구
+처갓집양념치킨 가평 설악점	f60	567740	348864	경기 가평
+처갓집양념치킨 경희대점	f70	559143	305649	서울 동대문구
+처갓집양념치킨 사직운동장점	f70	319524	506452	부산 동래구
+처갓집양념치킨 서울목동점	f70	553281	286824	서울 양천구
+처갓집양념치킨 송도센트럴점	f80	538241	263947	인천 연수구
+처갓집양념치킨 쌍용점	f50	518257	432029	강원 영월
+처갓집양념치킨 오목교점	f90	552142	286946	서울 양천구
+처갓집양념치킨 옥포점	f50	289045	469056	경남 거제
+처갓집양념치킨 우만점	f80	528905	303084	경기 수원
+처갓집양념치킨 울산서동점	f50	358091	534621	울산 중구
+처갓집양념치킨 청라점	f70	553834	265428	인천 서구
+처갓집양념치킨 평촌2점	f50	538264	295762	경기 안양
+처갓집양념치킨동대점	f80	435078	261034	충남 보령
+처갓집양념치킨서동점	f70	321448	510661	부산 금정구
+처갓집양념치킨원평원남듀클라스점	f70	413050	432308	경북 구미
+처갓집양념통닭	f70	386388	464368	대구 수성구
+처갓집양념통닭	f70	520841	281438	경기 화성
+처갓집양념통닭	f70	565515	303136	서울 도봉구
+처갓집양념통닭	f72	625260	456506	강원 고성
+처갓집양념통닭	f80	369430	444895	대구 대구
+처갓집양념통닭 가야점	f70	315503	503629	부산 부산진구
+처갓집양념통닭 신음점	f80	413430	411575	경북 김천
+처갓집양념통닭 신평점	f70	412255	436242	경북 구미
+처갓집양념통닭 아야진점	f70	627189	455625	강원 고성
+처갓집양념통닭 영월점	f70	517850	445812	강원 영월
+처갓집양념통닭 초량본점	f80	311617	503870	부산 동구
+카페 목간	c90	463862	348753	충북 청주
+커퓟	c70	552492	286375	서울 양천구
+커피볶는집 TOOT	c70	384557	458903	대구 남구
+코너스톤H ToGo	c70	438522	337686	대전 유성구
+탑스낵 Top Snack High1	f50	518291	481727	강원 영월
+탑클컴퍼니 TOPCL Company	c60	560094	316770	경기 남양주
+탱테일	f80	148757	248367	제주 서귀포
+토레 TORRE	s90	551280	303585	서울 강남구
+토함 Toham	f70	384304	525300	경북 경주
+톰하우스 Tom's House	h70	316636	399080	경남 진주
+통의동 국빈관	f90	557660	297380	서울 종로구
+투고벅스 Togobucks	f60	555312	290748	서울 마포구
+투썸플레이스 Sk V1	c80	557618	319399	경기 하남
+팡야스크린골프	s90	554048	312495	서울 강동구
+포은 정몽주선생 묘역 Tomb of Jeong Mong Ju	s80	533939	317786	경기 용인
+피자투어 Pizza Tour	f70	557408	295855	서울 종로구
+황도낙지아구마당	f60	553691	315008	서울 강동구
+황도바지락손칼국수	f90	532219	311060	경기 용인
+황도바지락칼국수	f70	550430	310610	서울 송파구
+황도바지락칼국수	f70	553684	315018	서울 강동구
+황도바지락칼국수	f90	538389	295151	경기 안양
+황도일마레	h60	459988	238116	충남 태안
+황도투뿔	f80	520282	313152	경기 화성

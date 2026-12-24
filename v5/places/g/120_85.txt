@@ -1,0 +1,7 @@
+Inje Auto Theme Park	s70	600289	429478
+Inje Speedium Classic Car Museum	s70	600182	428976
+Inje Speedium Hotel	h90	600294	429543
+Mae-bong	s70	603416	425584
+동산항 해수욕장	s70	600105	429339
+차이나	f70	600108	429502
+카페 하추리	c90	601978	428167

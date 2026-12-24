@@ -1,0 +1,805 @@
+9o le pain	f70	540888	297277	경기 안양
+Another Level	f90	556566	299123	서울 중구
+Autumn Leaves	c80	380569	311578	전북 전주
+Autumn Leaves	c80	384211	312810	전북 전주
+Bahn Mi Lee	f50	554046	299387	서울 용산구
+Banana Leaf	f90	533100	278740	경기 안산
+Best Western Legend Hotel Daejeon	h60	435261	334465	대전 유성구
+Bongmu Leports Park	s72	391667	465000	대구 동구
+Bongmu Leports Park	s72	392050	464838	대구 동구
+Bread & Leaf	c50	148696	253484	제주 성남
+Busan L'ete guesthouse	h70	315003	511199	부산 수영구
+CU 연합미디어센터점	m70	557445	298047	서울 종로구
+Cafe LEV	c80	567043	273486	경기 고양
+Cafe La Lee	f70	548396	301947	서울 서초구
+Cafe Le Blanc	c50	483151	313338	충남 천안
+Cafe Lea	c50	548994	308134	서울 강남구
+Cafe Leafful	f80	434432	339973	대전 서구
+Cafe Leafy	c60	555033	291361	서울 마포구
+Cafe Lebean	c60	532952	278689	경기 안산
+Cafe Lee	c50	560348	277226	경기 김포
+Cafe Leed	c60	555481	290698	서울 마포구
+Cafe Leemans	c70	380418	451952	대구 달서구
+Cafe Leez	c90	549561	277917	경기 부천
+Cafe Lennon	c70	571520	276184	경기 파주
+Cafe Lent	c70	551238	289695	서울 영등포구
+Cafe Les Tasses	c60	549623	304063	서울 강남구
+Cafe Leskopeu	c60	382184	317847	전북 전주
+Cafe Leto	c70	619436	460044	강원 속초
+Cafe Lewis	c70	556108	299302	서울 중구
+Cafe Mr. Lee	c70	556579	318864	경기 하남
+Cafe learntiful	c50	462478	342878	충북 청주
+Caffe Lebean	c70	549542	303856	서울 강남구
+Caffe Lebean	c70	554591	304343	서울 성동구
+Caffe' Legato	c90	554633	306763	서울 광진구
+Café LENTO	c70	523720	307742	경기 용인
+Café Lecce	c80	464521	349494	충북 청주
+Caker Lee	c70	380134	449139	대구 대구
+Chef Lee	f60	318444	510955	부산 연제구
+Chef Lee	f90	315970	515397	부산 해운대구
+Ciao Lele Ristorante Italiano	f90	466498	349976	충북 청주
+Coffee Bean & Tea Leaf	c76	551980	292821	서울 영등포구
+Coffee LEC	c70	550984	310995	서울 송파구
+Coffee Leh	c60	294699	404110	경남 사천
+Earth Legacy	c70	554901	300687	서울 용산구
+Espresso Cafe Le	c70	520008	311556	경기 화성
+Eulji Lewis Bar	f90	556293	299044	서울 중구
+Fall in lemiu 폴인레미유 대전	c60	432024	328072	대전 유성구
+Geoje Legend Hotel	h60	289208	469630	경남 거제
+Gute Leute	c74	550950	305200	서울 강남구
+Gute Leute	c75	552548	305044	서울 강남구
+Happy Lemon Plus	c80	556471	298486	서울 중구
+Ho Lee Chow	f70	556423	298512	서울 중구
+Hotel LETS	h70	556846	298863	서울 종로구
+Hotel Legend	h70	549143	249615	인천 중구
+Hotel Lemong	h90	556886	298849	서울 중구
+Hotel Leo	h90	148979	248827	제주 청주
+Hotel le o 호텔르오	h70	551483	301598	서울 강남구
+L'ESTIU	f70	558133	297129	서울 종로구
+L'Epace Coffee	f60	562384	308968	서울 노원구
+L'Escape Hotel	h90	556006	297964	서울 중구
+L'Espoir	f90	552246	304014	서울 강남구
+L'enfance	f90	557293	297007	서울 종로구
+L'epicerie	m70	556469	298183	서울 중구
+LE CAFE	c70	438612	348406	대전 동구
+LE CAFE	c72	551917	302263	서울 강남구
+LE FREAK	f72	553977	305634	서울 성동구
+LE ONDA	f60	608562	462132	강원 양양
+LE PAIN 르팡	f90	549732	298813	서울 서초구
+LE PARC salon de fleur	m50	557625	297922	서울 종로구
+LE PRÉ	f70	556553	291917	서울 마포구
+LECT 성수	m70	554210	305676	서울 성동구
+LEE'S ROLL	f70	550429	300370	서울 서초구
+LEEN PARK Camping	h60	425547	385976	충북 영동
+LEESAR COFFEE ROASTERS	c70	555230	301043	서울 중구
+LEFLORE	c90	552158	287045	서울 양천구
+LEGUME	f80	551945	301911	서울 강남구
+LEHANS	f70	560410	299837	서울 성북구
+LEOPC클럽	c50	536716	310674	경기 성남
+LES AMIS HONNÊTES	f70	554606	304321	서울 성동구
+LES MAINS DOREES	f70	549976	299901	서울 서초구
+LES MAINS DOREES	f70	556736	297903	서울 중구
+LEVEL Sports bar	f80	508128	305312	경기 평택
+LE카페	f50	552325	303656	서울 강남구
+Latelier Lejiu	f90	551255	310183	서울 송파구
+Le Alaska	f90	552352	302319	서울 강남구
+Le Bar La Table	f90	556428	298287	서울 중구
+Le Blanc	c80	520705	306123	경기 화성
+Le Blanc New Zealand Dining Pub	f50	553486	299194	서울 용산구
+Le Bleu Naksan by Chestertons	h70	611612	463248	강원 양양
+Le Boeuf	f70	551355	310347	서울 송파구
+Le Bol	f70	527126	306635	경기 용인
+Le Bon Goûter	f70	552524	303623	서울 강남구
+Le Bon Mariage	f60	552038	311383	서울 송파구
+Le Bontemps	f60	555683	290801	서울 마포구
+Le Breano	f90	534351	396317	강원 원주
+Le Brunchic	f70	550280	305894	서울 강남구
+Le Brunchic	f90	552138	302315	서울 강남구
+Le Brussels	f90	289423	461488	경남 거제
+Le Bunmie	f70	499446	314859	경기 평택
+Le Bunmie	f70	549000	305514	서울 강남구
+Le Bunmie	f90	561863	307629	서울 중랑구
+Le Bunmie Main	f90	552052	297517	서울 용산구
+Le Cabaret Cite	f70	556463	297810	서울 중구
+Le Cabaret DOSAN	f80	552067	303007	서울 강남구
+Le Cafe	c80	539204	295657	경기 안양
+Le Cafe	c93	554149	298710	서울 용산구
+Le Cafe	f40	334373	503683	경남 양산
+Le Cafe Bas	f50	386949	469244	대구 동구
+Le Chaim Jeju	h70	150970	252200	제주 서귀포
+Le Chalet	f80	524417	310104	경기 용인
+Le Chamber	f92	552621	304105	서울 강남구
+Le Chat Pie Shop	c50	555665	290139	서울 마포구
+Le Chef Bleu	f90	555858	296867	서울 중구
+Le Chemin	f70	554498	298455	서울 용산구
+Le Chien Blanc	f90	554031	298682	서울 용산구
+Le Chinois	f70	130744	231766	제주 서귀포
+Le Ciel Blue	f80	314340	284277	광주 서구
+Le Cochon	f60	558728	298154	서울 종로구
+Le Coeur	m70	550406	300411	서울 서초구
+Le Coin Bistro	f90	293036	349655	전남 순천
+Le Coin Doux	c70	557019	296137	서울 서대문구
+Le Collective Gangnam Sac Signity	h70	548696	301386	서울 서초구
+Le Collective Haeundae Paragraf	h70	316028	515717	부산 해운대구
+Le Collective Siheung Wavepark	h70	532098	268147	경기 시흥
+Le Comte’ Bleu	h80	566889	471261	강원 평창
+Le Convive	f70	317658	512501	부산 해운대구
+Le Copain	f70	559391	301817	서울 성북구
+Le Couer	f70	558261	302206	서울 성북구
+Le Da	f90	550708	298470	서울 서초구
+Le Feuilletage	f60	554664	291866	서울 마포구
+Le Florum	m70	552585	292815	서울 영등포구
+Le Fontina	f50	528240	301801	경기 수원
+Le Four Doré	f40	532541	310962	경기 용인
+Le Four Doré	f90	551071	305804	서울 강남구
+Le Freak	f92	554425	305265	서울 성동구
+Le Grand Bleu	h90	268751	377790	전남 여수
+Le Grand Chef 그랑쉐프	f70	323023	508646	부산 금정구
+Le IDEA Hotel Busan Station	h90	311211	504005	부산 동구
+Le Jardin Flower	m50	551868	302264	서울 강남구
+Le Jardin Flower	m70	552941	296550	서울 용산구
+Le Jardin de Cafe	c60	563667	321400	경기 남양주
+Le Louis	f90	554255	301646	서울 성동구
+Le Lutin Boulangerie	c90	380515	310181	전북 전주
+Le Mardi 25	m50	571619	276636	경기 파주
+Le Meilleur	f70	548766	307349	서울 강남구
+Le Meridien Seoul	h70	550484	302715	서울 강남구
+Le Miya	f70	552046	297501	서울 용산구
+Le Mont	c50	299343	407209	경남 사천
+Le Montblanc	c90	554486	298483	서울 용산구
+Le Moulin	f70	553962	299078	서울 용산구
+Le Méridien	h92	556202	298247	서울 중구
+Le Méridien Seoul, Myeongdong	h90	556186	298269	서울 중구
+Le POULDU	c90	386646	459490	대구 중구
+Le Pain	f70	318109	482485	경남 김해
+Le Pain	f70	499135	308567	경기 평택
+Le Pain	f70	544990	237109	인천 중구
+Le Pain	f90	556412	298663	서울 중구
+Le Pain Asser	f70	549663	299811	서울 서초구
+Le Pain de Paris & brunch haus	c70	528659	301412	경기 수원
+Le Paradis by Juice	f80	543872	278776	경기 시흥
+Le Parc	s70	554514	294668	서울 마포구
+Le Parterre	m80	548751	298988	서울 서초구
+Le Passage	f70	555491	311056	서울 광진구
+Le Petit Gateau	f50	309918	502947	부산 중구
+Le Petit Prince	c50	557990	297401	서울 종로구
+Le Phare	f70	554709	291331	서울 마포구
+Le Piche Mignon	f90	553518	298763	서울 용산구
+Le Picnique 르피크니끄	f70	536990	310609	경기 성남
+Le Plat	f90	566772	278454	경기 고양
+Le Qg	f70	557954	296934	서울 종로구
+Le Rayon Vert	c80	556188	299231	서울 중구
+Le Saigon	f50	553830	298692	서울 용산구
+Le Saigon	f52	548996	300629	서울 서초구
+Le Saigon	f92	551134	305881	서울 강남구
+Le Saigon	f93	550406	300485	서울 서초구
+Le Salon	c70	528681	301275	경기 수원
+Le Salon	f70	556492	298161	서울 중구
+Le Sel	f70	555717	304227	서울 성동구
+Le Sierance	c90	578876	269872	경기 파주
+Le Sight	f90	551887	302265	서울 강남구
+Le Silence	c70	578882	269878	경기 파주
+Le Site Pigeon de Pharmacie	m60	552112	302205	서울 강남구
+Le Sol	f80	550334	306542	서울 강남구
+Le Soleil	f70	553714	300182	서울 용산구
+Le Soleil	f70	556623	292818	서울 마포구
+Le Space	m70	546612	238696	인천 중구
+Le Style Bar	f90	556168	298935	서울 중구
+Le Sud Seoul	c70	551197	312186	서울 송파구
+Le Tao	f80	554550	322385	경기 하남
+Le Torte	c90	556047	292200	서울 마포구
+Le Vegi Wang	f90	554451	305114	서울 성동구
+Le Vin De Jiu -르방드지우	f52	549819	299882	서울 서초구
+Le Vin De Jiu -르방드지우	f62	551483	301598	서울 강남구
+Le cafe paul cezanne	c80	316915	516947	부산 해운대구
+Le café minimalist	c60	547813	304977	서울 서초구
+Le ciel	h70	300754	471226	경남 거제
+Le grand palais de Gova&son	c60	382532	462080	대구 수성구
+Le midi	f60	579153	268449	경기 파주
+Le nid Patisserie	f70	555957	292425	서울 마포구
+Le pain	f80	496614	304792	경기 평택
+Le plat de Sur	m50	539278	263281	인천 연수구
+Le restaurant LEE kyungmi	f50	385429	454920	대구 달서구
+Le restaurant LEE kyungmi	f50	387030	459100	대구 수성구
+Le rêve de bébé -르헤브드베베	f70	527965	315843	경기 용인
+Le-Pain 99-1	f70	451920	325775	세종 연기
+Le-Pain 99-1	f90	435783	334714	대전 유성구
+Le29	f50	556280	292506	서울 마포구
+Le82	c90	548157	304469	서울 강남구
+LeBlossom	h62	554482	298989	서울 용산구
+LeLe	c80	315943	506167	부산 부산진구
+LeTAO	f50	564620	289577	경기 고양
+Leader's Coffee and Wine	c70	555271	297413	서울 중구
+Leaf Coffee	c82	555494	300945	서울 중구
+Leaf Cups	c70	556275	297408	서울 중구
+Leaf Flower	m60	449807	322202	세종
+Leaf on Leaf	c80	408378	539217	경북 포항
+Leaflyene House	c70	558133	298069	서울 종로구
+Leanbakery	f80	386691	459959	대구 중구
+Leap	c70	481994	310882	충남 천안
+Lebois	f70	552844	303973	서울 강남구
+Lecker Lecker	f70	558628	291331	서울 서대문구
+Led Zeppelin Jeju	f90	148872	249038	제주 청주
+Lede	m8x	124899	232200	제주 서귀포
+Lee Chef House	f70	381811	314359	전북 전주
+Lee Design Hotel	h50	527235	315033	경기 용인
+Lee Do Coffee	f90	447478	329496	세종 연기
+Lee Do Hee Korean Beef Ribs	f70	498781	393082	충북 충주
+Lee Gimbap	f70	550908	306180	서울 강남구
+Lee Jung Won	f70	556498	298367	서울 중구
+Lee Kang Ga Guesthouse	h80	556018	291528	서울 마포구
+Lee Kyung Soon Sound Museum	s80	508766	337398	경기 안성
+Lee Seobang Wang Jokbal Bossam	f70	520935	306609	경기 화성
+Lee Soo Jokbal	f50	556769	300781	서울 중구
+Lee and Hoy's Coffee	c70	510703	319358	경기 용인
+Lee in young hanbok 이인영한복	m70	552367	304720	서울 강남구
+Lee's Cafe	c90	538609	311214	경기 성남
+Lee's Deli	f90	536118	310462	경기 성남
+Lee's table	c50	315949	285128	광주 광산구
+LeeSeoul Gallery	s80	554948	291080	서울 마포구
+Leeahn Coffee 당일로스팅 리안커피	c60	536647	264999	인천 연수구
+Leeahn Gallery	s70	557976	297199	서울 종로구
+Leeahn Gallery Daegu	s80	383011	461796	대구 수성구
+Leeahn Gallery Daegu	s90	385789	459916	대구 중구
+Leedstudio	m90	536298	311142	경기 성남
+Leegit Coffee	c70	553323	299049	서울 용산구
+Leehwaik Gallery	s60	556890	297701	서울 종로구
+Leein Stay Hotel	h90	286803	468983	경남 거제
+Leejae	h50	556381	300973	서울 중구
+Leejaemo Pizza	f70	315528	506502	부산 부산진구
+Leemong	c70	578732	488453	강원 강릉
+Leemz	c50	482418	225792	충남 태안
+Leepicheep	f80	561899	292025	서울 은평구
+Leesar Coffee	c70	551829	310191	서울 송파구
+Leesar Coffee	c72	554806	305379	서울 성동구
+Leesar Coffee	c74	556501	299858	서울 중구
+Leesar Coffee	c74	557062	298055	서울 종로구
+Leesar Coffee	c92	552704	304841	서울 강남구
+Leesar Coffee	c94	556175	298820	서울 중구
+Leestaurant	f90	548506	304320	서울 강남구
+Leesungdang 1945	f70	398721	271136	전북 군산
+Leeum Museum of Art	s90	553812	299930	서울 용산구
+Leeum Shop	m70	553806	299917	서울 용산구
+Leeway Coffee	c90	551273	311934	서울 송파구
+Leezip Coffee	c80	418059	310545	충남 논산
+Left Coffee	c80	559324	305274	서울 동대문구
+Legato Coffee	c60	317753	507137	부산 연제구
+Legna Napoli	f70	547891	295483	서울 관악구
+Lego Handson Campus	s70	553261	295873	서울 용산구
+Lehmann Maupin	s70	553493	299761	서울 용산구
+Leilani 7	f60	546004	289682	서울 금천구
+Lejardin	f80	525930	303113	경기 수원
+Lekker	f90	552248	304215	서울 강남구
+Lemix & The Cook	f60	550331	302795	서울 강남구
+Lemme Coffee	c90	556106	296384	서울 중구
+Lemon House 레몬하우스	h50	535433	316161	경기 광주
+Lemon Mart	m70	556553	298448	서울 중구
+Lemon Screen Golf	c50	550402	305389	서울 강남구
+Lemon Tree Guesthouse 2	h80	122185	225269	제주 서귀포
+Lemones	c50	556879	292760	서울 마포구
+Lemong	f5x	386548	459977	대구 중구
+Lemongrass Thai	f70	556480	302794	서울 성동구
+Lemongrass Thai	f90	548537	302132	서울 서초구
+Lemongrassthai ร้านอาหารไทยในโซล	f50	550946	308013	서울 송파구
+Lemontreux	f70	319260	408390	경남 진주
+Lenbol	c80	538137	283098	경기 시흥
+Leneodeu	f50	563807	283362	경기 고양
+Lente	f70	556366	292320	서울 마포구
+Lenwich	f72	550010	303654	서울 강남구
+Lenwich	f72	550462	300397	서울 서초구
+Leo Chow	f90	383712	457856	대구 남구
+Leo Leo Krub Tomyum House	f70	552284	299093	서울 용산구
+Leon & Matilda	c60	552144	302477	서울 강남구
+Leon's Pub	f80	547104	289632	서울 금천구
+Leon테일러 울산본점	s90	353909	531695	울산 남구
+Lepak Laa Restaurant	f70	556088	298691	서울 중구
+Leporem Ballet Shop	m80	565000	279999	경기 고양
+Les Amis Honnetes	f80	551209	302295	서울 강남구
+Les Amis Honnetes -레자미오네뜨 서울숲점	f60	341198	286034	서울 성동구
+Les Bourgeois	f80	551816	302298	서울 강남구
+Les Mains Magiques	m80	554922	293741	서울 마포구
+Les Planches	f92	316939	519709	부산 해운대구
+Les Planches	f92	317483	519735	부산 해운대구
+Les Rois Sti Coffee Roasters	c80	567001	278178	경기 고양
+Les Vins	m70	550050	303665	서울 강남구
+LesDom 레돔	f70	502010	388909	충북 충주
+LesVos	f70	554820	292051	서울 마포구
+Lesedrama	c90	385789	464234	대구 수성구
+Less,better	f80	320452	507703	부산 동래구
+Lestro	f60	549780	299895	서울 서초구
+Letage	f70	554655	304685	서울 성동구
+Lethemore Studio	s72	314334	506495	부산 남구
+Lethemore Studio	s72	315747	506564	부산 부산진구
+LetsRun Park Busan–Gyeongnam	s70	315501	487553	부산 강서구
+LetsRun Park Seoul	s80	544649	301319	경기 과천
+Letter 212	f60	573644	304997	경기 의정부
+Letter From	f60	386079	460703	대구 중구
+Leubien	f80	315405	288767	광주 서구
+Leubongbong	f50	554955	291709	서울 마포구
+Leubuke	m80	552201	302060	서울 강남구
+Leujiu	f90	549829	299891	서울 서초구
+Leulebeu	c90	526754	300315	경기 수원
+Levain Bakery	f70	326296	486921	경남 김해
+Levande Villa	c70	433590	337264	대전 서구
+Level 19	f70	538825	264090	인천 연수구
+Levers	c70	315973	518188	부산 해운대구
+Lewk	c70	554761	292130	서울 마포구
+Lex Hotel	h90	551434	302043	서울 강남구
+Leya	f70	556971	298455	서울 중구
+Little Stand Lemon	f90	555790	289863	서울 마포구
+Lucy's Lemonade Cafe	c70	144370	277836	제주
+L’espace	f70	551433	310576	서울 송파구
+L’ete	c92	317658	508233	부산 연제구
+M.bellow leather studio -엠벨로 가죽공방	s70	555038	304966	서울 성동구
+Medzinárodné letisko Inčchon	t60	546333	243999	인천 중구
+Mezinárodní letiště Kimhe	t70	318055	493806	부산 강서구
+Mezinárodní letiště Kimpcho	t70	555694	279749	서울 강서구
+Mezinárodní letiště Tegu	t70	389417	465888	대구 동구
+Mezinárodní letiště Čedžu	t70	151222	249278	제주 여수
+Na Lee's Kitchen	f70	549670	277869	경기 부천
+Next Level Bar	f80	509186	345367	서울 강남구
+Oh, My Lens	m80	559267	308559	서울 중랑구
+Oncle Levain	c50	557388	299019	서울 종로구
+Pain au Levain	f70	528148	316006	경기 용인
+Pain au Levain	f70	529501	305661	경기 수원
+Pain au Levain	f90	532992	306947	경기 용인
+Pane Lento	f70	555235	315579	서울 강동구
+Papaya Leaf	f90	550285	302763	서울 강남구
+Patisserie Lesgens	f70	547729	295446	서울 관악구
+Red Leaf Coffee Factory	c90	554978	297890	서울 용산구
+Respia Golf and Leisure Club	s70	535129	394503	강원 원주
+Respia Golf and Leisure Club	s70	540312	388024	원주
+Ristorante LEONE	f80	567098	278588	경기 고양
+Rodolphe Le Meunier	m70	549647	299827	서울 서초구
+SEFC Leoul Park	s50	551269	295210	서울 용산구
+SEFC Leoul Park	s50	556890	297701	서울 중구
+SK Leaders View	s70	555923	298068	서울 중구
+SK Leaders View Jeonju	s70	381387	310828	전북 전주
+Sesame Street Learn & Play	c80	517067	310635	경기 화성
+Siwoo Lee	f80	556110	319187	경기 하남
+Sk Leaders View Apartment	s60	383957	462330	대구 수성구
+Sous Le Gui	f70	550431	300409	서울 서초구
+Space LeeUFan	s50	316579	513679	부산 해운대구
+Stay By Leblossom	h50	554495	298991	서울 용산구
+TOUR les JOURS	f70	522522	306979	경기 화성
+TOUR les JOURS	f70	555414	315550	서울 강동구
+TOUS Les JOURS	f70	316350	498287	부산 사상구
+TOUS Les JOURS Cafe	f70	549233	304684	서울 강남구
+TOUS les JOURS	f50	520150	305988	경기 화성
+TOUS les JOURS	f50	547960	277878	경기 부천
+TOUS les JOURS	f60	565507	262492	경기 김포
+TOUS les JOURS	f60	565634	262286	경기 김포
+TOUS les JOURS	f70	316054	287772	광주 서구
+TOUS les JOURS	f70	316835	512055	부산 수영구
+TOUS les JOURS	f70	317001	517764	부산 해운대구
+TOUS les JOURS	f70	319055	282422	광주 광산구
+TOUS les JOURS	f70	319425	405976	경남 진주
+TOUS les JOURS	f70	401181	443047	경북 칠곡
+TOUS les JOURS	f70	501434	326662	경기 안성
+TOUS les JOURS	f70	514597	306744	경기 오산
+TOUS les JOURS	f70	514885	307594	경기 오산
+TOUS les JOURS	f70	520842	307428	경기 화성
+TOUS les JOURS	f70	523929	305424	경기 수원
+TOUS les JOURS	f70	527043	315374	경기 용인
+TOUS les JOURS	f70	531305	307807	경기 용인
+TOUS les JOURS	f70	533827	310747	경기 용인
+TOUS les JOURS	f70	536024	293018	경기 군포
+TOUS les JOURS	f70	536669	295599	경기 안양
+TOUS les JOURS	f70	536858	311247	경기 성남
+TOUS les JOURS	f70	537230	294286	경기 군포
+TOUS les JOURS	f70	547858	295513	서울 관악구
+TOUS les JOURS	f70	548445	290189	서울 영등포구
+TOUS les JOURS	f70	548891	256226	인천 중구
+TOUS les JOURS	f70	549004	303322	서울 강남구
+TOUS les JOURS	f70	549194	282452	경기 부천
+TOUS les JOURS	f70	549280	301078	서울 서초구
+TOUS les JOURS	f70	549395	285847	서울 구로구
+TOUS les JOURS	f70	549500	301571	서울 서초구
+TOUS les JOURS	f70	549513	301936	서울 서초구
+TOUS les JOURS	f70	549658	303049	서울 강남구
+TOUS les JOURS	f70	549783	295293	서울 동작구
+TOUS les JOURS	f70	549783	314658	서울 송파구
+TOUS les JOURS	f70	549801	302697	서울 서초구
+TOUS les JOURS	f70	549991	286729	서울 구로구
+TOUS les JOURS	f70	550342	286080	서울 구로구
+TOUS les JOURS	f70	550373	308924	서울 송파구
+TOUS les JOURS	f70	550897	302276	서울 강남구
+TOUS les JOURS	f70	551579	304198	서울 강남구
+TOUS les JOURS	f70	552323	290550	서울 영등포구
+TOUS les JOURS	f70	552868	311732	서울 송파구
+TOUS les JOURS	f70	552961	296469	서울 용산구
+TOUS les JOURS	f70	553099	292487	서울 영등포구
+TOUS les JOURS	f70	553372	314558	서울 강동구
+TOUS les JOURS	f70	553689	309605	서울 광진구
+TOUS les JOURS	f70	553765	312709	서울 강동구
+TOUS les JOURS	f70	553809	296690	서울 용산구
+TOUS les JOURS	f70	554340	305664	서울 성동구
+TOUS les JOURS	f70	554449	293120	서울 마포구
+TOUS les JOURS	f70	554673	307539	서울 광진구
+TOUS les JOURS	f70	554726	304878	서울 성동구
+TOUS les JOURS	f70	555378	297089	서울 용산구
+TOUS les JOURS	f70	555393	291979	서울 마포구
+TOUS les JOURS	f70	555475	301099	서울 중구
+TOUS les JOURS	f70	555493	313113	서울 강동구
+TOUS les JOURS	f70	555594	307752	서울 광진구
+TOUS les JOURS	f70	555647	294609	서울 마포구
+TOUS les JOURS	f70	555665	304383	서울 성동구
+TOUS les JOURS	f70	555747	286200	서울 강서구
+TOUS les JOURS	f70	555876	303352	서울 성동구
+TOUS les JOURS	f70	555912	303816	서울 성동구
+TOUS les JOURS	f70	556125	299129	서울 중구
+TOUS les JOURS	f70	556162	300620	서울 중구
+TOUS les JOURS	f70	556224	290465	서울 마포구
+TOUS les JOURS	f70	556534	301634	서울 중구
+TOUS les JOURS	f70	556593	299294	서울 중구
+TOUS les JOURS	f70	556724	305245	서울 동대문구
+TOUS les JOURS	f70	556812	290828	서울 마포구
+TOUS les JOURS	f70	557311	297280	서울 종로구
+TOUS les JOURS	f70	557467	295803	서울 종로구
+TOUS les JOURS	f70	557945	289093	서울 마포구
+TOUS les JOURS	f70	558244	304761	서울 동대문구
+TOUS les JOURS	f70	558507	301914	서울 성북구
+TOUS les JOURS	f70	559458	303542	서울 성북구
+TOUS les JOURS	f70	560926	315894	경기 남양주
+TOUS les JOURS	f70	561274	301956	서울 성북구
+TOUS les JOURS	f70	564109	292582	서울 은평구
+TOUS les JOURS	f70	565210	277882	경기 고양
+TOUS les JOURS	f70	567691	274805	경기 고양
+TOUS les JOURS	f70	572146	319549	경기 남양주
+TOUS les JOURS	f70	574857	304526	경기 의정부
+TOUS les JOURS	f80	125164	242456	제주 서귀포
+TOUS les JOURS	f80	323662	486630	경남 김해
+TOUS les JOURS	f80	491180	354449	충북 음성
+TOUS les JOURS	f80	564604	308190	서울 노원구
+TOUS les JOURS	f80	575960	491727	강원 강릉
+TOUS les JOURS	f90	553787	314019	서울 강동구
+TOUS les JOURS Café	f70	538218	295039	경기 안양
+TOUS les JOURS Café	f70	554045	307188	서울 광진구
+Texas Le Meilleur	f70	557098	298017	서울 종로구
+The Coffee Bean & Tea Leaf	c50	548361	312238	서울 송파구
+The Coffee Bean & Tea Leaf	c50	552541	287142	서울 양천구
+The Coffee Bean & Tea Leaf	c60	540597	268232	인천 연수구
+The Coffee Bean & Tea Leaf	c70	147830	236346	제주
+The Coffee Bean & Tea Leaf	c70	148432	253460	제주 성남
+The Coffee Bean & Tea Leaf	c70	151290	252763	제주 서귀포
+The Coffee Bean & Tea Leaf	c70	309889	503559	부산 중구
+The Coffee Bean & Tea Leaf	c70	309945	502897	부산 중구
+The Coffee Bean & Tea Leaf	c70	310661	503648	부산 중구
+The Coffee Bean & Tea Leaf	c70	322336	468050	경남 창원
+The Coffee Bean & Tea Leaf	c70	353582	531255	울산 남구
+The Coffee Bean & Tea Leaf	c70	500049	311136	경기 평택
+The Coffee Bean & Tea Leaf	c70	515674	283901	경기 화성
+The Coffee Bean & Tea Leaf	c70	515935	281918	경기 화성
+The Coffee Bean & Tea Leaf	c70	520437	306931	경기 화성
+The Coffee Bean & Tea Leaf	c70	520591	307484	경기 화성
+The Coffee Bean & Tea Leaf	c70	521106	305639	경기 화성
+The Coffee Bean & Tea Leaf	c70	522956	318819	경기 용인
+The Coffee Bean & Tea Leaf	c70	525032	348344	경기 이천
+The Coffee Bean & Tea Leaf	c70	526581	300001	경기 수원
+The Coffee Bean & Tea Leaf	c70	529027	305030	경기 수원
+The Coffee Bean & Tea Leaf	c70	529072	320025	경기 용인
+The Coffee Bean & Tea Leaf	c70	530532	300295	경기 수원
+The Coffee Bean & Tea Leaf	c70	532314	398132	강원 원주
+The Coffee Bean & Tea Leaf	c70	537070	310561	경기 성남
+The Coffee Bean & Tea Leaf	c70	537785	311247	경기 성남
+The Coffee Bean & Tea Leaf	c70	538529	312518	경기 성남
+The Coffee Bean & Tea Leaf	c70	544906	245308	인천 중구
+The Coffee Bean & Tea Leaf	c70	545806	244885	인천 중구
+The Coffee Bean & Tea Leaf	c70	546928	243462	인천 중구
+The Coffee Bean & Tea Leaf	c70	547846	312396	서울 송파구
+The Coffee Bean & Tea Leaf	c70	548138	312227	서울 송파구
+The Coffee Bean & Tea Leaf	c70	548671	278323	경기 부천
+The Coffee Bean & Tea Leaf	c70	548674	301038	서울 서초구
+The Coffee Bean & Tea Leaf	c70	548736	303235	서울 서초구
+The Coffee Bean & Tea Leaf	c70	548877	310420	서울 강남구
+The Coffee Bean & Tea Leaf	c70	549213	304163	서울 강남구
+The Coffee Bean & Tea Leaf	c70	549225	301398	서울 서초구
+The Coffee Bean & Tea Leaf	c70	549336	272581	인천 부평구
+The Coffee Bean & Tea Leaf	c70	549504	301696	서울 서초구
+The Coffee Bean & Tea Leaf	c70	549560	301354	서울 서초구
+The Coffee Bean & Tea Leaf	c70	549590	298556	서울 서초구
+The Coffee Bean & Tea Leaf	c70	549668	302650	서울 서초구
+The Coffee Bean & Tea Leaf	c70	549852	303643	서울 강남구
+The Coffee Bean & Tea Leaf	c70	549909	303423	서울 강남구
+The Coffee Bean & Tea Leaf	c70	550032	301186	서울 서초구
+The Coffee Bean & Tea Leaf	c70	550084	303497	서울 강남구
+The Coffee Bean & Tea Leaf	c70	550153	298740	서울 서초구
+The Coffee Bean & Tea Leaf	c70	550158	277752	경기 부천
+The Coffee Bean & Tea Leaf	c70	550210	302606	서울 강남구
+The Coffee Bean & Tea Leaf	c70	550375	304926	서울 강남구
+The Coffee Bean & Tea Leaf	c70	550552	304811	서울 강남구
+The Coffee Bean & Tea Leaf	c70	550587	305839	서울 강남구
+The Coffee Bean & Tea Leaf	c70	550623	305263	서울 강남구
+The Coffee Bean & Tea Leaf	c70	550673	305550	서울 강남구
+The Coffee Bean & Tea Leaf	c70	550712	310148	서울 송파구
+The Coffee Bean & Tea Leaf	c70	550715	306282	서울 강남구
+The Coffee Bean & Tea Leaf	c70	550931	312587	서울 송파구
+The Coffee Bean & Tea Leaf	c70	551004	303656	서울 강남구
+The Coffee Bean & Tea Leaf	c70	551090	305402	서울 강남구
+The Coffee Bean & Tea Leaf	c70	551095	301950	서울 서초구
+The Coffee Bean & Tea Leaf	c70	551168	308178	서울 송파구
+The Coffee Bean & Tea Leaf	c70	551456	305952	서울 강남구
+The Coffee Bean & Tea Leaf	c70	551494	306420	서울 강남구
+The Coffee Bean & Tea Leaf	c70	551597	302965	서울 강남구
+The Coffee Bean & Tea Leaf	c70	551682	310123	서울 송파구
+The Coffee Bean & Tea Leaf	c70	551715	311281	서울 송파구
+The Coffee Bean & Tea Leaf	c70	551734	302248	서울 강남구
+The Coffee Bean & Tea Leaf	c70	551763	290404	서울 영등포구
+The Coffee Bean & Tea Leaf	c70	551804	297966	서울 용산구
+The Coffee Bean & Tea Leaf	c70	551998	304983	서울 강남구
+The Coffee Bean & Tea Leaf	c70	552146	303954	서울 강남구
+The Coffee Bean & Tea Leaf	c70	552155	292989	서울 영등포구
+The Coffee Bean & Tea Leaf	c70	552268	292454	서울 영등포구
+The Coffee Bean & Tea Leaf	c70	552378	303719	서울 강남구
+The Coffee Bean & Tea Leaf	c70	552439	292931	서울 영등포구
+The Coffee Bean & Tea Leaf	c70	552455	304436	서울 강남구
+The Coffee Bean & Tea Leaf	c70	552817	287599	서울 양천구
+The Coffee Bean & Tea Leaf	c70	552865	299288	서울 용산구
+The Coffee Bean & Tea Leaf	c70	552880	296654	서울 용산구
+The Coffee Bean & Tea Leaf	c70	553544	313362	서울 강동구
+The Coffee Bean & Tea Leaf	c70	553572	309517	서울 광진구
+The Coffee Bean & Tea Leaf	c70	554413	310355	서울 광진구
+The Coffee Bean & Tea Leaf	c70	554591	322209	경기 하남
+The Coffee Bean & Tea Leaf	c70	554872	291486	서울 마포구
+The Coffee Bean & Tea Leaf	c70	555076	291274	서울 마포구
+The Coffee Bean & Tea Leaf	c70	555254	315593	서울 강동구
+The Coffee Bean & Tea Leaf	c70	555419	297401	서울 중구
+The Coffee Bean & Tea Leaf	c70	555628	293739	서울 서대문구
+The Coffee Bean & Tea Leaf	c70	555632	297353	서울 중구
+The Coffee Bean & Tea Leaf	c70	556047	297201	서울 중구
+The Coffee Bean & Tea Leaf	c70	556106	282642	서울 강서구
+The Coffee Bean & Tea Leaf	c70	556222	294113	서울 서대문구
+The Coffee Bean & Tea Leaf	c70	556297	294349	서울 서대문구
+The Coffee Bean & Tea Leaf	c70	556408	298107	서울 중구
+The Coffee Bean & Tea Leaf	c70	556530	298460	서울 중구
+The Coffee Bean & Tea Leaf	c70	556679	298293	서울 중구
+The Coffee Bean & Tea Leaf	c70	556692	297908	서울 중구
+The Coffee Bean & Tea Leaf	c70	557089	307052	서울 동대문구
+The Coffee Bean & Tea Leaf	c70	557153	298316	서울 종로구
+The Coffee Bean & Tea Leaf	c70	557253	297279	서울 종로구
+The Coffee Bean & Tea Leaf	c70	558230	288782	서울 마포구
+The Coffee Bean & Tea Leaf	c70	558665	302646	서울 성북구
+The Coffee Bean & Tea Leaf	c70	559244	305260	서울 동대문구
+The Coffee Bean & Tea Leaf	c70	559619	306019	서울 동대문구
+The Coffee Bean & Tea Leaf	c70	559729	278560	경기 김포
+The Coffee Bean & Tea Leaf	c70	563206	283267	경기 고양
+The Coffee Bean & Tea Leaf	c70	563662	267763	경기 김포
+The Coffee Bean & Tea Leaf	c70	565118	307652	서울 노원구
+The Coffee Bean & Tea Leaf	c70	565421	327402	경기 남양주
+The Coffee Bean & Tea Leaf	c70	566538	275461	경기 고양
+The Coffee Bean & Tea Leaf	c70	570630	268618	경기 파주
+The Coffee Bean & Tea Leaf	c70	572951	273676	경기 파주
+The Coffee Bean & Tea Leaf	c80	315631	505804	부산 부산진구
+The Coffee Bean & Tea Leaf	c80	534561	392746	강원 원주
+The Coffee Bean & Tea Leaf	c80	547838	288560	서울 금천구
+The Coffee Bean & Tea Leaf	c80	548539	289668	서울 구로구
+The Coffee Bean & Tea Leaf	c80	548578	312125	서울 송파구
+The Coffee Bean & Tea Leaf	c80	549674	305531	서울 강남구
+The Coffee Bean & Tea Leaf	c80	550451	302558	서울 강남구
+The Coffee Bean & Tea Leaf	c80	550915	288889	서울 구로구
+The Coffee Bean & Tea Leaf	c80	551959	288906	서울 영등포구
+The Coffee Bean & Tea Leaf	c80	552518	292487	서울 영등포구
+The Coffee Bean & Tea Leaf	c80	553067	292502	서울 영등포구
+The Coffee Bean & Tea Leaf	c80	554813	292346	서울 마포구
+The Coffee Bean & Tea Leaf	c80	555725	294580	서울 마포구
+The Coffee Bean & Tea Leaf	c80	556123	303987	서울 성동구
+The Coffee Bean & Tea Leaf	c80	556238	297545	서울 중구
+The Coffee Bean & Tea Leaf	c80	556971	298845	서울 종로구
+The Coffee Bean & Tea Leaf	c80	560031	292112	서울 은평구
+The Coffee Bean & Tea Leaf	c80	563909	302567	서울 강북구
+The Coffee Bean & Tea Leaf	c80	565379	306025	서울 노원구
+The Coffee Bean & Tea Leaf	c90	316779	513288	부산 해운대구
+The Coffee Bean & Tea Leaf	c90	464306	342711	충북 청주
+The Coffee Bean & Tea Leaf	c90	526890	302646	경기 수원
+The Coffee Bean & Tea Leaf	c90	537883	266180	인천 연수구
+The Coffee Bean & Tea Leaf	c90	539069	295302	경기 안양
+The Coffee Bean & Tea Leaf	c90	539362	295942	경기 안양
+The Coffee Bean & Tea Leaf	c90	541098	312635	경기 성남
+The Coffee Bean & Tea Leaf	c90	541671	288206	경기 광명
+The Coffee Bean & Tea Leaf	c90	544340	314096	경기 성남
+The Coffee Bean & Tea Leaf	c90	546894	304012	서울 서초구
+The Coffee Bean & Tea Leaf	c90	548289	303503	서울 서초구
+The Coffee Bean & Tea Leaf	c90	548552	304492	서울 강남구
+The Coffee Bean & Tea Leaf	c90	548554	301559	서울 서초구
+The Coffee Bean & Tea Leaf	c90	548736	305132	서울 강남구
+The Coffee Bean & Tea Leaf	c90	549355	249113	인천 중구
+The Coffee Bean & Tea Leaf	c90	549655	303025	서울 강남구
+The Coffee Bean & Tea Leaf	c90	550008	302731	서울 강남구
+The Coffee Bean & Tea Leaf	c90	550109	303994	서울 강남구
+The Coffee Bean & Tea Leaf	c90	550646	303455	서울 강남구
+The Coffee Bean & Tea Leaf	c90	550960	305939	서울 강남구
+The Coffee Bean & Tea Leaf	c90	551447	310781	서울 송파구
+The Coffee Bean & Tea Leaf	c90	552448	302878	서울 강남구
+The Coffee Bean & Tea Leaf	c90	552525	304720	서울 강남구
+The Coffee Bean & Tea Leaf	c90	552615	303862	서울 강남구
+The Coffee Bean & Tea Leaf	c90	553176	302706	서울 강남구
+The Coffee Bean & Tea Leaf	c90	553483	299847	서울 용산구
+The Coffee Bean & Tea Leaf	c90	553834	307064	서울 광진구
+The Coffee Bean & Tea Leaf	c90	553981	309491	서울 광진구
+The Coffee Bean & Tea Leaf	c90	555678	292502	서울 마포구
+The Coffee Bean & Tea Leaf	c90	556153	298573	서울 중구
+The Coffee Bean & Tea Leaf	c90	556264	296977	서울 중구
+The Coffee Bean & Tea Leaf	c90	556986	297898	서울 종로구
+The Coffee Bean & Tea Leaf	c90	557298	298736	서울 종로구
+The Coffee Bean & Tea Leaf	c90	557546	297328	서울 종로구
+The Coffee Bean & Tea Leaf	c90	557973	289286	서울 마포구
+The Coffee Bean & Tea Leaf	c90	558136	300372	서울 종로구
+The Coffee Bean & Tea Leaf	c90	558667	302944	서울 성북구
+The Coffee Bean & Tea Leaf	c90	565573	277196	경기 고양
+The Lee's	f70	438613	348402	대전 동구
+Tiệm cà phê Leng Keng	c70	551502	301649	서울 강남구
+Tour Les Jours	f70	547953	244089	인천 중구
+Tour Les Jours	f70	552552	302612	서울 강남구
+Tour Les Jours	f90	528944	297862	경기 수원
+Tours les Jours	f80	544935	245085	인천 중구
+Tous Le Jours	c70	527708	390253	강원 원주
+Tous Le Jours	f60	150025	252000	제주 서귀포
+Tous Les Jours	c50	497514	379824	충북 충주
+Tous Les Jours	f40	551122	308592	서울 송파구
+Tous Les Jours	f50	323869	458250	경남 창원
+Tous Les Jours	f50	330844	473058	경남 김해
+Tous Les Jours	f50	561216	293206	서울 은평구
+Tous Les Jours	f60	335874	504334	경남 양산
+Tous Les Jours	f70	311958	511182	부산 남구
+Tous Les Jours	f70	314905	505946	부산 부산진구
+Tous Les Jours	f70	316763	514059	부산 해운대구
+Tous Les Jours	f70	384430	521149	경북 경주
+Tous Les Jours	f70	385666	522411	경북 경주
+Tous Les Jours	f70	431930	334399	대전 서구
+Tous Les Jours	f70	435977	337768	대전 서구
+Tous Les Jours	f70	477392	307210	충남 아산
+Tous Les Jours	f70	536278	296106	경기 안양
+Tous Les Jours	f70	549325	314469	서울 송파구
+Tous Les Jours	f70	552247	286990	서울 양천구
+Tous Les Jours	f70	555046	312775	서울 강동구
+Tous Les Jours	f70	555810	295589	서울 서대문구
+Tous Les Jours	f70	556276	297407	서울 중구
+Tous Les Jours	f70	557226	317395	서울 강동구
+Tous Les Jours	f80	388215	461040	대구 북구
+Tous Les Jours	f80	539010	295358	경기 안양
+Tous Les Jours	f80	588314	373925	강원 춘천
+Tous Les Jours	f90	544988	245334	인천 중구
+Tous Les Jours	f90	548232	289362	서울 구로구
+Tous Les Jours	f90	554386	295007	서울 마포구
+Tous Les Jours	f90	556126	298605	서울 중구
+Tous Les Jours	f90	556390	300321	서울 중구
+Tous Les Jours 뚜레쥬르	f80	148808	248996	제주 청주
+Tous les Jours	f70	548122	312383	서울 송파구
+Tous les Jours	f70	549919	303449	서울 강남구
+Tous les Jours	f70	550266	309729	서울 송파구
+Tous les Jours	f70	553712	308562	서울 광진구
+Tous les Jours	f70	554595	298538	서울 용산구
+Tous les Jours	f70	560741	313438	경기 구리
+Tous les jours	f70	550166	302638	서울 강남구
+Van Leeuwen	f70	550491	300536	서울 서초구
+Viridian Leaf	c50	316989	512861	부산 해운대구
+Warung Lea Indonesia	f90	532850	278955	경기 안산
+Wood & Brick Le Gourmet	f80	559374	299619	서울 종로구
+Yeongdeungpo SK Leaders View	s70	551806	290107	서울 영등포구
+cafe le muse	c90	558189	297167	서울 종로구
+gute Leute	c74	550765	303428	서울 강남구
+gute Leute central kitchen	c70	554253	305825	서울 성동구
+le bar	f7x	550532	305681	서울 강남구
+le café dix	c40	554291	294831	서울 마포구
+leaf for tea	c70	542011	292874	경기 안양
+leather	m70	287568	462724	경남 거제
+lecommune	f60	297548	353610	전남 순천
+led zeppelin	f60	567099	275788	경기 고양
+leeblanc	c50	560599	337905	경기 양평
+leedulie	c50	150970	252200	제주 서귀포
+leega	f50	456792	472181	경북 안동
+leegane	f80	385976	461887	대구 수성구
+lemonmuseum	c90	129855	261774	제주 서귀포
+lemur coffee seoul	c70	551737	303606	서울 강남구
+leonphocha	f60	549364	278462	경기 부천
+l’ATELIER LE PLI	f70	555197	290485	서울 마포구
+never the less	c60	386794	459238	대구 중구
+orzo le beau temps 오르조 르브텀	f70	555886	299989	서울 강남구
+sous le gui	f70	553591	300034	서울 용산구
+the leo house	f80	499529	308971	경기 평택
+tous les jours	c70	553468	299607	서울 용산구
+urban le toit	c70	149132	254179	제주 서귀포
+경희대학교 혜정박물관	s80	524088	307963	경기 수원
+고빙고	f70	549478	290344	서울 영등포구
+구테로이테 gute Leute	c90	551759	303967	서울 강남구
+그레이트캠프 르푸앙 GreatCamp LePoint	h90	570832	346895	경기 가평
+낭쿰낭쿰 산방산점	f90	127889	227927	제주 서귀포
+더홍	f70	388504	458656	대구 북구
+더홍씨호텔	h90	576539	487626	강원 강릉
+동부레저파크 DongBu LeisurePark	s70	281518	462403	경남 거제
+동탄 꽃집 Lee & Lee Flower Market	s80	525236	291988	경기 화성
+뚜레쥬르 Tous Les Jours	f40	322833	490202	경남 김해
+레디유 lediu korea makeup kbeauty	s80	555768	291982	서울 마포구
+레몬드 Lemoned	c90	555378	301975	서울 성동구
+레오마켓 :: leo market	m70	313316	508895	부산 남구
+레포빌 보드하우스 Lepovill Board House	h60	537030	439300	강원 평창
+렌조 타파타 Lenzo Tapata	f90	274176	374180	전남 여수
+르 팩토리 Le factory	f70	553964	299187	서울 용산구
+르낫농 Le Nanan	f70	555987	292112	서울 마포구
+르빠레뜨 Le Palette	s70	549512	298964	서울 서초구
+르옹드 하우스 Le Onde	f80	353851	531306	울산 남구
+르카페 Le Cafe	f80	551494	301610	서울 강남구
+르포르테, Le Forte	f90	553546	289957	서울 영등포구
+르푸앙 어반캠프 LePoint UrbanCamp	f70	550610	310101	서울 송파구
+르푸앙 어반캠프 LePoint UrbanCamp	f70	551483	301598	서울 강남구
+리플레이 뮤직 Leaplay Music	s50	552636	303088	서울 강남구
+리향	f40	552272	319148	경기 하남
+리향	f90	549054	300929	서울 서초구
+리향	f90	550995	304427	서울 강남구
+마샬아츠트릭킹 아카데미 Lexma 수원점	s70	528420	301901	경기 수원
+마샬아츠트릭킹 아카데미 Lexma 수원점	s80	530218	296996	경기 수원
+만지작 Leather studio	m70	520120	304665	경기 화성
+메종렁뜨멍 Maison Lentement	m70	541020	313603	경기 성남
+불영사계곡	s60	495831	530828	
+불영암	s70	544591	292168	서울 금천구
+빛의정원 Led 플라워 카페	c60	526367	308639	경기 수원
+사계전복 산방산	f80	124817	230283	제주 서귀포
+산방고깃공간	f60	123656	231064	제주 서귀포
+산방낙지	f50	564565	300575	서울 강북구
+산방도감	m50	124727	233742	제주 서귀포
+산방산	s88	124373	231538	제주 서귀포
+산방산 소희네국수	f70	123600	230909	제주 서귀포
+산방산 온천 게스트하우스	h80	124874	229942	제주 서귀포
+산방산 우리동네 숯불갈비	f80	123380	230538	제주 서귀포
+산방산국수맛집	f80	123397	231379	제주 서귀포
+산방산대빵	h80	124865	229931	제주 서귀포
+산방산랜드	s80	123387	231148	제주 서귀포
+산방산비원	s70	286016	452705	거제
+산방산수두리보말칼국수	f90	146692	257600	서울 강남구
+산방산에옛촌	f70	124695	230306	제주 서귀포
+산방산의 품	h60	125413	230077	제주 서귀포
+산방산접짝뼈앤돌우럭	f70	121168	225759	제주 서귀포
+산방산초가집	f90	124560	233876	제주 서귀포
+산방식당	f72	149032	253610	제주 성남
+산방식당	f7x	122355	225420	제주 서귀포
+산방식당 제주공항점	f82	149192	249764	제주 가시버
+산방식당 제주공항점	f82	150970	252200	제주 서귀포
+산방연대	s72	123171	230653	제주 서귀포
+산방연대	s72	123629	231418	제주 서귀포
+산방휴게소	f70	123080	230878	제주 서귀포
+순정갈비 선릉직영점	f60	550513	305365	서울 강남구
+순정감자	f4x	149855	252959	제주 성남
+순정감자탕	f62	548506	312123	서울 송파구
+순정닭꼬치 부산대점	f60	323083	508704	부산 금정구
+순정닭발	f50	436180	335236	대전 유성구
+순정문어	f90	151850	250009	제주 서귀포
+순정반점	f60	564438	262653	경기 김포
+순정순대원조	f50	465752	349070	충북 청주
+순정씨네농장	f50	354151	340860	남원
+순정이네	c70	561739	437511	강원 평창
+순정제빵소	f80	538893	297690	경기 안양
+순정족발	f90	551811	302106	서울 강남구
+순정족발 종촌점	f80	450196	324399	세종 연기
+순정축협	f90	355525	287502	전북 정읍
+순정키친	f70	553661	313334	서울 강동구
+순정하이볼	f40	556060	283246	서울 강서구
+순정한우 정육식당	f72	546872	304262	서울 서초구
+순정한우정육식당	f73	550077	303290	서울 강남구
+순정한우정육식당	f73	550886	303669	서울 강남구
+순정한우정육식당 교대점	f80	548903	301392	서울 서초구
+안동 레옹 Leon pub&bar	f80	455936	474824	경북 안동
+야익스커피로스터스	f90	435772	336512	대전 서구
+어청도	f50	395840	271136	전북 군산
+어청도횟집	f70	386736	460618	대구 중구
+연합횟집	f90	314026	510987	부산 수영구
+이두림 Lee Do Rim	c70	557964	297137	서울 종로구
+작천정 le petit jardin	c90	354929	510610	울산 남구
+전통평양냉면 제형면옥	f90	563567	307010	서울 노원구
+제주 산방산 흑돼지맛집	f70	123578	230849	제주 서귀포
+제주 산방산흑돼지	s72	123553	230837	제주 서귀포
+제주도 산방산	s70	123622	231245	제주 서귀포
+제주도 산방산	s70	148006	247160	제주 서귀포
+제주오광흑돼지 서귀포오션뷰 방어축제거리 모슬포맛집 산방산맛집	f80	124497	257600	제주 서귀포
+제형면옥 들안길본점	f90	383910	461732	대구 수성구
+제형밀면	f80	411679	434676	경북 구미
+청평 행복 추풍령감자탕	f80	583150	351000	경기 가평
+추풍령칼삼겹살	f50	280168	242761	전남 목포
+추풍령할매갈비집	f80	420627	400370	경북 김천
+추풍령휴게소	f82	420036	400033	경북 김천
+추풍령휴게소 공중화장실	s80	419990	400315	경북 김천
+카페 레쉬 Cafe Leshy	c70	440691	415058	경북 상주
+토끼굴 Le Salon du Lapin	f90	554818	291869	서울 마포구
+행복 추풍령 감자탕 묵은지	f50	623743	343766	강원 철원
+혜정닭갈비	f90	587909	372752	강원 춘천
+호텔이본 Hotel LeeBon	f90	552301	305226	서울 강남구
+회명사	s40	322853	507421	부산 금정구

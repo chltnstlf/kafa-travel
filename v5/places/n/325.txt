@@ -1,0 +1,509 @@
+24guesthouse Seoul Jongno	h60	557301	299237	서울 종로구
+Angel-in-us Coffee Jochiwon Branch	c80	460373	329240	세종 청주
+Apgujeongharu Jongno 압구정하루 종로직영점	f70	557375	299050	서울 종로구
+Artisee Jongno GranSeoul	c70	557063	298169	서울 종로구
+Aventree Hotel Jongno	h70	557310	298321	서울 종로구
+BHC치킨 구성마북점	f70	530169	312176	경기 용인
+Bakery Cafe Jolly	c50	565505	324706	경기 남양주
+Big John's Place	h90	550404	302730	서울 강남구
+Big John's Restaurant	f70	400366	441354	경북 칠곡
+Bodle handmade joy	m80	562136	307716	서울 노원구
+Brooklyn Burger Joint Dongbu Ichon	f90	552162	296726	서울 용산구
+Brooklyn The Burger Joint	f50	537024	310557	경기 성남
+Brooklyn The Burger Joint	f72	556887	297877	서울 중구
+Brooklyn The Burger Joint	f72	557136	297853	서울 종로구
+Brooklyn The Burger Joint	f82	552641	304456	서울 강남구
+Brooklyn The Burger Joint	f90	549606	299974	서울 서초구
+Brooklyn the Burger Joint	f92	551259	305557	서울 강남구
+Brooklyn the Burger Joint Yeouido	f90	552414	292482	서울 영등포구
+Bupyeong Jokbal	f90	309955	502732	부산 중구
+Burger de Joseon	f90	557552	297049	서울 종로구
+By JoJo	m72	551841	302119	서울 강남구
+CACHI Flower Cafe Jongro	c90	557058	298370	서울 종로구
+Cafe JOOL	c50	555211	291965	서울 마포구
+Cafe JOY	c70	434362	338589	대전 서구
+Cafe Joyulso	c50	552507	286360	서울 양천구
+Cafe jojomomo	c60	540274	295837	경기 안양
+Chadong Jo	c50	575130	335976	경기 가평
+Chicken Baengi Jongno Myo-dong	f70	557214	299157	서울 종로구
+Coffee, On Journey	c70	404856	310465	전북 익산
+Corner Pizza Joint	f80	451709	400721	
+Corner Pizza Joint	f80	498889	359779	서울 강남구
+Grand Josun Busan	h90	316004	516306	부산 해운대구
+Grand Josun Jeju	h70	125252	240819	제주 서귀포
+Grand Josun Jeju	h80	150452	254024	제주 서귀포
+HOTEL GRIM JONGNO	h70	557217	298968	서울 종로구
+Horang's Jolla ddeok 호랑이졸라떡	s70	324020	465224	경남 창원
+Hotel Aventree Jongno	h70	557307	298332	서울 종로구
+Hotel Biz Jongno Insadong	h60	557328	298850	서울 종로구
+Hotel Joy	h80	496056	304792	경기 평택
+Hotel POP3 Jongno	h90	557110	298962	서울 종로구
+Howard Johnson Jeju Seogwipo	h70	125473	255975	제주 서귀포
+Inspired By Jojo 인스파이어드 바이 조조	m70	552847	304817	서울 강남구
+J mini Hotel Jongno Insadong	h50	556981	299131	서울 중구
+JOE & THE JUICE	c70	552571	292786	서울 영등포구
+JOE & THE JUICE	c70	552968	296470	서울 용산구
+JOE & THE JUICE	c82	550913	306086	서울 강남구
+JOE & THE JUICE	c90	386691	459058	대구 중구
+JOE & THE JUICE	c90	566773	275104	경기 고양
+JOE & THE JUICE	c92	552539	302891	서울 강남구
+JOE's SANDWICH café	f70	549760	298569	서울 서초구
+JOGAKBO	f90	552550	302893	서울 강남구
+JONAS	c70	131769	220797	제주
+JONGNO BOOKS	m70	561336	315144	경기 남양주
+JOSEPH STEAK	f70	538007	310455	경기 성남
+JOUR DES CREPE	f70	554707	304090	서울 성동구
+JOURNEY MAN	f70	553129	307535	서울 광진구
+Jimmy John's	f70	549466	302956	서울 강남구
+Jo Guesthouse Incheon Airport	h60	549430	249868	인천 중구
+Jo&Dawson	c70	557088	298144	서울 종로구
+Jo's Lounge	m70	556602	297237	서울 중구
+Joajji	c90	149679	245061	제주
+Joam-ri	s70	508444	281972	경기 화성
+Joanne Teddy Bear	m60	543677	245836	인천 중구
+Joanne teddy bear	s90	124008	243461	제주 서귀포
+Joayo	f50	496742	300601	경기 평택
+Jobisan	s60	511889	336723	경기 용인
+Joc 젤라또	f80	587816	372452	강원 춘천
+Jochimnyeong	s50	599473	450167	
+Jodo-myeon	s70	229660	204800	진도
+Joe & The Juice	c90	538138	265756	인천 연수구
+Joe & The Juice	c90	539264	311215	경기 성남
+Joe & The Juice	c90	553877	312433	서울 강동구
+Joe Coffee Lab	c80	574767	248747	인천
+Joe's Sandwich	f50	552661	287678	서울 양천구
+Joe's Sandwich	f70	556021	298292	서울 중구
+Joe's Sandwich	f72	551213	308364	서울 송파구
+Joe's Sandwich	f74	550495	300581	서울 서초구
+Joe's Sandwich	f74	551368	304256	서울 강남구
+Joe's Sandwich	f75	551815	302661	서울 강남구
+Joe's Sandwich & Coffee	f70	549369	301758	서울 서초구
+Joe's Sandwich & Coffee	f70	550312	305874	서울 강남구
+Joen Audio	m70	549752	299925	서울 서초구
+Joeunchi	s40	576917	408277	
+Joe’s Sandwich	f70	552669	296650	서울 용산구
+Joe’s Sandwich	f70	565214	289632	경기 고양
+Jofree CAKE	c80	553856	304849	서울 성동구
+Jogabi Seafood Bar	f90	556503	298418	서울 중구
+Jogee Restaurant	f70	520976	281795	경기 화성
+Joginalu	f80	531203	284804	경기 안산
+Jogyesan	s70	300251	331361	전남 순천
+John & Matt Taco	f70	557610	319087	경기 하남
+John&Jean’s Pizzeria	f70	528693	301247	경기 수원
+John&Maria	f70	314808	291124	광주 동구
+John&Matt 존맛타코	f70	557671	318836	경기 하남
+John's Burger	f70	384506	456512	대구 남구
+John312	f50	550148	275493	경기 부천
+Johncook Deli Meats	f70	529019	305032	경기 수원
+Johncook Deli Meats	f70	554149	305683	서울 성동구
+Johnny Bar	f50	554264	295099	서울 마포구
+Johnny Coffee	c70	543587	288580	경기 광명
+Johnny Kim Cafe	c70	536377	292484	경기 군포
+Johnny Rockets	f60	566155	274460	경기 고양
+Johnny Rockets	f80	315965	288078	광주 서구
+Johnny Rockets	f80	387827	462899	대구 동구
+Johnny Rockets	f80	518763	308643	경기 화성
+Johnny Rockets	f80	524219	361327	경기 여주
+Johnny Rockets	f80	532916	312646	경기 용인
+Johnny Rockets	f80	547253	298170	서울 서초구
+Johnny Rockets	f80	550424	300320	서울 서초구
+Johnny Rockets Handcrafted Burger	f60	130586	231690	제주 서귀포
+John네땡기는맛집	f50	561639	303785	서울 성북구
+Johwaloun	m60	555364	291029	서울 마포구
+Johyun Gallery	s70	317793	507848	부산 해운대구
+Johyun Gallery	s70	552525	304711	서울 강남구
+Johyun Gallery	s70	555599	300547	서울 중구
+Johyun Gallery Haeundae	s90	316093	516427	부산 해운대구
+Join the dance	f80	555890	292194	서울 마포구
+Joint Security Area	s70	595558	267666	서울
+Joinvite	c70	551126	304993	서울 강남구
+Jola Chatok	f50	556774	300872	서울 중구
+Joliat Coffee	c50	557180	300118	서울 종로구
+Jolilure	f70	385409	455392	대구 달서구
+Joliyeonnam	f70	556117	292626	서울 마포구
+Jollyi	f80	565633	306446	서울 노원구
+Jomaru Restaurant Munhyundong	f70	309824	502486	부산 중구
+Jon Ramen	f90	556294	299904	서울 중구
+Jong's Bakery	f50	150706	252460	제주 서귀포
+Jonga mando	f70	556888	298955	서울 중구
+Jongjasan	s60	608330	318301	
+Jongmun	f70	140457	225506	제주
+Jongnowon motel	h50	557504	298948	서울 종로구
+Jongro Amare Hotel	h90	557139	298974	서울 종로구
+Jonny Dumpling	f70	553382	299210	서울 용산구
+Joo	f70	480969	310376	충남 천안
+JooA.N-주아앤	f60	543261	312832	경기 성남
+Joons	f80	555172	292290	서울 마포구
+Joopasoo cafe&store	c90	319217	411356	경남 진주
+Jooyeon	m50	557815	296972	서울 종로구
+Jorokbawibong	s50	507139	498777	태백
+Josee 조제	f60	536170	293501	경기 군포
+Joseon Gimbap	f90	557876	298175	서울 종로구
+Joseon Momil	f60	334486	429330	경남 의령
+Joseon Royal Residence	h60	606346	310111	
+Joseph	f73	549684	299697	서울 서초구
+Joseph	f8x	315542	512042	부산 수영구
+Joseph Marant Bindery	s70	548980	297136	서울 서초구
+Joshua's	m70	144985	291880	제주 서귀포
+Josik	c70	141052	233315	제주 서귀포
+Josilbeo	m50	558881	300829	서울 종로구
+Josua cafe	c50	549496	277233	경기 부천
+Josun Deli	f70	315601	515395	부산 해운대구
+Joung Kyu Kim	f60	147406	235688	제주
+Jour de joie	m80	520167	307124	경기 화성
+Jovy's Grill	f90	559327	299685	서울 종로구
+Jowon-dong, Suwon	s70	530555	300944	경기 수원
+Joy Board Cafe	c60	552649	303873	서울 강남구
+Joy Gryson	m70	554437	322370	경기 하남
+Joy Music Studio	s70	478923	312286	충남 천안
+Joy Pub	f70	553986	294353	서울 마포구
+Joy's Amici	f70	556271	297315	서울 중구
+Joyang Mart	m70	553890	306741	서울 광진구
+Joyous Tak Studio	s70	547730	303663	서울 서초구
+Joypool	s70	588219	327939	경기 포천
+Joythail	f70	497980	346442	충북 음성
+Kimchi Guesthouse Jongno	h60	557646	296963	서울 종로구
+Lee Seobang Wang Jokbal Bossam	f70	520935	306609	경기 화성
+Lee Soo Jokbal	f50	556769	300781	서울 중구
+Little John Bookstore	m80	525220	307392	경기 수원
+Lyžařské středisko Jongpchjong	h60	564300	468200	강원 평창
+MES JOIES	c72	316447	515812	부산 해운대구
+Ma Jolie Bouteille	m90	553950	299540	서울 용산구
+Maison Jo	f90	548197	301011	서울 서초구
+Mapo Jokbal & Jeon	f70	521013	305305	경기 화성
+Mes Joies	f72	316033	516143	부산 해운대구
+Michael Jordan's Steak House	f90	546665	238940	인천 중구
+Mick Jones's Pizza 목동점	f70	551392	290964	서울 영등포구
+Myeongdong Joomak	f90	556264	298553	서울 중구
+Myth Jokbal	f70	556464	298343	서울 중구
+Myth Jokbal	f90	555567	292372	서울 마포구
+New York Pizza And Social Joint	f70	554092	299303	서울 용산구
+Oh hyang jokbal	f60	556317	297393	서울 중구
+PALMI JOGAE KALGUKSU	f70	551669	288931	서울 영등포구
+PAPA JOHN'S PIZZA	f70	555321	303568	서울 성동구
+PAPA JOHN’S Pizza	f70	567083	471148	강원 평창
+Papa John's	f60	588139	374913	강원 춘천
+Papa John's	f70	384995	462515	대구 수성구
+Papa John's	f80	323165	508507	부산 금정구
+Papa John's	f80	532445	395950	강원 원주
+Papa John's	f80	539565	265091	인천 연수구
+Papa John's	f80	551885	293190	서울 영등포구
+Papa John's	f80	557645	295602	서울 종로구
+Papa John's	f90	552090	302840	서울 강남구
+Papa John's	f90	563987	279166	경기 고양
+Papa John's Dogok Branch	f70	548708	304655	서울 강남구
+Papa John's Korea Office	f70	552797	303006	서울 강남구
+Papa John's Pizza	f50	435325	336920	대전 서구
+Papa John's Pizza	f50	464235	342672	충북 청주
+Papa John's Pizza	f50	534613	393329	강원 원주
+Papa John's Pizza	f50	548550	301915	서울 서초구
+Papa John's Pizza	f50	549136	299173	서울 서초구
+Papa John's Pizza	f50	551337	304237	서울 강남구
+Papa John's Pizza	f50	555428	292085	서울 마포구
+Papa John's Pizza	f50	556545	298967	서울 중구
+Papa John's Pizza	f50	565470	305756	서울 노원구
+Papa John's Pizza	f60	526731	308136	경기 수원
+Papa John's Pizza	f60	541196	313359	경기 성남
+Papa John's Pizza	f60	549639	303863	서울 강남구
+Papa John's Pizza	f60	549895	288699	서울 구로구
+Papa John's Pizza	f60	555489	285621	서울 강서구
+Papa John's Pizza	f60	555524	286543	서울 강서구
+Papa John's Pizza	f70	314650	291640	광주 동구
+Papa John's Pizza	f70	315318	511222	부산 수영구
+Papa John's Pizza	f70	315575	505941	부산 부산진구
+Papa John's Pizza	f70	317672	507455	부산 부산진구
+Papa John's Pizza	f70	529696	299537	경기 수원
+Papa John's Pizza	f70	539976	309517	경기 성남
+Papa John's Pizza	f70	552701	312945	서울 강동구
+Papa John's Pizza	f70	559973	295785	서울 종로구
+Papa John's Pizza	f80	315854	515067	부산 해운대구
+Papa John's Pizza	f80	520922	306043	경기 화성
+Papa John's Pizza	f80	533669	308764	경기 용인
+Papa John's Pizza	f80	537021	311453	경기 성남
+Papa John's Pizza	f80	548241	312295	서울 송파구
+Papa John's Pizza	f80	548553	295652	서울 관악구
+Papa John's Pizza	f80	555389	301174	서울 중구
+Papa John's Pizza	f80	558979	300990	서울 성북구
+Papa John's Pizza	f90	317150	513142	부산 해운대구
+Papa John's Pizza	f90	527671	315193	경기 용인
+Papa John's Pizza	f90	531538	308064	경기 용인
+Papa John's Pizza	f90	538365	296063	경기 안양
+Papa John's Pizza	f90	538493	312882	경기 성남
+Papa John's Pizza	f90	550405	305771	서울 강남구
+Papa John's Pizza	f90	555715	294916	서울 서대문구
+Papa John's Pizza	f90	562724	292009	서울 은평구
+Papa Johns	f60	549754	285530	서울 구로구
+Papa Johns	f60	554902	315452	서울 강동구
+Papa Johns	f60	562605	302595	서울 강북구
+Papa Johns	f70	310804	502003	부산 서구
+Papa Johns	f70	540002	273376	인천 남동구
+Papa Johns	f70	547258	286855	서울 금천구
+Papa Johns	f70	550502	308472	서울 송파구
+Papa Johns	f70	551155	310818	서울 송파구
+Papa Johns	f70	552184	286128	서울 양천구
+Papa Johns	f70	552803	287063	서울 양천구
+Papa Johns	f70	557779	300204	서울 종로구
+Papa Johns	f80	315135	286986	광주 서구
+Papa Johns	f80	384155	313060	전북 전주
+Papa Johns	f80	536085	292257	경기 군포
+Papa Johns	f80	560339	292522	서울 은평구
+Papa Johns	f90	553881	307528	서울 광진구
+Papa Johns	f90	567420	277661	경기 고양
+Papa Johns pizza	f50	554713	294411	서울 마포구
+Ramada Seoul Jong-no	h60	557183	299810	서울 종로구
+Real Job Korea	f60	553359	273492	인천 계양구
+Rolling Pasta Jongno	f90	556952	298802	서울 중구
+Royal Tombs of the Joseon Dynasty	s70	519508	445504	강원 영월
+SLICE PIZZA MARKET Munjeong Joint	f80	548303	312161	서울 송파구
+Salon De Joi	f60	434545	330166	대전 유성구
+Seoul Jongno Hostel	h70	556919	298642	서울 중구
+Sindosegi Jongno-gu Office	f90	557197	298189	서울 종로구
+Solsot Jongro-tower 솔솥	f70	557080	298352	서울 종로구
+Stay Ohana Jongno	h70	556947	298475	서울 중구
+Strength Jongno	c70	556977	298834	서울 중구
+Suncheon Jorye Lake Park	s90	296672	352289	전남 순천
+THE WAL'Z & JOYPIA	c70	549433	303431	서울 강남구
+TOUR les JOURS	f70	522522	306979	경기 화성
+TOUR les JOURS	f70	555414	315550	서울 강동구
+TOUS Les JOURS	f70	316350	498287	부산 사상구
+TOUS Les JOURS Cafe	f70	549233	304684	서울 강남구
+TOUS les JOURS	f50	520150	305988	경기 화성
+TOUS les JOURS	f50	547960	277878	경기 부천
+TOUS les JOURS	f60	565507	262492	경기 김포
+TOUS les JOURS	f60	565634	262286	경기 김포
+TOUS les JOURS	f70	316054	287772	광주 서구
+TOUS les JOURS	f70	316835	512055	부산 수영구
+TOUS les JOURS	f70	317001	517764	부산 해운대구
+TOUS les JOURS	f70	319055	282422	광주 광산구
+TOUS les JOURS	f70	319425	405976	경남 진주
+TOUS les JOURS	f70	401181	443047	경북 칠곡
+TOUS les JOURS	f70	501434	326662	경기 안성
+TOUS les JOURS	f70	514597	306744	경기 오산
+TOUS les JOURS	f70	514885	307594	경기 오산
+TOUS les JOURS	f70	520842	307428	경기 화성
+TOUS les JOURS	f70	523929	305424	경기 수원
+TOUS les JOURS	f70	527043	315374	경기 용인
+TOUS les JOURS	f70	531305	307807	경기 용인
+TOUS les JOURS	f70	533827	310747	경기 용인
+TOUS les JOURS	f70	536024	293018	경기 군포
+TOUS les JOURS	f70	536669	295599	경기 안양
+TOUS les JOURS	f70	536858	311247	경기 성남
+TOUS les JOURS	f70	537230	294286	경기 군포
+TOUS les JOURS	f70	547858	295513	서울 관악구
+TOUS les JOURS	f70	548445	290189	서울 영등포구
+TOUS les JOURS	f70	548891	256226	인천 중구
+TOUS les JOURS	f70	549004	303322	서울 강남구
+TOUS les JOURS	f70	549194	282452	경기 부천
+TOUS les JOURS	f70	549280	301078	서울 서초구
+TOUS les JOURS	f70	549395	285847	서울 구로구
+TOUS les JOURS	f70	549500	301571	서울 서초구
+TOUS les JOURS	f70	549513	301936	서울 서초구
+TOUS les JOURS	f70	549658	303049	서울 강남구
+TOUS les JOURS	f70	549783	295293	서울 동작구
+TOUS les JOURS	f70	549783	314658	서울 송파구
+TOUS les JOURS	f70	549801	302697	서울 서초구
+TOUS les JOURS	f70	549991	286729	서울 구로구
+TOUS les JOURS	f70	550342	286080	서울 구로구
+TOUS les JOURS	f70	550373	308924	서울 송파구
+TOUS les JOURS	f70	550897	302276	서울 강남구
+TOUS les JOURS	f70	551579	304198	서울 강남구
+TOUS les JOURS	f70	552323	290550	서울 영등포구
+TOUS les JOURS	f70	552868	311732	서울 송파구
+TOUS les JOURS	f70	552961	296469	서울 용산구
+TOUS les JOURS	f70	553099	292487	서울 영등포구
+TOUS les JOURS	f70	553372	314558	서울 강동구
+TOUS les JOURS	f70	553689	309605	서울 광진구
+TOUS les JOURS	f70	553765	312709	서울 강동구
+TOUS les JOURS	f70	553809	296690	서울 용산구
+TOUS les JOURS	f70	554340	305664	서울 성동구
+TOUS les JOURS	f70	554449	293120	서울 마포구
+TOUS les JOURS	f70	554673	307539	서울 광진구
+TOUS les JOURS	f70	554726	304878	서울 성동구
+TOUS les JOURS	f70	555378	297089	서울 용산구
+TOUS les JOURS	f70	555393	291979	서울 마포구
+TOUS les JOURS	f70	555475	301099	서울 중구
+TOUS les JOURS	f70	555493	313113	서울 강동구
+TOUS les JOURS	f70	555594	307752	서울 광진구
+TOUS les JOURS	f70	555647	294609	서울 마포구
+TOUS les JOURS	f70	555665	304383	서울 성동구
+TOUS les JOURS	f70	555747	286200	서울 강서구
+TOUS les JOURS	f70	555876	303352	서울 성동구
+TOUS les JOURS	f70	555912	303816	서울 성동구
+TOUS les JOURS	f70	556125	299129	서울 중구
+TOUS les JOURS	f70	556162	300620	서울 중구
+TOUS les JOURS	f70	556224	290465	서울 마포구
+TOUS les JOURS	f70	556534	301634	서울 중구
+TOUS les JOURS	f70	556593	299294	서울 중구
+TOUS les JOURS	f70	556724	305245	서울 동대문구
+TOUS les JOURS	f70	556812	290828	서울 마포구
+TOUS les JOURS	f70	557311	297280	서울 종로구
+TOUS les JOURS	f70	557467	295803	서울 종로구
+TOUS les JOURS	f70	557945	289093	서울 마포구
+TOUS les JOURS	f70	558244	304761	서울 동대문구
+TOUS les JOURS	f70	558507	301914	서울 성북구
+TOUS les JOURS	f70	559458	303542	서울 성북구
+TOUS les JOURS	f70	560926	315894	경기 남양주
+TOUS les JOURS	f70	561274	301956	서울 성북구
+TOUS les JOURS	f70	564109	292582	서울 은평구
+TOUS les JOURS	f70	565210	277882	경기 고양
+TOUS les JOURS	f70	567691	274805	경기 고양
+TOUS les JOURS	f70	572146	319549	경기 남양주
+TOUS les JOURS	f70	574857	304526	경기 의정부
+TOUS les JOURS	f80	125164	242456	제주 서귀포
+TOUS les JOURS	f80	323662	486630	경남 김해
+TOUS les JOURS	f80	491180	354449	충북 음성
+TOUS les JOURS	f80	564604	308190	서울 노원구
+TOUS les JOURS	f80	575960	491727	강원 강릉
+TOUS les JOURS	f90	553787	314019	서울 강동구
+TOUS les JOURS Café	f70	538218	295039	경기 안양
+TOUS les JOURS Café	f70	554045	307188	서울 광진구
+Tamradam Jonggak 탐라담 종각점	f70	556961	298476	서울 중구
+That’s Coffee Jongro	c70	556914	298563	서울 중구
+The Bakery Joon	f70	555210	306696	서울 광진구
+The Journey	f70	531123	282855	경기 안산
+The Joy	f60	551327	305987	서울 강남구
+Tongkeun Jogae	f70	498882	392944	충북 충주
+Tongue & Groove Joint	f90	553400	299448	서울 용산구
+Tour Les Jours	f70	547953	244089	인천 중구
+Tour Les Jours	f70	552552	302612	서울 강남구
+Tour Les Jours	f90	528944	297862	경기 수원
+Tours les Jours	f80	544935	245085	인천 중구
+Tous Le Jours	c70	527708	390253	강원 원주
+Tous Le Jours	f60	150025	252000	제주 서귀포
+Tous Les Jours	c50	497514	379824	충북 충주
+Tous Les Jours	f40	551122	308592	서울 송파구
+Tous Les Jours	f50	323869	458250	경남 창원
+Tous Les Jours	f50	330844	473058	경남 김해
+Tous Les Jours	f50	561216	293206	서울 은평구
+Tous Les Jours	f60	335874	504334	경남 양산
+Tous Les Jours	f70	311958	511182	부산 남구
+Tous Les Jours	f70	314905	505946	부산 부산진구
+Tous Les Jours	f70	316763	514059	부산 해운대구
+Tous Les Jours	f70	384430	521149	경북 경주
+Tous Les Jours	f70	385666	522411	경북 경주
+Tous Les Jours	f70	431930	334399	대전 서구
+Tous Les Jours	f70	435977	337768	대전 서구
+Tous Les Jours	f70	477392	307210	충남 아산
+Tous Les Jours	f70	536278	296106	경기 안양
+Tous Les Jours	f70	549325	314469	서울 송파구
+Tous Les Jours	f70	552247	286990	서울 양천구
+Tous Les Jours	f70	555046	312775	서울 강동구
+Tous Les Jours	f70	555810	295589	서울 서대문구
+Tous Les Jours	f70	556276	297407	서울 중구
+Tous Les Jours	f70	557226	317395	서울 강동구
+Tous Les Jours	f80	388215	461040	대구 북구
+Tous Les Jours	f80	539010	295358	경기 안양
+Tous Les Jours	f80	588314	373925	강원 춘천
+Tous Les Jours	f90	544988	245334	인천 중구
+Tous Les Jours	f90	548232	289362	서울 구로구
+Tous Les Jours	f90	554386	295007	서울 마포구
+Tous Les Jours	f90	556126	298605	서울 중구
+Tous Les Jours	f90	556390	300321	서울 중구
+Tous Les Jours 뚜레쥬르	f80	148808	248996	제주 청주
+Tous les Jours	f70	548122	312383	서울 송파구
+Tous les Jours	f70	549919	303449	서울 강남구
+Tous les Jours	f70	550266	309729	서울 송파구
+Tous les Jours	f70	553712	308562	서울 광진구
+Tous les Jours	f70	554595	298538	서울 용산구
+Tous les Jours	f70	560741	313438	경기 구리
+Tous les jours	f70	550166	302638	서울 강남구
+UH Suite The Jongno	h80	556915	298598	서울 중구
+Won Halmeoni Bossam Jokbal	f70	556466	298415	서울 중구
+YeokJeon Halmeoni Beer Jonggak	f80	556945	298559	서울 중구
+jo:woo	f70	557131	297122	서울 종로구
+johnyoven	f80	322543	470242	경남 창원
+jongno	m79	556955	299236	서울 종로구
+joobang	f50	555711	292545	서울 마포구
+josephine store	c70	552288	302251	서울 강남구
+josunmi830613	m60	563687	267707	경기 김포
+joungemassim	s60	131490	282709	제주 서귀포
+tous les jours	c70	553468	299607	서울 용산구
+고량주관 종로 본점 Gaoliangjiuguan Jongno	f90	556861	298626	서울 중구
+고옥	f70	314385	510944	부산 수영구
+고옥	f80	317793	507848	부산 수영구
+곤충생태관	s70	534095	328950	경기 광주
+곤충테마여행 곤충농장	s80	583203	317282	경기 포천
+구리시 곤충 생태관	s90	559006	316068	경기 구리
+구성공원	s50	482268	462063	경북 영주
+구성농협 하나로마트	m70	529464	311383	경기 용인
+구성반점	f50	479382	316183	충남 천안
+구성여대예림이	f80	480640	315199	충남 천안
+구성커피 로스터스	c90	530101	310073	경기 용인
+구성탄천	s50	531163	310511	경기 용인
+구성폭포	f50	598730	388605	춘천
+구성폭포	s80	598270	381126	춘천
+국립과천과학관 곤충생태관	s80	543875	300279	경기 과천
+굿커피	c80	527901	304350	경기 수원
+굿커피로스터스	c80	547482	361002	경기 양평
+굿커피베데스다	c72	543279	326188	경기 광주
+굿커피베데스다	c82	540859	326505	경기 광주
+금홍	f50	289648	461224	경남 거제
+금홍	f70	548842	299276	서울 서초구
+금홍	f70	552604	296787	서울 용산구
+금홍	f80	551763	302571	서울 강남구
+금홍대게	f50	589506	483115	강원 강릉
+깐부치킨 구성점	f80	529980	310836	경기 용인
+꽃차가득	f70	275934	366373	전남 여수
+꽃차카페	c70	451787	349736	충북 청주
+꿈도미 곤충샵	m70	511294	308459	경기 평택
+노브랜드 구성Tr점	m70	530535	310523	경기 용인
+늘 생각나는 식당 성원	f70	555120	308923	서울 광진구
+담양 곤충박물관	s82	332241	300546	전남 담양
+더진국 구성점	f80	529458	311592	경기 용인
+돌랑돌랑상점	c70	150646	249392	제주 여수
+디아떼 구성점	c80	529279	312175	경기 용인
+뚜레쥬르 Tous Les Jours	f40	322833	490202	경남 김해
+루아네 탐정사무소	c40	351211	371242	서울 마포구
+마을책방카페 토닥	c80	342045	362847	전북 남원
+마트킹 용인시 구성점	m80	530274	310632	경기 용인
+만양순대국	f80	548646	295013	서울 관악구
+만양순대집	f50	550859	293933	서울 동작구
+모닭모닭	f70	555428	292719	서울 마포구
+모닭불	f80	316435	498095	부산 사상구
+부웅빠방떡볶이	f70	551197	308711	서울 송파구
+사롱메이드	c50	532363	309835	경기 용인
+서울큐브 종로 Seoul cube Jongro	h70	556921	298449	서울 종로구
+수록채	f70	470824	222011	충남 태안
+수숯불직화꼬치구이 구성점	f70	529988	310840	경기 용인
+스타벅스 L1 파주프리미엄아울렛점	c70	576954	269631	경기 파주
+시흥시 곤충전시체험관 벅스리움	s70	535336	271149	경기 시흥
+양양 곤충생태관	s60	611842	462829	강원 양양
+양평해장국 구성점	f90	531238	310514	경기 용인
+에딕티이즈 로스팅팩토리	c70	549552	278627	경기 부천
+옛가 칼국수	f80	564391	302200	서울 강북구
+옛가칼국수	f70	559204	307510	서울 중랑구
+옛밀통영가리비칼국수	f70	564819	289822	경기 고양
+와일드벅스 곤충탐험대	s70	547599	259942	인천 중구
+원형들	f80	556251	299631	서울 중구
+잇포	f50	532321	307766	경기 용인
+잇포크	f70	556670	296445	서울 서대문구
+잣품은그집호두과자	f70	537602	300851	경기 의왕
+잣품은그집호두과자	f70	552477	292615	서울 영등포구
+쟈니스시 Jonny Sushi	f80	315490	506336	부산 부산진구
+조나골드비 Jonagold.B	c60	551483	301598	서울 강남구
+조나골드비 Jonagold.B	c60	554494	292783	서울 마포구
+조선 갈비탕 Joseon Galbi-tang	f80	316612	513128	부산 해운대구
+조세핀 Josephine	f80	552846	303769	서울 강남구
+조셉 Joseph	f70	400885	533176	경북 포항
+조수와 Josoowa	m70	549293	312411	서울 송파구
+조슈아벨 브라이덜 joshuabelle	s80	552414	304047	서울 강남구
+조이 JOYi	f90	126369	262777	제주 서귀포
+조천고깃간 jocheon	f90	153528	263604	제주 서귀포
+조프로커피 Jopro coffee	c80	549829	303962	서울 강남구
+종달별장 jongdalvilla	h70	149423	290113	제주
+중심 종로 Jungsim Jongno	f80	551483	301598	서울 강남구
+천지연 구성점	f90	529312	311415	경기 용인
+촛대바위	f7x	390115	483399	경북 경산
+촛대바위	s7x	549254	691372	경북 울릉
+촛대봉	s50	331533	370027	
+칠장사	s90	502646	339770	경기 안성
+칠장산	s60	503077	339123	경기 안성
+탄천산책로: 구성역 입구	s50	529909	310709	경기 용인
+탐정사무소	f70	314954	511434	부산 수영구
+토닥토닥	f80	150991	252342	제주 서귀포
+토닥토닥 안동한옥스테이	h70	456560	472500	경북 안동
+토닥토닥괜찮아	c80	530940	281534	경기 안산
+풋조이도곡점	m80	549166	303775	서울 강남구
+한육감	f62	557075	298167	서울 종로구
+한육감 서울로	f50	555653	297513	서울 중구
+해령루	f70	572723	497861	강원 강릉

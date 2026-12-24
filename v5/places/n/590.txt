@@ -1,0 +1,982 @@
+09 Salon	c80	551896	291083	서울 영등포구
+18th Street Saloon	f80	555188	292393	서울 마포구
+267km Pizza Salad & Craft Beer	f70	547732	296034	서울 관악구
+345 Samgyeopsal	f50	553868	312620	서울 강동구
+512 Saloon	f90	490734	354192	충북 음성
+7080 Dujin Hanwoo Saenggopchang	f80	461764	350651	충북 청주
+72420 Chili Saigon	f50	550746	295966	서울 동작구
+ACQUA SANTA	c70	554181	305840	서울 성동구
+ANDY N SAM	f80	556618	293175	서울 서대문구
+Abalone Samgyetang	f70	552178	303001	서울 강남구
+Afecto sandwich	f50	461498	352026	충북 청주
+Amper Sand Coffee Roasters	f70	507078	305861	경기 평택
+Apgujung Sandwich	f70	550688	310033	서울 송파구
+Auburn salad	f70	323784	486807	경남 김해
+Ayajin Saengtae Jjigae	f70	551194	305473	서울 강남구
+BBANG SAEM	f80	532507	306062	경기 용인
+BBQ Chicken Jeju Samhwa Branch	f50	151722	258829	제주
+BUOY Samsong	f80	554726	304185	서울 성동구
+Baegi San	s60	290028	330194	
+Baek San Do Yo	m50	529461	341232	경기 이천
+Baekje Samgyetang	f70	556325	298408	서울 중구
+Bar Saint	f80	389459	461013	대구 북구
+Baskin Robbins Sanbon Kims Branch	f60	535807	293308	경기 군포
+Black Sand Beach	s50	124369	240484	제주 서귀포
+Black Sands Hotel	h90	152199	258734	제주
+Blue Sapphire	f70	519033	283902	경기 화성
+Bonjour Saumon	f80	385946	463870	대구 수성구
+Bonjour Wine Salon	f70	526397	303435	경기 수원
+Bono Bono Samseong	f70	550690	305809	서울 강남구
+Boston Salad House	f90	556641	301791	서울 중구
+Brick Sand	f72	557050	298159	서울 종로구
+Brick Sand	f72	557435	298367	서울 종로구
+Busan Bada Sand	f70	315530	506396	부산 부산진구
+Busan Bada Sand	f70	316428	515777	부산 해운대구
+Busan Starlight Sand	f70	312039	504453	부산 동구
+Butty Sandwich House	f70	554074	306020	서울 성동구
+CAFE SATÜRDAYS	c70	556482	296426	서울 서대문구
+CATS SAVE HUMAN BEING	c70	557095	301421	서울 종로구
+CCCS Salon	c70	553341	300183	서울 용산구
+Ca Phe Saigon	f70	551508	305230	서울 강남구
+Cafe Fred & Sally	c90	555664	291713	서울 마포구
+Cafe It’s Sand	f70	315354	505947	부산 부산진구
+Cafe Sable	c90	550912	310740	서울 송파구
+Cafe Saheul	c90	558701	300015	서울 종로구
+Cafe Saiae	f80	321628	414776	경남 진주
+Cafe Salida	c70	553971	299340	서울 용산구
+Cafe Salt	c90	551335	289415	서울 영등포구
+Cafe Sam	c60	564106	266865	경기 김포
+Cafe Samiru	c90	561308	297765	서울 종로구
+Cafe Sammie Myungdong	f80	556356	298446	서울 중구
+Cafe San	f80	546879	319381	경기 광주
+Cafe Sandit	c60	560055	317291	경기 남양주
+Cafe Sangguk	c70	557959	298888	서울 종로구
+Cafe Sann	c70	499453	439443	충북 단양
+Cafe Sante	c80	549170	299185	서울 서초구
+Cafe Sapoon Sapoon	c80	546303	243317	인천 중구
+Cafe Savory	c80	505175	305474	경기 평택
+Cafe Sayeobek	c70	315858	506727	부산 부산진구
+Cafe salt	c70	551483	301598	서울 강남구
+Cafe san-ae, 산애카페	c90	315354	506667	부산 부산진구
+Cafe 방앗간	c60	548508	292451	서울 관악구
+Casablanca Sandwicherie	f90	554160	298712	서울 용산구
+Cat Cafe Cat's Sarangchae	c80	556300	298559	서울 중구
+Changwon Sangnamdong Jeta	h60	322307	468430	경남 창원
+Cheondeung San	s70	254227	327882	
+Cheongwadae Sarangchae	s50	558253	297312	서울 종로구
+Choebanjang Spicy Sausage Stew	f70	496405	306391	경기 평택
+Chuncheon Dam Sam	s70	596857	366830	춘천
+Chupungryeong Kal Samgyeopsal	f70	552595	303822	서울 강남구
+Cityboy samgakji 씨티보이 삼각지	f90	553333	297225	서울 용산구
+Coco Salsa	f83	496055	304535	경기 평택
+Coco Salsa	f83	497467	303768	경기 평택
+Coffee Sachon Roasters	c70	567633	280943	경기 고양
+Coffee San	c70	319048	455665	경남 창원
+Coffee Sapiens	c70	548082	289626	서울 구로구
+Coffee Sapiens	c70	555024	305148	서울 성동구
+Coffeeplace samsan	c70	354023	533587	울산 남구
+Corso Sando	c80	556175	290481	서울 마포구
+Coyote Saloon	f60	555655	297512	서울 중구
+DADDY'S SANDWICH	f70	549294	302848	서울 서초구
+Daega Samgyetang	f60	289148	469889	경남 거제
+Daegeum San	s60	294944	469916	경남 통영
+Daehan Samgyetang	f70	556083	298319	서울 중구
+Dd Sap	f90	382475	462040	대구 수성구
+Dongbaek Samgyetang	f80	315666	514690	부산 해운대구
+Dubang San	s50	280333	331696	
+Earl of Sandwich	f80	527496	306207	경기 수원
+Earl of Sandwich	f80	540540	268098	인천 연수구
+Earl of Sandwich	f80	544186	270229	인천 남동구
+Earl of Sandwich	f80	551251	309753	서울 송파구
+Earl of Sandwich	f80	566239	274532	경기 고양
+Egg Sand	f70	522554	312187	경기 용인
+El Sabor de Mexico	f90	385665	458875	대구 중구
+Experimental Coffee Bar by SAANG	c50	554218	300292	서울 용산구
+F45 Training Sangnam	s80	321930	457330	경남 창원
+Fatboy Sandwiches	f72	551801	302196	서울 강남구
+Fatboy Sandwiches	f92	552392	302753	서울 강남구
+Feliz Sancho	f90	536735	310642	경기 성남
+Fishman Sashimibar	f80	555831	290095	서울 마포구
+GLAM SAND BUSAN	c70	316113	519204	부산 해운대구
+GS Supermarket Sanggye Branch	m70	566401	306541	서울 노원구
+Gallery Sai	s70	558158	298467	서울 종로구
+Gamcheon Sagol Gomtang 감천사골소머리곰탕	f70	309547	500887	부산 사하구
+Gavin's Sausages Korea	m60	556890	297701	서울 종로구
+Geum San	s5x	275584	398639	경남 남해
+Gimbab Sarang	f50	557187	301078	서울 종로구
+Gimpo Degot Sagori Korea	m60	565325	258052	경기 김포
+Golden Coffee & Sandwich	f80	557410	298957	서울 종로구
+Grand Samarkand	f70	556565	300671	서울 중구
+Granny Saloon	f90	536175	310667	경기 성남
+Guesthouse Santa	h50	384202	521406	경북 경주
+HAN Sang Soo Embroidery Museum	s52	555886	299989	서울 중구
+HEARTIST by Samsung C&T	m80	558351	298177	서울 종로구
+HOLY MOLY Cafe & Pet Salon	c60	384414	459563	대구 남구
+HUGO SALOON	c70	554707	291943	서울 마포구
+Habit 해빛 Sandwich Coffee	f80	540874	297208	경기 안양
+Haeng San	s70	293972	461249	경남 거제
+Hanwha Resort Sanjeong Lake Annecy	h90	606562	331444	경기 포천
+Hanwoo Cham Sarang	f70	316114	516212	부산 해운대구
+Hechicero Sauce	f70	555850	297977	서울 중구
+Ho Myoung San Valley	h40	576929	346893	경기 가평
+Homi-ro 170 Sandwich and Coffee	c80	462397	351800	충북 청주
+Hongdae Ramen Salt Noodle Lab	f70	555018	292192	서울 마포구
+Hotel Peyto Samseong	h90	550841	305869	서울 강남구
+Hotel Savoy Incheon	h50	544952	238918	인천 중구
+House of Shinsegae Dessert Salon	f70	556082	298044	서울 중구
+House of Yi Sanghwa	s70	386723	458782	대구 중구
+Hoàng Sa Beer Lounge	c50	436163	335036	대전 유성구
+Hwa Gye Sa international seon	s60	558223	288570	서울 마포구
+Hyundai- Mokpo,Samho South Korea	h72	274331	238251	전남 영암
+Hyundai- Mokpo,Samho South Korea	h72	274828	237320	전남 영암
+Iruda Salad	m70	147871	248933	제주 서귀포
+Isam Savoy Hotel	h50	322119	458599	경남 창원
+Isigny Sainte-Mère	f50	550855	306003	서울 강남구
+Island Santa	h50	140275	286537	제주 서귀포
+It Salad	f92	551993	302663	서울 강남구
+Itaewon Salon	f80	553402	299491	서울 용산구
+JOE's SANDWICH café	f70	549760	298569	서울 서초구
+Jang Soo Sake House	f50	555654	292445	서울 마포구
+Jangsu Samgyetang	f70	557254	298878	서울 종로구
+Jayeondo Salt Bread	f70	554232	305547	서울 성동구
+Jayeondo Salted Bread	f70	557655	297269	서울 종로구
+Jeongtong Samgyetang	f70	557414	297915	서울 종로구
+Jiho Hanbang Samgyetang Samseong	f60	551449	305849	서울 강남구
+Joe's Sandwich	f50	552661	287678	서울 양천구
+Joe's Sandwich	f70	556021	298292	서울 중구
+Joe's Sandwich	f72	551213	308364	서울 송파구
+Joe's Sandwich	f74	550495	300581	서울 서초구
+Joe's Sandwich	f74	551368	304256	서울 강남구
+Joe's Sandwich	f75	551815	302661	서울 강남구
+Joe's Sandwich & Coffee	f70	549369	301758	서울 서초구
+Joe's Sandwich & Coffee	f70	550312	305874	서울 강남구
+Joe’s Sandwich	f70	552669	296650	서울 용산구
+Joe’s Sandwich	f70	565214	289632	경기 고양
+Juice Saloon	f80	274735	374315	전남 여수
+Jungmun Saekdal Beach	s70	124518	241124	제주 서귀포
+Just Sandwich	f70	552301	293196	서울 영등포구
+J노래방	f80	544208	278490	경기 시흥
+J의꽃다방, 밥짓는카페	c92	480640	315199	충남 천안
+J의꽃다방, 밥짓는카페	c92	481708	315538	충남 천안
+Ka San Do	f70	558091	300421	서울 종로구
+Kainan sa Hyewha	f60	558612	300127	서울 종로구
+Kappo Akii Samsung	f80	550883	306454	서울 강남구
+Kebab Sarayi	f60	463765	348889	충북 청주
+Kitchen Salvatore Cuomo	f50	564591	289270	경기 고양
+Kkanbu Chicken Seocho Samsung Town	f90	549412	302789	서울 강남구
+Kolon Save Plaza	m70	311115	491972	부산 강서구
+Korea Samgyetang	f52	556334	299374	서울 중구
+Korea Samgyetang	f82	556293	297299	서울 중구
+Korean Samgyetang	f50	550238	304137	서울 강남구
+Koresco Sampo Resort	h70	631713	453115	강원 고성
+Kotchuri San	s50	312750	467112	경남 창원
+Kumuo San	s50	299112	387054	
+Kyoto Marble Sandwich	f70	550234	305039	서울 강남구
+LE PARC salon de fleur	m50	557625	297922	서울 종로구
+La Saison	f70	448790	326054	세종 공주
+La Salud	f82	383009	461813	대구 수성구
+La Salud	f9x	496212	304217	경기 평택
+La Saulaie	f70	549049	299325	서울 서초구
+La Saveur	f90	549705	299845	서울 서초구
+Le Collective Gangnam Sac Signity	h70	548696	301386	서울 서초구
+Le Saigon	f50	553830	298692	서울 용산구
+Le Saigon	f52	548996	300629	서울 서초구
+Le Saigon	f92	551134	305881	서울 강남구
+Le Saigon	f93	550406	300485	서울 서초구
+Le Salon	c70	528681	301275	경기 수원
+Le Salon	f70	556492	298161	서울 중구
+Link Salad&Bar	f50	323326	508240	부산 금정구
+Little Saigon	f60	552794	303586	서울 강남구
+Little Saigon	f70	540130	310880	경기 성남
+Little Saigon	f80	531282	308124	경기 용인
+Lord Sandwich	f90	556441	294445	서울 서대문구
+MY SANDWICH	f70	535048	393313	강원 원주
+Machi Rabbit Salad	f70	549684	303001	서울 강남구
+Madam SAL Mart	f50	534882	357368	여주
+Maison De Saucisson	c70	558335	297070	서울 종로구
+Mangpo Makhoe Sanghoe	f70	524673	305947	경기 수원
+Mano Sapore	f80	557710	289480	서울 마포구
+Meatogether Sandwich House	f70	314788	511436	부산 수영구
+Menu Sala	c70	152206	256426	제주
+Menya Sandaime	f70	558185	299971	서울 종로구
+Menya Sandaime	f90	555360	292143	서울 마포구
+Mi Sarang	f70	554164	298724	서울 용산구
+Mia Saigon	f70	551803	303018	서울 강남구
+Mian San	s52	321000	509251	부산 동래구
+Midnight Salon	s90	555348	290246	서울 마포구
+Mimi Samgyeopsal	f70	447718	328956	세종 연기
+Miso Samgyetang	f50	556739	300808	서울 중구
+Miss Saigon	f80	556422	298330	서울 중구
+Mom's Touch Sangdong Station	f80	550699	275293	경기 부천
+Mont Saint Clair	f90	555050	300073	서울 중구
+Mungyeong Saejae	s70	476694	407416	경북 문경
+Munhyeon Samsung Hill Tower Apt	s60	313917	506797	부산 남구
+Museum SAN 명상관	s70	542007	382323	강원 원주
+Mustard Sandwich	f50	554773	302110	서울 성동구
+NHL Fanatics Sale	c60	553315	264714	인천 서구
+Nakdonggang Bird Sanctuary	s60	310933	494643	부산 사하구
+Nakwon Samgyetang	f70	557094	298922	서울 종로구
+Nam San	c70	549698	284542	서울 구로구
+Nam San 男山	f80	553899	298849	서울 용산구
+Namaskar Samsan Store	f90	353821	533707	울산 남구
+Nami Sausage	m70	579100	352576	강원 춘천
+Nampo-dong Sashimi Restaurant	f70	309762	502932	부산 중구
+New Saladin Halal Restaurant	f90	385581	449426	대구 달서구
+New Saladin KNU Branch	f90	389252	460900	대구 북구
+No Beer No Life Samsong	f70	565332	290022	경기 고양
+On days when I want to eat sashimi	f70	520637	309831	경기 화성
+Orb Coffee Salon	c70	315969	506078	부산 부산진구
+Orb Coffee Salon	c70	316101	519367	부산 해운대구
+Osan Sanghwe	f90	398197	272704	전북 군산
+Osteria Sam Kim	f70	555134	291121	서울 마포구
+Osteria Sardegna	f80	300788	471146	경남 거제
+O’d Sam	c70	530917	305192	경기 수원
+PP Salad	f50	550637	309933	서울 송파구
+Paris Salon	f90	554541	291235	서울 마포구
+Pass The Salt	f72	131492	224931	제주
+Pass the Salt	f82	131941	224762	제주
+Patissier Sale & Sucre	f70	557420	297240	서울 종로구
+Paul Bassett NC Tower Samseong	c90	550771	305825	서울 강남구
+Pho Saigon	f80	548521	271899	인천 부평구
+Pick your own Salad	f70	540194	311078	경기 성남
+Pizza Salvatore Cuomo	f60	315681	505602	부산 부산진구
+Pogutoku San	s50	323055	236583	
+Pussyfoot Saloon	f90	553398	300560	서울 용산구
+Qooqoo Sushi&roll&salad Bar	f70	574235	305035	경기 의정부
+Renault Samsung Motors Gallery	s70	309400	488100	부산 강서구
+Rendejavous Sangsu	f80	554847	292083	서울 마포구
+Restaurant SAN	f80	552633	303393	서울 강남구
+Restaurant Savory	f80	497337	303867	경기 평택
+Roun Shabu Shabu & Salad Bar	f70	387505	459615	대구 중구
+S.A.L.L.Y 대안공간 샐리	s70	507968	305117	경기 평택
+SAAP 쌉	f80	556317	292584	서울 마포구
+SAC 아트홀	s80	550964	305553	서울 강남구
+SADDLER HAUS	f72	552864	303966	서울 강남구
+SAGE & BUTTER	f70	552394	303247	서울 강남구
+SAHM	f90	552791	303719	서울 강남구
+SAIMI JEON	s70	554104	299647	서울 중구
+SAINT PAUL	c70	554851	304370	서울 성동구
+SAKA-E	f70	556817	297689	서울 중구
+SALON DE NOMAD	h70	585603	366085	강원 춘천
+SALON d'O	s50	553563	297495	서울 용산구
+SALON de MIN	f80	555157	292088	서울 마포구
+SALT HOUSE	f70	550436	300457	서울 서초구
+SALT HOUSE DELI	f70	550345	304148	서울 강남구
+SAMBARI	f70	435845	334535	대전 유성구
+SAMBAZON AÇAÍ CAFE DDP	f70	556649	300830	서울 중구
+SAME 갈매점	c70	563855	312238	경기 구리
+SAMIL Total Safety	m50	288060	462099	경남 거제
+SAN MAR	f50	371325	323785	서울 중구
+SAN 산연기학원	s70	377128	349513	서울 서초구
+SAND SOON	f70	385084	448249	대구 달서구
+SANS 산스 익선	c80	557291	299022	서울 종로구
+SARA Coffee Terrace	c60	273356	238712	전남 영암
+SARAB	c90	557772	296851	서울 종로구
+SARI 상예상점	m70	124763	239039	제주 서귀포
+SARU	f80	589226	305344	경기 동두천
+SAVINA Museum of Contemporary Art	s80	563029	292935	서울 은평구
+SAVVY	c70	550817	310519	서울 송파구
+SAY Department Store	m80	432094	340894	대전 중구
+SITI SARAH	f70	553312	299599	서울 용산구
+SO SALT	m70	550509	300420	서울 서초구
+SR Hotel Sadang	h90	547710	298039	서울 서초구
+SUSHI SALON	f70	496285	305628	경기 평택
+Saamann Coffee Roasters	c70	558948	300543	서울 성북구
+Saan 1	c70	552378	296944	서울 용산구
+SabaSaba	f60	620144	458529	강원 속초
+Sabang-san	s60	587611	287028	경기 파주
+Sabbia	f70	316239	518232	부산 해운대구
+Sabi	f70	556571	282619	서울 강서구
+Sables	f80	553199	298140	서울 용산구
+Sabor Latino	f80	591728	305615	경기 동두천
+Saboten	f50	556373	280419	서울 강서구
+Saboten	f60	520492	306888	경기 화성
+Saboten	f70	552530	287070	서울 양천구
+Saboten	f72	546899	243412	인천 중구
+Saboten	f80	324045	465360	경남 창원
+Saboten	f92	544903	245013	인천 중구
+Saboten	f94	550044	303657	서울 강남구
+Saboten	f94	550267	302395	서울 강남구
+Saboten	f94	552558	302974	서울 강남구
+Sabre Seoul	m80	547580	303917	서울 서초구
+Sabre&Armet Residence	s70	539829	263055	인천 연수구
+Sach'isan	s50	277222	230889	전남 목포
+Sacheon Airport	t80	309192	408633	경남 사천
+Sacheon Hongdaepo	f50	306292	406992	경남 사천
+Sacheon-haesuyokchang	s50	582806	488027	강원 강릉
+Sacksang-색상	s70	556658	300342	서울 종로구
+Sadaemun	s80	555998	297533	서울 중구
+Sadaemun Jjampong	f70	535615	287299	경기 안산
+Sadang House	h70	548307	297625	서울 서초구
+Sadangbindaetteog	f60	547597	297820	서울 서초구
+Sadaricol-사다리꼴	m90	556571	299443	서울 중구
+Saddler Haus	f70	550480	300431	서울 서초구
+Sae Sil Jae 새실재	f50	463795	349274	충북 청주
+Sae-gol	s70	428000	355806	충북 옥천
+Sae-gol	s70	430167	378249	
+Sae-gol	s70	432361	353001	
+Sae-gol	s72	428445	363278	충북 옥천
+Sae-gol	s72	431667	363583	
+Sae-jae	s70	374695	351138	
+Sae-jae	s70	401750	330195	
+Sae-jae	s70	481000	406167	충북 괴산
+Sae-san	s60	433166	315722	충남 공주
+Saebyeokjip	f70	315569	512281	부산 수영구
+Saebyeokjip Cheongdam-dong Branch	f80	552554	305286	서울 강남구
+Saebyeol-gogae	s40	417472	397055	
+Saecheonneup	s50	387805	446806	대구 대구
+Saeduk-kogae	s50	511805	411916	제천
+Saedŏk-san	s70	495556	523667	
+Saegogae	s70	493611	473055	
+Saejaegogae	s50	558556	326640	경기 남양주
+Saejeokgul Park	s40	466128	349626	충북 청주
+Saeju-bong	s40	545333	347056	경기 구리
+Saekki-orum	s70	139667	275082	제주 서귀포
+Saem-gol	s70	405667	366499	
+Saem-gol	s70	429583	367001	
+Saem-gol	s70	437111	355667	충북
+Saemalbong	s40	410805	368583	충북 영동
+Saemangeum	s70	381667	262221	
+Saemaul Gupanjang	m70	567308	308343	서울 노원구
+Saemgol-san	s60	449972	367473	
+Saemi-orŭm	s60	147388	266888	제주
+Saemi-orŭm	s70	145027	275944	제주
+Saemok-chae	s70	545167	487833	
+Saemok-chae	s70	548194	420112	
+Saemokjae	s50	503138	422361	제천
+Saemsil-gogae	s40	431055	358443	충북 옥천
+Saenajigogae	s40	598889	329334	포천
+Saenamgolsan	s60	520555	370723	경기 여주
+Saenggiroreum	s60	130583	264278	제주 서귀포
+Saengmae-bong	s60	444278	477612	
+Saengteom	f90	553389	300614	서울 용산구
+Saero Event	m50	551483	301598	서울 강남구
+Saesaem	s70	442575	339298	대전 유성구
+Saesinoreum	s60	129889	223862	제주
+Saet'ŏ-gol	s70	439083	359945	
+Saeu-gogae	s70	568060	354939	경기 가평
+Saeuch'on-gongwon	s40	547993	298827	서울 서초구
+Saeyeon-gyo	s72	124374	256004	제주 서귀포
+Saeyeongyo	s92	123803	255940	제주 서귀포
+Safari Park	s50	543754	245554	인천 중구
+Saffron Resturant	f70	556695	298803	서울 중구
+Saga Ramen	f90	549858	302618	서울 강남구
+Sagadam	c80	529590	344321	경기 이천
+Sagari Gogae	s50	568584	233250	인천
+Sagarmatha Restaurant	f80	532495	272887	경기 시흥
+Sagaso 사가소	m70	383885	520979	경북 경주
+Sage Finch	f90	557742	296895	서울 종로구
+Sageumnae-san	s60	547333	358749	경기 양평
+Sagimakgogae	s40	570472	310084	경기 남양주
+Sagok Station	t90	409806	435612	경북 구미
+Sagol Sigdang	f70	520649	311156	경기 화성
+Sagye-Ri	h80	122863	230764	제주 서귀포
+Sagyejol Korean Buffet	f70	585757	278216	경기 파주
+Saha	f70	553741	298734	서울 용산구
+Sai	f88	551950	302046	서울 강남구
+Saignee Cucina e Bar	f70	554002	296775	서울 용산구
+Saigon Hot Pot	f70	553201	302615	서울 강남구
+Saigon Hot Pot	f80	536148	310597	경기 성남
+Saigon Kitchen	f70	537131	310737	경기 성남
+Saigon Market	f80	554508	296645	서울 용산구
+Saigon Park	f80	550902	296156	서울 동작구
+Saigon1975 caphe	c60	322149	467632	경남 창원
+Sail	f90	434938	339631	대전 서구
+Sail	f90	436090	333475	대전 유성구
+Sailer	f70	552666	296729	서울 용산구
+Sailer	f90	552717	304950	서울 강남구
+Saint AUGUSTIN	f50	573763	304601	경기 의정부
+Saint AUGUSTIN	f70	556825	297884	서울 중구
+Saint Agustin	f80	332534	523643	부산
+Saint Augustin	f50	549788	299886	서울 서초구
+Saint Augustin	f50	555082	291352	서울 마포구
+Saint Augustin	f70	318855	282284	광주 광산구
+Saint Augustin	f80	550895	306097	서울 강남구
+Saint Augustin	f80	552310	292454	서울 영등포구
+Saint Augustin	f80	564233	279185	경기 고양
+Saint Augustin	f90	524047	361079	경기 여주
+Saint Augustin	f90	558203	288778	서울 마포구
+Saint Augustine	f70	309840	503683	부산 중구
+Saint Boutique Hotel	h50	397073	273377	전북 군산
+Saint Clair	f70	551162	312178	서울 송파구
+Saint Grill	f82	552417	302365	서울 강남구
+Saint Ives	c80	554907	291830	서울 마포구
+Saint Laurent	m80	523880	361050	경기 여주
+Saint Otter Bar	f80	557201	299343	서울 종로구
+Saint Red	c80	274381	374100	전남 여수
+Saint grill 세인트그릴	f80	551483	301598	서울 강남구
+Saint-Martin Boulangerie	c70	488737	265331	충남 당진
+Saisa	c70	554833	304805	서울 성동구
+Saisan-gaku	s40	154583	267722	제주 서귀포
+Saiya	f90	555823	293504	서울 서대문구
+Saja-san	s70	268472	298083	전남 보성
+Sajana Ocean Hill Hotel	h70	123689	230926	제주 서귀포
+Sajangsan	s50	504611	361723	충북 음성
+Sajik	s50	247861	260528	전남 해남
+Sajikru	h40	557641	296884	서울 종로구
+Sajŏng-ch'i	s40	521944	435500	강원 영월
+Sak-san	s50	352972	334639	전북 임실
+Sakaba Kirin 사카바 기린	f80	317779	279867	광주 광산구
+Sakana	f50	313200	292864	광주 동구
+Sakeria Ikkon	f90	552656	303584	서울 강남구
+Sakkap-pong	s60	560139	495834	
+Sakkap-pong	s70	378583	363889	충남 홍성
+Sakkap-pong	s70	399290	387161	
+Sakkap-pong	s70	518695	524027	
+Sakkap-pong	s70	530833	516833	
+Sakkap-pong	s70	534333	453001	
+Sakkap-pong	s70	539584	447723	
+Sakkappong-gol	s40	505450	516158	
+Saku Saku Chicken	f50	513282	290913	경기 화성
+Salad Bowl	f50	319001	282484	광주 광산구
+Salad Box	f70	553554	287837	서울 양천구
+Salad Days	f80	556307	296967	서울 중구
+Salad Greener	f80	556459	292368	서울 마포구
+Salad Seller	f90	553544	300037	서울 용산구
+Salad at FRAME	c80	557361	297472	서울 종로구
+Saladaeng Temple	f70	554013	306009	서울 성동구
+Saladfit	f80	506177	306139	경기 평택
+Salady	f70	150041	252679	제주 서귀포
+Salady	f70	520821	306300	경기 화성
+Salady	f70	539929	272485	인천 남동구
+Salady	f70	556536	302407	서울 성동구
+Salady	f70	563426	283379	경기 고양
+Salady	f72	533188	312514	경기 용인
+Salady	f72	534916	310781	경기 성남
+Salady	f72	551551	311110	서울 송파구
+Salady	f72	554069	312389	서울 강동구
+Salady	f73	550514	295381	서울 동작구
+Salady	f73	550849	305669	서울 강남구
+Salady	f73	551747	286560	서울 양천구
+Salady	f73	552622	289138	서울 영등포구
+Salady	f73	552852	287571	서울 양천구
+Salady	f74	552880	296673	서울 용산구
+Salady	f74	556893	298434	서울 종로구
+Salady	f75	555569	297331	서울 중구
+Salady	f75	556367	297008	서울 중구
+Salady	f80	548572	289660	서울 구로구
+Salady	f83	556334	293788	서울 서대문구
+Salady	f85	554491	296664	서울 용산구
+Salady	f93	550484	304642	서울 강남구
+Salady 여의도점	f60	552093	293129	서울 영등포구
+Salafarm 송도점	f60	539914	263724	인천 연수구
+Salamander Coffee Roasters	c80	559268	291389	서울 은평구
+Salangbang	f50	314867	292268	광주 동구
+Salaria	f70	550656	310021	서울 송파구
+Sale	f7x	316156	517660	부산 해운대구
+Sale Off 2024	f50	553944	298988	서울 용산구
+Salgreek	f70	549346	312025	서울 송파구
+Salgu-jae	s70	290555	317499	
+Salgujae	s40	501111	444306	
+Salhae-chi	s40	532834	525752	강원 삼척
+Salir	f80	553578	300063	서울 용산구
+Saljjagi Shabu Shabu Kalguksu	f70	319674	505979	부산 동래구
+Sallone	f70	527861	344695	경기 이천
+Salmak-san	s50	499306	249554	충남 당진
+Salon A Gangnam 살롱에이 강남점	s60	550304	302654	서울 강남구
+Salon De Coffee	c70	527308	294251	경기 수원
+Salon De Hao Sum	f70	550489	300428	서울 서초구
+Salon De Hao Sum	f70	552653	287498	서울 양천구
+Salon De Joi	f60	434545	330166	대전 유성구
+Salon De Mobydick	f70	551752	302969	서울 강남구
+Salon De R.Lux	m70	554285	305732	서울 성동구
+Salon Moonbow	f90	555422	291422	서울 마포구
+Salon Paradis	f60	553382	299253	서울 용산구
+Salon Piacere	s90	534776	306038	경기 용인
+Salon de 5ive	c50	550583	303447	서울 강남구
+Salon de Ailey	f90	552907	301899	서울 강남구
+Salon de Anchovy	f70	550935	308482	서울 송파구
+Salon de Bonheur	c90	323030	508399	부산 금정구
+Salon de CoCo	f60	386789	459824	대구 중구
+Salon de H	s52	552128	304832	서울 강남구
+Salon de Hao'sum	f70	554451	304368	서울 성동구
+Salon de Lavant	c90	145775	234907	제주
+Salon de Moon Garden 살롱드문가든	c70	124671	256419	제주 서귀포
+Salon de Noir	f90	548892	300801	서울 서초구
+Salon de SIGNIEL	f90	316003	516968	부산 해운대구
+Salon de Tangza	h90	152211	286105	제주
+Salon delicious	m60	556890	297701	서울 중구
+Salon du Bouquet	f90	552555	304800	서울 강남구
+Salon du Parc	c70	552393	313419	서울 강동구
+Salow	f70	316504	516825	부산 해운대구
+Salsa bar Turn	f50	555839	292543	서울 마포구
+Salt	c75	554319	298784	서울 용산구
+Salt & Pepper	f70	556489	302921	서울 성동구
+Salt 24	f72	557969	300432	서울 종로구
+Salt And Pepper	f70	551440	289523	서울 영등포구
+Salt Factory	f70	528597	301230	경기 수원
+Salt Forest	c70	556212	292574	서울 마포구
+Salt House Deli	f70	528797	299274	경기 수원
+Salt House Deli	f70	554462	305137	서울 성동구
+Salt Land	f70	557819	298688	서울 종로구
+Salt With Coffee	c70	528601	257425	경기 안산
+Salt bread in Yeonam	f70	555968	292438	서울 마포구
+Salt+Sugar	f70	555807	298654	서울 중구
+Salt24	f82	557893	298206	서울 종로구
+Salt3.5	c80	382330	473800	경북 경산
+Salted	f90	555531	307903	서울 광진구
+Salted Smoke	f70	554610	297440	서울 용산구
+Saltim Bocca	f90	554233	297374	서울 용산구
+Salto	f70	536230	310629	경기 성남
+Saltsteak	f80	539520	263198	인천 연수구
+Salty Brown	c70	533832	310198	경기 용인
+Salty Sweet	c70	548064	290173	서울 관악구
+Salty&nutty	c70	554127	298711	서울 용산구
+Salu	f7x	589164	305302	경기 동두천
+Saluzzo	f90	551128	304541	서울 강남구
+Salvatore Cuomo	f70	550482	300433	서울 강남구
+Sam Ryan's	f90	316014	516668	부산 해운대구
+Sam Ryan's Seoul	f90	553505	299252	서울 용산구
+Sam's BBQ	f70	495960	304524	경기 평택
+Sam's Bagel & Coffee	c70	588958	274007	경기 파주
+Sam's Sushi	f80	496063	304327	경기 평택
+Sam's table 샘스테이블	f80	435100	338500	대전 유성구
+Sam's table 샘스테이블	f80	435936	330278	대전 유성구
+Sam-bong	s60	537055	403806	
+Sam-bong	s70	534166	411195	
+SamBa Tiger	f40	554162	299311	서울 용산구
+SamBakZa	c50	555820	298653	서울 중구
+Samak-san	s60	404021	401545	
+Samaksan	s60	583990	366031	강원 춘천
+Samambong	s50	375460	415986	경남 합천
+Samamsan	s50	248889	345638	
+Saman-bong	s50	309055	217945	
+Samani-gogae	s40	410277	368944	충북 영동
+Samarkand	f8x	532903	278978	경기 안산
+Samarkand Afrosio	f60	420231	308796	충남 논산
+Samarkand City	f90	556557	300559	서울 중구
+Samarkand Uzbekistan Halal Food	f80	311390	503796	부산 동구
+Sambak-san	s70	482055	259694	서울 용산구
+Sambakbong	s40	305306	481527	부산 강서구
+Sambakkolsan	s60	442278	299917	충남 청양
+Sambang-san	s50	508438	507030	
+Sambang-san	s70	392945	400417	김천
+Sambang-san	s70	533944	443250	
+Sambazon AÇAÍ Cafe Hangangjin	c80	553656	300150	서울 용산구
+Sambong	s60	498056	387528	충북 충주
+Sambong Beach	s70	457004	231538	충남 태안
+Sambong Butchers Korean Bbq	f70	552663	304113	서울 강남구
+Sambong-haesuyokchang	s50	457004	231539	충남 태안
+Sambong-san	s70	287805	386139	
+Sambong-san	s70	328611	436973	경남 함안
+Sambong-san	s70	336278	429667	
+Sambong-san	s70	344722	366945	남원
+Sambong-san	s70	365472	335556	
+Sambong-san	s70	388305	385249	
+Sambong-san	s70	410000	382973	
+Sambong-san	s70	410694	374860	
+Sambong-san	s70	432361	405862	서울 송파구
+Sambong-san	s70	436028	425388	상주
+Sambong-san	s70	477556	288139	충남 아산
+Sambong-san	s70	480361	307417	충남 아산
+Sambong-san	s70	499472	539056	경북 울진
+Sambong-san	s70	500251	254833	충남 당진
+Sambong-san	s70	519028	396055	충북 제천
+Samcheok Stadium	s70	545603	517359	강원 삼척
+Samcheonbong	s50	629389	357361	
+Samcheong Park	s70	558838	298397	서울 종로구
+Samcheongdong Sujebi	f90	558453	298191	서울 종로구
+Samdacozy	c80	554968	292052	서울 마포구
+Samdaesan	s60	512067	437008	
+Samdanggogae	s40	512722	373000	충주
+Samdeok Park	s50	539823	291708	경기 안양
+Samdongsan	s50	507861	481194	
+Samduk Chicken	f70	554115	294772	서울 마포구
+Same Dust	m50	553547	312996	서울 강동구
+Same Same	c60	555603	296268	서울 중구
+Same Same but Different	c50	480640	315199	충남 천안
+Sameshit	f50	555009	292387	서울 마포구
+Samgak Park	s60	556516	298466	서울 중구
+Samgak-san	s60	320528	291833	광주 북구
+Samgak-san	s70	307694	209444	신안
+Samgak-san	s70	498723	252083	당진
+Samgak-san	s70	547139	370916	경기 양평
+Samgak-san	s70	581555	69971	
+Samgakji Coffee	c80	553088	297158	서울 용산구
+Samgil-san	s60	500167	243668	충남 서산
+Samgwang-ri	s70	344310	524670	울산
+Samho Park Hotel	h70	556614	305411	서울 동대문구
+Samhwa Sikdang	f70	558062	296893	서울 종로구
+Samhwan Chuksan, Jung-Dong	f70	316419	516827	부산 해운대구
+Samhyeongje-bong	s40	492362	245860	충남 서산
+Samhyeongje-gogae	s50	547694	430611	
+Samhyeongjebong	s50	590389	471777	강원 양양
+Samhyongje-bong	s70	609861	431916	
+Samick ART HALL	s90	551393	302962	서울 강남구
+Samick Fashion Town	m60	556010	297894	서울 중구
+Samick Mall Seoul Namdemun	m80	556010	297894	서울 중구
+Samjeong-ok	f70	521411	310181	경기 화성
+Samjeongsan	s60	373333	465000	대구
+Samjin Fish Cake	f70	311588	504163	부산 동구
+Samjung The Park Zoo	s70	318416	504250	부산 부산진구
+Samma-san	s50	249167	236556	
+Sammak-kol	s60	548750	450944	
+Sammak-kol	s70	418917	365306	
+Sammak-kol	s70	426111	372639	
+Sammak-kol	s70	426667	364777	세종
+Sammidang	f70	555786	293468	서울 서대문구
+Sammijib	f50	315050	292310	광주 동구
+Sammun-san	s60	238138	290945	완도
+Samnak Ecology Park 삼락생태공원	s60	316303	498505	부산 사상구
+Samojeong	f90	315657	505840	부산 부산진구
+Samok-chae	s70	521361	448916	강원 영월
+Sampohaesuyokjang	s50	631644	453361	강원 고성
+Sams Bakery	f60	494946	300708	경기 평택
+Samsam Hoetjip	f70	315909	517072	부산 해운대구
+Samsan-dong	s70	354400	534200	울산 남구
+Samsandon	f52	353614	533355	울산 남구
+Samsang-san	s50	548001	352723	경기 양평
+Samseong Station	t70	550851	306399	서울 강남구
+Samseong-san	s60	511388	295555	경기 화성
+Samsilgogae	s50	511305	350334	경기 이천
+Samsindang-san	s50	485806	273695	충남 당진
+Samsong Bakery	f70	551296	305877	서울 강남구
+Samsong Bakery	f70	552902	296502	서울 용산구
+Samsong Gogae	s50	511667	407473	제천
+Samsung Chereville	s70	553976	309390	서울 광진구
+Samsung Display	s70	522622	308600	경기 용인
+Samsung Hotel Geoje	h80	289619	461231	경남 거제
+Samsung Innovation Museum	s90	525763	305551	경기 수원
+Samsung Michelan Cherevil	s70	535903	310707	경기 성남
+Samsung Sutbul Galbi	f70	550912	305650	서울 강남구
+Samsung Tower Palace 3	s72	548716	305325	서울 강남구
+Samsung Tower Palace 3	s72	548907	305473	서울 강남구
+Samsung Village Apartment	s60	289487	461297	경남 거제
+Samsung 한가족플라자 식당	f70	525704	305107	경기 수원
+Samsung-dong CLK Apartments	s50	551742	304437	서울 강남구
+Samsungdigitalplaza GeomDan	s60	545892	268713	인천 미추홀구
+Samsŏng-san	s70	400945	511916	영천
+Samtaebong	s40	562416	346194	경기 양평
+Samtan Art Mine	s80	518540	488197	강원 정선
+Samtu-bong	s50	483427	294499	충남 아산
+Samuiyang-orum	s60	143888	256194	제주
+Samul Bakery Cafe	f70	557532	298357	서울 종로구
+Samusil	c90	432565	342905	대전 중구
+Samwon Garden	f90	552493	303258	서울 강남구
+Samwon Plaza Hotel	h90	539811	292265	경기 안양
+Samya-Suwon	f90	526705	300201	경기 수원
+Samyang Seawater Sauna	s60	152450	258628	제주
+San 1-20 caso cafe	c70	555513	298134	서울 중구
+San Alberto Cafe	c60	552481	303481	서울 강남구
+San Damiano	c90	556755	297015	서울 중구
+San Francisco Flower	m80	554525	304578	서울 성동구
+San San	s70	233195	278944	전남 완도
+Sanbang-San, Seogwipo, Jeju	s70	123631	231251	제주 서귀포
+Sanbang-san	s60	286112	454000	거제
+Sanbanggulsa Temple	s70	123807	231308	제주 서귀포
+Sanbangsan	s63	124107	231344	제주 서귀포
+Sanbangsan	s70	151153	248489	제주 여수
+Sanbangsan	s83	123625	231292	제주 서귀포
+Sanbangsan Temple	s70	124225	251862	제주 서귀포
+Sanbon Stay On Hotel	h50	535977	293295	경기 군포
+Sanchaek	c50	587470	373399	강원 춘천
+Sancheong Museum	s80	341560	387299	경남 산청
+Sancheong Sisters Hot Pot Buffet	f80	555766	294428	서울 마포구
+Sanchez Coffee	c70	550222	313612	서울 송파구
+Sanchez roasters	c70	555220	297214	서울 중구
+Sancho	f70	552119	303655	서울 강남구
+Sanctum	f70	538560	312558	경기 성남
+Sand & Milk	h80	143010	231084	제주
+Sand Bro Coffee	c70	552846	264331	인천 서구
+Sand Drip Coffee Ugly Mood	c70	539362	264580	인천 연수구
+Sand Green	f70	552070	292899	서울 영등포구
+Sand Presso	c70	549469	300756	서울 서초구
+Sand Presso	f80	557553	297875	서울 종로구
+Sand Sketch	c60	633132	452746	강원 고성
+Sand Stone	c70	445252	314830	충남 공주
+Sand pebbles seoul	s80	554859	301987	서울 성동구
+Sandwalker	f70	548244	303577	서울 서초구
+Sandwich 730	f70	579891	491441	강원 강릉
+Sandwich Hero	f70	554633	304348	서울 성동구
+Sandwich House	f90	559159	302005	서울 성북구
+Sandwich Islands	f70	557731	296896	서울 종로구
+Sandwich Nale	f70	558233	300070	서울 종로구
+Sandyblue	c70	316066	519152	부산 해운대구
+Sanenamul	f70	558293	298150	서울 종로구
+Sang-san	s60	248560	381171	여수
+Sangam indian restaurant	s60	417294	505047	울산 남구
+Sangbaet-chae	s50	574055	434167	
+Sangbong	s60	562833	238834	인천
+Sangcheon Station	t70	576978	345386	경기 가평
+Sangchoksan	s50	481834	269723	충남 당진
+Sangdang Sanseong Fortress	s50	466170	354071	충북 청주
+Sangdang-gu	s70	465103	348659	충북 청주
+Sangdong Lake Park	s80	550408	274515	인천 원미구
+Sangdoo Gray	f90	563117	264011	경기 김포
+Sanghyeon Station	t70	529706	306889	경기 수원
+Sangil Station	s70	555667	316587	서울 강동구
+Sangindae-san	s60	466528	505972	경북 영양
+Sangjeongmallangmal-gogae	s50	444445	366694	
+Sangju Eunmorae Beach	s50	272093	398791	경남 남해
+Sangju Hotel Seoul	h80	551013	308070	서울 송파구
+Sangjungdo Yuwonji	s60	590128	371467	강원 춘천
+Sangma-san	s50	534388	322639	경기 용인
+Sangmaesan	s60	362861	390612	서울 강남구
+Sangmu Station	t70	314674	284871	광주 서구
+Sangmu Sushi	f70	315401	505981	부산 부산진구
+Sangmu Sushi	f70	520149	307367	경기 화성
+Sangnoksu Station	t80	530263	286655	경기 안산
+Sangsan	s50	228945	339306	여수
+Sangsodong Forest park	s70	433824	345231	대전 동구
+Sangsu Park	s70	554583	292697	서울 마포구
+Sangtubong	s70	483400	294547	충남 아산
+Sangumburi	s62	143251	269389	제주
+Sangumburi Crater	s70	125410	256001	제주 서귀포
+Sangumburi Crater	s70	143457	268850	제주
+Sangunjeoksan	s60	275638	255167	
+Sangwang-san	s60	477499	259350	충남 서산
+Sangyo-orum	s60	146556	249138	제주 서귀포
+Sanhaedam 산해담	f70	476000	299223	충남 아산
+Sanje-san	s50	493501	230000	충남 태안
+Sanjeong Lake	s70	587118	319548	경기 포천
+Sanjeong-Hosu Lake	s70	589490	320001	경기 포천
+Sanjibong	s50	431667	495001	
+Sanjidang	s40	440416	518890	
+Sanjidang-san	s70	509028	388916	충주
+Sanmak-kol	s70	411333	368111	충북 영동
+Sanmak-kol	s70	428139	371362	
+Sanmak-kol	s70	439143	353899	충북
+Sannae-myeon, Miryang	s72	358420	488090	경남 밀양
+Sannae-myeon, Miryang	s72	360332	490430	경남 밀양
+Sannolu	c80	132998	221361	제주
+Sannolu Samseong	c70	551869	305509	서울 강남구
+Sanpoli	h90	495490	541692	경북 울진
+Sanrio Market	m70	555572	297072	서울 중구
+Sans	f92	557536	292892	서울 서대문구
+Sansemioreum	s60	140889	243471	제주
+Sanseongsan	s70	381667	458334	대구 남구
+Sansok Beaver's BBQ	f90	590962	311277	경기 동두천
+Sansong	s50	324222	519334	부산 헤세드가구
+Sansong-san	s70	294750	423139	경남 고성
+Sansong-san	s70	316416	462750	경남 창원
+Sansook Kitchen	f80	313841	279390	광주 광산구
+Sansugolsan	s50	519251	321639	경기 용인
+Sansurim	f50	433405	262028	충남 보령
+Sansŏng-san	s70	381001	459083	대구 수성구
+Sansŏng-san	s70	469139	282305	충남 예산
+Sant'Eustachio Il Caffe	c90	319729	522860	부산
+Sant'ŏ-gol	s70	425556	358472	
+Santa Claus	f90	436285	335288	대전 유성구
+Santa Lucia	f90	539252	295702	경기 안양
+Santorini	c70	571468	483251	강원 강릉
+Santorini	c80	567810	240091	인천
+Santorini Plaza	s70	547260	516383	강원 삼척
+Sanuki Bore	f72	544658	244792	인천 중구
+Sanuki Bore	f72	544863	245239	인천 중구
+Sanukki	f40	552799	292921	서울 영등포구
+Sanwol Sujebi	f70	549513	306397	서울 강남구
+Sanzan	h50	557727	336301	경기 양평
+Saol	f70	465094	444706	서울 용산구
+Sap-kogae	s70	426167	274916	
+Sapdarigogae	s70	573500	366056	강원 춘천
+Sapgyoho Ocean Park	s80	489154	282299	충남 당진
+Sapid Seoul 사피드 서울	f90	553569	299421	서울 용산구
+SapieNs Coffee	c70	558039	288800	서울 마포구
+Sapoon Sapoon	c70	556097	297708	서울 중구
+Sapoon Sapoon	c80	549423	302916	서울 강남구
+Sapoon Sapoon 부산 상상마당	c50	315429	505732	부산 부산진구
+Sapper Coffee	c90	548484	298547	서울 서초구
+Sapporo	f70	555631	292052	서울 마포구
+Sapporo	f8x	550888	288898	서울 구로구
+Sapporo IFC Mall	f70	552537	292610	서울 영등포구
+Sapporo Story 1876	f70	549963	302782	서울 강남구
+Sara	f74	552698	303896	서울 강남구
+Sara-orum	s80	137084	256943	서귀포
+Sarabeth’s	f90	550870	305967	서울 강남구
+Saraeulsan	s50	518778	369833	여주
+Sarah Beth's	f90	539220	311173	경기 성남
+Sarah's Pizza Pub	f90	548072	288187	서울 금천구
+Sarang Art Shop & Cafe	c70	557845	297602	서울 종로구
+Sarangbang Noodle Soup	f90	556325	299134	서울 중구
+Saraswati	f70	556105	292411	서울 마포구
+Sardine	c70	316497	515800	부산 해운대구
+Sari	f90	555995	297224	서울 중구
+Sari-san	s50	591667	297306	경기 양주
+Sariwon Bulgogi	f80	552508	292557	서울 영등포구
+Sarr	f90	556136	292454	서울 마포구
+Sartoria Filo d'oro	s90	549397	298525	서울 서초구
+Saru	c90	553945	299170	서울 용산구
+Sarubong	s40	417195	368166	
+Sarukame	f90	556102	292268	서울 마포구
+Saryongsan	s50	384638	501333	경주
+Saryoni	s50	134028	264556	
+Sasa Coffee	c70	558237	288843	서울 마포구
+Sasambong	s50	585111	447500	홍천
+Sasang Station	t60	316346	498309	부산 사상구
+Saseongam Temple	s60	317957	348065	
+Sasilteogogae-san	s60	538111	345918	경기 여주
+Sate	f9x	554080	298682	서울 용산구
+Satgatbong	s70	503389	490028	
+Satie Coffee Bar	c70	554291	294782	서울 마포구
+Saturday Coffee	c60	436089	335513	대전 유성구
+Saturday Island	c60	128131	271449	제주 서귀포
+Saturdays x Moment Modern Eatery	f70	549075	299371	서울 서초구
+Saturdays. Seoul	f90	548960	299330	서울 서초구
+Sauce	f83	553872	298747	서울 용산구
+Saunamee Seoul Forest 사우나미 서울숲	f70	554660	304145	서울 성동구
+Saunamee seongsu 사우나미성수	f80	554338	305379	서울 성동구
+Sausalito	f80	557221	298666	서울 종로구
+Saute 소테	f70	559096	301977	서울 성북구
+Sauvage Oasis	m60	386366	460548	대구 중구
+Sav Seoul	f90	552628	302786	서울 강남구
+Savage Coffee	c90	387592	463445	대구 동구
+Savage Garden	c70	554057	299352	서울 용산구
+Save Brewers	c70	554466	293975	서울 마포구
+Save Point	f80	550927	302393	서울 강남구
+Savor & Favor	c70	554303	304911	서울 성동구
+Savor Coffee	c50	547022	263410	인천 연수구
+Savour	f70	577030	487629	강원 강릉
+Savoy	f90	315666	506019	부산 부산진구
+Saw Thai	f70	539552	292097	경기 안양
+Sawolbong	s50	376666	422071	경북 고령
+Say Something	c70	557927	297206	서울 종로구
+Sayless Coffee	c90	551115	305035	서울 강남구
+Sayoo	c70	555744	307542	서울 광진구
+Saytouché	m70	553242	299096	서울 용산구
+Seed Salad	f50	552574	291892	서울 영등포구
+Seogam Salt Gui Konkuk U	f70	554092	306701	서울 광진구
+Seoul Tower, Nam San, S. Korea	s60	555130	298956	서울 중구
+Silla university Sasang Busan	h70	316907	499954	부산 사상구
+Sing Sang Song	c70	551433	311226	서울 송파구
+Siti Sarah 레스토랑	f70	533285	279372	경기 안산
+Smith meat & salad 간석점	f50	545594	272317	인천 남동구
+Soha Salt Pond	c90	557307	298968	서울 종로구
+Sokcho Sutbul Saengseon Gui Eos	f70	621133	459406	강원 속초
+Songtan Sasquatch Kitchen	f90	508037	305093	경기 평택
+Soul Sand	f70	150679	249042	제주 여수
+Soup Or Salad	f70	315404	506806	부산 부산진구
+Soy Sauce Dining	f80	553610	296077	서울 용산구
+Stadio del salto di Alpensia	s70	566277	468137	강원 평창
+Star Sailor	c50	548357	304015	서울 강남구
+Stay Salty	c60	155498	279765	제주
+Stockholm Salad	f70	555039	291376	서울 마포구
+Suanbo Sangnok Hotel	h80	484784	398914	충북 충주
+Sunset Swimming Sandwich	f80	552684	303558	서울 강남구
+Sushi Saku	f80	547106	262528	인천 중구
+Sushi Saku	f90	538128	266061	인천 연수구
+Sushi Sawa	f90	553755	300052	서울 용산구
+Sutei San	s50	297584	420306	
+Sweet Saigon	c80	556740	298467	서울 중구
+Sweet Salon 3355	f70	551412	310437	서울 송파구
+Sydney & Salt	f70	315689	514822	부산 해운대구
+Tampa Sandwich Bar	f72	552659	303405	서울 강남구
+Tampa Sandwich Bar	f82	552668	304121	서울 강남구
+Terra13 by chef Santino Sortino	f80	552356	304900	서울 강남구
+The Boondock Saints	m40	551483	301598	서울 강남구
+The SALDA	h50	128677	232622	제주 서귀포
+The Samee	c70	554922	290775	서울 마포구
+The Sandwich	f80	557475	296922	서울 종로구
+The samee cafe	c60	552186	302109	서울 강남구
+To-go Salad	f90	559148	302037	서울 성북구
+Tofu & Sago	c60	310007	502981	부산 중구
+Tokyo Saikabo	f70	386636	459173	대구 중구
+Toltemi San	s50	335916	445972	경남 함안
+Tosokchon Samgyetang	f90	557767	297156	서울 종로구
+Udo Sand	f70	150829	294392	제주
+Uncle Cho Sausage Restaurant	f90	555483	297691	서울 중구
+Uncle Sam's Pancake	f72	553980	299178	서울 용산구
+Uncle Sam’s Pancake	f72	553323	298917	서울 용산구
+Ungteori Saenggogi	f70	555518	292333	서울 마포구
+VOID SATE	s50	557543	301029	서울 종로구
+Vang Sao	f60	555657	291371	서울 마포구
+Vietnam Salon	f70	554638	305483	서울 성동구
+Viva Salon	c80	555446	290549	서울 마포구
+Viva Saloon	f50	333336	510867	부산 금정구
+Warung Indonesia In Sacheon Korea	s60	300380	406400	경남 사천
+What A Salad	f70	552884	296842	서울 용산구
+Wine House Saint Michelle	m70	549906	301300	서울 서초구
+Woongjang Sanghoe	f70	315986	516074	부산 해운대구
+Yesinla Samgyetang	f80	555917	297131	서울 중구
+Yogi San	s50	239056	222973	
+Yum Salad	f70	548510	312120	서울 송파구
+Yves Saint Laurent Beauty	m70	550860	305974	서울 강남구
+Zesty Saloon	f90	554749	304249	서울 성동구
+a Cafe Front On the Salvation Army	c70	557083	299766	서울 중구
+dorossy salon	s90	558226	298152	서울 종로구
+earl of sandwich	f70	549913	304408	서울 강남구
+s.a. coffee	c73	555538	296880	서울 중구
+saddler haus	f72	550865	305972	서울 강남구
+saiartplan	m70	557423	298490	서울 종로구
+sajingongbang	s70	317104	482461	경남 김해
+salade moon	f70	556582	297841	서울 중구
+sallys	f70	385034	452589	대구 달서구
+salon de the papillon 파피용 살롱 드 떼	c60	132594	283664	제주 서귀포
+salty bob	f60	553969	300299	서울 용산구
+sam's place	f70	548918	300828	서울 서초구
+samgeori	f90	522684	481644	강원 정선
+saminjo3150	f80	386668	461832	대구 대구
+samyeda365	f60	560611	301051	서울 성북구
+san57	c70	381757	472048	경북 경산
+sando kafe	c70	554598	304347	서울 성동구
+sandwimeat	f70	550935	306109	서울 강남구
+sandys	c70	314824	511436	부산 수영구
+sanmalu5777	f80	379040	413908	대구
+sansgenre	m60	316075	293993	광주 북구
+santafe	f60	554981	292288	서울 마포구
+saraboca	h50	134950	282991	제주 서귀포
+saturday island	f70	153254	284422	제주
+sause	f70	556971	300092	서울 중구
+savorite	f70	550657	309940	서울 송파구
+savory 세이보리	f50	386566	460645	대구 중구
+大衆酒場 Sakaba 8	f80	435183	337296	대전 서구
+梨花参鸡汤 Samgyetang	f7x	124761	255802	제주 서귀포
+首爾S.A. Seoul	f80	555489	296848	서울 중구
+갤러리 SAP	s70	309755	503500	부산 중구
+고기 굽는 방앗간	f70	572710	276263	경기 파주
+고운 육회 방앗간 천안본점	f70	482172	311412	충남 천안
+더쎄를라잇 브루잉 the satellite brewing co	f90	548047	288674	서울 금천구
+돈모노 BY. SAIKABO	f70	552561	292886	서울 영등포구
+로라네 방앗간	f70	438932	331465	대전 유성구
+롯데백화점 Sapphire Lounge	f70	556630	298196	서울 중구
+미소회초밥 Miso Sashimi	f70	536650	312756	경기 성남
+밥짓고티우림	f90	558929	300669	서울 종로구
+밥짓는 시간	f80	153107	284105	제주
+밥짓는집	f60	549954	305801	서울 강남구
+밥짓는카페	c7x	551659	302910	서울 강남구
+방앗간	c74	548499	292435	서울 관악구
+방앗간 막국수	f70	568874	389487	강원 홍천
+방앗간자리	c60	553794	305130	서울 성동구
+방앗간토끼	c70	552554	296274	서울 용산구
+버터앤솔트 Butter and Salt	f80	565650	306448	서울 노원구
+별주막산본점 Byeoljumak Sanbon	f90	535992	293032	경기 군포
+비아살라리아 via salaria	f70	549489	303329	서울 강남구
+사녹 Sanok	f80	552628	303668	서울 강남구
+사라봉 Sarabong	s60	151595	254516	제주 서귀포
+사라오름 전망대 Sara Observatory	s80	137012	257173	서귀포
+사르샤 Sarsha	f70	546523	295122	서울 관악구
+사미커피 Sami Coffee 1st Store	c60	322841	488345	경남 김해
+사보텐 Saboten	f70	549932	302677	서울 강남구
+사우다드 Cafe Saudade	c60	122579	225353	제주 서귀포
+사월바버샵 , Sawol Babershop	s50	550312	276211	경기 부천
+산마르코 남포점 Sanmarco Nampo #busan	f50	309899	503204	부산 중구
+산산 SANSAN	f80	558326	297009	서울 종로구
+산새 제주 sansae jeju	h50	127950	271761	제주 서귀포
+산지오빠 Sanji Oppa	m60	363016	451818	
+산츠키 Santsuki incheon	f70	545134	265584	인천 미추홀구
+살롱굿루쓰 Salon Good Luz	c60	523610	320100	경기 용인
+살롱드도화 Salon De Dohwa	c80	553813	294682	서울 마포구
+삼방매 sambangmae	f80	557730	298566	서울 종로구
+삼성래미안아파트 Samsung Raemian APT	s90	540178	292535	경기 안양
+삼평식당 홍대본점｜korean bbq sampyeong｜	f80	555570	292014	서울 마포구
+새들브라운 청라 Saddle Brown Cheongna	s70	553229	265625	인천 서구
+새로핸즈 saerohands	m90	556831	300180	서울 중구
+새서울 saeseoul	f90	557279	298994	서울 종로구
+새순 & 새순 24 Saesoon flower 24	m80	480189	312963	충남 천안
+샌드위치 에이피티 SANDWICH apt	s90	554043	306167	서울 성동구
+샐러디 Salady	f50	532171	306278	경기 용인
+샐러디 Salady	f70	551368	302891	서울 강남구
+샐러피 Salap	f80	303145	306908	서울 중구
+수애싸롱 Salon de 수애	f70	541007	295106	경기 안양
+스위트 세이버리 Sweet Savory	f70	539003	309343	경기 성남
+외계인 방앗간	f70	548899	304023	서울 강남구
+외계인 방앗간	f70	553547	313377	서울 강동구
+웅's cafe	c70	503099	331215	경기 안성
+웅s송탄쪽갈비	f70	504349	305205	경기 평택
+위더상수 We The Sangsu	f70	554806	292228	서울 마포구
+청년예술청 SAPY	s80	556160	296265	서울 중구
+카페 사근 Cafe Sageun	f40	556080	304668	서울 성동구
+쿠우쿠우 Sushi Roll & Salad Bar	f60	315970	280971	광주 광산구
+토끼굴 Le Salon du Lapin	f90	554818	291869	서울 마포구
+파라다이스호텔 부산 사우나 Sauna	h80	310292	504000	부산 해운대구
+해피니스 산차 happiness sancha	c70	547831	295843	서울 관악구
+행궁동 사르르 Cafe Sarr	c90	528501	301102	경기 수원

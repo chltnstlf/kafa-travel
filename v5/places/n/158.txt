@@ -1,0 +1,49 @@
+Anyangcheon Ecological Park	s70	552509	288228	서울 양천구
+Cafe Eclipse	c90	550628	309906	서울 송파구
+Die Ecke	c70	541675	297626	경기 과천
+E-coffee	c98	315642	513462	부산 수영구
+ECHG 에치그	c70	555886	299989	서울 중구
+ECKE	m82	316131	518335	부산 해운대구
+ECM coffee School	c50	551135	304970	서울 강남구
+Ecahe Hotel	h60	148913	249485	제주 청주
+Ecc	c90	387216	459107	대구 중구
+Ecke	m72	315752	518044	부산 해운대구
+Ecke Coffee	c70	294615	349847	전남 순천
+Eckhaus	c90	546797	304186	서울 서초구
+Eclair by Garuharu	f90	550317	303804	서울 강남구
+Eco & Deco	c70	553605	297281	서울 용산구
+Eco Garden Restaurant	f70	574637	497594	강원 강릉
+Eco Green Resort	h80	143595	229170	제주
+Eco House 韓國東大門小清新民宿	h52	556684	301482	서울 중구
+Eco House 韓國東大門小清新民宿	h52	556890	297701	서울 중구
+Eco Land Hotel	h72	145105	267253	제주
+Ecobridge Coffee	c80	555462	291228	서울 마포구
+Ecoland	s73	144637	266708	제주
+Ecoland Hotel, WorldHotels Elite	h70	145480	266849	제주
+Ecorium	s90	403729	272006	충남 서천
+Ecran Pension	h60	575712	353983	경기 가평
+Myeongdong ECO House	h70	556029	298664	서울 중구
+Pain De Echo	f70	554229	304905	서울 성동구
+Philstay Economic Dongdaenum	h50	556601	300378	서울 중구
+Pyeonggtaek-Argo Ecological Park	s70	500862	298629	경기 평택
+Samnak Ecology Park 삼락생태공원	s60	316303	498505	부산 사상구
+Sorae Ecological Park	s80	513375	284077	경기 화성
+Yerae Eco Ctr	s70	124441	239092	제주 서귀포
+cafe echo	c60	318171	456216	경남 창원
+e.c.t	c93	309253	503475	부산 중구
+echoppe	c50	380821	311987	전북 전주
+echt	c70	382326	463781	대구 수성구
+eclogue	c70	458255	351391	충북 청주
+ecm용인전자담배	m80	523295	319895	경기 용인
+ecoto	c70	383635	520946	경북 경주
+곶자왈 에코로드 Gotjawal Eco Road	s72	144633	267278	제주
+곶자왈 에코로드 Gotjawal Eco Road	s72	144694	266719	제주
+구시아푸드마켓 Ecc	f70	556143	294696	서울 서대문구
+소호앤노호 이대 Ecc	m80	556256	294759	서울 서대문구
+에끌레브 ecleve flower cake	f80	433672	344820	대전 동구
+에카그 Ecarg	c70	147713	248035	제주 서귀포
+에코테인먼트코리아 Ecotainment Korea	s72	549894	304369	서울 강남구
+에코테인먼트코리아 Ecotainment Korea	s72	551483	301598	서울 강남구
+저지마을 Eco Village	s60	133022	225503	제주
+카페 에쇼페, Cafe Echauffé	c70	551483	301598	서울 강남구
+카페 에쇼페, Cafe Echauffé	c70	556227	299777	서울 중구

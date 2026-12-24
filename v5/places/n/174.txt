@@ -1,0 +1,161 @@
+Alessi Espresso	c70	552425	303705	서울 강남구
+Amalfi Espresso	c60	555912	283494	서울 강서구
+Below Espresso Bar	s80	552571	303525	서울 강남구
+Berlin Espresso Bar	c90	380764	454449	대구 달서구
+Bosco Espresso	c70	554734	294029	서울 마포구
+Bosco Espresso Bar	f70	554491	304893	서울 성동구
+Byronic Espresso Bar	c70	554623	304879	서울 성동구
+Byronic Espresso Bar	c72	552358	292432	서울 영등포구
+Byronic Espresso Bar	c72	552521	291855	서울 영등포구
+Byronic Espresso Bar Jeju	c70	149738	244456	제주
+CHOI espresso coffee shop	c70	551122	291406	서울 영등포구
+Camel Espresso	c90	508056	305114	경기 평택
+Chan's Espresso Bar	c70	551857	288786	서울 영등포구
+Club Espresso	c90	559266	296596	서울 종로구
+Cocina españa	f70	549844	299709	서울 서초구
+Coffee Esperanto	c50	397445	540358	경북 포항
+Cuarto Espacio	s50	554635	304361	서울 성동구
+Daraja Espresso	c80	571097	487257	강원 강릉
+Daraja Espresso	c80	573900	487942	강원 강릉
+Days Like This Espresso Bar	c90	548113	290166	서울 구로구
+De ete Espresso	c50	434781	333995	대전 유성구
+De éte Espresso	c70	442286	339170	대전 유성구
+Detective Escape	s50	546945	289770	서울 금천구
+Downt Espresso	c80	555952	298492	서울 중구
+Draw Espresso Bar	c70	555982	296792	서울 중구
+EDIYA Espresso	c70	536000	293053	경기 군포
+EPIC ESPRESSO THE COFFEE BAR	c70	555357	294603	서울 마포구
+ES 제주 리조트	h90	128994	245600	제주 서귀포
+ESC PC	c70	558252	299851	서울 종로구
+ESC2	f80	318832	285761	광주 북구
+ESLOW COFFEE	c75	550258	303796	서울 강남구
+ESLOW Coffee	c84	556792	299786	서울 중구
+ESPACE de Gontran Cherrier	f70	552498	303706	서울 강남구
+ESPRESSO BAR SI	c70	551147	305009	서울 강남구
+ESPRESSO ROOM	c70	556244	296749	서울 서대문구
+ESPRESSP VERO 만경점	c70	387072	459154	대구 중구
+ESTD2017	c90	557420	300131	서울 종로구
+ESTRELLA	c70	274245	375453	전남 여수
+Ediya Espresso	c80	383482	312901	전북 전주
+Ediya Esspresso Coffee	c70	550352	302418	서울 강남구
+Elle est a la Catherine	f90	552323	297276	서울 용산구
+Epic Espresso The Coffee Bar	c90	556755	302702	서울 성동구
+Eric's Espresso	c90	152138	285889	제주
+Escale	f50	554773	293952	서울 마포구
+Escape 탈출맨	c50	387045	459106	대구 중구
+Escola Alegria	f70	555456	293127	서울 마포구
+Escondido	f70	553499	301054	서울 용산구
+Eslow Coffee	c74	555054	297318	서울 용산구
+Eslow Coffee	c74	556712	298037	서울 중구
+Eslow Coffee	c74	557124	298236	서울 종로구
+Eslow Coffee	c75	550491	304360	서울 강남구
+Eslow Coffee	c75	550872	305682	서울 강남구
+Eslow Coffee	c85	551941	302930	서울 강남구
+Eslow Dutch Coffee	c80	549079	303329	서울 강남구
+Eslow coffee 선릉1호점	c80	550647	304813	서울 강남구
+Eso	c72	481433	317868	충남 천안
+Espera	f70	533184	312634	경기 용인
+Espere Coffee 에스페레 커피	f90	563031	302220	서울 강북구
+Esperenja	f80	407629	556916	경북 포항
+Espeso	f80	384472	462403	대구 수성구
+Espoir	f60	410831	348894	충남 금산
+Espressamente Illy	c80	382294	453330	대구 달서구
+Espressamente illy	c52	551330	305654	서울 강남구
+Espressamente illy	c72	550753	303724	서울 강남구
+Espresso Bar	c52	538413	312259	경기 성남
+Espresso Boutique	c9x	556149	292212	서울 마포구
+Espresso Cafe Le	c70	520008	311556	경기 화성
+Espresso works	c90	550807	303243	서울 강남구
+Espresso237	c70	383691	460941	대구 수성구
+Espressobar:code	c70	567055	278571	경기 고양
+Esprit Chef's	f90	547375	304015	서울 서초구
+Essence Of Coffee	c70	556244	297603	서울 중구
+Essere Gelato	f90	556325	298682	서울 중구
+Essse Caffè Korea	c50	542802	325576	경기 광주
+Estacion1913	f50	281544	269431	서울 북구
+Estacion1913	h90	278357	238288	전남 목포
+Estación Universidad de Corea	t70	559057	303660	서울 성북구
+Esteemcoffee store	c80	539319	311204	경기 성남
+Esther Schipper Seoul	s80	553667	298951	서울 용산구
+FIKA Espresso Bar	c90	538348	264248	인천 연수구
+G5스크린골프클럽	s50	549755	303026	서울 강남구
+GOLDEN TULIP ESSENTIAL NAMGANG	s90	319108	408555	경남 진주
+Gangnam e-Square	m70	550124	302670	서울 강남구
+Grey Espresso	c90	551909	293094	서울 영등포구
+Hanok Essay Nuha 한옥에세이 누하	h70	557908	296854	서울 종로구
+Have espresso	c80	551268	275160	경기 부천
+Hello Espresso	c60	556863	298584	서울 중구
+Helsinki Espresso Bar	c90	536954	310567	경기 성남
+Hey Espresso Bar	f50	321126	287064	광주 북구
+Kankan Espresso	c70	556681	296314	서울 서대문구
+Kenya Espresso 하당점	c80	279685	243482	전남 목포
+La Eskimo	f60	552209	302264	서울 강남구
+La Esquina	f60	386694	460966	대구 중구
+La Mia Estate	f80	315473	511947	부산 수영구
+Mercury Espresso Bar	c80	552566	296216	서울 용산구
+Mujigae Pension Espresso	c70	270824	459892	경남 거제
+Mulino espresso bar 용산아이파크몰점	c90	552841	296519	서울 용산구
+Named Espresso	c80	558944	300525	서울 종로구
+New Classic Espresso Bar	f80	481746	315202	충남 천안
+No Escape 노이스케이프	c50	555274	292297	서울 마포구
+Noh's Espresso	c70	323027	508430	부산 금정구
+OELS Espresso bar	c80	316633	518098	부산 해운대구
+ORDER ESPRESSO	c70	551141	305534	서울 강남구
+Oite Espressobar	f90	588256	373083	강원 춘천
+Opera Bean Espresso Bar	c70	549539	303728	서울 강남구
+Operabean Espresso	c72	549009	300947	서울 서초구
+Ouya Espresso Bar	c70	122162	225072	제주 서귀포
+Pacino Espresso Bar Ver.2	c90	552074	302143	서울 강남구
+Passero Espresso	c70	549830	292136	서울 동작구
+Pave Espresso Bar	c70	439085	335188	대전 유성구
+Pfiff Espresso Bar	c72	556278	296809	서울 중구
+Pfiff Espresso Bar	c72	556501	299267	서울 중구
+Piazza Espresso Bar	f50	554724	310362	서울 광진구
+Rave Espresso Bar	c90	556066	290647	서울 마포구
+SMI espresso	c70	313925	292326	광주 동구
+SODIS ESPRESSO BAR	c70	552154	302072	서울 강남구
+STABLE-D Espresso bar & Bakery	c70	538250	266074	인천 연수구
+Seattle Espresso	c90	552576	296658	서울 용산구
+Self Esteem	c52	545123	271113	인천 남동구
+Sign Escape 아주 & 인계점	c70	528420	301901	경기 수원
+Sokcho Esher House Pension	h70	618222	460747	강원 속초
+Something Espresso	f80	551483	301598	서울 강남구
+TAVS Espresso Bar	c82	548788	302805	서울 서초구
+Tab Espresso Bar	c70	274070	373453	전남 여수
+Taemping Espresso	c60	556917	301224	서울 중구
+Takeaway Coffee Espresso Bar	c80	555667	297673	서울 중구
+Tata Espresso Bar	c90	316403	511791	부산 수영구
+Tavs Espresso Bar	c72	549182	303756	서울 강남구
+Terminal Espresso House	c70	550472	300092	서울 서초구
+The Xef Cocina Española	f90	553988	296518	서울 용산구
+Tiger Espresso	c90	553774	298869	서울 용산구
+Towners Espresso Bar	c90	549843	303982	서울 강남구
+Via Espresso Club	c80	388381	458315	대구 북구
+Wine Essay	m70	548125	301067	서울 서초구
+YM Espresso Room	c90	564090	292091	서울 은평구
+Zucchero Espresso Bar	c70	565350	290102	경기 고양
+coffee esta	c70	552958	273206	인천 계양구
+es.miracle	m52	550260	305456	서울 강남구
+es.miracle	m52	550517	305868	서울 강남구
+essopicco	c70	548051	300897	서울 서초구
+essopicco	c70	552675	303841	서울 강남구
+illy Espressamente	c50	309702	503399	부산 중구
+kenya espresso 무안점	c50	298841	247401	전남 무안
+la eskimo	c80	556816	300781	서울 중구
+꽃랑	c70	576601	277592	경기 파주
+꽃작업실	m60	312210	289309	광주 서구
+꽃작업실	m60	315949	285128	광주 서구
+넌슬립 Nonsleep espresso bar	c70	321459	468998	경남 창원
+대전 방탈출카페 Esc	s70	435079	337658	대전 서구
+디에쉐르 The Esher	c70	556451	306649	서울 동대문구
+상암 E-Stadium	s80	557552	288982	서울 마포구
+어썸 Awesome Espresso	c50	317821	287591	광주 북구
+에스프레소 스퀘어, Espresso Square	f80	576212	490130	강원 강릉
+잇뽕사계	f80	124247	230494	제주 서귀포
+자이온 Espresso & Burger	c90	555138	286598	서울 강서구
+접속할 수 없어요	f70	552567	304509	서울 강남구
+커피문화원 Choi Espresso Coffee Shop	c80	548034	299451	서울 서초구
+키 이스케이프 명동. Key Escape	s60	556167	298444	서울 중구
+피프에스프레소바 Pfiff Espresso Bar	c90	556430	292265	서울 마포구
+피프티피프티 FIFTY FIFTY Espresso Bar	c70	600128	381898	서울 마포구
+현대 ESA 아파트	s50	549089	302948	서울 강남구

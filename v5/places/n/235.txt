@@ -1,0 +1,692 @@
+14 grams	c70	496696	392257	충북 충주
+1964 Pizza & Grill	f80	536337	310693	경기 성남
+230 Grill	f90	532548	398836	강원 원주
+37 Grill & Bar 콘래드서울	f60	552552	292628	서울 영등포구
+9호선 등촌역 역세권 청년주택 센터스퀘어	s60	554865	286742	서울 양천구
+A GREAT CAFE	c72	549833	302749	서울 서초구
+A Great Cafe	c50	555172	297298	서울 중구
+A Great Cafe	c72	550238	300286	서울 서초구
+ACCN Grocery for Gwangju Migrants	m50	318046	291310	광주 북구
+AVVIO GRANDE	c70	533666	331934	경기 광주
+About the Grill	f80	435271	337404	대전 서구
+Air Ground	h70	128214	274665	제주 서귀포
+Akasaka @Grand Hyatt Seoul	f70	553945	299792	서울 용산구
+All in One&Stone Gray	f70	136238	219282	제주
+Anne of green gable 빨간머리 앤	c70	520686	306185	경기 화성
+Another Ground Cafe	c80	313571	510207	부산 남구
+Artisee Jongno GranSeoul	c70	557063	298169	서울 종로구
+Asan Green Tower	s70	479872	297888	충남 아산
+Ashley- American Grill Buffet	f50	553038	287460	서울 양천구
+August 15 Charcoal Grill	f60	409249	435574	경북 구미
+Awesome Groove Pub	f80	547761	303977	서울 서초구
+BOSSA NOVA Grill	f60	573877	304494	경기 의정부
+Banana Grill	f80	553357	300819	서울 용산구
+Banapresso GranSeoul	c70	557073	298116	서울 종로구
+Bear Paw Sports Pub and Grill	f90	495858	304374	경기 평택
+Beauty Grocery	f80	552367	303670	서울 강남구
+Beside Ground	c90	576114	490302	강원 강릉
+Bistro Bar La Grillia	f82	545232	245152	인천 중구
+Bistro Bar La Grillia	f92	545605	244504	인천 중구
+Black Taco and Grill	f90	386665	459963	대구 중구
+Blue Grove	c70	317151	519761	부산 해운대구
+Bombay Grill	f90	553315	299622	서울 용산구
+Boseong Greentea Plantation 보성 녹차밭	s80	271699	307898	보성
+Bricksand One grove	f70	556121	282551	서울 강서구
+Busan Children's Grand Park	s60	318463	504353	부산 부산진구
+Butcher’s Grill	f70	542152	298861	경기 과천
+CAFE GREENUS	c70	525931	305939	경기 수원
+Cafe En Grains	c70	517555	331387	경기 용인
+Cafe Grande	c50	317670	291346	광주 북구
+Cafe Grange	c80	555415	292149	서울 마포구
+Cafe Grano	c90	550010	305326	서울 강남구
+Cafe Grano	c90	557907	298068	서울 종로구
+Cafe Grasse	f90	551984	302449	서울 강남구
+Cafe Gravity	c50	500145	313398	경기 평택
+Cafe Gravity	c60	497778	287756	경기 평택
+Cafe Gravity	c60	501848	291790	경기 평택
+Cafe Gray Gristmill	c90	552070	301997	서울 강남구
+Cafe Green	c70	352933	523608	울산
+Cafe Green	c90	556547	302400	서울 성동구
+Cafe Greenery	c90	450511	323000	세종 연기
+Cafe Grette	c90	561212	300777	서울 성북구
+Cafe Grida	f50	313041	510037	부산 남구
+Cafe Grigo	c80	482969	314202	충남 천안
+Cafe Grimm by 여행그림	c70	549624	302045	서울 서초구
+Cafe Groovy	c70	529389	305548	경기 수원
+Cafe Grâce	c90	327469	440234	경남 함안
+Cafe The Grand	c50	556028	292339	서울 마포구
+Cafe gram 16	c70	532943	307015	경기 용인
+Cafe grebian	f80	562032	366869	강원 홍천
+Cafe green bean	c60	565000	279999	경기 고양
+Cafe greenroof	c70	492438	303597	충남 아산
+Cafe the Great	c60	553670	299960	서울 용산구
+Cafe,GROVY-그로비	c70	532360	282201	경기 안산
+Café Gratitude	c70	316577	404353	경남 진주
+Cali Grill	f60	546809	243896	인천 중구
+Camp Greaves	s70	589850	273132	경기 파주
+Carne Brasil Grill	f70	548211	299658	서울 서초구
+Casa Brasil Grill	f90	496789	305814	경기 평택
+Charlie's Grocery	m90	554031	298683	서울 용산구
+Children's Grand Park	s82	318154	504934	부산 부산진구
+Children's Grand Park Station	t82	554799	307446	서울 광진구
+Children's Grand Park Station	t82	554821	308109	서울 광진구
+Children's Grand Park, Seoul	s70	554600	307999	서울 광진구
+Chipotle Mexican Grill	f70	550438	300346	서울 서초구
+Coffee Graffiti	c80	556394	292641	서울 마포구
+Coffee Graffiti	f90	554124	289094	서울 마포구
+Coffee Green Bean	c70	522506	307553	경기 화성
+Coffee Grigo	c70	317960	507600	부산 부산진구
+Common Ground	m82	554116	306596	서울 광진구
+Copacabana Grill	f50	550959	300796	서울 서초구
+DESERT:the black roastery ground	c60	555537	323618	경기 남양주
+DQ grill&chill	f70	522526	312149	경기 용인
+Daegu Grand Hotel	h90	385772	462516	대구 수성구
+Dalpub Oak Grill + Pub	f90	551759	310337	서울 송파구
+Dangerous Sports Pub&Grill	f80	497239	393446	충북 충주
+Ddeul in the Grill	f90	547265	516418	강원 삼척
+Dear Green	f70	553906	312427	서울 강동구
+Dinomeat Grillhouse	f50	499824	307999	경기 평택
+Dunsan Graytone Hotel	h90	435298	338709	대전 서구
+Eco Green Resort	h80	143595	229170	제주
+Eight Ball Bar and Grill	f80	495925	304451	경기 평택
+Energy Burger Grill	f90	296791	348494	전남 순천
+Ever Green Hotel	h70	280038	243045	전남 목포
+Fasho Pub & Grill	f60	557151	298904	서울 종로구
+Feu Grill	f90	553166	300579	서울 용산구
+Forest Green	c70	524478	343533	경기 이천
+Fringe Group Seoul	f90	554847	291868	서울 마포구
+GAMSUNG TACO & GRILL	f70	555105	291203	서울 마포구
+GRAMINEE	c70	124169	256636	제주 서귀포
+GRAND CLUB	f70	148526	248132	제주 서귀포
+GRANHAND. Bukchon	f90	558191	298407	서울 종로구
+GRANHAND. Namsan	m80	554920	298334	서울 용산구
+GRAVY	f90	406962	539826	경북 포항
+GRAY GROVE	c70	123845	229272	제주 서귀포
+GRAY SHOP	m80	551360	289458	서울 영등포구
+GRAYPIPPLE COFFEE	c70	324040	465226	경남 창원
+GREEKY All About Greek Yogurt	f70	555037	291379	서울 마포구
+GREETS M	f60	554287	295136	서울 마포구
+GRIDDLE	f90	565530	283894	경기 고양
+GRIN GREEN	c70	433943	330920	대전 서구
+GROG	m70	551054	311323	서울 송파구
+GROOV JEJU	c90	139351	224026	제주
+GROTTA GIGANTE	f70	549107	308260	서울 강남구
+GROUND ZERO	c70	555850	303955	서울 성동구
+GSC International Green Coffee	c70	555363	290951	서울 마포구
+Gamsung Taco & Grill	f70	528692	305759	경기 수원
+Gamsung Taco and Grill	f72	556952	297617	서울 중구
+Gamsung Taco and Grill	f92	557242	297252	서울 종로구
+Garden Of Gratitude	s70	557353	297663	서울 종로구
+Gather Ground Gangnam	c90	550077	302536	서울 서초구
+Gr8 Hookah Bar Gangnam	f60	550098	302505	서울 강남구
+Grab & Go Coffee	c60	549842	304291	서울 강남구
+Grab The Ocean	h70	307689	501804	부산 서구
+GrabaB 그랩어비	f70	549502	272305	인천 부평구
+Grabber Bistro&Bar	f80	481916	310869	충남 천안
+Grabee.coffee	c80	382829	311555	전북 전주
+Grabel Hotel	h90	149245	242867	제주
+Grac2	s70	549819	306036	서울 강남구
+Grace	c70	356165	286571	전북 정읍
+Grace Granny	c80	516920	305985	경기 오산
+Gradient	c70	398665	457426	경북 칠곡
+Grado	f90	536183	310495	경기 성남
+Graega	s70	531326	289223	경기 안산
+Grain Bakery	f80	550267	311225	서울 송파구
+Grain Blé	f90	555620	291241	서울 마포구
+Grain De Beaute Jeju	m90	148631	248739	제주 서귀포
+Grain Seoul	c90	556626	292744	서울 마포구
+Grains Cookies	m70	558214	298363	서울 종로구
+Gram Gram	f50	556960	298518	서울 중구
+Gramercy Hall	m50	552345	304411	서울 강남구
+Grammos Hotel	h90	550255	303979	서울 강남구
+Gramps Ground	f90	536175	310641	경기 성남
+Gran Bebedora	f60	558052	296766	서울 종로구
+Gran J Jeju	f80	125301	240899	제주 서귀포
+Granada Guwol	f90	544406	270391	인천 남동구
+Grand Amour	f80	553529	301006	서울 용산구
+Grand Bleu	c60	407385	540546	경북 포항
+Grand Bleu Hotel & Residence	h70	548865	256174	인천 중구
+Grand Café	c60	551196	289350	서울 영등포구
+Grand Club	f70	553941	299745	서울 용산구
+Grand Deli	f90	550914	306084	서울 강남구
+Grand Hillstone	h90	383842	310081	전북 전주
+Grand Hilton Seoul	h60	558877	293449	서울 서대문구
+Grand Hyatt Incheon	h90	544050	245746	인천 중구
+Grand Hyatt Seoul	h92	553945	299740	서울 용산구
+Grand Josun Busan	h90	316004	516306	부산 해운대구
+Grand Josun Jeju	h70	125252	240819	제주 서귀포
+Grand Josun Jeju	h80	150452	254024	제주 서귀포
+Grand Kensington Seorak Beach	h70	624509	456394	강원 고성
+Grand Mercure Ambassador Changwon	h90	323940	465528	경남 창원
+Grand Motel	h40	309895	503449	부산 중구
+Grand Muse 그랜드뮤즈	f80	321405	280808	광주 광산구
+Grand Ole Opry	f90	553413	299641	서울 용산구
+Grand Palace Hotel	h90	540179	270937	인천 남동구
+Grand Samarkand	f70	556565	300671	서울 중구
+Grand Table Buffet	f90	521261	482174	강원 정선
+Grand Tourist Hotel	h70	497026	391547	충북 충주
+Grand Walkerhill Seoul	h90	555521	311089	서울 광진구
+Grandciel	f90	552336	303581	서울 강남구
+Grande Prêmio Roulette-2	s70	529689	299951	경기 수원
+Grandir 그랑디르	c60	318073	290352	광주 북구
+Grandis Hotel	h70	313541	509123	부산 남구
+Grandmas	c70	125281	251045	제주 서귀포
+Grandmas	f70	148356	247722	제주 서귀포
+Grandmother	f72	463729	348981	충북 청주
+Grandmother	f82	463284	346188	충북 청주
+Grandmuse-그랜드뮤즈	c60	554214	300383	서울 용산구
+Grandpa Factory Cafe	c70	554113	305502	서울 성동구
+Grangerie	f70	549426	300660	서울 서초구
+Granhand Gwanghwamun	s80	557089	298111	서울 종로구
+Granhand Mapo	s90	555596	293030	서울 마포구
+Granny Saloon	f90	536175	310667	경기 성남
+Granny's Home 할머니네집	f70	528576	301575	경기 수원
+Grano Cafe	c60	386876	473399	대구 동구
+Grans	c7x	561309	316869	경기 남양주
+Granum Dining Lounge	f90	555028	300046	서울 중구
+Granville	c70	322365	468058	경남 창원
+Granwave 그랑웨이브	f70	555613	290376	서울 마포구
+Grap The Moon	f70	355439	525315	울산 남구
+Grape Lab. Sustainable Design Lab	m60	553505	300505	서울 용산구
+Grape Vine	f90	507963	304954	경기 평택
+Grapher	c70	519950	283099	경기 화성
+Graphic	m70	554092	299355	서울 용산구
+Graphic By Daishin	m70	547784	314404	경기 성남
+Grappa Pizzeria	f90	348103	541625	울산 동구
+Grasshopper Bake Shop	f70	548458	301270	서울 서초구
+Gratea 2 오피스텔	s60	539538	296181	경기 안양
+Grau	c70	555523	290780	서울 마포구
+Gravier	c70	540772	297066	경기 안양
+Gravite Tavern	f80	315738	505659	부산 부산진구
+Gravity Coffee Roasters	c90	492078	305847	충남 아산
+Gravy Burger shop	f70	556194	292516	서울 마포구
+Gray Ground Hotel	h70	316138	515870	부산 해운대구
+Gray Pipple	c70	315796	506150	부산 부산진구
+Gray Pipple Coffee	c70	520886	306142	경기 화성
+Gray motors	s70	150283	251346	제주 서귀포
+Graycloud	c70	627998	455245	강원 고성
+Grayflower	c50	150970	252200	제주 서귀포
+Grayn 그레인	c60	317843	507780	부산 부산진구
+Graypipple Coffee 그레이 핍플 대청점	c70	319124	480320	경남 김해
+Graypipple coffee	c70	560037	314029	경기 구리
+Graystone	f60	554147	305342	서울 성동구
+Graz Coffee Lab	c70	521091	309071	경기 화성
+Grazcoffeelab	c70	538031	266012	인천 연수구
+Grazie	c70	556406	293815	서울 서대문구
+Grazie	c70	588783	373832	강원 춘천
+Grazie Jeonpo	f70	315098	506269	부산 부산진구
+Greasy House	f90	550873	310493	서울 송파구
+Great Books	m70	551373	305891	서울 강남구
+Great Himalayas	f80	526717	300242	경기 수원
+Great Hookah Bar	f80	555004	292183	서울 마포구
+Greaty Coffee	c90	522295	341695	경기 이천
+Greed in greek	f70	528722	301640	경기 수원
+Greedy Mon Burger	f80	552531	291891	서울 영등포구
+Greek Berry	f70	547019	314156	경기 성남
+Greek It	f70	552414	287084	서울 양천구
+Greek restaurant in seoul	f80	523196	314542	경기 용인
+Greeker, 그릭커	c70	538202	266077	인천 연수구
+Greeker, 그릭커	c70	546514	266987	인천 미추홀구
+Greeko Yogurt	f90	463729	348981	충북 청주
+Green Barn	s70	555047	301917	서울 중구
+Green Bell	f70	551871	304054	서울 강남구
+Green Board	c90	585446	377889	강원 춘천
+Green Brownie	c50	430752	345516	대전 동구
+Green Cafe	c70	535952	310494	경기 성남
+Green Carpet Tea Garden	c80	594073	330709	경기 포천
+Green Chicken Doctor	f70	559610	306016	서울 동대문구
+Green Corner	c70	552536	296247	서울 용산구
+Green Dakgalbi	f70	581811	371918	강원 춘천
+Green Flame Coffee	c70	439650	340385	대전 유성구
+Green Food	f60	556472	298386	서울 중구
+Green Frog	c80	329450	439201	경남 함안
+Green Grass	c80	538070	304582	경기 성남
+Green Lab	c80	554679	304059	서울 성동구
+Green New Meal	f80	548383	304546	서울 강남구
+Green Percent	f80	550261	310730	서울 송파구
+Green Plays	m70	548198	303827	서울 서초구
+Green Pocket	f70	556473	298174	서울 중구
+Green Room	f70	315344	511478	부산 수영구
+Green Station	c80	556468	298361	서울 중구
+Green Tea Museum, Jeju	s70	130599	228970	제주 서귀포
+Green Valley	f50	568853	459737	강원 평창
+Green Vill Daegu	s70	386330	459244	대구 중구
+Green Whale	c70	510639	319083	경기 용인
+Green mile coffee bukchon	f90	558237	298518	서울 종로구
+Green n Co	c90	536818	273072	경기 시흥
+GreenBoyz	f80	148046	247573	제주 서귀포
+Greenboat Coffee	c70	383150	474419	경북 경산
+Greendining	s60	542801	312550	경기 성남
+Greener	f70	528733	305685	경기 수원
+Greener	f80	536141	310609	경기 성남
+Greenflagcoffee	f50	534470	296800	경기 의왕
+Greengallery그린갤러리	s70	437340	331747	대전 유성구
+Greenhof Hof & Chicken Special	f70	556094	299155	서울 중구
+Greenish	f50	540230	273358	인천 남동구
+Greenish Flower Cafe	c70	319086	521310	부산 해운대구
+Greenmile Coffee	c80	561281	311224	서울 중랑구
+Greenpia, Yongpyong Ski Resort	h70	564306	467704	강원 평창
+Greenroof	f60	146301	293601	제주 서귀포
+Greens & Grains	f80	557179	297322	서울 종로구
+Greenstreet	f60	553192	298157	서울 용산구
+Greentel Guesthouse Sinchon	h50	555498	293515	서울 마포구
+Greenus	f70	456654	473218	경북 안동
+Greet	f70	555617	291164	서울 마포구
+Greets Restaurant	f90	552748	291735	서울 영등포구
+Greg Coffee	c90	408423	539507	경북 포항
+Gregre	c80	574137	304906	경기 의정부
+Grenier TEA	c80	313141	508979	부산 남구
+Grey	f5x	571670	276035	경기 파주
+Grey 193 Hotel	h70	315389	512441	부산 수영구
+Grey Espresso	c90	551909	293094	서울 영등포구
+Grey Fox	c60	539341	296103	경기 안양
+Grey Honey Roastery	c50	553923	294800	서울 마포구
+Grey Hotel	h70	576656	487600	강원 강릉
+Grey Mansion	m70	558347	298126	서울 종로구
+Grey Penguin Company	c70	554681	304346	서울 성동구
+Grey Scale Coffee	c90	550327	302827	서울 강남구
+Greylab	c90	554626	291441	서울 마포구
+Greylounge	c90	518418	310421	경기 화성
+Grid 그리드 제주	h60	125046	220346	제주 서귀포
+Gridt Hotel	h70	384433	520470	경북 경주
+Griet Coffee	c80	147497	254971	제주
+Grigo Grigo Bar	f70	556584	299284	서울 중구
+Grill 1492	f72	556570	302316	서울 중구
+Grill 1492	f80	550657	305334	서울 강남구
+Grill 1492	f92	556511	301254	서울 중구
+Grill Demiglace	f90	556001	299114	서울 중구
+Grill H	f70	538514	312328	경기 성남
+Grill House	f70	240039	232877	전남 진도
+Grill Thai	f60	554138	306552	서울 광진구
+Grill Thai	f80	559810	309096	서울 중랑구
+Grill&Pub OZ	f50	553437	298819	서울 용산구
+Grill5taco	f50	553484	299171	서울 용산구
+Grill5taco범어점	f70	385822	462409	대구 수성구
+Grilled beef intestines 구미곱창 신사본점	f80	551954	302199	서울 강남구
+Grim Resort	h80	151636	250335	제주 서귀포
+Grimm Forest 스토리캐슬 Ep.1 더 신데렐라	s70	125024	241235	제주 서귀포
+Grimson Gallery	s70	557442	298607	서울 종로구
+Grino	f90	554810	305752	서울 성동구
+Grinroom그린룸	c80	554968	304449	서울 성동구
+Grissino	f70	547915	301306	서울 서초구
+Grit Blast	c50	539113	312630	경기 성남
+Grizzly Haunt	c60	550254	277084	경기 부천
+Groaster	c70	480640	315199	충남 천안
+Groban Specialty Coffee	c70	540225	310657	경기 성남
+Groceria	f70	556008	300263	서울 중구
+Grom	f60	552343	305627	서울 강남구
+Groni	c90	554710	291922	서울 마포구
+Groov'in Roastery	c70	296324	470783	경남 거제
+Groova	f70	554233	312051	서울 강동구
+Groove	m8x	308228	408727	경남 사천
+Groove Nice Coffee	c70	541700	312559	경기 성남
+Groove 그루브	f70	499327	309083	경기 평택
+Groove.Vinyl	f70	556534	296605	서울 중구
+Grooveman Ajit	c50	315890	506419	부산 부산진구
+Grooveman Coffee	c70	322294	468255	경남 창원
+Groover Bar	f60	497060	393201	충북 충주
+Groovy Moment	c50	417972	310527	충남 논산
+Grooziq	m60	563669	286937	경기 고양
+Grotto	c90	525180	307893	경기 수원
+Ground	c9x	393874	295377	전북 익산
+Ground Blue by Kim Sungmin Coffee	c70	528611	303426	경기 수원
+Ground Floor 그라운드플로어	c70	381668	463947	대구 수성구
+Ground Heaven	c70	321485	411251	경남 진주
+Ground Zero	c80	529206	304778	경기 수원
+Ground27	f80	309887	503477	부산 중구
+Ground62	f90	560834	296334	서울 종로구
+Groundfloor	c70	564675	265050	경기 김포
+Groundseesaw	s72	557789	297285	서울 종로구
+Groundseesaw Central	s70	555803	297446	서울 중구
+Grove	c8x	461106	343980	충북 청주
+Grove	f7x	550178	301057	서울 서초구
+Grove 그로브	f60	386450	463059	대구 수성구
+Grove 신부점	m90	482078	315824	충남 천안
+Grove신불당점	m80	480971	310245	충남 천안
+Growers	f70	557257	293362	서울 서대문구
+Growler	f50	554935	291717	서울 마포구
+Gru Residence	h80	553699	308732	서울 광진구
+Grumble Coffee	c80	552101	293076	서울 영등포구
+Grunge	c70	554884	292236	서울 마포구
+Grvt	f70	387087	469413	대구 동구
+HOTEL GRIM JONGNO	h70	557217	298968	서울 종로구
+Hangane Charcoal Grilled Chicken	f70	498681	284662	경기 평택
+Hansel & Gretel	m80	553258	300713	서울 용산구
+Harbor Grill & Guest house	c60	578461	493038	강원 강릉
+Have a green	f80	553039	312528	서울 강동구
+Healing Ground	c80	576110	277499	경기 파주
+Heungdae Grand Hotel Busan, Korea	h60	318785	507975	부산 연제구
+Hey The Green	f80	554243	279426	서울 강서구
+Higher Ground Seoul 하이어그라운드 서울	f80	555886	299989	서울 중구
+Hotel Gracery Seoul	h90	556161	297691	서울 중구
+Hotel Grida	h70	577910	295760	경기 양주
+Hotel The Grang	h70	124740	255817	제주 서귀포
+I'm Green Guesthouse	h80	559228	299285	서울 종로구
+Iksan Grand Palace Hotel	h90	393026	294466	전북 익산
+In The Grey	f70	541284	267786	인천 연수구
+Incheon Grand Park, 인천대공원	s80	545903	275599	인천 남동구
+Innisfree Green Cafe	c60	130642	229070	제주 서귀포
+Ipanema Grill	f80	555618	293449	서울 마포구
+Ippanema Grill	f90	555338	292373	서울 마포구
+JEJU Grace Hotel 그레이스관광호텔	h70	148998	248843	제주 청주
+Jeonwon Straw-Fire Bone Grill	f70	553626	289980	서울 영등포구
+Jovy's Grill	f90	559327	299685	서울 종로구
+Joy Gryson	m70	554437	322370	경기 하남
+K Grand Hostel Shinchon	h70	555375	293388	서울 마포구
+Korea Grilled Beef Restaurant	f50	556400	305595	서울 동대문구
+Krua Thai Cuisine Gran Seoul	f90	557064	298169	서울 종로구
+LA Bar & Grill	f90	314804	511433	부산 수영구
+La Green	c80	556647	297075	서울 중구
+La Grillia	f73	554314	295084	서울 마포구
+La Grillia	f82	549434	302990	서울 강남구
+La Grillia	f82	550938	306177	서울 강남구
+La Grocery	f70	524621	304085	경기 수원
+Lbb Green Haus	c70	553807	300037	서울 용산구
+Le Grand Bleu	h90	268751	377790	전남 여수
+Le Grand Chef 그랑쉐프	f70	323023	508646	부산 금정구
+Le grand palais de Gova&son	c60	382532	462080	대구 수성구
+Little Greece	f50	483335	315204	충남 천안
+Little Greece	f90	496334	305177	경기 평택
+Live Jazz Bar Groove	f70	551266	301837	서울 강남구
+Lp Groove	f70	384023	461942	대구 수성구
+MJ23 Sports Bar & Grill	f82	546620	238753	인천 중구
+MJ23 Sports Bar&Grill	f72	546504	238999	인천 중구
+Macho Grill	f70	148379	249183	제주 청주
+Macho Grill	f90	151476	252499	제주 서귀포
+Manaus Grill	f70	507932	305115	경기 평택
+Manhattan Grill & Bar	f90	558227	288686	서울 마포구
+Mapo Charcoal Grilled Short Ribs	f70	315478	511875	부산 수영구
+Mau Green Thing	s70	554106	299126	서울 용산구
+Men's Grill	f70	463222	332784	충북 청주
+Midnight I45	f70	554297	295136	서울 마포구
+Mon Cafe Gregory	f80	554838	291880	서울 마포구
+Mon Gros Pépé	f70	555638	291427	서울 마포구
+Myongji University Greenhouse	s60	522426	318747	경기 용인
+NYC inspired Grill & Bar Izakaya	f90	551875	302133	서울 강남구
+Naeri Camping Grounds	h70	497533	303284	경기 평택
+Naksan GranBay by Sota	h90	611729	463198	강원 양양
+Nanji Camp Ground	h90	557014	287256	서울 강서구
+Nansan Grand House 난산리큰집	h50	139932	287203	제주 서귀포
+New-Type Groove	c50	548528	297254	서울 관악구
+Nyx Grill & Wine	f80	315981	516412	부산 해운대구
+OX Grill	f50	134732	261440	서울 강남구
+Ocean Grand Hotel	h90	154252	266522	제주 서귀포
+Olea Kitchen & Grocery	f70	556029	298096	서울 중구
+On the Ground	f50	552730	303955	서울 강남구
+One Grove 원그로브	m80	556093	282555	서울 강서구
+Onyang Grand Hotel	h70	478325	300654	충남 아산
+Oracle Medical Group	m70	551125	304378	서울 강남구
+Orange grace	m50	521350	310063	경기 화성
+Ordinary Green	f70	315651	505978	부산 부산진구
+PH GROUP innovation center	s60	560835	296329	서울 종로구
+PORT Grill Steak House	f90	124053	256250	제주 서귀포
+Paris Grill	f80	553924	299757	서울 용산구
+Pasta Groove	f70	554565	322568	경기 하남
+Pho & Grill	f70	550411	294928	서울 동작구
+Piccolo Grano	f70	550310	300435	서울 서초구
+Picky Picker's grab&go	f70	548827	308474	서울 강남구
+Pine Grove	c90	469809	265831	충남 예산
+Pine Grove Hotel	h90	319293	479789	경남 김해
+Pinoy Bar and Grill	f60	496001	304318	경기 평택
+Pinoy Grill and Restaurant	f60	356990	285599	전북 정읍
+Prost Pub & Grill	f90	553506	299364	서울 용산구
+Provider Grill DFAC	c50	496450	303918	경기 평택
+Pub & Grill Praha	f70	553492	299191	서울 용산구
+Pub Grizzly	f90	384327	312749	전북 전주
+Pub and Grill	f70	551358	310420	서울 송파구
+Pyeongchang Green and Blue Hotel	h70	567396	470290	강원 평창
+Rare Groove	c90	551512	291730	서울 영등포구
+Res2Go Teriyaki Grill	f80	552293	302045	서울 강남구
+Rio Grill	f60	289001	469283	경남 거제
+Rio Grill	f90	508026	305045	경기 평택
+Rosehill Grill	f90	549996	303651	서울 강남구
+Rough Green	c90	142368	240208	제주
+Saint Grill	f82	552417	302365	서울 강남구
+Saint grill 세인트그릴	f80	551483	301598	서울 강남구
+Salad Greener	f80	556459	292368	서울 마포구
+Sand Green	f70	552070	292899	서울 영등포구
+Sangdoo Gray	f90	563117	264011	경기 김포
+Season green Cafe	c70	574129	362411	강원 춘천
+Second Ground Coffee	c70	540122	311051	경기 성남
+Seoul Grand Hostel Ehwa Univ	h70	555678	294337	서울 서대문구
+Seoul Grand Park	s85	542158	302196	경기 과천
+Seoul Grand Park Meeting Plaza	s70	543409	301054	경기 과천
+Seoul Grand Park Station	t72	543409	301044	경기 과천
+Seoul Grand Park Station	t72	543639	301412	경기 과천
+Seoul Grand Park Zoo	s50	542859	301590	경기 과천
+Seoul Grand Park Zoo	s80	545820	301865	서울 서초구
+Sheraton Grand Incheon Hotel	h90	539024	264550	인천 연수구
+Sheraton Grande Walkerhill	h80	555534	311079	서울 광진구
+Simmons Grocery Store	f53	552514	304126	서울 강남구
+Simmons Grocery Store	f63	553118	303532	서울 강남구
+Simmons Grocery Store Sinsa	m80	552076	302183	서울 강남구
+Sky On 5 Grill	f70	130689	231760	제주 서귀포
+Small But Great	c50	547047	293449	서울 관악구
+Soopter Grove Hub Mangwon	c70	555400	290526	서울 마포구
+Statue of King Sejong the Great	s90	557284	297688	서울 종로구
+Suji's Grill	f90	496021	304510	경기 평택
+Taco Maco Pub and Grill	f80	555873	298616	서울 중구
+Taehwa River Grand Park	s80	341460	515290	경남 양산
+Taehwagang Grand Park	s80	355016	529830	울산 중구
+Take Green	c90	524275	350726	경기 이천
+Tasty Ground	f70	537641	301038	경기 의왕
+The Four Graces Resort	h70	147325	291074	제주 서귀포
+The GRAIN	s82	317563	508669	부산 연제구
+The Grain	c72	315090	511491	부산 수영구
+The Grand Hotel Myeongdong	h90	556166	298717	서울 중구
+The Grand Lotte	h72	556610	298032	서울 중구
+The Grand Lotte Seoul	h90	556515	298082	서울 중구
+The Grand Sumorum- 더 그랜드 섬오름	h90	123287	251038	제주 서귀포
+The Gray Cafe	c50	589621	305846	경기 동두천
+The Greem	c70	552889	349734	경기 양평
+The Green Table	f90	552537	303860	서울 강남구
+The Griffin Bar	f90	557038	300887	서울 종로구
+The Grill&Stew	f60	579087	352560	강원 춘천
+The Grove	c60	560429	337894	경기 양평
+The Grove Table	f70	578620	492748	강원 강릉
+The Margaux Grill	f90	550389	300475	서울 서초구
+The green turtle	f80	553421	299123	서울 용산구
+The 하누 Grill	f90	549330	302811	서울 강남구
+Tongue & Groove Joint	f90	553400	299448	서울 용산구
+Tov Group	m80	553401	307865	서울 광진구
+Ulsan Grand Park	s80	353018	529364	울산 남구
+Umu Grill House	f70	516933	312043	경기 화성
+Urban Grain	f70	547046	262645	인천 중구
+Urban Gray	f70	554843	292467	서울 마포구
+Urban Green	c90	588439	368323	강원 춘천
+Veg Green	f90	547697	304733	서울 서초구
+What A Grill 와라그릴	f70	523417	320638	경기 용인
+Wyndham Grand 부산 리진	h90	307855	502442	부산 서구
+Yeongdo Grandbern Hotel	h70	309801	505959	부산 영도구
+Young The Great, The Great Young	c70	565013	293191	서울 은평구
+grEAT	f7x	562705	289597	경기 고양
+grace 그라쎄	f70	388399	462469	대구 동구
+grados 그라도스	f80	552233	302435	서울 강남구
+grandmom	f70	564538	278796	경기 고양
+granvia.busan	f80	308400	488039	부산 강서구
+graphic.fan	m70	428559	457626	서울 용산구
+gravitate	f80	528328	301461	경기 수원
+grax	f60	588266	376469	강원 춘천
+grayn	c72	315589	506622	부산 부산진구
+graysunset	c60	555542	292789	서울 마포구
+graz coffee lab	c70	536216	310590	경기 성남
+gre coffee	c90	555618	300967	서울 중구
+great237 그래,잇	c50	551393	302354	서울 강남구
+gredo	c80	561335	306219	서울 성북구
+greekgreekyogurt	f90	552594	302760	서울 강남구
+green gables 그린게이블스	f70	314838	284759	광주 서구
+greener	f73	555950	292531	서울 마포구
+grew	c70	558227	300366	서울 종로구
+greygull	f72	552621	303054	서울 강남구
+greygull	f82	555304	303606	서울 성동구
+greymonkey	f80	549284	253629	인천 중구
+griff	f50	463383	348628	충북 청주
+groaster	c70	315260	506760	부산 부산진구
+groove	f8x	481119	310729	충남 천안
+groovzam	c80	440368	325499	충남 공주
+ground 8	c70	552557	303632	서울 강남구
+groundseesaw 그라운드시소 성수	s90	554686	306553	서울 광진구
+jay’s grill	f60	550410	303575	서울 강남구
+la grosso	f70	315353	292102	광주 동구
+merry ground	m70	516688	310535	경기 화성
+oh my greek	c50	381967	453066	대구 달서구
+sting grey	f50	393785	456937	대구 북구
+the IRISH red pub&grill	f70	551877	302181	서울 강남구
+uncommon ground coffee	c70	554356	305746	서울 성동구
+곽두리 쪽갈비 부천점	f80	548763	278053	경기 부천
+구이구이 쪽갈비	f50	430042	333833	대전 서구
+구이구이 쪽갈비	f80	560016	314091	경기 구리
+그라브 cafe grab	c80	555886	299989	서울 강남구
+그라운드제로 Ground Zero	f90	558236	300334	서울 종로구
+그란 GRAN	f60	552389	299808	서울 용산구
+그랑디르 Grandir	f90	552772	303950	서울 강남구
+그래니플랫 grannyflat	c70	356648	269431	서울 마포구
+그랜드키친 Grand Kitchen	f80	150970	252200	제주 서귀포
+그랜마캐비넷 Grandma Cabinet	c72	556325	299136	서울 중구
+그랜마캐비넷 Grandma Cabinet	c92	556585	299004	서울 중구
+그레뱅 뮤지엄 Grevin Seoul Museum	s90	556621	298038	서울 중구
+그레이코드 Greycord	f50	315163	506745	부산 부산진구
+그레이트리 grey tree	c80	554050	299603	서울 용산구
+그레이트캠프 르푸앙 GreatCamp LePoint	h90	570832	346895	경기 가평
+그레인 Grein	c60	319700	506145	부산 동래구
+그로잉, Growing	c50	382634	463821	대구 수성구
+그리너리케이브 Greenery Cave	m60	556722	292870	서울 서대문구
+그리니제주, Greeny	h60	125377	230373	제주 서귀포
+그리디톰 Greedy TOM	f70	550834	311237	서울 송파구
+그린피그갈비 Green Pig Galbi	f90	317246	517402	부산 해운대구
+다다 화덕 생선구이 Korean Fish and Grill	f70	480640	315199	충남 천안
+다인's Grandpa	c80	319280	408500	경남 진주
+대전 상소동 산림욕장	s60	435665	343174	대전 동구
+덤덤덤 쪽갈비	f60	515784	305498	경기 오산
+덤덤덤 쪽갈비 충남 부여점	f90	427668	291246	충남 부여
+데이그린나이트레드 day green night red	f80	537221	310772	경기 성남
+두원리퍼브 서울본점 Grand Open	s80	565515	306403	서울 노원구
+머시기 쪽갈비	f8x	548689	292620	서울 관악구
+머시기 쪽갈비 목포 노을공원점	f80	280777	236503	전남 목포
+명원	f70	554678	295345	서울 마포구
+명원	f70	557315	296003	서울 종로구
+명원가든	f80	146465	293375	제주 서귀포
+명원민속관	s90	561106	299975	서울 성북구
+몽갈비	f70	548350	297707	서울 동작구
+몽레브	f70	384203	312788	전북 전주
+몽레브베이커리	f80	322712	508274	부산 금정구
+무교동 쪽갈비 오는정	f80	557646	297118	서울 종로구
+박복순 쪽갈비	f70	318616	508416	부산 연제구
+복국집 뽁찌	f60	556957	298902	서울 중구
+부평 상권르네상스	c80	549415	272393	인천 부평구
+북까페주점 미네르바의 올빼미	c60	534883	395112	강원 원주
+빽돈 방이점	f60	551341	310982	서울 송파구
+빽돈 서울대 샤로수길점	f80	547989	295429	서울 관악구
+빽돈 신논현직영점	f90	550771	302387	서울 강남구
+빽돈 을지로점	f80	556521	299200	서울 중구
+빽돈 파주야당점	f80	571621	276210	경기 파주
+빽돈 한우 노원 상계	f80	565542	306512	서울 노원구
+사적인 접시	f50	569426	276274	경기 고양
+성민대게	f60	309257	478973	경남 창원
+성민수산	m80	309251	478965	경남 창원
+성민식당	f50	420390	308501	충남 논산
+성민양꼬치	f70	550780	296362	서울 동작구
+성민양꼬치	f72	548298	292821	서울 관악구
+성민양꼬치	f90	551259	310927	서울 송파구
+성민양꼬치	f92	547700	298438	서울 서초구
+성민양꼬치	f93	547972	295471	서울 관악구
+성수속 향연	f70	554083	305562	서울 성동구
+송도 트리플스트리트 grow	m60	538135	265945	인천 연수구
+수사 Soosa Sushi & Grill	f80	524980	302027	경기 수원
+순천 주짓수 Gracie Barra	s70	293221	355308	전남 순천
+순천 주짓수 Gracie Barra	s70	296343	357355	전남 광양
+스모키베어 금정역 Smokeybear grill&bar	f60	537203	294292	경기 군포
+스위스 그랜드 호텔 Swiss Grand Hotel	h90	558879	293458	서울 서대문구
+습관들	c60	547268	262815	인천 중구
+양평카페 그린망고 Greenmango	c90	546010	352590	경기 양평
+예감 쪽갈비전문점	f70	515831	306301	경기 오산
+응순이네집	f70	567458	306090	서울 노원구
+인생극장 쪽갈비	f80	381359	475835	경북 경산
+접시고기	f50	561959	291769	서울 은평구
+접시꼿	f60	541475	265349	인천 연수구
+접시꽃 보쌈	f80	396909	271402	전북 군산
+접시꽃보쌈	f70	539602	296452	경기 안양
+접시꽃보쌈 황제해물문어보쌈	f60	318684	407087	경남 진주
+접시꽃보쌈황제해물문어보쌈	f80	353717	533118	울산 남구
+접시꽃보쌈황제해물문어보쌈 의정부민락점	f70	574526	309793	경기 의정부
+정칠구백순대&순대국	f70	554678	287086	서울 강서구
+정칠구백순대&순대국	f70	561379	283377	경기 고양
+직화 인생 쪽갈비	f80	541869	327747	경기 광주
+진숯불닭갈비	f70	620725	457511	강원 속초
+쨍하고	f50	314760	284952	광주 서구
+쪽갈비	f53	434756	337549	대전 서구
+쪽갈비	f70	548772	303172	서울 서초구
+쪽갈비 대통령 아차산점	f60	555409	308896	서울 광진구
+쪽갈비 맛집 인생극장 성남점	m70	541043	313715	경기 성남
+쪽갈비 전문점	m80	401461	535480	경북 포항
+쪽갈비.Zip	f70	532116	311114	경기 용인
+쪽갈비대장 용봉점	f70	317820	289681	광주 북구
+쪽갈비대통령	f70	566931	304538	서울 도봉구
+쪽갈비마을	f70	557585	304833	서울 동대문구
+쪽갈비명인	f60	318706	507636	부산 연제구
+쪽갈비에미치닭 죽전점	f80	532914	311606	경기 용인
+쪽갈비와 친구들 1호점	f60	149242	248802	제주 가시버
+쪽갈비와 친구들 이도점	f50	149357	254696	제주 서귀포
+쪽갈비제작소	f70	553516	299210	서울 용산구
+청미	f60	535965	310575	경기 성남
+청미	f70	526825	256919	경기 안산
+청미 세꼬시	f70	527714	311718	경기 용인
+청미가	f80	316043	519071	부산 해운대구
+청미나리 농장직영	f70	549437	303117	서울 강남구
+청미락회집	f60	150238	252015	제주 서귀포
+청미래	f70	484423	312631	충남 천안
+청미래닭갈비	f80	587312	374528	강원 춘천
+청미복집	f60	292722	406777	경남 사천
+청미식당	f90	521335	273556	경기 화성
+청미온밥	f70	554061	306667	서울 광진구
+청미원 눈썰매장바베큐장	s50	578530	304600	경기 양주
+청미일식	f50	551962	292930	서울 영등포구
+청미짚불장어	f80	478416	246236	충남 서산
+충청남도 청양군 목면	s72	442363	300530	충남 청양
+충청남도 청양군 목면	s80	440694	295694	충남 청양
+충청남도 청양군 목면	s82	441705	299168	충남 청양
+카페 그레텔 Gretel	c70	569148	259856	경기 김포
+카페앙그랑 Cafe En Grains	c90	528891	304547	경기 수원
+카페인신현리 탭앤그릴 Tap & Grill	f90	552851	299290	서울 용산구
+쿡폴리 청미장	f60	315306	292524	광주 동구
+테킷커피	c70	316044	516271	부산 해운대구
+통밀집	f70	568302	304831	서울 도봉구
+틸그린 Teal Green	s60	500932	309908	경기 평택
+풍년상회 쪽갈비	f72	553959	308568	서울 광진구
+풍년상회 쪽갈비	f72	556394	305276	서울 동대문구
+풍년상회 쪽갈비	f80	553643	312680	서울 강동구
+프렌치 쪽갈비	f70	552143	303046	서울 강남구
+피쉬앤그릴 Fish & Grill	f50	384488	312579	전북 전주
+한라산 Groove	f70	125243	242157	제주 서귀포
+할아버지 아구찜 Grandpapa Seafood	f90	549619	298568	서울 서초구
+행암마을	s70	311505	469978	경남 창원
+향연	f60	316146	511219	부산 수영구
+향연	f60	557534	297062	서울 종로구
+향연	f70	395878	296273	전북 익산
+향연	f70	528737	306042	경기 수원
+향연 서순라길	s80	557435	299159	서울 종로구
+향연식당	f50	386597	461164	대구 중구
+향연정육점식당	f90	521898	336668	경기 이천
+헤이그린 Hey Green	c70	322482	488024	경남 김해
+홍춘	f70	532418	312611	경기 용인
+홍춘각	f50	570475	385259	강원 홍천
+홍춘관	f90	548855	349249	경기 양평
+홍춘이김밥	f60	330824	472941	경남 김해
+홍춘이숯불촌	f40	399336	522828	경북 경주
+홍춘이포차	s70	314916	293752	광주 동구
+홍춘짬뽕	f80	532553	312528	경기 용인
+홍춘천 치즈닭갈비	f50	323192	508674	부산 금정구
+홍춘천 치즈닭갈비	f50	442606	339019	대전 유성구
+홍춘천 치즈닭갈비 회기경희대점	f80	559188	305106	서울 동대문구
+홍춘천닭갈비	f90	530402	312354	경기 용인
+홍춘천치즈닭갈비	f40	318299	281919	광주 광산구
+홍춘천치즈닭갈비	f40	385559	454945	대구 달서구
+홍춘천치즈닭갈비	f50	549861	302621	서울 강남구
+홍춘천치즈닭갈비	f62	560412	302252	서울 성북구
+홍춘천치즈닭갈비	f70	281269	246558	전남 무안
+홍춘천치즈닭갈비	f70	386018	461788	대구 수성구
+홍춘천치즈닭갈비 광교1점	f60	529225	304832	경기 수원
+홍춘천치즈닭갈비 구리역점	f80	560479	314157	경기 구리
+홍춘천치즈닭갈비 마곡지구점	f70	556033	283076	서울 강서구
+홍춘천치즈닭갈비산남점	f60	461256	347264	충북 청주
+화성ict생활문화센터 ACT Ground	s70	517037	288750	경기 화성

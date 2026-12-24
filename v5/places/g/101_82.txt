@@ -1,0 +1,9 @@
+Bank Creek Brewing 뱅크크릭브루잉	f90	508634	413955
+Guksabong	s72	505380	413326
+Guksabong	s72	506444	411138
+Jajubong	s40	509417	411195
+Myŏnaegol-chae	s50	509638	413860
+Solt'i-jae	s40	508722	413250
+Sŏm-jae	s40	509667	410500
+Sŏnangdang-gogae	s70	509611	411750
+한국차문화박물관	s80	508974	411468

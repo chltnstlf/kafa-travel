@@ -1,0 +1,623 @@
+0.1 Pool Villa	h80	395275	554461	경북 포항
+123-Zô Việt Nam	f60	275235	370259	전남 여수
+5th View Ice-Cream	f70	558221	298354	서울 종로구
+9block View	c80	553989	325521	경기 남양주
+A La View 알라뷰	c70	554164	299112	서울 용산구
+A Village	m50	539830	292715	경기 안양
+A Village	m60	514552	307034	경기 오산
+A Village Coffee	c80	537857	265375	인천 연수구
+Amas Vin Bubble tea	f80	309889	502979	부산 중구
+Ananti at Busan Village	h90	319882	522227	부산 해운대구
+Animal Village 벌빚마을	s70	533891	286324	경기 안산
+Attirance Hotel and Pool Villa	h90	147757	290935	제주 서귀포
+Au De Vie 오드비	f70	554601	304930	서울 성동구
+Bang Bang Vinvin	f90	554497	298490	서울 용산구
+Baroh Village	h60	433320	261301	충남 보령
+Bayhill Pool and Villa	h90	123720	237247	제주 서귀포
+Bbq Village	f70	309665	490704	부산 강서구
+Bbq Village	f70	432374	339374	대전 중구
+Bean Village	c50	532043	309451	경기 용인
+Bella Vita	f70	556480	295143	서울 서대문구
+Benthanh Villa	f70	536774	310572	경기 성남
+Benthanh Villa baegot	f50	536894	272778	경기 시흥
+Beyond Vietnam	f70	552649	291811	서울 영등포구
+Bien Viens	c70	554697	295622	서울 마포구
+Bingk Vink	c60	314625	291407	광주 동구
+Bombay Spices View	f90	316317	497974	부산 사상구
+Bon Vivant	c70	553393	298879	서울 용산구
+Bonda Vinci Museum Seoul Forest	s60	554569	304288	서울 성동구
+Boutique Hotel Villa de Aewol	h90	147723	235921	제주
+Boutique Pool Villa NAMIB	h80	136595	220253	제주
+Brepp Coffee & Vinyl	f90	325670	463522	경남 창원
+Bridge N Vino	f70	317391	511939	부산 수영구
+Bucheon Hanok Village	s60	558333	298329	서울 종로구
+Bui Vien	f70	387731	473220	대구 동구
+Bukchon Hanok Village, Seoul	s60	555460	296916	서울 중구
+Busan Station View Hotel	h70	311334	504054	부산 동구
+C'EST LA VIE	c70	554500	296639	서울 용산구
+C'est la vie	c90	576724	487572	강원 강릉
+Cafe & Vino	c50	552103	301984	서울 강남구
+Cafe Il Mare Via	c70	123951	255857	제주 서귀포
+Cafe La Vida	c62	556057	292088	서울 마포구
+Cafe La Vista	c80	539162	305714	경기 성남
+Cafe Sinh Đôi Việt Nam 건대본점	c80	554327	307065	서울 광진구
+Cafe Stunning View	c60	281325	470881	경남 거제
+Cafe Viaggio	c70	320849	490913	부산 강서구
+Cafe View	c70	565399	327824	경기 남양주
+Cafe View by WALKERHILL	c70	544940	245253	인천 중구
+Cafe Vincennes	c90	556828	292920	서울 마포구
+Cafe Vine	c50	555796	292958	서울 마포구
+Cafe Vint	c80	434791	339737	대전 서구
+Cafe Vista	c70	329415	287985	전남 담양
+Cafe Vivant	c90	559278	305296	서울 동대문구
+Cafe della Vita	c70	559706	269916	인천 서구
+Cafe view	f50	319461	285572	광주 북구
+Cafe' La vida	c52	555415	291751	서울 마포구
+Café VINO	c80	554845	332168	경기 양평
+Canons Village	s60	129496	228966	제주 서귀포
+Capulus Vita	c80	388082	461585	대구 동구
+Casa de Vivaldi	h82	123054	230011	제주 서귀포
+Casa de Vivaldi	h82	123425	229061	제주 서귀포
+Casa del Vino	f90	552632	304404	서울 강남구
+Cascadia Suites & Villas	h60	572321	374661	강원 홍천
+Christmas Village	f70	493021	280716	충남 당진
+Chuncheon Vida Feliz Pension	h60	579596	358159	강원 춘천
+Cotto Di Villa	f70	541915	293050	경기 안양
+DMC Ville	s60	558244	288516	서울 마포구
+DOVER VILLAGE	c70	548210	298580	서울 서초구
+Daeju Park Ville	s50	564570	323624	경기 남양주
+De Violet	c50	550737	303661	서울 강남구
+Dolce Vita	f80	553458	299223	서울 용산구
+Dolce Vita Pension	h70	594184	334536	경기 포천
+Dongchang-Ri Village Rest Area	s70	497201	303420	경기 평택
+Dream Vill	h80	526241	306454	경기 수원
+Dream Village Park	s70	538494	297115	경기 안양
+E Village	h80	533803	329472	경기 광주
+EL VINO	f50	608707	466583	강원 양양
+EUDAIMONIA Pool Villa in Jeju	h70	153555	265400	제주 서귀포
+Eastern Pines Village	h80	497143	303607	경기 평택
+Eau de Vie	f90	554609	304942	서울 성동구
+Euljiro 4-ga Station	t70	556667	299806	서울 중구
+First Village	m90	489700	302764	충남 아산
+Food at the west village	f70	558386	297144	서울 종로구
+GOOD VIBE	f90	551392	310962	서울 송파구
+Gaenari SK View	s50	550136	304991	서울 강남구
+Gallery Vit	s70	559875	295936	서울 종로구
+Ganae Sugongeop Yangsikdang Vito	f80	316517	515856	부산 해운대구
+Geoje View Country Club	h80	288310	459061	경남 거제
+Global Village Folklore Museum	s60	555467	298128	서울 중구
+Good Morning VIETNAM	f80	549307	301148	서울 서초구
+Good Morning Vietnam	f90	553412	300860	서울 용산구
+Good View	c90	295108	403581	경남 사천
+Grape Vine	f90	507963	304954	경기 평택
+Green Vill Daegu	s70	386330	459244	대구 중구
+Gyeongju Happy Village Syeobul	h90	383677	521168	경북 경주
+Gyochon Village	s70	382984	521479	경북 경주
+HOANG VIET	f70	550597	310882	서울 송파구
+HOANG VIET	f73	552556	302756	서울 강남구
+HUGO & VICTOR	f72	550858	305971	서울 강남구
+Hahoe Folk Village	s50	455063	452830	경북 안동
+Hahoe Village	f90	555542	292390	서울 마포구
+Hanok Korean Village	s50	514889	306050	경기 오산
+Hanok Village Gguldanji	h80	381544	315330	전북 전주
+Havet Pool Villa & Resort	h90	460861	541378	경북 영덕
+Heyri Art Village	s80	578884	269873	경기 파주
+Highend Village	h70	609375	331879	경기 포천
+Hoang Viet	f70	552963	292192	서울 영등포구
+Hoang Viet	f73	548276	304404	서울 강남구
+Hoang Viet	f73	548780	301286	서울 서초구
+Hoang Viet Moc	f70	550302	302775	서울 강남구
+Hotel Lala Vianco	h70	315888	505598	부산 부산진구
+Hotel Ocean View	h90	349348	542764	울산 동구
+Hotel Vincent	h70	462456	332004	충북 청주
+Hotel Vine	h80	543608	313927	경기 성남
+Hotel Vision	h60	556448	303612	서울 성동구
+House Of Vinyl	c70	554786	305519	서울 성동구
+House of Vinyl	c70	555461	290329	서울 마포구
+Hoàng Việt	f72	556992	298666	서울 종로구
+Hugo & Victor	c73	552728	302759	서울 강남구
+Hugo & Victor	f62	552253	302270	서울 강남구
+Hugo & Victor	f90	556500	298138	서울 중구
+Hương Việt Quán	f80	573867	305090	경기 의정부
+Hương việt quán 베트남 쌀국수	m70	325481	460796	경남 창원
+Ihwa Mural Village	s80	557798	300719	서울 종로구
+Incheon Airport Ocean View Hotel	h80	544187	237871	인천 중구
+Island Vintage Coffee	f70	552015	293926	서울 영등포구
+Jeju Folk Village	s70	149944	284277	제주 서귀포
+Jeju Folk Village	s90	132433	284171	제주 서귀포
+Jeonju Hanok Village	s70	382190	314899	전북 전주
+KIS Village	h82	126813	227834	제주 서귀포
+KIS Village 102-apt	s80	126866	227830	제주 서귀포
+Khòe Vietnamese Restaurant	f70	556834	299475	서울 중구
+Kimchi Villege	f50	557244	298529	서울 종로구
+Koffee Vibe	c90	528096	305912	경기 수원
+Korean Folk Village	s60	523610	320100	경기 용인
+Korean Folk Village	s80	525894	311812	경기 용인
+Korean Folk Village, Yongin, Korea	f70	550325	303947	서울 강남구
+Kylin Mountailn Villa	h70	132133	264190	제주 서귀포
+L Village	h80	533758	329650	경기 광주
+La Cave de Vinessen	m90	551483	301598	서울 강남구
+La Dolce Vita	c50	534980	401055	강원 원주
+La Lune Violette	f90	555734	292070	서울 마포구
+La Via Pizza & Pasta	f90	527813	301566	경기 수원
+La Viale	f70	530301	300754	경기 수원
+La Vida Loca	f90	386679	460198	대구 중구
+La Vie D'or Resort	h90	519045	298337	경기 화성
+La Vie En Rose	h80	553847	307133	서울 광진구
+La Vie en Coco	c80	553444	298862	서울 용산구
+La Vigne	c80	577587	316528	경기 포천
+La Vista	f50	521305	482166	강원 정선
+La Vita	c73	541544	265910	인천 연수구
+La Vita-라비타	f50	559972	308034	서울 중랑구
+La Vite	f90	539159	308965	경기 성남
+La vie	c8x	552143	289587	서울 영등포구
+Largo Ville	h90	564089	239092	인천
+Le Vin De Jiu -르방드지우	f52	549819	299882	서울 서초구
+Le Vin De Jiu -르방드지우	f62	551483	301598	서울 강남구
+Les Vins	m70	550050	303665	서울 강남구
+Levande Villa	c70	433590	337264	대전 서구
+Lic coffee villa	c80	315281	506638	부산 부산진구
+Liese Waffle The View	f80	556478	297656	서울 중구
+Little Victory	f90	556074	292570	서울 마포구
+Local Villa Bagel	f90	553418	299139	서울 용산구
+Lotte Resort Jeju Art Villas	h90	128835	241567	제주 서귀포
+Lotte Sky View	s70	309795	503671	부산 중구
+Lotte World Lake View Loft	h40	550657	310016	서울 송파구
+Luminous Pool Villa	h80	606379	467817	강원 양양
+Luna Vine	f90	551833	302742	서울 강남구
+L‘Art De La Vie	h70	515990	346828	경기 이천
+MMCA Film & Video	s80	557944	298094	서울 종로구
+Maison de Jeju Villa	h80	135690	218155	제주
+Maison des Vins by Evan Kim	f60	538762	266786	인천 연수구
+Market Vinoflower	f70	549912	299612	서울 서초구
+Mon Viet	f50	554939	292218	서울 마포구
+Monsieur Vincent	f80	314637	511294	부산 수영구
+Monterrny Jeju Seogwipo-Si Villa	h70	129068	275586	제주 서귀포
+Mood Village	c70	429286	292448	충남 부여
+Nagan Folk Village	s72	290567	334309	전남 순천
+Nagan Folk Village	s72	290972	334341	전남 순천
+Naganeupseong Folk Village 낙안읍성	s60	553285	307344	서울 광진구
+Namib Pool Villa Jeju	h90	136537	220327	제주
+Namil Villa	s70	313829	507421	부산 남구
+Namsangol Hanok Village	s70	398642	524683	서울 강남구
+Namsangol Hanok Village	s90	555929	299450	서울 중구
+No Bad Vibes	c70	551068	301981	서울 강남구
+Nuga Village	h80	129708	257345	제주 서귀포
+Ocean View	h72	291156	471061	경남 거제
+Ocean View Deokpo	s70	291155	471082	경남 거제
+Off the Record Vinyl Music Bar	f90	553486	299456	서울 용산구
+Oh vin	c90	526696	300629	경기 수원
+Okkudak In Oryukdo SK View	f50	310447	512005	부산 남구
+Olio & Vino	f70	547871	304070	서울 서초구
+Olympic Athlete's Village	h70	575823	486849	강원 강릉
+Onion Quán Việt	f70	463729	348979	충북 청주
+Oryukdo SK View Apartment	s50	310261	511950	부산 남구
+Otgol Village House	h80	390626	468655	대구 동구
+PU Village	h80	384280	521200	경북 경주
+Paju English Village	s80	555884	298462	서울 중구
+Pane E Vino	f60	525943	303447	경기 수원
+Pasta Village	f70	556340	297257	서울 중구
+Pho Hoang Viet	f70	554575	304597	서울 성동구
+Pho Little Viet Nam	f90	556423	303526	서울 성동구
+Pho Viet 21	f40	389181	460757	대구 북구
+Pho Vietnam	f70	557958	303974	서울 동대문구
+Pho-Rail Vietnamese Cuisine	f80	311508	504116	부산 동구
+Phở, Hoàng Việt	f70	551650	311239	서울 송파구
+Phở, Hoàng Việt	f70	552974	292221	서울 영등포구
+Point Of View	m70	552616	292847	서울 영등포구
+Princ's Milk Gamcheon Village	c70	309785	500875	부산 사하구
+Pura Vida	c70	540156	297662	경기 안양
+PyeongDae Village	h80	152423	280730	제주
+Pyeongchang Hyundai Sweet Village	h80	555443	434104	강원 평창
+Pyeongchang Olympic Village	s70	565870	469511	강원 평창
+ROAD VIEW	c70	383914	305808	전북 완주
+Restaurante Vino	f90	508041	305221	경기 평택
+Riche Village Yeoju Woomandong	s60	524474	367992	경기 여주
+Roger Vivier	s90	550473	300441	서울 서초구
+SK Leaders View	s70	555923	298068	서울 중구
+SK Leaders View Jeonju	s70	381387	310828	전북 전주
+Samsung Village Apartment	s60	289487	461297	경남 거제
+Sea View Bakery	c70	613318	462096	강원 양양
+Seogwipo Dawa Pool Villa Pension	h90	124222	236816	제주 서귀포
+Seongeup Folk Village 성읍민속마을	s70	149348	244724	제주
+Seorae Village, Seoul	s60	549788	299831	서울 서초구
+Seoul Tower Ville	h90	555802	298560	서울 중구
+Seoul Vinyl	f90	554102	298718	서울 용산구
+Shelter Vinyl Pub	f90	387266	459852	대구 중구
+Silly Ville	m70	555197	292038	서울 마포구
+Sk Leaders View Apartment	s60	383957	462330	대구 수성구
+Sky Vivaldi Pension 홍천펜션	h80	560949	368127	강원 홍천
+Songwol-dong Fairy Tale Village	s50	547766	262058	인천 중구
+Sono Felice Village	h90	566583	368404	강원 홍천
+Sound Vin	f80	530891	282873	경기 안산
+Sta. Fe Nueva Vizcaya, Philippines	s70	337381	314202	전북 순창
+Stay-G lobby Pool Villa cafe	c70	625656	456063	강원 고성
+Summit View	c70	448003	328680	세종 연기
+Swig vin	f70	554643	294324	서울 마포구
+Taste Village	f70	576936	269539	경기 파주
+The Mei Forest Villae 더메이포레스트빌	h80	556237	300735	서울 중구
+The View	c70	501109	397900	충북 충주
+The View	c70	555542	311058	서울 광진구
+The View	c80	559370	245386	인천
+The View	f80	313153	512054	부산 남구
+The View	f80	316048	516923	부산 해운대구
+The View 1151	h90	279639	383495	경남 남해
+The View 17	f80	524136	310061	경기 용인
+The View Restaurant	f80	307718	501800	부산 서구
+The Viking	f70	548142	306480	서울 강남구
+The Viking	f70	550551	300955	서울 서초구
+The Village	f60	478162	315917	충남 천안
+The Ville	m70	591583	305663	경기 동두천
+The Vinyl Underground Live Club	f50	313636	510194	부산 남구
+The Visit	f70	578779	269450	경기 파주
+Tour Du Vin	f90	549701	299760	서울 서초구
+Trattoria Vini e Olii	f50	532124	311042	경기 용인
+Tịnh thất Viên An	s60	312748	501179	부산 서구
+UN village Hill	s60	553608	301517	서울 강남구
+UN village riverside	s60	553581	301435	서울 강남구
+URBAN Vintage bar	f80	478189	245116	충남 서산
+V.Caphe Vietnam Coffee	c40	501941	348102	충북 음성
+VIBD BLVD	f80	553349	297247	서울 용산구
+VIBRATE:Lotte department	m70	315481	291203	광주 동구
+VICE VERSA roastery	c90	315817	506657	부산 부산진구
+VICTORINOX	m70	554561	322406	경기 하남
+VIEWST	c92	122781	230354	제주 서귀포
+VIEW모텔	h50	550677	266933	인천 서구
+VIKINGS WHARF	f70	531788	284611	경기 안산
+VILLA SIAM	f70	551370	310395	서울 송파구
+VILLAIN	f80	553814	304921	서울 강남구
+VINAFO	f70	313478	509980	부산 남구
+VINO	f82	585380	375002	강원 춘천
+VINO	f82	586548	375419	강원 춘천
+VIP BAR	c70	551136	309956	서울 송파구
+VIP Holde'm PUB	f50	463723	348904	충북 청주
+VIP Hotel	h80	551754	291341	서울 영등포구
+VIP Hotel Mokpo	h70	279717	242734	전남 목포
+VIP House	h50	548877	348940	경기 양평
+VIP LOUNGE	f70	556108	298109	서울 중구
+VIP Lounge Bar	f80	555990	283532	서울 강서구
+VIP 모텔	h60	316146	280603	광주 광산구
+VIP 참치	f75	556132	297762	서울 중구
+VIP 참치	f75	557381	297424	서울 종로구
+VIP 포차	f50	549108	299117	서울 서초구
+VIPS	f70	296335	352150	전남 순천
+VIPS	f70	315093	505950	부산 부산진구
+VIPS	f70	322461	468185	경남 창원
+VIPS	f70	556613	315632	서울 강동구
+VIPS	f72	551441	310059	서울 송파구
+VIPS	f72	551731	312862	서울 송파구
+VIPS	f72	554669	307497	서울 광진구
+VIPS	f72	560850	302822	서울 성북구
+VIPS	f73	526367	303220	경기 수원
+VIPS	f90	382747	312315	전북 전주
+VIPS	f90	386182	460741	대구 중구
+VIPS	f93	527576	304165	경기 수원
+VIPS Beer and Bite	f90	554960	291219	서울 마포구
+VIPS Cheiljedang Center	f80	556386	300305	서울 중구
+VIPS Daebang Branch	f90	551221	292575	서울 영등포구
+VIPS Premier Banpo Station	f90	550856	301192	서울 서초구
+VIPS 광교점	f70	528521	305743	경기 수원
+VIPS 대학로점	f50	558425	300207	서울 종로구
+VIP모텔	h50	288689	441996	경남 통영
+VIP참숯구이	f50	320728	456567	경남 창원
+VIP참치	f75	557288	298028	서울 종로구
+VIP참치 서소문점	f90	556220	297362	서울 중구
+VISLA	s40	553318	300837	서울 용산구
+VISTA	c72	316808	503503	부산 부산진구
+VITTZ 조명	m60	534697	310197	경기 성남
+VIV	f75	554708	304010	서울 성동구
+Vava View Cafe	c70	146245	230994	제주
+Vert Vin 베흐 방	f90	549567	277934	경기 부천
+Vestin Villa Myeongdong	h80	555760	298514	서울 중구
+Vi Ses Bageri	f70	554678	297554	서울 용산구
+Via Espresso Club	c80	388381	458315	대구 북구
+Via Toledo	f70	554011	296780	서울 용산구
+Via37	f90	555912	294411	서울 마포구
+Viaggio	f70	551082	349014	경기 양평
+Vial Gelato	f40	537794	311532	경기 성남
+Vibe 230	f90	146458	293347	제주 서귀포
+Vibe Art Space	s70	554098	306301	서울 성동구
+Vibiqu Chicken and Beer	f80	558415	300096	서울 종로구
+Vibra Coffee Studio	c50	539055	295208	경기 안양
+Viche coffee	c90	503101	377422	충북 충주
+Vicolo	f90	556348	298539	서울 중구
+Victor Coffee	c50	556388	305494	서울 동대문구
+Victor's Burger	f90	545978	289699	서울 금천구
+Victoria T. rex	s70	555065	279717	서울 강서구
+Vidi Gallery	s72	556039	298562	서울 중구
+Vidi Gallery	s80	561288	303031	서울 강북구
+Vidi Gallery	s82	556890	297701	서울 중구
+Vie soufflé	c80	431513	335054	대전 서구
+ViennBoulang	f70	550612	309802	서울 송파구
+Vienna Coffee Central	c70	558165	288727	서울 마포구
+Vienna Coffee House	c70	323797	486819	경남 김해
+Vienna Coffee House	c70	499938	311332	경기 평택
+Vienna Coffee House	c80	548523	299543	서울 서초구
+Vienna Coffee House	c80	549432	311964	서울 송파구
+Vienna Coffee House	c80	552727	302763	서울 강남구
+Vienna Coffee House	c82	563844	278851	경기 고양
+Vienna Coffee House	c82	564453	278999	경기 고양
+Vienna coffee house	c60	554847	291823	서울 마포구
+Viennese Coffee House	c70	533862	310225	경기 용인
+Viet Quan	f70	557930	298624	서울 종로구
+Vietnam & Thai Cuisine	f70	553335	300549	서울 용산구
+Vietnam Salon	f70	554638	305483	서울 성동구
+Vietnam Street Food Market	f80	549893	302612	서울 강남구
+Vietnamese Restaurant	f80	433191	343102	대전 동구
+View 33 이태원	f50	553429	299414	서울 용산구
+View Cafe	c70	557207	299365	서울 종로구
+View Hotel	h80	405685	537778	경북 포항
+View Mini Motel	h60	384144	520462	경북 경주
+View Studio	s50	552394	303785	서울 강남구
+Vignento	c70	481606	310934	충남 천안
+Vignéto	f90	315180	511474	부산 수영구
+Vigo	f70	556529	301778	서울 중구
+Vihara Dhamma Vinaya	s70	327206	485285	경남 김해
+Viking Club	f80	311631	504002	부산 동구
+Viking's Wharf	f90	551153	306033	서울 강남구
+Viking’S Wharf	f80	551714	290354	서울 영등포구
+Vill;林	h62	147506	235886	제주
+Villa Coffee Bar	c70	554470	298492	서울 용산구
+Villa De Chalottle Cafe	c70	150627	249271	제주 여수
+Villa De La Vino	f90	553356	299146	서울 용산구
+Villa De Spicy	f60	528496	305766	경기 수원
+Villa De Spicy	f90	316981	512818	부산 해운대구
+Villa Di Chef	f60	466438	349741	충북 청주
+Villa Guerrero	f90	551195	305279	서울 강남구
+Villa Kosmos	h80	553370	685773	경북 울릉
+Villa Nobile	h42	584311	355240	강원 춘천
+Villa Nobile	h42	584394	354062	강원 춘천
+Villa RT	f60	552605	303745	서울 강남구
+Villa Reve	s70	590593	338120	경기 가평
+Villa Roma	f60	314916	294333	광주 동구
+Villa de Aya	h80	626879	455617	강원 고성
+Villa de Charlotte	c70	555864	280246	서울 강서구
+Villa de Mory	h90	385558	460580	대구 중구
+Villa de charlotte	f70	548043	301315	서울 서초구
+Villa del Corea	m70	551483	301598	서울 강남구
+Villa del Corea	m70	559698	299675	서울 종로구
+Villa the dining	f80	556013	292485	서울 마포구
+Villademiel	m50	534470	296801	경기 의왕
+Village	f96	554319	300286	서울 용산구
+Village Bro	f70	317098	406385	경남 진주
+Villain pub	f90	315354	506115	부산 부산진구
+Villarecord	f70	551953	302396	서울 강남구
+Vimutti	c70	556208	292128	서울 마포구
+Vin Ta	f72	551082	304841	서울 강남구
+Vinaida	c70	557373	299032	서울 종로구
+Vince Garage	f80	552395	285586	서울 양천구
+Vincent Van Coffee	c90	520101	298388	경기 화성
+Vincero	f90	542928	299181	경기 과천
+Vincero Olympic Park	f80	551468	311968	서울 송파구
+Vincero-빈체로 춘천	f70	587470	373399	강원 춘천
+Vine Guesthouse	h80	558208	297098	서울 종로구
+Vine Lounge	c90	525844	305797	경기 수원
+Vineworks Korea	f80	554808	292152	서울 마포구
+Vinf	f80	315709	506597	부산 부산진구
+Vinga	f80	552638	303404	서울 강남구
+Vinh Loi	f40	550439	305405	서울 강남구
+Vinito	f50	449033	325777	세종 연기
+Vinnjoy Wine	m50	554108	305582	서울 성동구
+Vino Antonio	c50	558799	294295	서울 서대문구
+Vino Gvino	f70	315647	512217	부산 수영구
+Vino Puro	m50	369314	446104	대구 대구
+Vino Suave	f60	384992	459611	대구 남구
+Vino in Villa	f80	548048	301176	서울 서초구
+Vino615	f80	552786	303076	서울 강남구
+VinoParadise Hannam	m60	553488	300980	서울 용산구
+Vins	f7x	554232	301631	서울 성동구
+Vint Cheongdam	f80	552523	304871	서울 강남구
+Vintage Bonnie	m70	557356	298949	서울 종로구
+Vintage1987	f60	558297	308850	서울 중랑구
+Vintagrance Brewing Bar	c50	556400	319009	경기 하남
+Vinter Coffee Roasters	c70	552166	302011	서울 강남구
+Vinter Coffee Roasters	f70	553882	313985	서울 강동구
+Vinum 776	f90	554013	321139	경기 하남
+Vinvino 801	f60	551844	290784	서울 영등포구
+Vinyl	c7x	528715	299196	경기 수원
+Vinyl	f93	555001	292293	서울 마포구
+Vinyl & Plastic	m90	553678	300085	서울 용산구
+Violeta Muffin	f70	554859	302610	서울 성동구
+Vip 참치	f75	556879	298594	서울 종로구
+Vip 참치 코리아나 호텔점	f90	556814	297672	서울 중구
+Vips	f70	559936	278661	경기 김포
+Vips	f80	574347	310188	경기 의정부
+Vips 어린이대공원점	f60	555333	307775	서울 광진구
+Vips 화정점	f60	562721	282879	경기 고양
+Vip특수운송	s70	434592	344305	대전 동구
+Virere	f50	381818	314297	전북 전주
+Viridian Leaf	c50	316989	512861	부산 해운대구
+Visca	f70	558186	296997	서울 종로구
+Visionstroll Roastery	c70	556724	292872	서울 서대문구
+Visitor 게스트하우스	h60	151240	252546	제주 서귀포
+Vispore	f90	316333	512910	부산 해운대구
+Vista Pub	f90	551170	299492	서울 서초구
+Vista Walkerhill Seoul	h90	555438	311121	서울 광진구
+Vistacay Hotel World Cup	h80	125201	251002	제주 서귀포
+Visualcollect	m70	554201	305812	서울 성동구
+Vita Via Food Court	f70	545171	245191	인천 중구
+Vital Muaewear	m50	480570	462400	경북 영주
+Vital Vibes	f70	546384	310677	서울 강남구
+Vitas Bar	f50	559119	301706	서울 성북구
+Vitello Sotti	f70	557927	297163	서울 종로구
+Vitis	f70	552253	302906	서울 강남구
+Viv Coffee	c70	549315	304381	서울 강남구
+Viva Bar	f90	557057	299069	서울 종로구
+Viva Gusto	f70	316888	516973	부산 해운대구
+Viva La Vida	f70	551071	308475	서울 송파구
+Viva Music Studio	s72	565000	279999	경기 고양
+Viva Music Studio	s82	567334	277743	경기 고양
+Viva Napoli	f70	557845	286808	서울 강서구
+Viva Salon	c80	555446	290549	서울 마포구
+Viva Saloon	f50	333336	510867	부산 금정구
+Vivabossa	c70	556510	292786	서울 마포구
+Vivaforza	f70	289214	464089	경남 거제
+Vivaldi Park	s60	555519	297427	서울 중구
+Vivaldi Park Ski World	h70	564525	368188	강원 홍천
+Vivalily	f50	451895	323616	세종 연기
+Vivalla	c70	557694	296960	서울 종로구
+Vivian Choi Gallery	s80	552630	304948	서울 강남구
+Vivid	f52	552170	302281	서울 강남구
+Vivid Bloom	m70	547736	300063	서울 서초구
+Vivid13	f80	315307	511730	부산 수영구
+Vivreflower	m70	554138	305347	서울 성동구
+Viện da Banobagi	s90	550129	303637	서울 강남구
+Việt Nam Music	f82	387030	459100	대구 대구
+Việt Nam Music	f82	388555	455756	대구 대구
+W Village	h70	533812	329353	경기 광주
+W Village	h90	506243	454255	충북 단양
+Wag Village 웨그빌리지	c70	564496	467911	강원 평창
+West Ville	h60	552993	278069	경기 부천
+West Ville Pizza	f80	555088	290727	서울 마포구
+White village resort	h50	607186	416956	강원 인제
+Won's ville Myeongdong	h90	556096	298965	서울 중구
+XURRERIA & VINITUS	c70	552532	296111	서울 용산구
+Yangdong Village	s70	400008	525288	경북 경주
+Yeongdeungpo SK Leaders View	s70	551806	290107	서울 영등포구
+Yeongdong 4-gyo	s80	548757	305644	서울 강남구
+bb.q Village	f70	550325	303947	서울 강남구
+caffe La Vita	c50	539592	265183	인천 연수구
+caffe via	c70	308023	487931	부산 강서구
+dokripgoon vintage	m70	552190	302417	서울 강남구
+vidan.ro	c80	354858	513908	울산
+vignette	f80	549154	303579	서울 강남구
+villa de spicy	f70	550316	300438	서울 서초구
+villa.1990	c80	553765	305099	서울 성동구
+villizine	s50	151239	252367	제주 서귀포
+vinology	f70	552246	304083	서울 강남구
+vintageomok	f70	513677	402680	서울 양천구
+vip	s80	387250	471890	대구 동구
+visit coffee	c70	577032	487714	강원 강릉
+vitale	f60	561520	271600	경기 김포
+vivi	f7x	539176	307938	경기 성남
+viviON BLUE SHOP with ILLUSTAR	m70	555670	293665	서울 서대문구
+vivid	f62	551787	302185	서울 강남구
+without visa	f70	549296	303525	서울 강남구
+Ẩm thựic Việt Nam	f60	526593	300279	경기 수원
+가내수공업 양식당 Vito	f80	315697	506090	부산 부산진구
+갱냄역	t70	550215	302699	서울 강남구
+게릿	f80	552287	302742	서울 강남구
+고고비닐 gogo vinyl	f80	386776	459910	대구 중구
+곱분이곱창	f60	401518	535583	경북 포항
+곱분이곱창	f70	523925	303037	경기 수원
+곱분이곱창	f70	563926	291773	서울 은평구
+곱분이곱창	f70	574562	309570	경기 의정부
+곱분이곱창 산본점	f50	536041	293137	경기 군포
+곱분이곱창 상일동역점	f70	555787	316988	서울 강동구
+곱분이곱창 서초직영점	f70	549522	301984	서울 서초구
+광교 SK View Lake	s90	528741	306002	경기 수원
+궁평항 View 카페	c90	511686	268407	경기 화성
+글램핑 French Glamping Village	h60	568879	459751	강원 평창
+금정산 Sk View	s80	322555	508132	부산 금정구
+김해 양산시 물금읍 증산역로177 라피에스타	f70	331071	500991	경남 양산
+녹촌	f70	552233	305634	서울 강남구
+다이나믹뮤직복싱 증산점	s80	333615	502889	경남 양산
+닭가대표 숯불직화구이치킨	f70	550170	303413	서울 강남구
+동래정 백탄직화	f70	553053	284856	서울 강서구
+동원참치 VIP점	f80	556740	298425	서울 중구
+동희네집	f70	513131	420313	충북 제천
+동희송어장	f70	412583	339659	충남 금산
+동희횟집	f50	151564	251347	제주 서귀포
+뚜레쥬르 증산점	f80	558112	290458	서울 은평구
+라비오캄 la vie au calme	m50	551483	301598	서울 강남구
+룡이자카야	f70	587700	373499	강원 춘천
+만평 Vinyl Music	f70	554563	291391	서울 마포구
+메종 갤러리아 Vip 라운지	f60	553670	300468	서울 용산구
+몽에그	f70	322934	508877	부산 금정구
+몽에뚜와르 단청제빵소	f70	329997	293413	전남 담양
+바이닐펍 씨사이드 vinyl pub Seaside	f80	584251	487385	강원 강릉
+바이스벌사 Vice Versa	c80	544378	270489	인천 남동구
+방림메밀막국수	f90	542665	439262	강원 평창
+방림메밀막국수 분점	f90	566949	470997	강원 평창
+방림송어횟집	f70	543080	433874	강원 평창
+방림싸롱	c50	542598	439303	강원 평창
+방림원 힐링정원	s82	135745	227502	제주
+방림원 힐링정원	s82	137290	226372	제주
+방림추어탕	f50	542598	439344	강원 평창
+백탄돈구이	f50	319521	283615	광주 광산구
+뱅글 Vingle	f80	553939	306197	서울 성동구
+뱅샤 VinChat	f90	553581	300065	서울 용산구
+부산 Hotel Marine View	h70	315409	512441	부산 수영구
+북바이북 광화문점	m80	557101	297511	서울 종로구
+븨브 서울숲 VIV seoulsup	f80	554691	304036	서울 성동구
+비노떼와인 Vinote Wine	m80	552046	302443	서울 강남구
+비바플렉스 몰 VivaPlex Mall	m90	564603	368177	강원 홍천
+비아살라리아 via salaria	f70	549489	303329	서울 강남구
+비오제주, vio jeju	c80	144771	230120	제주
+비전스트롤 연희점 Visionstroll yeonhui	c90	555708	290356	서울 마포구
+비타민숲펜션 Vitaminsoop Pension	h50	587700	373540	강원 춘천
+비프리비 Vie Privée	h50	465833	543044	경북 영덕
+빌라드하노이 Villa de Hanoi	f90	529448	305505	경기 수원
+사조참치 VIP점	f70	557242	298179	서울 종로구
+성진	f50	556212	298943	서울 중구
+성진골 벽화마을	s70	456620	473557	경북 안동
+성진떡방앗간	f70	438798	334973	대전 유성구
+성진라멘	f80	522480	307337	경기 화성
+성진면가	f70	383199	317123	전북 전주
+성진묵은지감자탕	f70	541295	267736	인천 연수구
+성진물산	m60	468917	257642	충남 서산
+성진물텀벙	f60	545603	264915	인천 미추홀구
+성진삼계탕	f80	559258	307328	서울 동대문구
+성진설렁탕	f70	554834	295309	서울 마포구
+성진수산 김선도	f90	551381	293222	서울 동작구
+성진순대국	f70	547211	270129	인천 부평구
+성진아구	f80	541552	265294	인천 연수구
+성진약선식당	f50	513753	420760	충북 제천
+성진활어	f80	617465	460691	강원 속초
+성진회관	f60	644406	445341	강원 고성
+성진회센타	f70	315550	512362	부산 수영구
+성진횟집	f60	408292	538261	경북 포항
+숑스바베큐	f7x	550418	344215	경기 양평
+숑스바베큐 파주본점	f70	579319	268613	경기 파주
+숑스바베큐 파주일산점	f62	574604	279642	경기 파주
+숑스바베큐 파주일산점	f82	574755	280499	경기 파주
+수원 Sk Sky View	s70	530718	298601	경기 수원
+스굿바 Spread Good Vibes	f60	550759	272736	인천 부평구
+스타벅스 방림	c70	313502	291758	광주 동구
+신세계 백화점 Vip라운지	m60	322113	458675	경남 창원
+신세계백화점 Vip 라운지	c70	551767	290523	서울 영등포구
+어반빈야드 Urban Vinyard	f80	554008	299383	서울 용산구
+역대짬뽕	f72	520534	307436	경기 화성
+역대짬뽕	f72	521321	304123	경기 화성
+옛날아우내순대 증산점	f80	331021	506330	경남 양산
+오드비 Eau De Vie	f80	480999	310387	충남 천안
+오륙도 Sk View	h60	310297	511942	부산 남구
+와인싸롱 Vin Vin	f60	548431	289983	서울 구로구
+인천sk Sky View	s70	544771	264471	인천 미추홀구
+입춘	f80	548837	288514	서울 구로구
+입춘카페	c50	314506	292253	광주 동구
+잠실 에비뉴엘 VIP 라운지	f70	551299	310162	서울 송파구
+저지마을 Eco Village	s60	133022	225503	제주
+정차이나	f40	563890	278777	경기 고양
+제주횟집 철거로 문닫았습니다	f70	283364	441030	경남 통영
+증산공원	s80	313714	505073	부산 동구
+증산교	s50	557761	290389	서울 마포구
+증산생활체육광장	s70	558505	290234	서울 은평구
+증산식당	f70	558143	290507	서울 은평구
+증산역	t92	558407	290961	서울 은평구
+증산종합시장	m70	558137	290497	서울 은평구
+증산지하차도	s60	557865	290337	서울 마포구
+증산체육공원	s70	558442	290311	서울 은평구
+증산해변	s80	547463	516171	강원 삼척
+증산해수욕장	s70	547429	516221	강원 삼척
+지금이순간 Cafe&Villa	c90	146048	231101	제주
+차돌풍 증산점	f50	331052	500623	경남 양산
+찻잎마술	f60	322975	364177	경남 하동
+철산역 롯데캐슬&Sk View 클래스티지	s70	547995	286602	서울 금천구
+청지기꽃게장	f80	476180	303121	충남 아산
+청지기식당	f50	478068	300992	충남 아산
+커피생각 증산점	c90	558407	291122	서울 은평구
+콩주발	f50	281260	245966	전남 무안
+크림 VIP 라운지	c70	549800	302599	서울 서초구
+탐앤탐스 증산역점	m90	333860	503899	경남 양산
+텀브커피 양산 증산점	c50	333860	503899	경남 양산
+토프레소 증산벚꽃길점	c50	558382	290935	서울 은평구
+통마루	f50	309879	503226	부산 중구
+통마왕옛날통닭	f80	382413	461085	대구 수성구
+포비엣 Pho Viet 무계동 비엣남 쌀국수	f70	320479	480910	경남 김해
+포항시 남구 효자동 Sk View	c70	400698	533494	경북 포항
+피자마루 증산역점	f80	558563	290900	서울 은평구
+한라비발디 충주 Vivaldi Apt	s60	500593	391718	충북 충주
+해삐바이브 Happee vibe	c80	527345	305974	경기 수원
+호앙비엣 Hoàng Việt	f80	556296	299696	서울 중구
+황돼지국밥	f60	587576	374346	강원 춘천

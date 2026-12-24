@@ -33,7 +33,7 @@
     }
     return null;
   }
-  const WANT = { gps: ['GPSLatitudeRef', 'GPSLatitude', 'GPSLongitudeRef', 'GPSLongitude'], exif: ['DateTimeOriginal', 'CreateDate'], ifd0: false, xmp: false, icc: false, iptc: false };
+  const WANT = { gps: ['GPSLatitudeRef', 'GPSLatitude', 'GPSLongitudeRef', 'GPSLongitude', 'GPSHPositioningError'], exif: ['DateTimeOriginal', 'CreateDate'], ifd0: false, xmp: false, icc: false, iptc: false };
 
   /* 드라이브에만 있는 사진처럼 끝내 안 읽히는 파일 때문에 올리기가 계속 잠기지 않게 함 */
   const read = file => Promise.race([look(file), new Promise(r => setTimeout(r, App.photo.patience, { file, name: file.name, lat: null, lng: null, at: null, wiped: false }))]);
@@ -44,7 +44,7 @@
       if (!(x && ('latitude' in x || 'GPSLatitude' in x)) && (/hei[cf]/i.test(file.type) || /\.hei[cf]$/i.test(file.name))) { const j = await heicExif(file), y = j && await exifr.parse(j, WANT).catch(() => null); if (y) x = { ...x, ...y }; }
       x ||= {};
       const { latitude: lat, longitude: lng } = x;
-      if (Number.isFinite(lat) && Number.isFinite(lng) && Math.abs(lat) <= 90 && Math.abs(lng) <= 180 && (Math.abs(lat) > .01 || Math.abs(lng) > .01)) Object.assign(out, { lat: +lat.toFixed(6), lng: +lng.toFixed(6) });
+      if (Number.isFinite(lat) && Number.isFinite(lng) && Math.abs(lat) <= 90 && Math.abs(lng) <= 180 && (Math.abs(lat) > .01 || Math.abs(lng) > .01)) Object.assign(out, { lat: +lat.toFixed(6), lng: +lng.toFixed(6), err: x.GPSHPositioningError > 0 ? Math.round(x.GPSHPositioningError) : 0 });
       else out.wiped = 'GPSLatitude' in x || 'latitude' in x;
       const d = x.DateTimeOriginal || x.CreateDate; if (d instanceof Date && !isNaN(d) && d.getFullYear() > 1990) out.at = d;
     } catch (e) { console.warn('exif', file.name, e); }
@@ -94,7 +94,7 @@
           const same = async f => {
             const file = await f.x.getFile(); if (file.size !== s.file.size && !near.length && !(at && Math.abs(file.lastModified - at) < 5000)) return false;
             const r = await look(file); if (file.size !== s.file.size && !(at && Math.abs((r.at || timeOf(f.name) || 0) - at) <= 3000)) return false;
-            s.traced = true; if (r.lat != null) Object.assign(s, { lat: r.lat, lng: r.lng, wiped: false }); return true;
+            s.traced = true; if (r.lat != null) Object.assign(s, { lat: r.lat, lng: r.lng, err: r.err, wiped: false }); return true;
           };
           let ok = false;
           for (const f of near) { try { if (await same(f)) { ok = true; if (s.lat != null) break; } } catch (e) { console.warn('folder', f.name, e); } }
@@ -173,5 +173,14 @@
   const leave = async () => { if (await App.ask({ title: where, text: `${kakao ? '카톡 밖으로 나가 크롬에서 열면' : '크롬에서 열면'} 사진이 바둑판으로 한눈에 보여요. 거기서는 이름표로 한 번 더 들어가야 하고, 여기서 적던 글은 옮겨지지 않아요.`, yes: where, no: '닫기' })) location.href = away(); };
   const help = other ? [`사진이 한눈에 안 보이면 ${where}`, leave] : android ? ['갤러리 앱에서 바로 올리는 법', gallery] : null;
 
-  App.photo = { patience: 25000, folder, handed, help, away, android, other: other ? [where, leave] : null, input, read, shrink, prepare, convert, hint, files: list => [...list].filter(isPhoto) };
+  /* 한곳에서 여러 장을 찍었으면(80m 안) 휴대폰이 적은 오차가 가장 작은 것을, 오차가 없으면 가운뎃값을 씀. 한 장이 튀어도 흔들리지 않음 */
+  function centre(spots) {
+    const a = spots[0], near = spots.filter(x => App.km(a, x) < .08), sharp = near.filter(x => x.err).sort((x, y) => x.err - y.err)[0]; if (sharp || near.length < 3) return sharp || a;
+    const mid = k => near.map(x => x[k]).sort((x, y) => x - y)[near.length >> 1]; return { ...a, lat: mid('lat'), lng: mid('lng') };
+  }
+
+  /* 지도 앱에서 '공유 → 비행운'으로 보낸 글(가게 이름, 주소, 링크). 꺼내면서 지움 */
+  async function told() { try { const box = await caches.open('shared-text'), [k] = await box.keys(), t = k ? await (await box.match(k)).text() : ''; await caches.delete('shared-text'); return t; } catch (e) { console.warn('shared', e); return ''; } }
+
+  App.photo = { patience: 25000, centre, told, folder, handed, help, away, android, other: other ? [where, leave] : null, input, read, shrink, prepare, convert, hint, files: list => [...list].filter(isPhoto) };
 })();

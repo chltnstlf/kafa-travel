@@ -1,0 +1,456 @@
+24 Guesthouse Seoul Jamsil	h60	550330	308935	서울 송파구
+All That Jazz	f50	321843	468865	경남 창원
+All That Jazz	f70	553748	299996	서울 용산구
+Art Jamsil	s80	549378	299393	서울 서초구
+Bar Jaerae	f70	555282	297658	서울 중구
+Benikea Jazz Around Hotel	h60	383157	317342	전북 전주
+Bong's Noodle 봉선생국수	f70	549464	303498	서울 강남구
+CHANG GO Jazz PUB	s90	549484	272337	인천 부평구
+CLUB JASMIN BLUE	m70	550907	305913	서울 강남구
+CRYSTAL JADE EXPRESS	f70	556030	298068	서울 중구
+CaFe JaMEi	c70	538994	292628	경기 안양
+Cafe JASS	c73	550065	303394	서울 강남구
+Cafe JASS	c74	549139	301017	서울 서초구
+Cafe JATI	c60	587397	373920	강원 춘천
+Cafe Jacob	c60	578681	268993	경기 파주
+Cafe Jacob Arts	c90	385605	462289	대구 수성구
+Cafe Jak	c90	354066	525481	울산 남구
+Cafe Jam	c82	386775	460799	대구 중구
+Cafe Jamaejip	c60	387014	460583	대구 중구
+Cafe Jangssam	c70	555584	292687	서울 마포구
+Cafe Janjanhan	c70	153309	284058	제주
+Cafe Jarb	c50	539657	263432	인천 연수구
+Cafe Jardin	c60	381042	453323	대구 달서구
+Cafe Jass	c70	540132	311062	경기 성남
+Cafe Jass	c70	557260	297449	서울 종로구
+Cafe Jass	c83	549548	302517	서울 강남구
+Cafe Knotted Jamsil	c90	550899	311065	서울 송파구
+Cafe jade	c60	576022	279066	경기 파주
+Café JASS	c70	557517	298213	서울 종로구
+Charlotte Theatre Jamsil	s60	556132	297607	서울 중구
+Cheong Yeon Jae Hanok Hotel	h80	558044	298575	서울 종로구
+Christmas Jamong	c60	542633	299236	경기 과천
+Club Jasmin	c72	539247	311213	경기 성남
+Club Jasmin	c72	552733	302747	서울 강남구
+Club Jasmin Black	c70	552675	287517	서울 양천구
+Club Jasmine Black	f80	539208	311146	경기 성남
+Coco Jack	f70	551125	301958	서울 강남구
+Coco Jack	f70	557103	297481	서울 종로구
+Cozy Japanese Bar Dining	f50	553487	301012	서울 용산구
+Crystal Jade	f60	576917	269611	경기 파주
+Crystal Jade	f70	315664	505637	부산 부산진구
+Crystal Jade	f82	556416	298118	서울 중구
+Crystal Jade	f90	387774	462884	대구 동구
+Crystal Jade	f90	528634	305574	경기 수원
+Crystal Jade Shanghai Delight	f60	552733	302743	서울 강남구
+Crystal Jade Shanghai Palace	f80	550999	300974	서울 서초구
+Côté jardin 꾸띠자르당	f80	555886	299989	서울 용산구
+Dae Jang Geum Theme Park	s70	556641	299998	서울 중구
+Daejeon Yuseong Jawoori	h50	435833	334199	대전 유성구
+David & Jane	f70	563951	307434	서울 노원구
+Dido Jazz Lounge	f90	553795	308665	서울 광진구
+Downtowner Jamsil	f90	550901	311064	서울 송파구
+EZ DANCE Academy Jamsil	s90	551136	308283	서울 송파구
+F45 Training Jamsil	s50	551752	308932	서울 송파구
+FLAT NINE Jazz Bar	f80	550039	302492	서울 서초구
+Ga Jangjeon	t70	323790	508801	부산 금정구
+Gallery JAYU 갤러리자유	s70	480081	254443	서울 강남구
+Gallery Jayu	s80	553350	298929	서울 용산구
+Gangneung Sundubu Jangkalguksu	f70	576551	490228	강원 강릉
+Haeinsa Janggyeong Panjeon	s72	380000	410000	경남 합천
+Haeinsa Janggyeong Panjeon	s72	380172	409840	경남 합천
+Haeundae Gyeongdong Jade	s50	315880	515257	부산 해운대구
+Halal Bada Janchi Restaurant	f70	151771	251688	제주 서귀포
+Halmae Jaecheopguk	f70	315201	511655	부산 수영구
+Hanaro Mart Jagalchi 하나로마트 자갈치점	m70	309751	502795	부산 중구
+Helen and Jae Gallery	s80	558287	298103	서울 종로구
+Hoon Jang Gol	f70	549264	248452	인천 중구
+Hotel Gaon Jay Stay	h60	124940	256039	제주 서귀포
+Hotel Jamsil Stay	h90	550485	308807	서울 송파구
+Hotel Jara	h90	582262	351485	경기 가평
+House of Jabez	h50	139313	224320	제주
+Hwang Jang Gun	f90	386543	455543	대구 서구
+Hyo Ja Dong Bbq	f70	556132	298425	서울 중구
+J'antique	f90	549323	302098	서울 서초구
+J.ake	c80	317200	511053	부산 수영구
+JA Guest House	h8x	318843	508207	부산 연제구
+JAAM guesthouse	h70	309942	503175	부산 중구
+JADE & WATER	c70	554504	322271	경기 하남
+JAEIN	m70	550426	300437	서울 서초구
+JAEL	f80	289310	469410	경남 거제
+JAHU COFFEE	c70	557170	298176	서울 종로구
+JAISO 자이소	f70	557883	297051	서울 종로구
+JAJ International Cheonan	c70	483285	311942	충남 천안
+JAJU	m70	499474	314786	경기 평택
+JAJU	m70	499982	311312	경기 평택
+JAJU	m70	521433	308006	경기 화성
+JAJU	m70	552721	302895	서울 강남구
+JAJU	m72	130663	231718	제주 서귀포
+JAJU	m72	548325	299631	서울 서초구
+JAJU	m72	550020	293107	서울 동작구
+JAJU	m73	547942	295277	서울 관악구
+JAJU	m73	548547	298301	서울 서초구
+JAJU이마트	m80	556198	303825	서울 성동구
+JANEMARCH	m70	554215	304797	서울 성동구
+JANG Coffee House	c50	527090	295880	경기 수원
+JANZ Medical Supply	m80	496490	300016	경기 평택
+JANZ Medical Supply	m90	509178	305463	경기 평택
+JARI	f93	553800	300221	서울 용산구
+Jabara-자바라	f90	547464	296600	서울 관악구
+Jabarano Coffee	c70	555563	292416	서울 마포구
+Jack	c7x	296321	470676	경남 거제
+Jack B Nimble	s50	555134	291923	서울 마포구
+Jack Craft	s70	557357	302502	서울 동대문구
+Jack House	f70	619054	458167	강원 속초
+Jack Nicklaus Golf Course Korea	s80	537995	262408	인천 연수구
+Jack Pub	f80	509186	345367	서울 강남구
+Jack&cafe	f70	550357	276142	경기 부천
+Jack's Bar	f80	553503	299236	서울 용산구
+Jackson Bill Bar	f50	587948	372788	강원 춘천
+Jackson Blvd	f70	553719	300007	서울 용산구
+Jackson Blvd	f70	559136	305325	서울 동대문구
+Jackson Blvd 가락점	f70	549504	313081	서울 송파구
+Jackson Boulevard	f70	553546	297328	서울 용산구
+Jackson Pizza	f70	547232	314181	경기 성남
+Jackson Pizza	f70	549523	301990	서울 서초구
+Jackson Pizza	f70	554767	302546	서울 성동구
+Jackson Pizza Blvd	f70	526381	303136	경기 수원
+Jackson9s	f90	569439	276260	경기 고양
+Jacksonville Town	f70	528690	301299	경기 수원
+Jacky's Seafood	f70	309666	503028	부산 중구
+Jacob's Pizzeria	f50	545360	273199	인천 연수구
+Jacoby Burger	f90	554178	298740	서울 용산구
+Jacob’s Lounge	c70	551277	303149	서울 강남구
+Jacques	f70	555826	299587	서울 중구
+Jade & Water Seoul Station	f70	555825	297312	서울 중구
+Jade Ceramic by C.221	m70	144001	242700	제주
+Jade and Water	f90	554324	301536	서울 성동구
+Jaeansan	s50	620159	380481	
+Jaejaegigogae	s40	560500	330277	경기 남양주
+Jaemini Galette	f70	555104	290604	서울 마포구
+Jaeseong raw fish restaurant	f70	299067	391258	경남 하동
+Jaeyaksan	s70	354757	497933	밀양
+Jafa Brewery	f70	554140	305698	서울 성동구
+Jagalchi Buffet	f90	309696	502972	부산 중구
+Jagalchi Station	t90	309741	502683	부산 중구
+Jageunnokgome	s70	139389	241750	
+Jaggers Restaurant Korea	f80	500022	301980	경기 평택
+Jajakgogae	s60	582694	330472	경기 가평
+Jajangmyeon Museum	s90	547484	261821	인천 중구
+Jajisan	s40	578084	389417	
+Jaju	m70	536018	310625	경기 성남
+Jaju	m70	552589	287022	서울 양천구
+Jaju	m70	561241	273122	경기 김포
+Jaju	m70	561318	302983	서울 강북구
+Jajubong	s40	509417	411195	제천
+Jajubong	s70	590389	324278	포천
+Jajubongsan	s60	502777	376083	충북 충주
+Jake Seoul	m70	553402	299232	서울 용산구
+Jake The Restaurant	f80	565141	303597	서울 도봉구
+Jakeun France	f90	556212	292454	서울 마포구
+Jakseongsan	s70	464598	320258	세종
+Jallu	c80	556738	292825	서울 서대문구
+Jalppajinmemil Hipjiro	f70	556630	299105	서울 중구
+Jam & Bread	f70	303145	306908	서울 중구
+Jam & Bread	f70	539111	309156	경기 성남
+Jam Lounge	f90	550508	304652	서울 강남구
+Jamae Guksu	f90	150800	253239	제주 서귀포
+Jamba Juice	c70	535114	312419	경기 성남
+Jamba Juice	c70	556312	280254	서울 강서구
+Jamba Juice	c72	549590	302747	서울 서초구
+Jamba Juice	c72	552638	302741	서울 강남구
+Jamba Juice	c72	556866	300890	서울 중구
+Jamba Juice	c73	544870	245124	인천 중구
+Jamba Juice	c73	545703	244675	인천 중구
+Jamba Juice	c73	555404	297142	서울 중구
+Jamba Juice	c73	557924	300000	서울 종로구
+Jamba Juice	c82	556136	293914	서울 서대문구
+Jamba Juice	c83	551211	306030	서울 강남구
+Jamba Juice	c93	546918	243332	인천 중구
+Jamdubong The Nine	f80	554510	290835	서울 마포구
+James Blue Hostel	h80	620767	459331	강원 속초
+James Chicago Pizza	f90	556179	298390	서울 중구
+Jamgok Dam	s60	616166	345694	철원
+Jamie Pizza	f50	554339	284286	서울 강서구
+Jamjam	c90	556501	292237	서울 마포구
+Jammers	f70	508067	305100	경기 평택
+Jammy dance	f80	463746	348788	충북 청주
+Jamsil Arena	s70	551648	307301	서울 강남구
+Jamsil Ricenz	s60	551294	309057	서울 송파구
+Jamsil Sports Complex	s60	554541	306952	서울 광진구
+Jamsilsaenae Station	t70	551139	308611	서울 송파구
+Jamsu Bridge	s70	551465	299642	서울 서초구
+Jan	f70	481064	310563	충남 천안
+Jan	f72	576069	489480	강원 강릉
+Janet Oh Gallery	s50	552385	304668	서울 강남구
+Jang Geum I	c80	435930	333907	대전 유성구
+Jang Soo Sake House	f50	555654	292445	서울 마포구
+Jang's 스테이크 하우스	f80	552870	303577	서울 강남구
+Jang-Won	f60	563787	283477	경기 고양
+Jangak	f60	550917	302679	서울 강남구
+Jangan Hotel Bellus 장안 호텔 벨루스	h70	557059	307137	서울 동대문구
+Jangansan	s60	362994	359591	
+Jangboksan Sculpture Park	s70	317202	465884	경남 창원
+Jangdaesan	s60	524250	326112	경기 용인
+Jangdaesan	s70	501278	387861	충북 충주
+Jangdaesan	s70	572500	265610	경기 김포
+JangeoMarket 장어상회	f50	488676	262427	충남 당진
+Janggogae	s60	494778	384334	충주
+Janggogae	s60	494833	458527	경북 영주
+Janggogae 1987	c90	313400	506806	부산 남구
+Janggunbong	s60	589944	368890	강원 춘천
+Janggunbong	s70	418417	397778	
+Janggunbong	s70	544750	293084	서울 금천구
+Janggunsan	s60	611166	359222	
+Janggyeongi Beach	s90	527270	244973	인천
+Janghwa-chi	s40	537611	348083	경기 여주
+Jangin Dakgalbi	f70	555418	292291	서울 마포구
+Jangin Dakgalbi	f70	556865	298586	서울 종로구
+Janginthe	c70	316614	515787	부산 해운대구
+Jangjae	s60	506111	402334	충북 충주
+Jangjaoreum	s70	138861	277612	제주 서귀포
+Jangjateosan	s50	519250	339610	경기 이천
+Jangjireunaemi-san	s70	541860	371079	
+Jangmisan	s60	505001	385416	충북 충주
+Jangnakdang	s70	528168	301299	경기 수원
+Jangnaksanmaek	s60	569611	355000	경기 가평
+Jangneung	s70	577358	270805	경기 파주
+Jangpyeong Motel	h70	558551	441305	강원 평창
+Jangsaengpo Port South Korea	s80	350360	538117	울산 남구
+Jangsaengpo Whale Museum	s90	350275	538078	울산 남구
+Jangsan Mountain	s70	317270	517005	부산 해운대구
+Jangsan Peak	s70	315784	517792	부산 해운대구
+Jangsarang	f70	552553	303244	서울 강남구
+Jangseong Station	t60	330012	277961	전남 장성
+Jangseungbaegijae	s60	500805	254999	충남 당진
+Jangseungpocha Mongdori	f80	286738	472465	경남 거제
+Jangsu Hanwoo House	f70	325203	521740	부산
+Jangsu Samgyetang	f70	557254	298878	서울 종로구
+Jangsusam	f90	316950	511964	부산 수영구
+Jangtaesan	s60	506805	389777	충북 충주
+Jangtaesan Mt. Recreation Forest	s70	422174	333926	대전 서구
+Jangteoul-san	s70	535222	350334	경기 여주
+Jangu Handmade Busan Fish Cake	f80	555943	297684	서울 중구
+Jangumi Kimchi	f50	556961	291742	서울 마포구
+Jangwonbong	s50	399001	446694	
+Jangyeon Diamond Hotel	h40	318778	507934	부산 연제구
+January Picnic	c80	558911	300414	서울 종로구
+January house	m80	481423	315253	충남 천안
+Japanese Bistro HaKi	f60	555465	296885	서울 마포구
+Japanese Cuisine 하나	f60	547979	295271	서울 관악구
+Japanese Dining Pub Ken Ken	f50	556759	297897	서울 중구
+Japanese Dining 일비	f50	559460	309018	서울 중랑구
+Japanese Pub 담화	f80	559617	308813	서울 중랑구
+Japanese Ramen Kwanghoon	f90	508035	305318	경기 평택
+Japanese dining NEGI	f60	556890	297701	서울 중구
+Jara-Nami Skyline	s80	580396	352556	경기 가평
+Jardin Perdu	f70	550659	304058	서울 강남구
+Jardin doux	f70	550851	310509	서울 송파구
+Jardin d’Hiver	c70	551346	310581	서울 송파구
+Jardin1302	c60	381900	452850	대구 달서구
+Jari Studio	m50	551483	301598	서울 강남구
+Jas De Bouffan	c70	151259	270984	제주
+Jason Coffee	c50	539817	263585	인천 연수구
+Jason Goodman Cotton Club	f50	463080	342483	충북 청주
+Jason Haam	s90	559446	298837	서울 종로구
+Jatz Coffee Brewers	c90	561742	291711	서울 은평구
+Jausegye studio	s70	381666	314318	전북 전주
+Java City	c50	521049	272843	경기 화성
+Java City 전주 코앞점	c60	384052	313157	전북 전주
+Jawoori Hotel	h60	383011	317371	전북 전주
+Jay Coffee	c70	388792	458253	대구 북구
+Jay&Jason R	f60	556277	292459	서울 마포구
+Jay's Computer & Hobby Shop	m90	495988	304314	경기 평택
+Jayang Restaurant	f80	151157	252219	제주 서귀포
+Jayeondo Salt Bread	f70	554232	305547	서울 성동구
+Jayeondo Salted Bread	f70	557655	297269	서울 종로구
+Jayeondo Sogeumppang	f70	549626	257900	인천 중구
+Jayeondo Sogeumppang & Jayeondohae	f70	316029	517077	부산 해운대구
+Jayjason	f80	552503	303700	서울 강남구
+Jayu	s80	539044	264541	인천 연수구
+Jay’s Bakery, Daegu	f80	384467	454189	대구 달서구
+Jazz It Up	f80	551214	312574	서울 송파구
+Jazz It Up & White Base	f70	552381	304579	서울 강남구
+Jazz It Up & White Base	f70	556890	297701	서울 중구
+Jazz Lounge	f92	554671	307314	서울 광진구
+Jazzy Patty	f90	555496	293117	서울 마포구
+Je Ja Ri Stay	h80	555864	298505	서울 중구
+Korea Japan International Friends	c60	549495	302777	서울 강남구
+Le Jardin Flower	m50	551868	302264	서울 강남구
+Le Jardin Flower	m70	552941	296550	서울 용산구
+Le Jardin de Cafe	c60	563667	321400	경기 남양주
+Live Jazz Bar Groove	f70	551266	301837	서울 강남구
+Love, JAMIE	m70	549056	299355	서울 서초구
+Lucchetto Jazz Bars	f80	313202	290960	광주 남구
+MM Jazz-엠엠재즈	s80	555365	292609	서울 마포구
+MO jain song	c70	553778	300096	서울 용산구
+Mamy Blue Jazz Bar	f90	554320	307198	서울 광진구
+Maru Jayeonsik Gimbap	f90	557354	298489	서울 종로구
+Mary Jane	c50	549831	305463	서울 강남구
+Mate jazz	f82	552241	304372	서울 강남구
+Mate jazz	f92	551483	301598	서울 강남구
+Mom's Touch Jangsan Station	f80	316970	517780	부산 해운대구
+Mr Jang	m50	556798	268331	인천 서구
+Namsan Bbq Jangchoong 남산드럼통 장충직영점	f70	556064	300590	서울 중구
+Omoya Japanese Restaurant	f90	507926	305254	경기 평택
+Oneul Wine Han Jan	f50	148385	248308	제주 서귀포
+Osulluc ไร่ชาเขียว Jaju Korea	f70	130565	228964	제주 서귀포
+Outback Steakhouse Jamsil	f90	550791	310525	서울 송파구
+Patisserie JAEIN	f70	553635	300124	서울 용산구
+Poong Chun Jang Eo	f60	555961	292162	서울 마포구
+Port of Janghang	s70	400690	268671	충남 서천
+Premium Jangin Dakalbi	f90	556457	298472	서울 중구
+Pub Jack501	f90	322846	508784	부산 금정구
+Pub Jack501	m70	315127	511610	부산 수영구
+Roll In Jamsil	f70	551752	310089	서울 송파구
+Sae Sil Jae 새실재	f50	463795	349274	충북 청주
+Shake Shack Jamsil	f90	551423	310026	서울 송파구
+Shin Jang Shopping Mall	m90	508015	304993	경기 평택
+Sim Jae	c70	548339	304491	서울 강남구
+So Sun Jae Guesthouse	h70	558044	298575	서울 종로구
+Starbucks Jang Chung Lounge	c70	558743	299873	서울 종로구
+Sunny Day in Jandari	c70	555521	291580	서울 마포구
+The Flower School Anette Jamsil	m70	554335	319311	경기 하남
+The Jackson9s Hotel	h90	587365	371399	강원 춘천
+Tokyo Jazz Club	f90	551121	305700	서울 강남구
+Um, Jamae	f70	381790	311185	전북 전주
+Vatos Jamsil	f90	551123	309802	서울 송파구
+Verre Jardin	f90	336599	314197	전북 순창
+Yang Ja Coffee Lab 양자커피	c80	434640	340099	대전 서구
+Yasumi Japanese Bar	f50	315113	511578	부산 수영구
+busan jang motel	h80	309367	502303	부산 중구
+cafe JASS	c70	555889	292271	서울 마포구
+cafe Jacob	c70	529579	300694	경기 수원
+cafe jass	c82	546554	302225	서울 서초구
+jade.ann	s72	310597	502006	부산 중구
+jade.ann	s72	310961	502035	부산 중구
+jaejaestore	s70	528520	294447	경기 수원
+jaha	f40	377128	349513	서울 종로구
+jaju 홍제역	m70	558797	294538	서울 서대문구
+jamaisvucoffeebrewers	c90	554576	291679	서울 마포구
+jamongmarket	m70	564688	291492	서울 덕양구
+jamtoon78	c80	551280	294360	서울 영등포구
+janga141201	f60	564811	284000	경기 고양
+jangin dakhalbi	f70	556450	298473	서울 중구
+jangmi398	f50	525629	249998	인천
+jangmisulsang	f90	554137	306898	서울 광진구
+jangzawool	m80	457641	311726	충남 공주
+january	c70	564697	267329	경기 김포
+jay coffee 제이커피	c70	387237	462421	대구 동구
+jay’s grill	f60	550410	303575	서울 강남구
+갓포호사 봉선점	f50	312606	290945	광주 남구
+경복궁 봉선점	f70	312186	291897	광주 남구
+경화	f70	450260	324753	세종 연기
+경화대반점	f70	461888	346854	충북 청주
+경화루	f80	550659	271481	인천 부평구
+경화반점	f80	315388	468507	경남 창원
+경화분식	f50	284230	442059	경남 통영
+경화시장	m80	315548	469057	경남 창원
+경화역	t80	315919	468697	경남 창원
+경화촌국수	f60	315622	469054	경남 창원
+경화춘	f60	323441	488277	경남 김해
+경희궁 등갈비	f90	557238	297397	서울 종로구
+광주맛집 순천한우 봉선점	f80	315950	285101	광주 서구
+김남숙의 생면가	f70	534214	321004	경기 광주
+댕리단커피	m50	538712	292458	경기 안양
+동경화로 봉선점	f80	312472	291009	광주 남구
+동연수예점	m50	559404	309206	서울 중랑구
+동피랑 벽화 갤러리	s70	284569	442716	경남 통영
+돼지집 등갈비 삼겹살	f70	556258	297656	서울 중구
+두잇랩	f50	318504	282629	광주 광산구
+두잇아카펠라	f50	558373	300246	서울 종로구
+두잇캠프	f80	379801	454850	대구 달서구
+등갈갓튀긴후라이드천안점	f50	468979	278556	충남 예산
+등갈비달인	f60	549165	272487	인천 부평구
+등갈비달인	f90	553625	312633	서울 강동구
+등갈비대통령	f70	314710	288622	광주 서구
+등갈비애꼬치	f60	548648	298102	서울 서초구
+등갈비애꼬치다 갈산점	f80	551658	272276	인천 부평구
+등갈비애꼬치다 잠실점	f70	550970	308521	서울 송파구
+등갈비와조개구이	f70	551857	270414	인천 부평구
+등갈비의신화	f80	558339	305336	서울 동대문구
+등갈비짝	f60	323426	501144	부산 북구
+땅스부대찌개 봉선점	f80	321405	280808	광주 광산구
+마마 제이미 Mama Jamie	f70	538461	296408	경기 안양
+막쇠	f90	148892	248955	제주 청주
+명품칡냉면 봉선동진월동냉면	f70	314140	285933	광주 서구
+미쓰봉숙 japanese dining & pub	f72	555918	297871	서울 중구
+미쓰봉숙 japanese dining & pub	f72	556890	297701	서울 중구
+박가네 등갈비 세종점	f70	447402	327605	세종 연기
+베비에르과자점 봉선점	f80	312534	290762	광주 남구
+봉선골 오리의집	f50	311888	290695	광주 남구
+봉선골곱창마을	f70	312526	291001	광주 남구
+봉선동 들로 카페	c80	312718	291724	광주 남구
+봉선동 로니로티	f50	312602	291124	광주 남구
+봉선동 로이커피	c80	312586	291165	광주 남구
+봉선동 마마통	f70	312572	290945	광주 남구
+봉선동 사계진미광주직영점	f60	312619	291131	광주 남구
+봉선마라탕	f80	549213	289778	서울 구로구
+봉선민들레	f50	326737	508413	부산 금정구
+봉선사	s80	574714	318349	경기 남양주
+봉선생 갈비신화	f70	308537	498609	부산 사하구
+봉선시장	m82	312866	291057	광주 남구
+봉선시장	m82	315470	291599	광주 남구
+봉선오리탕	f80	312594	291848	광주 남구
+봉선와	c50	556986	299796	서울 종로구
+봉선장	m60	556853	284058	서울 강서구
+봉선장어촌	f80	515614	419408	충북 제천
+봉선지웰	s60	312635	291241	광주 남구
+봉선청과	m70	312104	291259	광주 남구
+봉선포스코더샵	h80	312043	291626	광주 남구
+봉선화	m70	320773	457545	경남 창원
+봉선회관	f60	312576	290891	광주 남구
+상무 초밥 봉선점	f60	312431	290768	광주 남구
+섈위재즈 Shall We Jazz?	c70	558088	302187	서울 성북구
+석운동	h60	544490	313901	경기 성남
+성진골 벽화마을	s70	456620	473557	경북 안동
+수암골 벽화마을	s70	464706	349432	충북 청주
+수원 행궁동 벽화골목	s80	528578	301662	경기 수원
+안양3동 댕리단길 상점가	m80	538712	292458	경기 안양
+앙데팡당	c52	145875	233031	제주
+앙데팡당	c62	147418	235362	제주
+양남돈까스	f80	384280	521200	경북 경주
+양남성	f50	369986	547155	경북 경주
+양남한우	f72	552262	289088	서울 영등포구
+양남한우정육식당	f80	552258	289085	서울 영등포구
+양남해물칼국수	f80	368491	547253	경북 경주
+양남해수온천랜드	s52	367654	545788	경북 경주
+양남해수온천랜드	s52	367672	546362	경북 경주
+양남해수온천탕랜드매점	s50	367658	546345	경북 경주
+영휘원·숭인원	s90	558968	304273	서울 동대문구
+와인에빠지다 봉선점	f80	312579	291002	광주 남구
+우이천 수유교 앞 둘리이야기 벽화	s70	564447	302892	서울 도봉구
+이석덕 생면 파스타	f70	544282	270099	인천 미추홀구
+이석덕 생면 파스타	f72	555764	293772	서울 서대문구
+이석덕 생면 파스타	f72	556629	292096	서울 마포구
+자이소 JAISO	f60	550045	312448	서울 송파구
+자카란다 Jacaranda	c60	564904	349084	경기 가평
+작살치킨 Jaksal Chicken	f50	550261	292103	서울 영등포구
+작천정 le petit jardin	c90	354929	510610	울산 남구
+잠바주스 JAMBA	c70	150699	249436	제주 여수
+잠실바게트 Jamsilbaguette	f80	550875	308282	서울 송파구
+장씨해녀집 Jangssi Haenyeo Jip	f90	321805	522739	부산
+잼이과자점 jamyi bakeshop	f70	369736	446007	대구 대구
+잼인서울.합주.녹음실 Jam in Seoul	s70	550425	311114	서울 송파구
+쟈스망 Biscuiterie Jasmin	f70	529519	305618	경기 수원
+제이스 Jays 식당	f70	568247	279271	경기 고양
+제이준코스메틱- JayjunCosmetic	s80	550338	303601	서울 강남구
+제주도야지 봉선달한우	f50	386002	454403	대구 서구
+청계천 어가행렬 벽화	s70	556636	298514	서울 중구
+카페 304 봉선동 점	c90	312481	290924	광주 남구
+쿠스쿠스 봉선점	f50	312274	291183	광주 남구
+통영 동피랑 벽화마을	s80	284539	442702	경남 통영
+팍스 부대찌개	f70	554992	305109	서울 성동구
+팍스뮤직	m70	387081	459307	대구 중구
+팍스버거	f60	586805	484704	강원 강릉
+팍스빈	c50	552942	308240	서울 광진구
+팍스스쿠바리조트	h80	596532	476420	강원 양양
+팍스타워빌딩	s70	551033	303672	서울 강남구
+팍스팩토리 안산가죽공방	s80	532360	282201	경기 안산
+팍스할로7	f70	556280	292468	서울 마포구
+프릳츠 장충 Fritz JangChung	c90	555972	300523	서울 중구
+하루엔 Japanese Ikazaya	f70	288858	462446	경남 거제
+홍매	f50	548134	289802	서울 구로구
+홍매 횟집	f70	555069	312582	서울 강동구
+홍헤야	m70	572913	319196	경기 남양주
+훙쓰양꼬치	f80	343165	530973	울산

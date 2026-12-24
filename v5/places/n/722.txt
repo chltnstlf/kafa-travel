@@ -1,0 +1,248 @@
+37.5 Wirye	c90	546903	314966	경기 성남
+5gil7 Bistro	f90	555650	299583	서울 중구
+All that Wine	m90	552860	312278	서울 송파구
+Blend Wich	c70	552410	302676	서울 강남구
+Bloom by Jean 블룸바이진 Flower & Wine	m60	555052	297933	서울 중구
+Boksoondoga Rice Winery	f70	358565	509754	울산 금천구
+Bonjour Wine Salon	f70	526397	303435	경기 수원
+Boutique Hotel Wine	h70	314974	285371	광주 서구
+Buenos Aires Wine & Steak	f70	550701	304691	서울 강남구
+Cafe Wildwall	c60	554330	305279	서울 성동구
+Cafe Wingcle	c80	557033	297203	서울 종로구
+Cafe Wings	c50	559028	251968	인천
+Cafe Wish Note	c70	539334	322972	경기 광주
+Cafe With	c80	313610	510151	부산 남구
+Cafe Withniture	c50	561848	246217	인천
+Cafe winche	c70	556923	298697	서울 중구
+Chef K Wine Bistro	f80	581714	309737	경기 양주
+Cheongdo Wine Tunnel	s60	558375	266017	인천 서구
+Clima Wine	m80	540170	310925	경기 성남
+Coffee Factory Wicity	c90	568418	280525	경기 고양
+FOTO Studio Winebar	f80	554044	299422	서울 용산구
+Flaneur Wine	m70	552594	290492	서울 영등포구
+Gavi Wine Restaurant	f90	316922	517074	부산 해운대구
+Geoje Windy Hill	s60	326292	486510	경남 김해
+Glad with Coffee	c50	555761	290699	서울 마포구
+Gom Ba Wie	f90	551485	305877	서울 강남구
+Gyoha Winsle County	s50	571965	271761	경기 파주
+HOU cook & wine, 서교동	f80	555129	291888	서울 마포구
+Handle with Care	m72	551483	301598	서울 강남구
+Handle with Care	m72	553365	300291	서울 용산구
+Hotel Win Sky	h70	125324	250852	제주 서귀포
+Hotel With Jeju	h90	148580	248381	제주 서귀포
+House Of Wild	c70	553489	299688	서울 용산구
+I will	c70	567075	275047	경기 고양
+Izakaya Wiro	f70	553840	308739	서울 광진구
+Leader's Coffee and Wine	c70	555271	297413	서울 중구
+Lip's Wich	f70	554568	305746	서울 성동구
+Marilyn Wine	m70	549509	301530	서울 서초구
+Mbak Wiwin	f70	322852	467762	경남 창원
+Mckenzie Winebar	f80	552198	304225	서울 강남구
+Namsan Winery	f70	553903	298909	서울 용산구
+Natural wine bar Koln 내추럴와인바 콜른	f70	556478	301181	서울 중구
+Nekkid Wings	f90	553380	298939	서울 용산구
+NiceTime2 Pasta and Wine	f90	556693	298195	서울 중구
+Nod&Wink	f40	554878	302084	서울 성동구
+Nyx Grill & Wine	f80	315981	516412	부산 해운대구
+Old and Wise	f80	557804	297146	서울 종로구
+One with Jirisan Cafe	c60	331205	344986	전남 구례
+Oneul Wine Han Jan	f50	148385	248308	제주 서귀포
+Pho Witch	f70	538316	296206	경기 안양
+Purple Wine Cellar	m90	555423	292344	서울 마포구
+Red Windmill Pension	h80	154852	274232	제주
+Reframe Coffee&Wine	c80	320603	500257	부산 북구
+Road to Windmill Bakery and Cafe	c80	134222	217464	제주
+SOHO CAFE with cozy	c60	508190	306486	경기 평택
+Salt With Coffee	c70	528601	257425	경기 안산
+Sea Wind Pension & Cafe	h80	359629	248899	전북 부안
+See Sea with BOOK	m90	307908	504466	부산 영도구
+SommJ Wine Bar	f90	551361	301983	서울 서초구
+Stay With Coffee	c80	145817	245589	제주
+Stick With Me	f70	552836	303666	서울 강남구
+The Seven Wine & Hof	f50	554138	295064	서울 마포구
+The Way With You	c70	550934	289693	서울 구로구
+The Wine	f83	548774	303279	서울 서초구
+The Wine Cellar	m90	323019	468154	경남 창원
+The Wine CoLLECTIV 더 와인 콜렉티브	m90	554418	305393	서울 성동구
+The Wine Collectiv BB	m70	548361	303249	서울 서초구
+The Wine Shop	m70	551210	305585	서울 강남구
+Tuesday Burger & Wing	f70	549399	303542	서울 강남구
+Umburgaer & Wings	f70	477171	307272	충남 아산
+Valeska steak&wine	f60	538422	264354	인천 연수구
+Vanguard Wine Merchants	m70	536822	310647	경기 성남
+Vanguard Wine Merchants	m70	548539	312149	서울 송파구
+Vinnjoy Wine	m50	554108	305582	서울 성동구
+Voo Flower & wine	m70	127484	227886	제주 서귀포
+WIEN & WIN	f70	556865	297593	서울 중구
+WIMO	f50	433454	343748	대전 동구
+WINE & MORE	m72	551149	304788	서울 강남구
+WIP 문래	f80	551452	289635	서울 영등포구
+WIYP 종이상점	m70	322845	487682	경남 김해
+WIZ&美	s50	556498	298383	서울 중구
+When Where Wine	f70	556185	292593	서울 마포구
+White Wine Garage	f90	552328	304703	서울 강남구
+WiMi Candle	m50	127304	265226	제주 서귀포
+Wibong-san	s60	391852	326194	전북 완주
+Wich One 위치원 샌드위치	f70	553454	299134	서울 용산구
+Wichcraft	f90	495949	304352	경기 평택
+Wick Coffee Roasters	c70	553850	307871	서울 광진구
+Wicked Jjimdak	f90	555135	292172	서울 마포구
+Wicked Snow	f70	316118	516094	부산 해운대구
+Wicked Snow	f70	538637	312543	경기 성남
+Wickedwife.bar	f92	551502	301649	서울 강남구
+Wickedwife.bar	f92	554098	304771	서울 성동구
+Wicker Park	c92	551168	310812	서울 송파구
+Wicker Park West	c90	550735	310216	서울 송파구
+Wig Seongsu	c70	554699	304029	서울 성동구
+Wiggle wiggle Myeongdong	m70	556160	298635	서울 중구
+Wiir Philadelphia	f70	555107	292300	서울 마포구
+Wild	c5x	560270	292911	서울 은평구
+Wild Buffalo	f70	552731	303915	서울 강남구
+Wild Garden	s70	566159	352312	경기 가평
+Wild Olive	f70	549799	302748	서울 강남구
+Wild Wild	s70	556461	299305	서울 중구
+WildDog Co., Ltd 라이테크코리아	m80	553736	308062	서울 광진구
+Wildberry	f80	553354	299374	서울 용산구
+Wildcat Brewing Company	f90	315077	505863	부산 부산진구
+Wildduck & Canteen	f90	554147	298705	서울 용산구
+Will Coffee Roasters	c72	562051	283137	경기 고양
+Will Coffee Roasters	c72	562343	283502	경기 고양
+Will.B	c70	551927	302093	서울 강남구
+William's Burger	f90	538493	311211	경기 성남
+Willow Table	f70	533401	309560	경기 용인
+Willowwood	f80	537174	272687	경기 시흥
+Willys Office	f90	386653	459548	대구 중구
+Wilshire Boulevard	f90	552142	302384	서울 강남구
+Wimo	f90	435142	338103	대전 서구
+Win Club 김해	f70	534236	272615	경기 시흥
+Win Club 김해	f70	537990	280299	경기 시흥
+Win Fortune09	c70	554993	292001	서울 마포구
+Wind 1947	s80	128966	258871	제주 서귀포
+Wind Museum	s50	130161	238811	제주 서귀포
+Windows Phone	s70	556553	298363	서울 중구
+Windroad & Flower Guesthouse	h70	558430	299659	서울 종로구
+Windroad and Flower Sharehouse	h60	558419	299651	서울 종로구
+Windstone	c90	146035	243611	제주
+Windwin	f80	386723	458399	대구 중구
+Windy City	f80	385906	462279	대구 수성구
+Windy Hill, Geoje	s70	274081	466296	경남 거제
+Wine & Dining 베르디	f60	556140	298794	서울 중구
+Wine & More	m70	548022	314825	서울 송파구
+Wine & More	m72	554181	304491	서울 성동구
+Wine & More	m73	552373	303996	서울 강남구
+Wine & More Dongpangyo Branch	m70	539748	311362	경기 성남
+Wine & More Seorae	m70	549745	299850	서울 서초구
+Wine Bar Continuum	f70	550349	304193	서울 강남구
+Wine Bar SITO	f70	551692	302852	서울 강남구
+Wine Cheewawa	f50	551483	301598	서울 강남구
+Wine Concierge	f70	555504	311063	서울 광진구
+Wine Easy	f70	557753	298666	서울 종로구
+Wine Essay	m70	548125	301067	서울 서초구
+Wine Forum	f70	549793	299761	서울 서초구
+Wine Gallery	m70	551222	309761	서울 송파구
+Wine House Saint Michelle	m70	549906	301300	서울 서초구
+Wine O Clock	f90	554895	291941	서울 마포구
+Wine On The Hill	f70	554060	301148	서울 성동구
+Wine Outlet 라빈	m60	560251	282672	경기 고양
+Wine Picks	m70	536879	310618	경기 성남
+Wine Picks	m70	554581	304806	서울 성동구
+Wine Social	f70	552409	303680	서울 강남구
+Wine Story	f70	555438	292722	서울 마포구
+Wine Terrace	f50	549905	299698	서울 서초구
+Wine Works	m90	552748	302747	서울 강남구
+Wine and More Yeouido Branch	m50	552122	292893	서울 영등포구
+Wine fine thank u	f70	549477	272360	인천 부평구
+Wine202	s80	538655	294930	경기 안양
+Wineapeace	f80	556464	300048	서울 중구
+Winebar Blank	f60	548605	298118	서울 동작구
+Winebar Nico Somm 니코쏨	f90	553527	300104	서울 용산구
+Winefine	f80	529018	304984	경기 수원
+Winehouse Dogok	m50	549150	304108	서울 강남구
+Winell 와이넬	f60	556890	297701	서울 중구
+Winell 와이넬	f60	564898	290176	경기 고양
+Winery Tenuta	m70	549017	299386	서울 서초구
+Winescope	m80	548443	302822	서울 서초구
+Wingstop	f70	553414	299418	서울 용산구
+Wingstop Gangnam	f90	550338	302576	서울 강남구
+Winners Golf & Fitting Center	s80	563215	270734	경기 김포
+Winners Tourist Hotel	h90	546121	236867	인천 중구
+Winnersurf1	h50	638010	446700	강원 고성
+Winsome Coffee	c70	540184	311070	경기 성남
+Winstory Hotal	h90	124757	255782	제주 서귀포
+Winter Garden	s50	132523	284494	제주 서귀포
+Winter Sonata	f90	580551	352517	경기 가평
+Winwin Style Korea	m80	552030	302583	서울 강남구
+Wio coffee	c80	575639	304002	경기 의정부
+Wip Seongsu	f70	554954	305433	서울 성동구
+Wippam-orŭm	s60	147723	271527	제주
+Wipungdang	f70	537129	294237	경기 군포
+Wirye Storybox	s80	546320	314189	경기 성남
+WiseUp	s70	556452	304771	서울 성동구
+Wisma Duta KBRI Seoul	s80	551824	293200	서울 영등포구
+Wisum Pizza	f70	549155	298750	서울 서초구
+Wit wheat	m50	555432	290694	서울 마포구
+WitCider	m70	151283	252056	제주 서귀포
+Witch Garden	f90	557081	298314	서울 종로구
+Witch's Coffee 위치스커피	c70	556950	298840	서울 종로구
+Witeat	f70	544116	314651	경기 성남
+With Coffee	c82	555669	292532	서울 마포구
+With Drama	s70	552889	296403	서울 용산구
+With Macaroon	f70	558062	308675	서울 중랑구
+With Modesty	c80	383698	462644	대구 수성구
+With Wich	f50	544260	271026	인천 남동구
+With Willow	c70	539000	308298	경기 성남
+Withhour Studio	s60	354659	532519	울산 남구
+Within Coffee	c90	550274	311079	서울 송파구
+Withwheah.Bakery	f50	126749	255825	제주 서귀포
+Witraisin	f70	149508	252827	제주 성남
+Wiyanglu	c80	354817	471401	경남 밀양
+Wizard's FROZEN WONDERS	f70	588337	369544	강원 춘천
+Working With Friend	s72	554244	300255	서울 용산구
+peck wine	m70	551320	310196	서울 송파구
+viviON BLUE SHOP with ILLUSTAR	m70	555670	293665	서울 서대문구
+wiee	c90	131279	235915	제주 서귀포
+winebar.lescopains	f80	552226	304305	서울 강남구
+winebar.lescopains	f80	552581	296903	서울 용산구
+wineshop	m90	555920	292095	서울 마포구
+wishingwell	c70	550217	303671	서울 강남구
+wit n cynical	m80	555900	294291	서울 마포구
+withal coffee shop	c70	553979	296239	서울 용산구
+without visa	f70	549296	303525	서울 강남구
+witnchuckle 위트앤척클	c70	556408	292478	서울 마포구
+wittysweety	f50	146692	257600	서울 강남구
+witwins	c80	555425	290649	서울 마포구
+나따오비까 with 달마이어커피 용산점	f70	552798	296771	서울 용산구
+노스페이스카페 with 박이추커피공장	c70	385921	464443	대구 수성구
+더윈아트하우스 The Win Art House	h80	555151	291574	서울 마포구
+더윈아트하우스 The Win Art House	h80	556890	297701	서울 중구
+면사랑 with 김밥	f70	574266	306143	경기 의정부
+몽리 wine bar	f70	315590	506135	부산 부산진구
+뮤땅 French & wine	f90	553557	300103	서울 용산구
+바이젠하우스 Wizenhaus	f80	442587	339141	대전 유성구
+비노떼와인 Vinote Wine	m80	552046	302443	서울 강남구
+비옥 Everything will BEOK	c90	555651	292794	서울 마포구
+비젠빌리지 Wiesenvillage	f90	151169	289056	제주
+애즈도아이해드윙스 as though i had wings	f90	552164	303002	서울 강남구
+영덕풍력발전단지 Yeongdeok Wind Farm	s80	442284	541991	경북 영덕
+영락교회 Cafe With	c50	556276	298898	서울 중구
+오니리크 와인 Onirique wine	f90	556693	300239	서울 중구
+온선재 with 파브스커피	c70	556293	297003	서울 중구
+와이어드커피 Wired Coffee	c80	551668	310123	서울 송파구
+와인가게 포도나무-Podonamoo Wineshop	m90	353585	534007	울산 남구
+와인강 Winekang	f90	548764	303273	서울 강남구
+와인강 Winekang	f90	556620	296293	서울 서대문구
+와인앤네일 Wine&Nail	f70	550482	311479	서울 송파구
+와인클럽하우스 Wine Clubhouse	f80	552628	303719	서울 강남구
+위더스푼 With The Spoon	f70	549943	303218	서울 강남구
+위례성 Wirye Castle	s80	430981	290498	충남 부여
+위치타 Wichita	c62	539250	292699	경기 안양
+위치타 Wichita	c62	539787	291844	경기 안양
+위트앤컬처 Witandculture coffee	c50	560582	282900	경기 고양
+윕 성수 Wip	f60	554946	305434	서울 성동구
+유람 with books	c70	133753	222808	제주
+코이누르 Dining wine bar	f90	435791	334900	대전 유성구
+태도 Cafe&wine	s70	148235	249474	제주 청주
+트래블라운지 with여행오픈세미나	c50	555893	293827	서울 서대문구
+폴바셋 with 피자 일뽀르노	c70	437479	338322	대전 유성구
+한낮의 바다	m80	575771	488906	강원 강릉
+한낮의밤	f60	553686	305553	서울 성동구

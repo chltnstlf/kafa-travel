@@ -1,0 +1,356 @@
+1월의윤슬	c50	555504	283652	서울 강서구
+9 Fingers	f50	520206	282622	경기 화성
+A Fit 바른체형운동센터	s80	530343	307690	경기 용인
+Alice Restaurant Filipino Cuisine	f80	495932	304342	경기 평택
+All Day Financier	f70	553961	306145	서울 성동구
+Amby's Filipino Restaurant and Pub	f90	311536	503913	부산 동구
+Asiana First Class Lounge	f60	544815	244872	인천 중구
+BEEF&FISH	f60	317960	507600	부산 부산진구
+BLUE by. Filleter	f70	552045	303966	서울 강남구
+Bar La Fine Bouche	f70	553390	299590	서울 용산구
+Big Field	c70	434844	339575	대전 서구
+Boodle Fighter	f90	315389	506477	부산 부산진구
+Brown Field	f70	314680	511384	부산 수영구
+Butter Finger Pancake	f80	537217	310593	경기 성남
+CLUB FIRSTIER Swimming Pool	s70	547928	305959	서울 강남구
+Cafe Blue Fish	c50	315443	461069	경남 창원
+Cafe De Financier	c70	550049	303664	서울 강남구
+Cafe Fiat 121	f90	555030	310982	서울 광진구
+Cafe Fine	c90	556132	297813	서울 중구
+Cafe Fiore	c50	565515	268433	경기 김포
+Cafe Fiorio	c80	529147	319976	경기 용인
+Cafe Five Bar	c90	552684	303906	서울 강남구
+Cafe fifi	c80	387242	459774	대구 중구
+Charles Charcoal Fire Roll	f80	555717	292200	서울 마포구
+Chubby Fingers Burger Diner	f80	542157	289031	경기 광명
+Coffee FIEL	c72	551709	302371	서울 강남구
+Coffee Fiel 송도점	c60	539557	263960	인천 연수구
+Coffee Field	c90	551697	302361	서울 강남구
+Cook Fish	f50	407863	539938	경북 포항
+Corner FIX	c50	567921	275369	경기 고양
+D First	f60	384172	468171	대구 수성구
+DI FIORI	f70	553932	298737	서울 용산구
+Daechumoo Fine Art	s80	573966	485160	강원 강릉
+Daily Fix	f90	549764	303249	서울 강남구
+Daily Fix Euljiro	f70	556719	298128	서울 중구
+Daily Fix SNU	f70	547979	295279	서울 관악구
+Dongmun Fish Market	m70	151262	252625	제주 서귀포
+Dongnam Fisheries	m60	390252	454037	대구 북구
+FASTARS by findfine	f70	449946	325640	세종 연기
+FICKLE PICKLE	f74	556095	300294	서울 중구
+FIDELIO	f90	555603	290797	서울 마포구
+FIESTA7 COFFEE	c70	555341	290609	서울 마포구
+FIFO Coffee	c80	522043	305546	경기 화성
+FIG COFFEE	c82	550513	304007	서울 강남구
+FIILIS	c70	568238	280337	경기 고양
+FIKA Espresso Bar	c90	538348	264248	인천 연수구
+FIKA Swedish Coffee Break	c40	556506	298620	서울 중구
+FIKA Swedish Coffee Break	f70	551006	306049	서울 강남구
+FIKA Workshop	c80	555009	304989	서울 성동구
+FILLIN	f70	557753	296884	서울 종로구
+FIND ME	f70	326397	487397	경남 김해
+FINGAS ZONE	f70	552533	303887	서울 강남구
+FINORK	m70	554841	304357	서울 성동구
+FIRE TASTE	f50	547020	263429	인천 중구
+FIRST FLOOR WEST	f70	556162	297615	서울 중구
+FIVEBREWING	c70	551754	310104	서울 송파구
+FIX. COFFEE	c70	552809	291991	서울 영등포구
+FIYM	m70	558202	302142	서울 성북구
+FRUI-The MEN'S Finest ITEMS	m40	551483	301598	서울 강남구
+FUN FISH R	f50	479789	310165	충남 천안
+FX Fitness 국제점	s60	311198	508472	부산 남구
+FiKA HAUS	c70	540200	310864	경기 성남
+Fiat LUX	c60	531603	286168	경기 안산
+Fibevrewing	c80	548889	299454	서울 서초구
+Fibreno	s70	558220	298937	서울 종로구
+Fickle Pickle	f73	555452	300549	서울 중구
+Fickle Pickle Express	f80	556788	300762	서울 중구
+Fickle Pickle Seoul	c80	558454	301870	서울 성북구
+Ficment	f70	556604	298346	서울 중구
+Fiddlers' Pub	f90	525236	307594	경기 수원
+Field Roasters	c70	554080	283997	서울 강서구
+Fierce	s50	552556	278268	경기 부천
+Fiesta	f70	551081	305569	서울 강남구
+Fig Coffee	c72	549365	301935	서울 서초구
+Fig1.parlor	c70	554619	298467	서울 용산구
+Figaro Kitchen Cafe	f90	317706	291277	광주 북구
+Figlio	f80	541269	313135	경기 성남
+Figments	c82	556649	298355	서울 중구
+Figments	f72	555519	301005	서울 중구
+Figure Museum	s90	552576	304038	서울 강남구
+Fika	c70	597028	476054	강원 양양
+Fika 피카	c50	538363	296492	경기 안양
+Fikahill Bread Kollector	f70	563816	293864	서울 은평구
+Fikee	c90	557388	299232	서울 종로구
+Fill	h4x	562489	271274	경기 김포
+Fill Coffee	c70	550569	313368	서울 송파구
+Fill The Bill	c70	315939	510987	부산 수영구
+Fill Up Coffee	c70	553366	298919	서울 용산구
+Fillday	f70	556236	292336	서울 마포구
+Fillmood	c80	577640	291202	경기 파주
+Fillout Coffee	c70	539261	311241	경기 성남
+Filly	c70	555797	290572	서울 마포구
+Filo	f80	555563	292438	서울 마포구
+Filter Coffee	c80	549449	298667	서울 서초구
+Fim Seoul	s70	553392	301019	서울 용산구
+Fimm-핌사운드 압구정	f80	552768	303954	서울 강남구
+Find stuff。	m70	555306	290771	서울 마포구
+Finding's Keeping 파인딩스키핑	m70	548991	299167	서울 서초구
+Fine	f7x	381517	310481	전북 전주
+Fine Pair	f80	556246	318997	경기 하남
+Fine public art	s80	557653	298941	서울 종로구
+Finement	f60	332110	298801	전남 담양
+Finger craft beer	f52	321642	508498	부산 동래구
+Finger craft beer	f52	322129	508505	부산 금정구
+Fingers & Chat	f90	315660	515205	부산 해운대구
+Fingers Crossed	f70	544717	273586	인천 남동구
+Fingertips	f70	554313	305513	서울 성동구
+Finland Banana	c50	545194	265686	인천 미추홀구
+Finmorning Resort	h80	268867	377996	전남 여수
+Fins	c70	125794	218784	제주 서귀포
+Finskly	f80	556543	300911	서울 중구
+Fiona Hotel	h70	555663	294006	서울 마포구
+Fionest	f60	544409	270895	인천 남동구
+Fiorato Flower&Cafe	c60	435053	333675	대전 유성구
+Fiore	c80	148986	249323	제주 청주
+Fiotto	f72	316127	518333	부산 해운대구
+Fiotto	f72	316195	517358	부산 해운대구
+Fire Bell	f50	539299	311214	경기 성남
+Fire Wood Texas BBQ	f70	498260	297253	경기 평택
+Firebell	f70	550293	304218	서울 강남구
+Firenze	f80	382043	311737	전북 전주
+Firenze 48st	f60	321152	470997	경남 창원
+Firerobberswineclub, 파이어로버스와인클럽	f70	558023	296568	서울 종로구
+Firesushi	f70	551018	308193	서울 송파구
+First Cabin Seoul Myeongdong	h60	556330	298289	서울 중구
+First Cafe	c80	555754	292860	서울 마포구
+First Coffee Lab	c70	528404	301566	경기 수원
+First Floor	f92	556244	296963	서울 중구
+First Garden	s70	573237	279492	경기 파주
+First Nepal	f90	314621	291582	광주 동구
+First Penguin Cafe	c70	555213	291845	서울 마포구
+First Responders Irish Pub	f80	508108	305352	경기 평택
+First Village	m90	489700	302764	충남 아산
+Fish & Chips	f70	450118	325927	세종 연기
+Fish & Chips	f70	559204	294112	서울 서대문구
+Fish Bucket	f80	554818	291459	서울 마포구
+Fish Man	f60	594952	477660	강원 양양
+Fish Market	f70	554896	292313	서울 마포구
+Fish cafe	c60	150478	246532	제주 여수
+Fisherman's Burger	f70	575606	488978	강원 강릉
+Fishman Sashimibar	f80	555831	290095	서울 마포구
+Fistroofficial	f52	550703	302218	서울 강남구
+Fistroofficial	f52	550906	300351	서울 서초구
+Fitness Gym승	s60	310015	499491	부산 사하구
+Fitness101	s80	556502	298711	서울 중구
+Fitness914 군산점	s70	396307	271545	전북 군산
+Fitples 핏플즈	c60	550038	301054	서울 서초구
+Fitro Coffee	c80	550746	272851	인천 부평구
+Fitzros	f80	552472	263184	인천 서구
+Five Brewing	c70	548873	299464	서울 서초구
+Five Guys	f70	538395	311029	경기 성남
+Five Guys	f80	528521	305743	경기 수원
+Five Guys	f90	523906	360964	경기 여주
+Five Guys	f92	549933	306103	서울 강남구
+Five Guys	f92	550385	300478	서울 서초구
+Five Guys	f93	552956	296415	서울 용산구
+Five Guys Apgujeong Rodeo Street	s90	552597	303974	서울 강남구
+Five Guys Gangnam	s90	550122	302569	서울 강남구
+Five Guys Seoul Station	s90	555514	297099	서울 중구
+Five Guys Yeouido	s90	552604	292837	서울 영등포구
+Five Guys Yongsan	f70	552590	296445	서울 용산구
+Five M Coffee	c70	146089	256078	제주
+Five Tables	f82	555612	290359	서울 마포구
+Fivestar	c70	518386	310568	경기 화성
+Fivestar 파이브스타	c60	549412	302924	서울 서초구
+Fiveway Cafe	c60	403787	536626	경북 포항
+Fizz	f90	146150	231192	제주
+Fizz Social Club	c70	556890	300142	서울 중구
+Fizz Social Club	c70	558094	296693	서울 종로구
+Floor for Fiction	c50	557973	298223	서울 종로구
+Gallery Moon FineArts	s50	548303	304664	서울 강남구
+Goraesa Fish Cake	f80	550532	300401	서울 서초구
+Haenyeo Fishery Market	m70	306699	506585	부산 영도구
+Heather Field	m50	538826	297482	경기 의왕
+High Five	f80	323848	468406	경남 창원
+High Five coffee works	c80	544636	288548	경기 광명
+Hotel First Stay	h70	556288	297722	서울 중구
+Hujin Raw Fish Center	f70	613318	462214	강원 양양
+Ice Rink and Snow Sled Field	s80	555077	300093	서울 중구
+Im Kwon Taek Film Museum	s70	317328	512807	부산 해운대구
+Incheon Namdong Asiad Rugby Field	s80	543775	273379	인천 남동구
+Jaeseong raw fish restaurant	f70	299067	391258	경남 하동
+Jangu Handmade Busan Fish Cake	f80	555943	297684	서울 중구
+Jukdo Fish Market	m70	403661	536936	경북 포항
+Korean Air First Class Lounge	f60	546659	243297	인천 중구
+La Figlia del Presidente	f50	317394	512846	부산 해운대구
+La fiesta 라피에스타	f70	147285	252910	제주
+Lieto Fine	f90	357329	530575	울산 중구
+Lieto Firenze	f70	437645	339074	대전 유성구
+Lotte Fitin	m70	556590	300732	서울 중구
+Low Fidelity	c80	435753	342341	대전 대덕구
+MMCA Film & Video	s80	557944	298094	서울 종로구
+MOOV MOOV modern FIT	s50	556890	297701	서울 중구
+Millakhoe Town Live Fish Market	m60	315559	512380	부산 수영구
+Mount Fishtail Nepali Restaurant	f90	480911	314858	충남 천안
+Ocean Fitness Center	s70	579179	492046	강원 강릉
+PG Fitness	s70	526642	303454	경기 수원
+Pub&Lounge Fifty	f50	556792	297684	서울 종로구
+PÈRE et FILS	f70	548775	305141	서울 강남구
+Raemian Firstige Apartments	s70	550279	300294	서울 서초구
+Rainbow Fish	c60	572082	304771	경기 의정부
+Royal Ballet & Fit	s60	556890	297701	서울 중구
+SN fitness	s70	556890	297701	서울 중구
+Sage Finch	f90	557742	296895	서울 종로구
+Samjin Fish Cake	f70	311588	504163	부산 동구
+Sartoria Filo d'oro	s90	549397	298525	서울 서초구
+Sister Field	f90	124891	250715	제주 서귀포
+Sokcho Tourist Fish Market	f50	620443	459019	강원 속초
+Storage Book & Film	m90	554470	298314	서울 용산구
+THE FIVE ALLS	f70	555547	292843	서울 마포구
+TROPICAL FISH IN ARCTIC	c70	554914	305436	서울 성동구
+Teresa's filipino Restaurant	f70	508106	305053	경기 평택
+The First 70 Hotel	h90	124744	256687	제주 서귀포
+The First Alleyway	f70	314860	291453	광주 동구
+The First Hotel	h80	321982	467527	경남 창원
+The First Stay Hotel	h90	555964	283623	서울 강서구
+The Fitzza	f70	555037	292325	서울 마포구
+To Find Peter	f60	550293	276246	경기 부천
+To Find Peter	f70	536774	272839	경기 시흥
+To Find Peter	f70	544700	270348	인천 남동구
+To Find Peter	f70	554510	305504	서울 성동구
+To Find Peter	f70	558182	300372	서울 종로구
+Touch Five 전용관	s80	555128	292355	서울 마포구
+UN Forces First Battle Memorial	s90	518434	304902	경기 오산
+Wall Street Financier	f70	554001	305617	서울 성동구
+Wine fine thank u	f70	549477	272360	인천 부평구
+Winners Golf & Fitting Center	s80	563215	270734	경기 김포
+YJN Filipino Restaurant	f80	499453	308450	경기 평택
+Zoeckler Gym Field	s80	496165	303945	경기 평택
+fighting	s50	559147	314496	경기 구리
+fin	c96	549556	299823	서울 서초구
+fine	c7x	323779	302041	전남 담양
+fire taco	f70	554490	298495	서울 용산구
+first by three	c70	557964	293545	서울 서대문구
+firsttripwithyou	c80	145011	238424	제주
+fiscroastinglab	c80	548125	279015	경기 부천
+fishmountcoffee	c70	386715	470824	대구 대구
+nestō by FIRST STAY	h70	555647	293820	서울 마포구
+take five	c70	576260	487382	강원 강릉
+the Fish	f70	557926	289088	서울 마포구
+각화동 농산물시장	m70	318439	293396	광주 북구
+강길도 낙지마을	f50	442703	338916	대전 유성구
+강호네	f70	319517	408456	경남 진주
+강호동 백정	f62	556791	300751	서울 중구
+강호동 백정	f70	554263	307089	서울 광진구
+강호동 백정	f72	556293	298556	서울 중구
+강호동 치킨 678 인천부개점	f80	549712	273755	경기 부천
+강호동 치킨 678 지평선 김제점	f80	379719	290457	전북 김제
+강호동678치킨	f60	555844	284140	서울 강서구
+강호동백정	f50	582988	314024	경기 포천
+강호동백정	f70	552533	287329	서울 양천구
+강호동백정 울산삼산점	f70	353685	533381	울산 남구
+강호동백정 인덕원	f50	539801	298234	경기 의왕
+강호동육칠팔 분당판교점	f70	540208	310868	경기 성남
+강호동치킨678	f70	445145	341979	대전 대덕구
+강호동치킨678	f80	388932	459022	대구 북구
+강호동치킨678 김포장기점	f80	564284	266692	경기 김포
+강호동치킨678 문경모전점	f80	458532	418511	경북 문경
+강호랭이분식	f70	538185	295016	경기 안양
+강호연파	f72	552557	292908	서울 영등포구
+강호연파 밥굽남 더현대서울점	f60	552603	292831	서울 영등포구
+강호연파 성수 숲속산장점	f70	554398	305017	서울 성동구
+강호정	f50	534731	309117	경기 성남
+김민경의 섹시한 꼬마김밥떡볶이	f70	386909	457906	대구 중구
+논산계룡농협 농산물공판장	m60	420825	319651	충남 논산
+농협부여 농산물산지유통센터	m60	428488	293097	충남 부여
+다다 화덕 생선구이 Korean Fish and Grill	f70	480640	315199	충남 천안
+등잔산 정상	s70	338370	513456	경남 양산
+라핀부쉬 La Fine Bouche	f80	553773	300042	서울 용산구
+멍군식당	f80	154009	267381	제주 서귀포
+멍군집	f80	559134	305276	서울 동대문구
+메가박스 The First Club	s80	566759	275169	경기 고양
+뭉달하우스	c60	558022	292516	서울 서대문구
+밀밭양조장 Wheat Field Brewing co	f80	313591	279156	광주 광산구
+박호	f70	550007	310619	서울 송파구
+백월산	s50	460777	262223	충남
+백월정자식당	f60	333551	462862	경남 창원
+부산수제어묵공장 Fish Cake Bakery	f60	309298	504281	부산 중구
+브륏	m80	549878	299783	서울 서초구
+빵나무	f90	555754	292133	서울 마포구
+생어거스틴 FIRST GARDEN	f70	550897	306098	서울 강남구
+섹시한떡볶이	f50	545305	272111	인천 남동구
+섹시한떡볶이 상동시장점	f60	549159	276348	경기 부천
+섹시한떡볶이&꼬마김밥	f70	413006	432973	경북 구미
+솥마루	f80	148161	250513	제주 청주
+스타벅스 북오산	c70	518976	305883	경기 오산
+스튜디오 나빛	s80	557770	298424	서울 종로구
+안흥농협 농산물직판장	m60	546525	413404	강원 횡성
+여섯가지 고기이야기 육육간	f50	556616	303704	서울 성동구
+여섯번의 보름	c70	125693	253036	제주 서귀포
+여섯시	f50	550845	302390	서울 강남구
+여섯시: 오븐	f70	556481	298129	서울 중구
+여섯시구분	f60	554643	304410	서울 성동구
+여섯시오븐	f40	551285	310014	서울 송파구
+영스마일찍김	f70	520295	309158	경기 화성
+영스시	f90	620067	456760	강원 속초
+영스임실치즈피자	f80	611740	463223	강원 양양
+영스크린골프	s60	548439	276968	경기 부천
+영스테이	h70	412383	289174	전북 익산
+영화 창의도시 부산 Busan City of Film	s70	317132	512708	부산 해운대구
+옥빈관 담양죽녹원국수거리본점	f90	332354	298510	전남 담양
+왕걸손두부	f80	363007	528837	울산
+왕푸징	f70	322947	508532	부산 금정구
+왕푸징	f70	521827	307785	경기 화성
+왕푸징마라탕	f52	551028	289092	서울 영등포구
+왕푸징마라탕	f82	552661	287506	서울 양천구
+왕푸징마라탕 코엑스	f80	550861	305979	서울 강남구
+왕푸징만두	m50	561824	283053	경기 고양
+왕푸징양꼬치	f60	538581	312505	경기 성남
+육도	f70	539670	264841	인천 연수구
+육도	f80	529973	303035	경기 수원
+육도	f80	554512	293946	서울 마포구
+육도담	f70	559500	314686	경기 구리
+육도담	f80	149504	252760	제주 성남
+육도락	f70	556371	297019	서울 중구
+육도락yukdorak프리미엄도시락	f60	527045	293516	경기 수원
+육도식당	f70	557241	280706	서울 강서구
+육도인 김천혁신점	f70	411983	417675	경북 김천
+육도조개탕	f60	478431	312806	충남 천안
+잉꼬	f80	555852	297427	서울 중구
+잉꼬 사케바	f90	317960	507600	부산 수영구
+잉꼬네	f60	560165	310322	서울 중랑구
+잉꼬부부횟집	f90	594481	478725	강원 양양
+잉꼬식당	f60	469136	283830	충남 예산
+잉꼬식당	f80	284392	334638	전남 보성
+잉꼬칼국수	f90	559965	313519	경기 구리
+잡채	f70	519941	308987	경기 화성
+정호	f80	539740	292493	경기 안양
+정호닭갈비	f90	583635	355447	강원 춘천
+정호식당	f70	551181	295410	서울 동작구
+정호식당	f80	539800	292423	경기 안양
+정호요	s70	330229	478825	경남 김해
+족팔계	f62	551483	301598	서울 강남구
+족팔계	f62	552817	299883	서울 용산구
+족팔려	f50	547553	298061	서울 서초구
+종남산장	f50	389938	324042	전북 완주
+쭉심	f70	314537	291682	광주 동구
+쭉심	f80	547642	296386	서울 관악구
+쭉심부평점	f50	549218	272509	인천 부평구
+철원 농산물 검사소	s60	626730	319785	강원 철원
+카페 FIN	c40	526114	302581	경기 수원
+파이브테이블스 five tables	f50	554951	291701	서울 마포구
+파인드 Find	c70	530108	426261	강원 영월
+퍼스티아 티랩 firstea tealab	c80	433226	340930	대전 서구
+피쉬방 실내낚시카페 Fish bang Fishing Cafe	c60	519745	282999	경기 화성
+피쉬앤그릴 Fish & Grill	f50	384488	312579	전북 전주
+피팅룸 Fit-Ting ROOM	f90	529331	305398	경기 수원
+피프티피프티 FIFTY FIFTY Espresso Bar	c70	600128	381898	서울 마포구
+필드커피 Filled Coffee	c60	550065	300983	서울 서초구
+핏자당 fitzzadang	f60	551860	302158	서울 강남구
+향마루	f70	548292	278058	경기 부천
+흙과나무	f90	574061	313422	경기 의정부
+흙과마루	c70	432953	341885	대전 중구
+흙과사람들	f60	544385	279216	경기 시흥
+흙과소나무	f50	524870	476606	강원 정선
+힙피	f80	315313	506623	부산 진구

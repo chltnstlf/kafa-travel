@@ -1,0 +1,840 @@
+#PIFF 부산 종합운동장 요트 경기장 야외무대	s50	316031	514051	부산 해운대구
+1 Piece Pizza	f70	316232	515963	부산 해운대구
+186 American Bistro Pizza	f90	433759	337640	대전 서구
+1964 Pizza & Grill	f80	536337	310693	경기 성남
+22 FOOD TRUCK PIAZZA	f70	552580	292819	서울 영등포구
+237 Pizza	f80	553618	299958	서울 용산구
+267km Pizza Salad & Craft Beer	f70	547732	296034	서울 관악구
+3657 Pizzeria	f60	123708	236233	제주 서귀포
+59 Sseul Pizza Songjeong Branch	f80	412168	434087	경북 구미
+7th Street Pizza	f50	555627	292486	서울 마포구
+8PIECE Pizza	f90	554215	298746	서울 용산구
+987 Pizza and Beer	f90	383688	521143	경북 경주
+A Loaf Slice Piece	c90	526256	319102	경기 용인
+A$AP PIZZA	f70	554429	304927	서울 성동구
+ANOV PIZZA	f90	553372	299241	서울 용산구
+AU PINOT NOIR	f60	552397	289474	서울 영등포구
+Addio a Napoli Pizzeria Songdo	f90	539565	265098	인천 연수구
+After Picnic	c70	555754	295490	서울 마포구
+All That Pizza	f80	556413	301697	서울 중구
+Alone Pizza	f70	550992	308511	서울 송파구
+Amam Pick	c72	555579	297368	서울 중구
+Amam pick	c72	556135	297298	서울 중구
+Ankara Picnic	f90	553434	299422	서울 용산구
+Ann Pizza Pub	f70	550704	295934	서울 동작구
+Anthony's Pizza	f50	383794	459258	대구 남구
+Anthony's Pizza Humpreys Px	f70	494779	302560	경기 평택
+Aqua Duck Pizza Pub	f90	556641	304298	서울 성동구
+Asap Pizza	f50	556910	306855	서울 동대문구
+Asap Pizza 성신여대전	f80	559181	301849	서울 성북구
+Asap Pizza&pub	f70	555718	302611	서울 성동구
+Auckland Pie Garage	f72	552712	303912	서울 강남구
+Auckland Pie Garage Eatery	f70	552343	303773	서울 강남구
+BACKSTREET PIZZA	f70	557230	298927	서울 종로구
+BHC Chicken and Pizza	f60	564509	468223	강원 평창
+BRAVO chicken&pizza 청주성안길점	f50	463729	348981	충북 청주
+Babbo Pizza	f60	548844	301005	서울 서초구
+Bake House Un Po Piu	f70	136426	236333	제주 서귀포
+Ban Pichai	f80	550934	302451	서울 강남구
+Bar Piknic	f80	555684	297812	서울 중구
+Bar Pivot	f60	554606	291425	서울 마포구
+Be my piece	f70	549591	287255	서울 구로구
+Bite Me, Pizza	f90	349391	543079	울산 동구
+Blee's Pizza	f90	564800	278481	경기 고양
+Bonny's Pizza Pub	f70	550604	309885	서울 송파구
+Breanny Pie Canteen	f90	553168	296995	서울 용산구
+Brett Pizza	f90	554728	292246	서울 마포구
+Brick Oven New York Pizzeria	f90	550305	302778	서울 강남구
+Brix Itaewon PizzaJoint	f70	553481	299721	서울 용산구
+Brix Pizzeria	f80	495935	304306	경기 평택
+Brother Owner Pizza	f70	553437	297420	서울 용산구
+Busan 5th pier	s50	312655	505424	부산 동구
+Butcher's Pier	f70	550878	305872	서울 강남구
+CAFE Picnic	c90	315077	511363	부산 수영구
+CLAP PIZZA	f70	552409	303657	서울 강남구
+Cafe By Why Pie	c60	522544	307294	경기 화성
+Cafe In Pinacl Land	c60	487472	292748	충남 아산
+Cafe Pine	c50	558808	303564	서울 성북구
+Cafe Pine-Hill	c70	569962	306001	서울 도봉구
+Cafe Pit A Pat	c60	310280	504000	부산 중구
+Cafe Valuto Pibi	c70	553276	299065	서울 용산구
+Cafe brix x benegio pizza	c80	508080	305125	경기 평택
+Caffe Piccolo	c80	384751	528088	경북 경주
+Caffé Pino	f60	545531	308048	서울 서초구
+Café Piu	c70	557874	297060	서울 종로구
+California Pizza Kitchen	f70	556244	298502	서울 중구
+California Pizza Kitchen	f72	550043	303643	서울 강남구
+California Pizza Kitchen	f92	551075	305993	서울 강남구
+Casa de pino	h50	553743	362156	경기 양평
+Chak Han Pig Self Cafe	c80	315502	506158	부산 부산진구
+Chak Han Pig Self Cafe	f80	555844	293877	서울 마포구
+Cheomseongdae Pink Muhly	s70	383555	521938	경북 경주
+Chicago Bar and Pizza	f70	315185	466230	경남 창원
+Chicago Pizza	f60	551844	302248	서울 강남구
+Chicago Pizza & Pub	f70	536999	310604	경기 성남
+Coffee Pink	c70	547450	304608	서울 서초구
+Comfortable Pizza	f70	408842	539011	경북 포항
+Corner Pizza Joint	f80	451709	400721	
+Corner Pizza Joint	f80	498889	359779	서울 강남구
+Cranky Pig	m50	323169	508410	부산 금정구
+DDDN Pizza	f70	436715	336095	대전 유성구
+DOMINO PIZZA	f7x	530405	310658	경기 용인
+Da Pitta	f93	548296	300635	서울 서초구
+Da Pitta Signature	f70	548562	298320	서울 서초구
+Daegu Exco Hotel Pied Exco	h80	390796	460848	대구 북구
+De Pijp	c70	555547	301173	서울 중구
+Del Pino C.C	f90	621022	449435	강원 고성
+Del Pino Hotel	h70	621209	449407	강원 고성
+Denny's Pizza	f70	554363	298415	서울 용산구
+Dochi Pizza	f72	556930	297545	서울 중구
+Dochi Pizza	f92	556050	300517	서울 중구
+Dochi Pizzeria	f70	549453	303314	서울 강남구
+Doldol Pie	f50	385534	310487	전북 전주
+Domino Pizza 잠원점	f52	551576	301739	서울 강남구
+Domino Pizza 잠원점	f52	552092	301545	서울 강남구
+Domino's Pizza	f70	471490	342197	충북 청주
+Domino's Pizza	f70	514214	306902	경기 오산
+Domino's Pizza	f70	520777	311049	경기 화성
+Domino's Pizza	f70	526127	310448	경기 용인
+Domino's Pizza	f70	533102	310147	경기 용인
+Domino's Pizza	f70	538535	296094	경기 안양
+Domino's Pizza	f70	552913	303496	서울 강남구
+Domino's Pizza	f70	555425	285416	서울 강서구
+Domino's Pizza	f70	571535	304766	경기 의정부
+Domino's Pizza	f72	550184	305566	서울 강남구
+Domino's Pizza	f72	550458	308728	서울 송파구
+Domino's Pizza	f73	555783	301263	서울 중구
+Domino's Pizza Myeongdong	f60	556463	299325	서울 중구
+Domino’s Pizza	f70	549598	290799	서울 영등포구
+Domino’s Pizza	f70	564624	368177	강원 홍천
+Domino’s Pizza	f73	557614	300397	서울 종로구
+Dorothy Picnic	c70	577029	487647	강원 강릉
+Dough's Pizza and Craft Beer	f80	555707	296819	서울 중구
+Dr. Robbin Pizza and Pasta	f80	557081	297893	서울 종로구
+Dream asian mart pinoy resto	f52	353720	531699	울산 남구
+Dream asian mart pinoy resto	f52	355469	532264	울산 중구
+Duty Free Pick Up	m70	472186	349628	충북 청주
+EAT PIZZA	f70	555098	284954	서울 강서구
+East Pizza	f80	596962	476157	강원 양양
+Eastern Pines Village	h80	497143	303607	경기 평택
+Eat My Pizza	f90	149748	253175	제주 성남
+Elie's Pie	f70	556798	298111	서울 중구
+Ellui Pizza	f92	554190	307048	서울 광진구
+Ellui Pizza and Pub	f80	554161	307054	서울 광진구
+Etna Piu	f52	556189	292490	서울 마포구
+Etna Piu	f72	555898	292474	서울 마포구
+FICKLE PICKLE	f74	556095	300294	서울 중구
+Falo Pizza	f80	554988	291565	서울 마포구
+Fickle Pickle	f73	555452	300549	서울 중구
+Fickle Pickle Express	f80	556788	300762	서울 중구
+Fickle Pickle Seoul	c80	558454	301870	서울 성북구
+Forrest Picnic	c80	562075	290202	서울 은평구
+Gagas Pizza	f50	539470	324463	경기 광주
+Gallery Pigment	f72	555592	297035	서울 중구
+Gallery Pigment	f72	557498	298217	서울 종로구
+Gino's NY Pizza	f90	552743	303906	서울 강남구
+Gino's NY Pizza Haeundae 지노스피자 해운대	f90	316030	516592	부산 해운대구
+Gino’s NY Pizza Itaewon	f90	553440	298814	서울 용산구
+Gluck Pizza & Musik	f70	533406	392890	강원 원주
+Go Pizza	f70	546219	243315	인천 중구
+Golden Piece	f90	553786	300323	서울 용산구
+Grappa Pizzeria	f90	348103	541625	울산 동구
+Gray Pipple	c70	315796	506150	부산 부산진구
+Gray Pipple Coffee	c70	520886	306142	경기 화성
+Hanam Pig	f80	555587	292139	서울 마포구
+Hanam Pig	f92	556510	298392	서울 중구
+Hanam Pig Bbq	f92	551502	301649	서울 강남구
+Hanam Pig Bbq	f92	553440	299323	서울 용산구
+Hanam pig	f72	557203	297433	서울 종로구
+Heavenly Pie	c70	548105	308330	서울 강남구
+Hillbilly Pizza	f90	568058	278582	경기 고양
+Hoboss Pizza	f70	413852	442095	경북 구미
+Homer Pizza	f80	553716	298767	서울 용산구
+Homie's Pizza	f80	537200	311521	경기 성남
+Hop's pizzeria	f70	349677	542783	울산 동구
+Hot Pizza	f83	591371	305644	경기 동두천
+Hotel Pino	h70	124119	256329	제주 서귀포
+Hunt Brothers Pizza	f70	494758	302539	경기 평택
+Hwadeok Pizza Olla	f90	554652	287186	서울 양천구
+Il piatto 일 피아또	f80	551970	302600	서울 강남구
+Insalata Pizza	f60	556548	298447	서울 중구
+Ire Pizza House	f70	555344	296719	서울 용산구
+ItaeWon Halal Pizza 이태원피자	f70	553318	299721	서울 용산구
+Italy Pizza	f70	315135	505804	부산 부산진구
+JUST PIZZA	f70	129160	228434	제주 서귀포
+Jackson Pizza	f70	547232	314181	경기 성남
+Jackson Pizza	f70	549523	301990	서울 서초구
+Jackson Pizza	f70	554767	302546	서울 성동구
+Jackson Pizza Blvd	f70	526381	303136	경기 수원
+Jacob's Pizzeria	f50	545360	273199	인천 연수구
+James Chicago Pizza	f90	556179	298390	서울 중구
+Jamie Pizza	f50	554339	284286	서울 강서구
+January Picnic	c80	558911	300414	서울 종로구
+John&Jean’s Pizzeria	f70	528693	301247	경기 수원
+KKANBU PIZZA	f70	530642	308422	경기 용인
+Kafe Piknic	c72	555460	296916	서울 중구
+Kafe Piknic	c82	555688	297801	서울 중구
+Kimbros pizza&pasta osan	f50	514630	307801	경기 오산
+La Piazza	f70	557191	297683	서울 종로구
+La Piste	c70	324155	458588	경남 창원
+La Pizza Jip	f70	539041	264670	인천 연수구
+La Via Pizza & Pasta	f90	527813	301566	경기 수원
+Lacoon Pizza 건대본점	f70	553399	306694	서울 광진구
+Last Piece	f70	550175	303706	서울 강남구
+Le Chat Pie Shop	c50	555665	290139	서울 마포구
+Le Piche Mignon	f90	553518	298763	서울 용산구
+Le Picnique 르피크니끄	f70	536990	310609	경기 성남
+Le Site Pigeon de Pharmacie	m60	552112	302205	서울 강남구
+Leejaemo Pizza	f70	315528	506502	부산 부산진구
+Lit Pie Shop	f80	150844	254274	제주 서귀포
+Loro Piana	m80	524239	361701	경기 여주
+Louis' Pizza Pub	f80	495929	304373	경기 평택
+MC Pilates Studio	s70	568129	278130	경기 고양
+Maddux Pizza Itaewon	f90	553331	299360	서울 용산구
+Made In Chicago Pizza	f50	548239	299622	서울 서초구
+Mafia Pizza&Pub	f60	548448	289968	서울 구로구
+Marion Coffee & Picnic	c70	348692	475423	경남 밀양
+Marion Coffee & Picnic	c70	355113	471040	경남 밀양
+Merged Pieces	f70	554344	301543	서울 성동구
+Mick Jones's Pizza 목동점	f70	551392	290964	서울 영등포구
+Mo pasta pizza	f60	563166	283070	경기 고양
+Mo pasta pizza	f60	568118	280868	경기 고양
+Monster Pizza	f60	576498	487830	강원 강릉
+Monster Pizza	f70	553479	299493	서울 용산구
+Monster Pizza	f70	555865	292509	서울 마포구
+Monte del Pino	c90	564679	265559	경기 김포
+Motown Pizza	f90	507937	305050	경기 평택
+Mr Pizza	f63	479618	312878	충남 천안
+Mr. Pizza	f40	460148	330061	세종 청주
+Mr. Pizza	f50	436145	334428	대전 유성구
+Mr. Pizza	f60	565188	303986	서울 도봉구
+Mr. Pizza	f70	384271	521270	경북 경주
+Mr. Pizza	f70	391144	481609	경북 경산
+Mr. Pizza	f70	520497	483991	강원 정선
+Mr. Pizza	f70	527258	314992	경기 용인
+Mr. Pizza	f70	544651	270156	인천 남동구
+Mr. Pizza	f70	554143	320707	경기 하남
+Mr. Pizza	f70	554642	307559	서울 광진구
+Mr. Pizza	f70	555045	314407	서울 강동구
+Mr. Pizza	f72	551712	304083	서울 강남구
+Mr. Pizza	f72	556233	298149	서울 중구
+Mr. Pizza	f72	558316	300198	서울 종로구
+Mr. Pizza	f80	317398	280868	광주 광산구
+Mr. Pizza	f82	550131	303519	서울 강남구
+Munchies Pizza	f60	554831	301753	서울 성동구
+Namja Pizza	f70	551536	304955	서울 강남구
+Namsan Pine Trail	s70	554525	299507	서울 용산구
+Nanta Pizza	f50	317590	291269	광주 북구
+New York Pizza And Social Joint	f70	554092	299303	서울 용산구
+Nextbar and Pizza	f90	322256	467637	경남 창원
+Nilli Pasta & Pizza	f70	542690	299228	경기 과천
+No Idea Pizza	f70	552051	287276	서울 양천구
+No More Pizza	f70	532272	309489	경기 용인
+No More Pizza	f70	550294	303897	서울 강남구
+No More Pizza	f70	552270	287015	서울 양천구
+Nom Stone Hwadeok Pizza And Pasta	f80	620824	321947	강원 철원
+Northside Pizza Busan	f80	322879	509353	부산 금정구
+Old Pine Gomok Nibble and Sip	f70	579213	352584	강원 춘천
+Olle Pie	c70	147994	249060	제주 서귀포
+One Bite Pizza Club	f70	555799	292552	서울 마포구
+Ora Pizza & Pasta	f70	539351	263284	인천 연수구
+Ordinary pit	f50	556861	293040	서울 마포구
+Original Chicago Pizza	f70	544122	270995	인천 남동구
+Original Chicago Pizza	f70	557960	298207	서울 종로구
+Original Chicago Pizza	f90	555004	291985	서울 마포구
+P'ibal-lyong	s50	453583	357361	충북 청주
+P'ilbong-san	s70	309944	429389	
+P.I Coffee	c70	315990	506481	부산 부산진구
+PAPA JOHN'S PIZZA	f70	555321	303568	서울 성동구
+PAPA JOHN’S Pizza	f70	567083	471148	강원 평창
+PICK BAKE	f70	547360	314221	경기 성남
+PICK ME PICK ME	f70	536818	393438	강원 원주
+PICKY EATER	c70	553993	294604	서울 마포구
+PICO CHINA	f80	548798	277974	경기 부천
+PIERRE HERMÉ	m70	550865	305972	서울 강남구
+PIG IN THE GARDEN	f70	557060	297881	서울 종로구
+PIGNIQ	f90	551848	302079	서울 강남구
+PIMAC Pizza & Beer	f60	556015	292397	서울 마포구
+PIMAc House	f70	551740	289590	서울 영등포구
+PIMFY	f70	553440	298830	서울 용산구
+PIMLICO	c70	536325	310590	경기 성남
+PINK OVEN	f70	554745	304475	서울 성동구
+PINK’S	f70	552583	292828	서울 영등포구
+PINK’S	f7x	539283	311174	경기 성남
+PINT 수제맥주	f80	553965	295985	서울 용산구
+PIPIT BURGER	f70	554147	305573	서울 성동구
+PIRATE'S TABLE	f70	550255	305276	서울 강남구
+PIT Coffee	c80	555906	292129	서울 마포구
+PIT IN	s80	482251	311791	충남 천안
+PITAPAT	c60	560083	328608	경기 남양주
+PIZZA ALVOLO	f70	520638	306107	경기 화성
+PIZZA J	f70	556183	291644	서울 마포구
+PIZZA SOUNDS	f70	551691	295799	서울 용산구
+PIZZA School	f70	549690	295331	서울 동작구
+PIZZAZIP	f90	498852	308894	경기 평택
+Pala Pizza	f90	547457	303586	서울 서초구
+Papa John's Pizza	f50	435325	336920	대전 서구
+Papa John's Pizza	f50	464235	342672	충북 청주
+Papa John's Pizza	f50	534613	393329	강원 원주
+Papa John's Pizza	f50	548550	301915	서울 서초구
+Papa John's Pizza	f50	549136	299173	서울 서초구
+Papa John's Pizza	f50	551337	304237	서울 강남구
+Papa John's Pizza	f50	555428	292085	서울 마포구
+Papa John's Pizza	f50	556545	298967	서울 중구
+Papa John's Pizza	f50	565470	305756	서울 노원구
+Papa John's Pizza	f60	526731	308136	경기 수원
+Papa John's Pizza	f60	541196	313359	경기 성남
+Papa John's Pizza	f60	549639	303863	서울 강남구
+Papa John's Pizza	f60	549895	288699	서울 구로구
+Papa John's Pizza	f60	555489	285621	서울 강서구
+Papa John's Pizza	f60	555524	286543	서울 강서구
+Papa John's Pizza	f70	314650	291640	광주 동구
+Papa John's Pizza	f70	315318	511222	부산 수영구
+Papa John's Pizza	f70	315575	505941	부산 부산진구
+Papa John's Pizza	f70	317672	507455	부산 부산진구
+Papa John's Pizza	f70	529696	299537	경기 수원
+Papa John's Pizza	f70	539976	309517	경기 성남
+Papa John's Pizza	f70	552701	312945	서울 강동구
+Papa John's Pizza	f70	559973	295785	서울 종로구
+Papa John's Pizza	f80	315854	515067	부산 해운대구
+Papa John's Pizza	f80	520922	306043	경기 화성
+Papa John's Pizza	f80	533669	308764	경기 용인
+Papa John's Pizza	f80	537021	311453	경기 성남
+Papa John's Pizza	f80	548241	312295	서울 송파구
+Papa John's Pizza	f80	548553	295652	서울 관악구
+Papa John's Pizza	f80	555389	301174	서울 중구
+Papa John's Pizza	f80	558979	300990	서울 성북구
+Papa John's Pizza	f90	317150	513142	부산 해운대구
+Papa John's Pizza	f90	527671	315193	경기 용인
+Papa John's Pizza	f90	531538	308064	경기 용인
+Papa John's Pizza	f90	538365	296063	경기 안양
+Papa John's Pizza	f90	538493	312882	경기 성남
+Papa John's Pizza	f90	550405	305771	서울 강남구
+Papa John's Pizza	f90	555715	294916	서울 서대문구
+Papa John's Pizza	f90	562724	292009	서울 은평구
+Papa Johns pizza	f50	554713	294411	서울 마포구
+Papillon Pizza	f80	479680	306233	충남 아산
+Paulie's Brick Oven Pizzeria	f90	557144	297907	서울 종로구
+Peace Piece Jeongbalsan	c90	567054	278326	경기 고양
+Pel's Pizza	f92	554553	301528	서울 성동구
+Pel's Pizza 판교점	f70	538610	311221	경기 성남
+Pel's Pizza 펠즈피자	f80	553177	302612	서울 강남구
+Phantom PAN PIG Anyang1st	f60	540049	292111	경기 안양
+PiET	f74	557457	297060	서울 종로구
+PiMac House	f90	554371	297284	서울 용산구
+PiTC	c92	556116	291626	서울 마포구
+Piaf	f90	552215	302062	서울 강남구
+Piana	c90	536119	305879	경기 용인
+Piano Motel	h70	545640	263662	인천 미추홀구
+Piatti	f50	553216	284576	서울 강서구
+Piatto	f70	432780	342740	대전 중구
+Piazza Espresso Bar	f50	554724	310362	서울 광진구
+Pibi Gallery	s80	558707	298316	서울 종로구
+Pibing	f80	597150	475954	강원 양양
+Pibong Mountain	s70	448852	436086	
+Pibong-san	s70	253556	314999	전남 고흥
+Pibong-san	s70	255000	332666	
+Pibong-san	s70	290527	313361	전남 보성
+Pibong-san	s70	298500	294331	전남 화순
+Pibong-san	s70	380278	408889	경남 합천
+Pibong-san	s70	398106	316419	전북 완주
+Pibong-san	s70	412167	365000	충북 영동
+Pibong-san	s70	424722	429945	경북 구미
+Pibong-san	s70	426722	474166	
+Pibong-san	s70	443639	426611	경북 상주
+Pibong-san	s70	451417	506583	경북 청송
+Pibong-san	s70	539462	465362	강원 정선
+Picasso	f60	527200	343501	경기 이천
+Picasso Motel	h50	315981	515484	부산 해운대구
+Picchio	f70	551906	301944	서울 강남구
+Piccola Cucina	f80	141908	240157	제주
+Piccolo	f70	481814	310876	충남 천안
+Piccolo Grano	f70	550310	300435	서울 서초구
+Piccolo Latte	c90	322864	469683	경남 창원
+Piccolo at The Hyundai	c70	552542	292896	서울 영등포구
+Piccololatte	c70	385403	465107	대구 수성구
+Pick Bake	f70	309850	503400	부산 중구
+Pick Bake	f70	554693	304098	서울 성동구
+Pick Me Pick Me	f72	551824	297937	서울 용산구
+Pick Me Pick Me 무인 아이스크림 할인점	f70	553149	299837	서울 용산구
+Pick up	c60	543571	288587	경기 광명
+Pick your own Salad	f70	540194	311078	경기 성남
+Pickandmix, 픽앤믹스	c70	386104	460697	대구 중구
+Picking Pleasure	f70	554887	304599	서울 성동구
+Picklz	f70	385435	520589	경북 경주
+Pickus	c90	147377	252880	제주
+Picky Papa	c50	552067	302110	서울 강남구
+Picky Picker's grab&go	f70	548827	308474	서울 강남구
+Picnic Area	h70	520834	312833	경기 화성
+Picnic Bonbon	c70	536015	304102	경기 용인
+Picnic Garden Station	t80	144586	267371	제주
+Picniq Seoul Han-ok Café	c60	553790	289443	서울 영등포구
+Picoello	c70	385957	312673	전북 전주
+Picoffee	c90	483644	317336	충남 천안
+Picolo	f80	381822	313947	전북 전주
+Picton	c70	550402	310705	서울 송파구
+Picturesque	c70	547302	309717	서울 강남구
+Pida	c82	501040	326618	경기 안성
+Pida	m8x	553311	299242	서울 용산구
+Pida2	f70	499718	325198	경기 안성
+Pidan-san	s50	406959	401035	
+Pie In The Shop	f70	556490	292161	서울 마포구
+Pie Republic	f90	555933	292570	서울 마포구
+Piece & Sweet	c60	549636	277809	경기 부천
+Piece Layer	m72	553847	305675	서울 성동구
+Piece Of Flower	m60	551808	302158	서울 강남구
+Piecesofseoul	c52	554813	292253	서울 마포구
+Piecesofseoul	c52	556153	292297	서울 마포구
+Piecesungsu	f90	547993	298292	서울 서초구
+Pied Piper	c70	540258	309990	경기 성남
+Pieolin	f80	316237	498592	부산 사상구
+Pier Lounge	f70	405699	537804	경북 포항
+Pier52	c70	579221	491401	강원 강릉
+Pierre	f7x	539072	308996	경기 성남
+Pierre A Feu	f90	551483	301598	서울 강남구
+Pierre A Feu	f90	554978	291767	서울 마포구
+Pierre Gagnaire	f90	556527	298101	서울 중구
+Pierre Herme Paris	f70	551310	310344	서울 송파구
+Pierre Herme Paris	f70	552814	292982	서울 영등포구
+Pierre Marcolini	f70	550415	300393	서울 서초구
+Pierre's bar	f70	556572	298136	서울 중구
+Pierrot Coffee	c90	552660	312664	서울 강동구
+Pietra	f90	556608	291997	서울 마포구
+Pig In The Garden	f90	549496	302969	서울 강남구
+Pig Restaurant	f80	553401	299326	서울 용산구
+Piggy Bank	f70	555689	292032	서울 마포구
+Piggy Bistro	f90	316202	516631	부산 해운대구
+Piggy's Donut	f70	328396	525664	부산
+Pighead lab 피그헤드랩	s80	556182	306744	서울 동대문구
+Pigol-san	s60	458000	538944	경북 영덕
+Piikoi	f80	550234	302670	서울 강남구
+Pika Coffee	c90	558557	303158	서울 성북구
+Pikt Roastery Mangwon	c70	555587	290735	서울 마포구
+Pilatesing	s80	549834	301279	서울 강남구
+Pilbong-san	s60	562862	263361	경기 김포
+Pildong Myeonok	f70	556037	299690	서울 중구
+Piled	c70	557479	302767	서울 동대문구
+Pilgrim Cafe	c70	551302	290562	서울 영등포구
+Pilope	c90	556026	299766	서울 중구
+Pilsner House	f62	545227	270293	인천 남동구
+Pilsner House	f72	544181	270932	인천 남동구
+Pimfy	c70	554595	291425	서울 마포구
+Pimfy 성수	f70	554285	305594	서울 성동구
+Pimm's Barbershop	s80	527097	313013	경기 용인
+Pin Coffee	c80	553811	308865	서울 광진구
+Pin pin 핀핀	f80	553784	296465	서울 용산구
+Pin-ch'i	s40	273472	288889	전남 장흥
+Pinch Brunch Bar	c70	552147	302058	서울 강남구
+Pinch of love	f50	550496	303630	서울 강남구
+Pincho	f70	551364	289363	서울 영등포구
+Pine A	f50	285663	451257	경남 거제
+Pine Cone	c70	561231	297485	서울 종로구
+Pine Grove	c90	469809	265831	충남 예산
+Pine Grove Hotel	h90	319293	479789	경남 김해
+Pine Hill Hotel	h90	124122	256448	제주 서귀포
+Pine Tree Avenue	m70	552486	292570	서울 영등포구
+Pine and Co	f90	552627	303704	서울 강남구
+Pine tree beach Guest house	h60	577446	493948	강원 강릉
+Pineapple Express Sinchon	c80	555526	293365	서울 마포구
+Pinehillcoffeehouse	c62	588822	305768	경기 동두천
+Pinehillcoffeehouse	c62	590340	306100	경기 동두천
+Pines Coffee on the Terrace	c70	556423	298621	서울 중구
+Ping Seoul	f70	553476	299564	서울 용산구
+Pingping	f70	315466	285378	광주 서구
+Pinjŏng-san	s50	427555	267001	보령
+Pink Butter	c70	557991	298126	서울 종로구
+Pink Butter Bakery & Cafe	f70	559396	294566	서울 서대문구
+Pink Elephant	f70	555085	292217	서울 마포구
+Pink Hansel 핑크헨젤	c70	146281	230959	제주
+Pink Mellow	c70	551948	302089	서울 강남구
+Pink Pool Cafe	f80	556193	298527	서울 중구
+Pinkmong Cottage	c52	559299	318005	경기 남양주
+Pinkmong Cottage	c52	559325	318422	경기 남양주
+Pinkville	h70	556912	298476	서울 중구
+Pinky	f70	557131	299116	서울 종로구
+Pink’s Waffle Crepe	f70	555613	292525	서울 마포구
+Pinnacle Four Hike	s72	489575	299425	충남 아산
+Pinnacle Four Hike	s82	488803	298459	충남 아산
+Pinnacle Land	s80	487532	292819	충남 아산
+Pino	c9x	550593	302268	서울 강남구
+Pinoy Bar and Grill	f60	496001	304318	경기 평택
+Pinoy Grill and Restaurant	f60	356990	285599	전북 정읍
+Pinoy Resto-Gimhae	f80	323374	488392	경남 김해
+Pinoy Town	m50	387030	459100	대구 중구
+Pinpeulig	f80	547788	295663	서울 관악구
+Pint Room	f90	556066	299436	서울 중구
+Pinx Biotopia	h82	130042	239490	제주 서귀포
+Pinx Biotopia	h92	130129	239166	제주 서귀포
+Pinyang-san	s50	550056	348444	경기 양평
+Pio-ch'i	s40	555444	480527	
+Pionnier	c90	535642	299794	경기 의왕
+Piori	f70	555474	291241	서울 마포구
+Pipe	c9x	534996	394651	강원 원주
+Pipe	f72	553380	299366	서울 용산구
+Pipe Kitchen	f50	520354	310944	경기 화성
+PipeVibe	f50	555865	293661	서울 서대문구
+Pipeground Pizza	f90	553963	300301	서울 용산구
+Pippi's Small Cottage	h80	124069	238518	제주 서귀포
+Piquenique	f70	384881	460064	대구 수성구
+Pirae-ryong	s50	609611	440333	강원 인제
+Piro-bong	s70	579333	454223	
+Pirultz	c70	552371	296157	서울 용산구
+Pirun276	f90	557574	297025	서울 종로구
+Piryong-bong	s60	398982	397784	김천
+Piryong-san	s70	499639	504749	
+Pis Lab 피스랩	h70	572239	383004	강원 홍천
+Pis Lab 피스랩	h80	569700	388901	강원 홍천
+Pisco y Nazca	f70	591727	305685	경기 동두천
+Pisol-gogae	s40	559083	361778	경기 양평
+Pisongmi-san	s60	487723	269778	충남 당진
+Pissenlitcake 피상리케이크	f50	565184	289462	경기 고양
+Pistil	f90	553384	299345	서울 용산구
+Pitch Bakery	f60	554645	304138	서울 성동구
+Pitt Coffee	c70	556484	296571	서울 서대문구
+Pium Cafe	c50	532893	395065	강원 원주
+Piv'vee	s60	551984	302388	서울 강남구
+Pixxa	f70	555148	285144	서울 강서구
+PizzA Zzip	f50	566406	274301	경기 고양
+Pizza & Burger Halal	f70	553197	299615	서울 용산구
+Pizza -Etteul	f50	506563	305984	경기 평택
+Pizza ALRE	f50	539176	308998	경기 성남
+Pizza Alley	f70	520964	310171	경기 화성
+Pizza Alvolo	f50	129600	228925	제주 서귀포
+Pizza Alvolo	f50	434645	334067	대전 유성구
+Pizza Alvolo	f70	552215	288779	서울 영등포구
+Pizza Alvolo	f70	564749	267184	경기 김포
+Pizza Alvolo	f73	547523	304736	서울 서초구
+Pizza Alvolo	f73	549459	303556	서울 강남구
+Pizza Alvolo	f73	550153	305353	서울 강남구
+Pizza Big Gumi	f50	412015	438776	경북 구미
+Pizza Bills 피자빌스	f90	555799	289861	서울 마포구
+Pizza Bklyn	f70	553140	299474	서울 용산구
+Pizza Brick	f80	382034	314451	전북 전주
+Pizza Etang	f40	612290	420303	강원 인제
+Pizza Hill	f90	555394	310925	서울 광진구
+Pizza Hut	f50	314758	498867	부산 사상구
+Pizza Hut	f50	514737	307375	경기 오산
+Pizza Hut	f50	538645	312334	경기 성남
+Pizza Hut	f50	565580	283568	경기 고양
+Pizza Hut	f60	314625	511019	부산 수영구
+Pizza Hut	f60	534548	273537	경기 시흥
+Pizza Hut	f60	553874	309031	서울 광진구
+Pizza Hut	f70	148095	248990	제주 청주
+Pizza Hut	f70	316414	516076	부산 해운대구
+Pizza Hut	f70	319237	508013	부산 연제구
+Pizza Hut	f70	354048	533698	울산 남구
+Pizza Hut	f70	383793	459258	대구 남구
+Pizza Hut	f70	387977	458926	대구 북구
+Pizza Hut	f70	524481	306881	경기 용인
+Pizza Hut	f70	532044	308398	경기 용인
+Pizza Hut	f70	534712	393377	강원 원주
+Pizza Hut	f70	536044	311404	경기 성남
+Pizza Hut	f70	537787	311323	경기 성남
+Pizza Hut	f70	548222	306152	서울 강남구
+Pizza Hut	f70	548235	293003	서울 관악구
+Pizza Hut	f70	549657	301330	서울 서초구
+Pizza Hut	f70	549951	292049	서울 동작구
+Pizza Hut	f70	552123	289778	서울 영등포구
+Pizza Hut	f70	553858	313565	서울 강동구
+Pizza Hut	f70	554704	286320	서울 양천구
+Pizza Hut	f70	555819	303850	서울 성동구
+Pizza Hut	f70	556305	291407	서울 마포구
+Pizza Hut	f70	560757	297223	서울 종로구
+Pizza Hut	f70	563043	283106	경기 고양
+Pizza Hut	f70	565302	303719	서울 도봉구
+Pizza Hut	f70	589110	319794	경기 포천
+Pizza Hut	f80	540243	290986	경기 안양
+Pizza Hut	f80	552401	303281	서울 강남구
+Pizza Hut	f80	552432	302856	서울 강남구
+Pizza Hut	f80	589189	305269	경기 동두천
+Pizza Hut 울산일산점	f70	349739	542799	울산 동구
+Pizza Lit	f80	508151	305159	경기 평택
+Pizza Mall	f70	550462	275696	경기 부천
+Pizza Mall	f70	555982	284058	서울 강서구
+Pizza Mall	f72	555624	292303	서울 마포구
+Pizza Mall	f90	550971	300815	서울 서초구
+Pizza Mall	f92	555494	293607	서울 마포구
+Pizza Never Sleeps	f70	547858	295721	서울 관악구
+Pizza Never Sleeps	f80	552185	302422	서울 강남구
+Pizza Never Sleeps	f90	554854	291830	서울 마포구
+Pizza N’Banne	f70	549537	306338	서울 강남구
+Pizza O	f90	554000	298645	서울 용산구
+Pizza Pizza by Starving Bae	f70	550692	303689	서울 강남구
+Pizza Revolution	f90	553432	299554	서울 용산구
+Pizza Salvatore Cuomo	f60	315681	505602	부산 부산진구
+Pizza School	f50	493439	368932	충북 음성
+Pizza School	f50	565515	304241	서울 도봉구
+Pizza School	f50	575683	303309	경기 의정부
+Pizza School	f60	589584	320259	경기 포천
+Pizza School	f62	555836	292311	서울 마포구
+Pizza School	f70	567076	275799	경기 고양
+Pizza School	f72	551267	305157	서울 강남구
+Pizza School	f72	553735	289511	서울 영등포구
+Pizza School	f73	534026	309644	경기 성남
+Pizza School	f80	527786	304402	경기 수원
+Pizza School	f82	551942	304868	서울 강남구
+Pizza School	f90	447330	313741	충남 공주
+Pizza School	f90	554631	297849	서울 용산구
+Pizza School Asan Dunpo Branch	f50	493041	303881	충남 아산
+Pizza School 새터점	f50	533192	312239	경기 용인
+Pizza Slice Seoul	f80	554310	306167	서울 성동구
+Pizza#	f5x	310793	501971	부산 중구
+Pizzaafterluv	f80	553409	299519	서울 용산구
+Pizzafourseason	f60	552517	263121	인천 서구
+Pizzajk	f70	150071	252651	제주 서귀포
+Pizzazwitattitude	f50	556890	297701	서울 중구
+Pizzeria Arancia	f70	557852	300202	서울 종로구
+Pizzeria Cotto	f60	557113	298105	서울 종로구
+Pizzeria D O'ven	f70	531172	283155	경기 안산
+Pizzeria D'Buzza	f90	553735	300027	서울 용산구
+Pizzeria D614	f90	438093	332641	대전 유성구
+Pizzeria Da Moon	f90	532164	310976	경기 용인
+Pizzeria Dalforno	f60	556153	304082	서울 성동구
+Pizzeria Del Ruscello	f70	547940	304225	서울 서초구
+Pizzeria Del Sol	f70	448637	325008	세종 공주
+Pizzeria Dimora	f70	315107	410537	경남 진주
+Pizzeria Ducky	f90	554960	293766	서울 마포구
+Pizzeria Dumbo	f70	141835	237714	제주
+Pizzeria D’mark	f70	537905	311579	경기 성남
+Pizzeria Fagiano	f70	533107	392976	강원 원주
+Pizzeria Hokey Pokey	f90	548308	301012	서울 서초구
+Pizzeria Ilpino	f80	539830	265110	인천 연수구
+Pizzeria La Regina	f90	388289	459544	대구 북구
+Pizzeria Lago	f90	550896	310589	서울 송파구
+Pizzeria Lardo	f90	316179	517857	부산 해운대구
+Pizzeria Luca	f70	563324	311686	경기 구리
+Pizzeria da beut	f80	550294	310046	서울 송파구
+Prika Pick	m70	554187	305837	서울 성동구
+Pub Pimc	f52	552397	287706	서울 양천구
+Pub Pimc	f72	552635	286156	서울 양천구
+ROLLING PIN	f70	550138	300457	서울 서초구
+Raracost Pasta & Pizza	f70	315457	506211	부산 부산진구
+Record Pizza	f72	554035	294826	서울 마포구
+Record Pizza	f72	554185	295069	서울 마포구
+Red Pine	m70	559019	291318	서울 은평구
+Rimini Pasta & Pizza	f90	541015	312779	경기 성남
+Rolling Pin	c62	556396	298250	서울 중구
+Rolling Pin	c90	382483	462293	대구 수성구
+Rolling Pin	f60	442539	339020	대전 유성구
+Rolling Pin	f60	479822	310127	충남 천안
+Rolling Pin	f70	317902	414573	경남 진주
+Rolling Pin	f70	319366	408370	경남 진주
+Rolling Pin	f72	556716	300880	서울 중구
+Rolling Pin	f80	520246	307334	경기 화성
+Rolling Pin Bakery and Cafe	f80	538115	265672	인천 연수구
+Rolling Pin 롤링핀	f70	385407	463467	대구 수성구
+Rolling Pin 롤링핀 대구 상인점	f50	382235	453143	대구 달서구
+Rolling pin 롤링핀 명일캐슬점	f70	555391	314417	서울 강동구
+Royal Steakhouse and Pizza	f90	556082	281024	서울 강서구
+SICTAC by Mr. Pizza	f70	556364	294420	서울 서대문구
+SKB Fried Chicken & Pizza	f60	582885	314834	경기 포천
+SLICE PIZZA MARKET Munjeong Joint	f80	548303	312161	서울 송파구
+Salon Piacere	s90	534776	306038	경기 용인
+Sarah's Pizza Pub	f90	548072	288187	서울 금천구
+Sean's Awesome Pizza	f70	548633	293922	서울 관악구
+Sehwa Picnic	f70	152428	286141	제주
+Seoul Cheese Pizza	f50	559823	305893	서울 동대문구
+Slice Pizza Market Seocho	f80	549524	301968	서울 서초구
+Slice Pizza Market Seocho	f80	556848	306857	서울 동대문구
+Snow Pine FC	s80	456236	473952	경북 안동
+Solemare Il Pino	c90	547558	252964	인천 중구
+Sop Pizza & Pasta	f70	308560	409634	경남 사천
+Spill Out . Pizza Bar	f90	556174	292486	서울 마포구
+Staff picks	c90	557739	296801	서울 종로구
+Sunday Pizza	f90	551008	308156	서울 송파구
+The Blind Pig	f90	553318	300500	서울 용산구
+The PIZZA LAB	f80	559340	296584	서울 종로구
+The Piano	c72	561731	297495	서울 종로구
+The Pinnacle Chamber	c70	551732	304077	서울 강남구
+The Pizza Bowl	f70	555524	292609	서울 마포구
+The Pizza Peel	f90	556930	298307	서울 중구
+The Pizza Rocker	f80	435113	338804	대전 서구
+The Pizza Stand	f72	551001	302291	서울 강남구
+The Pizzeria Market HBC	f60	554104	298727	서울 용산구
+The Singing Pig	f70	554765	304385	서울 성동구
+The slice Pizza	f60	556209	292695	서울 마포구
+The ︎ Lucy Pie Kitchen	f90	552121	296783	서울 용산구
+Tom's Pizza	f70	555689	292894	서울 마포구
+UC PIZZA	f50	566045	276981	경기 고양
+Ulsan Pinoy store & resto.com	f60	355492	532075	울산 중구
+Unknown New Pizza	f70	557771	296963	서울 종로구
+Upper East Pizza	f80	553496	298835	서울 용산구
+Vera Pizza&Pasta Napoli	f90	553874	300194	서울 용산구
+Vt Pink House	f60	555378	292493	서울 마포구
+WOW New York Pizza 와우뉴욕피자	f50	521598	309566	경기 화성
+West Ville Pizza	f80	555088	290727	서울 마포구
+Whale Piano	s80	555355	291703	서울 마포구
+Wine Picks	m70	536879	310618	경기 성남
+Wine Picks	m70	554581	304806	서울 성동구
+Wisum Pizza	f70	549155	298750	서울 서초구
+Wonder Pie	f70	558958	294140	서울 서대문구
+Yangji Pine Resort	h80	521324	329517	경기 용인
+Yellow Pizza	f50	556648	303247	서울 성동구
+Yesul Pizza	f70	551510	304800	서울 강남구
+Young's Pizzeria	f50	528355	301354	경기 수원
+a loaf slice piece	c70	547626	338515	경기 광주
+cafe Pie	c50	323778	468735	경남 창원
+da Pitta	f73	548890	300703	서울 서초구
+nilli Pasta & Pizza	f70	539295	296343	경기 안양
+nilli pasta & pizza	f70	536105	293218	경기 군포
+piccolo caffe	c70	555639	293858	서울 서대문구
+piccololatte.kwj	c60	321325	284010	광주 광산구
+pickers	f80	567023	278361	경기 고양
+pickmepickmeicedaechi	f70	549572	306310	서울 강남구
+pig	f75	554993	304479	서울 성동구
+pigubnam	f50	463795	349274	충북 청주
+pilatesbybin	s70	354027	534048	울산 남구
+pilatesella	s70	550252	301223	서울 서초구
+pilatesone	s50	555886	299989	서울 중구
+pilatree	s80	556312	319479	경기 하남
+pizza school	f72	532290	307777	경기 용인
+pizzeria’o	f70	552015	296767	서울 용산구
+raracost pasta & pizza	f50	351904	524101	울산
+the picker	m50	554737	303990	서울 성동구
+the pint	f50	555992	291587	서울 마포구
+yesul pizza	f70	548619	293827	서울 관악구
+épi	c70	556526	302208	서울 중구
+개성손만두 요리전문점 배방점	f70	477522	305283	충남 아산
+계란집 egg in picnic	f90	540087	311070	경기 성남
+관당네식당	f80	138479	280228	제주 서귀포
+그래비티 배방점	c60	477497	306453	충남 아산
+그린피그갈비 Green Pig Galbi	f90	317246	517402	부산 해운대구
+길성관	f62	403090	536474	경북 포항
+길성관	f72	403850	536376	경북 포항
+길성이 원주점	f70	534234	400292	강원 원주
+길성이 음성점	f60	493796	369091	충북 음성
+길성이네	f50	487133	385340	충북 괴산
+길성이백숙	f50	538531	283867	경기 시흥
+길성이백숙	f60	460905	332140	충북 청주
+길성이백숙 구미점	f70	407477	440760	경북 칠곡
+길성이백숙 안산점	f80	531190	284584	경기 안산
+길성이본점	f90	462936	352062	충북 청주
+김쉐프 pasta & pizza	f80	547372	286481	서울 금천구
+꼬장가	f70	533620	309378	경기 용인
+꼬장가리	f40	514677	421096	충북 제천
+꽃드림 이비인후과	s70	531622	292417	경기 군포
+나랑가	f90	556004	291566	서울 마포구
+나랑너랑	f60	434777	345152	대전 동구
+나랑질로	f90	315993	506588	부산 부산진구
+나랑커피	c80	550527	285702	서울 구로구
+남다른감자탕 산격점	f70	390023	460955	대구 북구
+남송가족관광호텔	h70	280215	405225	경남 남해
+남송골프클럽	m60	531959	393468	강원 원주
+남송낚시터	s50	530451	395226	강원 원주
+남송미술관	s60	590440	347226	가평
+남송생복요리	f70	322952	468087	경남 창원
+남송전원교회.파인트리카페	c70	531155	394188	강원 원주
+노모어피자 No More Pizza	f70	558333	299934	서울 종로구
+다록스테이	h70	401345	557658	경북 포항
+더참맛 수육국밥＆보쌈 배방점	f50	485560	295300	충남 아산
+더피자스탠드 The Pizza Stand	f80	549493	299902	서울 서초구
+더피자스탠드 The Pizza Stand	f80	549716	306367	서울 강남구
+덕천418 X Rolling Pin	c70	383053	467380	대구 수성구
+데일리파이포스트 Daily Pie Post	f90	552657	296285	서울 용산구
+도미노피자 Domino's Pizza	f70	554695	312663	서울 강동구
+도미노피자 Domino's Pizza	f70	564407	292130	서울 은평구
+도미노피자 배방점	f80	477385	306918	충남 아산
+돛카페	c70	538041	327115	경기 광주
+돼지빠 pig bar	f50	403220	536500	경북 포항
+뒷골목이태리 인계점 Pizza & Pub	f60	526457	303484	경기 수원
+라쿤피자 LACOON PIZZA	f70	557690	289494	서울 마포구
+롤링핀 Rolling Pin 경주황성점	f70	388433	522405	경북 경주
+맛TIST	f70	549094	299189	서울 서초구
+맛존 매콤닭불고기	f72	436241	335063	대전 유성구
+맛존디	f52	124593	250822	제주 서귀포
+맛존디	f52	124824	250709	제주 서귀포
+맛존디	f70	125878	242725	제주 서귀포
+맛존매콤닭불고기	f8x	463250	345753	충북 청주
+맛존매콤닭불고기 궁동점	f50	436228	335076	대전 유성구
+물통골한우마을	f90	336771	314007	전북 순창
+뭉텅 가맹사업본부	f70	560048	291908	서울 은평구
+배방 춘천 닭갈비	f60	485560	295300	충남 아산
+배방금호어울림2단지아파트	s60	477135	306907	충남 아산
+배방농협 하나로마트	m60	477503	306351	충남 아산
+배방산	s60	475909	306413	충남 아산
+배방식자재마트	m50	477358	305627	충남 아산
+배방아우내순대	f70	477082	307661	충남 아산
+배방어울림문화센터	s80	370455	357893	서울 중구
+배방역	t82	477765	305293	충남 아산
+배방역 효성해링턴 플레이스	s80	485560	295300	충남 아산
+배방읍사무소	f70	477383	305404	충남 아산
+배방한라비발디	s40	477046	306125	충남 아산
+산격종합시장	m80	389845	461045	대구 북구
+산첩첩물첩첩	f80	555730	296755	서울 중구
+성수동 Pizza Season	f70	554148	305692	서울 성동구
+송가육회 배방탕정점	f70	477335	306902	충남 아산
+수중곳간	f70	537942	311584	경기 성남
+수중궁갈비마당	f70	603056	338413	경기 포천
+수중궁갈비마당	s60	589490	320001	경기 포천
+수중어초횟집	f50	325768	509193	부산 금정구
+수중짬뽕전골	f70	563850	312428	경기 구리
+수중풍천장어 광릉수목원점	f70	577924	311996	경기 포천
+수중화요리	f60	314907	503272	부산 부산진구
+수중회도매센터	f70	572424	319069	경기 남양주
+수중회센타	f90	565780	330531	경기 남양주
+순천 이십이도씨	f60	295935	351870	전남 순천
+스키니피그 Skinny Pig	f60	554654	305045	서울 성동구
+신사우물갈비 배방직영점	f80	477686	305648	충남 아산
+써니스피자마켓 Sunny's Pizza Market	f70	532279	309547	경기 용인
+아몽즈커피 진주칠암점	c60	318178	409080	경남 진주
+에이프릴 이십오일	c70	148012	249132	제주 청주
+옛살비	f70	548010	290381	서울 관악구
+오요피자 oyo pizza	f70	545437	270792	인천 남동구
+온육집 위례점	f70	549459	315066	서울 송파구
+우목정	f90	602411	336892	경기 포천
+우목촌가든	f80	350186	474166	경남 밀양
+우목횟집	f50	409434	542558	경북 포항
+월깍두기	f60	318088	520335	부산 해운대구
+월멍	f60	555985	290284	서울 마포구
+웨이메이커 호성점	c70	387553	314935	전북 전주
+유생촌 아산 배방지사	f50	477477	305365	충남 아산
+이닭포차	f70	463269	342836	충북 청주
+이십	f70	386626	460140	대구 중구
+이십년전통부대찌개	f60	151595	252583	제주 서귀포
+이십사절기	f70	555772	304690	서울 성동구
+이십칠	f60	316594	511761	부산 수영구
+이십칠	f70	320578	507928	부산 동래구
+이피스 épice	f90	431139	339333	대전 중구
+잇피자 Eat pizza	f70	556860	298451	서울 종로구
+청주 나인로드 피제리아 Nine Road Pizzeria	f80	463729	348981	충북 청주
+촬향귀참숮양꼬치	f70	534227	275378	경기 시흥
+카페 나랑	c60	529082	306665	경기 수원
+코웍비스트로	f80	549484	295746	서울 동작구
+테레사's Pie	f60	575530	489425	강원 강릉
+파인베이 pine bay	c70	587786	378412	강원 춘천
+패기파이 Peggy Pie	f70	385607	450391	대구 달서구
+평창동 the piano	c90	561652	297515	서울 종로구
+평택역맛집 나랑모듬야식	f70	499433	308987	경기 평택
+평택카페 Pictures F	s82	504712	308969	경기 평택
+평택카페 Pictures F	s82	505962	307018	경기 평택
+포항맞춤정장 포항정장대여 포항정장 포항예복 피브 Pivv	s60	402533	533553	경북 포항
+프로젝트피자 Project Pizza	f50	553939	294653	서울 마포구
+피글릿 PIGLET	f70	540274	312991	경기 성남
+피쇽 Piishock	f70	554250	296882	서울 용산구
+피스레이어 Piece Layer	m50	553937	305057	서울 성동구
+피아골 Piagol Valley	s50	326538	358295	전남 구례
+피어스카페 piers	c70	478580	310040	충남 천안
+피엔사 Piensa	c70	315899	506647	부산 부산진구
+피유 piu	c90	557878	297059	서울 종로구
+피자투어 Pizza Tour	f70	557408	295855	서울 종로구
+피제리아더키 Pizzeria Ducky	f70	562614	297346	서울 마포구
+피죤그램 성수 pigeongram	f80	554392	305027	서울 성동구
+피코로도노 Piccolo Dono	f70	322679	487408	경남 김해
+피트 Pitt	f70	313729	291365	광주 동구
+픽쳐러스 PictureUS	s50	550577	304222	서울 강남구
+핀트 PINt	s90	567000	277499	경기 고양
+필그림 Pilgrim	c90	330346	274425	전남 장성
+필그림커피 쇼룸 Pilgrimcoffee Showroom	c90	548915	285164	서울 구로구
+호보스피자 Hobos Pizza	f70	321989	468354	경남 창원
+호성	f70	534944	395001	강원 원주
+호성	f80	556524	299221	서울 중구
+호성갈매기살	f70	560134	292257	서울 은평구
+호성당	c60	294147	349343	전남 순천
+호성동고깃집	f80	382700	314439	전북 전주
+호성루	f80	385927	315389	전북 전주
+호성순대	f80	385918	315305	전북 전주
+호성식당	f72	496318	285493	경기 평택
+호성진흥 더블파크 2단지 아파트	s70	386427	314671	전북 전주
+호성찬	f70	528383	301638	경기 수원
+호성횟집	f50	381767	314769	전북 전주
+훈스파이 Hoon's Pie	f90	536976	309882	경기 성남

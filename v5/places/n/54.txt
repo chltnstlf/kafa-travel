@@ -1,0 +1,30 @@
+AW Hotel	h90	385442	450669	대구 달서구
+AWAKE Creative Studio	s90	536767	315672	경기 광주
+AWAKEN	c50	582564	351411	경기 가평
+AWESOME Music Lounge	f90	396614	271815	전북 군산
+AWLUK	c80	315534	506814	부산 부산진구
+Awesome 845	c70	435934	324454	충남 공주
+Awesome Bread	f70	437491	338220	대전 유성구
+Awesome Bread	f70	532516	310834	경기 용인
+Awesome Bread	f70	565205	332788	경기 남양주
+Awesome Burger	f60	316228	517962	부산 해운대구
+Awesome Burger	f90	384009	459458	대구 남구
+Awesome Coffee Roasters	c60	548576	286578	서울 금천구
+Awesome Groove Pub	f80	547761	303977	서울 서초구
+Awesome Lounge Bowling	f60	553476	299821	서울 용산구
+Awesome MNC	f60	408895	539051	경북 포항
+AwesomeHouse '어썸하우스'	m60	552290	302498	서울 강남구
+Awor. 아월	f70	383910	307051	전북 전주
+Awsome6	f70	549776	302926	서울 강남구
+Break Away	c80	555642	287182	서울 강서구
+Cafe Awake	c90	544395	312743	경기 성남
+Cafe Awesome	c50	517125	270743	경기 화성
+Coffee Awake	c90	322982	508381	부산 금정구
+Daelasoo Awesome Bridge	s60	311488	289783	광주 남구
+Dive Hide Away	f80	547889	297910	서울 동작구
+Sean's Awesome Pizza	f70	548633	293922	서울 관악구
+Stay Awhile	c70	554597	308851	서울 광진구
+Unofficial: AWOL	f80	495988	304346	경기 평택
+awccoffee	f70	382069	452026	대구 대구
+awesome bro	c70	534661	333679	경기 광주
+어썸 Awesome Espresso	c50	317821	287591	광주 북구

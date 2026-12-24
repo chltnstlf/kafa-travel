@@ -1,0 +1,1012 @@
+1404 Cafe and Dessert	c50	319197	407908	경남 진주
+15 Degrees	f60	147673	254887	제주
+25 Hours Design Hotel	h80	314797	506059	부산 부산진구
+ACC Design Hotel	h90	314873	291647	광주 동구
+AD센터-Agnus Dei	c80	384059	476006	경북 경산
+Aeroporto de Yecheon	t70	463172	435505	
+Aeropuerto Internacional de Gimhae	t72	317333	494735	부산 강서구
+Aeropuerto Internacional de Gimhae	t72	317945	493833	부산 강서구
+Air Korea Ticket Desk	t60	313991	281077	광주 광산구
+Alliance Française de Busan	s80	319956	509327	부산 동래구
+Ananti Cove Front Desk	h70	319777	522864	부산
+Angel-in-us Busan Deokcheon Branch	c50	320976	500745	부산 북구
+Anna,s Dessert	f70	520670	306072	경기 화성
+Arbol coffee&dessert	c70	335926	302844	전남 담양
+Art Museum Deorimi	s70	571789	250884	인천
+Artesia Deco	m50	320868	457328	경남 창원
+Atelier De Cemoment	s80	553386	300119	서울 용산구
+Au De Vie 오드비	f70	554601	304930	서울 성동구
+Au Nom De La Rose	m70	553507	299699	서울 용산구
+Avec Des Frites	f80	553839	308803	서울 광진구
+BHC치킨 주엽점	f70	566834	275558	경기 고양
+BOWL Deli and Eatery	f92	556890	297701	서울 중구
+BOWL Deli and Eatery	f92	558822	300407	서울 성북구
+Bakery Cafe Desso	f90	555674	299342	서울 중구
+Bantarr Dessert Cafe	f70	309880	503132	부산 중구
+Bar del Mar	f70	552478	302578	서울 강남구
+Be My D: Depound shop & cafe	c70	553484	300068	서울 용산구
+Bean Der	c70	528675	306258	경기 수원
+Bears Den Brunch	f80	556179	292780	서울 마포구
+Becca Premium Deli	f70	550377	306027	서울 강남구
+Beomeo Sky Dental Clinic	f80	385873	463061	대구 수성구
+Big Deer	f80	149663	253018	제주 성남
+Biltong Box and Deli	f60	496137	304520	경기 평택
+Bingsu & Dessert Cafe	c70	556117	298319	서울 중구
+Bistrot de Yountville	f90	552604	304121	서울 강남구
+Blanc Dessert Cafe	c80	555196	314380	서울 강동구
+Blanc de Tea	c80	555076	291504	서울 마포구
+Boheme Artisan Boulangerie de Jeju	f70	147967	248464	제주 서귀포
+Bongbong Coffee and Dessert	f80	537041	311272	경기 성남
+Borie Bakery And Deli	f70	315681	515202	부산 해운대구
+Boutique Hotel Villa de Aewol	h90	147723	235921	제주
+Bunker de Lumières Jeju	s70	143985	289913	제주 서귀포
+Burger de Joseon	f90	557552	297049	서울 종로구
+Business Design Hotel Luv	h90	539932	273608	인천 남동구
+By conte de tulear	c70	549695	305394	서울 강남구
+CAFE DE MATINEE	c70	538489	312355	경기 성남
+CAFE DELFINI	c70	555100	297940	서울 용산구
+CAFE De BONA	c50	322103	469683	경남 창원
+CAFE De Young	c50	523303	306710	경기 용인
+CAFE de FELICITY	f70	554072	299590	서울 용산구
+CAFFÈ del COTONE	c70	554540	304865	서울 성동구
+CAFÉ DE LYON	c70	550458	304475	서울 강남구
+CANDY DE SHOT COFFEE	c70	552290	302497	서울 강남구
+CASA DE SUNJOO	f70	557474	292651	서울 서대문구
+CASA de INJE	f60	596050	407258	강원 인제
+CGV Deungchon	s90	555776	285611	서울 강서구
+CGV 소풍점	s90	550410	275660	경기 부천
+COEX Design Gallery	m70	551132	305997	서울 강남구
+CREME de MARRONS	f70	527026	315034	경기 용인
+Ca' Del Lupo	f90	558179	297145	서울 종로구
+Cabinet De Poisson	c70	320139	522958	부산
+Cafe DEE	c50	532350	395040	강원 원주
+Cafe DEL TREN	c70	551393	294302	서울 동작구
+Cafe DEL TREN	c70	556125	300723	서울 중구
+Cafe DEPI	c90	563376	263415	경기 김포
+Cafe De 220Volt	c70	586458	369138	강원 춘천
+Cafe De Aqua	c70	499509	314699	경기 평택
+Cafe De Aree	c80	514131	336369	경기 용인
+Cafe De Azit	c70	569770	296954	경기 양주
+Cafe De Craft	c70	315892	517190	부산 해운대구
+Cafe De Dessert	f70	549032	300578	서울 서초구
+Cafe De Financier	c70	550049	303664	서울 강남구
+Cafe De Konnect	c90	552444	303226	서울 강남구
+Cafe De L'Ambre	c90	556999	298621	서울 중구
+Cafe De La Press 카페델라프레스	c50	560029	281888	경기 고양
+Cafe De Lyon	c70	555759	294598	서울 마포구
+Cafe De Lyon	f72	552007	302369	서울 강남구
+Cafe De March	c40	524823	304335	경기 수원
+Cafe De Matinee	c70	526601	300037	경기 수원
+Cafe De Moim	c72	538275	264184	인천 연수구
+Cafe De Mon Chouchou	f70	550974	304288	서울 강남구
+Cafe De Nophie	c90	539722	313608	경기 성남
+Cafe De Nouveau	c70	548289	304400	서울 강남구
+Cafe De Novo	c60	554785	310938	서울 광진구
+Cafe De October	c60	551649	288809	서울 영등포구
+Cafe De Paris	c70	555474	292611	서울 마포구
+Cafe De Prairie	f70	548529	299593	서울 서초구
+Cafe De Quad	c90	590021	372659	강원 춘천
+Cafe De Stijl	c90	132072	216784	제주
+Cafe De Yun	c70	537159	311211	경기 성남
+Cafe Del Cielo	f90	575279	343373	경기 가평
+Cafe Del MAR	c50	450202	233627	충남 태안
+Cafe Del Tenedor	c90	549152	283099	서울 구로구
+Cafe Delmar	c70	551403	303591	서울 강남구
+Cafe Delmoondo	c90	154378	266884	제주 서귀포
+Cafe Delmundo	c70	145284	248934	제주 서귀포
+Cafe Delsol	f70	482756	312365	충남 천안
+Cafe Delta	c80	309412	489999	부산 강서구
+Cafe Dennis	f90	316597	506666	부산 부산진구
+Cafe Deok	f90	469887	266493	충남 예산
+Cafe Deunhae	c70	492367	304328	충남 아산
+Cafe Devant	c50	403900	536504	경북 포항
+Cafe Dexter	c50	313733	279473	광주 광산구
+Cafe Han Dee	f70	314890	506687	부산 부산진구
+Cafe New Deli	f70	526701	303275	경기 수원
+Cafe de 220volt	c90	585697	378385	강원 춘천
+Cafe de Antecoin	c60	550416	305209	서울 강남구
+Cafe de Ardin	c90	540976	313763	경기 성남
+Cafe de Areci	c90	544961	288888	서울 금천구
+Cafe de Bodyfriend	c90	552471	305360	서울 강남구
+Cafe de Fazenda	c90	552331	299110	서울 용산구
+Cafe de Fessonia	c70	556773	300980	서울 중구
+Cafe de Fleur	f50	316200	291827	광주 동구
+Cafe de Iconic	c70	551693	302869	서울 강남구
+Cafe de Jura	c60	534002	312206	경기 성남
+Cafe de Library	c70	556029	283854	서울 강서구
+Cafe de Lyon	c92	549897	299777	서울 서초구
+Cafe de Michelle	f90	561801	307643	서울 중랑구
+Cafe de Moim	c72	539255	264800	인천 연수구
+Cafe de Mood	f50	352683	532681	울산 남구
+Cafe de Natalie	c60	549856	303429	서울 강남구
+Cafe de Nunchi	c50	386633	459594	대구 중구
+Cafe de Rich	c70	537719	311308	경기 성남
+Cafe de Wooyoungmi	c90	553566	299423	서울 용산구
+Cafe de bom	c60	307157	505761	부산 영도구
+Cafe de craft 대전 관저점	c70	429495	332381	대전 서구
+Cafe de paris	c70	556250	298378	서울 중구
+Cafe de paris garosugil カロスキル	f70	552006	302279	서울 강남구
+Cafe declaude	f50	553305	264580	인천 서구
+Cafe della Vita	c70	559706	269916	인천 서구
+Cafe des Arts	c70	553652	298745	서울 용산구
+Cafe des Verts	c80	550376	304573	서울 강남구
+Cafeteria de Kokohaa	c70	152284	285768	제주
+CafÉ De Lyon	c80	554384	305686	서울 성동구
+Café DeŁambre	c70	557017	298623	서울 종로구
+Café de Flore	c80	501293	326098	경기 안성
+Café de Riz	f40	411391	433883	경북 구미
+Calle de Gomis	f70	557954	296935	서울 종로구
+Camino De Namyoung	f70	554164	297368	서울 용산구
+Camino Del Cantus	f90	552840	296790	서울 용산구
+Candy de Shot	c42	552154	302518	서울 강남구
+Casa De Tacos	f70	550881	310503	서울 송파구
+Casa Deli	c60	557448	299082	서울 종로구
+Casa de Vivaldi	h82	123054	230011	제주 서귀포
+Casa de Vivaldi	h82	123425	229061	제주 서귀포
+Casa de bali	h70	274478	394530	경남 남해
+Casa de pino	h50	553743	362156	경기 양평
+Casa del Cafe	c50	314992	291535	광주 동구
+Casa del Sol	s80	386281	464317	대구 수성구
+Casa del Vino	f90	552632	304404	서울 강남구
+Centrul de curling Gangneung	s60	577376	489253	강원 강릉
+Chosun Deli	f70	551060	306001	서울 강남구
+Chosun Deli	f80	556402	298020	서울 중구
+Chosun Deli	f90	315639	515426	부산 해운대구
+Ciel De France	f80	436097	337688	대전 서구
+Ciel de France	f70	551742	304664	서울 강남구
+Cine de Chef	s90	552439	302914	서울 강남구
+Cinē De Chef	s70	552967	296491	서울 용산구
+Circuit de Yeongam	s70	273333	241667	전남 영암
+Cité De Café	c70	556111	299187	서울 중구
+Clair De Lune 끌레어드룬	m60	336227	504757	경남 양산
+Clair de Lune Macrame 끌레드륀느 마크라메	m60	555532	290075	서울 마포구
+Clos de Yong	f90	552809	303573	서울 강남구
+Coffee DESHU	c50	539144	295348	경기 안양
+Coffee December Roasters & Lab	f80	543849	277676	경기 시흥
+Coin de Paris	f90	550932	312852	서울 송파구
+Cona Design	c50	560725	295815	서울 종로구
+Conte De Tulear	c60	554153	299106	서울 용산구
+Conte de Tulear	f90	552553	303689	서울 강남구
+Corea del Sur	h70	400000	400000	경북 김천
+Coupe de Pain	f70	536873	311306	경기 성남
+Cream restaurant & dessert bar	f90	565239	289674	경기 고양
+Creme de Renee	f70	549453	304497	서울 강남구
+Crystal Jade Shanghai Delight	f60	552733	302743	서울 강남구
+Crème de Marrons	f72	544035	245766	인천 중구
+Crème de Marrons	f82	544714	245005	인천 중구
+Cueva de Gosu	s70	498856	438178	충북 단양
+Cuisine de 노윤	f70	557944	298673	서울 종로구
+D & Department 제주	m70	151769	252348	제주 서귀포
+D-Cube Department Store	m80	289098	461645	경남 거제
+DAMI Flower & DECO	m62	513610	421200	충북 제천
+DAMI Flower & DECO	m62	514235	420608	충북 제천
+DE KONING	f70	550992	306112	서울 강남구
+DE1993	c70	555511	313386	서울 강동구
+DEBAIKE	c90	553936	325736	경기 남양주
+DEEP COFFEE by Snow	c70	558537	432555	강원 평창
+DELICATESSEN at Hotel Riviera	f80	552390	305422	서울 강남구
+DEMER 부산역광장점	c70	311301	503965	부산 동구
+DEMITASSE	c70	550513	289159	서울 구로구
+DEN	f90	401654	535335	경북 포항
+DENIM8	m70	315529	506179	부산 부산진구
+DEPOT 134	s80	321960	510505	부산 금정구
+DESERT:the black roastery ground	c60	555537	323618	경기 남양주
+DESSERT 39	f70	548246	292946	서울 관악구
+DESSERT 39	f82	557977	288963	서울 마포구
+DEUTSCHLAND PARK	m70	560877	300691	서울 성북구
+DEUX SONS	c90	381872	314288	전북 전주
+DOUBLE DEEP COFFEE	c70	548140	299540	서울 서초구
+DW Design Residence	h80	555839	292053	서울 마포구
+Dal floral design	m80	438681	331770	대전 유성구
+De Beach Golf Club	s90	301573	467397	경남 거제
+De Black Hong Kong	f70	553555	313269	서울 강동구
+De Chocolate Coffee	c70	530720	284907	경기 안산
+De Chocolate Coffee	c70	555962	298176	서울 중구
+De Chocolate Coffee	c80	541354	267822	인천 연수구
+De Delight	f60	555535	312965	서울 강동구
+De Egg	f70	555220	301063	서울 중구
+De FLORA Cake Studio	f60	550792	303258	서울 강남구
+De FLORE 드플로르	m80	550584	278477	경기 부천
+De Flore	c90	553577	300028	서울 용산구
+De La Mano Seoul Cigar Lounge	f90	550586	304234	서울 강남구
+De Mar	f8x	354098	533292	울산 남구
+De Marigny	f80	313409	511295	부산 남구
+De Pijp	c70	555547	301173	서울 중구
+De Tempore	f90	553220	300811	서울 용산구
+De Violet	c50	550737	303661	서울 강남구
+De ete Espresso	c50	434781	333995	대전 유성구
+De éte Espresso	c70	442286	339170	대전 유성구
+DeEN	c60	552145	303838	서울 강남구
+DeFarang 드파랑	m50	551483	301598	서울 강남구
+Deajeon,south Korea	f80	435416	343372	대전 동구
+Dean & Deluca	f80	556001	298042	서울 중구
+Dean Brown Coffee	c70	434329	339183	대전 서구
+Dear	f72	552068	302419	서울 강남구
+Dear Alice	f70	553506	298460	서울 용산구
+Dear Birthday	c70	554819	304365	서울 성동구
+Dear Blanc	m50	553790	304900	서울 성동구
+Dear Green	f70	553906	312427	서울 강동구
+Dear Mean	f80	554966	304456	서울 성동구
+Dear Melba	f70	565476	324641	경기 남양주
+Dear me	c80	555466	290108	서울 마포구
+Dear.dreamer create your handmade	m52	556912	291312	서울 마포구
+Dear.dreamer create your handmade	m62	556907	290845	서울 마포구
+Dearu	c70	510681	291441	경기 화성
+Death Tower	s50	551259	310237	서울 송파구
+Debudo	s70	532539	280074	경기 안산
+Decacino	c70	548628	302926	서울 서초구
+Decaf After Two	c50	554901	297621	서울 용산구
+Decency Coffee Studio	c70	526685	303278	경기 수원
+Dechoco 독립문역	c70	557382	295914	서울 종로구
+Deck	s50	561589	242677	인천
+Decoy Bar	f70	556098	295551	서울 서대문구
+Dee Gym	h70	386933	454914	대구 서구
+Dee True Kitchen	f80	147636	254025	제주
+Deep	f8x	546657	290083	서울 금천구
+Deep Blue Lake	c90	555579	290562	서울 마포구
+Deep Burger	f90	558479	432534	강원 평창
+Deep Cafe	c70	435310	337035	대전 서구
+Deep Coffee Street	c70	311628	504124	부산 동구
+Deep Deep Deep	f80	391298	464330	대구 동구
+Deep Flow Brewing	c70	316464	515838	부산 해운대구
+Deep house	f70	279685	243133	전남 목포
+Deep&Deep	c70	280934	247166	전남 무안
+DeepArtment Store	m70	555517	293072	서울 마포구
+Deepest Coffee	c70	548737	298016	서울 서초구
+Deepgray	f70	321654	284425	광주 광산구
+Deepin	f9x	381670	314513	전북 전주
+Deepin Oksu	f90	554271	301261	서울 성동구
+Deepin-Euljiro3ga 디핀 을지로3가	f60	556562	299036	서울 중구
+Deepsleepcoffee	c90	310280	504000	부산 중구
+Deepsleepcoffee	c90	316497	511457	부산 수영구
+Deer House	f70	547515	303787	서울 서초구
+Deer Philippe	f70	532048	309457	경기 용인
+Deervalley	f50	396541	463129	대구 동구
+Defac Honor Cafe Yongsan	c50	553976	298135	서울 용산구
+Deflofe-드플로페	m70	541160	325600	경기 광주
+Dehomme hotel gwanganri	h90	529219	379266	서울 수영구
+Deira Restaurant	f90	385618	449300	대구 달서구
+Dekad	f90	557940	296977	서울 종로구
+Dekad Park	c70	554882	308571	서울 광진구
+Dekent	c90	538388	311095	경기 성남
+Del Monicos	c90	589256	377705	강원 춘천
+Del Pino C.C	f90	621022	449435	강원 고성
+Del Pino Hotel	h70	621209	449407	강원 고성
+Delacourt	f70	548813	308472	서울 강남구
+Delacourt	f70	557888	299902	서울 종로구
+Delecter	f80	554437	332760	경기 양평
+Delfin Coffee Bar	c70	554573	291442	서울 마포구
+Delhi	f52	552789	303696	서울 강남구
+Delhi Curry	f50	547794	312488	서울 송파구
+Delhi Curry	f70	522347	311453	경기 용인
+Delhi Curry	f70	538096	265665	인천 연수구
+Delhi Curry	f80	528689	305756	경기 수원
+Delhi Curry Bucheon Station Branch	f50	548381	278409	경기 부천
+Delhi Dhaba	f70	526689	300232	경기 수원
+Deli	f78	555331	300356	서울 중구
+Deli Amador 델리 아마도르	f70	551388	303545	서울 강남구
+Deli Bag	f90	549558	301934	서울 서초구
+Deli News	c72	552971	296713	서울 용산구
+Deli News 용산전자랜드	f70	553306	295989	서울 용산구
+Deli-nosh 델리노쉬	f80	557716	297196	서울 종로구
+Deli35	c60	558824	301003	서울 종로구
+DeliSky	f70	544707	244794	인천 중구
+Delica-Hans	f70	124847	241058	제주 서귀포
+Delica-Hans	f70	556554	298064	서울 중구
+Delicate Macaron	f60	315355	506277	부산 부산진구
+Delicato	f90	560715	272729	경기 김포
+Delice	f70	554723	281925	서울 강서구
+Delice party & catering	f50	549652	301427	서울 서초구
+Delicious Art	c70	556129	298692	서울 중구
+Delicious Sushi	f80	576262	487290	강원 강릉
+Delight Music Bar	f80	315429	506718	부산 부산진구
+Delightful Moment	f70	540697	298061	경기 과천
+Delizia	f60	124117	242434	제주 서귀포
+Della Bottega	f80	546417	310683	서울 강남구
+Dello Chef	f80	549761	277831	경기 부천
+Delluga	c50	551242	294715	서울 영등포구
+Delphic	c70	558119	298718	서울 종로구
+Demain	c70	563880	283931	경기 고양
+Demitasse	f50	565979	324385	경기 남양주
+Democracy Coffee	c70	572405	330870	경기 남양주
+Democracy Park	s80	311097	502769	부산 동구
+Demog	c90	382310	474578	경북 경산
+Demoiselle	c50	553523	298867	서울 용산구
+Den	c50	320418	281835	광주 광산구
+Den Hookah Bar	f80	553366	299118	서울 용산구
+Denbasta Cho-eup	h70	318154	504768	부산 부산진구
+Denbong Mountain	s50	508361	396084	충북 충주
+Deneb	f50	384116	520771	경북 경주
+Deneve 드네브	c80	568863	278106	경기 고양
+Dengue Fever	f90	313705	510232	부산 남구
+Denjo	f80	315473	511994	부산 수영구
+Denken	c50	577209	488131	강원 강릉
+Denken	c90	579488	491846	강원 강릉
+Dennis Taco	f70	548663	314880	서울 송파구
+Denny's Pizza	f70	554363	298415	서울 용산구
+Dense Coffee	c90	553346	312019	서울 강동구
+Density coffee	c90	552303	304692	서울 강남구
+Dentsply Sirona Korea	s70	548709	311855	서울 송파구
+Denver	c70	386781	459249	대구 중구
+Denver's PUB	f60	556074	296377	서울 중구
+Deobaendeu	f60	566404	276529	경기 고양
+Deogamsan	s60	474722	293639	아산
+Deogamsan Mountain	s70	506380	311705	경기 평택
+Deogyusan National Park	s50	272201	374920	전남 여수
+Deogyusan National Park	s70	386548	374352	
+Deokbongsan	s50	471362	288222	
+Deokgogae	s60	468250	318278	세종 연기
+Deokgogae	s60	503611	373888	충북 충주
+Deokgogae	s70	499278	472306	
+Deokjisan	s40	506101	293540	경기 평택
+Deokmi atelier	f70	315647	512067	부산 수영구
+Deokmiatelier	f80	313528	508444	부산 남구
+Deoksaesan	s50	621638	418612	
+Deoksugung Coffee	c70	556798	296950	서울 중구
+Deoksugung Lotte Castle	s50	556363	297029	서울 중구
+Deoksugung Palace	s70	137328	246948	서울 중원구
+Deoksungsan	s70	467262	261877	충남 예산
+Deombawisan	s60	547167	354638	경기 양평
+Deomdeom Coffee Bar	f70	386957	449660	대구 달서구
+Deowayo	f50	559254	305305	서울 동대문구
+Departure	t8x	472159	349580	충북 청주
+Depato	m70	556285	298446	서울 중구
+Depot Seoul	f70	554404	305015	서울 성동구
+Dept en	c70	556269	292853	서울 서대문구
+Der Mond 데어몬트 플라워스튜디오	m50	571271	290533	경기 고양
+Des idées	f70	387270	464082	대구 수성구
+Descale Coffee	f90	567707	277873	경기 고양
+Design H	m50	317701	409728	경남 진주
+Design Hotel Daniel Campanella	h70	563743	302577	서울 강북구
+Design Skin	m70	554536	322401	경기 하남
+Designerly Cafe	c90	548501	292413	서울 관악구
+Designshower.com	s80	555490	290093	서울 마포구
+Dessert 39	c60	500953	326141	경기 안성
+Dessert 39	f50	450302	324822	세종 연기
+Dessert 39	f70	525924	304514	경기 수원
+Dessert 39	f70	534487	273758	경기 시흥
+Dessert 39	f70	538401	296217	경기 안양
+Dessert 39	f70	549365	299259	서울 서초구
+Dessert 39	f70	550260	276170	경기 부천
+Dessert 39	f70	566421	274874	경기 고양
+Dessert 39	f72	433359	341181	대전 중구
+Dessert 39	f73	554543	297189	서울 용산구
+Dessert 39	f73	557097	291605	서울 서대문구
+Dessert 39	f74	554468	294791	서울 마포구
+Dessert Lab	f60	556247	298398	서울 중구
+Dessert Lab 호두	f60	532113	311034	경기 용인
+Dessert Line-Up	f60	559499	299200	서울 성북구
+Dessert Merlion Singapore Cafe	f90	555551	292460	서울 마포구
+Dessert Roy	f80	552731	303490	서울 강남구
+Dessert Table	f50	536615	310541	경기 성남
+Dessert-L	f70	384048	471209	대구 수성구
+Dessert. 39	f70	532252	309553	경기 용인
+Dessert.39	f72	552004	292982	서울 영등포구
+Dessert.39	f80	552759	287161	서울 양천구
+Dessert.39	f80	561763	308249	서울 중랑구
+Dessert39	f70	430261	333399	대전 서구
+Dessert39	f72	435961	337852	대전 서구
+Dessert39	f72	537671	311227	경기 성남
+Dessert39	f82	538711	312214	경기 성남
+Dessertist	f90	551064	310764	서울 송파구
+Dessin Planet 데생플래닛	s80	555905	292208	서울 마포구
+Destellar Coffee 드스텔라	c92	283320	441119	경남 통영
+Destellar Coffee 드스텔라	c92	285440	443301	경남 통영
+Destiny Beer Lounge Konte	f90	554272	306953	서울 광진구
+Detachment Seoul	f60	552015	302671	서울 강남구
+Detail Bar	f90	528466	301068	경기 수원
+Detective Escape	s50	546945	289770	서울 금천구
+Detox & Dessert Pumpkin	c70	556791	297587	서울 중구
+Deumeleu	c70	309296	504029	부산 영도구
+Deunggeumsan	s60	510445	351417	경기 이천
+Deunggoksan	s60	493815	407821	
+Deureu Cafe	c80	460592	241587	충남 서산
+Deus Coffee	f90	383726	462495	대구 수성구
+Deutsches Haus	f90	553352	300315	서울 용산구
+Deuwigseu	c80	555917	292568	서울 마포구
+Deux Amis	c90	551933	302255	서울 강남구
+Deux Lab	f70	315738	506455	부산 부산진구
+Devastate Hannam	c70	553520	300956	서울 용산구
+Devil's Door	f90	551188	305976	서울 강남구
+Devil's Door Brewery	f70	550488	300901	서울 서초구
+Devilanc 데블랑	f60	353720	531699	울산 남구
+Deviolet	f60	553015	296502	서울 용산구
+DewDrop Coffee	c90	496385	304743	경기 평택
+Deweet	c80	549993	292585	서울 동작구
+Deweet	f90	556149	292466	서울 마포구
+Dewey	c90	557651	289691	서울 마포구
+DoDo Delizioso 도도델리지오조	f50	538276	264275	인천 연수구
+Dobry Den	c70	571500	274070	경기 파주
+Domus Deca	c60	572062	276775	경기 파주
+Donar's Bread & Delicatessen	m82	551483	301598	서울 강남구
+Donar's Bread & Delicatessen	m82	553227	299225	서울 용산구
+Dwell Decafe	f60	565379	287781	경기 고양
+EDIYA COFFEE 롯데마트 주엽점	c70	567277	275588	경기 고양
+ESPACE de Gontran Cherrier	f70	552498	303706	서울 강남구
+Eau de Vie	f90	554609	304942	서울 성동구
+Eco & Deco	c70	553605	297281	서울 용산구
+Edition Denmark	c90	557946	296976	서울 종로구
+El Sabor de Mexico	f90	385665	458875	대구 중구
+Elisha International Dental Clinic	s80	538645	264407	인천 연수구
+Estación Universidad de Corea	t70	559057	303660	서울 성북구
+Etoile Flower & Dessert Cafe	f80	315619	511556	부산 수영구
+Falbalas De Coco	f70	552684	303799	서울 강남구
+Flor Del Mar	c50	433878	334386	대전 유성구
+Focaccia Della Strada	f70	553125	297094	서울 용산구
+Forest Dessert Cafe	f70	554762	304222	서울 성동구
+Franklin’s Deli	f90	556240	292559	서울 마포구
+Galleria Department Store	m80	435204	337811	대전 서구
+Gare de Cheorwon	t70	627680	319701	강원 철원
+Gare de Jipyeong	t70	547650	362968	경기 양평
+Gare de Jipyeong	t70	548222	359457	경기 양평
+German Cafe der Stuhl	c90	556953	293183	서울 마포구
+Gimpo Degot Sagori Korea	m60	565325	258052	경기 김포
+Goatt Deli	f70	551416	289297	서울 영등포구
+Goatt Deli	f70	558007	296822	서울 종로구
+Goseong Casa del Aya Pension	h90	626841	455590	강원 고성
+Goutte de cafe	c90	548911	279006	경기 부천
+Grain De Beaute Jeju	m90	148631	248739	제주 서귀포
+Grand Deli	f90	550914	306084	서울 강남구
+Grape Lab. Sustainable Design Lab	m60	553505	300505	서울 용산구
+Grill Demiglace	f90	556001	299114	서울 중구
+Guesthouse Dear Moon	h80	309839	502692	부산 중구
+Han's Deli	f50	386951	459556	대구 중구
+Han's Deli	f50	544299	516390	강원 삼척
+Han's Deli	f52	572772	305952	경기 의정부
+Han's Deli	f52	574009	304873	경기 의정부
+Han's Deli	f60	500753	327023	경기 안성
+Han's Deli	f70	384273	521241	경북 경주
+Hans Deli	f50	279156	238408	전남 목포
+Hans Deli	f60	482475	462415	경북 영주
+Hans Deli	f70	323062	508718	부산 금정구
+Hans Deli	f70	428145	291132	충남 부여
+Hans Deli	f90	552281	511385	강원 동해
+Haus Coffee Dessert	c70	555685	300400	서울 중구
+Heritage Design Hotel	h70	310048	492884	부산 강서구
+Hey Dew	c70	552292	276714	경기 부천
+Hotel De And You	f70	552615	304086	서울 강남구
+Hotel Delight	h70	551506	310918	서울 송파구
+Hotel Denim Seoul	h90	547614	304661	서울 서초구
+Hotel The Designers	h70	550699	305549	서울 강남구
+Hotel The Designers	h80	545106	270713	인천 남동구
+Hotel The Designers Dongdaemun	h90	556367	300562	서울 중구
+Hotel The Designers Hongdae	h80	555199	291762	서울 마포구
+Hotel The Designers Kondae	h80	555863	307656	서울 광진구
+Hotel the Designers	h74	556913	298928	서울 종로구
+Hotel the Designers Seoul Station	h90	554556	297159	서울 용산구
+House of Shinsegae Dessert Salon	f70	556082	298044	서울 중구
+Hyundai Department Store	m90	464345	342603	충북 청주
+Hyundai Department Store	m90	555600	293580	서울 마포구
+Hyundai Department Store Rooftop	m70	352163	543136	울산 동구
+ID dental clinic	s60	551745	302084	서울 강남구
+Il re del gelato	f50	556857	300776	서울 중구
+In Depth Drink Shop	c90	321872	508736	부산 금정구
+In Dessert	f70	323003	508566	부산 금정구
+Incheon Departures K	t50	545321	244231	인천 중구
+International Departures	t70	150635	249279	제주 여수
+JB Design Hotel	h90	316173	515807	부산 해운대구
+JL Dessert Bar	f90	553383	300578	서울 용산구
+JOUR DES CREPE	f70	554707	304090	서울 성동구
+Jas De Bouffan	c70	151259	270984	제주
+Jeju Deokgu	f70	546991	314941	경기 성남
+Jeju Domestic Departure Gate 2	t70	150644	249354	제주 여수
+Jeongol Tteokbokki Deokmiga	f80	555820	294589	서울 마포구
+Jeonju Hanok Demisaem 1937	h50	381500	315394	전북 전주
+Johncook Deli Meats	f70	529019	305032	경기 수원
+Johncook Deli Meats	f70	554149	305683	서울 성동구
+Josun Deli	f70	315601	515395	부산 해운대구
+Jour de joie	m80	520167	307124	경기 화성
+KFC 주엽역점	f80	567013	276052	경기 고양
+Kim Deok Kyu's Bakery	f70	324087	486596	경남 김해
+Kitchen De Matine	f80	538481	312359	경기 성남
+Korea Deajon	f72	434455	334968	대전 유성구
+Korea Deajon	f72	436076	334589	대전 유성구
+Korean Desert Cafe Sulmaehwa	f50	555801	297766	서울 중구
+Korean Dessert Cafe SULBING	f70	151392	252545	제주 서귀포
+Korean Dessert Café Sulbing	f90	316215	515983	부산 해운대구
+Kreat design lab	s60	549400	299052	서울 서초구
+LE PARC salon de fleur	m50	557625	297922	서울 종로구
+LOTTE Department Store Ulsan	m70	353862	533871	울산 남구
+LOTTE FRESH&DELI	m70	520953	310064	경기 화성
+La Casa del Mexicano	f90	508077	305143	경기 평택
+La Casa del Sol	h70	310800	501690	부산 중구
+La Cave de Vinessen	m90	551483	301598	서울 강남구
+La Cuisine De Maman	f80	383542	457858	대구 남구
+La Detente	f50	539729	296615	경기 안양
+La Figlia del Presidente	f50	317394	512846	부산 해운대구
+La Lune De Paris	f70	520764	306089	경기 화성
+La Main de Chef	f90	549044	303303	서울 강남구
+La Terrasse De Paris	c72	565455	277249	경기 고양
+La Terrasse De Paris	c72	566837	275125	경기 고양
+Lac De Miel	c90	516675	310356	경기 화성
+Lavi De Atlan Hotel 2	h90	316082	516099	부산 해운대구
+Le Jardin de Cafe	c60	563667	321400	경기 남양주
+Le Pain de Paris & brunch haus	c70	528659	301412	경기 수원
+Le Site Pigeon de Pharmacie	m60	552112	302205	서울 강남구
+Le Vin De Jiu -르방드지우	f52	549819	299882	서울 서초구
+Le Vin De Jiu -르방드지우	f62	551483	301598	서울 강남구
+Le grand palais de Gova&son	c60	382532	462080	대구 수성구
+Le plat de Sur	m50	539278	263281	인천 연수구
+Le rêve de bébé -르헤브드베베	f70	527965	315843	경기 용인
+Lee Design Hotel	h50	527235	315033	경기 용인
+Lee's Deli	f90	536118	310462	경기 성남
+Librería de oldfine	m70	556529	299528	서울 중구
+Line de hannam	f90	553820	300091	서울 용산구
+Little Detroit	f70	533383	392923	강원 원주
+Lotte Department Store	m60	315692	505680	부산 부산진구
+Lotte Department Store	m90	544327	270084	인천 미추홀구
+Lotte Department Store Gwangbok	m70	309818	503664	부산 중구
+Lotte Department Store Nowon	m80	565515	306108	서울 노원구
+Low Deep Being Still	c60	314363	292194	광주 동구
+Lucy de Flower	m60	554572	287602	서울 양천구
+Lumiere de ilsan	s80	565989	275478	경기 고양
+Lundi de off	c52	279200	238518	전남 목포
+Lundi de off	c52	279935	237097	전남 목포
+L‘Art De La Vie	h70	515990	346828	경기 이천
+MAISON de gigi	c70	555023	291246	서울 마포구
+Mafia Dessert	f70	553553	298843	서울 용산구
+Maha Coffee & Dessert	c70	434557	329235	대전 유성구
+Maison De Amy	c70	560582	282900	경기 고양
+Maison De Avecel	c80	558382	300513	서울 종로구
+Maison De Cake	f60	532360	282201	경기 안산
+Maison De Dawl	f70	323846	509116	부산 금정구
+Maison De Paris	f70	557227	298984	서울 종로구
+Maison De Paris Express	f70	552585	292783	서울 영등포구
+Maison De Petit Four	f70	554123	306563	서울 광진구
+Maison De Saucisson	c70	558335	297070	서울 종로구
+Maison de Compagnon	f90	549389	300736	서울 서초구
+Maison de Fraisier	c70	553809	309387	서울 광진구
+Maison de Jeju Villa	h80	135690	218155	제주
+Maison de Lamb	f60	551957	303745	서울 강남구
+Maison de Margarett	f70	554476	305184	서울 성동구
+Maison de Objet	f60	305940	298499	전남 화순
+Maison de Rouge	f72	559035	301347	서울 성북구
+Maison de Rouge	f72	559096	301922	서울 성북구
+Maison de Thomas Rhee	h50	548986	303153	서울 서초구
+Maison de ZOÉ	f82	550873	305982	서울 강남구
+Maison de Zoe	f80	552332	304900	서울 강남구
+Maison de petite Four	f80	149235	254358	제주 서귀포
+Maison des Vins by Evan Kim	f60	538762	266786	인천 연수구
+Malddong Doughnut Dessert Town	f80	573030	270450	경기 파주
+Mango Ray Philippines Dessert Cafe	c70	143659	292072	제주 서귀포
+Maxim’s De Paris	c80	309453	503905	부산 영도구
+Miel de Sehwa	c90	152450	286188	제주
+Million Dessert Cafe	c70	499387	308903	경기 평택
+Mirae Dental Clinic	s80	552368	313406	서울 강동구
+Mmm Dessert	f70	548145	279500	경기 부천
+Monk’s Deli	f80	554355	298737	서울 용산구
+Monk’s Deli	f80	556921	292533	서울 마포구
+Montbell de foret	s90	569044	275414	경기 고양
+Monte del Pino	c90	564679	265559	경기 김포
+More Dessert	c70	508008	305246	경기 평택
+Mound De Apartment	f60	434920	337363	대전 서구
+Muju Deokyusan Ski Resort	h70	388898	374518	전북 무주
+Muraille de Séoul	s70	559558	298116	서울 종로구
+Murmur de Gusto	f90	558610	303069	서울 성북구
+Musée De Orsay	c50	550906	296135	서울 동작구
+Musée de parfum 뮤제드파팡	s70	549517	298953	서울 서초구
+Near and dear	c80	406405	538357	경북 포항
+Near&Dear	c70	621044	458790	강원 속초
+New Delhi Indian Restaurant	f90	552753	303067	서울 강남구
+Nogsen deuleomtong	f70	315579	505485	부산 부산진구
+Not Only Coffee Urban Deli	f80	382446	461867	대구 수성구
+O'picnic Dessert	f80	552103	301415	서울 강남구
+O-Some Deli	f70	552907	296714	서울 용산구
+Ocean View Deokpo	s70	291155	471082	경남 거제
+One Degree North	f70	557099	298096	서울 종로구
+One Degree North	f90	551674	303743	서울 강남구
+Over Deep	c70	556469	292291	서울 마포구
+PALAZZO DEL FREDDO	f72	556748	296873	서울 중구
+PRESSO Coffee Designer	c70	549567	302035	서울 서초구
+Pain De Echo	f70	554229	304905	서울 성동구
+Pain De Mie	f70	556121	304093	서울 성동구
+Pain De Sucre	f60	476914	292585	충남 아산
+Pain De Écho	f80	554269	305415	서울 성동구
+Pajama Deli	c70	554366	296267	서울 용산구
+Palais de Chine	f90	555995	297961	서울 중구
+Palazzo Del Freddo	f70	395627	456429	대구 북구
+Palazzo Del Freddo	f72	554041	297342	서울 용산구
+Palazzo del Freddo	f70	551168	305847	서울 강남구
+Palazzo del Freddo	f84	556064	298112	서울 중구
+Palazzo del Freddo	f92	556895	300995	서울 중구
+Palazzo del freddo	f60	314910	511492	부산 수영구
+Pale De CZ	h92	316020	516656	부산 해운대구
+Panier de M.mooni	c80	552676	303970	서울 강남구
+Paolo De Maria	f70	557269	293692	서울 서대문구
+Parc De Mignon 파크드미뇽	m70	547569	314125	경기 성남
+Parc d'attractions de Ttukseom	s70	553167	306667	서울 광진구
+Philippines Dessert Cafe	c50	558255	298694	서울 종로구
+Pizzeria Del Ruscello	f70	547940	304225	서울 서초구
+Pizzeria Del Sol	f70	448637	325008	세종 공주
+Plea de Blanc	h80	316089	516688	부산 해운대구
+Plein De Bonheur Flower School	m80	552050	305518	서울 강남구
+Premium Dessert Cafe Blossom	c50	551360	305984	서울 강남구
+QVC Deals	c70	547850	286401	서울 금천구
+Que de Pain	f70	438668	330873	대전 유성구
+ROI de PASTRY	f70	548228	301620	서울 서초구
+Raison D'etre	m70	550424	300436	서울 서초구
+Raison D’etre	f70	557049	297895	서울 종로구
+Raison d’Etre	f70	553730	300130	서울 용산구
+Ramada Deli	h70	151903	251829	제주 서귀포
+Raon Coffee and Dessert	c80	544498	270389	인천 남동구
+Rein Deer	c60	461610	342151	충북 청주
+Restaurant Dexter	f90	552318	304655	서울 강남구
+Rue De Paris Bake House	f70	551884	290644	서울 영등포구
+Rue de Cafe	c60	562827	307413	서울 노원구
+Rue de cafe 뤼드카페	c80	524324	257571	경기 안산
+Ruelle De Paris	f70	550616	303232	서울 강남구
+SALON DE NOMAD	h70	585603	366085	강원 춘천
+SALON de MIN	f80	555157	292088	서울 마포구
+SALT HOUSE DELI	f70	550345	304148	서울 강남구
+SAY Department Store	m80	432094	340894	대전 중구
+Salon De Coffee	c70	527308	294251	경기 수원
+Salon De Hao Sum	f70	550489	300428	서울 서초구
+Salon De Hao Sum	f70	552653	287498	서울 양천구
+Salon De Joi	f60	434545	330166	대전 유성구
+Salon De Mobydick	f70	551752	302969	서울 강남구
+Salon De R.Lux	m70	554285	305732	서울 성동구
+Salon de 5ive	c50	550583	303447	서울 강남구
+Salon de Ailey	f90	552907	301899	서울 강남구
+Salon de Anchovy	f70	550935	308482	서울 송파구
+Salon de Bonheur	c90	323030	508399	부산 금정구
+Salon de CoCo	f60	386789	459824	대구 중구
+Salon de H	s52	552128	304832	서울 강남구
+Salon de Hao'sum	f70	554451	304368	서울 성동구
+Salon de Lavant	c90	145775	234907	제주
+Salon de Moon Garden 살롱드문가든	c70	124671	256419	제주 서귀포
+Salon de Noir	f90	548892	300801	서울 서초구
+Salon de SIGNIEL	f90	316003	516968	부산 해운대구
+Salon de Tangza	h90	152211	286105	제주
+Salon delicious	m60	556890	297701	서울 중구
+Salt House Deli	f70	528797	299274	경기 수원
+Salt House Deli	f70	554462	305137	서울 성동구
+Seoul Zip 서울집 주엽역점	f70	567055	276163	경기 고양
+Shinsegae Gwangju Department Store	m90	316046	288254	광주 서구
+Six Gallery at Comme des Garçons	s70	553820	300165	서울 용산구
+Sky Rabbit Coffee and Desert	c90	555477	292236	서울 마포구
+Stade de la Coupe du monde	s70	556998	289888	서울 마포구
+Stadio del salto di Alpensia	s70	566277	468137	강원 평창
+Stay Dearmoon	h70	309805	503112	부산 중구
+Sulbing Korean Dessert Cafe	c70	499223	308945	경기 평택
+TERRES DE CAFÉ	c70	552524	303720	서울 강남구
+THE LION'S DEN	f72	552564	304073	서울 강남구
+TOUR de CAFÉ	c80	555775	292501	서울 마포구
+TOUR de Cafe	c50	555922	297958	서울 중구
+Taco de Burro	f70	552615	299754	서울 용산구
+Talon de cafe	f70	552572	305049	서울 강남구
+Tapa Del Dia	f70	548434	298441	서울 서초구
+Tbh Department Store In Seoul	m70	554100	306111	서울 성동구
+Templo de Haeinsa	s70	315995	515754	부산 해운대구
+Texas de Brazil	f90	550393	300647	서울 서초구
+The Deli	f70	555503	311048	서울 광진구
+The Deli	f70	556648	300439	서울 중구
+The Devil Wears Prada 2 Showroom	m70	554409	305446	서울 성동구
+The Lion’s Den	f72	553418	300864	서울 용산구
+The Plate Dessert	f50	552610	302881	서울 강남구
+Theatre des Lumieres	s80	555535	311040	서울 광진구
+Tous Tous Deli + Cafe	c70	555843	285433	서울 강서구
+Tradiup By The Designers	h70	557314	298835	서울 종로구
+Tripitaka Koreana Depository	s70	380172	409873	경남 합천
+Two Plus Deungsim	f80	556862	297743	서울 중구
+Two Ppul Deungsim Godam	f80	551026	305836	서울 강남구
+Ul de&Ice cream	c70	552927	296506	서울 용산구
+Upenn Barun Dental Clinic	s90	551208	308428	서울 송파구
+VEZZLY Bakery & Deli	f70	552735	302756	서울 강남구
+VEZZLY Bakery&Deli	f70	553882	312448	서울 강동구
+VIBRATE:Lotte department	m70	315481	291203	광주 동구
+Villa De Chalottle Cafe	c70	150627	249271	제주 여수
+Villa De La Vino	f90	553356	299146	서울 용산구
+Villa De Spicy	f60	528496	305766	경기 수원
+Villa De Spicy	f90	316981	512818	부산 해운대구
+Villa de Aya	h80	626879	455617	강원 고성
+Villa de Charlotte	c70	555864	280246	서울 강서구
+Villa de Mory	h90	385558	460580	대구 중구
+Villa de charlotte	f70	548043	301315	서울 서초구
+Villa del Corea	m70	551483	301598	서울 강남구
+Villa del Corea	m70	559698	299675	서울 종로구
+WOLF'S DEN	f70	540079	310712	경기 성남
+Wouf's Den	f70	540031	310729	경기 성남
+Yongin SR Design Hotel	h70	523489	320651	경기 용인
+bouquet de pain	f70	552398	303735	서울 강남구
+cafe de nata	f80	558603	303052	서울 성북구
+cafe de specialtea's	c70	556573	280160	서울 강서구
+café de AMAPOLA deli	f70	550834	303729	서울 강남구
+café de Comics	m70	555361	292218	서울 마포구
+de Ballon	c90	581231	286726	경기 파주
+de Clé	f70	551032	301891	서울 서초구
+dear.daughter	f70	523507	315702	경기 용인
+dear.moon cafe	c80	525175	340265	경기 이천
+deca	c76	551174	305373	서울 강남구
+decent study cafe & book 디센트 스터디카페	c50	386105	459943	대구 중구
+deep dive	c70	387125	459397	대구 중구
+deepgreen	c70	529539	301032	경기 수원
+deepin	f93	556573	301720	서울 중구
+default value	c90	556617	292735	서울 마포구
+dejavuroastery	c70	575244	487496	강원 강릉
+del gelateria	f60	549041	299344	서울 서초구
+del mundo	c70	555049	292085	서울 마포구
+del tren	c70	557160	273615	인천 계양구
+deldia	c80	308926	503892	부산 영도구
+delight	m72	552379	305431	서울 강남구
+dessert	f73	548192	298380	서울 서초구
+dessert.39	f82	553806	298699	서울 용산구
+deulggae	f50	381363	312282	전북 전주
+deux FEMMES	c70	317716	480946	경남 김해
+devantleparc	f80	550621	272475	인천 부평구
+devastate	c70	552608	304479	서울 강남구
+korean desert	f50	386852	459679	대구 중구
+korean dessert cafe sulbing	f70	313450	509174	부산 남구
+magnolia design cafe	c70	553261	299061	서울 용산구
+maison de ALOHA	m50	555600	292845	서울 마포구
+maison de petite four	f70	148366	247815	제주 서귀포
+mansion de nuance-맨션 드 뉘앙스	c60	579797	395541	서울 용산구
+salon de the papillon 파피용 살롱 드 떼	c60	132594	283664	제주 서귀포
+verrine de repère	f70	528795	306006	경기 수원
+villa de spicy	f70	550316	300438	서울 서초구
+강선마을 19단지 우성아파트	s70	566644	276016	경기 고양
+공주 우성낚시터 캠핑장	h80	447303	308630	충남 공주
+관북	f70	557176	298100	서울 종로구
+광교카페 소풍	c60	529401	305557	경기 수원
+구미3공단 부영아파트	s50	407974	441506	경북 칠곡
+그린네 은쟁반	f70	548588	303672	서울 강남구
+그린바스켓 Delivery	m50	550537	300744	서울 강남구
+금릉떡볶이	f50	575538	276887	경기 파주
+금릉씨푸드	f40	264000	277180	전남 강진
+금릉역	t92	575061	276598	경기 파주
+금릉포구횟집	f90	139031	222870	제주
+금정역 Delimanjoo	f80	537282	294321	경기 안양
+긴자료코 주엽점	f70	567150	275897	경기 고양
+더 레이크 시티 부영 6단지 아파트	s40	516802	311690	경기 화성
+더리터 시청 부영 빌딩점	f60	556164	297507	서울 중구
+던킨도너츠 주엽롯데마트	f80	567333	275533	경기 고양
+델리 Deli	f70	148568	248176	제주 서귀포
+델리카트슨 한남 delicatessen hannam	f90	553595	299924	서울 용산구
+델픽 Delphic Shop	c80	551502	301649	서울 강남구
+동두천 부영아파트 5단지	h80	589768	305515	경기 동두천
+두두 deuxdeux	f90	554506	312428	서울 강동구
+듀블럭 Dewblock	c80	554810	310911	서울 광진구
+드 코르티나 De Cortina	f70	457344	450231	경북 안동
+드므 DEMUE	f90	556548	299143	서울 중구
+드므 Demue 부산	f90	315544	506763	부산 부산진구
+드밍 De Ming	f70	442399	338928	대전 유성구
+디싸이시브모먼트 DecisiveMoment	f80	556869	293063	서울 마포구
+디어모먼츠 dear moments	f70	353619	528913	울산 남구
+디어스치과 Dears dental clinic	s70	555057	314349	서울 강동구
+디어쥬 dear	m50	544990	516500	강원 삼척
+디어탭룸 Deer Taproom	f80	534775	392730	강원 원주
+디테라스 De Terrace	f50	296060	352375	전남 순천
+디파스타 de pasta	f70	543011	312952	경기 성남
+롤팽드파리 Rollpain De Paris	f70	325431	486630	경남 김해
+머슬데몬-Muscle Demon	m90	572724	319235	경기 남양주
+멘동	f50	549520	295670	서울 동작구
+명일 우성아파트	s50	555206	315185	서울 강동구
+목련마을 7단지 우성아파트	s60	538536	295645	경기 안양
+몽티죠 Coffee Dessert	c70	151461	253277	제주 서귀포
+무한조개오산점 4층	m90	514639	307776	경기 오산
+문래 소풍	f70	551425	289222	서울 영등포구
+미스사이공 주엽점	f60	567014	276216	경기 고양
+백동 소풍가는길	f80	340452	514465	경남 양산
+버벅이네	f70	410623	442065	경북 구미
+베이커리카페 드파르 dephare	f50	525236	291988	경기 화성
+베즐리 VEZZLY Bakery&Deli	f70	560874	303014	서울 성북구
+부여 관북리백제유적	s60	428445	291174	충남 부여
+부영 6차 아파트 관리사무소	m40	326083	486353	경남 김해
+부영 담양식 참숯불갈비	f70	313582	289461	광주 남구
+부영 모텔	h70	588228	372800	강원 춘천
+부영 보신탕	f72	538230	297637	경기 의왕
+부영 한우	f60	368714	534086	경북 경주
+부영1단지아파트	s50	409381	443983	경북 구미
+부영가든	f80	296222	348988	전남 순천
+부영각	f70	554253	293947	서울 마포구
+부영골	f60	480332	315332	충남 천안
+부영공원	s40	549607	270999	인천 부평구
+부영그린타운3차	s50	553658	288200	서울 양천구
+부영농원	m70	511743	366716	충북 음성
+부영도가니탕	f90	558717	298265	서울 종로구
+부영뒷고기	f80	399421	535078	경북 포항
+부영등	f70	547855	288918	서울 금천구
+부영떡방앗간	f80	313823	498063	부산 사상구
+부영마트	m70	280934	243562	전남 목포
+부영백숙	f60	379691	454827	대구 달서구
+부영벽산아파트	s60	325731	508918	부산 금정구
+부영보신탕	f52	538825	298315	경기 안양
+부영보쌈	f80	322840	488363	경남 김해
+부영선지국	f90	545856	264733	인천 미추홀구
+부영숯불갈비	f50	558180	304351	서울 동대문구
+부영숯불갈비	f70	554723	304422	서울 성동구
+부영식당	f50	273187	372276	전남 여수
+부영식당	f50	295711	278144	나주
+부영식당	f50	482281	462530	경북 영주
+부영식당	f50	598293	381786	춘천
+부영식당	f70	316698	289168	광주 북구
+부영식당	f90	309598	502276	부산 중구
+부영식육식당	f80	304576	283818	전남 나주
+부영아파트	h50	419379	308752	충남 논산
+부영아파트	h60	561108	315784	경기 남양주
+부영아파트	s50	500282	308592	경기 평택
+부영아파트 9블럭	s50	618864	458416	강원 속초
+부영연탄생구이	f60	618868	458094	강원 속초
+부영정육식당	f90	553648	307026	서울 광진구
+부영종합상가	m50	553968	322604	경기 하남
+부영통닭	f80	295071	352868	전남 순천
+부영하이퍼마트	m40	478666	295965	충남 아산
+부영현장식당	f60	403222	536501	경북 포항
+블렌디스튜디오 Baking Class & Dessert	f70	548319	304462	서울 강남구
+빌라드네이쳐villa De Nature	c62	394892	299513	전북 익산
+빌라드네이쳐villa De Nature	c72	395249	299418	전북 익산
+빌라드하노이 Villa de Hanoi	f90	529448	305505	경기 수원
+빛의 벙커 Bunker des Lumières	s90	377735	319257	경기 고양
+사당동 우성3단지	h60	549078	297440	서울 동작구
+사슴책방 DeerBookShop	m80	149583	265813	제주
+살롱드도화 Salon De Dohwa	c80	553813	294682	서울 마포구
+삼립식품 대리점	m70	610119	336161	경기 용인
+삼립식품 빚은 인천공항 에어사이드점	f70	544930	245240	인천 중구
+삼립식품 속리산휴게소	f90	444776	386916	충북 보은
+샐러디 주엽역점	f90	566902	276291	경기 고양
+샤르망드도사-Charmant de dosa	c50	621136	458944	강원 속초
+설빙 Korean Desert Cafe	f50	498726	393591	충북 충주
+소풍	c40	546998	330637	경기 광주
+소풍	c70	518331	420597	충북 제천
+소풍	c70	549067	271197	인천 부평구
+소풍	c70	568747	349721	경기 가평
+소풍	f60	559996	282612	경기 고양
+소풍	f70	263553	426420	경남 통영
+소풍	f70	310922	282085	광주 서구
+소풍	f70	501323	482522	경북 봉화
+소풍	f70	511028	315238	경기 용인
+소풍	f70	527150	314879	경기 용인
+소풍	f70	544043	312937	경기 성남
+소풍	f70	550129	305273	서울 강남구
+소풍	f70	550364	305206	서울 강남구
+소풍	f70	555107	309132	서울 광진구
+소풍	f70	555841	292331	서울 마포구
+소풍	f70	573456	329407	경기 남양주
+소풍	f70	586947	484461	강원 강릉
+소풍	f80	383350	307516	전북 전주
+소풍	f80	525579	306390	경기 수원
+소풍	f80	549756	303292	서울 강남구
+소풍	f80	557952	297217	서울 종로구
+소풍	f90	552178	303805	서울 강남구
+소풍 So,Poong	c70	555724	332829	경기 양평
+소풍 곤드레밥	f80	538540	283837	경기 시흥
+소풍 수제초밥전문점	f70	414996	430804	경북 구미
+소풍 캠핑장	h70	513351	320583	경기 용인
+소풍 펜션 캠핑	h50	475640	229800	충남 태안
+소풍 한정식	f50	562353	289198	경기 고양
+소풍가	f70	383160	461723	대구 수성구
+소풍가는 날	f73	547593	303663	서울 서초구
+소풍가는 날	f83	546257	303426	서울 서초구
+소풍가는날	f70	518017	312413	경기 화성
+소풍가는날	f72	553761	289329	서울 영등포구
+소풍가는날	f72	554815	291808	서울 마포구
+소풍가는날 두번째이야기	f70	547946	304811	서울 강남구
+소풍게스트하우스 sopoong-guesthouse	h70	452002	233103	충남 태안
+소풍골뱅이	f80	556512	298974	서울 중구
+소풍김밥	f40	527573	304376	경기 수원
+소풍김밥	f70	556237	292416	서울 마포구
+소풍김밥분식	f70	549190	303142	서울 강남구
+소풍나라김밥	f50	431327	343165	대전 중구
+소풍나레	c80	411789	401943	경북 김천
+소풍농월	c80	587059	278552	경기 파주
+소풍모텔	h60	464408	418676	경북 문경
+소풍모텔	h70	435189	343819	대전 동구
+소풍삼화 역삼본점 최경진	m60	550798	304044	서울 강남구
+소풍수상레저	s70	571009	344686	경기 가평
+소풍앤	m60	587700	373499	강원 춘천
+소풍엔베이킹엔	m70	550180	277492	경기 부천
+소풍을 파는 가게	s80	546176	270413	인천 남동구
+소풍이야기단팥빵	f50	315662	505804	부산 부산진구
+소풍재펜션	h80	526669	244843	인천
+소풍정원 캠핑장	h70	501159	301851	경기 평택
+소풍초밥	f70	415586	443894	경북 구미
+소풍캠핑장	h80	559492	350852	경기 가평
+소풍파스타	f70	539959	293336	경기 안양
+소풍펜션	h50	383616	551682	경북 포항
+소풍펜션	h50	587874	358514	경기 가평
+소풍펜션	h60	515523	334107	경기 용인
+소풍펜션	h60	525639	256372	경기 안산
+소풍흑염소	f80	574633	304251	경기 의정부
+수애싸롱 Salon de 수애	f70	541007	295106	경기 안양
+스타벅스 주엽사거리점	c60	567153	275904	경기 고양
+스타벅스 파주 금릉역점	c80	575217	276598	경기 파주
+슬릭부스트 광교상현점	s80	529804	306984	경기 수원
+시범단지 우성아파트 213동	s60	537946	313401	경기 성남
+신라명과 주엽역점	f70	567163	276273	경기 고양
+씨엘드포레 Ciel De Foret	f70	378848	463351	대구 대구
+아리랑고개 우성아파트	h80	560091	301390	서울 성북구
+아이비스 Pc방 주엽역점	c60	567014	276038	경기 고양
+암뽕수육본가점	f40	377507	530115	경북 경주
+앗싸가오리무침	f70	413053	432996	경북 구미
+앗싸곱창	f52	574674	304523	경기 의정부
+앗싸곱창	f70	541243	313361	경기 성남
+앗싸곱창	f70	565715	303137	서울 도봉구
+앗싸곱창	f72	575142	306950	경기 의정부
+앗싸닭발	f70	545128	265705	인천 남구
+앗싸대패삼겹살	f50	431470	332210	대전 서구
+앗싸떡볶이	f80	547236	262642	인천 중구
+앗싸마늘닭	f50	398465	455233	경북 칠곡
+앗싸복만두	f70	557487	295810	서울 종로구
+앗싸회수산	f50	280476	243346	전남 목포
+오드비 Eau De Vie	f80	480999	310387	충남 천안
+우성 4차	s50	548566	304999	서울 강남구
+우성 식육	f70	310208	502593	부산 중구
+우성 오리탕	f70	312189	286445	광주 서구
+우성8차아파트	s80	486977	312714	충남 천안
+우성9차아파트	s60	548502	305717	서울 강남구
+우성각	f50	548787	295828	서울 관악구
+우성각	f80	548638	305184	서울 강남구
+우성갈비	f70	555320	301122	서울 중구
+우성곱창	f80	316472	498559	부산 사상구
+우성공원묘원	s70	391096	439544	경북 성주
+우성그린마트	m70	552261	283347	서울 양천구
+우성기사식당	f60	318968	406850	경남 진주
+우성닭갈비	f75	586718	375349	강원 춘천
+우성닭갈비	f80	532431	395895	강원 원주
+우성닭갈비	f95	584983	374900	강원 춘천
+우성닭갈비 본점	f82	588728	376360	강원 춘천
+우성닭갈비 본점	m92	587640	375357	강원 춘천
+우성닭갈비 스무숲	f50	587470	373399	강원 춘천
+우성닭갈비 퇴계점	f90	586711	372505	강원 춘천
+우성댓잎	f80	368646	390459	경남 거창
+우성르보아시티	s70	520320	309792	경기 화성
+우성쁘띠오피스텔	s70	548586	301511	서울 서초구
+우성삼계탕	f80	316719	511411	부산 수영구
+우성숯불갈비	f50	551043	308520	서울 송파구
+우성스포츠센터	s70	549229	307834	서울 강남구
+우성식당	f50	298730	247719	전남 무안
+우성식당	f60	316739	516943	부산 해운대구
+우성식당	f60	553496	307634	서울 광진구
+우성식당	f70	548251	690876	경북 울릉
+우성식당	f70	576899	487598	강원 강릉
+우성식당	f80	388025	458602	대구 북구
+우성식당정육점	f50	574282	303519	경기 의정부
+우성식육식당	f50	400789	532917	경북 포항
+우성식육점	f80	455886	470524	경북 안동
+우성아파트	s42	430316	336512	대전 서구
+우성아파트	s8x	547586	303052	서울 서초구
+우성옥	f70	619176	458230	강원 속초
+우성중산타운	s50	381626	311765	전북 전주
+우성천서리막국수	f60	545399	310631	서울 수정구
+우성춘천닭갈비	f60	461591	345155	충북 청주
+우성캐릭터199 아케이드	m70	548652	305202	서울 강남구
+우성해장국	f50	482046	314356	충남 천안
+우성회집	f50	547582	304369	서울 서초구
+웃다리문화촌	s70	506871	300857	경기 평택
+율목공원	s70	546974	263313	인천 중구
+율목동 경아대	s70	547039	263325	인천 중구
+율목서점	m60	542786	299937	경기 과천
+율목커피	c70	548036	298411	서울 서초구
+은쟁반커피	c70	382881	310159	전북 전주
+인후꿈마을 부영2차아파트	s60	382996	316497	전북 전주
+일일공칠 Design shop	m60	554781	286395	서울 양천구
+잠실 우성 아파트	s60	550810	307325	서울 강남구
+정든마을 우성 6차 아파트	s60	536229	312211	경기 성남
+제석봉	s70	333536	372120	
+제석사	s50	382182	482122	경북 경산
+제석사	s60	149452	253016	제주 성남
+제석산	s72	311705	291731	광주 남구
+제석산	s72	311756	290649	광주 남구
+제주 덕수재, Jeju Deoksujae	h70	125879	231236	제주 서귀포
+제주 부영호텔 목욕탕	h90	124179	242268	제주 서귀포
+제천 우성순대	f62	513610	421200	충북 제천
+제천 우성순대	f62	513856	421329	충북 제천
+주엽 연탄갈비	f80	567173	275957	경기 고양
+주엽공원	s70	566746	275938	경기 고양
+주엽플라워	m90	566863	276363	경기 고양
+참치명장 주엽점	f60	567014	276308	경기 고양
+충주 탄금대 소풍카페	c60	498488	390088	충북 충주
+치동천 체육공원	s50	520539	310621	경기 화성
+카페 데님우드 Cafe Denim Wood	c60	566269	337047	경기 남양주
+카페 드 나탈리 Cafe De Natalie	c70	564213	279194	경기 고양
+카페드셀린, cafe De Celine	c60	549222	256828	인천 중구
+코르드블랭크 Corps de blank	c90	550737	280975	경기 부천
+테마파크 소풍	s60	299594	292699	전남 화순
+투다리 금릉점	f60	575220	276785	경기 파주
+투다리 주엽점	f50	567010	276046	경기 고양
+프런트데스크 Front Desk	c80	555698	290262	서울 마포구
+플라워스튜디오 dear, soop	m50	355957	529490	울산 중구
+한스델리 Han's Deli	f70	556257	298488	서울 중구
+한양문고 주엽점	m90	566820	276598	경기 고양
+호텔 더 디자이너스 Hotel The Designers	h80	556981	297695	서울 중구
+홀리혹 Dessercafe Hollyhock	f70	563894	283305	경기 고양
+힐링체험카페 소풍	c50	354085	354256	전북 장수

@@ -1,0 +1,173 @@
+%아라비카	c70	546930	243303
+American Trailer	c70	546374	243288
+Asiana Lounge Incheon Airport	f70	545448	244098
+Bandar Udara Internasional Incheon	t70	546250	243917
+Bandara Incheon Korea Selatan	t70	546808	243330
+Bar T2	f70	548115	242014
+Baskin Robbins	f70	545738	244746
+Bistro Bar La Grillia	f92	545605	244504
+Book Cafe	c7x	545717	244702
+Burger Lab By Lotteria	f70	546789	243468
+Cafe Sapoon Sapoon	c80	546303	243317
+Caffé Pascucci	c70	545725	244740
+Cali Grill	f60	546809	243896
+Capsule Hotel Darakhyu	h92	546909	243438
+Cathay Pacific Lounge	f60	545601	244484
+Chicken & Beer	f82	546653	243428
+Coffee at Works	c80	546801	243723
+Coffee@Works	c73	546954	243482
+Dunkin'	f70	545729	244721
+Dunkin'	f70	547300	243494
+Dunkin’ Donuts	f90	546775	243956
+Entas Duty Free	m60	546483	243259
+Foodies’ Pub Beer & Chips	f80	546754	243588
+Gate 103	t70	545806	244871
+Gate 125	t80	545491	244204
+Gate 247	t80	546515	243263
+Gate 249	t70	546676	243528
+Gate 263	t70	546700	244062
+Gate 36	t80	545024	244615
+Gloria Jean's Coffees	c70	545603	244490
+Go Pizza	f70	546219	243315
+Gong Cha	c70	546314	243323
+Gourmet Bridge	f70	546773	243644
+Hibarin	f80	546752	243586
+Hollys	c72	545579	244443
+Hotel Ora	h90	545410	241795
+Hwangsaengga Kalguksu	f70	546592	243210
+Immigration	t80	546783	243446
+Inchan Airport	t80	545590	244466
+Incheon Ariport	t70	545011	244636
+Incheon Departures K	t50	545321	244231
+Incheon International Airport	t82	545867	244196
+Inchoen Airport	t80	546455	243308
+Jamba Juice	c73	545703	244675
+Jamba Juice	c93	546918	243332
+Jeju Dombe Gomtang	f70	546831	243250
+KAL Prestige Lounge	f82	545617	244555
+KAL Prestige Lounge	f82	546609	243349
+KAL 캐터링 센터	f70	548112	244857
+Kids Zone	s60	545511	244340
+Korea Airline Lounge	f70	545618	244553
+Korea Garden	f80	546745	243570
+Korean Air First Class Lounge	f60	546659	243297
+Korean Air Prestige Class Lounge	f80	546615	243368
+Korean Cuisine Food Capital	f50	545475	244298
+Krispy Kreme Doughnuts	f72	545004	244611
+La Cuisine	f70	548116	242020
+Lotteria	f70	546287	243320
+Lounge.L	f72	546524	243264
+Lounge.L	f72	546742	243522
+Marina Lounge korea	f60	546743	243550
+Medzinárodné letisko Inčchon	t60	546333	243999
+Miler Club	f80	546629	243394
+Oak Berry	c7x	547666	242644
+PASCUCCI	c73	546852	243803
+PHO	f73	546728	243574
+Paris Baguette	f80	546864	243364
+Paris Baguette	f90	545606	244501
+Paris Croissant Cafe	c82	546905	243366
+Paris Croissant Cafe	c92	546687	244067
+Paul Bassett	c70	546804	243232
+Pyeongyang, North Korea	s60	545606	244496
+Quiznos	f54	546744	243584
+Quiznos	f64	545546	244408
+Quiznos	f74	545018	244630
+SNOWFOX	c70	546278	243337
+SPC Lounge	f80	546836	243819
+Saboten	f72	546899	243412
+Shake Shack	f73	546796	243481
+Shake Shack Korea	f80	545851	244164
+South Korea, Seoul Airport	t82	546496	243271
+South Korea, Seoul Airport	t82	546778	243856
+Starbucks	c70	545677	244665
+Starbucks	c90	546587	243258
+StrEAT	f72	546968	243492
+Taco Bell	f72	546659	243429
+The Coffee Bean & Tea Leaf	c70	545806	244885
+The Coffee Bean & Tea Leaf	c70	546928	243462
+The Food House	f80	546319	243312
+The Taco Booth	f70	546814	243902
+The 손수	c50	545663	244618
+Tour Les Jours	f70	547953	244089
+Transfer Lounge	f80	546535	243238
+Travel Mate 트래블메이트	m70	546771	243427
+Tumi 인천공항신라면세점	m50	546712	243520
+Voilá N5	f50	546984	243192
+coffee@works	c73	545740	244769
+sonsoo kimbap	f70	545657	244579
+仁川空港 Incheon Airport	t86	546702	243556
+韓國仁川機場gate124hello Kitty機	t70	545486	244338
+가원 The cafe	c70	546722	243520
+고래사 어묵	f72	546256	243363
+고메브릿지	f70	545580	244499
+공차	c70	545835	242770
+공차	c90	546907	243318
+국수정	f70	546753	243623
+노리터즉석떡볶이	f60	546678	243385
+대한항공 프레스티지 라운지-서편	f60	546615	243356
+던킨도너츠	f70	545448	244241
+던킨도너츠	f80	545729	244721
+두부마을	f70	546878	243372
+떡기리	f70	546678	243331
+롯데리아	f70	545513	244355
+롯데리아	f70	545840	242799
+롯데리아	f70	546863	243362
+롯데리아	f70	547951	244087
+리나스 인천공항점T2	f70	547922	244113
+마티나 라운지	f92	546741	243529
+면세품인도장 탑승동	m70	545584	244466
+면채반	f80	546873	243359
+모리셔스브라운	c70	546912	243307
+무쿄쿠 MUKYOKU 인천공항 T2점	f70	546264	243300
+미소정	f70	546825	243313
+밋볼	f70	546836	243478
+배스킨라빈스	f70	545835	242770
+배스킨라빈스	f70	547043	243210
+버거킹	f50	545766	244794
+버거킹	f70	547840	242501
+버거헌터	f80	545649	244566
+베이징 공항	t60	545800	244862
+별미분식	f70	546794	243297
+불고기브라더스	f70	545679	244656
+빌라드샬롯	f70	546786	243424
+빕스 Express 인천공항입국점	f50	546020	244076
+빚은	f70	545431	244221
+삼성찜닭	f70	546885	243372
+손수반상	f62	545633	244534
+손수헌 인천공항 제2여객터미널점	f70	546861	243366
+쉐이크쉑 인천공항 제2터미널점	f90	546765	243446
+스카이 허브 라운지	f94	545603	244510
+스트릿 제2여객터미널점	f70	546684	244089
+시루케이크 영종	c70	545953	240780
+와이파이도시락	s70	546825	243252
+인 천 별 미 Incheon Fast Food	f70	546748	243600
+인천공항 귀빈실	f70	546689	243264
+인천공항 스카이 허브라운지 여객서편	t70	547941	244076
+인천국제공항	t77	546334	243999
+인천국제공항 Paris Croissant	t70	545670	244626
+인천국제공항 사전투표소	t50	546633	243357
+인천국제공항 제2여객터미널	t80	546743	243445
+자연 by Walkerhill	f72	546872	243323
+자연 인천국제공항점	f70	546923	243316
+전망대	s52	546716	243501
+정관장	m70	546611	243295
+제일제면소	f52	545632	242519
+청라하늘대교	s70	546335	244121
+치맥헌터	f70	546670	243436
+카페 륙 ryook	c90	545872	241173
+카페 집	c50	545120	244683
+커피앳웍스	c72	546729	244038
+커피앳웍스	c72	546801	243398
+크리스피크림도넛 인천공항3층점	f70	547922	244113
+키친오라	f70	545401	241779
+타요 키즈카페	c50	546820	243748
+파리크라상 인천공항 탑승동점	f80	545656	244640
+평화국수	f62	546543	242786
+평화국수	f62	546679	243385
+평화옥	f70	546856	243360
+풍경마루	f80	545462	244269
+한국문화박물관	s90	545584	244490
+한식미담길 교동짬뽕	f90	546856	243322
+핫도그온	f70	545453	244266
+황생가칼국수	f70	546901	243411

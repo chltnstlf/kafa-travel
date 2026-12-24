@@ -1,0 +1,994 @@
+% TENPERCENT	c72	557687	298576	서울 종로구
+1984 그 수육집 칼국수	f70	451885	325263	세종 연기
+2CM	c70	538958	313889	경기 성남
+2Cats	c80	557178	298756	서울 종로구
+2Chef	f90	316641	511724	부산 수영구
+2cafe	f80	552912	311793	서울 송파구
+365 대부도 본 칼국수	f50	520034	264553	경기 안산
+Accom Coffee and Tea Company	c90	519884	307737	경기 화성
+Akbar Tea Korea	c80	550092	277475	경기 부천
+Amas Vin Bubble tea	f80	309889	502979	부산 중구
+Amasvin Bubble Tea	c70	549633	303030	서울 강남구
+Ansan Lotte Cinema Terminal	s90	531758	284605	경기 안산
+Argo Tea	c80	550146	305432	서울 강남구
+Argo Tea Korea	c80	551483	301598	서울 강남구
+Back's Tennis Academy	s70	554915	308581	서울 광진구
+Baekdamsa Temple	s70	612326	420306	강원 인제
+Bar Tea Scent	f90	552670	304162	서울 강남구
+Bean Tea G 204	c70	560205	292943	서울 은평구
+Beer Terrace	f80	550051	302713	서울 강남구
+Beopjusa Temple	s90	454156	383318	충북 보은
+Bigguy's Teppan	f60	550839	306043	서울 강남구
+Bistro & Bar tell me about it	f50	548707	300901	서울 서초구
+Blanc de Tea	c80	555076	291504	서울 마포구
+Blooming Teddy	c50	522363	311494	경기 용인
+Bucheon Technopark Ssangyong 3rd	s70	552305	276752	경기 부천
+Buddhist Temple, Bokjeong	s50	545355	313693	경기 성남
+Bukcheonsa Temple	s70	308196	505041	부산 영도구
+Bulguksa Temple	s70	388911	521104	경북 경주
+Bulkgusa Temple Museum	s70	378860	533320	경북 경주
+Bulkuk Temple-불국사 청운교백운교	s80	378868	533210	경북 경주
+COCORO Tea house	c60	383578	457616	대구 남구
+Cafe Del Tenedor	c90	549152	283099	서울 구로구
+Cafe Tebah	c70	556008	296236	서울 서대문구
+Cafe Terra Lab	c80	529572	299387	경기 수원
+Cafe Terrace	c50	554199	307097	서울 광진구
+Cafe Terrace	c60	349330	474900	경남 밀양
+Cafe Terrace	c70	558449	298213	서울 종로구
+Cafe Terrace	c90	541882	382322	강원 원주
+Cafe Terrace	f40	579910	491460	강원 강릉
+Cafe tee	c80	125177	243776	제주 서귀포
+Casa Busano Terrace	c70	315512	512116	부산 수영구
+Castle Terrace	f90	554732	281880	서울 강서구
+Cheongpyeongsa Temple	s80	597879	381810	춘천
+Chloris Tea & Coffee	c50	464332	342777	충북 청주
+Chloris Tea & Coffee	c70	552188	292567	서울 영등포구
+Chloris Tea & Coffee	c72	551283	305378	서울 강남구
+Chloris Tea & Coffee	c82	550035	303609	서울 강남구
+Chloris Tea Loaf	c60	552470	292597	서울 영등포구
+Chloris Tea Museum	c70	550303	303580	서울 강남구
+Chojun Textile & Quilt Art Museum	s50	555814	298432	서울 중구
+Cisne Tea Room	c80	464675	347475	충북 청주
+Coco Bubble Tea	c80	550459	302412	서울 강남구
+Coffee Bean & Tea Leaf	c76	551980	292821	서울 영등포구
+Coffee Temple Gyeongju	c70	384082	521668	경북 경주
+Coffee Terrace	c40	549719	276189	경기 부천
+Coffee and Tea	c50	547555	304565	서울 서초구
+Cream&Tea Coffee room	c90	293653	354671	전남 순천
+Cucciolo Terrazza	f90	552450	304221	서울 강남구
+DADA Tea House 다다티하우스	c70	538253	273586	인천 남동구
+Daegu FC Team Store	m70	388154	458909	대구 북구
+Daeseungwon Temple	s90	527950	301271	경기 수원
+Dandelion Tea House	c70	523281	313518	경기 용인
+De Tempore	f90	553220	300811	서울 용산구
+De éte Espresso	c70	442286	339170	대전 유성구
+Don’t Tell Mama	f70	552426	304045	서울 강남구
+Double Terrace	f70	539964	309523	경기 성남
+Evure in terrace 에브르 인 테라스	c70	314836	292210	광주 동구
+Ewha Buddhist Temple	s70	557346	298280	서울 종로구
+Express Bus Terminal Station	t70	550636	300465	서울 서초구
+Fire Wood Texas BBQ	f70	498260	297253	경기 평택
+Food Terrace	f50	524249	340089	경기 이천
+GSM Terrace Language Exchange	f90	550786	302376	서울 강남구
+GUE Tech Korea	s60	539796	265096	인천 연수구
+Gakwonsa Temple	s80	483428	319694	충남 천안
+Gala Terrace Cafe	c90	322095	286513	광주 북구
+Garden Terrace	f80	551458	303555	서울 강남구
+Garden Terrace	h70	316132	516814	부산 해운대구
+Goodstay Chowon Tesortel	h60	616558	452847	강원 속초
+Green Carpet Tea Garden	c80	594073	330709	경기 포천
+Green Tea Museum, Jeju	s70	130599	228970	제주 서귀포
+Grenier TEA	c80	313141	508979	부산 남구
+Gs25 불당센트럴점	m70	481027	310849	충남 천안
+Guinsa Temple	s70	503184	448006	충북 단양
+Gyeongju Teddy Bear Museum	s70	385184	527694	경북 경주
+HUIS ten carmine	c90	550917	304388	서울 강남구
+Haeinsa Temple	s72	378437	411272	
+Haeinsa Temple	s72	380116	409805	경남 합천
+Hahoe Teojudaegam	f70	454759	452749	경북 안동
+Happy Teriyaki	f80	507935	305009	경기 평택
+Hare Krishna Temple south korea	s60	552878	300579	서울 용산구
+Hey Tea	c70	552010	302213	서울 강남구
+Hey Tea	c70	556178	298555	서울 중구
+Hey! Tea	c70	332013	518395	부산 해운대구
+Hostel du Temps Passe	h50	556175	298991	서울 중구
+Hotel Brown Dot Hotel Terrace	h70	405353	537612	경북 포항
+Hotel Technovalley	h70	442617	339222	대전 유성구
+Hotel The Blue Terra	h90	618485	460149	강원 속초
+Hotel The Terrace	h60	319136	480161	경남 김해
+Hotel Tops Ten Gangneung -호텔탑스텐강릉	h80	564740	504128	강원 강릉
+Hwaseong Yongjoosa Temple	s60	520951	300780	경기 화성
+Hwaunsa Templestay	s80	525219	316236	경기 용인
+IB Terrace	f50	557329	302344	서울 종로구
+ING Terrace Pub	f90	552644	303649	서울 강남구
+Iho Teue Omyeon	f70	149699	245180	제주
+JH Texas Bar	f90	556878	297953	서울 중구
+JUST TENDONG	f70	528335	301464	경기 수원
+JUST TENDONG	f70	563244	270229	경기 김포
+Jeondeungsa Temple	s60	550450	271220	인천 부평구
+Jeungsimsa Temple	s70	315389	285024	광주 서구
+Jikjisa Temple	s70	411664	400393	경북 김천
+Jingwansa Temple	s80	563830	294647	서울 은평구
+Jlt Dragon Tea	c60	148957	249480	제주 청주
+Joanne Teddy Bear	m60	543677	245836	인천 중구
+Joanne teddy bear	s90	124008	243461	제주 서귀포
+Just Tendong	f80	556279	292521	서울 마포구
+Karen Teppanyaki	f70	309803	503612	부산 중구
+Kirameku Tendon	f80	552733	302737	서울 강남구
+Korean Healthy Tea Cafe	f70	557506	298317	서울 종로구
+Korean Temple Food Center	f90	557601	298381	서울 종로구
+Kunst138 :: Premium Blend TEA	c70	547613	304752	서울 서초구
+LA TERRACE	f70	124930	240830	제주 서귀포
+LIAN TEA	c50	556649	291961	서울 마포구
+La Seou Con Te	f70	528682	301273	경기 수원
+La Terrasse De Paris	c72	565455	277249	경기 고양
+La Terrasse De Paris	c72	566837	275125	경기 고양
+La Terrasse195	c70	573791	269913	경기 파주
+Lost Temple	f70	556154	299412	서울 중구
+MAJESTEA Tavalon Tea Lounge	f70	552303	303756	서울 강남구
+MICRO Telecom Ansan	s60	532855	278973	경기 안산
+MODAC TEXAS Barbecue	f70	385402	461034	대구 대구
+Maisan Temple	s80	379170	342499	전북 진안
+Manbul Temple	s70	390866	503149	경북 경주
+Mangisa Buddhist Temple	s70	510765	310107	경기 평택
+Manu Terrace	f90	548215	304564	서울 강남구
+Mezinárodní letiště Tegu	t70	389417	465888	대구 동구
+Milk Tea Shop	c70	148416	248476	제주 서귀포
+Miners Tacos & Tequila	f40	557198	299131	서울 종로구
+Mireuksa Temple Site Pagoda	s40	401122	303073	전북 익산
+Modac Texas Bbq	f80	399085	461614	대구 동구
+Modac texas barbeque	f80	387691	463091	대구 대구
+Monument of Wongaksa Temple	s70	557107	298862	서울 종로구
+My Terrace	c70	535207	392612	강원 원주
+N Terrace	c92	555120	298803	서울 중구
+Naksansa Temple	s70	612462	462804	강원 양양
+Nc Dinos Team Store	m70	322227	457992	경남 창원
+New Terran	f70	550526	305080	서울 강남구
+North Terrace Building	c80	557684	299090	서울 종로구
+Nudake Teahouse	c80	553813	305888	서울 성동구
+OK 칼국수	f50	571908	278948	경기 고양
+OSULLOC Tea House	c70	555290	292170	서울 마포구
+OSULLOC Tea House	c73	556508	298201	서울 중구
+OSULLOC Tea House	c90	550806	305962	서울 강남구
+On The Terrace	c70	542215	275212	인천 남동구
+Osan Passenger Terminal	t70	508729	303659	경기 평택
+Osulloc Tea House	f92	557429	298443	서울 종로구
+Osulloc Tea Store	c80	130616	228959	제주 서귀포
+O’SULLOC Tea House	c70	554435	305912	서울 성동구
+O’sulloc Tea House	f72	553850	300116	서울 용산구
+Palgong Tea	c50	550834	306233	서울 강남구
+Palgong Tea	c50	557962	288905	서울 마포구
+Palgong Tea	c70	555307	293736	서울 마포구
+Paris Baguette Cheonan Terminal	f70	481858	315626	충남 천안
+People the Terrace	f90	552527	304754	서울 강남구
+Per Te 뻬르떼	c90	559328	296524	서울 종로구
+Pines Coffee on the Terrace	c70	556423	298621	서울 중구
+Pyunkang Yul Flagship & Tea House	c80	558101	298126	서울 종로구
+Quiet Cream Tea	c70	550645	309106	서울 송파구
+RUI Teahouse	c70	556568	298998	서울 중구
+RedHall Coffee & Tea	c70	307211	501611	부산 서구
+Res2Go Teriyaki Grill	f80	552293	302045	서울 강남구
+Ronnefeldt Tea House	f90	556535	296574	서울 중구
+Ronnefeldt Teehaus 1823	f70	549700	302973	서울 강남구
+Ronnenfeldt Tea Bar	c90	550937	306000	서울 강남구
+SARA Coffee Terrace	c60	273356	238712	전남 영암
+Saladaeng Temple	f70	554013	306009	서울 성동구
+Sanbanggulsa Temple	s70	123807	231308	제주 서귀포
+Sanbangsan Temple	s70	124225	251862	제주 서귀포
+Saseongam Temple	s60	317957	348065	
+Seoknamsa Temple	s80	353934	534888	울산 남구
+Shinheungsa Temple, Seoraksan	s72	617280	449415	강원 속초
+Shinheungsa Temple, Seoraksan	s72	617397	448728	강원 속초
+Shinhuengsa Temple, South Korea	s60	548534	289641	서울 구로구
+Shinhwa Terrace	f70	130580	231693	제주 서귀포
+Small Glass Texture	c60	554648	306536	서울 광진구
+Ssanggyesa Temple	s70	299278	333887	전남 순천
+Stay Tempo	c70	559193	305456	서울 동대문구
+Sudosa Temple	s80	500259	282207	경기 평택
+Suguksa Temple	s50	561595	290509	서울 은평구
+Sujinsa Temple	s90	567162	325082	경기 남양주
+Sujong Temple	s70	557086	330269	경기 남양주
+Sumsei Terrarium	s50	554621	304357	서울 성동구
+Sushi Tetsuka l 鮨	f70	553529	300922	서울 용산구
+T-CUP by look our tea	f60	551334	305981	서울 강남구
+TEA ROOM WONDER BREW	c70	554812	304320	서울 성동구
+TEA1園	c52	327891	507999	부산 금정구
+TEAL ROASTERS	c70	555766	292810	서울 마포구
+TEAM COFFEE	c70	554842	305075	서울 성동구
+TED SEOUL	f90	553580	297186	서울 용산구
+TENET Coffee Lab	c80	559090	306715	서울 동대문구
+TENN coffee & beer	c80	550199	302684	서울 강남구
+TENPERCENT	c70	449795	331207	세종 연기
+TENT	f92	553547	300060	서울 용산구
+TENT SEOUL	f90	554960	292074	서울 마포구
+TEO	c83	553435	300538	서울 용산구
+TERAROSA	c70	554520	322199	경기 하남
+TERAROSA	c73	548031	301367	서울 서초구
+TERAROSA	c73	548258	303658	서울 서초구
+TERAROSA	c73	550213	303970	서울 강남구
+TERIYAKI	f70	550741	289088	서울 구로구
+TERRACE 푸드코트	f70	556135	303821	서울 성동구
+TERRES DE CAFÉ	c70	552524	303720	서울 강남구
+TESS226 Poolvilla	h70	417535	539449	경북 포항
+TETTO House	h70	556179	292611	서울 마포구
+TEUM	f90	549626	299786	서울 서초구
+TEXAS PAPA crepe	f70	559063	301972	서울 성북구
+TWG Tea	c70	554656	306602	서울 성동구
+TWG Tea at Andaz Seoul Gangnam	c90	552526	302883	서울 강남구
+Taco n Tequila Incheon	f90	548949	256241	인천 중구
+Tacoma Teriyaki	f70	495980	304380	경기 평택
+Taejongsa Temple, Busan	s90	305612	508860	부산 영도구
+Taki Teppanyaki & Highball	f70	554839	291666	서울 마포구
+Tapsa Temple	s80	375808	341026	전북 진안
+Tea 1680	c70	564687	303458	서울 도봉구
+Tea Apotheca	c90	466549	337312	충북 청주
+Tea Arena	c70	556866	293100	서울 서대문구
+Tea Collective	c63	552454	304229	서울 강남구
+Tea Collective	c63	552535	303571	서울 강남구
+Tea Collective	c73	554621	304293	서울 성동구
+Tea Haus 189	c70	548483	307172	서울 강남구
+Tea House Eden	c90	526174	339502	경기 이천
+Tea House Nani	c90	559934	309515	서울 중랑구
+Tea House Whitebirch Story	c70	557848	298175	서울 종로구
+Tea Museum	c92	558390	298350	서울 종로구
+Tea N Books	c60	315348	512461	부산 수영구
+Tea Nine	c40	526597	299961	경기 수원
+Tea Story	c70	544879	245267	인천 중구
+Tea Teria	c70	551712	310156	서울 송파구
+Tea Therapy	c90	557913	298350	서울 종로구
+Tea and Proof	f82	547713	304104	서울 서초구
+Tea and Proof	f92	548240	304567	서울 강남구
+Tea house 만휴	c80	555903	293842	서울 마포구
+Tea15	f50	556890	297701	서울 중구
+Teaback	c62	516072	498782	강원 태백
+Teaback	c62	517193	499079	강원 태백
+Teacher's Coffee	c50	532696	311155	경기 용인
+Teacnic	c80	556420	292280	서울 마포구
+Teafunny	c90	296808	352468	전남 순천
+Teal Table	s60	554389	305717	서울 성동구
+Tealicious	c70	555198	292006	서울 마포구
+Tealosophy	f50	434411	338845	대전 서구
+Team Cook	f70	430425	345843	대전 동구
+Teanbooks	f70	309846	502766	부산 중구
+Teanery Tea	c70	550950	296360	서울 동작구
+Tebah	c60	279486	243016	전남 목포
+Tebasaki Bancho	f72	551483	301598	서울 강남구
+Tebasaki Bancho	f72	551800	302278	서울 강남구
+Teddy Beurre House	f70	551721	290395	서울 영등포구
+Teddy's Oven	f70	552477	292414	서울 영등포구
+TeddyLab	c70	556890	297701	서울 중구
+TeddyLab	c70	560620	308060	서울 중랑구
+Teessert	c70	554347	305795	서울 성동구
+Tegg.42	f70	552871	296722	서울 용산구
+Tehas	f90	539420	385480	강원 원주
+Teil Coffee	c90	637273	450864	강원 고성
+Teiny-Table	c90	544387	270412	인천 남동구
+Teisty Burger	f90	554825	292069	서울 마포구
+Teisty Burger 잠실점	f70	550625	309914	서울 송파구
+Tekoko	f80	537227	311369	경기 성남
+Tel-On	c80	528742	305999	경기 수원
+Temple Collective	s70	553580	306016	서울 성동구
+Temple of Tempo	c80	315362	506817	부산 부산진구
+Temple on the Beach 템플온더비치	f80	597000	476142	강원 양양
+Templo de Haeinsa	s70	315995	515754	부산 해운대구
+Tempo Coffee	c70	554980	291263	서울 마포구
+Tempo Coffee 템포커피	c50	548799	299448	서울 서초구
+Temporary	c7x	532733	394656	강원 원주
+Tempter k	c60	523450	328249	경기 용인
+Tempura Tendon Hamada	f70	552479	303681	서울 강남구
+Temt Coffee	f80	548726	285699	서울 구로구
+Ten Percent	c72	552154	292670	서울 영등포구
+Ten Percent Coffee	c70	556477	290253	서울 마포구
+Ten Percent Coffee	c80	318132	507511	부산 연제구
+Ten Percent Specialty Coffee	c70	310001	503576	부산 중구
+Ten Percent Specialty Coffee	c70	555651	293626	서울 마포구
+Ten8 Coffee	c70	557717	298640	서울 종로구
+Tenants Coffee Bar	f70	315271	506641	부산 부산진구
+Tender Bar Seoul	f70	557588	297173	서울 종로구
+Tengan-san	s50	284805	439138	경남 통영
+Tenjo-wan	s50	302695	481194	부산 강서구
+Tenkai	f90	553976	299777	서울 용산구
+Tenne Bakery	f70	552488	302567	서울 강남구
+Tenne House	f70	552521	302605	서울 강남구
+Tennessee Table	f90	152202	286073	제주
+Tennisfit	s70	551404	302045	서울 강남구
+Tennote	c90	546803	313756	경기 성남
+Tenné	f74	554107	305919	서울 성동구
+Tenpercent	c70	311217	488557	부산 강서구
+Tenpercent	c70	383384	472875	경북 경산
+Tenpercent	c70	523595	317339	경기 용인
+Tenpercent	c72	544639	289438	서울 금천구
+Tenpercent	c72	557230	298058	서울 종로구
+Tenpercent	c72	559571	306200	서울 동대문구
+Tenpercent	c72	562043	306144	서울 노원구
+Tenpercent	c73	315642	514413	부산 해운대구
+Tenpercent %	c70	586234	373011	강원 춘천
+Tenpercent %	c73	316031	514568	부산 해운대구
+Tenpercent %	c73	316784	517695	부산 해운대구
+Tenpercent Coffee	c70	319239	282432	광주 광산구
+Tenpercent Coffee	c70	620364	459115	강원 속초
+Tenpercent Coffee	c72	549589	302019	서울 서초구
+Tenpercent Coffee	c72	551273	302093	서울 강남구
+Tenpercent Speciality Coffee	c70	550979	316181	서울 송파구
+Tenpercent Specialty Coffee	c70	542262	288665	경기 광명
+Tenpercent coffee yangcheon	c70	552149	292712	서울 영등포구
+Tensionㅣ텐션커피로스터즈	c70	528240	301829	경기 수원
+Tent Platform	h70	520919	313162	경기 화성
+Tentsile Asia	m50	343745	519784	울산
+Teo	c80	385793	464367	대구 수성구
+Teokgeori-gogae	s50	548416	371613	경기 양평
+Teokgwi-bong	s50	548112	255333	인천 중구
+Tepanyakki Daguo	f50	538914	295076	경기 안양
+Teppan	f9x	553952	299793	서울 용산구
+Teppan Club	f70	556174	292413	서울 마포구
+Teppan King	f70	315721	505984	부산 부산진구
+Tequilaz	f90	314515	291687	광주 동구
+Tera Cafe	c90	548807	312026	서울 송파구
+Tera Coffee	c70	539856	272650	인천 남동구
+Tera Coffee	c70	553394	264030	인천 서구
+Tera Coffee	c70	567333	280660	경기 고양
+Tera Gimbap	f80	555224	292145	서울 마포구
+Terarosa	c70	551878	308479	서울 송파구
+Terarosa	c72	554316	299028	서울 용산구
+Terarosa	c72	578511	492779	강원 강릉
+Terarosa	c80	552474	292564	서울 영등포구
+Terarosa	c90	549120	348801	경기 양평
+Terarosa Coffee	c70	401217	532369	경북 포항
+Terarosa Coffee	c70	552973	296442	서울 용산구
+Terarosa Coffee	c70	558037	304594	서울 동대문구
+Terarosa Coffee	c80	575877	480647	강원 강릉
+Terarosa Coffee	c90	124947	261865	제주 서귀포
+Terarosa Coffee	c90	557477	297968	서울 종로구
+Terarosa Suyeong	c90	317729	511481	부산 해운대구
+Terarosacoffeekorea	s70	576115	491288	강원 강릉
+Teresa's filipino Restaurant	f70	508106	305053	경기 평택
+Teri Coffee	f70	388983	464275	대구 동구
+Teri Yaki	f50	499236	308581	경기 평택
+Terie’s flower studio	m60	557476	298092	서울 종로구
+Terminal Bakery and Cafe	f60	531712	284792	경기 안산
+Terminal Espresso House	c70	550472	300092	서울 서초구
+Termini	f70	562692	309561	서울 노원구
+Teroo	f70	550342	275675	경기 부천
+Terra	f72	579894	491473	강원 강릉
+Terra Flower Ikebana School & Shop	m70	548418	302972	서울 서초구
+Terra13 by chef Santino Sortino	f80	552356	304900	서울 강남구
+TerraTea TerraF&B 테라티 테라에프앤비	f60	555158	297303	서울 중구
+Terrace 43	f50	354677	449822	경남 창녕
+Terrace 478	c90	536008	305668	경기 용인
+Terrace 5th	f90	436308	335694	대전 유성구
+Terrace 9	c80	527663	306042	경기 수원
+Terrace Pub 85	f80	553574	273631	인천 계양구
+Terrace Room	f70	552454	304269	서울 강남구
+Terrace156	c50	519131	306712	경기 화성
+Terraro Kitchen	f50	285440	443301	경남 통영
+Terrasse	f7x	546252	248501	인천 중구
+Terre	c50	556950	293224	서울 마포구
+Terreno	f70	558326	298495	서울 종로구
+Terreno Cite	c80	522709	310718	경기 용인
+Terreno jeju 떼레노 제주	f90	124424	240524	제주 서귀포
+Terreno 떼레노	f70	551341	310186	서울 송파구
+Terry N	f60	545638	312735	경기 성남
+Tertre	c90	557815	301129	서울 종로구
+Tes Rêves	f80	556964	282500	서울 강서구
+Tesio	f90	555765	308958	서울 광진구
+Tesla Supercharger	s60	412882	312963	충남 논산
+Tetero BLOOM	m50	555208	292017	서울 마포구
+Teteum	c70	556125	292558	서울 마포구
+Tetrapod Brewing Co. -Itaewon	f60	554101	298966	서울 용산구
+Teum	c60	527982	304048	경기 수원
+Teum	c90	398929	271143	전북 군산
+Teum Cafe	c90	551247	270506	인천 부평구
+Teumari Cafe	c70	557497	299161	서울 종로구
+Teumteum	f80	546966	285445	경기 광명
+Teuscher	f90	551011	305982	서울 강남구
+Texas Barbecue	f70	151646	252594	제주 서귀포
+Texas Chicken	f70	315973	516869	부산 해운대구
+Texas Le Meilleur	f70	557098	298017	서울 종로구
+Texas Roadhouse	f9x	561590	315298	경기 남양주
+Texas Roadhouse camp Humphreys	f92	496373	300520	경기 평택
+Texas Roadhouse camp Humphreys	f92	496534	300180	경기 평택
+Texas de Brazil	f90	550393	300647	서울 서초구
+Texcode	m42	557341	300590	서울 종로구
+Texcode	m52	557006	300739	서울 종로구
+Texia	f90	153547	283900	제주
+Textbook	m70	557749	296785	서울 종로구
+Texture Coffee	c70	556619	292758	서울 마포구
+Thai Terrace	f80	524691	304063	경기 수원
+The 100 Terrace	f90	553007	297059	서울 용산구
+The Coffee Bean & Tea Leaf	c50	548361	312238	서울 송파구
+The Coffee Bean & Tea Leaf	c50	552541	287142	서울 양천구
+The Coffee Bean & Tea Leaf	c60	540597	268232	인천 연수구
+The Coffee Bean & Tea Leaf	c70	147830	236346	제주
+The Coffee Bean & Tea Leaf	c70	148432	253460	제주 성남
+The Coffee Bean & Tea Leaf	c70	151290	252763	제주 서귀포
+The Coffee Bean & Tea Leaf	c70	309889	503559	부산 중구
+The Coffee Bean & Tea Leaf	c70	309945	502897	부산 중구
+The Coffee Bean & Tea Leaf	c70	310661	503648	부산 중구
+The Coffee Bean & Tea Leaf	c70	322336	468050	경남 창원
+The Coffee Bean & Tea Leaf	c70	353582	531255	울산 남구
+The Coffee Bean & Tea Leaf	c70	500049	311136	경기 평택
+The Coffee Bean & Tea Leaf	c70	515674	283901	경기 화성
+The Coffee Bean & Tea Leaf	c70	515935	281918	경기 화성
+The Coffee Bean & Tea Leaf	c70	520437	306931	경기 화성
+The Coffee Bean & Tea Leaf	c70	520591	307484	경기 화성
+The Coffee Bean & Tea Leaf	c70	521106	305639	경기 화성
+The Coffee Bean & Tea Leaf	c70	522956	318819	경기 용인
+The Coffee Bean & Tea Leaf	c70	525032	348344	경기 이천
+The Coffee Bean & Tea Leaf	c70	526581	300001	경기 수원
+The Coffee Bean & Tea Leaf	c70	529027	305030	경기 수원
+The Coffee Bean & Tea Leaf	c70	529072	320025	경기 용인
+The Coffee Bean & Tea Leaf	c70	530532	300295	경기 수원
+The Coffee Bean & Tea Leaf	c70	532314	398132	강원 원주
+The Coffee Bean & Tea Leaf	c70	537070	310561	경기 성남
+The Coffee Bean & Tea Leaf	c70	537785	311247	경기 성남
+The Coffee Bean & Tea Leaf	c70	538529	312518	경기 성남
+The Coffee Bean & Tea Leaf	c70	544906	245308	인천 중구
+The Coffee Bean & Tea Leaf	c70	545806	244885	인천 중구
+The Coffee Bean & Tea Leaf	c70	546928	243462	인천 중구
+The Coffee Bean & Tea Leaf	c70	547846	312396	서울 송파구
+The Coffee Bean & Tea Leaf	c70	548138	312227	서울 송파구
+The Coffee Bean & Tea Leaf	c70	548671	278323	경기 부천
+The Coffee Bean & Tea Leaf	c70	548674	301038	서울 서초구
+The Coffee Bean & Tea Leaf	c70	548736	303235	서울 서초구
+The Coffee Bean & Tea Leaf	c70	548877	310420	서울 강남구
+The Coffee Bean & Tea Leaf	c70	549213	304163	서울 강남구
+The Coffee Bean & Tea Leaf	c70	549225	301398	서울 서초구
+The Coffee Bean & Tea Leaf	c70	549336	272581	인천 부평구
+The Coffee Bean & Tea Leaf	c70	549504	301696	서울 서초구
+The Coffee Bean & Tea Leaf	c70	549560	301354	서울 서초구
+The Coffee Bean & Tea Leaf	c70	549590	298556	서울 서초구
+The Coffee Bean & Tea Leaf	c70	549668	302650	서울 서초구
+The Coffee Bean & Tea Leaf	c70	549852	303643	서울 강남구
+The Coffee Bean & Tea Leaf	c70	549909	303423	서울 강남구
+The Coffee Bean & Tea Leaf	c70	550032	301186	서울 서초구
+The Coffee Bean & Tea Leaf	c70	550084	303497	서울 강남구
+The Coffee Bean & Tea Leaf	c70	550153	298740	서울 서초구
+The Coffee Bean & Tea Leaf	c70	550158	277752	경기 부천
+The Coffee Bean & Tea Leaf	c70	550210	302606	서울 강남구
+The Coffee Bean & Tea Leaf	c70	550375	304926	서울 강남구
+The Coffee Bean & Tea Leaf	c70	550552	304811	서울 강남구
+The Coffee Bean & Tea Leaf	c70	550587	305839	서울 강남구
+The Coffee Bean & Tea Leaf	c70	550623	305263	서울 강남구
+The Coffee Bean & Tea Leaf	c70	550673	305550	서울 강남구
+The Coffee Bean & Tea Leaf	c70	550712	310148	서울 송파구
+The Coffee Bean & Tea Leaf	c70	550715	306282	서울 강남구
+The Coffee Bean & Tea Leaf	c70	550931	312587	서울 송파구
+The Coffee Bean & Tea Leaf	c70	551004	303656	서울 강남구
+The Coffee Bean & Tea Leaf	c70	551090	305402	서울 강남구
+The Coffee Bean & Tea Leaf	c70	551095	301950	서울 서초구
+The Coffee Bean & Tea Leaf	c70	551168	308178	서울 송파구
+The Coffee Bean & Tea Leaf	c70	551456	305952	서울 강남구
+The Coffee Bean & Tea Leaf	c70	551494	306420	서울 강남구
+The Coffee Bean & Tea Leaf	c70	551597	302965	서울 강남구
+The Coffee Bean & Tea Leaf	c70	551682	310123	서울 송파구
+The Coffee Bean & Tea Leaf	c70	551715	311281	서울 송파구
+The Coffee Bean & Tea Leaf	c70	551734	302248	서울 강남구
+The Coffee Bean & Tea Leaf	c70	551763	290404	서울 영등포구
+The Coffee Bean & Tea Leaf	c70	551804	297966	서울 용산구
+The Coffee Bean & Tea Leaf	c70	551998	304983	서울 강남구
+The Coffee Bean & Tea Leaf	c70	552146	303954	서울 강남구
+The Coffee Bean & Tea Leaf	c70	552155	292989	서울 영등포구
+The Coffee Bean & Tea Leaf	c70	552268	292454	서울 영등포구
+The Coffee Bean & Tea Leaf	c70	552378	303719	서울 강남구
+The Coffee Bean & Tea Leaf	c70	552439	292931	서울 영등포구
+The Coffee Bean & Tea Leaf	c70	552455	304436	서울 강남구
+The Coffee Bean & Tea Leaf	c70	552817	287599	서울 양천구
+The Coffee Bean & Tea Leaf	c70	552865	299288	서울 용산구
+The Coffee Bean & Tea Leaf	c70	552880	296654	서울 용산구
+The Coffee Bean & Tea Leaf	c70	553544	313362	서울 강동구
+The Coffee Bean & Tea Leaf	c70	553572	309517	서울 광진구
+The Coffee Bean & Tea Leaf	c70	554413	310355	서울 광진구
+The Coffee Bean & Tea Leaf	c70	554591	322209	경기 하남
+The Coffee Bean & Tea Leaf	c70	554872	291486	서울 마포구
+The Coffee Bean & Tea Leaf	c70	555076	291274	서울 마포구
+The Coffee Bean & Tea Leaf	c70	555254	315593	서울 강동구
+The Coffee Bean & Tea Leaf	c70	555419	297401	서울 중구
+The Coffee Bean & Tea Leaf	c70	555628	293739	서울 서대문구
+The Coffee Bean & Tea Leaf	c70	555632	297353	서울 중구
+The Coffee Bean & Tea Leaf	c70	556047	297201	서울 중구
+The Coffee Bean & Tea Leaf	c70	556106	282642	서울 강서구
+The Coffee Bean & Tea Leaf	c70	556222	294113	서울 서대문구
+The Coffee Bean & Tea Leaf	c70	556297	294349	서울 서대문구
+The Coffee Bean & Tea Leaf	c70	556408	298107	서울 중구
+The Coffee Bean & Tea Leaf	c70	556530	298460	서울 중구
+The Coffee Bean & Tea Leaf	c70	556679	298293	서울 중구
+The Coffee Bean & Tea Leaf	c70	556692	297908	서울 중구
+The Coffee Bean & Tea Leaf	c70	557089	307052	서울 동대문구
+The Coffee Bean & Tea Leaf	c70	557153	298316	서울 종로구
+The Coffee Bean & Tea Leaf	c70	557253	297279	서울 종로구
+The Coffee Bean & Tea Leaf	c70	558230	288782	서울 마포구
+The Coffee Bean & Tea Leaf	c70	558665	302646	서울 성북구
+The Coffee Bean & Tea Leaf	c70	559244	305260	서울 동대문구
+The Coffee Bean & Tea Leaf	c70	559619	306019	서울 동대문구
+The Coffee Bean & Tea Leaf	c70	559729	278560	경기 김포
+The Coffee Bean & Tea Leaf	c70	563206	283267	경기 고양
+The Coffee Bean & Tea Leaf	c70	563662	267763	경기 김포
+The Coffee Bean & Tea Leaf	c70	565118	307652	서울 노원구
+The Coffee Bean & Tea Leaf	c70	565421	327402	경기 남양주
+The Coffee Bean & Tea Leaf	c70	566538	275461	경기 고양
+The Coffee Bean & Tea Leaf	c70	570630	268618	경기 파주
+The Coffee Bean & Tea Leaf	c70	572951	273676	경기 파주
+The Coffee Bean & Tea Leaf	c80	315631	505804	부산 부산진구
+The Coffee Bean & Tea Leaf	c80	534561	392746	강원 원주
+The Coffee Bean & Tea Leaf	c80	547838	288560	서울 금천구
+The Coffee Bean & Tea Leaf	c80	548539	289668	서울 구로구
+The Coffee Bean & Tea Leaf	c80	548578	312125	서울 송파구
+The Coffee Bean & Tea Leaf	c80	549674	305531	서울 강남구
+The Coffee Bean & Tea Leaf	c80	550451	302558	서울 강남구
+The Coffee Bean & Tea Leaf	c80	550915	288889	서울 구로구
+The Coffee Bean & Tea Leaf	c80	551959	288906	서울 영등포구
+The Coffee Bean & Tea Leaf	c80	552518	292487	서울 영등포구
+The Coffee Bean & Tea Leaf	c80	553067	292502	서울 영등포구
+The Coffee Bean & Tea Leaf	c80	554813	292346	서울 마포구
+The Coffee Bean & Tea Leaf	c80	555725	294580	서울 마포구
+The Coffee Bean & Tea Leaf	c80	556123	303987	서울 성동구
+The Coffee Bean & Tea Leaf	c80	556238	297545	서울 중구
+The Coffee Bean & Tea Leaf	c80	556971	298845	서울 종로구
+The Coffee Bean & Tea Leaf	c80	560031	292112	서울 은평구
+The Coffee Bean & Tea Leaf	c80	563909	302567	서울 강북구
+The Coffee Bean & Tea Leaf	c80	565379	306025	서울 노원구
+The Coffee Bean & Tea Leaf	c90	316779	513288	부산 해운대구
+The Coffee Bean & Tea Leaf	c90	464306	342711	충북 청주
+The Coffee Bean & Tea Leaf	c90	526890	302646	경기 수원
+The Coffee Bean & Tea Leaf	c90	537883	266180	인천 연수구
+The Coffee Bean & Tea Leaf	c90	539069	295302	경기 안양
+The Coffee Bean & Tea Leaf	c90	539362	295942	경기 안양
+The Coffee Bean & Tea Leaf	c90	541098	312635	경기 성남
+The Coffee Bean & Tea Leaf	c90	541671	288206	경기 광명
+The Coffee Bean & Tea Leaf	c90	544340	314096	경기 성남
+The Coffee Bean & Tea Leaf	c90	546894	304012	서울 서초구
+The Coffee Bean & Tea Leaf	c90	548289	303503	서울 서초구
+The Coffee Bean & Tea Leaf	c90	548552	304492	서울 강남구
+The Coffee Bean & Tea Leaf	c90	548554	301559	서울 서초구
+The Coffee Bean & Tea Leaf	c90	548736	305132	서울 강남구
+The Coffee Bean & Tea Leaf	c90	549355	249113	인천 중구
+The Coffee Bean & Tea Leaf	c90	549655	303025	서울 강남구
+The Coffee Bean & Tea Leaf	c90	550008	302731	서울 강남구
+The Coffee Bean & Tea Leaf	c90	550109	303994	서울 강남구
+The Coffee Bean & Tea Leaf	c90	550646	303455	서울 강남구
+The Coffee Bean & Tea Leaf	c90	550960	305939	서울 강남구
+The Coffee Bean & Tea Leaf	c90	551447	310781	서울 송파구
+The Coffee Bean & Tea Leaf	c90	552448	302878	서울 강남구
+The Coffee Bean & Tea Leaf	c90	552525	304720	서울 강남구
+The Coffee Bean & Tea Leaf	c90	552615	303862	서울 강남구
+The Coffee Bean & Tea Leaf	c90	553176	302706	서울 강남구
+The Coffee Bean & Tea Leaf	c90	553483	299847	서울 용산구
+The Coffee Bean & Tea Leaf	c90	553834	307064	서울 광진구
+The Coffee Bean & Tea Leaf	c90	553981	309491	서울 광진구
+The Coffee Bean & Tea Leaf	c90	555678	292502	서울 마포구
+The Coffee Bean & Tea Leaf	c90	556153	298573	서울 중구
+The Coffee Bean & Tea Leaf	c90	556264	296977	서울 중구
+The Coffee Bean & Tea Leaf	c90	556986	297898	서울 종로구
+The Coffee Bean & Tea Leaf	c90	557298	298736	서울 종로구
+The Coffee Bean & Tea Leaf	c90	557546	297328	서울 종로구
+The Coffee Bean & Tea Leaf	c90	557973	289286	서울 마포구
+The Coffee Bean & Tea Leaf	c90	558136	300372	서울 종로구
+The Coffee Bean & Tea Leaf	c90	558667	302944	서울 성북구
+The Coffee Bean & Tea Leaf	c90	565573	277196	경기 고양
+The Garden Terrace	f90	557075	297555	서울 종로구
+The Jedi Temple	f70	552097	304478	서울 강남구
+The Terrace	f70	382043	314538	전북 전주
+The Terrace	f80	541841	291856	경기 안양
+The Terrace	f90	526008	305868	경기 수원
+The Terrace in okpo	f70	288963	469443	경남 거제
+Tieris Tea Tasting Room	c70	554798	291568	서울 마포구
+Tongdosa Temple	s70	333860	503899	경남 양산
+Tteuran Tea House	c60	557364	298940	서울 종로구
+Twg Tea 롯데에비뉴엘월드타워점	c80	551277	310169	서울 송파구
+Twinkle Twinkle Tea House	c80	557332	298576	서울 종로구
+WUI Tea House & Restaurant	f70	552710	296381	서울 용산구
+Wawoojeong Temple	s70	496108	305499	경기 평택
+Wine Terrace	f50	549905	299698	서울 서초구
+Winery Tenuta	m70	549017	299386	서울 서초구
+Woo Tender	f90	316021	515908	부산 해운대구
+Woo Tender	f90	552698	303581	서울 강남구
+Woo Tender Bundang	f80	536836	310547	경기 성남
+YUN teehaus	c70	553571	299957	서울 용산구
+Yeonsei River Terrace	s50	552947	304699	서울 강남구
+Yet Teahouse	c70	557355	298550	서울 종로구
+Yongjusa Temple	s80	521255	300505	경기 화성
+cisne tea room	c50	462541	343004	충북 청주
+leaf for tea	c70	542011	292874	경기 안양
+orzo le beau temps 오르조 르브텀	f70	555886	299989	서울 강남구
+t'ear	c70	343476	270673	전북 고창
+tea 달빛	c50	550850	273108	인천 부평구
+teafference	c70	551589	303398	서울 강남구
+teamferia	s60	317641	481493	경남 김해
+tearoomrossetti	s70	554875	298136	서울 용산구
+tebah stay	h50	155265	271448	제주
+tebie	f70	553453	299711	서울 용산구
+teolbone	f80	149265	251753	제주 서귀포
+가로수길 행복한 만두 칼국수	f70	552140	302222	서울 강남구
+가양 칼국수 버섯 매운탕	f90	552080	293118	서울 영등포구
+강가네 손만두 & 칼국수	f80	315623	514423	부산 해운대구
+갯촌 칼국시	f70	572419	298944	경기 양주
+건하은 칼국수	f70	488587	263648	충남 당진
+경기도 부천시 오정구 내동	s80	551934	277599	경기 부천
+경성대 조선 칼국수	f70	313668	510008	부산 남구
+계양 칼국수	f90	553569	274458	인천 계양구
+고운님 칼국수	f70	413802	448960	경북 구미
+고향 엄마손 생바지락 칼국수	f70	520950	310211	경기 화성
+고향 엄마손 생바지락 칼국수	f70	554606	295479	서울 마포구
+고흥정.남도 샤브 칼국수	f70	563940	291818	서울 은평구
+공부차 청담 Teahouse	c80	551153	302734	서울 강남구
+곶자왈 칼국수	f72	143507	267526	제주
+곶자왈 칼국수	f72	143719	268014	제주
+광명 홍두깨 칼국수	f40	515280	307042	경기 오산
+글로리 칼국수	f70	548576	302151	서울 서초구
+금면옥 원기회복 칼국수 장한평역 장안동맛집	f80	556459	306638	서울 동대문구
+금생춘 도통점	f80	341629	339818	전북 남원
+길마바지락 칼국수	f70	526830	249471	인천
+김강심 칼국수	f70	311929	285799	광주 서구
+까꾸리 칼국수	f80	383233	468290	대구 수성구
+꼰떼 Con Te	f70	559225	296384	서울 종로구
+남대문 칼국수집	f80	556100	297892	서울 중구
+남도 백합이 칼국수	f70	544805	278680	경기 시흥
+남소관 우육도삭면	f80	549963	302758	서울 강남구
+낭만 보말 칼국수	f70	151701	250243	제주 서귀포
+너구리 바지락 칼국수	f70	548348	293957	서울 관악구
+노을연탄구이 불당직영점	f70	480331	310922	충남 천안
+눈썹달	c80	445300	312343	충남 공주
+다금 예전 칼국수	f90	386835	458822	대구 중구
+다온 칼국수전문점	f70	434798	334155	대전 유성구
+단아 손영희 미술관	c70	551024	356180	
+단이네 Tea & coffee	c70	563882	312315	경기 구리
+달빛식탁 불당33길17 2f	f70	481225	310801	충남 천안
+달인 겉절이 칼국수	f70	556704	298413	서울 중구
+대덕골 보쌈 칼국수	f90	525274	307783	경기 수원
+대부도 유가네 칼국수	f90	532360	282201	경기 안산
+대양하이테크 Hi Tech	m50	548391	301737	서울 서초구
+대전시 오정농수산물도매시장	m80	436058	340539	대전 대덕구
+대추나무집 칼국수	f60	551603	289029	서울 영등포구
+더테판-The Teppan	f90	478270	316283	충남 천안
+덴푸라감춘 TenpuraGamchun	f80	557213	297771	서울 종로구
+도가 칼국수	f70	555988	300502	서울 중구
+도산족발 & 칼국수	f80	552307	303661	서울 강남구
+돈까스클럽 오정점	f90	552655	279637	경기 부천
+돌다리보쌈 칼국수	f80	559918	313998	경기 구리
+동궁찜닭 불당점	f80	481543	310818	충남 천안
+동대문 닭한마리 칼국수	f70	552048	303590	서울 강남구
+동대문 닭한마리 칼국수	f70	565957	303558	서울 도봉구
+동서네낙지 불당점	f70	480003	310712	충남 천안
+동양 차 문화관 Tea museum	c60	558371	298341	서울 종로구
+동원섭해물 칼국수	f70	586742	372851	강원 춘천
+두울 샤브 칼국수	f60	435772	334246	대전 유성구
+등촌 샤브 칼국수	f50	536023	293245	경기 군포
+등촌 샤브 칼국수	f70	549172	303160	서울 강남구
+등촌 샤브 칼국수	f70	556119	319244	경기 하남
+등촌 샤브 칼국수	f70	559189	308198	서울 중랑구
+등촌동 버섯 샤브 칼국수	f70	553981	286406	서울 양천구
+디테라스 De Terrace	f50	296060	352375	전남 순천
+땅콩네 칼국수	f70	516421	270821	경기 화성
+뚝배기 바지락 칼국수	f70	564905	308104	서울 노원구
+뚝배기 황태 칼국수	f80	549072	308649	서울 강남구
+라메종뒤땅 La Maison du Temps	f90	549626	301397	서울 서초구
+롯데하이마트 오정점	s80	551810	280421	경기 부천
+롱텀메모리 Long term memory	f80	461501	345321	충북 청주
+만돌 참바지락 칼국수	f50	386453	460262	대구 중구
+맛뜨락 칼국수	f80	148924	253574	제주 성남
+맛자랑 칼국수	f70	478938	312543	충남 천안
+맛집 칼국수	f60	150970	252200	제주 서귀포
+머슬케어필라테스 불당프리미엄점	s90	481305	310483	충남 천안
+명동 칼국수	f70	550707	306180	서울 강남구
+명동 칼국수 샤브샤브	f73	540134	310873	경기 성남
+명동 칼국수 샤브샤브	f76	550301	304993	서울 강남구
+명동 칼국수 송내역점	f70	548609	275291	경기 부천
+명촌 바지락 칼국수	f70	541974	292776	경기 안양
+모락모락 칼국수	f70	548185	289819	서울 구로구
+모란 칼국수&추어탕	f70	548408	277979	경기 부천
+무궁화 칼국수	f70	550858	305978	서울 강남구
+묵은정 칼국수&수제비	f70	432847	342328	대전 중구
+물총 칼국수	f70	402116	367866	서울 강남구
+미애네 칼국수 1호점	f90	542991	242427	인천 중구
+민들레 칼국수	f70	573469	280399	경기 파주
+민물장어구이 전문점 만몽	f50	413906	430895	경북 구미
+민호네 불당점	f70	481576	310591	충남 천안
+밀 칼국시 손만두	f70	556744	297839	서울 중구
+밀면집소담 칼국수	f80	279958	243236	전남 목포
+밀밭사랑 칼국수	f70	577650	303147	경기 양주
+밀촌 칼국수	f70	385976	446461	대구 달서구
+밀토랑 바지락 칼국수	f90	538927	328653	경기 광주
+바담 칼국수.보쌈	f70	519775	306387	경기 오산
+바르미 샤브샤브 N 칼국수	f70	563471	283192	경기 고양
+바르미 샤브샤브 엔 칼국수	f70	538996	295006	경기 안양
+바르미샤브샤브 칼국수 왕십리점	f80	556153	303852	서울 성동구
+바우 옹심이 메밀 칼국수	f50	590094	372758	강원 춘천
+바지락 마을 손 칼국수	f70	526841	256921	경기 안산
+바지락 칼국수	f75	556968	297971	서울 종로구
+박승광 최강 해물 칼국수	f70	567600	279343	경기 고양
+반송시장 칼국수거리	f80	323514	467107	경남 창원
+방이 샤브샤브 칼국수	f70	555404	312933	서울 강동구
+버섯 샤브샤브 칼국수	f70	531881	282652	경기 안산
+버섯매운탕 샤브샤브 칼국수	f70	557969	289027	서울 마포구
+범벅치킨	f60	555784	293468	서울 마포구
+범벅치킨	f60	556890	297701	서울 중구
+베테랑 칼국수	f70	381788	310210	전북 전주
+베테랑 칼국수	f70	550480	300359	서울 서초구
+베테랑 칼국수	f70	552448	292393	서울 영등포구
+벨르아티 Bellea Tea	c70	556764	293034	서울 서대문구
+별미 칼국수	f50	559969	303478	서울 성북구
+보말 진 칼국수	f70	563427	292657	서울 은평구
+보말 칼국수	f6x	151360	295674	제주
+보밀골 칼국수	f80	567994	276429	경기 고양
+복남이네 칼국수	f70	621110	459246	강원 속초
+본가 칼국수	f70	552992	307629	서울 광진구
+봉창 이해물 칼국수 김해점	f50	322937	486370	경남 김해
+봉평 옹심이 메밀 칼국수	f90	554594	295522	서울 마포구
+봉황 칼국수	f70	539108	307697	경기 성남
+봉희 마늘 칼국수	f70	498537	436770	충북 단양
+부부손 칼국수 김치만두	f80	556172	284010	서울 강서구
+북한산 온천 칼국수	s90	565944	293263	서울 은평구
+북한산 옹심이 칼국수	f70	564065	291995	서울 은평구
+불당 지웰 더샵	s60	481478	310466	충남 천안
+불당구이	f80	481150	311028	충남 천안
+불당동 곡간	f70	480119	310617	충남 천안
+불당동 냉삼막창싸다구	f70	480365	310728	충남 천안
+불당동 삼다별장	f70	480909	310550	충남 천안
+불당동 새로운학원	f90	439810	403762	충남 원주
+불당동 히스포크수트	f70	481376	310825	충남 천안
+불당리더힐스	s60	482229	310272	충남 천안
+불당미래공인중개사사무소	h40	480844	310927	충남 천안
+불당원형육교	s60	480187	311212	충남 천안
+불당유적공원	s80	480486	311436	충남 천안
+불당조개구이횟집	f80	481123	310627	충남 천안
+불당지웰푸르지오	s60	482155	310672	충남 천안
+불당천변공원	s50	480393	310916	충남 천안
+불당포차성정점	f60	482847	313925	충남 천안
+불당한우정육식당	f50	481850	310900	충남 천안
+불당호치민	f80	480134	310712	충남 천안
+사라스 칼국수	f80	548256	300470	서울 서초구
+사랑방 칼국수	f70	317375	517393	부산 해운대구
+사랑방손 칼국수 부천점	f80	548254	277746	경기 부천
+새옹지마	f90	309915	503529	부산 중구
+생고기제작소 불당점	f60	481179	311011	충남 천안
+샤브쌈주머니 오정점	f80	271000	326701	대전 대덕구
+서해바지락 칼국수 아구찜	f80	529160	294119	경기 수원
+서해안 바지락 칼국수	f70	556801	296522	서울 종로구
+소담골 샤브 칼국수	f70	550996	289860	서울 구로구
+소문난 바지락 칼국수	f70	550065	306000	서울 강남구
+손 칼국수	f84	322155	508404	부산 금정구
+손가네 바지락 칼국수	f70	535145	310994	경기 성남
+손가네 칼국수&수제비	f70	532400	312338	경기 용인
+손영환 비빔국수	f90	328766	510912	부산 금정구
+손영환 비빔국수 칼국수	f70	357473	535700	울산 북구
+손영환 비빔국수칼국수	f70	317635	512609	부산 해운대구
+손영환비빔국수	f50	309957	503039	부산 중구
+손영환비빔국수	f70	318984	507253	부산 연제구
+손영환비빔국수칼국수	f70	321465	468665	경남 창원
+송주불냉면 오정점	f60	552733	278494	경기 부천
+수릉원	f90	323527	487583	경남 김해
+수정원예 su flower Tel: 1588-6627	m50	556134	299412	서울 중구
+수행밀면	f70	567630	304511	서울 도봉구
+숙이네 칼국수	f70	451801	234603	충남 태안
+숙이네 칼국수	f70	503441	429879	충북 단양
+순진한 칼국수	f90	319619	506429	부산 동래구
+숯칼 숯불닭구이 칼국수	f80	550652	305315	서울 강남구
+숲 coffee&tea	c60	598000	381786	춘천
+슌락	f90	556890	297701	서울 중구
+스튜디오 앤콕	s70	552311	511306	강원 동해
+시몬스테라스 Simmons terrace	s90	519777	344640	경기 이천
+신선샤브&칼국수	f70	530154	283849	경기 안산
+썬바위 홍두깨 칼국수 전문점	f70	543526	321989	경기 광주
+아름멸치국수&칼국수	f70	540502	312289	경기 성남
+아트와떵 à trois temps	f90	556334	292737	서울 마포구
+앤드테라스 AND TERRACE	c70	556302	280310	서울 강서구
+양산 마늘보쌈&칼국수	f70	332514	501691	경남 양산
+양평 칼국수 콩국수 본점	f60	436119	342853	대전 대덕구
+어서와 칼국수	f70	561896	291766	서울 은평구
+어서와 칼국수	f73	554859	292049	서울 마포구
+어서와 칼국수	f73	555486	291637	서울 마포구
+어향	f70	555168	510789	강원 동해
+어향 코다리조림	f50	547266	281433	경기 부천
+어향대게마을	f90	151036	248250	제주 여수
+어향미가	f70	530121	340801	경기 이천
+어향원	f90	384448	520917	경북 경주
+엄마네 칼국수	f70	581545	351617	경기 가평
+엄마손 칼국수	f72	552984	292092	서울 영등포구
+엄마손 칼국수	f72	554646	294412	서울 마포구
+예 칼국수	f90	381474	454047	대구 달서구
+예랑 칼국수	f70	537992	304532	경기 성남
+예향 칼국수	f70	559822	305604	서울 동대문구
+옛 맛 칼국수	f70	320657	507664	부산 동래구
+옛가 칼국수	f80	564391	302200	서울 강북구
+옛날 손 칼국수	f80	555794	308849	서울 광진구
+옛날 칼국수	f80	565478	306018	서울 노원구
+옛섬진강	f80	314370	284981	광주 서구
+오가리 수제비 칼국수	f70	313997	470271	경남 창원
+오가리 수제비 칼국수 창원 가음점	f70	320560	469959	경남 창원
+오늘은 칼국수닭	f70	532669	309655	경기 용인
+오대오 바지락 칼국수	f60	529403	310864	경기 용인
+오대오 바지락 칼국수	f70	536044	314957	경기 성남
+오대오 바지락 칼국수	f70	546317	317045	경기 성남
+오르미 칼국수	f70	326561	501772	부산 북구
+오모가리찌개 그리고 생바지락 칼국수	f70	570111	273305	경기 고양
+오박사 냉면	f60	548480	277588	경기 부천
+오박사냉면전문점	f90	485460	344480	충북 진천
+오박사네 돈까스 고대본점	s62	559103	303584	서울 성북구
+오박사네 돈까스 고대본점	s62	559263	303419	서울 성북구
+오박사네돈까스	f83	559249	303519	서울 성북구
+오박사네돈까스전문점	f80	552559	313485	서울 강동구
+오박사동태마을	f80	525515	310728	경기 용인
+오박사옛날보신탕	f70	569591	273452	경기 고양
+오박사전복해신탕	f80	443008	338892	대전 유성구
+오정 휴먼시아 2단지	s50	553108	278677	경기 부천
+오정대공원	s70	552996	279474	경기 부천
+오정동	s70	552980	278514	경기 부천
+오정동 대전꽃도매시장	m70	436187	341801	대전 대덕구
+오정동 선교사촌	s60	435410	342516	대전 동구
+오정동 수산시장	s80	435763	340599	대전 서구
+오정돼지국밥	f70	321030	411341	경남 진주
+오정든족발	f50	531826	284038	경기 안산
+오정막국수 직영점	f70	503466	318446	경기 안성
+오정식당	f50	285681	442933	경남 통영
+오정은 꼬마김밥 더블유스퀘어점	f60	313423	511124	부산 남구
+오정은알파김밥	f50	316302	515868	부산 해운대구
+오정자웰빙추어탕	f60	499174	391177	충북 충주
+오정재래시장 번영회	m60	552598	278574	경기 부천
+오한수 우육면가	f70	540143	310844	경기 성남
+오한수 우육면가	f70	547793	312241	서울 송파구
+오한수 우육면가	f70	551726	310063	서울 송파구
+오한수 우육면가	f70	558028	288899	서울 마포구
+오한수 우육면가	f72	548062	288200	서울 금천구
+오한수 우육면가	f72	548103	288620	서울 금천구
+오한수 우육면가	f75	549140	302985	서울 서초구
+오한수 우육면가	f75	549577	302704	서울 서초구
+오한수 우육면가	f75	549880	303165	서울 강남구
+오한수 우육면가	f75	550368	304527	서울 강남구
+오한수 우육면가	f75	552189	292808	서울 영등포구
+오한수 우육면가	f75	552435	292409	서울 영등포구
+오한수 우육면가	f75	552720	292783	서울 영등포구
+오한수 우육면가	f75	552962	292113	서울 영등포구
+오한수 우육면가	f75	556355	299183	서울 중구
+오한수 우육면가	f77	554516	295029	서울 마포구
+오한수 우육면가	f96	556966	297490	서울 중구
+오한수 우육면가 르메이에르점	f80	557081	297987	서울 종로구
+오한수 우육면가 선릉2호점	f70	550552	304880	서울 강남구
+옥수 해물찜 칼국수	f70	554146	301791	서울 성동구
+옹심이 칼국수	f70	388264	460268	대구 북구
+옹심이 칼국수	f82	388145	464924	대구 동구
+우리 생 칼국수	f70	442522	339143	대전 유성구
+우육관	f70	550966	305917	서울 강남구
+우육면관	f90	556849	298618	서울 중구
+우육면관마라탕	f70	520588	303181	경기 화성
+우육미	f90	556509	301302	서울 중구
+우육미엔	f70	526346	299609	경기 수원
+우육미엔	f70	544280	270144	인천 미추홀구
+우육탕면 니엔니엔	f70	545566	300845	서울 서초구
+우육팔칠	f70	558277	304863	서울 동대문구
+움 성수	f80	554682	305497	서울 성동구
+웅차 woongcha tea house	c50	559922	290929	서울 은평구
+원조 기장손 칼국수 기장시장 본점	f80	324330	521494	부산
+원조 소문난 칼국수	f60	322144	508440	부산 금정구
+원조 죽림홍두깨 칼국수보쌈 청주본점	f80	460875	344514	충북 청주
+원조 죽림홍두깨 칼국수보쌈 청주본점	f80	463795	349274	충북 청주
+월웅식당	f80	606957	462482	강원 양양
+유담 Tea & Coffee	c70	557554	298402	서울 종로구
+유부장 모듬 조개 칼국수	f70	524806	336154	경기 이천
+유양창고	c90	467428	264223	충남 예산
+윤우재 샤브 칼국수	f70	535006	308638	경기 용인
+은행나무 칼국수	f70	552529	296334	서울 용산구
+의정부 이흥선참치	f80	573810	303400	경기 의정부
+이가 바지락 칼국수	f90	556276	285190	서울 강서구
+이금옥 샤브샤브 칼국수	m70	547699	295270	서울 관악구
+이모네 칼국수	f80	561716	292103	서울 은평구
+이소반 돈까스 칼국수	f50	512775	420223	충북 제천
+이천원 칼국수	f70	528857	345195	경기 이천
+이한 칼국수	f70	123073	230828	제주 서귀포
+이흥부족발 뚝섬점	f40	554872	304829	서울 성동구
+이흥선참치	f6x	561445	303107	서울 강북구
+이흥선참치	f92	573740	304073	경기 의정부
+이흥용과자점	f70	532563	310852	경기 용인
+이흥용과자점	f72	317597	511771	부산 해운대구
+이흥용과자점	f80	319265	506745	부산 동래구
+이흥용과자점	f80	321948	458669	경남 창원
+이흥용과자점	f80	550522	300384	서울 서초구
+이흥용과자점	f82	325704	508433	부산 금정구
+이흥용과자점	f92	323045	508422	부산 금정구
+이흥용과자점 문현본점	f70	313721	507229	부산 남구
+이흥용과자점 신세계점	f70	316883	512949	부산 해운대구
+인사마루 Coffee& Tea	c70	557362	298521	서울 종로구
+일년내내 칼국수 맛있는집	f90	559179	246232	인천
+일품 칼국수	f70	557123	297503	서울 종로구
+자적	f70	123796	251354	제주 서귀포
+장단콩 손만두&칼국수	f70	585543	278423	경기 파주
+장원갑 칼국수	f70	543407	241606	인천 중구
+장원갑 칼국수 천안동남구점	f60	479279	316531	충남 천안
+전라도 매생이 칼국수	f50	549666	288789	서울 구로구
+전철우고향랭면해장국 불당점	f70	481278	310620	충남 천안
+정성본 샤브수끼 칼국수	f90	552105	305512	서울 강남구
+정원 칼국수 만두전골	f90	537117	298875	경기 의왕
+제주 곤이 칼국수	f82	386960	459162	대구 중구
+조곡교	s70	478943	406568	문경
+조곡터널	c50	488567	389406	
+조선 칼국수와 통막걸리	m70	315631	506149	부산 부산진구
+조선식탁 오정족발	f90	547453	286915	서울 금천구
+조선의 육개장 칼국수	f90	555706	293505	서울 마포구
+종로 할머니 칼국수	f72	556941	297887	서울 종로구
+종로빈대떡&칼국수	f70	555141	309066	서울 광진구
+진사부 우육면	f70	555957	301318	서울 중구
+진영 칼국수 & 해물찜	f70	565407	304479	서울 도봉구
+진할매 닭한마리 칼국수	f70	566160	281454	경기 고양
+진홍 샤브샤브&칼국수	f70	381522	451260	대구 달서구
+책방 자각몽	m80	558714	300294	서울 종로구
+천산 izakaya tensho	f40	550664	306056	서울 강남구
+천수만 바지락 칼국수	f70	555880	307716	서울 광진구
+천안 오렌즈 불당점	m90	480640	315199	충남 천안
+천안 오렌즈 불당점	m90	481863	310761	충남 천안
+청소년전용카페 Teen터	c50	536170	293501	경기 군포
+청소년전용카페 Teen터	c82	531634	292393	경기 군포
+청소년전용카페 Teen터	c82	531839	292015	경기 군포
+청와삼대 칼국수	f70	433501	333727	대전 유성구
+청정 칼국수	f70	319714	411172	경남 진주
+청주 칼국수전문점 밀숲	f80	463342	348754	충북 청주
+최가네 버섯매운탕 칼국수	f80	552547	303818	서울 강남구
+최가네 버섯매운탕 칼국수	f90	549796	305392	서울 강남구
+최가네 칼국수	f70	432231	337347	대전 서구
+최가네 칼국수 샤브샤브	f90	529557	312003	경기 용인
+최고집 칼국수	f70	530299	283917	경기 안산
+최고집 칼국수	f72	564125	304067	서울 도봉구
+최고집 팥 칼국수	f70	570501	278039	경기 고양
+춘봉꽃방	m70	353726	531290	울산 남구
+카페 TEA1	c80	327866	508299	부산 금정구
+칼국수	f89	557610	298450	서울 종로구
+칼국수 맛있는집	f70	563240	243304	인천 강서구
+칼국수 에 빈대떡	f70	553921	299068	서울 용산구
+칼국수 일번지	f70	316489	516833	부산 해운대구
+칼국수 한그릇 사동점	f60	381384	475384	경북 경산
+칼국수 한마당 분당 미금	f50	534369	311179	경기 성남
+칼국수마당	f70	530596	299608	경기 수원
+칼국수만드는사람들	f80	435326	338792	대전 서구
+칼국수명가	f80	292786	407136	경남 사천
+칼국수미학	f70	545003	268906	인천 남구
+칼국수바 지리	f90	555004	291102	서울 마포구
+칼국수수제비가	f70	555266	291691	서울 마포구
+칼국수식당	f90	499246	540174	경북 울진
+칼국수에빠진닭	f40	383136	463009	대구 수성구
+칼국수연구소	f70	146211	293265	제주 서귀포
+칼국수전문점 광주,신현칼국수	f80	541043	313715	경기 성남
+칼국수전문점봉이	f50	309015	503710	부산 중구
+칼국시이야기	f70	411973	438241	경북 구미
+칼국지	f70	555201	309280	서울 광진구
+큰우물 칼국시	f70	547295	263116	인천 중구
+타임테라스 Times Terrace	m70	525236	291988	경기 화성
+태웅 칼국수 손만두	f70	553295	285989	서울 강서구
+테디베어팜 Teddy Bear Farm	s70	620527	451562	강원 속초
+테스226 tess226- 오션뷰 풀빌라	h60	403787	536626	경북 포항
+테하노텍스멕스바베큐 Tejanotextmexbbq	f60	316214	515965	부산 해운대구
+텍사스 TEXAS	f70	552990	291933	서울 영등포구
+텍사스 로드하우스 TEXAS ROADHOUSE	f70	539351	311228	경기 성남
+텍사스큐 Texas BBQ	f70	553170	264645	인천 서구
+텐타이, TenThai, 10Thai	f80	551694	302000	서울 강남구
+텐퍼센트 장유코아점 Tenpercent	c70	320341	480763	경남 김해
+템포커피 황학롯데캐슬점 Tempo coffee	c80	557094	302316	서울 중구
+통큰 해물 손 칼국수	f70	539807	273595	인천 남동구
+통큰가리비 칼국수	f70	548576	277632	경기 부천
+티랩인제주 Tealab in JEJU	s60	155646	279417	제주
+티하우스 청담 Teahouse Cheongdam	c90	551895	305465	서울 강남구
+티히 커피 teehee coffee	c70	560494	303694	서울 성북구
+틸그린 Teal Green	s60	500932	309908	경기 평택
+틸리셔스 Tealicious	c90	271000	326701	대전 서구
+파로 FARO Coffee and Tea	c60	337124	535186	울산 토지구
+퍼스티아 티랩 firstea tealab	c80	433226	340930	대전 서구
+프랭크커핀바 불당점	c70	482003	310976	충남 천안
+필묵문화예술원	s80	558243	298621	서울 종로구
+하마랑 손 칼국수	f70	556600	297907	서울 중구
+한라산 선작지왓	s50	135914	250957	제주
+한상팔삼 우육미면	f80	556381	290840	서울 마포구
+한일 수육 칼국수	f80	547908	288731	서울 금천구
+함가네부잣집 칼국수전문점	f60	324806	508994	부산 금정구
+해밀 칼국수	f70	452912	326482	세종 연기
+호텔 테라마르- Hotel Terramar	h90	424110	253351	충남 보령
+홍대 칼국수와 족발	f80	555031	292146	서울 마포구
+홍대 칼국수와 족발 강남점	f80	550049	302830	서울 강남구
+홍대 칼국수와 족발 일산 탄현점	f70	569441	276970	경기 고양
+홍대 칼국수와 족발 판교역점	f90	539691	311194	경기 성남
+홍두깨 칼국수	f52	431886	342830	대전 중구
+홍두깨 칼국수.갈비탕	f70	322868	508500	부산 금정구
+홍두께 칼국수	m60	476071	301690	충남 아산
+홍순오 칼국수	f70	549187	298682	서울 서초구
+홍차가게 Tea Party	f70	563793	269334	경기 김포
+황기순의 칼국수&왕돈까스	f70	564462	279034	경기 고양
+회락	f70	546786	314034	경기 성남
+회락춘	f70	550482	270067	인천 부평구
+효담 칼국수 닭한마리	f70	556117	298302	서울 중구
+흑돼지대통령 칼국수대통령	f70	549581	303065	서울 강남구

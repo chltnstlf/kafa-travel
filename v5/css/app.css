@@ -632,6 +632,15 @@ dialog.pick[open]{display:flex;flex-direction:column}
 .pick-list b{font-weight:600}
 .pick-list small{color:var(--ink-2);font-size:13.5px}
 .pick-list p{padding:8px;color:var(--ink-2);font-size:15px}
+.pick-list em{flex:none;margin:2px 0 0 auto;color:var(--ink-2);font-size:13.5px;font-style:normal;white-space:nowrap}
+.pick-list button>span{min-width:0}
+.pick-list .wider{align-items:center;color:var(--blue-2);font-size:15px}
+.pick-list .wider .ic{margin:0;color:inherit}
+.pick-ways{flex:none;margin:-4px var(--gut) 8px}
+.pick-ways .link{min-height:36px;font-size:14.5px}
+.pick-how{display:none;padding:2px 0 8px}
+.pick-how p{margin-bottom:10px;color:var(--ink-2);font-size:14.5px;line-height:1.5}
+.pick-ways.open .pick-how{display:block}
 .pick-area{position:relative;flex:1;min-height:180px;background:#e8edf2}
 .pick-pin{position:absolute;left:50%;top:50%;z-index:2;width:46px;height:54px;margin:-52px 0 0 -23px;pointer-events:none;transition:transform .16s ease-out}
 .pick-pin.up{transform:translateY(-11px)}

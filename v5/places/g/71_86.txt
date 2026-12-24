@@ -1,0 +1,5 @@
+Cheongdeok-myeon	s70	355891	433215
+Hambak-san	s70	358333	430778
+Somi-san	s60	356270	434267
+Starbucks	c60	356320	433497
+Sŏng-san	s70	355333	432723

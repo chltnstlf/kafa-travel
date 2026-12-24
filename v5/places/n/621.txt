@@ -1,0 +1,961 @@
+'EQ Table BBQ Restaurant'	f80	138549	222989	제주
+1966정원 대항점	f80	301212	482806	부산 강서구
+19Buger Table	f70	318156	507742	부산 연제구
+503 Table	f80	549795	299640	서울 서초구
+809 Table Service	c80	550328	277811	경기 부천
+A$AP Tacos Pohang	f80	403774	536388	경북 포항
+Acegik Craft Beer Taphouse	f70	310306	502500	부산 중구
+Afters Table	c70	550563	308830	서울 송파구
+Al-Go 알고 Tap House	f70	554807	307289	서울 광진구
+Aloha Table	f70	538169	265780	인천 연수구
+Aloha Table	f70	547020	263429	인천 중구
+Aloha Table	f90	537953	273618	경기 시흥
+American Table	f90	551579	306574	서울 강남구
+Another Table	c70	548016	314326	서울 송파구
+Artless Table	c80	576533	487701	강원 강릉
+Austin Taco	f70	547748	296042	서울 관악구
+BAKE CHEESE TART	f70	550523	300404	서울 서초구
+BAKE Cheese Tart	f80	539238	311198	경기 성남
+BH Table	f80	553775	308076	서울 광진구
+Banana Table	f80	539718	311330	경기 성남
+Bangin Taco	f90	128876	228239	제주 서귀포
+Bar Tango	f70	556138	291830	서울 마포구
+Basket Table	c90	559352	301763	서울 성북구
+Beans Table	c70	535233	310579	경기 성남
+Beans Table	c70	540008	309490	경기 성남
+Bears Taco	f70	558736	301085	서울 종로구
+Bears Taco	f72	550270	303767	서울 강남구
+Bears Taco	f72	550491	304309	서울 강남구
+Beer Tap 7 텐즈힐	f70	557053	302350	서울 성동구
+Bittle‘S Taco	f70	552567	292806	서울 영등포구
+Black Taco and Grill	f90	386665	459963	대구 중구
+Bombas Taco	f70	577625	487414	강원 강릉
+Boozy Cat Pub & Taphouse	f60	551960	302374	서울 강남구
+Butchers Table	f60	564500	289557	경기 고양
+Butler’s Table 버틀러스 테이블	f80	553936	296929	서울 용산구
+Butler’s Table 버틀러스 테이블	f80	556890	297701	서울 중구
+CLUB TAP	f90	539143	295402	경기 안양
+CRAFTBROS BOTTLE SHOP TAP HOUSE	f70	549872	299774	서울 서초구
+Cafe Amy Table	c70	557534	320543	경기 하남
+Cafe Les Tasses	c60	549623	304063	서울 강남구
+Cafe Liberty The Table	f50	535947	293210	경기 군포
+Cafe TATE	f90	571831	312797	경기 남양주
+Cafe TAble-티에이블	c52	294825	348386	전남 순천
+Cafe TAble-티에이블	c52	295110	348801	전남 순천
+Cafe Take.R	c50	563284	302444	서울 강북구
+Cafe Tan	f50	569342	277434	경기 고양
+Cafe Tangent	f70	554022	313689	서울 강동구
+Cafe Tangerine Pyeon	c70	128620	259231	제주 서귀포
+Cafe Tank6	c90	557131	289336	서울 마포구
+Cafe Tape	c90	553346	299077	서울 용산구
+Cafe take	c70	293643	370952	전남 광양
+Cafe taste	c70	380249	290418	전북 김제
+Cafe 노냥 by 루이스	c70	556475	296616	서울 서대문구
+Casa De Tacos	f70	550881	310503	서울 송파구
+Cheese Room X Tasting Room	f90	551421	310478	서울 송파구
+Chef's Tavolo	f60	298977	247104	전남 무안
+Cherry Tailor	c70	538527	385983	강원 원주
+Chiboyaki Tap	f70	553266	297384	서울 용산구
+China Tang	f80	547711	295882	서울 관악구
+Choo Choo's Tapas Dining	f90	539504	264544	인천 연수구
+Chucks Tap House	f90	554290	301562	서울 성동구
+Coco's Taco & Burger 1983	s80	554304	307098	서울 광진구
+Coffee TALK	c50	558807	300893	서울 종로구
+Coffee Talk	c50	552543	280519	경기 부천
+Coffee Talk	c70	323607	468954	경남 창원
+Common Table	f70	547811	297798	서울 동작구
+Cora Table	f70	548408	303617	서울 서초구
+Crack Taco Shop	f60	499136	308254	경기 평택
+DAL TABLE	f40	148423	247935	제주 서귀포
+Daily Table	c60	524657	304138	경기 수원
+Dennis Taco	f70	548663	314880	서울 송파구
+Dessert Table	f50	536615	310541	경기 성남
+Dim Tao	f90	316392	515646	부산 해운대구
+Din Tai Fung	f60	549858	302564	서울 강남구
+Din Tai Fung	f70	309807	503609	부산 중구
+Din Tai Fung	f90	556436	298395	서울 중구
+Din Tai Fung Gimpo Lotte Mall	f80	556354	280383	서울 강서구
+Dip By Hooking Taste	f60	548892	303394	서울 서초구
+Dos Tacos	f50	548024	288664	서울 금천구
+Dos Tacos	f72	551215	308472	서울 송파구
+Dos Tacos	f72	554500	294795	서울 마포구
+Dos Tacos	f73	557275	298591	서울 종로구
+Dos Tacos	f74	556334	297404	서울 중구
+Dos Tacos	f90	547921	295283	서울 관악구
+Dos Tacos	f92	550281	302451	서울 강남구
+Dos Tacos	f93	558330	299831	서울 종로구
+Dos Tacos Hannam-dong	f80	553454	300864	서울 용산구
+Dos Tacos Seolleung	f90	550655	305269	서울 강남구
+Double Taco	f70	556948	282689	서울 강서구
+ELBON the table	f50	552114	303513	서울 강남구
+El Tapeo	f90	547686	296178	서울 관악구
+Elbon The Table	f70	552643	287535	서울 양천구
+Eleven Taphouse	f80	556069	283244	서울 강서구
+FIRE TASTE	f50	547020	263429	인천 중구
+Farm Table	f70	406482	538641	경북 포항
+Farm Table	f90	386845	459946	대구 중구
+Farmer’s Table	f90	579064	269500	경기 파주
+Five Tables	f82	555612	290359	서울 마포구
+Flightline Tap Room	f80	495769	304294	경기 평택
+GAMSUNG TACO & GRILL	f70	555105	291203	서울 마포구
+Gamsung Taco & Grill	f70	528692	305759	경기 수원
+Gamsung Taco and Grill	f72	556952	297617	서울 중구
+Gamsung Taco and Grill	f92	557242	297252	서울 종로구
+Gastro Table	f70	552715	302753	서울 강남구
+Gimhae Mi Ba Myit tar	f70	323456	488219	경남 김해
+GoGo Tacos	f70	316558	515803	부산 해운대구
+Gosu Tacos	f70	552541	291827	서울 영등포구
+Grand Table Buffet	f90	521261	482174	강원 정선
+Gravite Tavern	f80	315738	505659	부산 부산진구
+Gusto Taco	f90	554813	292281	서울 마포구
+H table	c60	382347	445120	대구 달서구
+HBC Tavern	f60	554214	298748	서울 용산구
+Hannam Tatsu	f70	553499	300891	서울 용산구
+Hash Table	c90	315769	506773	부산 부산진구
+Haystack Brewery and Taproom	f70	541043	313718	경기 성남
+Haystack Brewery and Taproom	f90	539122	308907	경기 성남
+Hearthstone Taphouse gastro pub	f50	553855	298736	서울 용산구
+Hohoon Table	f80	356671	524738	울산 남구
+Hola Tapas	f90	540706	297266	경기 안양
+Homestead Retro Table I’m Home	c70	532200	311026	경기 용인
+Hongsi Korean Table	f70	384516	520238	경북 경주
+Hotel Tate	h80	526361	303503	경기 수원
+Hu's Table	f90	557966	298812	서울 종로구
+Hương việt quán 베트남 쌀국수	m70	325481	460796	경남 창원
+IZAKAYA TAN 坦	f70	549661	302967	서울 강남구
+Im Kwon Taek Film Museum	s70	317328	512807	부산 해운대구
+In Table	f50	532956	306995	경기 용인
+Incomplete Table	f70	555525	290380	서울 마포구
+It Table	c90	549404	303524	서울 강남구
+Itaewon Taco	f70	553390	299428	서울 용산구
+JM Cook Today's table	f70	521468	310098	경기 화성
+JR Craft Tap House	f70	508063	305094	경기 평택
+Jeffrey Cafe Tasty Avenue	c80	532653	310840	경기 용인
+Jimmy's Taco	f50	550230	305663	서울 강남구
+John & Matt Taco	f70	557610	319087	경기 하남
+Joyous Tak Studio	s70	547730	303663	서울 서초구
+Js Table	f80	550251	305061	서울 강남구
+KAPPO TANO	f60	549758	299858	서울 서초구
+Kaffee Tasse	c50	559156	304884	서울 동대문구
+King Taco	f80	555263	292162	서울 마포구
+Kiwa Taproom	f90	557869	298171	서울 종로구
+Kkasamel Taco	f60	381213	314738	전북 전주
+KnewNew Table	c70	536416	306825	경기 성남
+Kokiri Taproom	f80	555989	282912	서울 강서구
+Korean Table Tatutan	f60	555538	293250	서울 마포구
+Kukuona Table	c60	389059	456846	대구 북구
+La Bonne Table	f50	519961	311456	경기 화성
+La Bonne Table	f90	520385	307156	경기 화성
+La Bonne Tart	f80	556475	294537	서울 서대문구
+La Table	f70	568865	459760	강원 평창
+La Tapa	f80	319323	509164	부산 연제구
+La Taqueria	f70	547793	337260	경기 광주
+La Tarta	c90	588779	377634	강원 춘천
+Lam taetae	f80	140604	225515	제주
+Le Bar La Table	f90	556428	298287	서울 중구
+Le Tao	f80	554550	322385	경기 하남
+Lee's table	c50	315949	285128	광주 광산구
+Little Tap	f90	437283	331855	대전 유성구
+Locavore table	s70	321109	507760	부산 동래구
+Locus Table	c70	292876	349898	전남 순천
+Lucky Table	m80	547974	296303	서울 관악구
+MAJESTEA Tavalon Tea Lounge	f70	552303	303756	서울 강남구
+MTG Osan Tabletop	m50	508110	304973	경기 평택
+Mad Tables	f70	524669	305916	경기 수원
+Mad Tables	f90	520227	307169	경기 화성
+Mahina Vegan Table	f92	551483	301598	서울 강남구
+Mahina Vegan Table	f92	552365	302307	서울 강남구
+Mari’s Table by Mare di Mari	f60	548629	301569	서울 서초구
+Masa Tacos	f70	552196	302174	서울 강남구
+MeiTāWang Egg Tart Store	f70	554287	305418	서울 성동구
+Meitawang Egg Tart	f80	554408	305026	서울 성동구
+Miners Tacos & Tequila	f40	557198	299131	서울 종로구
+Modern Table	c80	315390	506164	부산 부산진구
+Modern Table 301	c70	313516	510006	부산 남구
+Monts Taebaek	s70	622472	418528	
+Moon’s Tapa	f70	554194	295265	서울 마포구
+MÄM MÄM TABLE	f70	537810	311254	경기 성남
+Naan tandoor	f60	555906	293836	서울 서대문구
+Namaste Taste Of India	f60	557179	299755	서울 종로구
+New Taj Mahal	f80	436278	335242	대전 유성구
+New Taj Mahel	f50	533044	279159	경기 안산
+Nice Tax Free	m70	317314	494604	부산 강서구
+Nom Taco	f70	552681	303013	서울 강남구
+O2 Resort Taebaek South Korea	h70	517086	494833	강원 태백
+OLDIES TACO	f70	551917	302089	서울 강남구
+ON: TABLE	f70	551294	305708	서울 강남구
+Oil Tank Culture Park	s82	556778	289703	서울 마포구
+Oil Tank Culture Park	s82	557134	289350	서울 마포구
+Oldies Taco	f70	556509	299317	서울 중구
+One Tainer	f80	316960	416312	경남 진주
+PIRATE'S TABLE	f70	550255	305276	서울 강남구
+Paris Taco	f70	552570	303829	서울 강남구
+Park Tae-hwan Literature Pool	s90	543443	269582	인천 남동구
+Pasta Ta Ta	f70	556691	298195	서울 중구
+Pelicana Chicken Taepyeong	f80	432626	339745	대전 중구
+Phuket Table	f90	570703	268575	경기 파주
+Planet TATUIN	f50	554486	296922	서울 용산구
+Prina Table	f70	554176	304844	서울 성동구
+Publico Taco	f90	547765	295822	서울 관악구
+Rabbit Table	f60	324237	468774	경남 창원
+Rat A Tat, 렛어텟	f60	315363	506414	부산 부산진구
+Roy's Taco	f50	549985	277755	경기 부천
+Ruth's Table	m50	557431	300964	서울 종로구
+SB 베트남 쌀국수 반미	f70	565295	283781	경기 고양
+SOL Taphouse Gwangan	f90	314859	511451	부산 수영구
+Salon de Tangza	h90	152211	286105	제주
+Sam's table 샘스테이블	f80	435100	338500	대전 유성구
+Sam's table 샘스테이블	f80	435936	330278	대전 유성구
+Seafood Table	f70	240035	232886	전남 진도
+Season's Table	f70	555338	297339	서울 중구
+Selec The Table	f70	557956	299901	서울 종로구
+Select The Table	f50	554617	322389	경기 하남
+Select The Table	f70	530547	310568	경기 용인
+Seoul Taiwan Guesthouse	h80	555815	298006	서울 중구
+Share Table	f80	322798	487965	경남 김해
+Shim's Tapas	f60	555600	292768	서울 마포구
+Side Table	c90	556320	292502	서울 마포구
+Sleeping TABLE	f62	528344	301166	경기 수원
+Small Talk	f70	552902	289737	서울 영등포구
+Small Talk Coffee	c70	550469	304405	서울 강남구
+Snacking Taco	f70	557192	307104	서울 동대문구
+Sol Taco	f70	555956	294172	서울 마포구
+Songwol-dong Fairy Tale Village	s50	547766	262058	인천 중구
+Studio Taste Seoul	m80	556175	297887	서울 중구
+Sugar Tank	c50	149354	295972	제주 서귀포
+Sushi Ta	f80	551621	305061	서울 강남구
+T'ART	f76	553175	297305	서울 용산구
+T'aean-bando	s40	477722	233334	충남 서산
+T'aebaek-san	s70	351250	423888	
+T'aebaek-san	s70	361931	445740	경남 창녕
+T'aebaek-san	s70	489889	265695	충남 당진
+T'aebaek-sanmaek	s70	506334	523499	
+T'aebong-san	s70	299972	431667	경남 고성
+T'aebong-san	s70	411834	400417	경북 김천
+T'aebong-san	s70	420612	345305	충남 금산
+T'aebong-san	s70	440722	309806	공주
+T'aebong-san	s70	444388	394666	경북 상주
+T'aebong-san	s70	472861	541750	
+T'aebong-san	s70	477916	257833	충남 서산
+T'aebong-san	s70	543804	513232	강원 삼척
+T'aebong-san	s72	512500	536138	경북 울진
+T'aebong-san	s72	513139	535473	
+T'aehaeng-san	s60	445500	513166	
+T'aehwa-san	s60	471666	308333	충남 천안
+T'aejo-bong	s70	425722	298389	
+T'aejo-jae	s60	481945	320554	충남 천안
+T'ang-orum	s60	147862	268752	제주
+T.A.P	f53	385681	455781	대구 대구
+TAA	f90	553272	297372	서울 용산구
+TAANGO	f70	552884	303215	서울 강남구
+TAB	c90	559299	313160	경기 구리
+TAB	f99	553393	299222	서울 용산구
+TABATA	c70	554073	296774	서울 용산구
+TACO	f79	551948	302254	서울 강남구
+TACO CHAMPION	f70	557190	297781	서울 종로구
+TACO NAMATATA	f70	148251	247344	제주 서귀포
+TACOEAT	f70	553820	304939	서울 성동구
+TAG Brunch and Bar	f80	555520	291581	서울 마포구
+TAILOR COFFEE	c72	556275	298103	서울 중구
+TAILOR COFFEE	c72	556276	292073	서울 마포구
+TAILOR COFFEE	c72	556303	292636	서울 마포구
+TAILOR COFFEE	c72	557718	297386	서울 종로구
+TAK!	c70	384285	520994	경북 경주
+TAKE5	c70	536766	310764	경기 성남
+TAMA	f72	548512	289539	서울 구로구
+TAN	f72	530266	300545	경기 수원
+TANGERINE	m60	550226	310109	서울 송파구
+TANI	f74	555299	297085	서울 용산구
+TAPAS Gourmet	f60	557936	297092	서울 종로구
+TAPE	c75	553342	299083	서울 용산구
+TAPE SEOUL	f80	553435	299550	서울 용산구
+TAPS	f72	387030	459100	대구 북구
+TAPS	f72	388347	458701	대구 북구
+TARDEMAH	f70	557069	283776	서울 강서구
+TARR TARR	f50	564088	278898	경기 고양
+TARR TARR	f52	550516	275379	경기 부천
+TART moon 다원	c60	559810	282670	경기 고양
+TARTINE Coffee Bar @ Ryse Hotel	c70	555406	292092	서울 마포구
+TASCHEN Book Cafe & Bakery	c50	558254	300376	서울 종로구
+TASTE FATHER'S	f70	314796	505807	부산 부산진구
+TASTES	c80	151491	251781	제주 서귀포
+TAVS Espresso Bar	c82	548788	302805	서울 서초구
+THE BAKER'S TABLE	f72	555606	297339	서울 중구
+THE BAKERS TABLE	f72	553945	298734	서울 용산구
+TIME Tapdance Company	s70	549093	301152	서울 서초구
+Ta	c70	553726	298843	서울 용산구
+Ta1	c50	326370	509106	부산 금정구
+TaTa bakery	f70	552141	302331	서울 강남구
+Tab Espresso Bar	c70	274070	373453	전남 여수
+Tabby	m70	556117	298475	서울 중구
+Tabground-탭그라운드	s70	432863	342798	대전 중구
+Table	f93	555809	320460	경기 하남
+Table 49	f70	315527	511752	부산 수영구
+Table 9	c80	319213	407958	경남 진주
+Table A	c90	555406	292951	서울 마포구
+Table Arete	f90	539688	297509	경기 안양
+Table B	c72	556873	300766	서울 중구
+Table Dhote	f60	546984	314185	경기 성남
+Table Lay	f70	449281	324899	세종 공주
+Table Restaurant	f70	556466	298515	서울 중구
+Table Star	f60	551123	305889	서울 강남구
+Table Star	f70	552014	302337	서울 강남구
+Table Top	c60	381920	452227	대구 달서구
+Table32	f90	548319	289892	서울 구로구
+Tables	c72	555884	297443	서울 용산구
+Tables	c73	554263	294986	서울 마포구
+Tableview	f70	554458	298560	서울 용산구
+Tabom	f90	553330	299448	서울 용산구
+Tabong-san	s50	416771	430614	경북 구미
+Tabshop Bar	f70	551808	302525	서울 강남구
+Tabul-san	s40	484009	264716	충남 당진
+Tac 타크 성수	f70	554357	305197	서울 성동구
+Tacet	f70	558737	296931	서울 종로구
+Tachibana	f70	550390	300499	서울 서초구
+Tacit	c90	626646	455729	강원 고성
+Tacky Coffee	c72	549422	303667	서울 강남구
+Taco & Chili	f70	551978	302040	서울 강남구
+Taco Amigo	f70	553882	298817	서울 용산구
+Taco Bell	f70	538012	273871	인천 남동구
+Taco Bell	f70	553855	307402	서울 광진구
+Taco Bell	f70	555797	293710	서울 마포구
+Taco Bell	f72	544923	244802	인천 중구
+Taco Bell	f72	546659	243429	인천 중구
+Taco Bell	f73	549906	303652	서울 강남구
+Taco Bell	f73	549999	302664	서울 강남구
+Taco Bell	f80	383784	459290	대구 남구
+Taco Bell	f90	552423	292632	서울 영등포구
+Taco Bell Gangnam	f50	550146	302698	서울 강남구
+Taco Bong	f90	148401	248540	제주 서귀포
+Taco Canasta	f70	554806	301898	서울 성동구
+Taco Eat	f90	554845	292087	서울 마포구
+Taco Eats	f70	529578	305708	경기 수원
+Taco House	f50	589201	305289	경기 동두천
+Taco Lago	f70	448309	329340	세종 연기
+Taco Loco	f80	555814	293467	서울 마포구
+Taco Maco Pub and Grill	f80	555873	298616	서울 중구
+Taco Mex	f70	556513	299221	서울 중구
+Taco Minor	f80	553996	305049	서울 성동구
+Taco Stand	f90	554144	298730	서울 용산구
+Taco Tuesday	f70	554672	304559	서울 성동구
+Taco de Burro	f70	552615	299754	서울 용산구
+Taco n Tequila Incheon	f90	548949	256241	인천 중구
+Taco&Chip's	f70	435913	334640	대전 유성구
+Tacobam	f70	131131	234000	제주 서귀포
+Tacoeat	f70	548611	289276	서울 구로구
+Tacoeat	f70	550434	305463	서울 강남구
+Tacoeat Myoungdong	f60	556190	298749	서울 중구
+Tacolo Ssam Bar	f80	552061	303774	서울 강남구
+Tacoma Resort	h70	364730	352100	전북 장수
+Tacoma Teriyaki	f70	495980	304380	경기 평택
+Tacoro131	f80	546179	273470	인천 남동구
+Tact Coffee	c80	149456	253127	제주 성남
+Tae Pyung Yang Hotel Ansan	h50	530209	285109	경기 안산
+Tae-ch'i	s60	332444	287138	장성
+Tae-gogae	s40	281833	304056	
+Tae-san	s50	446528	327945	세종 연기
+Tae-san	s70	317889	450805	경남 창원
+TaeGeuk Engineering	m50	552397	271231	인천 계양구
+Taeam-san	s70	320694	472944	경남 창원
+Taeam-san	s70	353389	421722	
+Taean Coast National Marine Park	s50	475816	229069	충남 태안
+Taean Nonghyup Hanaro Mart	m70	521123	305771	경기 화성
+Taeanhaean National Park	s70	478720	214401	충남 태안
+Taebaek Mountains	s70	622473	418528	
+Taebaeksan	s72	509574	491524	강원 태백
+Taebaeksan Provincial Park	s50	511641	493024	강원 태백
+Taebak-kol	s60	407333	368444	
+Taebak-san	s60	282889	241001	전남 목포
+Taebakkol-san	s50	367430	461408	대구 달서구
+Taebang-san	s50	285862	398334	
+Taeboksan	s60	392584	453416	대구 북구
+Taebong Bridge	s40	620545	326910	강원 철원
+Taebong-san	s70	218250	267417	완도
+Taebong-san	s70	219138	287695	
+Taebong-san	s70	231555	285805	
+Taebong-san	s70	286500	455584	거제
+Taebong-san	s70	302167	469083	경남 거제
+Taebong-san	s70	456667	533750	
+Taebong-san	s70	456972	281638	
+Taebong-san	s70	463666	453945	안동
+Taebong-san	s70	517028	309721	경기 화성
+Taebong-san	s70	537000	307082	경기 성남
+Taebongsan	s60	520667	332834	경기 용인
+Taebongsan	s70	477417	351251	충북 청주
+Taech'i-jae	s70	517722	515362	
+Taechon Beach Association	h60	430082	251824	충남 보령
+Taedok-san	s50	381417	467278	대구 수성구
+Taedok-san	s70	291389	427833	고성
+Taedok-san	s70	381667	456388	대구 달서구
+Taedok-san	s70	525722	428028	강원 영월
+Taedu-san	s50	373877	329823	진안
+Taeduk Radio Astronomy Observatory	s70	439758	337509	대전 유성구
+Taedun-san	s70	245194	261973	
+Taedun-san	s70	445361	516027	
+Taedŏk-san	s70	382500	350084	
+Taegak-san	s70	382500	245473	전북 군산
+Taegisan	s60	560199	428561	
+Taegok-kogae	s50	565862	365166	경기 홍천
+Taegok-san	s60	299528	425723	
+Taegosan	s50	505500	392473	충북 충주
+TaeguTec Ltd Korea	m70	379883	462609	대구 대구
+Taeguksan	s50	290027	389695	
+Taegwi-san	s60	282055	437501	경남 통영
+Taehaeng-san	s60	521675	290399	경기 화성
+Taehee Bodega	m70	141318	226142	제주
+Taehwa River Grand Park	s80	341460	515290	경남 양산
+Taehwa River Iaan Exordium	s60	355313	532258	울산 중구
+Taehwa River Park	s70	354976	530823	울산 남구
+Taehwagang Grand Park	s80	355016	529830	울산 중구
+Taehwagang National Garden	s70	354776	529621	울산 남구
+Taehwaru Pavilion	s70	355337	530778	울산 중구
+Taehwasan	s60	511706	448475	
+Taehwasil-san	s60	558362	482667	강릉
+Taehyang	c80	588840	320538	경기 포천
+Taeja-bong	s60	392805	419277	경북 성주
+Taejeon Station	t70	391970	454701	대구 북구
+Taejeongsan	s40	420000	493334	
+Taeji-gogae	s40	533083	314473	경기 용인
+Taejongdae	s65	305806	509055	부산 영도구
+Taejongdae	s75	306188	508131	부산 영도구
+Taejongdae Resort Park	s63	305308	508721	부산 영도구
+Taejongdae Resort Park	s63	305964	507998	부산 영도구
+Taejongdae Resort Park Office	s70	305964	507998	부산 영도구
+Taejongsa Temple, Busan	s90	305612	508860	부산 영도구
+Taekwondo Museum	s70	400859	377731	전북 무주
+Taekyung University	h70	383577	482325	경북 경산
+Taemi-san	s60	400559	526693	경북 경주
+Taemi-san	s70	267416	377444	전남 여수
+Taemi-san	s70	481501	421305	
+Taemo-san	s50	565527	251223	인천
+Taemping Espresso	c60	556917	301224	서울 중구
+Taenggang-san	s50	477612	295445	충남 아산
+Taeni Mountain	s50	367590	441308	대구
+Taeso-san	s50	477739	217520	충남 태안
+Taeson-bong	s50	604416	439527	
+Taesu-gol	s70	236056	269443	
+Taesung-yong	s50	613695	434556	
+Taesŏng-san	s60	388500	426472	
+Taesŏnggŏn-jae	s40	516111	421250	충북 제천
+Taetea	c90	548394	305951	서울 강남구
+Taeusan	s60	432028	423028	경기 상주
+Taewang-san	s60	411056	368834	
+Taewang-san	s70	145583	287221	제주 서귀포
+Taeyongsan	s50	584501	382027	
+Taffin	f90	554760	297819	서울 용산구
+Tag	c80	549553	349567	경기 양평
+Tahoe Coffee	c70	555722	295466	서울 마포구
+Taico อีสานแซบเวอร์	f70	435869	333895	대전 유성구
+Tail45	s70	523584	311768	경기 용인
+Tailor Coffee	c92	552016	302124	서울 강남구
+Taiwan Sugar	c60	555223	292173	서울 마포구
+Taiwan Sugar	f80	315450	506065	부산 부산진구
+Taiway 샤브샤브	f80	555587	290941	서울 마포구
+Taj Mahal Halal Indian Restaurant	f80	322257	467655	경남 창원
+Taj Mahal Indian Restaurant	f90	323495	488232	경남 김해
+Taj Palace Indian Restaurant	f90	553370	299543	서울 용산구
+TajMahal	f70	326602	450484	경남 창원
+Taka	f90	552892	299324	서울 용산구
+Takche-san	s50	464167	273055	충남 홍성
+Take 5	f90	547323	281301	경기 부천
+Take A Little Time	f50	531337	283289	경기 안산
+Take C	c90	553354	300108	서울 용산구
+Take Coffee	f70	534643	299659	경기 의왕
+Take Green	c90	524275	350726	경기 이천
+Take Hotel	h90	541885	288288	경기 광명
+Take Me	c70	537243	312345	경기 성남
+Take Out 죽&비빔밥	f80	535169	312315	경기 성남
+Take Wave	c80	528718	306038	경기 수원
+Take a Break	f70	540107	296986	경기 안양
+Take a Few	c50	315319	506609	부산 부산진구
+Take a Shower	c70	550751	310440	서울 송파구
+Take a Step	c70	538415	311134	경기 성남
+Take the Lift	f90	481189	310739	충남 천안
+Takeaway Coffee Espresso Bar	c80	555667	297673	서울 중구
+Takedaya	f70	314658	511279	부산 수영구
+Taki	f7x	449118	325866	세종 연기
+Taki Teppanyaki & Highball	f70	554839	291666	서울 마포구
+Takitate Kamaba	f70	552183	304260	서울 강남구
+Takk	c72	554726	304275	서울 성동구
+Takkol-chae	s50	241167	260000	전남 해남
+Takobi	f70	551055	308567	서울 송파구
+Takobi	f70	554471	296838	서울 용산구
+Takodil	f60	576391	277110	경기 파주
+Takohara	f70	528519	301224	경기 수원
+Takoma	f50	495961	304349	경기 평택
+Taksim Kebab	f90	553434	299366	서울 용산구
+Takumi Nagasaki	f70	309774	503658	부산 중구
+Tal-san	s60	397139	440028	경북 칠곡
+Talad	f70	552676	303768	서울 강남구
+Talbawi-bong	s50	505028	502195	
+Tales	f90	537038	310757	경기 성남
+Tales of Bartensta	c80	528254	305852	경기 수원
+Talk Soon	f70	148722	249059	제주 청주
+Talk in Coffee	c80	550886	305976	서울 강남구
+Talking Bread	f80	281029	246635	전남 무안
+Talkmemory	c70	553848	295988	서울 용산구
+Talkraphy	c90	559282	243752	인천
+Tall Tale	f80	556269	292615	서울 마포구
+Talon de cafe	f70	552572	305049	서울 강남구
+Taloya	f70	548395	301813	서울 서초구
+Talsal-lyong	s40	631584	417138	
+Talsan-bong	s50	134612	283084	제주 서귀포
+TamTam	f70	550042	302799	서울 강남구
+Tama Dining Lounge	f80	548513	289506	서울 구로구
+Tamanoka	f70	551792	290540	서울 영등포구
+Tamara Jeju	h70	125192	251047	제주 서귀포
+Tamiya Plamodel Factory	m50	552923	296390	서울 용산구
+Tammora	f70	125920	240597	제주 서귀포
+Tamnapizza	f70	518438	310283	경기 화성
+Tampa Sandwich Bar	f72	552659	303405	서울 강남구
+Tampa Sandwich Bar	f82	552668	304121	서울 강남구
+Tamradam Jonggak 탐라담 종각점	f70	556961	298476	서울 중구
+Tamrayukhae	f70	526798	300218	경기 수원
+Tamsig	f50	315947	506498	부산 부산진구
+Tamtam	f70	555510	297221	서울 중구
+Tamyang-daem	s60	337639	301472	전남 담양
+Tan	f52	536006	293090	경기 군포
+Tan-san	s60	471670	418169	경기 성남
+Tanbong-san	s50	356772	426246	경남 합천
+Tancheon Sports Complex	s90	541016	312058	경기 성남
+Tanco Cafe	f70	353820	534750	울산 남구
+Tands	f70	548506	304346	서울 강남구
+Tanduleu	f90	549787	277657	경기 부천
+Tang Contemporary Art Seoul	s90	552639	304700	서울 강남구
+Tang-gogae	s60	379917	506528	
+Tang-gogae	s60	510500	404945	
+Tang-gogae	s70	351694	461944	경남 밀양
+Tang-orum	s60	133361	233555	제주 서귀포
+Tang-san	s50	492972	253805	충남 당진
+Tang-san	s60	351639	462861	밀양
+Tang-san	s60	458944	279333	
+Tang-san	s60	483917	236722	서산
+Tang-san	s60	485084	269861	충남 당진
+Tang-san	s60	489278	271111	충남 당진
+Tang-san	s60	530638	304277	경기 수원
+Tang-san	s70	335250	435195	
+Tang-san	s70	480945	260556	충남 서산
+Tang-san	s72	352222	439556	대구
+Tang-san	s72	353806	441222	창녕
+Tangdong Ch'eyuk Kongwon	s60	535427	294248	경기 군포
+Tangerine	c72	551344	302591	서울 강남구
+Tangerine Coffee	c80	123635	250862	제주 서귀포
+Tangeum Lake	s70	502194	386527	충북 충주
+Tangeumdae Height	s70	498915	390081	충북 충주
+Tanggaesan	s50	488611	306056	충남 아산
+Tanghuo Kungfu	f70	556996	298518	서울 종로구
+Tangjae-san	s70	498833	250917	당진
+Tangjung-san	s50	550194	421778	강원 횡성
+Tangle	f70	315418	506721	부산 부산진구
+Tangled Cassette	f70	553124	297189	서울 용산구
+Tangmok-chae	s70	561667	477139	강릉
+Tangmok-san	s50	497138	269444	충남 당진
+Tangorum	s50	146638	277777	제주
+Tangsu-gol	s40	617556	430250	인제
+Tani	c54	551793	301742	서울 서초구
+Tani Next Door	f90	556419	298165	서울 중구
+Tanibay Hotel	h70	349309	543122	울산 동구
+Tanino Seongsu	f60	554264	305505	서울 성동구
+Tanji-bong	s60	378278	407058	경남 합천
+Tann Beach Club & Resort	s80	602524	472088	강원 양양
+Tanneryshoes	m50	434640	340099	대전 중구
+Tanoshii.타노시	f50	310449	503699	부산 중구
+Tantan Noodles Kitchen	f70	550924	306173	서울 강남구
+Tanz Bar	f80	551483	301598	서울 강남구
+Tanz Bar	f80	555029	292212	서울 마포구
+Tao	f90	548362	289540	서울 구로구
+Tap Cafe	c60	544466	313944	경기 성남
+Tap Coffe	c70	547091	262427	인천 중구
+Tap Dog	f40	315415	506232	부산 부산진구
+Tap Public	f90	552318	292348	서울 영등포구
+Tap Security Place	f70	315313	511787	부산 수영구
+Tap Shop Bar	f70	557978	289138	서울 마포구
+Tap Station 탭스테이션	f70	315392	505798	부산 부산진구
+Tap-san	s60	426605	316447	논산
+TapHouse LINGO 2&3	f90	547948	295557	서울 관악구
+TapHouse Lingo.1	f90	547038	294002	서울 관악구
+Tapa Copa	f70	553253	297321	서울 용산구
+Tapa Del Dia	f70	548434	298441	서울 서초구
+Tapas Disco	f52	288996	469263	경남 거제
+Tapas Disco	f52	289496	468623	경남 거제
+Tapas Tokki	f80	315741	512017	부산 수영구
+Tapeo	f80	553437	298861	서울 용산구
+Tapered Coffee	c80	554355	301476	서울 성동구
+Taphous Alecrew Craft Beer	f90	555594	293024	서울 마포구
+Taphouse60	f80	314985	284908	광주 서구
+Taplay Coffee	c70	554068	312467	서울 강동구
+Tappaulin	c80	528285	301655	경기 수원
+Tapsa Temple	s80	375808	341026	전북 진안
+Tapster	f70	556879	293182	서울 서대문구
+Taptapknead	c70	532886	398838	강원 원주
+Tapzin: 'Forever Young at Heart'	s70	556759	297615	서울 중구
+Taqueria El Molino	f90	554739	304120	서울 성동구
+Tara	f7x	551877	302399	서울 강남구
+Tara Restaurant	f90	386650	459390	대구 중구
+Tarae-san	s70	525770	430900	강원 영월
+Tarak-san	s50	552636	472152	강원 정선
+Tarak-san	s70	486611	266027	충남 당진
+Tarang-gogae	s40	511472	410667	제천
+Tari-gol	s70	423278	364556	충북 옥천
+Tari-jae	s60	438611	271194	
+Tarinae-gogae	s40	542334	307528	경기 성남
+Tarot & Gallery, Cafe	f60	553454	298824	서울 용산구
+Tarp-타프	f50	552114	303513	서울 강남구
+Tarr Tarr	f42	555537	293708	서울 마포구
+Tarr Tarr	f52	552953	296395	서울 용산구
+Tarr Tarr	f70	549906	302573	서울 강남구
+Tarr tarr	f80	551380	310463	서울 송파구
+TarrTarr 타르타르	f50	549237	272475	인천 부평구
+Tart Ell	f70	451582	323345	세종 연기
+Tart Seongsu	f70	554390	305141	서울 성동구
+Tartan House	f70	554836	302209	서울 성동구
+Tartine	f72	550168	305050	서울 강남구
+Tartine	f72	552913	296693	서울 용산구
+Tartine Bakery	f92	553450	300858	서울 용산구
+Tartine Bakery Cheongdam	f80	552461	303986	서울 강남구
+Tartine Bakery 용산 아이파크 몰	f70	552952	296578	서울 용산구
+Tarum-san	s50	330777	521084	부산
+Tass 신사동 가로수길 싱글몰트 위스키바	f82	551483	301598	서울 강남구
+Tass 신사동 가로수길 싱글몰트 위스키바	f82	552166	301983	서울 강남구
+Tasse Hause	c70	551444	301118	서울 서초구
+Taste Of Korea	s70	557828	298553	서울 종로구
+Taste Of Thailand	f90	495939	304340	경기 평택
+Taste Village	f70	576936	269539	경기 파주
+Tastement	f70	551453	302060	서울 강남구
+Tasting 4	f50	557886	298827	서울 종로구
+Tasting Museum	c70	531162	305460	경기 수원
+Tasty Avenue	m72	532643	310855	경기 용인
+Tasty Garden	f70	385755	462487	대구 수성구
+Tasty Ground	f70	537641	301038	경기 의왕
+Tasty K	s60	551483	301598	서울 강남구
+Tasty K	s90	548051	300897	서울 서초구
+Tasty Kitchen	f60	544996	245112	인천 중구
+Tasty Seoul Market	m70	552597	292841	서울 영등포구
+Tata Espresso Bar	c90	316403	511791	부산 수영구
+Tatd	f70	551973	302054	서울 강남구
+Tate Coffee	c70	550582	310129	서울 송파구
+Tati	c76	556114	290035	서울 마포구
+Tatsumi 다쯔미	f80	555688	303973	서울 성동구
+Taupe	f80	556249	300452	서울 중구
+Taurus	c50	532731	293894	경기 의왕
+Taurus Steakhouse	f60	309918	502981	부산 중구
+Tavolo 24	f90	557018	300892	서울 종로구
+Tavs Espresso Bar	c72	549182	303756	서울 강남구
+Tawa	f7x	556330	297374	서울 중구
+Tax Free Shopping Big Market	m60	149984	246191	제주
+Taxco Market	f70	547189	263100	인천 중구
+Tayo Kids Cafe	c50	316807	517907	부산 해운대구
+Tazza Doro	c90	520903	309447	경기 화성
+Tazza d’oro	c92	550257	302395	서울 강남구
+Tazzadoro	c72	548723	304720	서울 강남구
+Tazzadoro	c80	552976	296468	서울 용산구
+Teal Table	s60	554389	305717	서울 성동구
+Tennessee Table	f90	152202	286073	제주
+The Green Table	f90	552537	303860	서울 강남구
+The Grove Table	f70	578620	492748	강원 강릉
+The Table	f70	448835	233678	충남 태안
+The Table	f90	316138	506612	부산 진구
+The Table	f90	559106	303799	서울 동대문구
+The Table Brewing Co	f52	555066	295594	서울 마포구
+The Table Han River Taproom	f70	553989	294428	서울 마포구
+The Table Kitchen	f70	553859	301037	서울 용산구
+The Taco Booth	f70	533047	394935	강원 원주
+The Taco Booth	f70	546814	243902	인천 중구
+The Taco Booth	f72	549800	305376	서울 강남구
+The Taco Booth	f72	550617	310855	서울 송파구
+The Taco Booth	f72	551736	310278	서울 송파구
+The Taco Booth	f93	552518	303694	서울 강남구
+The Taco Booth Lab	f70	550110	301122	서울 서초구
+The Taco Booth NYC	f70	551155	305885	서울 강남구
+The Underground Tasty Platform	f80	549830	302536	서울 강남구
+The tap house	f70	540164	310931	경기 성남
+Thirsty Monk Taphouse	f40	549874	302537	서울 강남구
+Thirsty Monk Taphouse	f60	539071	309067	경기 성남
+Thirsty Monk Taphouse	f80	553422	298869	서울 용산구
+Tieris Tea Tasting Room	c70	554798	291568	서울 마포구
+Tipsy Cow Tavern	f90	396023	542702	경북 포항
+Tipsy Taco	f70	554506	298490	서울 용산구
+Tokyo Table	f70	314826	511417	부산 수영구
+Turtle Taps	f70	554900	291753	서울 마포구
+Ulala Tacos 울라라 타코스	f50	539250	292699	경기 안양
+Uncommon Table	f60	150970	252200	제주 서귀포
+Vatos Urban Tacos	f70	550929	306148	서울 강남구
+Vatos Urban Tacos	f90	553458	299023	서울 용산구
+Vin Ta	f72	551082	304841	서울 강남구
+Western Tacos	f70	555846	292487	서울 마포구
+White Rabbit Tap House	f90	553914	298734	서울 용산구
+Willow Table	f70	533401	309560	경기 용인
+Won Tacos • 원타코스	f90	554828	291933	서울 마포구
+Woo Kook Table	f70	528712	306060	경기 수원
+Yumi Taco	f70	447872	329032	세종 연기
+Yumi Taco	f70	556639	318832	경기 하남
+beluca's table	f70	551488	305250	서울 강남구
+cafe TALKn	c70	555005	303107	서울 성동구
+con Taco	f90	567745	304363	서울 도봉구
+farm table	f70	382506	462264	대구 수성구
+fire taco	f70	554490	298495	서울 용산구
+meep taphouse	f70	618700	460290	강원 속초
+mom's table HYGGELIGT	f70	557431	297166	서울 종로구
+nuri gamja tang	f50	314891	511338	부산 수영구
+on était là	f90	555031	305141	서울 성동구
+orby By TAILOR COFFEE	c90	549688	305389	서울 강남구
+tab.c	f80	499136	308254	경기 평택
+taewooma	f60	555259	292206	서울 마포구
+take 5	c50	554821	294161	서울 마포구
+take five	c70	576260	487382	강원 강릉
+tangerine	c72	551816	302974	서울 강남구
+tap	f80	481525	310823	충남 천안
+tap into	c70	541201	312637	경기 성남
+tapas bar	f70	553488	299250	서울 용산구
+tarot	c50	548538	278073	경기 부천
+tarte	f70	525555	302717	경기 수원
+tate coffee house	c80	555995	291878	서울 마포구
+tatum	c80	573466	304129	경기 의정부
+the W Tavern Club	f70	497229	303757	경기 평택
+Ŏt'ae-san	s60	365834	418417	
+Ŏtaesan	s52	483694	312640	충남 천안
+หมูกระทะไทย.byพี่แบม 무까타 대국 뷔페	f70	458479	418847	경북 문경
+ไทบ้าน Taibaan PUB	f80	480980	277594	충남 당진
+幸福堂 Xing Fu Tang	c80	551762	290545	서울 영등포구
+牛TABLE	f75	539812	311341	경기 성남
+가락시장 태평양수산	m60	549260	311733	서울 송파구
+가오 베트남 쌀국수	f70	558427	300098	서울 종로구
+걸작떡볶이 성남 태평점	f70	544429	313818	경기 성남
+경주 추억의 달동네	s82	379760	531251	경북 경주
+경주 추억의 달동네	s92	380363	531211	경북 경주
+고읍내해장국추어탕	f50	551204	344652	경기 양평
+교촌치킨 달동점	f80	353462	532436	울산 남구
+구빙담	f60	357076	524827	울산 중구
+구빙담 본점	c70	353055	529493	울산 남구
+길향식당	f50	549238	289334	서울 구로구
+김포 구래동 Cafe Tabi 일본식카페 & 키친	c80	564410	262544	경기 김포
+김포 구래동 Cafe Tabi 일본식카페 & 키친	c80	564411	267142	경기 김포
+나사리 쌀국수	f70	335692	534078	울산
+노걸대감자탕순대국&쌀국수	f70	435168	338834	대전 서구
+누이 Table	f90	555027	305334	서울 성동구
+다낭댁 쌀국수	f70	448720	326546	세종 연기
+달동 영천육회	f50	353720	531699	울산 남구
+달동고래맛집	f50	353580	532436	울산 남구
+달동네	f60	610375	370463	강원 화천
+달동네고깃집	f90	536245	310751	경기 성남
+달동네곰상	f70	558889	294518	서울 서대문구
+달동네과자점	f40	385063	465136	대구 수성구
+달동네떡볶이	f60	353601	531741	울산 남구
+달동네순대	f90	498280	436990	충북 단양
+달동네숨두부	f70	126228	241225	제주 서귀포
+달동네식당	f50	383521	313084	전북 전주
+달동문화공원	s60	354321	532923	울산 남구
+달동밀면	f70	353426	532004	울산 남구
+달동의밤	f70	353480	532450	울산 남구
+달동일번지	f80	353529	533077	울산 남구
+달동주공아파트 1단지	s50	353501	532659	울산 남구
+달동쭈꾸미	f60	353648	532278	울산 남구
+달동한우대장	f60	353360	532362	울산 남구
+달동해물마당	f80	353663	533366	울산 남구
+달동회관	f50	353529	532339	울산 남구
+달동회센타	f50	353396	531956	울산 남구
+대국민찜닭 세종직영점	f50	449573	326215	세종 연기
+대륭각	f70	548559	289700	서울 구로구
+대륭부동산	f60	539692	297478	경기 안양
+대항마을	s70	301250	482705	부산 강서구
+더테이블브루잉 The Table Brewing Co	f90	556965	298433	서울 중구
+동남집 대륭17차점	f80	546856	288638	서울 금천구
+두경액자	m60	435687	344508	대전 동구
+두경오리농장	f60	571397	269537	경기 파주
+두경희만두전골	f70	553416	322855	경기 하남
+디어탭룸 Deer Taproom	f80	534775	392730	강원 원주
+라멩하우스	f70	148407	252073	제주 성남
+라멩하우스	f70	154844	269363	제주
+라이옥 베트남 쌀국수	f80	332937	500935	경남 양산
+란 쌀국수	f90	479707	315915	충남 천안
+렌조 타파타 Lenzo Tapata	f90	274176	374180	전남 여수
+로우파이테이블 Rawpie table	f62	556890	297701	서울 중구
+로우파이테이블 Rawpie table	f72	559488	294177	서울 서대문구
+로우파이테이블 Rawpie table	f73	558053	296762	서울 종로구
+로컬 사이공 쌀국수	f70	527488	301640	경기 수원
+롤링커피 달동 본점	c90	353233	532890	울산 남구
+롤링테이블 Rolling Table	f60	480199	311981	충남 천안
+롯데호텔월드 도림 The Canton Table	f80	551153	310024	서울 송파구
+루멕	c70	555720	296776	서울 중구
+맛골	f70	606380	467701	강원 양양
+맛골뒷고기	f70	317996	495405	부산 강서구
+멕시코식당 구디스 타코 Goodies taco	f80	321166	507459	부산 동래구
+모박사 부대찌개 논산연무대점	f60	413051	310757	충남 논산
+모박사 부대찌개 동탄점	f80	520213	307327	경기 화성
+모박사부대찌개	f50	525195	349003	경기 이천
+모박사부대찌개	f70	501050	321865	경기 안성
+모박사부대찌개	f70	535218	272066	경기 시흥
+모박사부대찌개	f70	539278	295466	경기 안양
+모박사부대찌개	f80	501511	309243	경기 평택
+모박사부대찌개	f80	523027	306807	경기 화성
+모박사부대찌개	f80	525901	305793	경기 수원
+모박사부대찌개	f80	530875	290354	경기 안산
+모정산골냉면	f70	387003	312718	전북 전주
+모정쌈밥	f60	295334	348666	전남 순천
+모정엔틱카페	c80	340951	340760	전북 남원
+모정해물탕	f90	289419	462716	경남 거제
+미식당 쌀국수	f80	537622	311736	경기 성남
+바네스타코 BANES TACO	f70	540492	272407	인천 남동구
+박군치킨 고읍점	f70	579362	308645	경기 양주
+방배동 쌀국수	f80	548041	298440	서울 서초구
+배달의 쌀국수 대전동구점	f50	434726	343665	대전 동구
+베트남 쌀국수	f50	433112	343166	대전 동구
+베트남 쌀국수	f62	323784	458405	경남 창원
+베트남 쌀국수	f62	551713	283996	서울 양천구
+베트남 쌀국수	f72	315471	503768	부산 부산진구
+베트남 쌀국수 포냐	f60	315599	498473	부산 사상구
+베트남 전통 쌀국수	f90	325466	460798	경남 창원
+보룡제과	f90	144800	291520	제주 서귀포
+붓토리마을	f60	565607	312890	경기 남양주
+빨간 쌀국수 미남역	f70	320396	506593	부산 동래구
+사이공 우리고향 쌀국수	f90	547475	363718	경기 양평
+삼남면촌닭 달동	f50	353555	532275	울산 남구
+생활맥주 달동점	f50	353559	532351	울산 남구
+서울탄츠스테이션 seoul tanz station	s70	417905	439767	서울 중구
+설천순 대국밥 유성직영점	f80	435737	334664	대전 유성구
+성희포차 고읍점	f70	579360	307912	경기 양주
+솔궁회관	f60	277528	245831	전남 영암
+스타벅스 태평점	c90	432303	339346	대전 중구
+슬리핑 테이블 Sleeping Table	c70	528344	301167	경기 수원
+신머이 쌀국수	f70	538657	293169	경기 안양
+신전떡볶이 태평점	f60	544437	313497	경기 성남
+신짜우 베트남 쌀국수	f60	151785	257669	제주
+쌀국수	f74	564756	303636	서울 도봉구
+쌀국수&커피	f70	567289	459405	강원 평창
+쌀국수맛집 포앤시드니	f80	563993	306424	서울 노원구
+쌀국수반가	f50	539987	297467	경기 안양
+쌀국수집	f70	319616	507700	부산 연제구
+쌀국수집 봉곡점	f70	414706	430998	경북 구미
+안남미가 쌀국수	f90	552369	313380	서울 강동구
+안남미가 쌀국수전문점	f80	322841	488345	경남 김해
+양식탁-Lamb Table	f60	320991	285994	광주 북구
+양양 쌀국수해준집	f70	607378	462267	강원 양양
+어송스시	f60	527939	304247	경기 수원
+언양 구빙담	c50	353722	531667	울산 남구
+엔제리너스 울산 달동 록키점	c80	353644	532798	울산 남구
+여주군 가남면 태평리	f70	518782	355750	경기 여주
+연희탭룸 YeonHui Taproom	f80	556629	292822	서울 서대문구
+예가메밀 막국수 달동점	f70	353519	532090	울산 남구
+오 나폴리 핏짜 리아	f80	435995	330844	대전 유성구
+올리카 Table Olika	c80	555920	308193	서울 광진구
+완백부대찌개	f72	552436	292576	서울 영등포구
+완백부대찌개	f74	556290	297504	서울 중구
+완백부대찌개	f74	556516	298720	서울 중구
+완백부대찌개	f74	556945	298796	서울 종로구
+완백부대찌개	f74	556970	298135	서울 종로구
+완백부대찌개 삼겹살 운정본점	f90	572747	273756	경기 파주
+완백부대찌개삼겹살	f70	551571	289945	서울 영등포구
+완백부대찌개삼겹살	f70	556131	283633	서울 강서구
+원조 태평동 곱창	f50	544474	312913	경기 성남
+응웬 배트남 쌀국수	f50	537759	265574	인천 연수구
+이씨솜씨 달동본점	f70	353508	532336	울산 남구
+점보포미 쌀국수 쌍용점	f70	479841	312013	충남 천안
+정미소 쌀국수	f70	557151	297518	서울 종로구
+정일백 하노이 쌀국수	f80	556334	297077	서울 중구
+정통 나폴리 핏짜 레스토랑 라 비아 나폴리	f50	538412	312176	경기 성남
+지짐이 달동점	f70	353514	532255	울산 남구
+카페인신현리 탭앤그릴 Tap & Grill	f90	552851	299290	서울 용산구
+커피빈 태평로점	c70	556099	297471	서울 중구
+콩두주백 태평직영점	f70	544121	313260	경기 성남
+크앙분식	f70	557594	300168	서울 종로구
+크앙분식대전관저점	f60	429775	333659	대전 서구
+큰사람유통 24시 부산국밥 달동점	f50	353652	533732	울산 남구
+타스 Tas.Seoul	f70	555912	292555	서울 마포구
+타코벨 Taco Bell	f70	557053	297624	서울 종로구
+타코야킹 TakoyaKing	f80	354024	525724	울산 남구
+타크 TAC	f90	553770	300256	서울 용산구
+타파스옥 Tapas Oak	f70	557570	297127	서울 종로구
+탁브루 Taak Brew	f80	548551	274229	인천 부평구
+탄천산책로: 태평동	s80	544332	311839	경기 성남
+탄커피 TanCoffee	c90	541159	312464	경기 성남
+탈리 커피 로스터즈 Talli Coffee Roasters	c70	152999	261827	제주 서귀포
+탐앤탐스 태평동점	c90	544257	313654	경기 성남
+태평 24시 감자	f80	543957	312690	경기 성남
+태평 돈가스	f90	544782	312768	경기 성남
+태평 웰빙텔	h50	544190	313583	경기 성남
+태평SK뷰아파트	s50	382470	313950	전북 전주
+태평가	f60	548164	301356	서울 서초구
+태평가마솥곰탕	f80	529887	340919	경기 이천
+태평고택	h40	382147	313700	전북 전주
+태평공원	s70	544093	312051	경기 성남
+태평관	f60	503571	326528	경기 안성
+태평농원	h80	462832	402813	문경
+태평다원	c60	389122	460223	대구 북구
+태평동 5641	f70	544472	312959	경기 성남
+태평로	f80	531759	283287	경기 안산
+태평로 부대찌게	f70	559773	309040	서울 중랑구
+태평로2가	s70	556670	296699	서울 중구
+태평루	f50	316223	516410	부산 해운대구
+태평리 터미널	s90	520492	354421	경기 여주
+태평마트	m70	383846	313841	전북 전주
+태평반점	f70	314633	466280	경남 창원
+태평반점	f70	410974	437840	경북 구미
+태평백화점	m70	548691	298165	서울 서초구
+태평분식	f70	544563	313220	경기 성남
+태평살롱	c70	387291	459232	대구 중구
+태평생고기	f70	516921	312253	경기 화성
+태평성	f40	384155	448850	대구 달서구
+태평성대	f50	406809	433505	경북 칠곡
+태평성대 경상감영공원	s50	442093	417985	경북 상주
+태평소	f50	519490	486506	강원 정선
+태평소	f72	584959	374931	강원 춘천
+태평소	f72	585118	373490	강원 춘천
+태평소곱창	f70	432786	339944	대전 중구
+태평소국밥	f72	431432	339864	대전 중구
+태평소국밥	f84	434941	336809	대전 서구
+태평소국밥	f93	435406	337776	대전 서구
+태평숯불갈비	f60	568460	304344	서울 도봉구
+태평식당	f60	281197	244295	전남 목포
+태평식당	f70	124714	256873	제주 서귀포
+태평식당	f82	549944	303529	서울 강남구
+태평식당	f90	416154	301647	충남 논산
+태평식당	f90	480983	314892	충남 천안
+태평식당	f92	550349	304664	서울 강남구
+태평아구찜	f80	548590	298124	서울 서초구
+태평양	f70	256828	260631	전남 해남
+태평양 로바다야끼	f70	310042	502724	부산 중구
+태평양돈까스	f70	537664	300981	경기 의왕
+태평양물회	f70	620450	459020	강원 속초
+태평양수산	f50	556691	303036	서울 성동구
+태평양양어장	f50	280371	471552	경남 거제
+태평양참치	f80	551071	305531	서울 강남구
+태평양참치	f90	411685	434403	경북 구미
+태평양참치옥계점	f80	413683	442033	경북 구미
+태평양해물탕	f50	354030	532629	울산 남구
+태평양호	f80	553148	250218	인천 중구
+태평양회센타	f40	335047	504125	경남 양산
+태평양횟집	f50	326815	509098	부산 금정구
+태평양횟집	f70	309796	502712	부산 중구
+태평양횟집	f90	318793	512545	부산 해운대구
+태평역	t94	543963	312808	경기 성남
+태평오거리	s70	544729	313490	경기 성남
+태평옥	f90	556485	298923	서울 중구
+태평온돼지국밥	f70	521142	354212	경기 여주
+태평자연산잡어회	f70	433096	339700	대전 서구
+태평족	f70	287904	442110	경남 통영
+태평족발	f60	432564	339577	대전 중구
+태평진미집	f90	382608	313937	전북 전주
+태평집	f70	383570	313598	전북 전주
+태평초	f70	402890	533816	경북 포항
+태평한우	f80	432570	339338	대전 중구
+태평회수산	f70	569160	276286	경기 고양
+토크인커피 울산점 Talk in Coffee Ulsan	c60	353949	533581	울산 남구
+토피 Taupie	f70	548741	299458	서울 서초구
+투윙 제주외도점	f80	148679	243249	제주
+툭툭탁 Tuk Tuk Tak	f70	555636	307629	서울 광진구
+파이브테이블스 five tables	f50	554951	291701	서울 마포구
+포냐 베트남 쌀국수	f60	549784	302795	서울 강남구
+포무드 쌀국수와 월남쌈	f90	563914	267412	경기 김포
+포비엣 Pho Viet 무계동 비엣남 쌀국수	f70	320479	480910	경남 김해
+핏짜굽는언니	f80	562946	307476	서울 노원구
+핏짜피자	f80	560373	304203	서울 성북구
+핏짜피자 구로점	f80	548635	289128	서울 구로구
+하마 쌀국수	f60	559110	305499	서울 동대문구
+할리스커피 태평로점	c80	556193	297666	서울 중구
+호치면 쌀국수	f80	554039	320804	경기 하남
+효자동 쌀국수	f90	313784	510450	부산 남구
+효정	f70	317426	287530	광주 북구
+효정밥상	f80	349244	530607	울산 남구
+효정삼계탕	f80	326370	487382	경남 김해
+효정이네	f70	534309	395392	강원 원주
+효정차향	f80	446459	310759	충남 공주

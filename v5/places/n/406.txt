@@ -1,0 +1,99 @@
+Brot ART MCM M CAFE	f70	552725	304201	서울 강남구
+Chi mc	f60	539386	264120	인천 연수구
+Craft McCoy	f90	556683	297937	서울 중구
+M Cafe	f6x	501219	320418	경기 안성
+M Chereville	h60	549821	302572	서울 강남구
+M Cliff	c90	542578	241997	인천 중구
+M Club Lounge	f50	387258	462859	대구 동구
+M Coffee&Cocktail	c70	554958	291453	서울 마포구
+M-class non-Intel	h60	392996	294891	전북 익산
+MC Pilates Studio	s70	568129	278130	경기 고양
+MC The Cafe	f80	478147	245401	충남 서산
+MCC홀딩스	m80	549353	302809	서울 강남구
+MCL	c90	396776	273943	전북 군산
+MCM HAUS	s90	552716	304190	서울 강남구
+MCM Shilla Duty Free	m70	555711	300763	서울 중구
+MCM Shinsegae Cheonan	m60	481918	315542	충남 천안
+MC바베큐	f50	383022	314287	전북 전주
+MC스노우	h82	581741	356522	강원 춘천
+MC스노우	h82	583111	355711	강원 춘천
+Mc Queen’s Cafe	c70	562354	347854	경기 가평
+McCOY's 충정로 HQ	c70	556154	296519	서울 서대문구
+McCOY’S Hannam	c70	553822	300249	서울 용산구
+McCOY’s	c72	554303	305967	서울 성동구
+McCafé	c50	534004	310859	경기 성남
+McDonald's	f50	549405	301616	서울 서초구
+McDonald's	f70	311290	496417	부산 사하구
+McDonald's	f70	319274	507967	부산 연제구
+McDonald's	f70	322187	470036	경남 창원
+McDonald's	f70	323931	509213	부산 금정구
+McDonald's	f70	325907	509116	부산 금정구
+McDonald's	f70	443266	342306	대전 대덕구
+McDonald's	f70	497933	392821	충북 충주
+McDonald's	f70	526963	309729	경기 용인
+McDonald's	f70	527887	304396	경기 수원
+McDonald's	f70	545032	269379	인천 남동구
+McDonald's	f70	545200	270186	인천 남동구
+McDonald's	f70	545703	263451	인천 미추홀구
+McDonald's	f70	546836	284804	경기 광명
+McDonald's	f70	549078	272366	인천 부평구
+McDonald's	f70	550976	288709	서울 구로구
+McDonald's	f70	560107	277091	경기 김포
+McDonald's	f70	561144	292884	서울 은평구
+McDonald's	f70	561749	291950	서울 은평구
+McDonald's	f70	582105	304369	경기 양주
+McDonald's	f80	318004	456036	경남 창원
+McDonald's	f80	319298	480428	경남 김해
+McDonald's	f80	384463	453744	대구 달서구
+McDonald's	f90	151666	252644	제주 서귀포
+McDonald's	f90	280076	243398	전남 목포
+McDonald's	f90	288869	469178	경남 거제
+McDonald's	f90	312289	509954	부산 남구
+McDonald's	f90	314507	470683	경남 창원
+McDonald's	f90	322008	468284	경남 창원
+McDonald's	f90	354266	533927	울산 남구
+McDonald's	f90	385476	455012	대구 달서구
+McDonald's	f90	399141	539893	경북 포항
+McDonald's	f90	433034	333821	대전 유성구
+McDonald's	f90	463867	342220	충북 청주
+McDonald's	f90	499602	314268	경기 평택
+McDonald's	f90	500541	308448	경기 평택
+McDonald's	f90	506966	306399	경기 평택
+McDonald's	f90	508073	305080	경기 평택
+McDonald's	f90	514518	421371	충북 제천
+McDonald's	f90	526476	340590	경기 이천
+McDonald's	f90	531278	282854	경기 안산
+McDonald's	f90	534559	273689	경기 시흥
+McDonald's	f90	537318	293664	경기 안양
+McDonald's	f90	544693	270738	인천 남동구
+McDonald's	f90	548405	275182	경기 부천
+McDonald's	f90	550938	306194	서울 강남구
+McDonald's	f90	555726	304205	서울 성동구
+McDonald's	f90	555851	293703	서울 마포구
+McDonald's	f90	557293	301535	서울 종로구
+McDonald's	f90	558864	294466	서울 서대문구
+McDonald's	f90	559587	306182	서울 동대문구
+McDonald's	f90	562077	304567	서울 강북구
+McDonald's	f90	562697	302621	서울 강북구
+McDonald's	f90	565589	283521	경기 고양
+McDonald's	f90	582480	305064	경기 양주
+McDonald's Gyeongju Hwangnam DT	f90	383888	520495	경북 경주
+McDonald's Jwadong	f90	317794	517602	부산 해운대구
+McDonald's Seoul Station	f90	555418	297053	서울 중구
+McNulty Coffee Factory	c90	557068	293427	서울 서대문구
+McQueen's Bar	f90	319762	522840	부산
+McQueen’s Lounge	f70	319765	522842	부산
+Mccoys Coffee	c70	556083	296419	서울 중구
+Mccoy‘s Sinsa	c70	552433	303068	서울 강남구
+Mcculleecoffee	c80	556517	299236	서울 중구
+Mcguffin 맥거핀	m60	315237	292052	광주 동구
+Mckayson	m50	552352	304751	서울 강남구
+Mckenzie Winebar	f80	552198	304225	서울 강남구
+Mckenzie's	m90	355530	532020	울산 중구
+Mcqueen’s Restaurant	f90	320063	522955	부산
+Mega Mcg Coffee	c70	556275	297501	서울 중구
+The McKithan Hotel	h70	556108	299533	서울 중구
+릿띵	m60	312625	291470	광주 남구
+릿띵	m60	315949	285128	광주 북구
+맥도날드 McDonald's	f70	523554	320702	경기 용인
+핫떡	f70	571204	318668	경기 남양주

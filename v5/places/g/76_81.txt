@@ -1,0 +1,12 @@
+Haeinsa Janggyeong Panjeon	s72	380000	410000
+Haeinsa Janggyeong Panjeon	s72	380172	409840
+Haeinsa Temple	s72	380116	409805
+Nam-san	s70	380750	407027
+Pibong-san	s70	380278	408889
+Tripitaka Koreana Depository	s70	380172	409873
+거창진밭골오미자	m70	382153	405323
+고바우식당	f72	380132	409753
+도마네꿀집	f50	384336	406094
+성철스님부도	s50	380164	409826
+자연의소리	h50	382266	406518
+해인사고려각판	s70	380129	409824

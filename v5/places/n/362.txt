@@ -1,0 +1,198 @@
+Bakery & Coffee by KUNDAL	f90	552583	303893	서울 강남구
+CAFE KUNS	c70	555694	307275	서울 광진구
+Cafe Kudeta	c50	552661	303786	서울 강남구
+Cafe kurz	c90	527805	304484	경기 수원
+Culcom Kundae	s70	553740	306925	서울 광진구
+Daejeon Dünya Kupası Stadyumu	s70	436523	332505	대전 유성구
+Drunken Kuaizi	f80	556149	298928	서울 중구
+Gallery Kuzo	s80	553828	305734	서울 성동구
+Hotel Kukdo	h80	556614	299630	서울 중구
+Jeju Kumho Resort	h80	127314	270171	제주 서귀포
+K'unbong-san	s60	283639	207945	
+KU Cinema	s90	554268	307330	서울 광진구
+KUBEN	f50	549613	303943	서울 강남구
+KUIPER	f70	552130	303769	서울 강남구
+KUK Gallery	s50	385821	464671	대구 수성구
+KUSTOM COFFEE	c70	552058	293052	서울 영등포구
+KUSTOM COFFEE	c72	551361	301011	서울 서초구
+KUSTOM COFFEE	c72	554664	302544	서울 성동구
+KUSTOM COFFEE	c73	553203	302631	서울 강남구
+KUT SEOUL	f80	556983	298815	서울 종로구
+KUTH	c80	541919	292443	경기 안양
+KUmuda	c70	318122	520326	부산 해운대구
+Kopi Bali Om Kusuma	c80	557701	298479	서울 종로구
+Ku#	s80	544469	313844	경기 성남
+Kubong-san	s50	392435	341688	
+Kubong-san	s60	293473	364222	광양
+Kubong-san	s60	428659	333439	대전 서구
+Kubong-san	s60	552584	244416	인천
+Kubong-san	s70	273778	370834	전남 여수
+Kubong-san	s70	312555	502584	부산 동구
+Kubong-san	s70	442333	274889	
+Kubong-san	s70	448667	347611	충북 청주
+Kubong-san	s70	522777	499277	
+Kubong-san	s70	531278	292916	경기 군포
+Kubong-san	s70	535722	424833	
+Kubong-san	s70	539555	316888	경기 성남
+Kubong-san	s70	610667	383666	
+Kubun-oreum	s50	129805	221446	제주 서귀포
+Kuburisan	s60	484251	237138	서산
+Kudbee Kitchen	f70	433792	334275	대전 유성구
+Kudengi-san	s60	534056	462501	강원 정선
+Kudok-san	s60	312270	499969	부산 사상구
+Kudok-san	s70	360862	405418	
+Kudos Coffee Roasters	c90	554860	295505	서울 마포구
+Kudu-san	s50	293362	389056	경남 남해
+Kuduri-orum	s60	141084	268695	제주 서귀포
+Kue Coffee	c70	410291	442112	경북 구미
+Kugok-san	s50	327278	379195	
+Kugok-san	s60	320083	517028	부산 해운대구
+Kuhak-san	s70	519416	399110	충북 제천
+Kujin-san	s50	344028	441138	
+Kujŏl-san	s70	302472	442028	
+Kujŏl-san	s70	439528	310388	공주
+Kujŏng-bong	s40	480944	225666	
+Kuk-kol	s60	437278	360195	충북 옥천
+Kukdo Store	h90	556614	299630	서울 중구
+Kuken Kitchen	f80	540207	270894	인천 남동구
+Kukje Guesthouse	h70	555792	298113	서울 중구
+Kukka	c72	557622	297976	서울 종로구
+Kukka광화문점	m90	557611	297978	서울 종로구
+Kuksa-bong	s60	286440	245811	
+Kuksa-bong	s60	521389	280527	경기 화성
+Kuksa-bong	s60	540389	304333	경기 성남
+Kuksa-bong	s60	547945	331166	경기 광주
+Kuksa-bong	s60	553388	234972	인천
+Kuksa-bong	s70	282805	280667	영암
+Kuksa-bong	s70	286833	405833	
+Kuksa-bong	s70	289722	285362	나주
+Kuksa-bong	s70	349278	424889	
+Kuksa-bong	s70	353583	299250	
+Kuksa-bong	s70	364654	314571	전북 임실
+Kuksa-bong	s70	376611	327195	
+Kuksa-bong	s70	387528	358194	
+Kuksa-bong	s70	389444	392166	
+Kuksa-bong	s70	413917	425250	김천
+Kuksa-bong	s70	417250	428083	구미
+Kuksa-bong	s70	417917	355277	
+Kuksa-bong	s70	417990	322749	논산
+Kuksa-bong	s70	424270	349519	
+Kuksa-bong	s70	438667	419723	서울
+Kuksa-bong	s70	441027	322862	충남 공주
+Kuksa-bong	s70	443330	449750	
+Kuksa-bong	s70	445278	361084	
+Kuksa-bong	s70	452661	289393	충남 공주
+Kuksa-bong	s70	456166	348196	충북 청주
+Kuksa-bong	s70	456722	233665	충남 태안
+Kuksa-bong	s70	458888	363138	충북 청주
+Kuksa-bong	s70	486259	301818	충남 아산
+Kuksa-bong	s70	486666	268472	충남 당진
+Kuksa-bong	s70	487667	229805	충남 태안
+Kuksa-bong	s70	514500	387354	충주
+Kuksa-bong	s70	521780	217139	인천
+Kuksa-san	s50	466528	281000	충남 예산
+Kukuona Table	c60	389059	456846	대구 북구
+Kulbong	s50	420945	386834	인천 부평구
+Kulssi-san	s50	398583	414527	
+Kulswib dining	f60	552239	302590	서울 강남구
+Kum Sung Gallery	m50	557336	298566	서울 종로구
+Kuma	f50	387263	462873	대구 동구
+Kumalli-gogae	s40	609417	376972	
+Kuman-san	s60	362555	488027	밀양
+Kumang-san	s60	281166	439611	경남 통영
+Kumari Restaurant कुमारी भान्छा घर	f80	557226	301250	서울 종로구
+Kumdan Mountain	s50	461362	378639	
+Kumgok-san	s50	349305	412223	
+Kumgye-san	s50	376961	444862	대구 대구
+Kumhwaksan	s60	569416	375195	강원 홍천
+Kumi-san	s60	388138	513751	경북 경주
+Kumikopi Place	c50	557977	297975	서울 종로구
+Kumjang-san	s50	477409	530950	
+Kumjeong-san	s70	338861	241694	
+Kummu-san	s50	395943	442718	경북 칠곡
+Kumnal-san	s50	248056	237946	전남 진도
+Kumnyon-san	s60	316166	509612	부산 수영구
+Kumo	f70	549091	301139	서울 서초구
+Kumsa-bong	s40	261084	280250	강진
+Kumsan Noodle Factory	f70	555861	298381	서울 중구
+Kumsong-san	s50	268194	197945	
+Kumsong-san	s60	276584	231027	전남 해남
+Kumsong-san	s70	305501	269723	전남 나주
+Kumsong-san	s70	379417	471334	대구 수성구
+Kumsong-san	s70	392917	273695	전북 군산
+Kumsong-san	s70	416216	346290	
+Kumuo San	s50	299112	387054	
+Kumwon-san	s50	373071	376123	거창
+Kun-san	s50	125250	237028	제주 서귀포
+Kundaemunjip	h50	557992	298701	서울 종로구
+Kung Thale	f70	552272	302176	서울 강남구
+Kungchon Haesuyokchang	s50	531750	527584	강원 삼척
+Kungdae-orum	s60	143945	281555	제주 서귀포
+Kungfu Panda Chinese Restaurant	f50	556178	298920	서울 중구
+Kungnag-orum	s50	143612	241389	제주
+Kungsan	s60	386834	448335	대구 달서구
+Kungsongsan	s50	286666	278333	
+Kuni	f7x	552091	289078	서울 영등포구
+Kunjasan	s50	474862	387917	충북 괴산
+Kunjiguri-orum	s60	144501	264306	제주
+Kunoyo	f90	552265	302116	서울 강남구
+Kunsan AAFES	m70	391548	261905	전북 군산
+Kunsomchai	f90	549620	301433	서울 서초구
+Kunst Heute	m70	554451	272764	인천 계양구
+Kunst Lounge	c90	279783	404322	경남 남해
+Kunst138 :: Premium Blend TEA	c70	547613	304752	서울 서초구
+Kunundal Mountain	s60	439001	368334	
+Kunyu-zan	s50	317277	243555	
+Kunŭi-san	s50	532889	477000	
+Kupch'isan	s60	240000	210000	
+Kurak-san	s50	549833	370667	경기 양평
+Kurung-san	s50	561611	311668	서울 중랑구
+Kuryong-san	s50	303001	410612	
+Kuryong-san	s50	454001	363528	
+Kuryong-san	s60	253778	346473	
+Kuryong-san	s60	531945	421278	강원 영월
+Kuryong-san	s70	358684	442188	
+Kuryong-san	s70	383580	496999	경북 경산
+Kurŏngmok-kogae	s50	455584	249500	
+Kus-san	s40	286001	443806	경남 통영
+Kusa-san	s50	152112	270666	제주
+Kushi152	f80	551095	305609	서울 강남구
+Kushinori	f70	554091	298999	서울 용산구
+Kusil	c90	569043	370741	강원 홍천
+Kustom Coffe 커스텀커피 마곡점	c70	556037	283506	서울 강서구
+Kustom Coffee	c52	533346	309375	경기 용인
+Kustom Coffee	c70	435224	338899	대전 서구
+Kustom Coffee	c70	439197	331258	대전 유성구
+Kustom Coffee	c70	442345	339143	대전 유성구
+Kustom Coffee	c70	447848	328735	세종 연기
+Kustom Coffee	c70	529968	307220	경기 용인
+Kustom Coffee	c70	546572	302216	서울 서초구
+Kustom Coffee	c70	565351	305840	서울 노원구
+Kustom Coffee	c72	531986	311055	경기 용인
+Kustom Coffee	c72	536155	311356	경기 성남
+Kustom Coffee	c72	538320	296278	경기 안양
+Kustom Coffee	c72	539223	293866	경기 안양
+Kustom Coffee	c72	540183	310696	경기 성남
+Kustom Coffee	c73	538305	312521	경기 성남
+Kustom Company	c70	528388	315303	경기 용인
+Kusubong	s50	432111	430334	경북 구미
+Kuuki	c70	481671	310849	충남 천안
+Kuwang-bong	s50	471667	398334	문경
+Kuwang-san	s60	392292	359795	
+Nest Hotel Kunst Lounge	f90	542488	242799	인천 중구
+New Kukje Hotel	h90	556792	297797	서울 중구
+Tanghuo Kungfu	f70	556996	298518	서울 종로구
+The Kunst	c90	548380	304619	서울 강남구
+Yongin M7 Hotel	h40	526857	310519	경기 용인
+Yongsan Kumho Richensia Apartments	s70	553803	296757	서울 용산구
+kumho	m40	463955	343374	충북 청주
+건대입구 어딘가에서 KU Everywhere	f80	554118	306934	서울 광진구
+국기원 Kukkiwon	s70	550982	305148	서울 강남구
+국제자수원 KUKJE EMBROIDERY	m72	557223	298659	서울 종로구
+국제자수원 KUKJE EMBROIDERY	m72	557401	298466	서울 종로구
+더쿠라 The Kura	f70	552964	297009	서울 용산구
+에쿵 egg kung bakery cafe	c50	548897	301356	서울 서초구
+카페쿠모 Cafe KUMO	c50	549442	249832	인천 중구
+쿠나장롱 kuna-jangrong	m90	554311	305521	서울 성동구
+쿠라리에 KURARIE	c70	552524	303410	서울 강남구
+쿠모온센 kumoonsen	f70	558133	288821	서울 마포구

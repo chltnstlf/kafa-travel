@@ -1,0 +1,99 @@
+33 Acre	f70	556315	314983	서울 강동구
+A Cote	f70	559920	303861	서울 동대문구
+A Cote du Parc	f60	554660	304155	서울 성동구
+A. Cafe Azit	c80	546746	313932	경기 성남
+A.c.s	s73	556272	299094	서울 중구
+AC Hotels	h90	550139	303545	서울 강남구
+ACC Design Hotel	h90	314873	291647	광주 동구
+ACCN Grocery for Gwangju Migrants	m50	318046	291310	광주 북구
+ACCUR COFFEE	c70	554940	305341	서울 성동구
+ACEL	s72	555886	299989	서울 중구
+ACOT	c72	554620	298508	서울 용산구
+ACQUA SANTA	c70	554181	305840	서울 성동구
+ACROTOWER Yongsan	s90	553695	296856	서울 용산구
+ACT HOTEL	h80	383639	468343	대구 수성구
+ACT4 SEOUL	f90	551910	302407	서울 강남구
+ARA Academy	h60	551123	306074	서울 강남구
+Acacias	c70	550805	310993	서울 송파구
+Acalmcoffee	f90	341495	517191	경남 양산
+Acc 디자인 광주호텔	h80	315470	291599	광주 동구
+Accc	c70	316955	465836	경남 창원
+Accept Coffee 양재점	c50	547443	305018	서울 강남구
+Accom Coffee and Tea Company	c90	519884	307737	경기 화성
+Acc디자인호텔	h60	315950	285101	광주 동구
+Acc디자인호텔	h70	316115	288504	광주 서구
+Ace 4 Club	f90	556639	298955	서울 중구
+Ace Burger	f70	557766	303068	서울 동대문구
+Ace Motel	h60	310179	503429	부산 중구
+Ace Town	s60	497035	305109	경기 평택
+Acegik Craft Beer Taphouse	f70	310306	502500	부산 중구
+Ach so!	f7x	547588	303815	서울 서초구
+Achaga	f90	456489	473126	경북 안동
+Achasan	s73	554822	308691	서울 광진구
+Achasan Mountain	s80	555806	310208	서울 광진구
+Achasan Station	t70	555228	308952	서울 광진구
+Achim Provision	c70	554678	298077	서울 용산구
+Achimgoyowonyaesumogwon	s70	574377	335216	경기 가평
+Achimmadang Red Ginseng	f50	408430	350544	충남 금산
+Achoba	f90	554943	291727	서울 마포구
+Achroma Coffee Bar	c90	554608	292203	서울 마포구
+Achromatic Coffee Company	f80	552649	312634	서울 강동구
+Acid House	c70	551993	302007	서울 강남구
+Acitrine 애시트린	c80	440693	493050	서울 수영구
+Acont	f80	556452	292632	서울 마포구
+Acorn Caricature	s70	556144	292557	서울 마포구
+Acorn Caricature	s70	556236	298471	서울 중구
+Acorn Tree	c60	580718	290747	경기 파주
+AcouCoffee	c80	509186	345367	서울 강남구
+Acoustic Castella	f80	386400	460769	대구 중구
+Acov	c70	442281	339977	대전 유성구
+Acov Sejong	c70	449742	323367	세종 장수
+Acqua Di Parma Yellow Cafe	c70	551282	310168	서울 송파구
+Acre	c90	460455	348665	충북 청주
+Acre	f60	553615	306268	서울 광진구
+Acro Lounge	f70	554416	304389	서울 성동구
+Acro Seoul Forest	s80	554441	304389	서울 성동구
+Acrovista	s80	549705	301363	서울 서초구
+Actor Coffee	c62	550731	303522	서울 강남구
+Actor Coffee	c62	550976	303058	서울 강남구
+Acuario	f80	552495	304159	서울 강남구
+Acube Hotel	h90	556615	300172	서울 중구
+Back's Tennis Academy	s70	554915	308581	서울 광진구
+Bar A.C.T	f90	556637	301665	서울 중구
+Cafe ACME	c80	555841	284713	서울 강서구
+Cafe Acai	f40	554877	292003	서울 마포구
+Coffee Roasters Bongneun Achim Co	c70	556936	298869	서울 중구
+Dance Academy	f70	554725	304480	서울 성동구
+Dynamic Acting Studio 박찬우	s60	558754	300704	서울 종로구
+EZ DANCE Academy Jamsil	s90	551136	308283	서울 송파구
+Floart florist academy	m80	548864	301031	서울 서초구
+Floart florist academy	m80	556890	297701	서울 중구
+Hotel Acro	h40	397313	267639	전북 군산
+JJ Dance academy	s80	565717	307248	서울 노원구
+Krabi Coffee Barista Academy	c60	540838	267149	인천 연수구
+Love Actually	m70	315575	511672	부산 수영구
+Love Actually	m70	533188	312079	경기 용인
+Mudoctor Academy	s80	550059	303285	서울 강남구
+PMC NANTA Academy	s50	557648	300247	서울 종로구
+Paladar by Chevalier Academy	f80	548685	278142	경기 부천
+Pyeongtaek Activity	s60	497581	311817	경기 평택
+Seoul Kimchi Academy House	f90	556182	298650	서울 중구
+Smma Academy	s60	551163	302816	서울 강남구
+Stand Factory Academy	s60	552134	302854	서울 강남구
+Sun actors studio	s80	548418	299544	서울 서초구
+Water School Coffee Academy	c80	534450	294936	경기 군포
+Worldcup Park MTB Academy	s70	548297	303577	서울 서초구
+Yido Pottery Academy	c70	558320	298522	서울 종로구
+a Cafe Front On the Salvation Army	c70	557083	299766	서울 중구
+accompany	c40	557641	300347	서울 종로구
+더볶이	f70	548434	304572	서울 강남구
+숲바람놀이터	s70	535745	306991	경기 용인
+숲바람장미원	s80	447724	328022	세종 연기
+쎄서미 아카데미 Sesame Academy	s80	546317	266084	인천 미추홀구
+아천스타디움 Acheson stadium	s80	556656	311748	서울 강동구
+안산 한대앞역 ACbbongfeel	f90	530831	285010	경기 안산
+액팅스팟 -actingspot연기학원	s90	315058	291612	광주 동구
+어커 ACCUR	c80	554931	305341	서울 성동구
+에이크로리즘 achrolism	c70	146692	257600	서울 강남구
+이윰액츠 Ium Acts	s50	555689	291345	서울 마포구
+화성ict생활문화센터 ACT Ground	s70	517037	288750	경기 화성

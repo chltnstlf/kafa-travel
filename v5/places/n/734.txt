@@ -1,0 +1,18 @@
+5starcoffee	c60	555328	307739	서울 광진구
+75 cafe	c50	576817	336541	경기 가평
+75 광장	s70	307055	505792	부산 영도구
+75도	f50	528279	364934	경기 여주
+GastroPub 5STreet	f60	548538	278123	경기 부천
+No Mercy Wurst	m70	553823	298694	서울 용산구
+Osteria Wu	f70	533411	392972	강원 원주
+WUI Tea House & Restaurant	f70	552710	296381	서울 용산구
+Wukon Curry	f90	553995	305595	서울 성동구
+Wunder Coffee Bar	c90	548799	281382	경기 부천
+Wunder Kaffee	c60	387575	463935	대구 동구
+Wunderbar	c90	557373	298431	서울 종로구
+Wunderkind	c60	547580	297801	서울 관악구
+Wuzumilkbar	f80	537794	272861	경기 시흥
+Yellow 75 Cafe	c70	552860	317224	경기 하남
+Yesultong 750	s80	556018	299199	서울 중구
+wumama2020	f80	557436	295855	서울 종로구
+속초 751 샌드위치	f90	620560	457674	강원 속초

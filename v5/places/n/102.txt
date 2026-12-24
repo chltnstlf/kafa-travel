@@ -1,0 +1,268 @@
+24 Guesthouse Seoul City Hall	h90	556478	297629	서울 중구
+AM CITY	s50	321779	284794	광주 광산구
+Ansan Lotte Cinema Terminal	s90	531758	284605	경기 안산
+Arario Museum Topdong Cinema	s60	150462	249943	제주 여수
+Artbuster Cinema Art Museum	s50	552402	292989	서울 영등포구
+Asiad City	f70	319113	506016	부산 동래구
+Bar Red Cinema	f70	552670	304170	서울 강남구
+Below D-Cube City	c60	550922	288950	서울 구로구
+Below Daegu City Hall	c80	387172	460078	대구 중구
+Bistrot Ciervo	f60	427460	324899	충남 계룡
+Blue Park City	s60	150599	246394	제주 여수
+Browndot Incheon Airport New City	h70	549478	248891	인천 중구
+Burn Cigar Bar & Lounge	f90	553863	298792	서울 용산구
+Busan Cinema Center	s90	317116	512734	부산 해운대구
+Busan Citizen Park, 송상현광장	s70	319076	507951	부산 연제구
+Busan station City Hotel	h80	312277	504420	부산 동구
+CGV Cheongdam Cinecity	s90	552284	303701	서울 강남구
+CGV Cinema At Suwon Station	s90	526652	300045	경기 수원
+CIA PAPA	f70	552098	296744	서울 용산구
+CICOUTĒ	c80	539219	307695	경기 성남
+CIGAZI	f80	556300	292536	서울 마포구
+CISTAR	h70	521794	451904	강원 영월
+CITY BAY	c70	321122	459866	경남 창원
+CITY PARK	s90	554541	307908	서울 광진구
+CITY Restaurant	f70	588676	369785	강원 춘천
+CO-OP Cityhouse	h50	554757	295859	서울 마포구
+COCO CITY	f70	556421	298507	서울 중구
+Cafe Brown City	c80	555221	292381	서울 마포구
+Cafe Cinaburo	c50	562273	291963	서울 은평구
+Cafe Citron	c90	548423	304647	서울 강남구
+Cafe Civet	f80	548179	294202	서울 관악구
+Cafe Del Cielo	f90	575279	343373	경기 가평
+Caffe Di Cielo	c80	390412	461021	대구 북구
+Café Cité	c70	554172	305585	서울 성동구
+Café Kitsuné Centum City	c80	317960	507600	부산 부산진구
+Centum City	m70	316883	513046	부산 해운대구
+Cgv Cinema Suwon	s70	499110	308569	경기 평택
+Charlotte Cinema	s70	551350	310422	서울 송파구
+Charlotte Cinema	s80	556408	298158	서울 중구
+Chengna International City Station	t70	555633	262454	인천 서구
+Chinatown, Davao City	s60	561281	266084	인천 서구
+Chuncheon Civic Stadium	s70	586941	371778	강원 춘천
+Ciaciaroom	f70	312459	289741	광주 남구
+Ciao	f80	440057	339730	대전 유성구
+Ciao Cafe lavita	c70	542665	265761	인천 연수구
+Ciao Lele Ristorante Italiano	f90	466498	349976	충북 청주
+Ciaobar Light	f80	540069	310699	경기 성남
+Ciara920 Guesthouse	h60	557084	298460	서울 종로구
+Cibocima Italian Restaurant	f80	555236	298727	서울 중구
+Ciel	f8x	547794	304137	서울 서초구
+Ciel De France	f80	436097	337688	대전 서구
+Ciel Hotel	h50	551904	290184	서울 영등포구
+Ciel de France	f70	551742	304664	서울 강남구
+Cielo Cinema	c70	557788	304940	서울 동대문구
+Cima Hotel	h80	590598	305467	경기 동두천
+Cimer	s70	315997	516547	부산 해운대구
+Cinamoroll Sweet Cafe	c70	555800	292603	서울 마포구
+Cinderella Bar	f70	554620	305486	서울 성동구
+Cindyjung Art Gallery	s70	506514	301324	경기 평택
+Cindynara Healing Center	s80	506511	301313	경기 평택
+Cine de Chef	s90	552439	302914	서울 강남구
+Cinematheque KOFA	s70	558024	289008	서울 마포구
+Cinnabon	f50	566827	275152	경기 고양
+Cinnabon	f70	383436	312206	전북 전주
+Cinnabon	f70	544906	245093	인천 중구
+Cinnabon	f70	555113	298840	서울 용산구
+Cinnabon	f70	564549	368066	강원 홍천
+Cinnabon	f80	550523	300417	서울 서초구
+Cinnabon	f90	554554	304237	서울 성동구
+Cinq Valeur	f70	539296	264463	인천 연수구
+Cinvuu and kids	s70	552533	290913	서울 영등포구
+Cinē De Chef	s70	552967	296491	서울 용산구
+Ciot	c50	125764	257136	제주 서귀포
+Cipolla Rosso	f90	551524	306039	서울 강남구
+Circle	f7x	535549	310119	경기 성남
+Circle Coffee	c70	553293	299854	서울 용산구
+Circle Hotel Seoul	h90	554885	291074	서울 마포구
+Circuit de Yeongam	s70	273333	241667	전남 영암
+Circus @ 상수	f70	554948	292257	서울 마포구
+Circus, oh	c50	550866	290116	서울 영등포구
+Cisne Tea Room	c80	464675	347475	충북 청주
+Citadines Apart' Hotel	h80	316315	515844	부산 해운대구
+Citadines Connect Hari Busan	h80	306801	508376	부산 영도구
+Citrus Kitchen	c70	551766	310141	서울 송파구
+Citti Caffe	c90	549550	303284	서울 강남구
+City Air Tower Food Street	f70	550982	305915	서울 강남구
+City Beer	f72	550082	302776	서울 강남구
+City Beer	f72	550762	302409	서울 강남구
+City Coffee	c60	552000	292987	서울 영등포구
+City Contemporary	s90	551627	303768	서울 강남구
+City HOF Chicken	f90	556220	297767	서울 중구
+City Hall Station	t70	317980	507700	부산 부산진구
+City Hall Station	t70	556472	297691	서울 중구
+City Park	s60	552494	296962	서울 용산구
+City Spot Skulptur	s70	309924	503130	부산 중구
+City of Nonsan	s60	419250	309428	충남 논산
+CityDog 도심속의강아지 애견카페	c80	556732	297902	서울 중구
+Cityboy samgakji 씨티보이 삼각지	f90	553333	297225	서울 용산구
+Cité De Café	c70	556111	299187	서울 중구
+Co'op City Hotel Stayco	h70	549558	284499	서울 구로구
+Co-Op City Hotel Harborview	h80	127425	265912	제주 서귀포
+Co-Op City Hotel Seongsan	h70	146590	293193	제주 서귀포
+Co-op City hotel Jeju-Beach	h70	154339	266356	제주 서귀포
+Coffee Bean The City 7 Mall	c60	323966	465443	경남 창원
+Coffee Ciel	c70	354053	532847	울산 중구
+Coffee and Cigarettes	c90	556288	297401	서울 중구
+Coop City Hotel	h82	549574	284494	서울 구로구
+DOUGHNUT PLANT NEW YORK CITY	f70	552553	305099	서울 강남구
+Daegu Citizen Baseball Stadium	s70	388090	458642	대구 북구
+Daegu City Center	m70	387083	459815	대구 중구
+Darc en Ciel	f70	555569	290774	서울 마포구
+De La Mano Seoul Cigar Lounge	f90	550586	304234	서울 강남구
+Digital City 야구장	s60	525627	305341	경기 수원
+Digital Media City Station	t70	557701	289806	서울 마포구
+Dress Circle	m50	554063	300236	서울 용산구
+Dunpo City	f73	492517	301533	충남 아산
+Dunpo City	f73	492700	304386	충남 아산
+Dunpo City	f73	493106	304161	충남 아산
+Ediya Coffee City Hall	c70	556705	297875	서울 중구
+Elcru Metro City	h50	556186	299174	서울 중구
+GL City Hotel	h80	549070	249947	인천 중구
+Gimgane Gimbap City Hall	f70	556285	297659	서울 중구
+Golden City Hotel Dongdaemun	h90	556224	306097	서울 동대문구
+Gosung Cinema	s60	388532	458213	대구 북구
+Gumi Civic Stadium	s70	411143	435243	경북 구미
+Gwangmeong city, South Korea	s70	547420	287199	서울 금천구
+HOMEO Cigar And Furniture	f70	551444	305223	서울 강남구
+Hafen City	c90	554366	301539	서울 성동구
+Han River Sea Seoul City	s70	557338	302088	서울 종로구
+Helio City	s60	549922	311085	서울 송파구
+Hoehyeon City	m70	555842	298099	서울 중구
+Hollywood Manbald DVD Cinema	s50	539912	292313	경기 안양
+Hotel Air City	h90	148966	249258	제주 청주
+Hotel Ciel Bleu Jeju	h70	151168	248428	제주 여수
+Hotel Cinema	h50	559362	301663	서울 성북구
+Hotel Irene City	h90	556215	297794	서울 중구
+Hotel L'art City	h50	540190	270921	인천 남동구
+Hwaseong City Hall Stn	t70	518960	282062	경기 화성
+Hyeopjae Beach, Jeju City	s72	150970	252200	제주 서귀포
+Hyeopjae Beach, Jeju City	s72	151694	252464	제주 서귀포
+Hyundai City Mall	m50	547619	312116	서울 송파구
+Hyundai City Outlet	m80	547748	288913	서울 금천구
+Hyunjin Everville, Yangju City	s50	580713	305967	경기 양주
+Icheon City Stadium	s60	528594	349667	경기 이천
+Il Cipriani	f80	552665	287539	서울 양천구
+Il Cipriani	f80	556031	298071	서울 중구
+Inn The City Business Hotel	h70	551058	302339	서울 강남구
+Inn The City Chungmuro	h70	556261	299763	서울 중구
+Inter City 365	h70	555973	283574	서울 강서구
+Java City	c50	521049	272843	경기 화성
+Java City 전주 코앞점	c60	384052	313157	전북 전주
+Jihaeng New City	s60	589378	306180	경기 동두천
+Jungang Ansan City	t70	531424	283855	경기 안산
+K City Hotel	h70	557961	304507	서울 동대문구
+K Square City Building	s70	556858	298017	서울 중구
+KU Cinema	s90	554268	307330	서울 광진구
+Komfortabel Coffee City Hall	c70	556348	297353	서울 중구
+LG Metro City 4 Apt	s50	312935	511112	부산 남구
+LOTTE CINEMA Gwanggyo	s70	528634	305621	경기 수원
+LOTTE CINEMA Yongin Yukbuk	s70	523579	318903	경기 용인
+La Bella Citta	f70	315015	511526	부산 수영구
+La Bella Citta	f80	316154	518714	부산 해운대구
+La Citta	m70	546361	303684	서울 서초구
+Laika Cinema	s90	556513	293089	서울 마포구
+Le Cabaret Cite	f70	556463	297810	서울 중구
+Le Ciel Blue	f80	314340	284277	광주 서구
+Le ciel	h70	300754	471226	경남 거제
+Lotte Cinema	s72	523536	320493	경기 용인
+Lotte Cinema	s7x	575083	489539	강원 강릉
+Lotte Cinema Busan Myeongji	s80	309259	491126	부산 강서구
+Lotte Cinema Daeyeong	s80	309877	502892	부산 중구
+Lotte Cinema Dongtan	s70	520080	309744	경기 화성
+Lotte Cinema Hongik University	s70	555721	292501	서울 마포구
+Lotte Cinema Hyangnam	s80	511518	291242	경기 화성
+Lotte Cinema Konkuk University	s80	553836	307278	서울 광진구
+Lu1 City Pradium	s80	552688	266688	인천 서구
+Maeheon Citizens' Forest	s60	547068	303561	서울 서초구
+Mare E Cielo	f70	274256	375472	전남 여수
+Marine City, HaeUnDae Beach	s80	315623	514562	부산 해운대구
+Maritime City	m80	310125	502879	부산 중구
+Midnight Cinema.B	s80	551483	301598	서울 강남구
+Momos Coffee Marine City	c70	315447	514431	부산 해운대구
+Motor City	f70	550954	310941	서울 송파구
+Motor City	f90	553400	298941	서울 용산구
+Motor City Gangnam	f90	550052	302788	서울 강남구
+Motor City Gwanggyo Alleyway	f70	527436	306136	경기 수원
+Namu City	c70	271524	375541	전남 여수
+Newyork City	f70	559031	303571	서울 성북구
+Noah Cityhouse	s60	551502	301649	서울 강남구
+On City Hotel	h90	481100	311142	충남 천안
+Osteria La Civetta	f90	315546	505691	부산 부산진구
+PRIVATE CINEMA	s70	547947	305946	서울 강남구
+Paradais City Hotell	h70	543714	245777	인천 중구
+Paradise City	h94	543719	245585	인천 중구
+Paradise City Art Space	s90	543688	245873	인천 중구
+Paradise City Plaza	m90	543734	245871	인천 중구
+Park Dream City Summit	s80	411540	417908	경북 김천
+Pastel City	m90	547765	298232	서울 서초구
+Paul Bassett Paradise City	c90	543695	245793	인천 중구
+Propaganda Cinema Store	s70	552225	302152	서울 강남구
+Puff Cigar Bar	f70	538993	308444	경기 성남
+Quiznos Jeju Global Edu City	f50	129585	228951	제주 서귀포
+Redzone Circuit	s80	518700	299288	경기 화성
+River City Water Sports	s80	552832	302103	서울 강남구
+Roller City	s70	550641	300092	서울 서초구
+Round Circle	c70	550469	311084	서울 송파구
+Samarkand City	f90	556557	300559	서울 중구
+Seocho Artnouveau City lll	h80	549601	302056	서울 서초구
+Seoul City Hotel	h90	555876	298091	서울 중구
+Seoul City South Korea	s80	555403	297131	서울 중구
+Seoul City Wall Museum	s80	557271	300859	서울 종로구
+Seoul Dragon City	h90	553193	296244	서울 용산구
+Seoul Star City	f70	554223	312048	서울 강동구
+Seoul city	s65	557093	297770	서울 종로구
+Shinhwa Cinema	s70	130762	231775	제주 서귀포
+Slow Citi Guest House	h90	125059	256046	제주 서귀포
+Soju & Beer Garden City	f60	483140	313460	충남 천안
+Songdo City Bar & Restaurant	f90	539281	264578	인천 연수구
+Songdo International City	s60	538236	265121	인천 연수구
+Star City Mall	m90	553858	307294	서울 광진구
+Terreno Cite	c80	522709	310718	경기 용인
+The Cinder Bar	f90	539862	265237	인천 연수구
+The Cinder Bar	f90	543923	246026	인천 중구
+The Cinema of Aki	s50	554780	292326	서울 마포구
+The City	c5x	314653	291805	광주 동구
+The City 7 Mall	m82	324042	465319	경남 창원
+Travelodge Myeongdong City Hall	h90	556321	297807	서울 중구
+Twin City Namsan	s60	555076	297269	서울 중구
+Uijeongbu City Hall Station	t70	573910	303481	경기 의정부
+Ulsan City , South korea	s80	353865	543081	울산 동구
+Ulsan City Hotel	h90	353840	533401	울산 남구
+Unitar CIFAL Jeju	s70	346708	367629	서울 강남구
+VR ZONE X Cinematic Multi-Action	m50	551250	305991	서울 강남구
+Windy City	f80	385906	462279	대구 수성구
+Y City	s4x	479587	310833	충남 아산
+Yeosu City, South Korea	h70	275608	365779	전남 여수
+Yongin City South Korea	c70	528146	311096	경기 용인
+Yongin City, South Korea	h60	523490	321488	경기 용인
+Yudalsan Mountain in Mokpo City	s70	278983	238032	전남 목포
+c.is 시이즈	c60	560582	282900	경기 고양
+cafe cinnamong	c70	555464	290746	서울 마포구
+ciropizzabar	f90	553728	300125	서울 용산구
+cisne tea room	c50	462541	343004	충북 청주
+itewon,seoul city	s60	551924	291215	서울 영등포구
+首爾明洞韓服照片館Cinderella-studio	s70	557545	297890	서울 종로구
+경주자연향기펜션 jypension, Geongju city	h70	417905	439767	서울 중구
+나이스크림시티 Nice Cream City	f50	310164	503135	부산 중구
+롯데시티호텔 Lotte City Hotel Jeju	h70	149034	248667	제주 경산
+밤식탁capital city	f90	563945	283253	경기 고양
+비담채 나물비빔밥&북엇국	f70	550532	308732	서울 송파구
+시네마360 Cinema360	s90	500145	416692	충북 제천
+시안미술관 Cian Art Museum	s90	403275	488924	경북 영천
+신디픽 CindyPick	m50	551483	301598	서울 강남구
+씨네80 cine80	s90	398716	469379	대구 동구
+씨네펍 Cinepub	f90	553058	296526	서울 용산구
+씨엘드포레 Ciel De Foret	f70	378848	463351	대구 대구
+영종하늘도시 Sky City	c72	548473	253335	인천 중구
+영종하늘도시 Sky City	c72	550991	255479	인천 중구
+영화 창의도시 부산 Busan City of Film	s70	317132	512708	부산 해운대구
+유정역 City Train Station	t60	581675	371468	강원 춘천
+제주센트럴시티호텔 Jeju Central City Hotel	h80	150452	254024	제주 서귀포
+차오벨라 CiaoBella Pub	f50	549786	302952	서울 강남구
+콧닭고	f60	587700	373499	강원 춘천
+파티세리 상미뉴 Pâtisserie Cinqminutes	f80	551862	284520	서울 양천구
+팜 시티 Farm City	s40	557294	296806	서울 종로구
+평창시네마 pyeongchang cinema	s72	558867	441660	강원 평창
+평창시네마 pyeongchang cinema	s72	560124	442136	평창
+핫족	f70	569220	259827	경기 김포

@@ -1,0 +1,802 @@
+2U Hotel	h80	556837	299899	서울 중구
+473st Coffee House	c70	462644	343304	충북 청주
+47625 coffee	c70	555468	291220	서울 마포구
+47625cafe	c80	463887	342220	충북 청주
+477 롱블랙 김포만남의광장	c70	561839	276838	경기 김포
+478커피로스터스	c70	574895	321747	경기 남양주
+A TWOSOME PLACE	c70	312129	288381	광주 서구
+A TWOSOME PLACE	c70	317635	414715	경남 진주
+A TWOSOME PLACE	c70	318756	289082	광주 북구
+A TWOSOME PLACE	c70	320542	508091	부산 동래구
+A TWOSOME PLACE	c70	320897	507023	부산 동래구
+A TWOSOME PLACE	c70	343406	270431	전북 고창
+A TWOSOME PLACE	c70	383134	468700	대구 수성구
+A TWOSOME PLACE	c70	383878	520454	경북 경주
+A TWOSOME PLACE	c70	386760	459679	대구 중구
+A TWOSOME PLACE	c70	435321	259546	충남 보령
+A TWOSOME PLACE	c70	439994	339718	대전 유성구
+A TWOSOME PLACE	c70	442477	338987	대전 유성구
+A TWOSOME PLACE	c70	445353	336050	대전 유성구
+A TWOSOME PLACE	c70	450403	327169	세종 연기
+A TWOSOME PLACE	c70	452033	323583	세종 연기
+A TWOSOME PLACE	c70	481044	462362	경북 영주
+A TWOSOME PLACE	c70	483384	313575	충남 천안
+A TWOSOME PLACE	c70	520623	310787	경기 화성
+A TWOSOME PLACE	c70	524158	338959	경기 이천
+A TWOSOME PLACE	c70	525716	305301	경기 수원
+A TWOSOME PLACE	c70	529476	286315	경기 안산
+A TWOSOME PLACE	c70	530324	283622	경기 안산
+A TWOSOME PLACE	c70	533380	393021	강원 원주
+A TWOSOME PLACE	c70	535831	293128	경기 군포
+A TWOSOME PLACE	c70	536723	295531	경기 안양
+A TWOSOME PLACE	c70	537924	311639	경기 성남
+A TWOSOME PLACE	c70	538401	312246	경기 성남
+A TWOSOME PLACE	c70	538613	312231	경기 성남
+A TWOSOME PLACE	c70	538634	293330	경기 안양
+A TWOSOME PLACE	c70	539634	293076	경기 안양
+A TWOSOME PLACE	c70	539964	296963	경기 안양
+A TWOSOME PLACE	c70	540125	291901	경기 안양
+A TWOSOME PLACE	c70	540268	291039	경기 안양
+A TWOSOME PLACE	c70	540304	297490	경기 안양
+A TWOSOME PLACE	c70	540615	268401	인천 연수구
+A TWOSOME PLACE	c70	541084	312714	경기 성남
+A TWOSOME PLACE	c70	542058	289011	경기 광명
+A TWOSOME PLACE	c70	543466	290336	경기 안양
+A TWOSOME PLACE	c70	545186	270936	인천 남동구
+A TWOSOME PLACE	c70	545196	270164	인천 남동구
+A TWOSOME PLACE	c70	546110	287862	서울 금천구
+A TWOSOME PLACE	c70	546652	310059	서울 강남구
+A TWOSOME PLACE	c70	546882	298786	서울 서초구
+A TWOSOME PLACE	c70	547065	293570	서울 관악구
+A TWOSOME PLACE	c70	547093	303929	서울 서초구
+A TWOSOME PLACE	c70	547354	288901	서울 금천구
+A TWOSOME PLACE	c70	547508	310440	서울 강남구
+A TWOSOME PLACE	c70	547708	296339	서울 관악구
+A TWOSOME PLACE	c70	547820	312588	서울 송파구
+A TWOSOME PLACE	c70	548218	309438	서울 강남구
+A TWOSOME PLACE	c70	548226	303596	서울 서초구
+A TWOSOME PLACE	c70	548374	289537	서울 구로구
+A TWOSOME PLACE	c70	548421	292907	서울 관악구
+A TWOSOME PLACE	c70	548433	290138	서울 구로구
+A TWOSOME PLACE	c70	548660	310302	서울 강남구
+A TWOSOME PLACE	c70	548758	298047	서울 동작구
+A TWOSOME PLACE	c70	548866	305431	서울 강남구
+A TWOSOME PLACE	c70	548956	256319	인천 중구
+A TWOSOME PLACE	c70	548959	272320	인천 부평구
+A TWOSOME PLACE	c70	549100	312582	서울 송파구
+A TWOSOME PLACE	c70	549148	292500	서울 동작구
+A TWOSOME PLACE	c70	549214	300960	서울 서초구
+A TWOSOME PLACE	c70	549428	285857	서울 구로구
+A TWOSOME PLACE	c70	549434	311971	서울 송파구
+A TWOSOME PLACE	c70	549921	301299	서울 서초구
+A TWOSOME PLACE	c70	549972	303081	서울 강남구
+A TWOSOME PLACE	c70	550107	300365	서울 서초구
+A TWOSOME PLACE	c70	550160	309678	서울 송파구
+A TWOSOME PLACE	c70	550258	301166	서울 서초구
+A TWOSOME PLACE	c70	550340	304748	서울 강남구
+A TWOSOME PLACE	c70	550551	289047	서울 구로구
+A TWOSOME PLACE	c70	550608	308105	서울 송파구
+A TWOSOME PLACE	c70	550676	273622	인천 부평구
+A TWOSOME PLACE	c70	550945	288902	서울 구로구
+A TWOSOME PLACE	c70	551042	305808	서울 강남구
+A TWOSOME PLACE	c70	551047	309489	서울 송파구
+A TWOSOME PLACE	c70	551369	294534	서울 동작구
+A TWOSOME PLACE	c70	551500	310207	서울 송파구
+A TWOSOME PLACE	c70	551512	289926	서울 영등포구
+A TWOSOME PLACE	c70	551666	312965	서울 송파구
+A TWOSOME PLACE	c70	551677	303956	서울 강남구
+A TWOSOME PLACE	c70	551886	311558	서울 송파구
+A TWOSOME PLACE	c70	551890	305053	서울 강남구
+A TWOSOME PLACE	c70	552119	292438	서울 영등포구
+A TWOSOME PLACE	c70	552434	280509	경기 부천
+A TWOSOME PLACE	c70	552491	287028	서울 양천구
+A TWOSOME PLACE	c70	552504	292731	서울 영등포구
+A TWOSOME PLACE	c70	552509	302558	서울 강남구
+A TWOSOME PLACE	c70	552671	271679	인천 계양구
+A TWOSOME PLACE	c70	552733	296848	서울 용산구
+A TWOSOME PLACE	c70	552773	304054	서울 강남구
+A TWOSOME PLACE	c70	552962	287636	서울 양천구
+A TWOSOME PLACE	c70	552978	283186	서울 양천구
+A TWOSOME PLACE	c70	553370	290234	서울 영등포구
+A TWOSOME PLACE	c70	553432	299416	서울 용산구
+A TWOSOME PLACE	c70	553515	309424	서울 광진구
+A TWOSOME PLACE	c70	553849	307082	서울 광진구
+A TWOSOME PLACE	c70	553993	294707	서울 마포구
+A TWOSOME PLACE	c70	553996	273723	인천 계양구
+A TWOSOME PLACE	c70	554236	309960	서울 광진구
+A TWOSOME PLACE	c70	554244	295177	서울 마포구
+A TWOSOME PLACE	c70	554343	272670	인천 계양구
+A TWOSOME PLACE	c70	554386	301492	서울 성동구
+A TWOSOME PLACE	c70	554754	292275	서울 마포구
+A TWOSOME PLACE	c70	554884	291409	서울 마포구
+A TWOSOME PLACE	c70	554890	283643	서울 강서구
+A TWOSOME PLACE	c70	555118	298831	서울 용산구
+A TWOSOME PLACE	c70	555413	296549	서울 중구
+A TWOSOME PLACE	c70	555595	297316	서울 중구
+A TWOSOME PLACE	c70	555755	304021	서울 성동구
+A TWOSOME PLACE	c70	555814	293708	서울 서대문구
+A TWOSOME PLACE	c70	555893	297310	서울 중구
+A TWOSOME PLACE	c70	555979	283772	서울 강서구
+A TWOSOME PLACE	c70	556059	296286	서울 서대문구
+A TWOSOME PLACE	c70	556060	285622	서울 강서구
+A TWOSOME PLACE	c70	556114	298535	서울 중구
+A TWOSOME PLACE	c70	556292	300668	서울 중구
+A TWOSOME PLACE	c70	556603	298896	서울 중구
+A TWOSOME PLACE	c70	556616	297940	서울 중구
+A TWOSOME PLACE	c70	556639	284107	서울 강서구
+A TWOSOME PLACE	c70	556970	291787	서울 서대문구
+A TWOSOME PLACE	c70	557063	298954	서울 종로구
+A TWOSOME PLACE	c70	557271	305662	서울 동대문구
+A TWOSOME PLACE	c70	557695	289789	서울 마포구
+A TWOSOME PLACE	c70	557967	292406	서울 서대문구
+A TWOSOME PLACE	c70	557981	304475	서울 동대문구
+A TWOSOME PLACE	c70	558080	289136	서울 마포구
+A TWOSOME PLACE	c70	558608	301871	서울 성북구
+A TWOSOME PLACE	c70	559102	303323	서울 성북구
+A TWOSOME PLACE	c70	559201	301782	서울 성북구
+A TWOSOME PLACE	c70	559932	303405	서울 성북구
+A TWOSOME PLACE	c70	560085	314045	경기 구리
+A TWOSOME PLACE	c70	560410	302460	서울 성북구
+A TWOSOME PLACE	c70	560504	314100	경기 구리
+A TWOSOME PLACE	c70	561295	303063	서울 강북구
+A TWOSOME PLACE	c70	561564	306419	서울 노원구
+A TWOSOME PLACE	c70	561992	271805	경기 김포
+A TWOSOME PLACE	c70	562058	304510	서울 강북구
+A TWOSOME PLACE	c70	562373	269782	경기 김포
+A TWOSOME PLACE	c70	563004	302450	서울 강북구
+A TWOSOME PLACE	c70	563344	283128	경기 고양
+A TWOSOME PLACE	c70	564204	279131	경기 고양
+A TWOSOME PLACE	c70	565229	305063	서울 노원구
+A TWOSOME PLACE	c70	565398	305804	서울 노원구
+A TWOSOME PLACE	c70	565516	277217	경기 고양
+A TWOSOME PLACE	c70	565756	277168	경기 고양
+A TWOSOME PLACE	c70	566548	274236	경기 고양
+A TWOSOME PLACE	c70	566957	274458	경기 고양
+A TWOSOME PLACE	c70	566959	276305	경기 고양
+A TWOSOME PLACE	c70	567617	274741	경기 고양
+A TWOSOME PLACE	c70	569392	276241	경기 고양
+A TWOSOME PLACE	c70	572446	304682	경기 의정부
+A TWOSOME PLACE	c70	572567	271817	경기 파주
+A TWOSOME PLACE	c70	572890	273378	경기 파주
+A TWOSOME PLACE	c70	573824	303780	경기 의정부
+A TWOSOME PLACE	c70	573931	304824	경기 의정부
+A TWOSOME PLACE	c70	574605	280705	경기 파주
+A TWOSOME PLACE	c70	632775	452441	강원 고성
+A TWOSOME PLACE	f70	550902	309946	서울 송파구
+A TWOSOME PLASE	f70	578221	489935	강원 강릉
+A Twenty Second	f70	552224	302192	서울 강남구
+A Twosome Place	c40	408196	539713	경북 포항
+A Twosome Place	c40	563296	311747	경기 구리
+A Twosome Place	c50	280002	243142	전남 목포
+A Twosome Place	c50	289192	463810	경남 거제
+A Twosome Place	c50	321052	287434	광주 북구
+A Twosome Place	c50	349585	543021	울산 동구
+A Twosome Place	c50	381798	453593	대구 달서구
+A Twosome Place	c50	383209	456744	대구 남구
+A Twosome Place	c50	384524	459472	대구 남구
+A Twosome Place	c50	412786	433665	경북 구미
+A Twosome Place	c50	439153	331390	대전 유성구
+A Twosome Place	c50	515851	305393	경기 오산
+A Twosome Place	c50	527007	303436	경기 수원
+A Twosome Place	c50	527831	344429	경기 이천
+A Twosome Place	c50	543821	300552	경기 과천
+A Twosome Place	c50	548287	299628	서울 서초구
+A Twosome Place	c50	555457	297597	서울 중구
+A Twosome Place	c50	555466	292268	서울 마포구
+A Twosome Place	c50	556392	292233	서울 마포구
+A Twosome Place	c50	562423	283471	경기 고양
+A Twosome Place	c50	566230	276735	경기 고양
+A Twosome Place	c60	149440	253266	제주 성남
+A Twosome Place	c60	275703	366381	전남 여수
+A Twosome Place	c60	314509	506277	부산 부산진구
+A Twosome Place	c60	321886	469668	경남 창원
+A Twosome Place	c60	327246	508540	부산 금정구
+A Twosome Place	c60	391052	481548	경북 경산
+A Twosome Place	c60	448895	372113	충북 보은
+A Twosome Place	c60	460483	329234	세종 청주
+A Twosome Place	c60	482344	311992	충남 천안
+A Twosome Place	c60	492199	305657	충남 아산
+A Twosome Place	c60	519912	305325	경기 화성
+A Twosome Place	c60	533570	273036	경기 시흥
+A Twosome Place	c60	545418	290118	서울 금천구
+A Twosome Place	c60	549423	301477	서울 서초구
+A Twosome Place	c60	549578	284335	서울 구로구
+A Twosome Place	c60	556409	298489	서울 중구
+A Twosome Place	c60	563637	302294	서울 강북구
+A Twosome Place	c60	577125	491154	강원 강릉
+A Twosome Place	c70	151754	252737	제주 서귀포
+A Twosome Place	c70	270847	375684	전남 여수
+A Twosome Place	c70	274579	365446	전남 여수
+A Twosome Place	c70	275799	371615	전남 여수
+A Twosome Place	c70	309813	503187	부산 중구
+A Twosome Place	c70	313630	509788	부산 남구
+A Twosome Place	c70	313905	506765	부산 남구
+A Twosome Place	c70	315337	502564	부산 부산진구
+A Twosome Place	c70	315450	505721	부산 부산진구
+A Twosome Place	c70	315456	506204	부산 부산진구
+A Twosome Place	c70	315666	514361	부산 해운대구
+A Twosome Place	c70	315747	511346	부산 수영구
+A Twosome Place	c70	315923	518274	부산 해운대구
+A Twosome Place	c70	315924	517048	부산 해운대구
+A Twosome Place	c70	316150	515548	부산 해운대구
+A Twosome Place	c70	316673	513439	부산 해운대구
+A Twosome Place	c70	316886	512991	부산 해운대구
+A Twosome Place	c70	318392	511897	부산 해운대구
+A Twosome Place	c70	319820	470649	경남 창원
+A Twosome Place	c70	320651	457684	경남 창원
+A Twosome Place	c70	320756	470753	경남 창원
+A Twosome Place	c70	322163	508540	부산 동래구
+A Twosome Place	c70	324572	490408	경남 김해
+A Twosome Place	c70	331432	502502	경남 양산
+A Twosome Place	c70	332029	426988	경남 의령
+A Twosome Place	c70	353610	533610	울산 남구
+A Twosome Place	c70	363157	247062	전북 부안
+A Twosome Place	c70	380189	453130	대구 달서구
+A Twosome Place	c70	381374	464481	대구 수성구
+A Twosome Place	c70	381407	454173	대구 달서구
+A Twosome Place	c70	384539	314957	전북 전주
+A Twosome Place	c70	385417	455160	대구 달서구
+A Twosome Place	c70	385515	455965	대구 달서구
+A Twosome Place	c70	386859	459165	대구 중구
+A Twosome Place	c70	388226	461915	대구 동구
+A Twosome Place	c70	395917	296799	전북 익산
+A Twosome Place	c70	396084	298982	전북 익산
+A Twosome Place	c70	397554	495115	경북 영천
+A Twosome Place	c70	398863	441354	경북 칠곡
+A Twosome Place	c70	405700	537781	경북 포항
+A Twosome Place	c70	406012	537536	경북 포항
+A Twosome Place	c70	410970	349119	충남 금산
+A Twosome Place	c70	412766	434261	경북 구미
+A Twosome Place	c70	415595	443404	경북 구미
+A Twosome Place	c70	418101	310739	충남 논산
+A Twosome Place	c70	425311	537199	경북 포항
+A Twosome Place	c70	431702	341569	대전 중구
+A Twosome Place	c70	432117	341451	대전 중구
+A Twosome Place	c70	433051	348122	대전 동구
+A Twosome Place	c70	433541	260850	충남 보령
+A Twosome Place	c70	435107	329793	대전 유성구
+A Twosome Place	c70	436737	338032	대전 서구
+A Twosome Place	c70	447210	327821	세종 연기
+A Twosome Place	c70	449928	331728	세종
+A Twosome Place	c70	452005	325256	세종 연기
+A Twosome Place	c70	461727	344775	충북 청주
+A Twosome Place	c70	479353	308186	충남 아산
+A Twosome Place	c70	481700	310014	충남 천안
+A Twosome Place	c70	481822	313532	충남 천안
+A Twosome Place	c70	484033	310075	충남 천안
+A Twosome Place	c70	511421	291268	경기 화성
+A Twosome Place	c70	516815	261730	경기 화성
+A Twosome Place	c70	520212	299943	경기 화성
+A Twosome Place	c70	521418	304356	경기 화성
+A Twosome Place	c70	527656	360571	경기 여주
+A Twosome Place	c70	529518	299464	경기 수원
+A Twosome Place	c70	533045	394935	강원 원주
+A Twosome Place	c70	533089	392535	강원 원주
+A Twosome Place	c70	534997	297343	경기 의왕
+A Twosome Place	c70	537057	272918	경기 시흥
+A Twosome Place	c70	537403	294698	경기 안양
+A Twosome Place	c70	538013	266031	인천 연수구
+A Twosome Place	c70	538226	296119	경기 안양
+A Twosome Place	c70	538909	264480	인천 연수구
+A Twosome Place	c70	539079	295562	경기 안양
+A Twosome Place	c70	539091	309078	경기 성남
+A Twosome Place	c70	539251	263425	인천 연수구
+A Twosome Place	c70	539590	311168	경기 성남
+A Twosome Place	c70	539931	292376	경기 안양
+A Twosome Place	c70	540174	310864	경기 성남
+A Twosome Place	c70	540452	310073	경기 성남
+A Twosome Place	c70	540575	312646	경기 성남
+A Twosome Place	c70	540774	325905	경기 광주
+A Twosome Place	c70	541258	309798	경기 성남
+A Twosome Place	c70	541689	312736	경기 성남
+A Twosome Place	c70	541724	267788	인천 연수구
+A Twosome Place	c70	544029	312902	경기 성남
+A Twosome Place	c70	544523	289354	서울 금천구
+A Twosome Place	c70	545712	268053	인천 미추홀구
+A Twosome Place	c70	546729	288575	서울 금천구
+A Twosome Place	c70	547982	282290	경기 부천
+A Twosome Place	c70	548070	314301	서울 송파구
+A Twosome Place	c70	548394	312279	서울 송파구
+A Twosome Place	c70	549062	348974	경기 양평
+A Twosome Place	c70	549107	303035	서울 서초구
+A Twosome Place	c70	549236	304690	서울 강남구
+A Twosome Place	c70	549322	289700	서울 영등포구
+A Twosome Place	c70	549373	349977	경기 양평
+A Twosome Place	c70	549571	302026	서울 서초구
+A Twosome Place	c70	549598	302612	서울 서초구
+A Twosome Place	c70	549602	302885	서울 강남구
+A Twosome Place	c70	549724	272236	인천 부평구
+A Twosome Place	c70	549746	298534	서울 서초구
+A Twosome Place	c70	550407	346667	경기 양평
+A Twosome Place	c70	550569	300092	서울 서초구
+A Twosome Place	c70	550926	313289	서울 송파구
+A Twosome Place	c70	551012	311217	서울 송파구
+A Twosome Place	c70	551324	303132	서울 강남구
+A Twosome Place	c70	551733	302158	서울 강남구
+A Twosome Place	c70	551961	287250	서울 양천구
+A Twosome Place	c70	552234	286285	서울 양천구
+A Twosome Place	c70	552421	303964	서울 강남구
+A Twosome Place	c70	552437	287450	서울 양천구
+A Twosome Place	c70	554155	294820	서울 마포구
+A Twosome Place	c70	554254	332423	경기 양평
+A Twosome Place	c70	554273	304472	서울 성동구
+A Twosome Place	c70	554312	314176	서울 강동구
+A Twosome Place	c70	554333	297271	서울 용산구
+A Twosome Place	c70	554337	305580	서울 성동구
+A Twosome Place	c70	554463	296757	서울 용산구
+A Twosome Place	c70	554572	286238	서울 강서구
+A Twosome Place	c70	554686	306529	서울 성동구
+A Twosome Place	c70	554758	297044	서울 용산구
+A Twosome Place	c70	555026	312766	서울 강동구
+A Twosome Place	c70	555255	292175	서울 마포구
+A Twosome Place	c70	555481	291147	서울 마포구
+A Twosome Place	c70	555576	293990	서울 마포구
+A Twosome Place	c70	555583	293473	서울 마포구
+A Twosome Place	c70	555783	285590	서울 강서구
+A Twosome Place	c70	555842	297854	서울 중구
+A Twosome Place	c70	555877	292740	서울 서대문구
+A Twosome Place	c70	556053	299287	서울 중구
+A Twosome Place	c70	556108	296712	서울 중구
+A Twosome Place	c70	556115	297221	서울 중구
+A Twosome Place	c70	556138	303841	서울 성동구
+A Twosome Place	c70	556149	290524	서울 마포구
+A Twosome Place	c70	556245	305150	서울 성동구
+A Twosome Place	c70	556298	297746	서울 중구
+A Twosome Place	c70	556470	300584	서울 중구
+A Twosome Place	c70	556480	296625	서울 서대문구
+A Twosome Place	c70	556524	298312	서울 중구
+A Twosome Place	c70	556641	299706	서울 중구
+A Twosome Place	c70	556743	293106	서울 마포구
+A Twosome Place	c70	556815	296966	서울 중구
+A Twosome Place	c70	556865	298096	서울 중구
+A Twosome Place	c70	556875	297694	서울 중구
+A Twosome Place	c70	556884	300899	서울 중구
+A Twosome Place	c70	557014	298540	서울 종로구
+A Twosome Place	c70	557073	300150	서울 종로구
+A Twosome Place	c70	557233	280687	서울 강서구
+A Twosome Place	c70	557261	307072	서울 동대문구
+A Twosome Place	c70	557299	301484	서울 종로구
+A Twosome Place	c70	557308	298008	서울 종로구
+A Twosome Place	c70	557538	297980	서울 종로구
+A Twosome Place	c70	557628	298460	서울 종로구
+A Twosome Place	c70	557774	304349	서울 동대문구
+A Twosome Place	c70	559685	308815	서울 중랑구
+A Twosome Place	c70	560128	292918	서울 은평구
+A Twosome Place	c70	560540	315488	경기 구리
+A Twosome Place	c70	560692	313902	경기 구리
+A Twosome Place	c70	560802	310080	서울 중랑구
+A Twosome Place	c70	562464	335367	경기 양평
+A Twosome Place	c70	563928	291812	서울 은평구
+A Twosome Place	c70	564142	311211	경기 구리
+A Twosome Place	c70	564222	293911	서울 은평구
+A Twosome Place	c70	564547	368044	강원 홍천
+A Twosome Place	c70	565228	277708	경기 고양
+A Twosome Place	c70	565312	311726	경기 남양주
+A Twosome Place	c70	566524	274876	경기 고양
+A Twosome Place	c70	567157	275871	경기 고양
+A Twosome Place	c70	573330	311516	경기 의정부
+A Twosome Place	c70	593236	379253	강원 춘천
+A Twosome Place	c70	619044	458660	강원 속초
+A Twosome Place	c80	128034	227822	제주 서귀포
+A Twosome Place	c80	148500	249017	제주 청주
+A Twosome Place	c80	273752	374281	전남 여수
+A Twosome Place	c80	274656	367155	전남 여수
+A Twosome Place	c80	311168	496502	부산 사하구
+A Twosome Place	c80	315185	410526	경남 진주
+A Twosome Place	c80	316847	517695	부산 해운대구
+A Twosome Place	c80	322124	468235	경남 창원
+A Twosome Place	c80	323132	508526	부산 금정구
+A Twosome Place	c80	332363	523595	부산
+A Twosome Place	c80	356406	531094	울산 중구
+A Twosome Place	c80	383857	305699	전북 완주
+A Twosome Place	c80	434866	337766	대전 서구
+A Twosome Place	c80	434926	343806	대전 동구
+A Twosome Place	c80	435287	338947	대전 서구
+A Twosome Place	c80	435451	337887	대전 서구
+A Twosome Place	c80	449055	325749	세종 연기
+A Twosome Place	c80	478941	312800	충남 천안
+A Twosome Place	c80	479865	305801	충남 아산
+A Twosome Place	c80	520502	307372	경기 화성
+A Twosome Place	c80	524627	305987	경기 수원
+A Twosome Place	c80	526946	315301	경기 용인
+A Twosome Place	c80	530215	286516	경기 안산
+A Twosome Place	c80	530957	298443	경기 수원
+A Twosome Place	c80	534989	310697	경기 성남
+A Twosome Place	c80	536473	310780	경기 성남
+A Twosome Place	c80	540113	273406	인천 남동구
+A Twosome Place	c80	541210	312978	경기 성남
+A Twosome Place	c80	541752	288471	경기 광명
+A Twosome Place	c80	541894	292091	경기 안양
+A Twosome Place	c80	543249	312958	경기 성남
+A Twosome Place	c80	546822	289551	서울 금천구
+A Twosome Place	c80	547510	286968	서울 금천구
+A Twosome Place	c80	548687	303256	서울 서초구
+A Twosome Place	c80	549342	272590	인천 부평구
+A Twosome Place	c80	549482	295843	서울 동작구
+A Twosome Place	c80	550240	303801	서울 강남구
+A Twosome Place	c80	550288	277224	경기 부천
+A Twosome Place	c80	550373	276187	경기 부천
+A Twosome Place	c80	550628	275398	경기 부천
+A Twosome Place	c80	551050	307985	서울 송파구
+A Twosome Place	c80	551722	286527	서울 양천구
+A Twosome Place	c80	552269	297793	서울 용산구
+A Twosome Place	c80	552324	302106	서울 강남구
+A Twosome Place	c80	553646	313213	서울 강동구
+A Twosome Place	c80	554145	284029	서울 강서구
+A Twosome Place	c80	554765	295430	서울 마포구
+A Twosome Place	c80	555418	301006	서울 중구
+A Twosome Place	c80	555466	285140	서울 강서구
+A Twosome Place	c80	555568	307836	서울 광진구
+A Twosome Place	c80	555748	292336	서울 마포구
+A Twosome Place	c80	555901	294193	서울 마포구
+A Twosome Place	c80	556360	300304	서울 중구
+A Twosome Place	c80	556399	297572	서울 중구
+A Twosome Place	c80	556571	302193	서울 중구
+A Twosome Place	c80	557721	290997	서울 마포구
+A Twosome Place	c80	563775	302613	서울 강북구
+A Twosome Place	c80	565200	304672	서울 도봉구
+A Twosome Place	c80	565637	306255	서울 노원구
+A Twosome Place	c80	566668	304339	서울 도봉구
+A Twosome Place	c80	576416	489968	강원 강릉
+A Twosome Place	c90	125194	251022	제주 서귀포
+A Twosome Place	c90	307790	501963	부산 서구
+A Twosome Place	c90	311554	503956	부산 동구
+A Twosome Place	c90	316415	498353	부산 사상구
+A Twosome Place	c90	317011	459730	경남 창원
+A Twosome Place	c90	317407	519656	부산 해운대구
+A Twosome Place	c90	318056	520188	부산 해운대구
+A Twosome Place	c90	362254	544439	울산 북구
+A Twosome Place	c90	384427	528761	경북 경주
+A Twosome Place	c90	388207	458126	대구 북구
+A Twosome Place	c90	434871	338784	대전 서구
+A Twosome Place	c90	436128	334392	대전 유성구
+A Twosome Place	c90	496062	305835	경기 평택
+A Twosome Place	c90	498753	392825	충북 충주
+A Twosome Place	c90	507796	305771	경기 평택
+A Twosome Place	c90	525217	296574	경기 수원
+A Twosome Place	c90	526429	303400	경기 수원
+A Twosome Place	c90	528982	304724	경기 수원
+A Twosome Place	c90	532069	311472	경기 용인
+A Twosome Place	c90	539590	265108	인천 연수구
+A Twosome Place	c90	544758	288286	경기 광명
+A Twosome Place	c90	546017	294859	서울 관악구
+A Twosome Place	c90	547612	298038	서울 서초구
+A Twosome Place	c90	547936	295208	서울 관악구
+A Twosome Place	c90	548370	301196	서울 서초구
+A Twosome Place	c90	549935	302792	서울 강남구
+A Twosome Place	c90	549959	277782	경기 부천
+A Twosome Place	c90	550681	305807	서울 강남구
+A Twosome Place	c90	551511	310709	서울 송파구
+A Twosome Place	c90	551706	290366	서울 영등포구
+A Twosome Place	c90	552517	289677	서울 영등포구
+A Twosome Place	c90	554162	301770	서울 성동구
+A Twosome Place	c90	554239	307130	서울 광진구
+A Twosome Place	c90	555175	286404	서울 강서구
+A Twosome Place	c90	555537	294447	서울 마포구
+A Twosome Place	c90	555716	294575	서울 마포구
+A Twosome Place	c90	556096	298261	서울 중구
+A Twosome Place	c90	556589	305558	서울 동대문구
+A Twosome Place	c90	556592	290303	서울 마포구
+A Twosome Place	c90	556667	318837	경기 하남
+A Twosome Place	c90	556753	322832	경기 남양주
+A Twosome Place	c90	556784	511802	강원 동해
+A Twosome Place	c90	557045	297604	서울 종로구
+A Twosome Place	c90	558311	288580	서울 마포구
+A Twosome Place	c90	564256	330372	경기 남양주
+A Twosome Place	c90	620301	459219	강원 속초
+A Twosome Place	f70	427279	291071	충남 부여
+A Twosome Place	f80	481835	315685	충남 천안
+A Twosome Place	f80	528024	311185	경기 용인
+A Twosome Place	f80	550712	310116	서울 송파구
+A Twosome Place	f80	555245	302448	서울 중구
+A Twosome Place	f80	564515	266994	경기 김포
+A Twosome Place	f90	548086	288380	서울 금천구
+A Twosome Place	s80	314943	511346	부산 수영구
+A Twosome Place Chungbuk.univ	c90	463377	345981	충북 청주
+A Twosome Place River Tower Branch	c90	499305	298119	경기 평택
+A Twosome Place Suwon Branch	c90	526758	300119	경기 수원
+A Twosome Place 대전대서문	c80	433397	345740	대전 동구
+A Twosome Place 부산마린시티점	c50	315836	515041	부산 해운대구
+A Twosome Place 삼척해수욕장	f60	543571	513979	강원 삼척
+A Twosome Place 인덕원대령테크노	c90	539713	297454	경기 안양
+A Twosome Place 청주나보나스퀘어	c60	463441	349088	충북 청주
+A Twosome Place 평택 법원점	c70	500924	309921	경기 평택
+Cafe Twig	c70	556388	305826	서울 동대문구
+Cafe Two	c70	366064	520110	울산
+Cafe Two Stroke	c80	550819	339283	경기 양평
+Cafe Two by Two	c60	529430	297981	경기 수원
+Cle TWENTY TWO	c70	319507	522186	부산 해운대구
+Coffee Twelve ; 중앙동12시	c70	310395	503486	부산 중구
+Darak Two	f80	555268	292355	서울 마포구
+Decaf After Two	c50	554901	297621	서울 용산구
+Four and Twenty	f90	386541	459833	대구 중구
+Hongdae Sirloin Twoplus	f50	555506	292177	서울 마포구
+Hotel Two-Y	h70	613186	462087	강원 양양
+Hotel Twosome	h70	280174	242873	전남 목포
+In Two Minds	c60	550452	272680	인천 부평구
+Midnight twins	f90	554862	297795	서울 용산구
+One Shot, Two Shot	f60	557205	298875	서울 종로구
+T world 굿모닝대리점	m70	148208	248652	제주 서귀포
+T world 영일대리점 본점	m70	309182	504107	부산 중구
+T'way GMP Office	s80	555325	281189	서울 강서구
+TWELVE	f7x	556075	300614	서울 중구
+TWG	c70	556138	298269	서울 중구
+TWG Tea	c70	554656	306602	서울 성동구
+TWG Tea at Andaz Seoul Gangnam	c90	552526	302883	서울 강남구
+TWIN ÉTOILE	m72	315705	506002	부산 부산진구
+TWL	m70	553594	298874	서울 용산구
+TWO DOLLARS COFFEE	c70	554445	306454	서울 성동구
+TWOSOME 2.0 Gangnam	c70	550412	302514	서울 강남구
+TWOSOME PLACE	c70	147319	250542	제주 청주
+TWOSOME PLACE	c70	316099	498440	부산 사상구
+TWOSOME PLACE	c70	388259	459625	대구 북구
+TWOSOME PLACE	c70	514861	307448	경기 오산
+TWOSOME PLACE	c70	519476	307508	경기 화성
+TWOSOME PLACE	c70	520378	312547	경기 화성
+TWOSOME PLACE	c70	522997	306927	경기 용인
+TWOSOME PLACE	c70	524717	302819	경기 수원
+TWOSOME PLACE	c70	524890	304764	경기 수원
+TWOSOME PLACE	c70	525304	307590	경기 수원
+TWOSOME PLACE	c70	527217	294190	경기 수원
+TWOSOME PLACE	c70	527821	303474	경기 수원
+TWOSOME PLACE	c70	527923	304415	경기 수원
+TWOSOME PLACE	c70	528710	305785	경기 수원
+TWOSOME PLACE	c70	528943	301414	경기 수원
+TWOSOME PLACE	c70	530003	304500	경기 수원
+TWOSOME PLACE	c70	530261	300771	경기 수원
+TWOSOME PLACE	c70	532731	309566	경기 용인
+TWOSOME PLACE	c70	533700	311639	경기 성남
+TWOSOME PLACE	c70	533790	310185	경기 용인
+TWOSOME PLACE	c70	533792	310928	경기 용인
+TWOSOME PLACE	c70	544722	244938	인천 중구
+TWOSOME PLACE	c70	548540	292997	서울 관악구
+TWOSOME PLACE	c70	550132	305972	서울 강남구
+TWOSOME PLACE	c70	550433	305333	서울 강남구
+TWOSOME PLACE	c70	550724	306112	서울 강남구
+TWOSOME PLACE	c70	551228	292467	서울 영등포구
+TWOSOME PLACE	c70	551555	303500	서울 강남구
+TWOSOME PLACE	c70	552235	303149	서울 강남구
+TWOSOME PLACE	c70	552425	302938	서울 강남구
+TWOSOME PLACE	c70	552759	291905	서울 영등포구
+TWOSOME PLACE	c70	552970	290736	서울 영등포구
+TWOSOME PLACE	c70	554605	314251	서울 강동구
+TWOSOME PLACE	c70	561366	283439	경기 고양
+TWOSOME PLACE	c70	574501	309759	경기 의정부
+TWOSOME+coffee	c70	520498	306943	경기 화성
+TWOSOME⁺ COFFEE	c70	557009	297573	서울 종로구
+Terrace 478	c90	536008	305668	경기 용인
+The Raw By Twins	f60	555174	290794	서울 마포구
+Twelve	f72	550369	300476	서울 서초구
+Twelve Brix	c50	556245	292251	서울 마포구
+Twelve Kitchen	f70	552326	304378	서울 강남구
+Twelve Wonder Bar	c70	550523	300425	서울 서초구
+Twelve 청담	m70	552331	304414	서울 강남구
+Twelve 트웰브	m70	552354	304511	서울 강남구
+Twg Tea 롯데에비뉴엘월드타워점	c80	551277	310169	서울 송파구
+Twigobuni-orŭm	s60	143528	282278	제주 서귀포
+Twik-kol	s60	425805	361583	충북 옥천
+Twik-kol	s60	427861	373638	
+Twik-kol	s60	434556	373083	
+Twik-kol	s60	437361	372695	충북
+Twik-kol	s62	430083	360722	충북 옥천
+Twik-kol	s62	430361	360751	충북 옥천
+Twikkubuni-orŭm	s60	147888	276556	제주
+Twin City Namsan	s60	555076	297269	서울 중구
+Twin Palace	f60	552794	292923	서울 영등포구
+Twin Panda Guesthouse	h80	555486	292651	서울 마포구
+Twin Rabbit Guesthouse	h90	556061	292256	서울 마포구
+Twin Tower 지하 구내서점	m50	552896	292757	서울 영등포구
+Twin ÉToile	m62	315643	506493	부산 부산진구
+Twin2b	f80	438905	334811	대전 유성구
+Twinkle Twinkle Tea House	c80	557332	298576	서울 종로구
+Twinmae-san	s50	537833	312389	경기 성남
+Twinmae-san	s70	481528	293501	충남 아산
+Twins Cook	f70	551283	305981	서울 강남구
+Twins Guesthouse	h90	555738	292199	서울 마포구
+Twins Hotel	h70	150944	251940	제주 서귀포
+Twis-san	s50	388805	438361	경북 성주
+Twittong-san	s50	537167	352168	경기 여주
+Twittong-san	s60	438111	367556	
+Twittong-san	s70	539833	341888	경기 여주
+Twittong-san	s70	539861	345833	경기 여주
+Twnty 압구정	c80	552570	303715	서울 강남구
+Two Cook	f70	536429	310780	경기 성남
+Two H Hotel 투 에이치 호텔	h70	314064	506178	부산 부산진구
+Two Hills	f70	540286	326869	경기 광주
+Two IFC Office Tower	s80	552517	292523	서울 영등포구
+Two Matter Coffee	c70	547648	304260	서울 서초구
+Two Mommy	c70	317403	512974	부산 해운대구
+Two Plus Deungsim	f80	556862	297743	서울 중구
+Two Ppul Deungsim Godam	f80	551026	305836	서울 강남구
+Two Two Chicken Dongdaemun	f70	556649	300596	서울 중구
+Two Two Chicken- Bogwang	f50	552616	299912	서울 용산구
+Two hundred Seongsu 투헌드레드 성수	c80	554911	305602	서울 성동구
+Two hundred 투헌드레드	c90	551983	302223	서울 강남구
+TwoGo	f80	532881	306892	경기 용인
+TwoTwo House	h90	556150	292477	서울 마포구
+Twodots Roasters	c80	481035	310389	충남 천안
+Twoffice	f80	556667	300392	서울 중구
+Twoowt Seoul	f70	556474	298437	서울 중구
+Twosome Coffee	c72	550169	302634	서울 강남구
+Twosome Place	c50	387379	447282	대구 대구
+Twosome Place	c70	144951	230488	제주
+Twosome Place	c70	146211	231068	제주
+Twosome Place	c70	147262	235047	제주
+Twosome Place	c70	148427	247991	제주 서귀포
+Twosome Place	c70	148855	241822	제주
+Twosome Place	c70	149132	247335	제주 여수
+Twosome Place	c70	304806	496966	부산 사하구
+Twosome Place	c70	304888	496400	부산 사하구
+Twosome Place	c70	308979	496487	부산 사하구
+Twosome Place	c70	310617	496877	부산 사하구
+Twosome Place	c70	314433	503631	부산 부산진구
+Twosome Place	c70	317354	494637	부산 강서구
+Twosome Place	c70	321001	500693	부산 북구
+Twosome Place	c70	378133	532473	경북 경주
+Twosome Place	c70	383020	510931	경북 경주
+Twosome Place	c70	383327	521417	경북 경주
+Twosome Place	c70	383633	528469	경북 경주
+Twosome Place	c70	385793	460165	대구 중구
+Twosome Place	c70	386029	460683	대구 중구
+Twosome Place	c70	386634	460432	대구 중구
+Twosome Place	c70	386976	459704	대구 대구
+Twosome Place	c70	399675	535181	경북 포항
+Twosome Place	c70	400813	534519	경북 포항
+Twosome Place	c70	401588	535227	경북 포항
+Twosome Place	c70	401610	536288	경북 포항
+Twosome Place	c70	432802	344422	대전 동구
+Twosome Place	c70	435467	334716	대전 유성구
+Twosome Place	c70	435924	334685	대전 유성구
+Twosome Place	c70	435961	338991	대전 서구
+Twosome Place	c70	438537	335377	대전 유성구
+Twosome Place	c70	439331	335180	대전 유성구
+Twosome Place	c70	515615	317287	경기 용인
+Twosome Place	c70	516998	311845	경기 화성
+Twosome Place	c70	519628	309773	경기 화성
+Twosome Place	c70	520164	309802	경기 화성
+Twosome Place	c70	520204	282555	경기 화성
+Twosome Place	c70	520249	294117	경기 화성
+Twosome Place	c70	522302	284470	경기 화성
+Twosome Place	c70	523157	318803	경기 용인
+Twosome Place	c70	523675	306206	경기 화성
+Twosome Place	c70	523753	275687	경기 화성
+Twosome Place	c70	523969	305550	경기 수원
+Twosome Place	c70	525473	310873	경기 용인
+Twosome Place	c70	526043	303139	경기 수원
+Twosome Place	c70	526187	300571	경기 수원
+Twosome Place	c70	526412	302952	경기 수원
+Twosome Place	c70	527092	295792	경기 수원
+Twosome Place	c70	527185	310588	경기 용인
+Twosome Place	c70	527391	300205	경기 수원
+Twosome Place	c70	527459	311739	경기 용인
+Twosome Place	c70	527631	307308	경기 용인
+Twosome Place	c70	528071	282875	경기 안산
+Twosome Place	c70	528537	281450	경기 화성
+Twosome Place	c70	529377	296907	경기 수원
+Twosome Place	c70	529761	306942	경기 용인
+Twosome Place	c70	530826	281674	경기 안산
+Twosome Place	c70	548017	248292	인천 중구
+Twosome Place	c70	548730	315676	서울 송파구
+Twosome Place	c70	549887	293026	서울 동작구
+Twosome Place	c70	549994	305162	서울 강남구
+Twosome Place	c70	550000	292019	서울 영등포구
+Twosome Place	c70	550386	302356	서울 서초구
+Twosome Place	c70	550416	304438	서울 강남구
+Twosome Place	c70	550674	291128	서울 영등포구
+Twosome Place	c70	550838	306596	서울 강남구
+Twosome Place	c70	550857	303932	서울 강남구
+Twosome Place	c70	551103	302165	서울 강남구
+Twosome Place	c70	551412	303037	서울 강남구
+Twosome Place	c70	551694	290707	서울 영등포구
+Twosome Place	c70	551778	291261	서울 영등포구
+Twosome Place	c70	551806	302937	서울 강남구
+Twosome Place	c70	551993	293230	서울 영등포구
+Twosome Place	c70	552011	290305	서울 영등포구
+Twosome Place	c70	552045	303457	서울 강남구
+Twosome Place	c70	552620	302697	서울 강남구
+Twosome Place	c70	552841	312517	서울 강동구
+Twosome Place	c70	553611	312280	서울 강동구
+Twosome Place	c70	553627	313924	서울 강동구
+Twosome Place	c70	553788	312730	서울 강동구
+Twosome Place	c70	554968	314356	서울 강동구
+Twosome Place	c70	555106	317419	서울 강동구
+Twosome Place	c70	555668	316894	서울 강동구
+Twosome Place	c70	555724	283627	서울 강서구
+Twosome Place	c70	555820	283947	서울 강서구
+Twosome Place	c70	556022	283151	서울 강서구
+Twosome Place	c70	556155	283876	서울 강서구
+Twosome Place	c70	556297	283553	서울 강서구
+Twosome Place	c70	556509	282550	서울 강서구
+Twosome Place	c70	559598	306015	서울 동대문구
+Twosome Place	c70	589242	305348	경기 동두천
+Twosome Place	c80	550568	302746	서울 강남구
+Twosome Place Incheon Munhak	c80	543822	268761	인천 남동구
+Twosome Place Roastery Cafe	c90	550480	302470	서울 강남구
+Twosome Place Seomyeon Jungang	c80	315434	506193	부산 부산진구
+Twosome+ Coffee	c80	545145	245222	인천 중구
+Twosome⁺ Coffee	c52	552232	303722	서울 강남구
+UN 동물의료센터	s90	313528	509103	부산 남구
+Under Twentyfour	c50	557053	300670	서울 종로구
+a twosome place	c70	551626	272177	인천 부평구
+cafe two shot	c60	555893	296394	서울 중구
+twig pastry	f70	562184	307512	서울 노원구
+강미 작업실	m90	371956	273364	전북 부안
+강미란커피랩	c70	539564	265107	인천 연수구
+강미루	f80	478013	244844	충남 서산
+강미식당 휴게실	f60	279961	239195	전남 목포
+광해	f70	150001	254521	제주 서귀포
+광해	f80	549339	301183	서울 서초구
+광해분식	f50	475389	229773	충남 태안
+광해수산	f70	553628	283284	서울 양천구
+극한	f70	318950	283121	광주 광산구
+낙민한일유앤아이아파트	s50	319560	509187	부산 동래구
+남자의부엌 Two	f90	380344	476148	경북 경산
+녹태원	c90	397896	463303	대구 동구
+대전카페 랩플레이스 전민점	c70	435100	338500	대전 유성구
+대전카페 랩플레이스 전민점	c70	439693	340474	대전 유성구
+동물원	s70	320425	457565	경남 창원
+동물원 양재	s90	547572	304538	서울 서초구
+동물원옆파스타	f70	555337	307709	서울 광진구
+동물카라반펜션	h60	574714	335998	경기 가평
+둘둘치킨 twotwo	f70	556078	300597	서울 중구
+맥돈한우	f60	527073	321744	경기 용인
+몽토함	f70	378612	532732	경북 경주
+문산 부대찌개 정미식당 본점	f70	584942	279327	경기 파주
+미니멀주 동물원	s72	386502	458086	대구 중구
+미니멀주 동물원	s72	387030	459100	대구 중구
+바둑이네 동물원	s80	431111	265789	충남 보령
+박미시장	f50	556632	305627	서울 동대문구
+박미옥회대게식당	f80	468173	546029	경북 울진
+박미자당진아구동태찜탕	f70	551353	292097	서울 영등포구
+방이편백 육분삼십	f70	552133	292423	서울 영등포구
+방이편백 육분삼십 강남역점	f50	549869	302608	서울 강남구
+방이편백 육분삼십 다산점	f70	562618	315172	경기 남양주
+백범광장공원	s70	555489	297784	서울 중구
+백범김구공원	s90	555482	297968	서울 중구
+백범김구기념관	s90	554411	295931	서울 마포구
+서울 마포구 공덕동 476	f70	554465	294821	서울 마포구
+석가갈비냉면	f80	564757	301647	서울 강북구
+석가네 숯불촌	f62	384263	453394	대구 달서구
+석가네숯불촌	f72	383575	453059	대구 달서구
+석가든	f60	430347	270391	충남 부여
+석가탑	s90	378998	533199	경북 경주
+설치극장 정미소	f40	557821	300472	서울 종로구
+송전	f80	556989	297915	서울 중구
+송전마을펜션	h50	342017	372683	
+송전장어직판장	f50	512453	320636	경기 용인
+송전정	f50	535072	279717	경기 시흥
+송전해수욕장	s70	609208	466230	강원 양양
+약수동 치맛살	f60	555612	301083	서울 중구
+어린이대공원 동물원	s90	554866	308231	서울 광진구
+영롤러스케이트장	s60	309741	498663	부산 사하구
+옥갈비	f82	554975	291880	서울 마포구
+와글와글 동물원	s70	351388	515353	울산
+왕호랑이막창	f70	125681	257386	제주 서귀포
+울산대공원 동물원	s50	350529	529797	울산 남구
+육분당	f80	534885	311036	경기 성남
+육분삼십	f62	551059	312405	서울 송파구
+인천 왕길동	s60	560222	265010	인천 서구
+정미간	f70	565637	306230	서울 노원구
+정미네집	f60	374738	455456	대구
+정미다방	c80	331761	297989	전남 담양
+정미소	f70	541243	309772	경기 성남
+정미소	f80	533259	305690	경기 용인
+정미소 쌀국수	f70	557151	297518	서울 종로구
+정미소맥주	f60	321409	284842	광주 광산구
+정미소카페	c90	470943	359392	충북 청주
+정미스시	f70	554362	295270	서울 마포구
+정미식당	f60	310071	469619	경남 창원
+정미식당	f70	313758	470231	경남 창원
+정미식당	f92	586241	278799	경기 파주
+정미집	f80	314211	505209	부산 부산진구
+중해반점	f80	386171	459165	대구 중구
+청도휴게소 A Twosome Place	c70	359260	476786	경북 청도
+카페 정미소, 공간 쌀, 작은 도서관 쌀	c90	296995	406292	경남 사천
+콩샌신창점	f80	319007	283729	광주 광산구
+태백 몽토랑 산양목장	c80	326594	314597	서울 중구
+트윈터널 Twin Tunnel	s90	340829	480375	경남 밀양
+팥고당 정미소	c70	572577	276434	경기 파주
+펍 47	f50	556292	292784	서울 마포구
+하이주 동물원 키즈카페	s70	316236	516152	부산 해운대구
+햄찌랑토찌랑 동물체험카페	c90	528910	331059	경기 광주
+흥안식당	f50	412522	537438	경북 포항

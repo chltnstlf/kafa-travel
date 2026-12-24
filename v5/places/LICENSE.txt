@@ -1,0 +1,13 @@
+장소 자료 (n/, g/, index.json)
+
+Overture Maps Foundation, Places 2026-12-16.0 (https://overturemaps.org) 의 한국 부분을 추려 모양을 바꾼 것.
+고친 점: 여행과 상관없는 종류, 확실하지 않은 곳, 자리가 틀린 곳을 빼고, 이름을 다듬고, 시도와 시군구 이름을 붙이고, 작은 조각으로 나눔.
+만드는 법: tools/places.py
+
+자료마다 다른 원래 사용 조건
+- Meta, Microsoft 등: CDLA Permissive 2.0  https://cdla.dev/permissive-2-0/
+- Foursquare Open Source Places: Apache License 2.0  https://www.apache.org/licenses/LICENSE-2.0
+  Copyright 2024 Foursquare Labs, Inc. All rights reserved.
+- AllThePlaces: CC0 1.0  https://creativecommons.org/publicdomain/zero/1.0/
+
+자세한 안내: https://docs.overturemaps.org/attribution/

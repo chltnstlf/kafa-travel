@@ -1,0 +1,431 @@
+232 Black Garden	f60	554974	304443	서울 성동구
+52 Block	f70	576229	487606	강원 강릉
+5412 Bldg	f82	552728	296906	서울 용산구
+5412 Bldg	f92	553726	300172	서울 용산구
+9 BLOCK	c50	559850	333968	경기 남양주
+9 BLOCK	c70	565464	313024	경기 남양주
+9 Block	c70	535682	305054	경기 용인
+9 Block	c90	528206	310448	경기 용인
+ALL Black	s60	382330	473800	경북 경산
+Angst Blute	c50	555027	291946	서울 마포구
+Another Blue	c90	622661	458730	강원 속초
+Ark Blue Hotel	h90	315959	515656	부산 해운대구
+Ash&Bloom 애쉬앤블룸	f90	555568	292775	서울 마포구
+At the Blue	f50	524704	306033	경기 수원
+August Blossom	f80	564193	264212	경기 김포
+B.Lounge 목동점	f70	552644	286108	서울 양천구
+BLA Coffee Roasters	c70	556596	302569	서울 성동구
+BLAB BAR	f80	565704	306226	서울 노원구
+BLACK DRUM	c90	552477	296478	서울 용산구
+BLACK MUG	c80	558018	300140	서울 종로구
+BLACKUP COFFEE	c70	315615	505991	부산 부산진구
+BLACKUP COFFEE	c70	316337	516450	부산 해운대구
+BLBee 비엘비	s50	317960	507600	부산 해운대구
+BLCTD덕안	c70	542144	288453	경기 광명
+BLO.M	c60	548903	301717	서울 서초구
+BLOC	c8x	382700	314439	전북 전주
+BLOSSOM682	m70	540206	310609	경기 성남
+BLT Steak	f90	557026	300890	서울 종로구
+BLUE BOTTLE COFFEE	c72	143329	275055	제주
+BLUE NOTE	c50	550302	302189	서울 서초구
+BLUE by. Filleter	f70	552045	303966	서울 강남구
+BLUMETZ	f70	536394	312745	경기 성남
+BLUNT 블런트	f60	555703	291831	서울 마포구
+BLUPIN BUFFET RESTAURANT	f70	323963	465516	경남 창원
+BLURCOFFEEBAR	c70	546555	314108	경기 성남
+BLVD HOTEL	h70	551837	291060	서울 영등포구
+Bar Blend	f70	552564	303751	서울 강남구
+Basecamp The Black	f70	127492	265479	제주 서귀포
+Berry Blossom	f80	552275	304145	서울 강남구
+Black	f97	552602	303512	서울 강남구
+Black Bar	f90	552757	291754	서울 영등포구
+Black Bar Jeju	f70	124202	256503	제주 서귀포
+Black Brown	f60	552375	262897	인천 서구
+Black Cozy	c50	555638	291454	서울 마포구
+Black Hive	c70	514646	420663	충북 제천
+Black Honey Beans Market	c70	539865	313193	경기 성남
+Black Motiv	c50	555046	297353	서울 중구
+Black Pork BBQ	f70	124656	255963	제주 서귀포
+Black Pork Street	f70	151543	252685	제주 서귀포
+Black Ranch	f50	124284	245541	제주 서귀포
+Black Road Coffee	c70	554742	304116	서울 성동구
+Black Rolls	f50	565000	279999	경기 고양
+Black Sand Beach	s50	124369	240484	제주 서귀포
+Black Sands Hotel	h90	152199	258734	제주
+Black Smith Coffee	c70	553424	306697	서울 광진구
+Black Taco and Grill	f90	386665	459963	대구 중구
+Black Valentine	c60	383962	315618	전북 전주
+Black Water Roasters	c70	549581	302493	서울 서초구
+Black and Cook	f80	555830	298098	서울 중구
+Black of DARAJA	c70	573900	487943	강원 강릉
+Black point	c90	432625	341766	대전 중구
+BlackBeanCoffee	c50	435860	338859	대전 서구
+BlackPyramid	f80	551483	301598	서울 강남구
+BlackPyramid	f80	555465	292670	서울 마포구
+BlackRabbit	f52	538158	295969	경기 안양
+BlackRabbit	f52	539250	292699	경기 안양
+Blackbreeze	f80	387015	459939	대구 중구
+Blacklist	f90	553387	298879	서울 용산구
+Blacksheeproastery	c50	322932	469114	경남 창원
+Blackstone Belle Foret	h80	484523	358347	충북 증평
+Blackstone, Jeju	h70	153865	283562	제주
+Blackup Coffee	c80	289263	462612	경남 거제
+Blackup Coffee	c80	300785	471137	경남 거제
+Blackwine Cafe-R	c70	570788	277293	경기 고양
+Blackwolf	c70	516967	306023	경기 오산
+Blake Coffee	c90	555230	308813	서울 광진구
+Blanc	f8x	529092	304556	경기 수원
+Blanc Dessert Cafe	c80	555196	314380	서울 강동구
+Blanc Rocher	c80	151570	295806	제주
+Blanc Rouge	f80	554881	291660	서울 마포구
+Blanc de Tea	c80	555076	291504	서울 마포구
+Blanchehouse	m70	565000	279999	경기 고양
+Blanchehouse	m80	567915	277854	경기 고양
+Blancnoir	c70	556005	292530	서울 마포구
+Blank	c70	550531	308830	서울 송파구
+Blankmansion 블랭크맨션	s70	552571	303837	서울 강남구
+Blaxgym	s80	528422	281896	경기 화성
+Blee's Pizza	f90	564800	278481	경기 고양
+Blek Coffee	c72	386221	461327	대구 중구
+Blek Coffee	c72	386924	459327	대구 중구
+Blend	c72	522454	307532	경기 화성
+Blend Coffee	c70	520728	306114	경기 화성
+Blend Fancy	c70	553415	299255	서울 용산구
+Blend Makes Harmony. 아티클서촌	m70	558010	296877	서울 종로구
+Blend Wich	c70	552410	302676	서울 강남구
+Blended 블렌디드	c70	555908	307749	서울 광진구
+Blenders Coffee Bar	f80	548277	292324	서울 관악구
+Bless Brunch Bar	c70	554114	298692	서울 용산구
+Bless Garden	m82	552307	304685	서울 강남구
+Bless Macom	f80	535394	310262	경기 성남
+Bless Ocean Hotel	h70	469469	221175	충남 태안
+Bless Roll	c80	538775	263519	인천 연수구
+Bless Roll	f70	529388	305226	경기 수원
+Bless Roll	f80	546735	313852	경기 성남
+Blessgarden	m72	550982	305148	서울 강남구
+Blessing Haenam	c70	257122	259864	전남 해남
+Bleu et Blanc	c70	526050	303365	경기 수원
+Bliate Flowercafe	f50	533796	311132	경기 용인
+Blind Melon Cafe	f50	389452	461138	대구 북구
+Bliss Bar	f80	289099	469053	경남 거제
+Bliss Beer 312	f70	556469	296728	서울 서대문구
+Bliss Brown	c80	558061	312910	경기 구리
+Bliss Burger & Cafe	c70	556009	299597	서울 중구
+Bliss Eight	c90	565256	312833	경기 남양주
+Bliss Garden	f70	556006	299623	서울 중구
+Bliss in Siam	f60	538425	311282	경기 성남
+Blisshill Stay	h70	564699	468311	강원 평창
+Blissround	f40	550095	303509	서울 강남구
+Blissway Coffee	c70	555017	291012	서울 마포구
+Blnk Coffee	c50	555565	290761	서울 마포구
+Block & Mason Gallery Cafe	c60	552775	290842	서울 영등포구
+Block 99	m50	549377	299333	서울 서초구
+Block Bus	c50	551270	309718	서울 송파구
+Block Gukbap	f70	551770	302010	서울 강남구
+Blood G	f50	556842	297576	서울 종로구
+Bloom by Jean 블룸바이진 Flower & Wine	m60	555052	297933	서울 중구
+Bloom in Garden	m60	315470	291599	광주 서구
+Blooming Hill	c70	535921	319499	경기 광주
+Blooming London	f60	554100	299097	서울 용산구
+Blooming Teddy	c50	522363	311494	경기 용인
+Bloomsbury	m60	314454	284114	광주 서구
+Bloomstory 블룸스토리	c80	556186	292654	서울 마포구
+Bloomy Store	m70	556191	292524	서울 마포구
+Blossom	c52	392221	460101	대구 북구
+Blossom 103	c40	532749	280439	경기 안산
+Blot Coffee	c80	555145	292278	서울 마포구
+Blrc 러닝크루 ㅡ 죽전엑스파크	s70	532288	311040	경기 용인
+Blu Shaak	c70	448562	325912	세종 공주
+Blu Shaak	c70	555419	315546	서울 강동구
+Blu Shaak Coffee	c70	316873	517661	부산 해운대구
+Blu Shaak Coffee	c70	324795	486781	경남 김해
+Blu Shaak Coffee	c70	552582	288613	서울 영등포구
+Blu shaak Paledecz 블루샥 팔레드시즈점	c80	316020	516645	부산 해운대구
+Blu shaak Pyeongchon 블루샥 평촌대한점	c50	539653	296541	경기 안양
+Blu shaak nampo 블루샥 남포점	c80	310205	503135	부산 중구
+Blu shaak 블루샥 동의대역점	c80	315501	503753	부산 부산진구
+Blu shaak 블루샥 부산 시청점	c70	318153	507508	부산 연제구
+Blu.Concept.Hongdae	h80	555503	291773	서울 마포구
+Blue	f5x	589278	305241	경기 동두천
+Blue Auz	f70	529315	305374	경기 수원
+Blue Backpackers Hostel	h90	315248	505526	부산 부산진구
+Blue Boat Guest house	h70	381858	314738	전북 전주
+Blue Boat Hostel	h90	556304	299063	서울 중구
+Blue Bones	c70	396011	296027	전북 익산
+Blue Bottle Coffee	c70	316407	512832	부산 해운대구
+Blue Bottle Coffee	c70	332421	523734	부산
+Blue Bottle Coffee	c72	143762	274335	제주
+Blue Bottle Coffee	c72	539330	311202	경기 성남
+Blue Bottle Coffee	c72	539728	311354	경기 성남
+Blue Bottle Coffee	c72	553505	300272	서울 용산구
+Blue Bottle Coffee	c72	554253	305322	서울 성동구
+Blue Bottle Coffee	c74	555239	297106	서울 중구
+Blue Bottle Coffee	c90	551362	310390	서울 송파구
+Blue Bottle Coffee	c90	552566	292853	서울 영등포구
+Blue Bottle Coffee	c92	549970	303238	서울 강남구
+Blue Bottle Coffee	c92	550860	305972	서울 강남구
+Blue Bottle Coffee	c92	554807	304343	서울 성동구
+Blue Bottle Coffee	c92	555448	292113	서울 마포구
+Blue Bottle Coffee	c92	556292	292244	서울 마포구
+Blue Bottle Coffee	c93	556341	298289	서울 중구
+Blue Bottle Coffee	c93	556939	297884	서울 중구
+Blue Bottle Pop Up	c70	387803	462952	대구 동구
+Blue Buko	c70	432995	343948	대전 동구
+Blue Butterfly	f70	551765	290527	서울 영등포구
+Blue Cafe in	c50	383223	457108	대구 남구
+Blue Elephant Space Seongsu	m70	554267	305537	서울 성동구
+Blue Grove	c70	317151	519761	부산 해운대구
+Blue House Generations	f70	496323	305248	경기 평택
+Blue Kitchen	f70	633202	452718	강원 고성
+Blue Kitchen	f80	578702	491270	강원 강릉
+Blue Lounge	c70	633226	452753	강원 고성
+Blue Monkey	f72	508154	305205	경기 평택
+Blue Monkey Country Bar	m70	508057	305029	경기 평택
+Blue Moon	f80	399107	463677	대구 동구
+Blue Moon Mix&malt	f50	552551	303998	서울 강남구
+Blue Moon Mix&malt	f50	556890	297701	서울 중구
+Blue Mountain Cafe	c80	285440	443301	경남 통영
+Blue Mug	c70	312813	293037	광주 동구
+Blue Note Coffee	c70	556620	298706	서울 중구
+Blue Ocean	f70	534546	309237	경기 용인
+Blue Ocean Cafe, Jeju	f70	151854	252319	제주 서귀포
+Blue One Waterpark Hot Spring	s50	382662	528823	경북 경주
+Blue Opera	f90	508063	305100	경기 평택
+Blue Park City	s60	150599	246394	제주 여수
+Blue Ribbon	f72	551091	305881	서울 강남구
+Blue Roof Lounge	f70	555555	292155	서울 마포구
+Blue Sapphire	f70	519033	283902	경기 화성
+Blue Seagull	f70	315401	514549	부산 해운대구
+Blue Shaak	c72	316740	513345	부산 해운대구
+Blue Shaak	c72	317530	512644	부산 해운대구
+Blue Shark	c70	548520	301250	서울 서초구
+Blue Sky	f70	633212	452698	강원 고성
+Blue Train	f80	566952	276052	경기 고양
+Blue Wave Park	s70	525841	304971	경기 수원
+Blue Whale	s70	552861	303285	서울 강남구
+Blue auz 블루오즈	f80	528240	301801	경기 수원
+Blue elephant	s72	556357	305325	서울 동대문구
+Blueberry cafe	f70	554507	296506	서울 용산구
+Blueboat	h80	309983	503497	부산 중구
+Blueboat Hostel Gyeongju	h80	384299	521743	경북 경주
+Bluedot	c80	404032	444204	
+Bluefin Tuna	f70	537676	311336	경기 성남
+Blueflo	c90	552027	262614	인천 서구
+Bluehaus	c90	147248	253996	제주
+Bluelog	c70	554572	291406	서울 마포구
+Bluepot	c70	437745	336155	대전 유성구
+Bluepot	c70	585706	313767	경기 포천
+Blueroom suyu	f80	563679	302277	서울 강북구
+Blues	c73	554115	299119	서울 용산구
+Blues Alley	f80	536917	311429	경기 성남
+Blues Bar	f80	531850	283892	경기 안산
+Blues Brothers	f70	552681	303838	서울 강남구
+Blues House	f70	289100	469157	경남 거제
+Blues House	f90	555258	290700	서울 마포구
+Bluesboycoffee	c50	528387	301213	경기 수원
+Bluesmoke	f90	570135	263650	경기 김포
+Bluewings Official Store	m70	528645	303600	경기 수원
+Bluff Coffee	c90	566474	278747	경기 고양
+Bluowner	f80	552039	302390	서울 강남구
+Blur Coffee	c70	548582	292767	서울 관악구
+Blurr	c90	554503	291415	서울 마포구
+Blushaak	c62	309942	502874	부산 중구
+Bonanza Blend	c70	319135	521258	부산 해운대구
+Born to Be Blue	c90	556598	300262	서울 중구
+Born to be blue	f80	549567	311721	서울 송파구
+Bricks Block 482	c90	620167	459124	강원 속초
+Brooklyn Blues	c70	557509	300163	서울 종로구
+CAFE BLANK	c50	555648	293571	서울 서대문구
+CAFE BLISS 카페 블리스	c70	547820	295302	서울 관악구
+CLUB JASMIN BLUE	m70	550907	305913	서울 강남구
+Cafe BLANC 131	c70	549054	303456	서울 강남구
+Cafe Bless Roll	c50	500924	309863	경기 평택
+Cafe Blessing	c70	547933	300533	서울 서초구
+Cafe Blest	c60	555059	302463	서울 중구
+Cafe Bloom	f80	569220	305553	서울 도봉구
+Cafe Blossom	c70	392116	460195	대구 북구
+Cafe Blossom	c90	124311	255456	제주 서귀포
+Cafe Blossom	f80	565350	268502	경기 김포
+Cafe Blue Fish	c50	315443	461069	경남 창원
+Cafe Blue Haus	c70	124978	256315	제주 서귀포
+Cafe Blue Ocean	c70	555381	511829	강원 동해
+Cafe JB Blue	c60	381338	314848	전북 전주
+Cafe Le Blanc	c50	483151	313338	충남 천안
+Cafe Lily Blanc	c90	547778	303852	서울 서초구
+Cafe Mo' Better Blues	c90	558308	300398	서울 종로구
+Cafe Tree In Blue	c80	351250	485830	경남 밀양
+Cafe Triniti Black 카페 트리니티 블랙	c80	547773	288093	서울 금천구
+Cafe blaŋk	c80	527998	344584	경기 이천
+Cafe blossom	c50	564417	302811	서울 도봉구
+Cafe blume	c70	577963	268595	경기 파주
+Café on the Block	c70	351019	284166	전북 정읍
+Casa Blanco	f50	555014	291045	서울 마포구
+Chapeau Blanc	f70	559292	300232	서울 성북구
+Club Jasmin Black	c70	552675	287517	서울 양천구
+Club Jasmine Black	f80	539208	311146	경기 성남
+Coco Blang	c80	558060	296798	서울 종로구
+Coffee Blessing	c80	318147	290095	광주 북구
+Coffee Blues	c70	545653	301582	서울 서초구
+DESERT:the black roastery ground	c60	555537	323618	경기 남양주
+De Black Hong Kong	f70	553555	313269	서울 강동구
+Dear Blanc	m50	553790	304900	서울 성동구
+Deep Blue Lake	c90	555579	290562	서울 마포구
+Dot Blanket	f90	557703	298410	서울 종로구
+Family Cafe BLISS	c50	524648	305556	경기 수원
+Flo Blanc	m73	552905	296715	서울 용산구
+Flo Blanc 플로블랑	m70	555465	296885	서울 용산구
+Gallery the Blue	s80	387584	458891	대구 중구
+Grain Blé	f90	555620	291241	서울 마포구
+Grand Bleu	c60	407385	540546	경북 포항
+Grand Bleu Hotel & Residence	h70	548865	256174	인천 중구
+Grit Blast	c50	539113	312630	경기 성남
+Ground Blue by Kim Sungmin Coffee	c70	528611	303426	경기 수원
+HOTEL BLANC	h70	550443	304320	서울 강남구
+Hanwadam Black	f70	549988	303246	서울 강남구
+Hidden Blind Box Minimart	m70	555229	292159	서울 마포구
+Hongdae BLS clinic	h60	555427	292152	서울 마포구
+Hotel BlanC	h70	387302	462617	대구 동구
+Hotel Blue Marine	h70	547546	259817	인천 중구
+Hotel Ciel Bleu Jeju	h70	151168	248428	제주 여수
+Hotel The Blue Terra	h90	618485	460149	강원 속초
+Hue Blanc	f50	381323	454639	대구 달서구
+Hue Blanc	f60	323542	468586	경남 창원
+Huobi Blockchain Coffeehouse	c82	550632	302358	서울 서초구
+Huobi Blockchain Coffeehouse	c82	551483	301598	서울 서초구
+Itaewon Blue55	f60	553305	299405	서울 용산구
+JK Blossom Hotel	h90	555676	286766	서울 강서구
+JUST BLACK GUINNESS	f70	548947	301318	서울 서초구
+Jackson Blvd	f70	553719	300007	서울 용산구
+Jackson Blvd	f70	559136	305325	서울 동대문구
+Jackson Blvd 가락점	f70	549504	313081	서울 송파구
+Jackson Pizza Blvd	f70	526381	303136	경기 수원
+James Blue Hostel	h80	620767	459331	강원 속초
+Jeju Rooftop Black BBQ	f80	552644	303642	서울 강남구
+Jelly bliss	c60	540570	297261	경기 안양
+K375 & Bloom	c50	554306	307121	서울 광진구
+Kaffe The Bling	c70	550771	303255	서울 강남구
+Kunst138 :: Premium Blend TEA	c70	547613	304752	서울 서초구
+L'uccello Blue 루체로블루	m80	326029	508785	부산 금정구
+LAZIO BL	f70	578754	268819	경기 파주
+La Blanc Bakery	f70	320012	522099	부산 해운대구
+La Boîte Bleue	f70	558095	296698	서울 종로구
+La Mer Bleue	c80	611892	463186	강원 양양
+Lambsbury Blooms and Plants	m60	549263	312309	서울 송파구
+Lapin Blanc	c70	530913	298472	경기 수원
+Le Blanc	c80	520705	306123	경기 화성
+Le Blanc New Zealand Dining Pub	f50	553486	299194	서울 용산구
+Le Bleu Naksan by Chestertons	h70	611612	463248	강원 양양
+Le Chef Bleu	f90	555858	296867	서울 중구
+Le Chien Blanc	f90	554031	298682	서울 용산구
+Le Ciel Blue	f80	314340	284277	광주 서구
+Le Comte’ Bleu	h80	566889	471261	강원 평창
+Le Grand Bleu	h90	268751	377790	전남 여수
+Lotus Blossom	c90	451850	381634	충북 보은
+Love In Bloom	m70	353970	533317	울산 남구
+M Block	c90	575963	336141	경기 가평
+Mamy Blue Jazz Bar	f90	554320	307198	서울 광진구
+Manor Blanc Seogwipo	c60	124909	256800	제주 서귀포
+Matte Black	c70	539281	311238	경기 성남
+Matte Black	c70	551367	310429	서울 송파구
+May Bloom	c80	478273	453165	경북 영주
+Monday Blues	f90	549393	302791	서울 강남구
+Mont Blanc	f8x	565703	467336	강원 평창
+Mont Blanc Korea	s60	556038	298272	서울 중구
+Mood Blue	f50	537077	310538	경기 성남
+Moonlight Blue	h72	578665	352220	강원 춘천
+Moonlight Blue Pension	h70	578650	352208	강원 춘천
+My Blu Tomorrow	f70	553629	298859	서울 용산구
+Nanu Guesthouse Black	h70	555535	292997	서울 마포구
+Nerdy Blue	c92	558532	305298	서울 동대문구
+Nerdy Blue Burrow	c80	555971	303595	서울 성동구
+New Blanc Central Myeongdong	h70	556417	299858	서울 중구
+Nine Block Seojong Branch	c90	560380	335767	경기 양평
+Nuit Blanche Bakery	f70	556963	292979	서울 서대문구
+OH BLUE Guest house	h80	555857	292192	서울 마포구
+Ordinary Blues	c70	555064	290773	서울 마포구
+Oshi Black Okonomiyaki Bar	f70	554678	304305	서울 성동구
+Pabst Blue Ribbon Korea	f70	550809	303284	서울 강남구
+Plea de Blanc	h80	316089	516688	부산 해운대구
+Premium Dessert Cafe Blossom	c50	551360	305984	서울 강남구
+Punto Blu Seoul	s80	554311	306390	서울 광진구
+Pyeongchang Green and Blue Hotel	h70	567396	470290	강원 평창
+Queen's Black	f70	532380	268014	경기 시흥
+Queen's Black	f70	550225	302708	서울 강남구
+RON BLANC	c80	536018	292041	경기 군포
+Rapsody In Blue	c80	384005	528950	경북 경주
+Republic of Blue	c90	548474	299651	서울 서초구
+Rich Black Coffee	c60	482863	314120	충남 천안
+Seoul Blues	h80	555002	297359	서울 중구
+SeoulAuction Blue	m50	552261	303605	서울 강남구
+Sha Blanc 157	f80	550811	305743	서울 강남구
+Si Bleu	f50	550369	302638	서울 강남구
+Sky Blue Bar	f60	322037	468292	경남 창원
+Soonwoo Black	f80	556539	298407	서울 중구
+Sour bless you	f70	555255	290675	서울 마포구
+Spring blue crab	f70	556137	298324	서울 중구
+Standard Black	f50	555831	290038	서울 마포구
+Sushi O Black Container	f50	354035	533713	울산 남구
+Sushi'O Black Container	f60	555374	292252	서울 마포구
+Susi O Black Containner	f80	528640	305540	경기 수원
+Tetero BLOOM	m50	555208	292017	서울 마포구
+The Black Whale Bar	f90	554581	297389	서울 용산구
+The Blind Pig	f90	553318	300500	서울 용산구
+The Bliss Hotel	h90	547286	259737	인천 중구
+The Block Bar	f70	496140	304524	경기 평택
+The Block Bar	f70	499210	311301	경기 평택
+The Blue Café	c70	462480	537373	경북 영덕
+The Blue Door Hostel	h80	618208	460690	강원 속초
+The Bread Blue	f80	548350	301306	서울 서초구
+The Flying Pan Blue	f70	553491	299455	서울 용산구
+The Island Blue	h70	124588	256587	제주 서귀포
+Tigre Blanco	f90	550902	301935	서울 서초구
+Tom N Toms Coffee Black	c70	543162	241708	인천 영종구
+VIBD BLVD	f80	553349	297247	서울 용산구
+Verditer Blue	m70	520786	306265	경기 화성
+Vivid Bloom	m70	547736	300063	서울 서초구
+Vollkorn black	c70	556631	319698	경기 하남
+Whisky Blues	f70	323308	508576	부산 금정구
+White Block Art Center & Cafe	c90	578892	269943	경기 파주
+Winebar Blank	f60	548605	298118	서울 동작구
+blabla	f70	536139	310615	경기 성남
+black beans coffee	c70	555165	303554	서울 성동구
+blackstreamhouse	c80	546777	353075	경기 양평
+blessyou flower	m90	552457	304455	서울 강남구
+blissful.jeju	c80	140526	240766	제주
+blisspoint	c70	555567	290768	서울 마포구
+blooming	f60	383533	470864	대구 수성구
+blue	f74	315415	505656	부산 부산진구
+bluebang	c90	315753	508247	부산 남구
+bluenery	c70	553940	304766	서울 강남구
+blushaak Myeongjiosyeon 블루샥 명지오션점	c70	308266	490377	부산 강서구
+blushaak Oncheoncheon 블루샥 온천천점	c80	319417	509017	부산 동래구
+blushaak SEJONGBANGOK 블루샥 세종반곡점	c80	449206	330361	세종 연기
+cafe Bless Roll	f80	556942	318288	경기 하남
+mammy blue	f90	554320	307175	서울 광진구
+ours blanc	f70	554145	296230	서울 용산구
+russian blue bar 러시안블루	f80	553336	265068	인천 서구
+viviON BLUE SHOP with ILLUSTAR	m70	555670	293665	서울 서대문구
+더블라썸플라워샵 -The Blossom Flowershop	m60	539255	297417	경기 안양
+루249 Ru249	f70	397671	274291	전북 군산
+명숯불바베큐	f70	480725	313168	충남 천안
+블그레 blgre	f70	556152	298841	서울 중구
+블랙룸 BlackRoom	s50	555227	292081	서울 마포구
+블랙스미스 black'smith	f70	551694	290665	서울 영등포구
+블랙스미스 black'smith	f70	565223	303722	서울 도봉구
+블랙업커피 Blackup Coffee	c90	330790	498469	경남 양산
+블럭앤베베 Block&Bebe	c80	544806	288256	경기 광명
+블럭업 Blockup	c50	552272	287316	서울 양천구
+블렌딩바 망원 blending bar mangwon	f70	555331	290821	서울 마포구
+블렌딩바 연남 blending bar yeonnam	f70	556164	292600	서울 마포구
+블루라운지 Blue Lounge Bar	f50	483372	313525	충남 천안
+블루룸 Blue Room	f80	557329	299046	서울 종로구
+블루클리프 bluecliff guest House	h60	132496	283812	제주 서귀포
+슈퍼블룸 Super Bloom	m80	560582	310066	서울 중랑구
+신촌 The Blues	f80	555825	293308	서울 서대문구
+쏘블루 So Blue	m70	557063	293031	서울 서대문구
+앞취마 상인동 본점	f60	381650	453782	대구 달서구
+창원수상스키 Club Bluezone	s80	310376	469899	경남 창원
+코르드블랭크 Corps de blank	c90	550737	280975	경기 부천
+포도원흑돼지 Podowon Black Pork	f90	146984	248988	제주 서귀포
+한남동 Bluesquare	s60	554067	300225	서울 용산구
+흑돼지삼겹살 Black Pork Restaurant	f40	146279	293277	제주 서귀포

@@ -1,0 +1,553 @@
+1100고지 경치 좋은 곳	s50	130742	245448	제주 서귀포
+460 Jeongyuk Sikdang	f50	410851	434608	경북 구미
+ART JEJU	s50	148501	248874	제주 청주
+Aging Master Jeju 숙성왕 제주흑돼지	f70	148778	249295	제주 청주
+Alaska In Jeju	f50	139311	224037	제주
+Alaska in Jeju	f50	151874	248896	제주 여수
+Alive Museum Jeju	s50	125491	240871	제주 서귀포
+Allegra Jeju	h80	144355	242096	제주
+Aloha Jenny	c40	556043	292274	서울 마포구
+Amber Resort Jeju	h90	142353	248870	제주
+American Chinese Jeffrey's Wok	f60	549285	298855	서울 서초구
+Apis Jeju	f80	151589	252525	제주 서귀포
+Aqua Planet Jeju	s70	143282	292779	제주 서귀포
+Arte Museum Jeju	s90	139648	234476	제주
+Auntea Jenny	c70	555677	292487	서울 마포구
+BBQ Chicken Jeju Samhwa Branch	f50	151722	258829	제주
+BEST WESTERN Plus Jeonju Hotel	h90	382218	314716	전북 전주
+BK Hotel Jeju	h60	124478	256181	제주 서귀포
+Baengnokdam Lake, Jeju Island	s60	151550	252354	제주 서귀포
+Be olle jeju	f70	140426	225338	제주
+Best Western Plus Jeonju	h52	382700	314439	전북 전주
+Black Bar Jeju	f70	124202	256503	제주 서귀포
+Blackstone, Jeju	h70	153865	283562	제주
+Bloom by Jean 블룸바이진 Flower & Wine	m60	555052	297933	서울 중구
+Blue Ocean Cafe, Jeju	f70	151854	252319	제주 서귀포
+Boheme Artisan Boulangerie de Jeju	f70	147967	248464	제주 서귀포
+Boreumsoe Jeju	f70	148794	254071	제주 성남
+Brown Suites Jeju	h70	145226	291427	제주 서귀포
+Bunker de Lumières Jeju	s70	143985	289913	제주 서귀포
+Burger Shop Jeonpo	f90	315852	506315	부산 부산진구
+Business Hotel Jewelry	h70	527082	310708	경기 용인
+Byronic Espresso Bar Jeju	c70	149738	244456	제주
+Cafe Layered Jeju Branch	c90	155360	271559	제주
+Cafe The Islet, Jeju Shinwha World	c70	130711	231731	제주 서귀포
+Cafe051 Jung-gu Jeodong Branch	c90	556389	299033	서울 중구
+Chakhan Jeju Mackerel	f70	151443	253033	제주 서귀포
+Changwon Sangnamdong Jeta	h60	322307	468430	경남 창원
+Cheil Jemyunso	f70	555110	298851	서울 용산구
+Cheolgiwa Jeon	f80	385657	310500	전북 전주
+Co-op City hotel Jeju-Beach	h70	154339	266356	제주 서귀포
+Colline Jeju	c80	146288	231042	제주
+Damda Jeju	c80	136046	276609	제주 서귀포
+Daseulgi Yori Jeonmoonjeom	f90	561921	291982	서울 은평구
+Dolmen In Jeomgol Bugeon-Ri	s70	576600	242506	인천
+Duke Surf Bistro Jeju	f50	124028	236563	제주 서귀포
+EUDAIMONIA Pool Villa in Jeju	h70	153555	265400	제주 서귀포
+Eat2O Jeju	c80	125250	240852	제주 서귀포
+Editorial Jeju	h50	129194	258993	제주 서귀포
+El Jefe Cubanos	f70	383468	521030	경북 경주
+FLOWS JEJU	c80	125574	240192	제주 서귀포
+Fritz Coffee Company Jeju Seongsan	c90	145952	293019	제주 서귀포
+GROOV JEJU	c90	139351	224026	제주
+Gimpo Airport ~ Jeju Island	t60	150666	249356	제주 여수
+Gloria Jean's Coffees	c70	314992	291527	광주 동구
+Gloria Jean's Coffees	c70	478353	245203	충남 서산
+Gloria Jean's Coffees	c70	545603	244490	인천 중구
+Gloria Jean's Coffees Yeouido	m80	552480	292418	서울 영등포구
+Gloucester Hotel Jeju	h70	148998	249280	제주 청주
+Go Lyeo Jeong	f50	556076	296652	서울 중구
+Good Times Jeju	s60	127918	227441	제주 서귀포
+Grain De Beaute Jeju	m90	148631	248739	제주 서귀포
+Gran J Jeju	f80	125301	240899	제주 서귀포
+Grand Josun Jeju	h70	125252	240819	제주 서귀포
+Grand Josun Jeju	h80	150452	254024	제주 서귀포
+Grazie Jeonpo	f70	315098	506269	부산 부산진구
+Green Tea Museum, Jeju	s70	130599	228970	제주 서귀포
+Haevichi Hotel&Resort Jeju	h90	132312	284473	제주 서귀포
+Halim Park, Jeju, South Korea	s70	141561	226302	제주
+Hallasan, Jeju	h5x	148668	248359	제주 서귀포
+Hamdeok Jeju	s90	154108	267033	제주 서귀포
+Hamdoek Beach, Jeju Island	s80	154314	266920	제주 서귀포
+Hawaii Hotel Jeju	h70	148290	249146	제주 청주
+Hello Jeju Hotel and Guest House	h50	124085	256140	제주 서귀포
+Hi Jessie	f50	557988	300502	서울 종로구
+Hiker Haus in Jeju	c90	127437	265698	제주 서귀포
+Horangi Jella Tteok Rice Cake	f70	315856	517083	부산 해운대구
+Horse Park Jeju	s70	135454	224322	제주
+Horseland Jeju 홀스랜드 어승생	s90	142574	249097	제주
+Hotel Aroha Jeju	h90	146631	293113	제주 서귀포
+Hotel Ciel Bleu Jeju	h70	151168	248428	제주 여수
+Hotel Cullinan Jeju	h90	148536	249282	제주 청주
+Hotel Four Seasons Jeju	h50	148641	248402	제주 서귀포
+Hotel Jeonggwanru	h90	578780	352700	강원 춘천
+Hotel Kenny Story Jeju	h80	149245	249026	제주 가시버
+Hotel Skypark Jeju 1	h90	148953	249178	제주 청주
+Hotel Sunshine Jeju	h70	154411	266208	제주 서귀포
+Hotel Sweetmay, Jeju Island	h60	125254	250759	제주 서귀포
+Hotel The Born Jeju	h70	125948	240617	제주 서귀포
+Hotel Tong Jeju	h50	124935	256039	제주 서귀포
+Hotel With Jeju	h90	148580	248381	제주 서귀포
+Howard Johnson Jeju Seogwipo	h70	125473	255975	제주 서귀포
+Hugely Jeju	f90	151578	251401	제주 서귀포
+Hyatt Regency Jeju	h70	124719	241464	제주 서귀포
+Hyeopjae Beach, Jeju City	s72	150970	252200	제주 서귀포
+Hyeopjae Beach, Jeju City	s72	151694	252464	제주 서귀포
+Iksan Jewelry Museum	s70	359310	361500	
+Ildo Abalone Jeju Gonghang Branch	f70	150746	247023	제주 여수
+Illwol jeju	f80	146279	230930	제주
+Insadong Jemyunso	f70	557445	298375	서울 종로구
+Insole Coffee Jeonjuseosin	c82	383079	312304	전북 전주
+Insole Coffee Jeonjuseosin	c82	383946	312928	전북 전주
+Isle Jeju 아일 제주	c80	149954	252895	제주 성남
+JE'story	c90	123606	251489	제주 서귀포
+JEB우드	c80	517514	262524	경기 화성
+JEIL KOREA	m60	552845	291909	서울 영등포구
+JEJU BEER FOUNTAIN	f70	124900	256273	제주 서귀포
+JEJU Grace Hotel 그레이스관광호텔	h70	148998	248843	제주 청주
+JEJU SOME pension&coffee	c50	142226	226260	제주
+JEJU SUITE	h60	138820	222984	제주
+JEJU앨리스	f80	149758	252960	제주 성남
+JK Ramada encore jeju	h90	149213	249052	제주 가시버
+JW Marriott Jeju Lobby	h70	124327	253773	제주 서귀포
+Je Ja Ri Stay	h80	555864	298505	서울 중구
+Je Je	f90	554796	304273	서울 성동구
+Je T’invite	f80	550342	310641	서울 송파구
+Jean Boulangerie	f90	547713	296197	서울 관악구
+Jean Frigo	f90	556357	300809	서울 중구
+Jebiwolsan	s50	502612	340276	경기 안성
+Jebudo	s70	526667	258333	경기 안산
+Jebudo Island	h70	517965	262212	경기 화성
+Jecheon Stadium	s80	513001	421775	충북 제천
+Jedo	c80	559521	296390	서울 종로구
+Jeffrey Cafe Tasty Avenue	c80	532653	310840	경기 용인
+Jeffreycafe	s70	552224	303040	서울 강남구
+Jegi-dong Station	t80	557778	303473	서울 동대문구
+Jegongansan	s60	559195	327779	경기 남양주
+Jehwangsan Park	s60	315185	466007	경남 창원
+Jeibiseuteulo	f50	525619	365175	경기 여주
+Jeil Motel	h70	322332	458860	경남 창원
+Jeju	f79	150970	252200	제주 서귀포
+Jeju	f99	148467	248926	제주 청주
+Jeju 5 Day Folk Market	h70	149794	247592	제주 경산
+Jeju Aerospace Hotel	h90	130216	229444	제주 서귀포
+Jeju Air	f70	317044	494883	부산 강서구
+Jeju Airport	t70	150507	248819	제주 여수
+Jeju AmberHotel	h90	148998	248785	제주 청주
+Jeju Aurum	h80	123747	260113	제주 서귀포
+Jeju Baseball Stadium	s50	150917	252879	제주 서귀포
+Jeju Be Brave	c80	125216	251170	제주 서귀포
+Jeju Bom Cafe	c90	124981	258787	제주 서귀포
+Jeju Bricks Hotel	h70	124440	253575	제주 서귀포
+Jeju Castle	h60	124121	253131	제주 서귀포
+Jeju Chereville Pension	h50	125914	241032	제주 서귀포
+Jeju Deokgu	f70	546991	314941	경기 성남
+Jeju Dombe Gomtang	f70	546831	243250	인천 영종구
+Jeju Dombeok	f70	521408	310192	경기 화성
+Jeju Domestic Departure Gate 2	t70	150644	249354	제주 여수
+Jeju Dream Tower	f90	148560	248145	제주 서귀포
+Jeju Enoteca	f50	147881	249033	제주 서귀포
+Jeju Folk Village	s70	149944	284277	제주 서귀포
+Jeju Folk Village	s90	132433	284171	제주 서귀포
+Jeju Garlic Chicken	f70	125031	256290	제주 서귀포
+Jeju Gili Resort	h90	139061	226038	제주
+Jeju Gillime Pension	h80	150706	247173	제주 여수
+Jeju Glass Castle	s70	131457	227366	제주 서귀포
+Jeju Glass Museum	s80	127847	237009	제주 서귀포
+Jeju GoldOne Hotel and Suites	h90	124421	252196	제주 서귀포
+Jeju Gukje Gonghang	t62	149889	246948	제주 여수
+Jeju Gukje Gonghang	t62	151139	249305	제주 여수
+Jeju Haenyeo Museum	s80	152362	286340	제주
+Jeju Island Hotel Prices	h70	151011	252200	제주 서귀포
+Jeju Island Park Southernland	s40	150599	253020	제주 서귀포
+Jeju Jukwang Resort	h80	154473	265676	제주 서귀포
+Jeju Kal Hotel Sky Lounge	f70	150594	252617	제주 서귀포
+Jeju Korea	f82	146399	245640	제주
+Jeju Korea	f82	146808	245844	제주
+Jeju Kumho Resort	h80	127314	270171	제주 서귀포
+Jeju Lux Hotel	h60	144906	291631	제주 서귀포
+Jeju Masil Guesthouse	h90	149890	251361	제주 서귀포
+Jeju Museum of Art	s80	145265	248906	제주 서귀포
+Jeju Museum of Contemporary Art	s60	150127	253435	제주 서귀포
+Jeju Museum of Contemporary Art	s80	133967	226567	제주
+Jeju Museum of art	s70	151455	252067	제주 서귀포
+Jeju National Museum	s60	151344	254878	제주 서귀포
+Jeju Olle Route 4	s60	127802	271973	제주 서귀포
+Jeju Oriental Hotel	h90	151726	251991	제주 서귀포
+Jeju Pacific Hotel	h90	151053	251933	제주 서귀포
+Jeju Pado Sori Pension	h60	151503	290042	제주
+Jeju Palace Hotel	h80	151685	252376	제주 서귀포
+Jeju R Guesthouse	h90	149943	251796	제주 서귀포
+Jeju R Hotel Seogwipo	h80	124729	255793	제주 서귀포
+Jeju Restaurant	f60	553337	300334	서울 용산구
+Jeju Rooftop Black BBQ	f80	552644	303642	서울 강남구
+Jeju Shinhwa World Landing Resort	h90	130598	231741	제주 서귀포
+Jeju Shinhwa World Marriott Resort	h90	130765	231716	제주 서귀포
+Jeju Special House	f70	555228	292117	서울 마포구
+Jeju Starlight Glamping	m90	144338	239685	제주
+Jeju Stay Hotel	h70	151450	252058	제주 서귀포
+Jeju Stone Park	s60	144857	265865	제주
+Jeju Tropical Hallim Park	s60	124879	256058	제주 서귀포
+Jeju Veggie's	f70	132083	226523	제주 서귀포
+Jeju WhiteBeach	s60	151749	252731	제주 서귀포
+Jeju Yangtte Farm and Pension	h70	141116	236531	제주
+Jeju dawa	h90	124227	236813	제주 서귀포
+Jeju zamong Guest House 자몽자몽 & 사랑채	h60	145544	245796	제주
+Jeju 삼다돈	f80	552094	297347	서울 용산구
+JejuGukdam 제주국담	f90	148883	249480	제주 청주
+Jejubesthill	h60	145067	265854	제주
+Jejudondon	f80	556504	281181	서울 강서구
+Jejueco Suites	h70	126555	242786	제주 서귀포
+Jejuga	f70	309880	503413	부산 중구
+Jejugan Korea Restaurant	f70	556746	299418	서울 중구
+Jejuhanmyeonga Aewol	f70	146404	230948	제주
+Jejuice Cafe	c70	551829	289600	서울 영등포구
+Jejumansion	h70	153788	283706	제주
+Jejuollero	h50	149351	243044	제주
+Jejuvie	h90	127326	265599	제주 서귀포
+Jekki	c60	481570	310628	충남 천안
+Jelitom	f50	320618	508047	부산 동래구
+Jelly bliss	c60	540570	297261	경기 안양
+Jellycat Space	m70	554133	305982	서울 성동구
+Jellyfish Entertainment	s50	552354	303275	서울 강남구
+Jemamuseum	s82	381201	315704	전북 전주
+Jemamuseum	s82	382190	314899	전북 전주
+Jenie Abalone Porridge	f70	550365	303660	서울 강남구
+Jennie's Coffee House	c80	556716	292828	서울 마포구
+Jenny's Botari	c80	386489	460911	대구 중구
+Jenny's Cafe	c90	556699	292894	서울 마포구
+Jenteulleo	f50	536301	310651	경기 성남
+Jeogdae Bong	s60	246222	318027	
+Jeoji Antre	h70	134000	225040	제주
+Jeojie	c60	133656	225849	제주
+Jeokdang	f70	551742	290324	서울 영등포구
+Jeokdang-赤糖	c90	556646	298104	서울 중구
+Jeokgapsan	s60	557162	325722	남양주
+Jeoksangsan	s60	394766	368976	
+Jeoldu-san	s70	554419	291171	서울 마포구
+Jeolgi	c60	555886	299989	서울 강남구
+Jeolgol	s60	570027	376723	강원
+Jeolgol	s70	501444	451305	
+Jeolgol	s70	506916	452805	충북 단양
+Jeolgol	s70	594250	314861	경기 포천
+Jeolgolgogae	s70	621805	353861	
+Jeollanam-do	s70	384765	521012	경북 경주
+Jeolteogogae	s50	561445	347166	경기 가평
+Jeombongsan	s70	604917	442750	
+Jeommisan	s40	584722	295611	경기 양주
+Jeondeungsa Temple	s60	550450	271220	인천 부평구
+Jeondongjin Beach, South Korea	s72	569149	503251	강원 강릉
+Jeondongjin Beach, South Korea	s72	569380	503074	강원 강릉
+Jeong Bakery	f70	549144	348915	경기 양평
+Jeong Il Freezer	c50	544963	272112	인천 남동구
+Jeong Stay	h80	555772	292435	서울 마포구
+Jeong Wol	f70	319877	522251	부산 해운대구
+Jeong-On	f90	554835	321652	경기 하남
+Jeongamhaesuyokjang	s60	613902	461579	강원 양양
+Jeongamsan	s50	551430	334154	서울
+Jeongbalsan	s62	566112	277722	경기 고양
+Jeongbang Waterfall	s70	124486	257170	제주 서귀포
+Jeongbongsan	s50	520195	355527	경기 여주
+Jeongdaepo	f80	554209	295106	서울 마포구
+Jeongdeong 1928 Art Centre	s90	556791	297384	서울 중구
+Jeongdeunjib	f70	315246	505816	부산 부산진구
+Jeongdong Cafe	c90	556781	296908	서울 중구
+Jeongdong Stay 25	h70	556307	297419	서울 중구
+Jeongdongjin Beach	s80	568686	503980	강원 강릉
+Jeongeup Korean Hospital	h80	356946	284467	전북 정읍
+Jeonggae-san	s60	533126	340929	경기 이천
+Jeonggeum Sikdang	f80	356796	285158	전북 정읍
+Jeongheung Lamb Skewers	f70	315529	505558	부산 부산진구
+Jeonghwa Sikdang	f80	575758	489681	강원 강릉
+Jeongja-Dong	h70	536600	310999	경기 성남
+Jeongmiso	f70	557445	299007	서울 종로구
+Jeongnamjin	s50	267665	290335	전남 장흥
+Jeongok Marina	s70	518553	265031	경기 화성
+Jeongol Tteokbokki Deokmiga	f80	555820	294589	서울 마포구
+Jeongsan	s50	475806	316084	충남 천안
+Jeongseon Halme Gondrebap	f90	557408	298592	서울 종로구
+Jeongseon Station	t70	538804	467202	강원 정선
+Jeongseon-eup	s70	537917	466473	강원 정선
+Jeongtong Samgyetang	f70	557414	297915	서울 종로구
+Jeongwansu Coffee House	c90	552107	303702	서울 강남구
+Jeonju Airport	t70	387833	311944	전북 전주
+Jeonju Hanok Demisaem 1937	h50	381500	315394	전북 전주
+Jeonju Hanok Stay	h50	382190	314899	전북 전주
+Jeonju Hanok Village	s70	382190	314899	전북 전주
+Jeonju Hoegwan	f90	556261	297851	서울 중구
+Jeonju Pungnammun	s90	381383	314757	전북 전주
+Jeonju Stone Pot Bibimbap	f70	148606	248673	제주 서귀포
+Jeonju Zoo	s80	385534	314451	전북 전주
+Jeonjuhaeng	f80	549829	299824	서울 서초구
+Jeonmang	c90	381638	315402	전북 전주
+Jeonpaegogae	s50	587306	340723	
+Jeonpoong Hotel	f80	556388	303512	서울 성동구
+Jeontongju Gallery	f90	550150	302782	서울 강남구
+Jeontongju Gallery	f90	557393	298420	서울 종로구
+Jeonui Station	t70	467833	320305	세종
+Jeonwon Straw-Fire Bone Grill	f70	553626	289980	서울 영등포구
+Jeonyang-gogae	s50	545223	367001	경기 양평
+Jeremie 20	f80	549009	300565	서울 서초구
+Jeremy	c90	146463	231859	제주
+Jeremy's Burger	f80	548558	303725	서울 서초구
+Jeremy's Burgers	f70	553558	289555	서울 영등포구
+Jerry Brown	f90	550564	310899	서울 송파구
+Jerry's Planet	h80	549898	302860	서울 강남구
+Jerry's Pub	f90	124317	256385	제주 서귀포
+Jesus Coffee	c80	554552	297466	서울 용산구
+Jeul Geop So	f80	554165	296249	서울 용산구
+Jeungbong	s40	566083	222361	
+Jeungsimsa Temple	s70	315389	285024	광주 서구
+Jeyukida	f70	124991	256272	제주 서귀포
+John&Jean’s Pizzeria	f70	528693	301247	경기 수원
+Kangwonland Resort Jeongseon	h60	521265	482113	강원 정선
+Kensington Jeju Hotel	h90	125245	240805	제주 서귀포
+Kensington Resort Jeju Hallim	h90	143581	227447	제주
+Korea Kj Shopping Jeju Center	m70	148176	249020	제주 청주
+Ktx Jeonju Station	t70	385009	316191	전북 전주
+La Lucha Jeongja	f90	536215	310668	경기 성남
+Lazymama Jeju 레이지마마 제주	h80	150970	252200	제주 서귀포
+Le Chaim Jeju	h70	150970	252200	제주 서귀포
+Led Zeppelin Jeju	f90	148872	249038	제주 청주
+Lotte Resort Jeju Art Villas	h90	128835	241567	제주 서귀포
+Luwi Jeju Dream Hotel Management	h60	148949	249185	제주 청주
+Maison de Jeju Villa	h80	135690	218155	제주
+Mapo Jokbal & Jeon	f70	521013	305305	경기 화성
+Maze Park at Jeju	s80	148939	280074	제주
+Mercure Ambassador Jeju	h82	126874	236865	제주 서귀포
+Mercure Ambassador Jeju	h92	129282	234764	제주 서귀포
+Monterrny Jeju Seogwipo-Si Villa	h70	129068	275586	제주 서귀포
+Moomin Land Jeju	c80	125410	256001	제주 서귀포
+Mt Hallasan, Jeju Island	s80	138477	261906	제주
+Mt. Hallasan, Jeju-do	s70	139210	249481	제주
+Mt. Hallasan, Jeju-do	s72	134840	249657	서귀포
+Mt. Hallasan, Jeju-do	s72	135660	249635	제주 서귀포
+Mt. Seopjikoji, Seogwipo, Jeju	s70	142361	293047	제주 서귀포
+Mt. Songak in Jeju	s70	119866	229390	제주 서귀포
+Mt. Songaksan, Jeju Island	s70	124464	240575	제주 서귀포
+Namib Pool Villa Jeju	h90	136537	220327	제주
+Namsan Jeil-bong	s60	377332	409547	
+Nau Cafe Jeju	c70	126891	241716	제주 서귀포
+Norang Jeogori	f60	549826	302523	서울 강남구
+North Jeolla	s70	381667	314999	전북 전주
+Object Jeonju	m70	382031	314262	전북 전주
+Ocean Arena @ Aqua Planet Jeju	s80	149367	244704	제주
+Ocean Suites Jeju Hotel	h90	151824	252318	제주 서귀포
+Orange Hotel Jeju	h60	124720	255743	제주 서귀포
+Pad Thai Siam Jeju	f80	150985	250827	제주 서귀포
+Park Sunshine Jeju	h90	124350	255344	제주 서귀포
+Parnas Hotel Jeju	h90	124162	255005	제주 서귀포
+Peace Piece Jeongbalsan	c90	567054	278326	경기 고양
+Peaceful Jeju	c60	147774	247869	제주 서귀포
+Pearl Hotel Jeju	h90	148380	249075	제주 청주
+Pelicana Jeungpyeong 페리카나 증평	f80	478470	358199	충북 증평
+Pink Hansel 핑크헨젤	c70	146281	230959	제주
+Playce Camp Jeju	h90	145005	291846	제주 서귀포
+Poniente Jeju	h70	142992	231078	제주
+Prep Jeju	f50	151572	252447	제주 서귀포
+Preun Jeju	h70	146594	293449	제주 서귀포
+Pulau Jeju	s72	136556	252806	제주 서귀포
+Pulau Jeju	s72	136667	253334	제주 서귀포
+Quando Jeju	h70	127441	266946	제주 서귀포
+Quiznos Jeju Global Edu City	f50	129585	228951	제주 서귀포
+Ramada Jejucity	h90	149357	253437	제주 성남
+Reve Hotel Jeju	h80	148908	249418	제주 청주
+Rgogi in Jeju	f90	150324	246516	제주 여수
+Robero Hotel Jeju	h70	151309	252201	제주 서귀포
+Royal Tomb of Queen Jeonghyeon	s70	550954	304718	서울 강남구
+S Hotel Jeju	h90	149543	247152	제주 여수
+SAIMI JEON	s70	554104	299647	서울 중구
+SK Leaders View Jeonju	s70	381387	310828	전북 전주
+Sanbang-San, Seogwipo, Jeju	s70	123631	231251	제주 서귀포
+Sector Jeonju	f50	382190	314899	전북 전주
+Seolleung and Jeongneung	s70	550720	305200	서울 강남구
+Seongsan Mountain, Jeju	s80	148964	249284	제주 청주
+Shalom Hotel Jeju	h70	150243	253339	제주 서귀포
+Sheraton Jeju Hotel	h90	151843	251780	제주 서귀포
+Shin-myung Jeong-ja Beach	s50	361859	544509	울산 북구
+Sori Arts Center of Jeollabuk-do	s60	385602	313834	전북 전주
+Sunnyside Beachclub Jeju	f70	129207	276236	제주 서귀포
+Sushi Jeong	f60	526709	303121	경기 수원
+Sân bay quốc tế Jeju	t72	150680	249319	제주 여수
+Sân bay quốc tế Jeju	t92	151222	249278	제주 여수
+Tamara Jeju	h70	125192	251047	제주 서귀포
+Terreno jeju 떼레노 제주	f90	124424	240524	제주 서귀포
+The Bay Jeju Resort	h80	124116	259341	제주 서귀포
+The Jedi Temple	f70	552097	304478	서울 강남구
+The Jell	f70	554039	299401	서울 용산구
+The Jet Lagged Lizard	f90	543888	246077	인천 중구
+The Qube Resort Jeju	h90	128588	256336	제주 서귀포
+The Shilla Jeju	h90	124734	240802	제주 서귀포
+The Suites Hotel Jeju	h90	124927	240839	제주 서귀포
+The place jeju	c70	125410	256001	제주 서귀포
+Ulsan Jeongja Daege Chongpan	f60	361672	544901	울산 북구
+Uni Hotel Jeju	h90	147952	237354	제주
+Unitar CIFAL Jeju	s70	346708	367629	서울 강남구
+W Stage Jeju	s60	151005	252651	제주 서귀포
+WOOD JEAN	c7x	540062	310668	경기 성남
+Woo Jeonok Ganjang Gejang	f70	530853	300413	경기 수원
+World Jewellery Museum	s80	558093	298176	서울 종로구
+Yeon Je Ne	f70	520718	311121	경기 화성
+Young-woon Jeon	m52	532360	282201	경기 안산
+Young-woon Jeon	m52	532838	278964	경기 안산
+edor jeju	c60	141712	231346	제주 서귀포
+jeezle	f50	556484	291147	서울 마포구
+jeffrey Cauendish st. london	c50	558033	300339	서울 종로구
+jejjudo	f50	150452	254024	제주 서귀포
+jeju	c76	152412	285935	제주
+jeju	c89	150902	252711	제주 서귀포
+jeju	f59	150452	254024	제주 서귀포
+jeju	f69	150747	253983	제주 서귀포
+jeju	f80	308176	497743	부산 사하구
+jeju	m63	132443	283675	제주 서귀포
+jeju	m69	149510	246039	제주
+jeju gaia hotel	h80	148944	249062	제주 청주
+jeju.station	f80	138776	222832	제주
+jejubambam	f50	148667	247336	제주 서귀포
+jejuchon	f60	408755	538924	경북 포항
+jejudetailingpeople	s80	150980	256200	제주 서귀포
+jejufood	f80	151413	252889	제주 서귀포
+jejuinyang	f60	150395	253043	제주 서귀포
+jeju펜션 마이하프타임 투게더	h50	136079	286409	제주 서귀포
+jeon1	f50	382806	311642	전북 전주
+the soul by jess	f70	553493	299505	서울 용산구
+城山日出峯, Jeju East, South Korea	s70	149370	244695	제주
+城山日出峯, Jeju East, South Korea	s72	148594	248365	제주 서귀포
+城山日出峯, Jeju East, South Korea	s72	148978	249229	제주 청주
+경주 형산강	s72	386029	518983	경북 경주
+경주 형산강	s72	387201	521531	경북 경주
+공자왈맹자왈	f80	280211	242819	전남 목포
+금능제면소 #jejunoodle	f70	575099	322057	서울 용산구
+김녕미로공원 Jeju Kimnyoung Maze Park	s90	153658	277234	제주
+누오보 제주 nuovo In Jeju	f60	136413	236118	제주 서귀포
+달에물들다 힐링앤스테이 Jeju	h60	155765	279247	제주
+러빙헛 제주 Lovinghut jeju	f80	128545	272835	제주 서귀포
+롯데시티호텔 Lotte City Hotel Jeju	h70	149034	248667	제주 경산
+롯데호텔제주 풍차라운지	s70	124813	241096	제주 서귀포
+메쉬커피제주 Meshcoffee Jeju	c90	151745	252338	제주 서귀포
+모티프제주 카페앤바 Motif Jeju Cafe & Bar	c90	128033	228511	제주 서귀포
+미드나잇 제주 Midnight Jeju	m60	152477	286082	제주
+미래로 21 병원 장례식장 꽃배달	m90	314104	288529	광주 서구
+바람의 언덕 풍차	s70	274333	466334	경남 거제
+복자네 뼈 해장국	f70	315045	469581	경남 창원
+복자네순대국	f70	606526	417355	강원 인제
+복자리	f40	149903	252923	제주 성남
+복자수산	f60	513251	306889	경기 오산
+복자씨 연탄구이	f50	124555	257014	제주 서귀포
+복자씨연탄구이	f90	146928	291994	제주 서귀포
+복자커피앤비어	c60	309789	502660	부산 중구
+부산 경치의 일번지 황령산 봉수대	s60	317669	508556	부산 부산진구
+비오제주, vio jeju	c80	144771	230120	제주
+사랑병원 장례식장 꽃집	m70	313424	279740	광주 광산구
+산새 제주 sansae jeju	h50	127950	271761	제주 서귀포
+살롱드꽃 플라워 스튜디오,Jeju	m80	480081	254443	서울 강남구
+생멸치국수	f70	310074	502581	부산 중구
+샤부리 shaburi jeju	f90	124419	240549	제주 서귀포
+성모병원 장례식장	f80	467360	348595	충북 청주
+소소락하우스 in Jeju	h90	125410	256001	제주 서귀포
+속씨원한 대구탕	f90	316087	515542	부산 해운대구
+수수로 제주 susuro jeju	h90	145877	271392	제주
+수요양병원 장례식장	f50	317427	506899	부산 부산진구
+신창 풍차해안	s54	134304	217431	제주
+신창 풍차해안	s54	134538	217750	제주
+알레그라 제주 Allegra Jeju Poolvilla	h80	150452	254024	제주 서귀포
+양사미	f70	549099	299142	서울 서초구
+양사싯골	f90	440362	337019	대전 유성구
+양사커피	c60	355653	531943	울산 중구
+왈우 강우규 의사 동상	s50	555630	297181	서울 중구
+웅띠앤마당	f70	550333	303689	서울 강남구
+정우	f70	550968	305660	서울 강남구
+정우	f70	551483	301598	서울 강남구
+정우 손두부마을	f70	464272	266325	충남 홍성
+정우고	f50	314586	285770	광주 서구
+정우굴구이	f60	269580	377168	전남 여수
+정우네 구멍가게	f70	464880	347599	충북 청주
+정우마트 신흥점	m50	432623	344247	대전 동구
+정우말가든	f80	148019	249767	제주 청주
+정우빌딩 식당가	f70	552884	292219	서울 영등포구
+정우수산 중도매인122	m50	556860	297939	서울 중구
+정우숯불갈비	f50	380393	526595	경북 경주
+정우씨푸드	f40	273882	374431	전남 여수
+정우연	f60	560650	313909	경기 구리
+정우연	f80	555239	297105	서울 중구
+정우칼국수보쌈	f80	552903	292187	서울 영등포구
+제주 덕수재, Jeju Deoksujae	h70	125879	231236	제주 서귀포
+제주 주짓수 팀루츠-Team Roots Jeju BJJ	s70	148465	248210	제주 서귀포
+제주 핫팟 Jeju Hotpot	f70	148586	248027	제주 서귀포
+제주고궁한복카페 jeju gogung hanbok studio	c80	149021	248756	제주 가시버
+제주달 Jeju Dahl	c70	124857	242673	제주 서귀포
+제주동백공방 Jeju camellia	m50	150452	254024	제주 서귀포
+제주샘주, Jejusaemju	f90	144454	233743	제주
+제주센트럴시티호텔 Jeju Central City Hotel	h80	150452	254024	제주 서귀포
+제주셀로나 Jejucelona	c50	152361	285409	제주
+제주스 Jejuice	c70	550409	300452	서울 서초구
+제주신화월드 Jeju Shinhwa World	s90	130193	231976	제주 서귀포
+중찬	f80	153766	267601	제주 서귀포
+창원 핑크레이디	s90	322066	468403	경남 창원
+책고집	c60	528750	301347	경기 수원
+청널공원 풍차전망대	s60	292737	406441	경남 사천
+춘자의 완당 공자의 우동	f70	579213	268576	경기 파주
+카페 제주미작 Cafe jejumijak	c90	478204	312533	충남 천안
+카페 풍차	c70	498092	437040	충북 단양
+탑포펜션	h50	276703	460169	거제
+통큐치킨	f50	407997	441271	경북 칠곡
+티랩인제주 Tealab in JEJU	s60	155646	279417	제주
+포레스트리 Forestree Jeonju	c90	384115	314516	전북 전주
+포은 정몽주선생 묘역 Tomb of Jeong Mong Ju	s80	533939	317786	경기 용인
+풍차 수상스키장	s80	559465	333924	경기 남양주
+풍차 카페 수제버거	f60	343990	382509	경남 산청
+풍차두루치기	f70	471640	343031	충북 청주
+풍차레스토랑	f80	577345	488517	강원 강릉
+풍차마을펜션	h90	376888	378438	
+풍차만두	f70	133691	216466	제주
+풍차식당	f50	398870	555070	경북 포항
+풍차와 전복	f90	135639	218208	제주
+풍차제과	f5x	387289	459686	대구 중구
+풍차쭈꾸미	f80	460505	348831	충북 청주
+풍차횟집	f80	534798	268888	경기 시흥
+프레쎈트 제주 pressent jeju	c80	126378	261781	제주 서귀포
+핑크 고릴라 커피	c70	551017	301990	서울 서초구
+핑크 엘리펀트 펍	f80	555057	292214	서울 마포구
+핑크갤러리	s60	556235	292007	서울 마포구
+핑크게이트	c80	309945	503156	부산 중구
+핑크게이트	c80	313737	506139	부산 동구
+핑크공	s70	552553	304131	서울 강남구
+핑크다방	c50	358264	285190	전북 정읍
+핑크도어 카페	c80	563861	312302	경기 구리
+핑크떡빠	f50	528658	300495	경기 수원
+핑크래빗 가든	c50	558017	298693	서울 종로구
+핑크문	f80	555190	292400	서울 마포구
+핑크바케스	c60	139413	224065	제주
+핑크바케스	c60	566818	278263	경기 고양
+핑크바케스 안산점	c80	531241	283775	경기 안산
+핑크버스	m70	556890	297701	서울 중구
+핑크버스	m80	555445	292659	서울 마포구
+핑크부다 카페	c90	572291	375209	강원 홍천
+핑크솔740	f80	549815	303495	서울 강남구
+핑크솔트숯불구이	f70	554824	291104	서울 마포구
+핑크스 핫도그	f70	539333	311176	경기 성남
+핑크츄러스	c80	398629	271360	전북 군산
+핑크카레스	c40	592958	378448	강원 춘천
+핑크쿠키랩	f70	534349	294975	경기 군포
+핑크타운	s50	549345	272761	인천 부평구
+핑크트럭 수제햄버거	f50	551848	301225	서울 서초구
+핑크플래닛커피	c70	552382	319129	경기 하남
+핑크플로이드	c60	314756	510886	부산 수영구
+핑크핑크해	c70	280129	243124	전남 목포
+핑크홀릭	m80	295542	348412	전남 순천
+하동병원 장례식당	f60	308340	373819	경남 하동
+학 이자카야	f70	309996	503539	부산 중구
+한국병원 장례식장 꽃집	m50	280914	241658	전남 목포
+한도병원 장례식장 꽃집	m50	534265	280614	경기 안산
+한라산 Hallasan Jejudo Korea	s72	136099	253577	제주 서귀포
+한라산 Hallasan Jejudo Korea	s72	137928	253676	제주 서귀포
+한라산 대한민국명산 Mt Hall Jejudo	s80	125410	256001	제주 서귀포
+한지 Jeonju Hanji Museum	s70	384911	310064	전북 전주
+합천 추모 공원 장례식장	f50	356588	414513	경남 합천
+형산강 장미원	s60	400412	534077	경북 포항
+형산강변타운	s50	399975	534261	경북 포항
+형산강에코전망대	s70	399870	531745	경북 포항
+형산강횟집	f80	334791	503967	경남 양산
+형산교	s40	401119	537350	경북 포항
+형산대추농원	f50	396586	528526	경북 포항
+흥가네옹심이	f70	574323	488186	강원 강릉

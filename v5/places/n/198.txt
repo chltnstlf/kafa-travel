@@ -1,0 +1,396 @@
+0914 Flagship	m50	552323	303506	서울 강남구
+1.5 Floor Coffee	c90	556083	292554	서울 마포구
+793 Flower Factory	c60	556072	283767	서울 강서구
+ASO NOV Flower Studio	m90	558014	298817	서울 종로구
+Aiden floral Atelier	m60	554346	308951	서울 광진구
+Alice Flower Shop	m80	552668	304099	서울 강남구
+Amiga Flower Studio	m70	520969	306271	경기 화성
+Anoc flower	m60	566842	278275	경기 고양
+Attisie Flower&cafe 아띠시에	m60	386916	460984	대구 중구
+BAR FLAT	f80	434640	340099	대전 서구
+BEOLS Floral Factory & Cafe	c70	547765	296264	서울 관악구
+Bar Ebb & Flow	f90	552635	303612	서울 강남구
+Be my flower	m80	551054	305572	서울 강남구
+Be my flower	m80	555465	296885	서울 중구
+Better Flat	c90	151833	252352	제주 서귀포
+Bible Flower	m60	432290	334418	대전 서구
+Biscuit Floor	c70	562513	307381	서울 노원구
+Bliate Flowercafe	f50	533796	311132	경기 용인
+Bloom by Jean 블룸바이진 Flower & Wine	m60	555052	297933	서울 중구
+Boni Flower	m70	541043	313715	경기 성남
+Bonpoint Flagship Boutique Seoul	s80	552301	303509	서울 강남구
+Breeze Flower	s80	146692	257600	서울 상당구
+C Flamingo	f70	557993	298150	서울 종로구
+C Flat	c70	387057	313724	전북 전주
+C Flat European Cafeteria	c60	382160	310410	전북 전주
+CACHI Flower Cafe Jongro	c90	557058	298370	서울 종로구
+Cafe Fleuri	c90	568867	459747	강원 평창
+Cafe Flora	c50	553981	295188	서울 용산구
+Cafe Flore	c40	578201	346686	경기 가평
+Cafe Florence	c90	448416	329386	세종 연기
+Cafe Florian	c60	552035	262579	인천 서구
+Cafe Flower	c70	555837	298508	서울 중구
+Cafe Flower	c80	563765	302666	서울 강북구
+Cafe Fly	c70	560387	304266	서울 성북구
+Cafe Sweet Flour	c80	555594	292941	서울 마포구
+Cafe de Fleur	f50	316200	291827	광주 동구
+Café de Flore	c80	501293	326098	경기 안성
+Cheese Flo	f90	553696	299943	서울 용산구
+Coffee Florian	c80	549511	312062	서울 송파구
+D Flower	m5x	553874	298805	서울 용산구
+DAMI Flower & DECO	m62	513610	421200	충북 제천
+DAMI Flower & DECO	m62	514235	420608	충북 제천
+DOVER the Flower Boutique	m80	552000	304862	서울 강남구
+Dal floral design	m80	438681	331770	대전 유성구
+Dasique Seongsu Flagship Store	c70	554352	305236	서울 성동구
+De FLORA Cake Studio	f60	550792	303258	서울 강남구
+De FLORE 드플로르	m80	550584	278477	경기 부천
+De Flore	c90	553577	300028	서울 용산구
+Deep Flow Brewing	c70	316464	515838	부산 해운대구
+Dianne Flower	m80	461898	345506	충북 청주
+Dongnam flower&coffee	c60	384833	449155	대구 달서구
+Double Flat	c70	553602	289613	서울 영등포구
+Dry Flower	m90	315869	506410	부산 부산진구
+ELGA Flower Gallery	f80	551011	306056	서울 강남구
+Egg & Flour	f90	554532	298431	서울 용산구
+El Floridita	c50	152690	285555	제주
+Elfbar Seongsu Flagship	m70	554145	305834	서울 성동구
+Etoile Flower & Dessert Cafe	f80	315619	511556	부산 수영구
+Eutteumwon flower	m70	554468	296848	서울 용산구
+Executive Floor	f70	556194	297881	서울 중구
+FIRST FLOOR WEST	f70	556162	297615	서울 중구
+FLAT NINE Jazz Bar	f80	550039	302492	서울 서초구
+FLATTO	f72	551772	306288	서울 강남구
+FLATTO	f72	553779	305669	서울 성동구
+FLAVOR Cafe	f80	504608	315402	경기 안성
+FLEX 두정점	m80	483209	313514	충남 천안
+FLO-LOUNGE	m70	554846	291935	서울 마포구
+FLOBLANC	m52	552129	297205	서울 용산구
+FLONDON COFFEE	c72	534650	311150	경기 성남
+FLONDON COFFEE	c72	536943	311229	경기 성남
+FLOPPY	c70	554847	304664	서울 성동구
+FLORAL	f70	558870	306119	서울 동대문구
+FLORAL	f80	551483	301598	서울 강남구
+FLOUR Artisan Bakery Cafe	f90	551888	302109	서울 강남구
+FLOW	c73	387030	459101	대구 중구
+FLOW	c79	553266	299128	서울 용산구
+FLOW	f78	557434	299081	서울 종로구
+FLOW	f80	575637	307524	경기 의정부
+FLOWS JEJU	c80	125574	240192	제주 서귀포
+FLUR	c80	565762	277063	경기 고양
+Fiorato Flower&Cafe	c60	435053	333675	대전 유성구
+First Floor	f92	556244	296963	서울 중구
+Flafla.flowercafe	c50	571955	273861	경기 파주
+Flagor	c60	432871	342930	대전 중구
+Flair B	c70	547801	312550	서울 송파구
+Flair B	c92	548342	304492	서울 강남구
+Flair.B	f72	550017	303671	서울 강남구
+Flame Coffee Bar	f90	319091	512482	부산 해운대구
+Flan	f72	554857	292224	서울 마포구
+Flaner	c70	381638	465432	대구 수성구
+Flaner178	c70	441522	344524	대전 대덕구
+Flaneur	f90	556828	297666	서울 중구
+Flaneur Wine	m70	552594	290492	서울 영등포구
+Flapjack Pantry	f50	353367	531728	울산 남구
+Flapjack Pantry	f70	540904	297259	경기 안양
+Flapjack Pantry	f70	556216	291908	서울 마포구
+Flapjack Pantry	f80	556887	318281	경기 하남
+Flapjack Pantry	f90	539075	309834	경기 성남
+Flapjack's Diner & Cafe	f70	128077	227891	제주 서귀포
+Flapjack's Juice Café	f80	128416	227634	제주 서귀포
+Flaran	s60	354725	532630	울산 남구
+Flash Back	f50	555985	292451	서울 마포구
+Flash Coffee Korea	c50	555293	292295	서울 마포구
+Flash Coffee Korea	c52	549886	305392	서울 강남구
+Flash Coffee Korea	c62	556710	297835	서울 중구
+Flash Coffee Korea	c82	550155	304013	서울 강남구
+Flash Coffee Korea	c82	557597	297207	서울 종로구
+Flashback Gyerim	s70	384451	529000	경북 경주
+Flat 4 Coffee	c90	148703	248280	제주 서귀포
+Flat 492	c60	542057	313142	경기 성남
+Flat Coffee	c90	562366	307817	서울 노원구
+Flat Mate	c70	381542	314419	전북 전주
+Flat Seoul Gangnam	h90	550648	302712	서울 강남구
+Flat Three	c80	555675	304285	서울 성동구
+Flati	f50	548664	302383	서울 서초구
+Flatslipper	f70	556261	299370	서울 중구
+Flatte	m60	308118	487815	부산 강서구
+Flattycoffee	c90	332234	298059	전남 담양
+Flavors	f70	550390	300474	서울 서초구
+Flavour6	f80	545020	245145	인천 중구
+Flavour6 Express	f70	555913	280132	서울 강서구
+Flavourtown맛동산	f90	554682	304314	서울 성동구
+FleurHeesoo	m60	551397	303433	서울 강남구
+FleurHeesoo	m70	316519	515922	부산 해운대구
+Fleurs sur la route 플르서라구뜨	f72	552471	303807	서울 강남구
+Fleurs sur la route 플르서라구뜨	f82	554705	304019	서울 성동구
+Flex보드게임카페	c80	557068	299086	서울 종로구
+Flick	c50	567287	277766	경기 고양
+Flick On Coffee	c90	555784	293887	서울 마포구
+Flightline Tap Room	f80	495769	304294	경기 평택
+Flink	f70	552774	303168	서울 강남구
+Flint	m70	558096	304781	서울 동대문구
+Flipper’s	f70	550425	300381	서울 서초구
+Flipper’s Ikseon	f80	557316	299023	서울 종로구
+Flo Blanc	m73	552905	296715	서울 용산구
+Flo Blanc 플로블랑	m70	555465	296885	서울 용산구
+Floart florist academy	m80	548864	301031	서울 서초구
+Floart florist academy	m80	556890	297701	서울 중구
+Floating	f90	550563	305167	서울 강남구
+Flolier 플로리에	m72	384418	461120	대구 수성구
+Flolier 플로리에	m72	387030	459100	대구 수성구
+Flomint cafe	c70	547022	263410	인천 부평구
+Flondon Coffee	c40	149744	252741	제주 성남
+Floor for Fiction	c50	557973	298223	서울 종로구
+Flor Del Mar	c50	433878	334386	대전 유성구
+Floredo Coffee	c90	525540	248126	인천
+Florencecafe연남동	c80	556136	292574	서울 마포구
+Floresta	f70	315614	506611	부산 부산진구
+Floret Flower Cafe	c90	548240	304604	서울 강남구
+Flori Jin	m70	584262	306451	경기 양주
+Florial	m70	541105	311800	경기 성남
+Florim Flagship Store Seoul	s70	551502	301649	서울 강남구
+Floris	m70	548875	305433	서울 강남구
+Florous & Cafe	c80	554705	292289	서울 마포구
+Flot	c90	560305	292625	서울 은평구
+Flour & Flowers	c70	131275	233820	제주 서귀포
+Flour Becomes Flowers	f70	525423	307488	경기 수원
+Flour Fly	f90	551195	301895	서울 강남구
+Flour Fly	f90	558555	303400	서울 성북구
+Flour Tomato Cheese	f70	554138	305855	서울 성동구
+Flour Wave	f70	125866	240452	제주 서귀포
+Flover	f90	553432	301041	서울 용산구
+Flovers flower shop	c80	480603	461929	경북 영주
+Flow Coffee Works	c90	551218	301763	서울 강남구
+Flower Atelier Foret	c50	313695	510267	부산 남구
+Flower Cafe 담쟁이	c50	541802	299464	경기 과천
+Flower Cafe 화	c80	456753	345123	충북 청주
+Flower Child 플라워차일드	f80	549371	299276	서울 서초구
+Flower Gift Korea	m80	547259	304147	서울 서초구
+Flower Gin	m70	553996	298741	서울 용산구
+Flower Man Cafe	c90	548074	279235	경기 부천
+Flower Market	m60	550477	300564	서울 서초구
+Flower O'clock	m50	402576	533884	경북 포항
+Flower Shop 꽃파는총각	m70	386703	462540	대구 동구
+Flower by HaruHwa	m50	559076	313174	경기 구리
+Flower by J	m50	350322	542445	울산 동구
+Flower by MIN	m50	549104	303827	서울 강남구
+Flower by SORU	m70	523610	320100	경기 용인
+Flower cafe raina	c60	289085	463605	경남 거제
+Flower cafe 뿌리	m80	552688	304128	서울 강남구
+Flowerflow	c70	556755	282684	서울 강서구
+Flubber	f70	549945	302998	서울 강남구
+Fluffy	f70	551982	292782	서울 영등포구
+Fluffy Doughnut	f50	556480	292409	서울 마포구
+Fluffy Mountain	s50	548450	304667	서울 강남구
+Flugen Seoul	c70	554043	305572	서울 성동구
+Flup Coffee	c80	561815	291921	서울 은평구
+Fluss Coffee	c60	130926	222117	제주
+Flux Seoul	f90	552639	304153	서울 강남구
+Fly Up	f90	526491	303140	경기 수원
+Flying Bowl	f80	556744	298503	서울 중구
+Flying Dragon	f70	536230	310568	경기 성남
+Flying Geckos	f60	497063	304079	경기 평택
+Flying Scone	f80	315671	514445	부산 해운대구
+Flying Tiger Copenhagen	m40	547830	288522	서울 금천구
+Flying Tiger Copenhagen	m60	551169	305910	서울 강남구
+Flying Tiger Copenhagen	m70	554546	322353	경기 하남
+Flying Tiger Copenhagen	m80	315301	505962	부산 부산진구
+Flying Tiger Copenhagen	m80	481945	315667	충남 천안
+Flying Tiger Copenhagen	m80	499395	314606	경기 평택
+Flying Tiger Copenhagen	m80	520011	309708	경기 화성
+Flying Tiger Copenhagen	m80	537584	300862	경기 의왕
+Flying Tiger Copenhagen	m80	539375	311204	경기 성남
+Flying Tiger Copenhagen	m80	546121	281364	경기 부천
+Flying Tiger Copenhagen	m90	387054	459486	대구 중구
+Flying Tiger Copenhagen	m90	540127	292303	경기 안양
+Flying Tiger Copenhagen	m90	551307	310265	서울 송파구
+Flyingbowl Express	f70	564653	289426	경기 고양
+From You Flower Studio	m60	386513	461022	대구 중구
+Goshen Flower Boutique	m50	540197	311042	경기 성남
+Green Flame Coffee	c70	439650	340385	대전 유성구
+Greenish Flower Cafe	c70	319086	521310	부산 해운대구
+Ground Floor 그라운드플로어	c70	381668	463947	대구 수성구
+Half Floor	f50	555505	292793	서울 마포구
+Half Floor	f60	455937	469993	경북 안동
+Halla Flower Shop*	m90	124500	256420	제주 서귀포
+Harry's Flower Market	m80	555900	292489	서울 마포구
+Helena Flower	m70	549994	303693	서울 강남구
+Henry's Flat	f70	553833	305797	서울 성동구
+Hotel FLEX	h80	526220	303346	경기 수원
+Hwaseong Local Flower	m70	520826	310452	경기 화성
+Idle Floor	c40	555347	291775	서울 마포구
+Inmamang flower	m62	309653	500999	부산 사하구
+Inmamang flower	m62	310280	504000	부산 해운대구
+J's Flower Lab	m60	551264	302302	서울 강남구
+J. Flower cafe	c90	532659	310866	경기 용인
+Just Flower	m70	542560	268625	인천 연수구
+Kanabee Flower	m80	549485	302866	서울 강남구
+Korea Flower Park	s90	450111	233699	충남 태안
+Kottbatt Flower Studio	m80	552509	296324	서울 용산구
+LE PARC salon de fleur	m50	557625	297922	서울 종로구
+LONG&FLAT	f70	151234	253757	제주 서귀포
+La Fleur	m60	381393	309779	전북 전주
+La fleur 라플레르	m70	125512	255817	제주 서귀포
+La plage Flower	m72	382268	462537	대구 수성구
+La plage Flower	m72	382603	461636	대구 수성구
+Lacueze Flower Studio	s80	565256	286550	경기 고양
+Lafete Flower Boutique	m50	552422	304443	서울 강남구
+Lala Flora	m60	353851	531306	울산 남구
+Lanette Flower	m70	520702	303494	경기 화성
+Larose flower & school	m50	551022	302053	서울 서초구
+Le Florum	m70	552585	292815	서울 영등포구
+Le Jardin Flower	m50	551868	302264	서울 강남구
+Le Jardin Flower	m70	552941	296550	서울 용산구
+Leaf Flower	m60	449807	322202	세종
+Line Friends Flagship Store	m70	550136	302555	서울 서초구
+Link Flower	m70	538020	265891	인천 연수구
+London Flower & Garden	m72	553455	300929	서울 용산구
+London Flower & Garden	m82	552075	302228	서울 강남구
+Lovesome Flower Garden and Aroma	m50	553693	307828	서울 광진구
+Lovin' Her Flower Cafe & Bar	c80	555639	292979	서울 마포구
+Lucy de Flower	m60	554572	287602	서울 양천구
+MUCL Flagship Store	s90	554908	292097	서울 마포구
+Madang Flower Cafe	f90	557369	299013	서울 종로구
+Marenkim Flower art Studio	m60	551343	289389	서울 영등포구
+Meal Flex	c60	559346	300045	서울 성북구
+Midst Of Flow	c70	554597	297421	서울 용산구
+Mokseo flower	s70	551483	301598	서울 강남구
+Molteni&C Seoul Flagship Store	m90	551447	303112	서울 강남구
+Monceau Fleur 몽소플레르	m70	552687	303442	서울 강남구
+NAMOO & Flower	m50	550009	288341	서울 구로구
+Nine Tree Hotel Lounge 11th Floor	h50	557000	298614	서울 중구
+Ocean floor	f90	497373	304269	경기 평택
+Olentia Flower	m50	564985	289651	경기 고양
+On the Flower Brunch Restaurant	c60	481549	318690	충남 천안
+Paragon 4th Floor Sky Garden	s70	536746	310719	경기 성남
+Peak Flavor	c90	554642	312777	서울 강동구
+Perfumer H Dosan Flagship Store	s80	552498	303617	서울 강남구
+Piece Of Flower	m60	551808	302158	서울 강남구
+Place Flora	c90	435228	349631	대전 동구
+Plein De Bonheur Flower School	m80	552050	305518	서울 강남구
+Pretty Please Flower	m70	385710	464028	대구 수성구
+Print Bakery Hannam Flagship Store	s90	553466	301008	서울 용산구
+Priscilla flower	m72	527200	343501	경기 이천
+Priscilla flower	m72	528067	345537	경기 이천
+Pub Flat	f70	383819	520989	경북 경주
+Pyunkang Yul Flagship & Tea House	c80	558101	298126	서울 종로구
+Raffine Flower	m50	556813	297929	서울 중구
+Raina Fleur	m70	548262	300720	서울 서초구
+Richga Flower Cafe	f70	409926	448930	경북 칠곡
+River Flow	f90	317544	291648	광주 북구
+River flows 리버 플로우즈	s60	562047	307213	서울 노원구
+Rolls Cafe & Flagship Store	c70	555863	292094	서울 마포구
+Rooftop Bar Floating	f70	556129	298685	서울 중구
+Rooftop Bar Floating	f90	555576	292168	서울 마포구
+Roseum Flower	m50	552524	303651	서울 강남구
+Ruber Flos	c80	326142	508404	부산 금정구
+S Flair Bar	f80	405988	537930	경북 포항
+SJ Flower Market	m50	529105	300753	경기 수원
+San Francisco Flower	m80	554525	304578	서울 성동구
+Second Floor	f60	558334	300000	서울 종로구
+Sehee Flower Studio	m70	552572	303427	서울 강남구
+Seize The Flower	m70	554667	291316	서울 마포구
+Sharon Flower Farm	m70	498234	302496	경기 평택
+Sharp and Flat	c90	534787	268932	경기 시흥
+Small Good Coffee Flagship Store	c80	556276	297829	서울 중구
+Snowfox Flowers	m80	550487	304948	서울 강남구
+Sora's Flower School	m70	319111	281484	광주 광산구
+Spring Flare	m70	556007	292093	서울 마포구
+Sticky Floor	c70	554980	300774	서울 중구
+Sweet Smelling Flower	m50	550686	303784	서울 강남구
+Sweet Smelling Flower	m50	556890	297701	서울 중구
+Terie’s flower studio	m60	557476	298092	서울 종로구
+Terra Flower Ikebana School & Shop	m70	548418	302972	서울 서초구
+The Flair	f72	556934	298566	서울 종로구
+The Flair @ Myung Dong	f70	556079	298536	서울 중구
+The Flat Rosters	c60	552033	302309	서울 강남구
+The Flower School Anette	m72	552328	304731	서울 강남구
+The Flower School Anette Jamsil	m70	554335	319311	경기 하남
+The Flying Angel Seafarer's Centre	m90	311171	509576	부산 남구
+The Flying Hog	f70	124256	253870	제주 서귀포
+The Flying Pan Blue	f70	553491	299455	서울 용산구
+The Flying Pan Red	f90	549758	302634	서울 강남구
+The Million Flowers	m70	524552	305654	경기 수원
+The Rouge Flower	m72	550732	302149	서울 강남구
+The Rouge Flower	m72	551271	301910	서울 강남구
+The Watering Can Flower & Cafe	c60	462051	342700	충북 청주
+Tierra Flower and Cafe	c80	548424	304633	서울 강남구
+Top Floor	f70	309877	503062	부산 중구
+UH FLAT Signature Daegu	h80	387531	462769	대구 동구
+UH FLAT The	h90	548691	301366	서울 서초구
+UH FLAT The Songdo	h90	540556	262937	인천 연수구
+Uh Flat Signature Gangnam	h70	549833	303259	서울 강남구
+Uh Flat The Sokcho	h90	620593	459331	강원 속초
+Under Floor	c90	556052	292442	서울 마포구
+Voo Flower & wine	m70	127484	227886	제주 서귀포
+Windroad & Flower Guesthouse	h70	558430	299659	서울 종로구
+Windroad and Flower Sharehouse	h60	558419	299651	서울 종로구
+Y COLLECTION by UH FLAT OSIRIA	h80	318881	521404	부산 해운대구
+Yeda Flower	m70	552223	292020	서울 영등포구
+Younghwa Flower and Coffee	c50	532134	294897	경기 의왕
+audrey flowers	m50	552246	304735	서울 강남구
+blessyou flower	m90	552457	304455	서울 강남구
+daily flower	m40	356226	523118	울산 중구
+fl	m70	314852	292469	광주 동구
+flex burger	f70	562730	307755	서울 노원구
+florear	m70	550394	312514	서울 송파구
+flott	f70	124433	240575	제주 서귀포
+flower	m53	311246	503970	부산 동구
+flower.pig1	f50	383209	473978	경북 경산
+flower투윤	m70	556010	284617	서울 강서구
+大邱在地旅行社Fly2Gether	s70	387302	459338	대구 중구
+꼬끌리 플로리스트 학원 Coqueli Flower	m80	526951	300616	경기 수원
+꽃이다 Flower	m90	125993	252264	제주 서귀포
+꽃집미자 Mija's Flower&plant	m72	380582	312471	전북 전주
+꽃집미자 Mija's Flower&plant	m72	382190	314899	전북 전주
+나훔 Coffee, Flower	c80	396017	272858	전북 군산
+달숲하우스	c50	139463	225088	제주
+더블라썸플라워샵 -The Blossom Flowershop	m60	539255	297417	경기 안양
+동탄 꽃집 Lee & Lee Flower Market	s80	525236	291988	경기 화성
+뙤미뜨레 Flower&Garden	m60	125337	255003	제주 서귀포
+라케시스 플라워 Lachesis Flower	m70	556285	296983	서울 중구
+럭켓	f70	552939	312180	서울 강동구
+마이 페이보릿 가든 Flower Studio	m60	554611	304663	서울 성동구
+마켓엠 남산 본점 Flask	c90	555962	298588	서울 중구
+메리골드 merrygold flowers	m80	479990	310689	충남 천안
+무닻자 플로리아노-moodatza floriano	c50	541100	311801	경기 성남
+밀알떡볶이 2nd floor	f80	555006	291972	서울 마포구
+버들 플라워 Buddle Flowers	m80	428559	457626	서울 용산구
+베니르 Flower Studio	m60	565852	312913	경기 남양주
+베니플라워 :: Flower Studio & shop	m60	463667	348467	충북 청주
+보타니크 botanique flower	m80	551796	302651	서울 강남구
+새순 & 새순 24 Saesoon flower 24	m80	480189	312963	충남 천안
+소올소올 Flower and Cafe	c70	550476	286371	서울 구로구
+송당나무 flower café	c40	147143	278424	제주
+수정원예 su flower Tel: 1588-6627	m50	556134	299412	서울 중구
+수피아 Flover	m90	281409	470588	경남 거제
+씨오브플레르 ssiiovv fleur	m60	553579	306305	서울 광진구
+아네트 The Flower School Anette	m70	553060	303835	서울 강남구
+아무리 찾아도 찾기 힘든집	f70	535055	394914	강원 원주
+에끌레브 ecleve flower cake	f80	433672	344820	대전 동구
+에프엘에스커피 FLS Coffee	f80	317895	289638	광주 북구
+엘앤제이플라워아뜰리에 L&J Flower Atelier	m60	525531	303626	경기 수원
+오르트 플라워 Oort Flower	m70	556169	292544	서울 마포구
+주브리제 Jubrise Flower	m70	464583	346351	충북 청주
+지젤 • flower	m50	556903	298447	서울 종로구
+컵넛	c60	323734	508695	부산 금정구
+컵넛 김해점	s80	318963	489504	부산 강서구
+컵넛 상당산성점	c70	466442	354100	충북 청주
+컵넛 영도점	f70	307824	504569	부산 영도구
+컵넛 인천운서점	c90	549270	248999	인천 중구
+컵넛 중앙대점	f60	550724	295869	서울 동작구
+컵넛경주	f60	383235	521381	경북 경주
+컵넛사직점	f50	319702	506152	부산 동래구
+콩알스플라워-kongals flower	m50	528420	301901	경기 수원
+클로리스플라워-Chloris Flower & Atelier	m80	555886	299989	서울 중구
+평창바자 Flea & Farmers Market	m50	537030	439300	강원 평창
+플라워 플로어 Flower Floor	m72	319138	509213	부산 동래구
+플라워 플로어 Flower Floor	m72	319861	506226	부산 동래구
+플랏커피 Flot Coffee	c70	537018	295818	경기 안양
+플레리 Fleurie	m70	546536	314183	경기 성남
+플레이버 Flavor	f80	579161	491999	강원 강릉
+플레이버스 Flavours Cafe	f90	565777	466941	강원 평창
+플로미아 flomia	m60	550768	308379	서울 송파구
+플로우스 Flows Restaurant	f70	125559	240183	제주 서귀포
+홍피아플레르 Hongpia FLEUR	m70	539392	264123	인천 연수구

@@ -1,0 +1,3069 @@
+0102 Studio	f70	295531	352634	전남 순천
+105 Street Bistro	f50	553580	299967	서울 용산구
+161 Coffee Studio	c90	369039	444462	대구 대구
+168 Stairs	s70	311718	503545	부산 동구
+18 May Street	f70	552521	286033	서울 양천구
+18th Street Saloon	f80	555188	292393	서울 마포구
+1989 Burger Stand	f60	556044	292569	서울 마포구
+19th St Guest House	h60	556502	292440	서울 마포구
+1st Story Handdrip Coffee House	c70	547196	262557	인천 중구
+202 House Seoul Station	h70	555516	296831	서울 중구
+2046 Pan Steak	f50	387571	459551	대구 중구
+24-Hour Sticky Rice Sundae	f70	546842	304028	서울 서초구
+3.4 Coffee LAB	c70	341597	339877	전북 남원
+342 캠프	h70	572454	488709	강원 강릉
+345 Samgyeopsal	f50	553868	312620	서울 강동구
+345빵집	f70	528277	311146	경기 용인
+3rdlife Studio	m70	552469	289661	서울 영등포구
+464 Street	c70	534670	305890	경기 용인
+5-3 Station	s70	556671	292290	서울 서대문구
+502 Studio	s70	547167	288950	서울 금천구
+52nd Street	f82	556038	292284	서울 마포구
+52nd Street Coffee House	c80	149567	252705	제주 성남
+52nd street pub	f80	556041	292281	서울 마포구
+54 Stairs Coffee	c50	547447	299313	서울 서초구
+6월의 강 PASTA & STEAK	f70	532538	312488	경기 용인
+7th Street Pizza	f50	555627	292486	서울 마포구
+83rd St	f50	550436	302058	서울 강남구
+8th Street	m70	557031	300815	서울 종로구
+99th Street	c70	436797	334300	대전 유성구
+A Store 신세계 광주점	s60	315805	288245	광주 서구
+A Strange Day Guest House	h80	143626	292084	제주 서귀포
+A star Cafe	f60	554915	293776	서울 마포구
+A'Bout Stadium	c80	150477	256361	제주
+AK Food Street	f70	526735	300013	경기 수원
+AK Plaza Suwon Station	m70	512737	294099	경기 화성
+ALL STAY 올스테이	h70	556243	297892	서울 중구
+ASO NOV Flower Studio	m90	558014	298817	서울 종로구
+AWAKE Creative Studio	s90	536767	315672	경기 광주
+Achasan Station	t70	555228	308952	서울 광진구
+Adventure Story Cafe	c70	555267	291260	서울 마포구
+Aewol Cafe Street	c70	146211	231078	제주
+Affore Studio 어포레스튜디오	m70	556531	299046	서울 중구
+Ahaoho coffee store	f80	554873	319092	경기 하남
+Alexander Coffee Studio	c70	550510	304602	서울 강남구
+All in One&Stone Gray	f70	136238	219282	제주
+Amiga Flower Studio	m70	520969	306271	경기 화성
+Amorepacific Story Garden	s90	516365	303881	경기 오산
+Anguk Station	t80	557671	298560	서울 종로구
+Anjeong Rodeo Street	s70	495929	304305	경기 평택
+Ansan Station	t80	532814	278968	경기 안산
+Ansan Wa Stadium	s90	531967	281580	경기 안산
+Apgujeong Station	t80	552730	302804	서울 강남구
+Arris Coffee Stand	c80	387685	463070	대구 동구
+Art Story Zari 갤러리	s80	553538	299178	서울 용산구
+Art studio Atelier	s70	385010	453962	대구 달서구
+Arts Center Station	t70	544952	270126	인천 남동구
+Artvill Studio 아트빌 스튜디오	m70	555813	293019	서울 서대문구
+Ashley Heaundae NC Store	f60	317053	517695	부산 해운대구
+Aspesi Hyundai Main Store	m70	552764	302750	서울 강남구
+August Hill Steak House	f90	550335	302756	서울 강남구
+Auntie Pork Back-Bone Stew	f70	556464	298425	서울 중구
+Auto parts store	c70	560667	305875	서울 성북구
+Az station	s70	569050	320158	경기 남양주
+B Station 호텔	h70	435422	334669	대전 유성구
+B street 117	c70	385715	462278	대구 수성구
+BC Street	m60	309936	503056	부산 중구
+BIT Zone Station	t70	537832	264535	인천 연수구
+BLT Steak	f90	557026	300890	서울 종로구
+BTS Bus Stop	s90	591226	481707	강원 강릉
+Baekhyeon-dong Café Street	c70	538470	311123	경기 성남
+Banyeo Agricultural Market Station	s70	321776	512405	부산 해운대구
+Bar String	f60	294302	369497	전남 광양
+Bart Rice Racing Stables	f50	315669	487595	부산 강서구
+Baumann Steakhouse	f80	386576	462635	대구 수성구
+Bbq M.D Star	f70	554442	305688	서울 성동구
+Bean Story	c70	550661	310571	서울 송파구
+Beer Storage	f60	556961	298441	서울 중구
+Belieben Studio	c70	534607	297763	경기 의왕
+Bj Stay	h80	150537	251144	제주 서귀포
+Black Pork Street	f70	151543	252685	제주 서귀포
+Blisshill Stay	h70	564699	468311	강원 평창
+Bloomy Store	m70	556191	292524	서울 마포구
+Bluewings Official Store	m70	528645	303600	경기 수원
+Bom Stay	h70	563736	302404	서울 강북구
+Bongyang Station	t70	513032	412983	충북 제천
+Bonjuk Onyangoncheon Station	f60	478144	300276	충남 아산
+Book cafe 'The Story'	c70	556390	292449	서울 마포구
+Born Studio	s50	555257	301023	서울 중구
+Born to Standout	f70	553969	306033	서울 성동구
+Bosan Station	t70	591458	305729	경기 동두천
+Botanic studio ‘Onsil’	s70	577940	305003	경기 양주
+Bread Story	f50	557899	305190	서울 동대문구
+Bread Story	f60	529384	312034	경기 용인
+Brim Stay	h70	384390	520771	경북 경주
+Buddha's Belly Famille Station	f90	550401	300661	서울 서초구
+Buddhist goods store	m70	551412	305812	서울 강남구
+Buenos Aires Wine & Steak	f70	550701	304691	서울 강남구
+Bujeon Station	t80	316460	506000	부산 부산진구
+Bukchon Heritage Studio	c70	558200	298525	서울 종로구
+Bukchon Story Cafe	c80	558120	298530	서울 종로구
+Bupyeong Market Station	t72	549828	272221	인천 부평구
+Bupyeong Market Station	t72	551204	274385	인천 원미구
+Bupyeongsamgeori Station	t80	547758	271021	인천 부평구
+Busan Asiad Main Stadium	s90	319009	505830	부산 동래구
+Busan Museum of Art Station	s70	316890	513889	부산 해운대구
+Busan Starlight Sand	f70	312039	504453	부산 동구
+Busan Station View Hotel	h70	311334	504054	부산 동구
+Busan station City Hotel	h80	312277	504420	부산 동구
+Busanjin Station	t72	312720	504763	부산 동구
+Busanjin Station	t72	312918	505050	부산 동구
+Business Hotel Busan Station	h80	311244	503993	부산 동구
+CGV Bucheon Station	s90	548583	278104	경기 부천
+CGV Cinema At Suwon Station	s90	526652	300045	경기 수원
+COFFEE . STORE	c70	558224	302275	서울 성북구
+CSJ University Global Study Korea	f50	456560	472500	경북 안동
+CUTIE STREET POPUP in Korea	s70	554752	305341	서울 성동구
+Cafe 051 Yeouido station	c90	552136	292498	서울 영등포구
+Cafe 3 Stripes Seoul	m70	554132	305512	서울 성동구
+Cafe Ark Station	c60	554885	292166	서울 마포구
+Cafe De Stijl	c90	132072	216784	제주
+Cafe IMT Seoul Station	c80	555336	297429	서울 중구
+Cafe In Station	c70	553955	296967	서울 용산구
+Cafe In Station	c70	556890	297701	서울 중구
+Cafe Layer Studio	c70	550277	305495	서울 강남구
+Cafe N Story	f70	556506	299574	서울 중구
+Cafe S.T	c8x	382190	314899	전북 전주
+Cafe See Star	f70	610072	464730	강원 양양
+Cafe Sming Studio	c70	554126	304630	서울 성동구
+Cafe Stamp	c70	549325	303594	서울 강남구
+Cafe Standard	c70	554418	305449	서울 성동구
+Cafe Star Bean	c50	556275	299138	서울 중구
+Cafe Starry	c90	315901	280037	광주 광산구
+Cafe Stay	f90	542621	306866	경기 성남
+Cafe Stay-G	f80	625650	456075	강원 고성
+Cafe Steavin	c70	517558	307032	경기 오산
+Cafe Stefan	c70	560715	313854	경기 구리
+Cafe Stop	c80	553031	299667	서울 용산구
+Cafe Story	c60	549173	294974	서울 관악구
+Cafe Story	c90	555482	324133	경기 남양주
+Cafe Storyway	c70	387846	462925	대구 동구
+Cafe Storyway	c70	553001	296510	서울 용산구
+Cafe Storyway	c80	526625	300036	경기 수원
+Cafe Street	c60	315536	506269	부산 부산진구
+Cafe Street 54	c90	525865	305771	경기 수원
+Cafe Strukt	c90	314992	292481	광주 동구
+Cafe Studio	c50	552500	303719	서울 강남구
+Cafe Studiocat	c80	555256	282624	서울 강서구
+Cafe Stunning View	c60	281325	470881	경남 거제
+Cafe The 3.4	c80	309475	472808	경남 창원
+Cafe Two Stroke	c80	550819	339283	경기 양평
+Cafe stay	c80	385762	460540	대구 중구
+Cafe street	c60	323547	468588	경남 창원
+Cafe' Bean & stitch	c70	463743	348903	충북 청주
+Caffe Strega	c80	539667	311071	경기 성남
+Caffe and stuff	c70	388125	465285	대구 동구
+Caffé Pascucci Geumjeong station	c90	537144	294295	경기 안양
+Cake Cafe Ryu Story	c50	335780	535415	울산
+Calendar Coffee Stand	c90	558647	302352	서울 성북구
+Campus Town Station	t70	538775	266164	인천 연수구
+Carbon Storage	m50	435740	335316	대전 유성구
+Central Park Station	t80	539343	263467	인천 연수구
+Changsin Station	t70	557944	301528	서울 종로구
+Chengna International City Station	t70	555633	262454	인천 서구
+Cheonan Stadium	s80	481872	311515	충남 천안
+Cheonggyecheon Stream	s60	556910	297867	서울 중구
+Cheongju Baseball Stadium	s60	463874	347015	충북 청주
+Cheonho Station	t70	553819	312388	서울 강동구
+Chicken Storm	f40	309321	503908	부산 중구
+Chicken on a Stick	f60	496006	304477	경기 평택
+Children's Grand Park Station	t82	554799	307446	서울 광진구
+Children's Grand Park Station	t82	554821	308109	서울 광진구
+Children's Hall Station	t70	384510	462400	대구 수성구
+Chodang Station	t70	526090	316000	경기 용인
+Choebanjang Spicy Sausage Stew	f70	496405	306391	경기 평택
+Choji Station	t80	532057	280592	경기 안산
+Chuncheon Civic Stadium	s70	586941	371778	강원 춘천
+Chuncheon Stir-Fried Chicken	f50	580597	352488	경기 가평
+Chuncheon Uiam Baseball Stadium	s70	585339	369015	강원 춘천
+Chuncheon's Myeong-dong Street	s62	588097	372807	강원 춘천
+Chuncheon's Myeong-dong Street	s62	588588	374114	강원 춘천
+Chungye Stream	s70	556840	298529	서울 중구
+City Air Tower Food Street	f70	550982	305915	서울 강남구
+City Hall Station	t70	317980	507700	부산 부산진구
+City Hall Station	t70	556472	297691	서울 중구
+Club Rolling Stones	f60	400271	440937	경북 칠곡
+Co'op City Hotel Stayco	h70	549558	284499	서울 구로구
+Co'op Stay Hotel	h80	497572	284283	경기 평택
+Cocoon Stay Hongdae	h90	555695	292645	서울 마포구
+Coffee 101 Street	c70	539221	264869	인천 연수구
+Coffee 101 Street	c70	561020	272574	경기 김포
+Coffee 101 Street	c72	552530	287312	서울 양천구
+Coffee 101 Street	c82	553579	290179	서울 영등포구
+Coffee M Stable	c70	561185	467210	강원 평창
+Coffee M Stable 청담	c90	552389	305192	서울 강남구
+Coffee St.508	f50	587050	372295	강원 춘천
+Coffee Station	c70	324237	469010	경남 창원
+Coffee Stra	c60	552148	303132	서울 강남구
+Coffee Street	c70	151453	251235	제주 서귀포
+Cold Stone Creamery	f70	549076	303055	서울 서초구
+Cold Stone Creamery	f70	549227	272435	인천 부평구
+Cold Stone Creamery	f70	550323	276135	경기 부천
+Cold Stone Creamery	f70	553918	312701	서울 강동구
+Cold Stone Creamery	f70	561937	271928	경기 김포
+Conflict Store	c90	552012	302389	서울 강남구
+Conflict Store Coffee	c70	552889	296863	서울 용산구
+Cooking Studio Dine 쿠킹스튜디오 Dine	c50	561520	271600	경기 김포
+Corner Stone	f90	315480	505496	부산 부산진구
+Courte Studio	c70	552394	303784	서울 강남구
+Cozy Coffee STAND	f90	383350	474116	경북 경산
+Curry Story	f60	314623	291579	광주 동구
+Curve Coffee Store	c80	152603	257748	제주
+D-Cube Department Store	m80	289098	461645	경남 거제
+D.ate Studio	s70	555722	304102	서울 성동구
+DASH studio	s50	552010	302235	서울 강남구
+Dae-dong Station	t70	432950	344299	대전 동구
+Daebonggyo Station	t70	385450	460600	대구 중구
+Daega Sundubu Dukbaegi Stew	f70	567600	274548	경기 고양
+Daegu Citizen Baseball Stadium	s70	388090	458642	대구 북구
+Daegu FC Team Store	m70	388154	458909	대구 북구
+Daehwa Station	t80	567643	274764	경기 고양
+Daejeo Station	t70	321318	496093	부산 강서구
+Daejeon Dünya Kupası Stadyumu	s70	436523	332505	대전 유성구
+Daemosan Station	t60	549134	307236	서울 강남구
+Daepae Doldolmari Speciality Store	f70	447734	328908	세종 연기
+Daily Practice Studio	f50	289057	469019	경남 거제
+Daritdol Skywalk Stn	t70	316418	519607	부산 해운대구
+Dasa Station	t70	386528	445777	대구 대구
+Dasique Seongsu Flagship Store	c70	554352	305236	서울 성동구
+Davich Optical Chain Store	m40	551701	301354	서울 강남구
+De FLORA Cake Studio	f60	550792	303258	서울 강남구
+Decency Coffee Studio	c70	526685	303278	경기 수원
+Deep Coffee Street	c70	311628	504124	부산 동구
+DeepArtment Store	m70	555517	293072	서울 마포구
+Delhi Curry Bucheon Station Branch	f50	548381	278409	경기 부천
+Digital Media City Station	t70	557701	289806	서울 마포구
+Dongcheon Station	t70	393770	455669	대구 북구
+Dongchun Station	t70	540415	268013	인천 연수구
+Dongdaemun Station	t80	557055	300834	서울 종로구
+Dongdaemun Stay Garden	h70	557217	301434	서울 종로구
+Dongducheon Jungang Station	t70	590222	305640	경기 동두천
+Dongducheon Stadium	s90	590048	307054	경기 동두천
+Dongducheon Station	t90	592778	305472	경기 동두천
+Dongguk University Station	t80	555892	300545	서울 중구
+Dongjak Station	t70	550273	298036	서울 서초구
+Dongmak Station	t80	539784	267394	인천 연수구
+Dongmyo Station	t70	557197	301417	서울 종로구
+Dope Coffee Stand	c90	386791	460679	대구 중구
+Dream Stay	c70	550083	302794	서울 강남구
+Dublin NaNa st	f70	553370	300925	서울 용산구
+Dujeong Station	t80	483400	314896	충남 천안
+Dule studio	s70	555084	292079	서울 마포구
+Duryu Park Stadium	s70	384997	456384	대구 남구
+Dynamic Acting Studio 박찬우	s60	558754	300704	서울 종로구
+EXIT6 general store	m50	553035	297478	서울 용산구
+East Pender Street 이스트 펜더 스트릿	f80	555263	308852	서울 광진구
+Edm Stardium	s70	551843	302856	서울 강남구
+Elizabeth Station	f50	127867	227988	제주 서귀포
+Eocheon Station	t70	524972	290917	경기 화성
+Eq Sound Studio	s72	551483	301598	서울 강남구
+Eq Sound Studio	s72	551722	303644	서울 강남구
+Esteemcoffee store	c80	539319	311204	경기 성남
+Euljiro 4-ga Station	t70	556667	299806	서울 중구
+Every Moment Studio	c70	579003	491495	강원 강릉
+Ewha Womans University Station	t70	555685	294541	서울 마포구
+Express Bus Terminal Station	t70	550636	300465	서울 서초구
+F Story	c70	552561	287155	서울 양천구
+F45 Training Uijeongbu Station	s70	573810	303400	경기 의정부
+FOTO Studio Winebar	f80	554044	299422	서울 용산구
+FRANKLIN STEAK HOUSE	f70	555922	293951	서울 서대문구
+Famille Station	f72	550332	300433	서울 서초구
+Family Oville Suite Seoul Station	s80	555500	296719	서울 중구
+Find stuff。	m70	555306	290771	서울 마포구
+Five Guys Apgujeong Rodeo Street	s90	552597	303974	서울 강남구
+Five Guys Seoul Station	s90	555514	297099	서울 중구
+Florim Flagship Store Seoul	s70	551502	301649	서울 강남구
+Focaccia Della Strada	f70	553125	297094	서울 용산구
+Food Street-푸드스트리트	f60	526735	300013	경기 수원
+Food street	f7x	124944	256303	제주 서귀포
+Forest Story	f70	556528	297788	서울 중구
+Four Stones	c7x	558467	298174	서울 종로구
+Four Stones Coffee Roasters	c70	550986	306417	서울 강남구
+From You Flower Studio	m60	386513	461022	대구 중구
+G STAY	h73	554186	297175	서울 용산구
+GANGNAM STYLE	s72	551280	306031	서울 강남구
+Gachon University Station	t80	544778	312694	경기 성남
+Gaepo Station	t90	462692	432862	
+Gagarin General Store	s70	549109	302238	서울 서초구
+Gajwa Station	t60	556875	291508	서울 마포구
+Galleria Department Store	m80	435204	337811	대전 서구
+Gangbyeon Station	t70	553500	309473	서울 광진구
+Gangnam Stay Hill	h60	556741	297871	서울 중구
+Gangneung Stadium	s50	577348	489744	강원 강릉
+Gapcheon Station	t70	435417	335473	대전 유성구
+Gapyeong Station	t80	581402	351119	경기 가평
+Gapyeong The Stay Healing Park	h80	566186	352412	경기 가평
+Garak Market Station	t60	549305	311805	서울 송파구
+Gasan Digital Complex Station	t70	548049	288309	서울 금천구
+General Store Cafe	c70	316106	518218	부산 해운대구
+Geondeulbawi Station	t70	385540	460000	대구 중구
+German Cafe der Stuhl	c90	556953	293183	서울 마포구
+Geumchon Station	t80	576574	277396	경기 파주
+Gil-dong Station	f60	553783	313986	서울 강동구
+Gimhae College Station	t70	322910	491500	경남 김해
+Gimhae National Museum Station	s70	324020	487200	경남 김해
+Gimhae Stadium	s90	325552	487693	경남 김해
+Gimyujeong Station	t70	581938	371600	강원 춘천
+Ginseng Store By Korean Government	m60	556109	292682	서울 마포구
+Giseong Stn	t70	479036	544780	경북 울진
+Gojan Station	t90	531682	282345	경기 안산
+Goksan Station	t70	564634	280145	경기 고양
+Gold Star Beer	f70	537140	294250	경기 군포
+Gom Guest House Seoul Station	h60	555174	297420	서울 중구
+Gomo Station	t70	385889	467861	대구 수성구
+Gongdan Station	t70	389250	455300	대구 서구
+Gongdeok Station	t70	554306	295112	서울 마포구
+Good Morning General Store	s80	559305	299697	서울 종로구
+Goose Steak 528	f90	552278	302052	서울 강남구
+Gott Only Place Old Street	c70	552716	289806	서울 영등포구
+Gourmet Street	c60	564630	289280	경기 고양
+Green Station	c80	556468	298361	서울 중구
+Gudeok Stadium	s70	311650	501447	부산 서구
+Gudeokpo Stn	t70	316892	519671	부산 해운대구
+Guest house at Gangneung Station	h80	576308	490430	강원 강릉
+Gulbongsan Station	t70	584300	355035	강원 춘천
+Gumi Civic Stadium	s70	411143	435243	경북 구미
+Gunbuk Station	s63	326023	434748	경남 함안
+Gunbuk Station	s63	326095	433605	경남 함안
+Gunbuk Station	s63	326367	434612	경남 함안
+Gunja Station	t70	555722	307944	서울 광진구
+Guseong Stn. GTX-A	t70	529911	310376	경기 용인
+Gwangbok-ro Arirang Street	m80	310062	502877	부산 중구
+Gwangcheon Station	t90	450155	262234	충남 홍성
+Gwanghwamun Station	t70	557134	297685	서울 종로구
+Gwangju Mudeung Stadium	s70	315289	284024	광주 서구
+Gwangmyeong Station	t80	541650	288464	경기 광명
+Gyeongbokgung Station	t80	557606	297330	서울 종로구
+Gyeryong Station	t70	427271	326565	충남 계룡
+HBAF Almond Store	f70	554196	305614	서울 성동구
+HBAF Almond Store	m80	556132	298537	서울 중구
+HBAF Almond Store Busan	f70	309848	503315	부산 중구
+HET Silver Studio	m70	554743	292310	서울 마포구
+HOMES Stay Suwon 홈즈스테이 수원	h70	526815	302702	경기 수원
+HOTEL STAY INN	h72	556703	300636	서울 중구
+HOTEL STAY inn	h72	555190	297385	서울 용산구
+HUMAN STARVILLE Yeoksam	h60	550659	303462	서울 강남구
+Ha's gallery studio	s60	500321	327076	경기 안성
+Haean Station	t70	388375	465945	대구 동구
+Haedachae Stay	h50	553012	284100	서울 강서구
+Hakdong Station	t70	551407	303175	서울 강남구
+Hallyu Storm Superstore.K	m70	555194	291863	서울 마포구
+Haman Municipal Stadium	s80	328173	439820	경남 함안
+Haman Station	t70	327761	441126	경남 함안
+Hangnyeoul Station	t70	549352	307960	서울 강남구
+Hanoi Story	f90	549873	303581	서울 강남구
+Hantaemin Steak	f80	559978	314067	경기 구리
+Hantangang Station	t60	600710	306499	경기 연천
+Hapjeong Station	t70	554974	291356	서울 마포구
+Hapjeong-dong Café Street	c60	554881	291777	서울 마포구
+Harry Coffee Studio	c70	524659	304105	경기 수원
+Heavy Steak	f70	549638	303036	서울 강남구
+Heavy Steak	f70	556042	292444	서울 마포구
+Heavy steak	f70	563290	283215	경기 고양
+Hello Stranger Guesthouse Hongdae	h70	556180	292127	서울 마포구
+Hengwa Stay	h70	316850	519704	부산 해운대구
+High Street	f70	315013	292250	광주 동구
+High Street Italia	f90	552253	302247	서울 강남구
+High Street Market	m50	553530	299847	서울 용산구
+High1 Mountain Hub gondola station	h50	519432	481994	강원 정선
+Hinkchi Studio	s60	553928	305100	서울 성동구
+Hogupo Station	t90	540162	270869	인천 남동구
+Hoji Bobo Steak House	f70	553404	298959	서울 용산구
+HojiBobo Halal Meat Store	m60	561453	270911	경기 김포
+Hollys Coffee Still Land Branch	c60	534699	270242	경기 시흥
+Home Star Cafe	f70	556431	298404	서울 중구
+Hongcho Red Station	f50	315152	466181	경남 창원
+Hongdae Food Street	f50	555299	292166	서울 마포구
+Hongdae Korean BBQ AYCE Pork Store	f70	555342	292152	서울 마포구
+Hongdae Station	s80	556344	292483	서울 마포구
+Hongdae Style Guesthouse	h90	555746	292082	서울 마포구
+Hongdaeshopping Street	m70	555593	292245	서울 마포구
+Hongik University Station	t80	555667	292361	서울 마포구
+Hotbread Yangjae station	f90	548407	303452	서울 서초구
+Hotel First Stay	h70	556288	297722	서울 중구
+Hotel Gaon Jay Stay	h60	124940	256039	제주 서귀포
+Hotel GonggamGonggan Busan station	h90	311077	503930	부산 동구
+Hotel Jamsil Stay	h90	550485	308807	서울 송파구
+Hotel Kenny Story Jeju	h80	149245	249026	제주 가시버
+Hotel Spa Story	h50	616745	453143	강원 속초
+Hotel Star Gangnam	h90	549953	303542	서울 강남구
+Hotel Star 서초호텔스타	h50	548508	301140	서울 서초구
+Hotel the Designers Seoul Station	h90	554556	297159	서울 용산구
+Hotelette Seoul Station	h80	555463	297380	서울 중구
+Hungry Butcher Steak & Bar	f80	558882	300412	서울 종로구
+Hupo Station	t70	468332	543688	경북 울진
+Hwabang STORE	m80	154405	265289	제주 서귀포
+Hwajeong Station	t70	315190	287701	광주 서구
+Hwamyeong Station	t70	323450	500800	부산 북구
+Hwarangdae Station	t70	561961	308442	서울 중랑구
+Hwaseong City Hall Stn	t70	518960	282062	경기 화성
+Hwaseong Stadium	s80	513760	292483	경기 화성
+Hyehwa Station	t80	558134	300230	서울 종로구
+Hyochang Park Station	t90	553917	296139	서울 용산구
+Hyoja Stay	h70	557880	297344	서울 종로구
+Hyundai Department Store	m90	464345	342603	충북 청주
+Hyundai Department Store	m90	555600	293580	서울 마포구
+Hyundai Department Store Rooftop	m70	352163	543136	울산 동구
+Hyundai Main Store Kiton	m70	552760	302741	서울 강남구
+Hyundai Motor Studio Goyang	s80	566608	274791	경기 고양
+IKOVOX COFFEE STUDIO	c72	552905	292213	서울 영등포구
+Icheon City Stadium	s60	528594	349667	경기 이천
+Igok Station	t70	385042	451574	대구 달서구
+Ikovox Coffee Studio	c72	552124	302222	서울 강남구
+Ikovox Coffee Studio	c72	552155	292290	서울 영등포구
+Ikovox Coffee Studio	c72	553395	299590	서울 용산구
+Iksan Public Stadium	h50	392287	294704	전북 익산
+Iksan Station	t70	394164	294579	전북 익산
+Imseong-ri Station	t70	282039	243541	전남 목포
+In Stay Guesthouse	h70	124228	256563	제주 서귀포
+In Style	f90	553177	296310	서울 용산구
+Incheon KTX Station	t70	544730	245247	인천 중구
+Incheon Stay Hotel	h90	541923	264952	인천 연수구
+Infinite Practice Studio	s80	562410	307377	서울 노원구
+Inha University Station	t72	544847	264964	인천 미추홀구
+Inha University Station	t72	546486	268021	인천 미추홀구
+Initial Study Cafe	c70	549745	305570	서울 강남구
+Island Stone	f90	149885	252969	제주 성남
+J Residence Seoul Station	h70	555506	296853	서울 중구
+J Studio Kitchen	c60	547312	262090	인천 중구
+J Studio 방배	s82	548630	298888	서울 서초구
+J Studio 방배	s82	550094	295499	서울 동작구
+JOSEPH STEAK	f70	538007	310455	경기 성남
+Jade & Water Seoul Station	f70	555825	297312	서울 중구
+Jagalchi Station	t90	309741	502683	부산 중구
+Jamsilsaenae Station	t70	551139	308611	서울 송파구
+Jangseong Station	t60	330012	277961	전남 장성
+Jari Studio	m50	551483	301598	서울 강남구
+Jausegye studio	s70	381666	314318	전북 전주
+Je Ja Ri Stay	h80	555864	298505	서울 중구
+Jecheon Stadium	s80	513001	421775	충북 제천
+Jegi-dong Station	t80	557778	303473	서울 동대문구
+Jeju Baseball Stadium	s50	150917	252879	제주 서귀포
+Jeju Starlight Glamping	m90	144338	239685	제주
+Jeju Stay Hotel	h70	151450	252058	제주 서귀포
+Jeju Stone Park	s60	144857	265865	제주
+Jeong Stay	h80	555772	292435	서울 마포구
+Jeongdong Stay 25	h70	556307	297419	서울 중구
+Jeongseon Station	t70	538804	467202	강원 정선
+Jeonju Hanok Stay	h50	382190	314899	전북 전주
+Jeonju Stone Pot Bibimbap	f70	148606	248673	제주 서귀포
+Jeonui Station	t70	467833	320305	세종
+Jeonwon Straw-Fire Bone Grill	f70	553626	289980	서울 영등포구
+Jicheon Station	t60	389750	450028	대구 북구
+Jicheon Stn	t70	389760	450015	대구 북구
+Jihaeng Station	t80	589222	305555	경기 동두천
+Jije Station	t60	501861	306998	경기 평택
+Jijok Station	t70	438411	331950	대전 유성구
+Jiksan Station	t70	487083	314388	충남 천안
+Jimi Stay Boutique Hotel & Cafe	h80	151288	289811	제주
+Jinju Auxiliary Stadium	s70	318404	413343	경남 진주
+Jinju Stadium	s70	318162	413677	경남 진주
+Jinwi Station	t80	510944	306226	경기 평택
+Joopasoo cafe&store	c90	319217	411356	경남 진주
+Joy Music Studio	s70	478923	312286	충남 천안
+Joyous Tak Studio	s70	547730	303663	서울 서초구
+Juan Station	t80	546488	267978	인천 남구
+Jukjeon Cafe Street	c80	532158	311006	경기 용인
+Jung-ri Station	s70	325034	451783	경남 창원
+Jungang Station	t72	310400	503600	부산 중구
+Jungangno Station	t70	432843	342583	대전 중구
+K Star Hanbok	m70	557605	297356	서울 종로구
+K Stay Guest House	h92	556198	298846	서울 중구
+K-GuestHouse Premium Busan station	h70	516032	467188	서울 북구
+K-POP GUESTHOUSE Seoul Station	h72	555320	297459	서울 중구
+K-POP GUESTHOUSE Seoul Station	h82	556464	300710	서울 중구
+K-Pop star coin 노래방	s50	517310	498601	강원 태백
+K-Star Stay	h72	555801	298197	서울 중구
+K.PRAPUSSON MART Thai food style	f70	409328	442782	경북 구미
+K2 Comfy Stay	h70	555623	292336	서울 마포구
+KAPER studio	m50	554211	305537	서울 성동구
+KB Star Guesthouse	h50	556081	299221	서울 중구
+KBS Cooking Studio Cafe	f50	552618	291681	서울 영등포구
+KFC Incheon Airport Land 2 Store	f90	544898	245111	인천 중구
+KOBE Steak House	f70	539273	296101	경기 안양
+Kakao Friends Pop Up Store	m60	315686	505663	부산 진구
+Kakao Friends Pop-up Store	m50	386606	459226	대구 중구
+Kakao Friends Store	m80	551374	310383	서울 송파구
+Keimyung University Station	t60	385139	449166	대구 달서구
+Kenny Stay Seogwipo	h70	125010	256495	제주 서귀포
+Kevin Stay Guest House	h80	551348	311075	서울 송파구
+Kim Gwang-seok Street	s50	385954	460632	대구 중구
+Kimchee Busan Station Guesthouse	h90	311561	503846	부산 동구
+Kimsooja Studio	s70	549308	302951	서울 강남구
+Kim’ Stay9	h70	553218	286062	서울 강서구
+Kings Liquor Store	m70	309900	482107	경남 창원
+Kinship Coffee & Stay	h80	615223	460102	강원 양양
+Korean Cultural Street	s60	544834	245166	인천 중구
+Korean Museum of Straw and Life	s70	558487	299982	서울 종로구
+Korean Stone Art Museum	s80	560077	299013	서울 성북구
+Korean Style Restaurant Jinsagalbi	f80	496317	305139	경기 평택
+Korstay Guesthouse Seoul Station	h90	554610	297244	서울 용산구
+Kottbatt Flower Studio	m80	552509	296324	서울 용산구
+Ktx Jeonju Station	t70	385009	316191	전북 전주
+Kukdo Store	h90	556614	299630	서울 중구
+Kyeonghwa Station	s60	314875	506531	부산 부산진구
+Kyochon Chicken Haeundae Station	f90	316247	515730	부산 해운대구
+LIME STREET	c70	555490	284985	서울 강서구
+LOGO STAND Coffeebar	c60	529152	306707	경기 수원
+LOTTE Department Store Ulsan	m70	353862	533871	울산 남구
+LOTTERIA Seoul Station	f90	555427	297068	서울 중구
+LOVE Statue	s80	556438	298741	서울 중구
+La STREET	m80	539549	310938	경기 성남
+La Stella	f60	310758	503680	부산 중구
+La Storia 1001	f90	539102	308889	경기 성남
+Lacueze Flower Studio	s80	565256	286550	경기 고양
+Lagom Stay	h70	554673	307037	서울 광진구
+Lake Side Station	t90	144843	267317	제주
+Language Studio 랭스영l영어회화스터디	c80	551502	301649	서울 강남구
+Lazy Moment Coffee Stand	f92	317960	507600	부산 부산진구
+Lazy Moment Coffee Stand	f92	319615	508573	부산 연제구
+Le IDEA Hotel Busan Station	h90	311211	504005	부산 동구
+Le Style Bar	f90	556168	298935	서울 중구
+Leein Stay Hotel	h90	286803	468983	경남 거제
+Les Rois Sti Coffee Roasters	c80	567001	278178	경기 고양
+Lethemore Studio	s72	314334	506495	부산 남구
+Lethemore Studio	s72	315747	506564	부산 부산진구
+Lighten Studio 라이튼 스튜디오	s80	556512	306545	서울 동대문구
+Line Friends Flagship Store	m70	550136	302555	서울 서초구
+Line Friends Gangnam St	m80	550097	302573	서울 강남구
+Line Friends Store	m50	529409	320267	경기 용인
+Line and Segment Studio	s50	554812	304332	서울 성동구
+Linko Station 링코스테이션	f70	386809	459774	대구 중구
+Little Stand Lemon	f90	555790	289863	서울 마포구
+Living Stereo 리빙 스테레오	f70	554660	291933	서울 마포구
+Lotte Department Store	m60	315692	505680	부산 부산진구
+Lotte Department Store	m90	544327	270084	인천 미추홀구
+Lotte Department Store Gwangbok	m70	309818	503664	부산 중구
+Lotte Department Store Nowon	m80	565515	306108	서울 노원구
+Lotte Hi-Mart Songdo Store	m90	538775	264331	인천 연수구
+Lotte Star Avenue	m80	556513	298168	서울 중구
+Lotte Star Avenue	s70	551345	310319	서울 송파구
+Low Deep Being Still	c60	314363	292194	광주 동구
+Lucky Strike	f80	435086	337695	대전 서구
+Lucky Strike	f82	554878	291641	서울 마포구
+Lucky Strike	f82	555844	292393	서울 마포구
+Lyžařské středisko Jongpchjong	h60	564300	468200	강원 평창
+Lá Sichuan Food Studio	f70	556148	282561	서울 강서구
+M. Steak House	f70	551303	310203	서울 송파구
+M.bellow leather studio -엠벨로 가죽공방	s70	555038	304966	서울 성동구
+MARU Guest House Seoul Station	h70	554981	296925	서울 용산구
+MBC Star Park	s70	557971	289015	서울 마포구
+MC Pilates Studio	s70	568129	278130	경기 고양
+MI Vocal Studio	s90	539250	292699	경기 안양
+MJ Stay	h70	556953	298503	서울 중구
+MUCL Flagship Store	s90	554908	292097	서울 마포구
+Macho Steak	f70	146310	231001	제주
+Macho Steak	f70	554000	305533	서울 성동구
+Macizo Army Base Stew Budaejigae	f70	554354	305559	서울 성동구
+Main Street	c50	508047	305178	경기 평택
+Main Street	c90	496235	285457	경기 평택
+Malona Stay 말로나스테이	h80	144614	229489	제주
+Mangu Station	t70	559920	309235	서울 중랑구
+Mania Street	f72	550605	302214	서울 서초구
+Mania Street 1	f60	553903	298908	서울 용산구
+Mania Street J	f70	551831	302141	서울 강남구
+Maple: Store	m70	550938	310016	서울 송파구
+Mapo-gu Office Station	t70	556389	290306	서울 마포구
+Marenkim Flower art Studio	m60	551343	289389	서울 영등포구
+Market M Stable	f70	564455	467947	강원 평창
+Maseok Station	t80	565230	331235	경기 남양주
+McDonald's Seoul Station	f90	555418	297053	서울 중구
+Megabox Starfield Anseong	s90	499436	314720	경기 평택
+MeiTāWang Egg Tart Store	f70	554287	305418	서울 성동구
+Mellow Street	c70	547764	295803	서울 관악구
+Michael Jordan's Steak House	f90	546665	238940	인천 중구
+Min Stay	h80	551561	311128	서울 송파구
+Mini Donut Studio	f50	552681	303840	서울 강남구
+Mochi story	f70	551272	305988	서울 강남구
+Mohenic Stay	c50	552463	303701	서울 강남구
+Mokdong Stadium	s90	553054	288306	서울 양천구
+Mokpo Ktx Station	s60	279112	238607	전남 목포
+Mol studio	s70	555522	292049	서울 마포구
+Molip Art Studio	s50	489360	262801	충남 당진
+Molteni&C Seoul Flagship Store	m90	551447	303112	서울 강남구
+Mom's Touch Gangdong Station	f50	553658	313475	서울 강동구
+Mom's Touch Jangsan Station	f80	316970	517780	부산 해운대구
+Mom's Touch Sangdong Station	f80	550699	275293	경기 부천
+Mom's Touch Uijeongbu Station	f60	573744	304482	경기 의정부
+Mona Bakery X Coffee M Stable	c70	564415	467921	강원 평창
+Mont St Clair 몽상클레르	f50	552722	302773	서울 강남구
+Mont St. Clair 몽상클레르	f50	539305	311199	경기 성남
+Monteview Stay	h60	122797	229887	제주 서귀포
+Moon&Star Pension	f90	555160	361847	경기 양평
+Morton's The Steakhouse	f80	551502	301649	서울 강남구
+Mot Coffee Studio	c70	313861	291523	광주 남구
+Mountain Stay	h90	605564	466749	강원 양양
+Moynat Seoul Shilla Hotel Store	m70	555624	300591	서울 중구
+Mudeung Baseball Stadium	s80	316889	288721	광주 서구
+Munemiro Art Stay	h70	555436	293125	서울 마포구
+Mungok Sta. 1962	f70	515188	498969	강원 태백
+Munhak Baseball Stadium	s80	543703	269312	인천 남동구
+Must Stay Hotel Myeongdong	h80	555687	297761	서울 중구
+Muted studio	s70	555436	292978	서울 마포구
+My Story	f70	589144	305248	경기 동두천
+MyeongDong New Stay Inn	h80	556233	299058	서울 중구
+Myeongdong Shopping Street	s50	556367	298420	서울 중구
+Myeongdong Street PR Studio	h60	556491	298375	서울 중구
+Myeongdong Studio	h80	556234	299258	서울 중구
+Myongji University Station	t70	523811	319057	경기 용인
+N.W.A Studio	s52	549719	304393	서울 강남구
+N.W.A Studio	s52	551483	301598	서울 강남구
+Naebang Station	t70	548773	299335	서울 서초구
+Namaskar Samsan Store	f90	353821	533707	울산 남구
+Namdong Induspark Station	t90	540777	269524	인천 연수구
+Namdong Station	s70	540791	269543	인천 연수구
+Name Studio	s50	551846	302680	서울 강남구
+Nami Island the Steel Bakery	f70	580584	352573	경기 가평
+Namsan Station	t90	385670	458300	대구 중구
+Namseong Station	t70	548488	297160	서울 관악구
+Namyeong Station	t80	554056	297138	서울 용산구
+Nashville Steakhouse	f70	549204	305724	서울 강남구
+National Assembly Station	t80	552861	291750	서울 영등포구
+Nature Fruit Story	c70	556420	298161	서울 중구
+Nc Dinos Team Store	m70	322227	457992	경남 창원
+Needs Studio	m70	549075	298454	서울 서초구
+Nerd Coffee Stand	c90	554511	296899	서울 용산구
+New Stay Inn	h72	556244	299065	서울 중구
+New Steel Paper Coffee	c70	552241	302447	서울 강남구
+New Zealand Story	f70	550961	310605	서울 송파구
+Nine9 Style	m80	555286	292036	서울 마포구
+Nintendo Store	m70	538186	265706	인천 연수구
+Noble Stay Hotel	h90	387170	459727	대구 중구
+Nogyang Station	f70	575891	304394	경기 의정부
+Noksapyeong Station	t80	553498	298677	서울 용산구
+Nom Stone Hwadeok Pizza And Pasta	f80	620824	321947	강원 철원
+Nonhyeon Station	s72	551096	302154	서울 강남구
+Noodle Station	f50	557104	297583	서울 종로구
+Nop's Steak House	f70	553478	289885	서울 영등포구
+Nop’s Steakhouse	f70	550569	309747	서울 송파구
+Normal Store	m50	317960	507600	부산 해운대구
+Nuclear Steak	f70	309790	503622	부산 중구
+O BAR ne Studio	f70	553807	300266	서울 용산구
+OMYO Dining Seoul Station	f80	555180	297202	서울 중구
+ON River Station	f70	552761	301757	서울 강남구
+Oakberry Pangyo Station	c70	539427	311221	경기 성남
+Ode Stair	f90	553491	298840	서울 용산구
+Oh Store	m70	555944	290931	서울 마포구
+Ohscent Hannam Store	m70	553713	299937	서울 용산구
+Ohsung Art Studio	s50	555960	291982	서울 마포구
+Oido Station	s70	536894	273607	경기 시흥
+Oksan Station	t80	428292	409443	경북 상주
+Old Stuff	c80	382313	310209	전북 전주
+Olympic Park Station	t60	551615	313087	서울 송파구
+Omot studio 오모트스튜디오	s70	313402	510075	부산 수영구
+On The Stone	f70	147039	291795	제주 서귀포
+Opposite Standard	s60	560283	292583	서울 은평구
+Osulloc Tea Store	c80	130616	228959	제주 서귀포
+Outback Steakhouse	f50	297189	352241	전남 순천
+Outback Steakhouse	f60	544999	270162	인천 남동구
+Outback Steakhouse	f70	288067	462110	경남 거제
+Outback Steakhouse	f70	317945	293036	광주 북구
+Outback Steakhouse	f70	397606	273835	전북 군산
+Outback Steakhouse	f70	435208	337830	대전 서구
+Outback Steakhouse	f70	435611	334231	대전 유성구
+Outback Steakhouse	f70	531799	283289	경기 안산
+Outback Steakhouse	f70	538987	294989	경기 안양
+Outback Steakhouse	f70	541865	288287	경기 광명
+Outback Steakhouse	f70	549869	285950	서울 구로구
+Outback Steakhouse	f80	288931	462118	경남 거제
+Outback Steakhouse	f80	315940	288350	광주 서구
+Outback Steakhouse	f80	514652	307344	경기 오산
+Outback Steakhouse	f80	532500	310829	경기 용인
+Outback Steakhouse	f80	538780	312479	경기 성남
+Outback Steakhouse	f80	544588	270194	인천 남동구
+Outback Steakhouse	f80	555913	293886	서울 마포구
+Outback Steakhouse	f90	148557	247836	제주 서귀포
+Outback Steakhouse	f90	280992	246571	전남 무안
+Outback Steakhouse	f90	316035	516189	부산 해운대구
+Outback Steakhouse	f90	321895	467509	경남 창원
+Outback Steakhouse	f90	384978	453768	대구 달서구
+Outback Steakhouse	f90	401796	536057	경북 포항
+Outback Steakhouse	f90	479818	310175	충남 천안
+Outback Steakhouse	f90	499163	308530	경기 평택
+Outback Steakhouse	f90	520481	306903	경기 화성
+Outback Steakhouse	f90	525513	307391	경기 수원
+Outback Steakhouse	f90	526727	299963	경기 수원
+Outback Steakhouse	f90	538099	265661	인천 연수구
+Outback Steakhouse	f90	547762	288921	서울 금천구
+Outback Steakhouse	f90	548402	278265	경기 부천
+Outback Steakhouse	f90	559883	278587	경기 김포
+Outback Steakhouse	f90	563918	291718	서울 은평구
+Outback Steakhouse	f90	565501	306117	서울 노원구
+Outback Steakhouse	f90	575303	307153	경기 의정부
+Outback Steakhouse	f90	576919	269624	경기 파주
+Outback Steakhouse Coex	f90	551171	305871	서울 강남구
+Outback Steakhouse Jamsil	f90	550791	310525	서울 송파구
+Outback Steakhouse Seomyeon	f80	315295	505958	부산 부산진구
+Outback Steakhouse Yangsan	f80	333903	502740	경남 양산
+Outback Steakhouse 아웃백스테이크하우스	f70	387783	462840	대구 동구
+Oxley Studio	c70	383556	457842	대구 남구
+PANN.ceramic studio	m50	527200	343501	경기 이천
+PD Station	h70	152101	284642	제주
+PDK Darts Stadium 다트스타디움	s80	555029	292266	서울 마포구
+PORT Grill Steak House	f90	124053	256250	제주 서귀포
+PTS Studio	s90	552839	289983	서울 영등포구
+Pacific Standard Seoul	m80	552163	302088	서울 강남구
+Paju Station	t60	581512	279288	경기 파주
+Pan Steak Kitchen	f90	558089	304831	서울 동대문구
+Pancakes Original Story	f90	553382	300813	서울 용산구
+Paperboy Studio	s70	386361	459753	대구 중구
+Party Station	f70	553437	300971	서울 용산구
+Patagonia Chilgok store	m70	392952	454758	대구 북구
+Perfumer H Dosan Flagship Store	s80	552498	303617	서울 강남구
+Philstay Myeongdong Station	h90	556173	298540	서울 중구
+Pho 36 st	f80	545100	270642	인천 남동구
+Pho Story	f60	548898	281361	경기 부천
+Picnic Garden Station	t80	144586	267371	제주
+Pizza Pizza by Starving Bae	f70	550692	303689	서울 강남구
+Placebo studio	s90	552465	303794	서울 강남구
+Pokémon Adventure Store	m70	551103	309789	서울 송파구
+Pom Studio	c50	382093	314272	전북 전주
+Popcorn Hostel Busan Station	h80	311937	504127	부산 동구
+Posit Studio	s70	556348	292733	서울 마포구
+Pottery Studio 공간,호재	c90	563880	266470	경기 김포
+Prelude Studio	s60	551425	306471	서울 강남구
+Print Bakery Hannam Flagship Store	s90	553466	301008	서울 용산구
+Probe Studio 프로베 스튜디오	s50	548509	301584	서울 강남구
+Propaganda Cinema Store	s70	552225	302152	서울 강남구
+Pub 34th	f70	556280	292579	서울 마포구
+Pub Stage	f50	293960	369601	전남 광양
+Pusan National University Station	t70	322993	508936	부산 금정구
+Pyeongchon Station	t60	318632	433106	
+Pyeongdong Station	t70	312470	277000	광주 광산구
+Pyeongtaek Train Station!	t70	499010	308590	경기 평택
+Q Store	s70	556656	298511	서울 중구
+Radical Storage	s80	549825	302666	서울 강남구
+Radical Storage	s80	555742	298473	서울 중구
+Raon Stay in Perla Hotel Classic	h80	317808	413957	경남 진주
+Rarenote Coffee Store	c70	439387	340579	대전 유성구
+Raw Coffee Stand	c70	556635	298871	서울 중구
+Raw Coffee Stand	c73	555087	305026	서울 성동구
+Raw Coffee Stand	c93	554104	305953	서울 성동구
+Raw Coffee Stand	c93	554714	304663	서울 성동구
+Read Street Coffee	c80	559035	305444	서울 동대문구
+Red Stone Guest House	h70	555979	291988	서울 마포구
+Red Stripe Bar	f82	551483	301598	서울 강남구
+Red Stripe Bar	f82	553741	300291	서울 용산구
+Reed Coffee Stand	c70	551163	304536	서울 강남구
+Renee Tufting Studio 르네 터프팅 스튜디오	m80	556475	306387	서울 동대문구
+RoadstarCoffee Stand	c80	315711	506400	부산 진구
+Roji Ramen Stand	f80	310194	503143	부산 중구
+Rolls Cafe & Flagship Store	c70	555863	292094	서울 마포구
+Romantic Standard	f70	530822	282737	경기 안산
+Royal Steakhouse and Pizza	f90	556082	281024	서울 강서구
+Ryusenso Main Store	f70	316144	515627	부산 해운대구
+S Stay Hotel	h70	526874	300340	경기 수원
+S The Cafe	c50	428277	291445	충남 부여
+SAY Department Store	m80	432094	340894	대전 중구
+SIMON STEAK	f70	353896	533915	울산 남구
+SK Olympic Handball Stadium	s70	551736	312624	서울 송파구
+SLING STONE COFFEE	c70	553835	300317	서울 용산구
+SMG Goods Store	m70	315297	505969	부산 부산진구
+SMP studio gangnam	s60	549273	303934	서울 강남구
+ST. LUKEMARI COFFEE HOUSE	c70	554493	306327	서울 성동구
+ST.357	f80	435962	333646	대전 유성구
+ST.ABLE Coffee Pangyo	c70	538571	311105	경기 성남
+STABLE-D Espresso bar & Bakery	c70	538250	266074	인천 연수구
+STACK	c80	555799	292114	서울 마포구
+STACK LAYER coffee	c80	559865	305807	서울 동대문구
+STAGE 631	s70	554063	300214	서울 용산구
+STAGE B	f70	554119	300221	서울 용산구
+STANBRU	c70	547273	314243	경기 성남
+STANFORD HOTEL MYEONGDONG	h70	556471	298270	서울 중구
+STARBUCKS	c70	551997	313878	서울 송파구
+STARBUCKS	c70	572998	310906	경기 의정부
+STARBUCKS	c70	574680	487249	강원 강릉
+STARBUCKS COFFEE	c70	549484	301749	서울 서초구
+STARBUCKS 경상대병원점	c70	319846	470663	경남 창원
+STARVILLE	h70	133766	239579	서귀포
+STATE	c8x	315698	506677	부산 부산진구
+STAY NOW	h50	556306	292572	서울 마포구
+STAY NOW	h50	557437	298991	서울 종로구
+STAY 마중	h60	127415	265802	제주 서귀포
+STAY 시그니엘서울	f70	551248	310258	서울 송파구
+STEAMERS FACTORY SHOP	c70	549362	300743	서울 서초구
+STEAMPUNK COFFEE 스팀펑크 상남동	c70	322071	468526	경남 창원
+STEFF HOTDOG	f70	555984	280262	서울 강서구
+STEK Korea	f60	545373	310593	서울 수정구
+STONE PARK	f60	583776	373182	강원 춘천
+STONE ‘石’	f86	557506	299058	서울 종로구
+STOS	c50	549890	278301	경기 부천
+STREET CHURROS	f70	550384	300404	서울 서초구
+STRIPE COFFEE	c70	555206	301211	서울 중구
+STUD	f88	557265	298994	서울 종로구
+STUMP HAUS	f90	390862	481463	경북 경산
+STX리조트	h72	456916	396461	경북 문경
+ST버거	f60	461515	350008	충북 청주
+Sagok Station	t90	409806	435612	경북 구미
+Samcheok Stadium	s70	545603	517359	강원 삼척
+Samseong Station	t70	550851	306399	서울 강남구
+Sanbon Stay On Hotel	h50	535977	293295	경기 군포
+Sand Stone	c70	445252	314830	충남 공주
+Sangcheon Station	t70	576978	345386	경기 가평
+Sanghyeon Station	t70	529706	306889	경기 수원
+Sangil Station	s70	555667	316587	서울 강동구
+Sangmu Station	t70	314674	284871	광주 서구
+Sangnoksu Station	t80	530263	286655	경기 안산
+Sapporo Story 1876	f70	549963	302782	서울 강남구
+Sasang Station	t60	316346	498309	부산 사상구
+Scent studio LASS	m70	404120	537400	경북 포항
+School Store	f60	435034	343630	대전 동구
+School Store Cafe	f70	556334	298344	서울 중구
+Sea Stay Hotel	h80	146752	233915	제주
+Seee sunn coffee stall	c70	386701	460865	대구 중구
+Sehee Flower Studio	m70	552572	303427	서울 강남구
+Seochang Station	t80	341279	517652	경남 양산
+Seodaegu Stn. KTX	t70	388148	453997	대구 서구
+Seohwaseong Stn	t70	524878	278644	경기 화성
+Seojeong-ri Station	t70	505639	305389	경기 평택
+Seokchon Station	t70	550528	310695	서울 송파구
+Seoksu Station	t70	543462	290250	경기 안양
+Seomyeon Station	t82	315778	505917	부산 부산진구
+Seomyeon Station Exit 12	t70	315916	506037	부산 부산진구
+Seongbok Station	t70	531320	308020	경기 용인
+Seongnam FC Official Store	m70	541069	312031	경기 성남
+Seongsu Baking Studio	f70	553649	305492	서울 성동구
+Seongsu Station	t70	554438	305632	서울 성동구
+Seonhak Station	t80	542705	269888	인천 연수구
+Seosan Stadium	s60	479772	243432	충남 서산
+Seoul Forest Stay	h90	554735	304475	서울 성동구
+Seoul Grand Park Station	t72	543409	301044	경기 과천
+Seoul Grand Park Station	t72	543639	301412	경기 과천
+Seoul Metro Station	t70	553329	299172	서울 용산구
+Seoul National University Stadium	s70	546468	294997	서울 관악구
+Seoul Olympic Stadium	s70	550795	311520	서울 송파구
+Seoul Racecourse Park Station	t70	544397	300790	경기 과천
+Seoul Star City	f70	554223	312048	서울 강동구
+Seoul StarSamarkand	f90	556537	300581	서울 중구
+Seoul Station	t76	552620	296520	서울 용산구
+Seoul Station Guesthouse	h60	556076	296500	서울 중구
+Seoul Station Pencil Hostel	h60	554410	296792	서울 용산구
+Seoul Station SS Guesthouse	h50	555156	296911	서울 중구
+Seoul Sticker Shop	m60	551483	301598	서울 강남구
+Seoul Sticker Shop	m60	558166	298132	서울 종로구
+Seoul Stir Fried Bibimbap	f70	550944	305905	서울 강남구
+Seoul Street	f70	544939	245260	인천 중구
+Seoul Student Housing 42share	h60	554675	293960	서울 마포구
+Sesame Street Learn & Play	c80	517067	310635	경기 화성
+Shilla Stay Cheonan	h90	482568	314307	충남 천안
+Shilla Stay Dongtan	h90	520268	307333	경기 화성
+Shilla Stay Haeundae	h90	315985	515873	부산 해운대구
+Shilla Stay Seobusan	h60	309707	490545	부산 강서구
+Shilla Stay Seocho	h90	548942	303013	서울 서초구
+Shilla Stay Seodaemun	h80	556518	296674	서울 중구
+Shilla Stay Ulsan	h90	353723	532914	울산 남구
+Shilla Stay Yeoksam	h90	550480	304128	서울 강남구
+Shilla Stay Yeosu	h70	274419	374862	전남 여수
+Shilla Stay 광화문	h90	557265	298114	서울 종로구
+Shinhwa Shopping Street	m70	130722	231746	제주 서귀포
+Shinsegae Factory Store	m80	564798	289740	경기 고양
+Shinsegae Gwangju Department Store	m90	316046	288254	광주 서구
+Shoe Store	f60	551902	265784	인천 서구
+Silver star Kids cafe	c80	365749	441876	대구
+Simmons Grocery Store	f53	552514	304126	서울 강남구
+Simmons Grocery Store	f63	553118	303532	서울 강남구
+Simmons Grocery Store Sinsa	m80	552076	302183	서울 강남구
+Sinbanpo Station	t70	550368	299616	서울 서초구
+Sincheon Station	t70	387472	461777	대구 동구
+Sindap Station	t70	557001	304652	서울 동대문구
+Sindonggung Pork Back Bone Stew	f70	556571	298412	서울 중구
+Sindorim Station	t80	550917	289111	서울 구로구
+Sinnam Strawberry	f70	596046	407244	강원 인제
+Sinnonhyeon Station	c70	550456	302492	서울 강남구
+Sinseol-dong Station	t80	557445	302277	서울 종로구
+Sinyongsan Station	t70	552904	296688	서울 용산구
+Sizzling Stone	f50	526788	300395	경기 수원
+Skillet Steakhouse	f90	552231	302357	서울 강남구
+Slow Stare Coffee	c60	445891	312118	충남 공주
+Slow Steady Club	f90	558266	298099	서울 종로구
+Slow Stream Coffee	c70	557455	301541	서울 종로구
+Slowalk Coffee Stand	c70	435298	337689	대전 서구
+Slyfox in Baker street, 슬라이폭스	f80	314338	283566	광주 서구
+Sm Town & Store	m80	550993	306118	서울 강남구
+Small Good Coffee Flagship Store	c80	556276	297829	서울 중구
+Snow Peak HQ Lounge Store	m90	558416	286028	경기 고양
+Soft Tofu Stew Steam Kimchi	f70	555830	293859	서울 마포구
+Sokcho Stadium	s70	619263	453474	강원 속초
+Sole Street	f70	528864	301302	경기 수원
+Songdo Bay Station	s80	317793	507848	부산 부산진구
+Songdo LNG Baseball Stadium	s60	546318	266087	인천 미추홀구
+Songjeong Park Station	t90	314324	279913	광주 광산구
+Songpa Station	t70	549974	311219	서울 송파구
+Songtan Station	t70	507527	305416	경기 평택
+Soongsil University Station	t80	549614	295417	서울 동작구
+Sounds Good Store	m90	556512	292228	서울 마포구
+South Street	f90	529816	296890	경기 수원
+Soyosan Station	t80	594861	306083	서울 동작구
+Spaghetti Story	f90	548603	303636	서울 서초구
+Sports Complex Station	t80	551113	307355	서울 강남구
+St Julian'S	f80	438907	330656	대전 유성구
+St. Luke Mari	c70	551673	302814	서울 강남구
+St.1201	c70	547990	276257	경기 부천
+St.535 Roasting & Specialty Coffee	c90	550436	294206	서울 동작구
+St.louis Art Museum	s80	435122	336712	대전 서구
+Sta. Fe Nueva Vizcaya, Philippines	s70	337381	314202	전북 순창
+Stable	c9x	395228	271429	전북 군산
+Stable Moment Banseok Branch	c80	389716	462600	대구 동구
+Stable coffee	c80	508983	315540	경기 용인
+Stacker BurgerShop	f70	554649	297469	서울 용산구
+Stackle	c70	526328	303311	경기 수원
+Stacky Coffee House	c70	552010	302354	서울 강남구
+Stade de la Coupe du monde	s70	556998	289888	서울 마포구
+Stadio del salto di Alpensia	s70	566277	468137	강원 평창
+Staff picks	c90	557739	296801	서울 종로구
+Stag Coffee	c90	539975	291933	경기 안양
+Stage 28	s90	556452	314613	서울 강동구
+Stage728	f90	314942	292362	광주 동구
+Stagger	f70	553819	304964	서울 강남구
+Stainpark	c72	553490	301035	서울 용산구
+Stainpark	c72	553921	298750	서울 용산구
+Stairs Jib	c70	555693	297933	서울 중구
+Stairway To Love	c60	414124	439617	경북 구미
+Stamp and Study	m70	557336	299052	서울 종로구
+Stan Seoul	f80	554312	305327	서울 성동구
+Stance SEOUL	m60	552014	303922	서울 강남구
+Stand By Me	f70	381502	311846	전북 전주
+Stand Factory Academy	s60	552134	302854	서울 강남구
+Stand Up Plz	c70	554484	305164	서울 성동구
+Stand Up Plz	c90	556598	298991	서울 중구
+Standard	c7x	556566	301577	서울 중구
+Standard Black	f50	555831	290038	서울 마포구
+Standard Bread	f70	316135	515411	부산 해운대구
+Standard Bread	f72	552403	303827	서울 강남구
+Standard Bread	f72	554163	306113	서울 성동구
+Standard Bun	f72	552500	296317	서울 용산구
+Standard Coffee Bar	c80	550276	302766	서울 강남구
+Standard Coffee Lab	c80	564655	323598	경기 남양주
+Standard System	c90	552258	304358	서울 강남구
+Standing Coffee	c90	553774	298685	서울 용산구
+Stanford Hotel & Resort	h90	285440	443301	경남 통영
+Stanford Hotel Seoul	h90	558228	288670	서울 마포구
+Stanford Inn Busan	h70	309796	502979	부산 중구
+Stanfordhotel	h80	317793	507848	부산 부산진구
+Star 101	m70	555911	294527	서울 서대문구
+Star Avenue	s52	551028	309931	서울 송파구
+Star B&B Residence	h70	387040	459217	대구 중구
+Star Cafe	c8x	414543	339068	충남 금산
+Star China	f60	556421	298182	서울 중구
+Star City Mall	m90	553858	307294	서울 광진구
+Star Hostel Insadong	h80	557284	299053	서울 종로구
+Star Hostel Myeongdong Family	h70	556061	299535	서울 중구
+Star Hostel Seoul Dongdaemun	h90	557166	300333	서울 종로구
+Star Kebab	f70	508041	305074	경기 평택
+Star Lounge Cafe	c70	556493	298202	서울 중구
+Star Rest Hanok	h70	381148	315191	전북 전주
+Star Sailor	c50	548357	304015	서울 강남구
+Star Station K-Pop Store	m70	559154	305267	서울 동대문구
+Star Super Kids	s50	550171	301042	서울 서초구
+Star guest house	h60	126137	241213	제주 서귀포
+StarHills Hotel	h70	556147	297757	서울 중구
+Starbuck	c76	146886	248453	제주 서귀포
+Starbucks	c50	298003	348533	전남 순천
+Starbucks	c50	315487	499615	부산 사상구
+Starbucks	c50	332525	523661	부산
+Starbucks	c50	350132	445110	
+Starbucks	c50	351228	439101	대구
+Starbucks	c50	351370	436497	경남
+Starbucks	c50	407199	419242	김천
+Starbucks	c50	421580	326170	충남 논산
+Starbucks	c50	474589	442173	
+Starbucks	c50	523412	364799	경기 여주
+Starbucks	c50	527457	314127	경기 용인
+Starbucks	c50	531532	333588	경기 광주
+Starbucks	c50	551535	306010	서울 강남구
+Starbucks	c50	552148	272520	인천 계양구
+Starbucks	c60	311283	249101	전남 함평
+Starbucks	c60	313407	453475	경남 창원
+Starbucks	c60	314185	510096	부산 수영구
+Starbucks	c60	314465	454159	경남 창원
+Starbucks	c60	332257	520196	부산 금정구
+Starbucks	c60	351119	516071	울산
+Starbucks	c60	356320	433497	경남 합천
+Starbucks	c60	394136	510157	
+Starbucks	c60	422246	319102	충남 논산
+Starbucks	c60	496522	299919	경기 평택
+Starbucks	c60	502912	316092	경기 안성
+Starbucks	c60	530338	361880	경기 여주
+Starbucks	c60	530397	345206	경기 이천
+Starbucks	c60	533551	300520	경기 수원
+Starbucks	c60	536247	381995	강원 원주
+Starbucks	c60	537067	243048	인천 영종구
+Starbucks	c60	537816	242322	인천 중구
+Starbucks	c60	557836	292236	서울 서대문구
+Starbucks	c60	558002	292486	서울 서대문구
+Starbucks	c60	563997	302741	서울 강북구
+Starbucks	c60	573371	489988	강원 강릉
+Starbucks	c70	125241	240746	제주 서귀포
+Starbucks	c70	125532	257793	제주 서귀포
+Starbucks	c70	128295	271890	제주 서귀포
+Starbucks	c70	134793	235928	제주 서귀포
+Starbucks	c70	139391	224052	제주
+Starbucks	c70	145843	231111	제주
+Starbucks	c70	146328	245099	제주
+Starbucks	c70	147212	248256	제주 서귀포
+Starbucks	c70	148339	247601	제주 서귀포
+Starbucks	c70	149093	247414	제주 여수
+Starbucks	c70	150055	250552	제주 서귀포
+Starbucks	c70	150056	252943	제주 서귀포
+Starbucks	c70	272741	374400	전남 여수
+Starbucks	c70	273833	374420	전남 여수
+Starbucks	c70	274043	367805	전남 여수
+Starbucks	c70	275275	370453	전남 여수
+Starbucks	c70	276874	369737	전남 여수
+Starbucks	c70	277985	237506	전남 목포
+Starbucks	c70	280871	237337	전남 목포
+Starbucks	c70	280985	241692	전남 목포
+Starbucks	c70	282226	239420	전남 목포
+Starbucks	c70	289284	460879	경남 거제
+Starbucks	c70	289459	464153	경남 거제
+Starbucks	c70	294259	369788	전남 광양
+Starbucks	c70	295233	351872	전남 순천
+Starbucks	c70	296818	352334	전남 순천
+Starbucks	c70	303194	271703	전남 나주
+Starbucks	c70	304876	496421	부산 사하구
+Starbucks	c70	306865	298875	전남 화순
+Starbucks	c70	308426	490357	부산 강서구
+Starbucks	c70	308463	498031	부산 사하구
+Starbucks	c70	308879	481452	경남 창원
+Starbucks	c70	309847	499409	부산 사하구
+Starbucks	c70	309991	287142	광주 남구
+Starbucks	c70	310018	503129	부산 중구
+Starbucks	c70	310282	502865	부산 중구
+Starbucks	c70	311292	487945	부산 강서구
+Starbucks	c70	311448	503908	부산 동구
+Starbucks	c70	311536	495953	부산 사하구
+Starbucks	c70	311905	289871	광주 남구
+Starbucks	c70	312322	509892	부산 남구
+Starbucks	c70	312425	290764	광주 남구
+Starbucks	c70	312534	286929	광주 서구
+Starbucks	c70	313426	289801	광주 남구
+Starbucks	c70	313529	291740	광주 남구
+Starbucks	c70	313602	509191	부산 남구
+Starbucks	c70	313756	510059	부산 남구
+Starbucks	c70	314233	287506	광주 서구
+Starbucks	c70	314629	506559	부산 남구
+Starbucks	c70	314681	277779	광주 광산구
+Starbucks	c70	314739	511039	부산 수영구
+Starbucks	c70	314845	511439	부산 수영구
+Starbucks	c70	315080	500991	부산 사상구
+Starbucks	c70	315106	284874	광주 서구
+Starbucks	c70	315145	506065	부산 부산진구
+Starbucks	c70	315174	285325	광주 서구
+Starbucks	c70	315237	410564	경남 진주
+Starbucks	c70	315318	511796	부산 수영구
+Starbucks	c70	315323	512452	부산 수영구
+Starbucks	c70	315404	512708	부산 수영구
+Starbucks	c70	315456	294080	광주 동구
+Starbucks	c70	315472	503606	부산 부산진구
+Starbucks	c70	315631	288290	광주 서구
+Starbucks	c70	315663	506257	부산 부산진구
+Starbucks	c70	315772	506004	부산 부산진구
+Starbucks	c70	315844	515305	부산 해운대구
+Starbucks	c70	315925	285339	광주 북구
+Starbucks	c70	315949	469184	경남 창원
+Starbucks	c70	315962	515990	부산 해운대구
+Starbucks	c70	315995	516589	부산 해운대구
+Starbucks	c70	316001	516993	부산 해운대구
+Starbucks	c70	316088	288270	광주 서구
+Starbucks	c70	316213	293738	광주 북구
+Starbucks	c70	316244	497890	부산 사상구
+Starbucks	c70	316305	515914	부산 해운대구
+Starbucks	c70	316353	505305	부산 부산진구
+Starbucks	c70	316380	498359	부산 사상구
+Starbucks	c70	316578	511445	부산 수영구
+Starbucks	c70	316719	516785	부산 해운대구
+Starbucks	c70	316752	514066	부산 해운대구
+Starbucks	c70	316906	512907	부산 해운대구
+Starbucks	c70	317023	506893	부산 부산진구
+Starbucks	c70	317046	459710	경남 창원
+Starbucks	c70	317272	405985	경남 진주
+Starbucks	c70	317467	512647	부산 해운대구
+Starbucks	c70	317572	508150	부산 연제구
+Starbucks	c70	317683	497665	부산 사상구
+Starbucks	c70	317716	291226	광주 북구
+Starbucks	c70	317759	511768	부산 수영구
+Starbucks	c70	318086	414368	경남 진주
+Starbucks	c70	318127	512397	부산 해운대구
+Starbucks	c70	318412	521069	부산 해운대구
+Starbucks	c70	318646	507148	부산 연제구
+Starbucks	c70	318912	285758	광주 광산구
+Starbucks	c70	318981	289874	광주 북구
+Starbucks	c70	319050	480149	경남 김해
+Starbucks	c70	319074	281914	광주 광산구
+Starbucks	c70	319371	521445	부산 해운대구
+Starbucks	c70	319562	507742	부산 연제구
+Starbucks	c70	319605	506152	부산 동래구
+Starbucks	c70	319618	508111	부산 연제구
+Starbucks	c70	319739	286662	광주 북구
+Starbucks	c70	319824	499625	부산 북구
+Starbucks	c70	320280	281915	광주 광산구
+Starbucks	c70	320298	508105	부산 동래구
+Starbucks	c70	320393	458051	경남 창원
+Starbucks	c70	320398	483807	경남 김해
+Starbucks	c70	320552	507999	부산 동래구
+Starbucks	c70	320559	506788	부산 동래구
+Starbucks	c70	320708	507180	부산 동래구
+Starbucks	c70	320950	468366	경남 창원
+Starbucks	c70	321910	459946	경남 창원
+Starbucks	c70	321959	458689	경남 창원
+Starbucks	c70	322046	457446	경남 창원
+Starbucks	c70	322070	508244	부산 동래구
+Starbucks	c70	322130	468113	경남 창원
+Starbucks	c70	322138	508593	부산 동래구
+Starbucks	c70	322315	470051	경남 창원
+Starbucks	c70	322403	508643	부산 금정구
+Starbucks	c70	322807	489646	경남 김해
+Starbucks	c70	323069	508648	부산 금정구
+Starbucks	c70	323527	484344	경남 김해
+Starbucks	c70	323654	464574	경남 창원
+Starbucks	c70	323875	470141	경남 창원
+Starbucks	c70	323908	509290	부산 금정구
+Starbucks	c70	324300	459135	경남 창원
+Starbucks	c70	324891	451070	경남 창원
+Starbucks	c70	324905	509071	부산 금정구
+Starbucks	c70	325721	460775	경남 창원
+Starbucks	c70	325758	522551	부산
+Starbucks	c70	326127	487173	경남 김해
+Starbucks	c70	330739	473524	경남 김해
+Starbucks	c70	331627	526096	부산
+Starbucks	c70	331994	503040	경남 양산
+Starbucks	c70	332274	523543	부산
+Starbucks	c70	332422	520283	부산 금정구
+Starbucks	c70	333449	517066	부산 해운대구
+Starbucks	c70	340385	338287	전북 남원
+Starbucks	c70	350023	512540	울산
+Starbucks	c70	351556	531010	울산 남구
+Starbucks	c70	353541	528986	울산 남구
+Starbucks	c70	353701	532723	울산 남구
+Starbucks	c70	353839	533219	울산 남구
+Starbucks	c70	353883	533526	울산 남구
+Starbucks	c70	354013	534862	울산 남구
+Starbucks	c70	354426	533872	울산 남구
+Starbucks	c70	354427	532497	울산 남구
+Starbucks	c70	354997	529733	울산 중구
+Starbucks	c70	356157	533213	울산 중구
+Starbucks	c70	357053	285206	전북 정읍
+Starbucks	c70	357777	532439	울산 중구
+Starbucks	c70	358323	535912	울산 북구
+Starbucks	c70	358553	532380	울산 중구
+Starbucks	c70	361507	529658	울산 강북구
+Starbucks	c70	365264	441804	대구
+Starbucks	c70	369129	444468	대구 대구
+Starbucks	c70	378830	313100	전북 전주
+Starbucks	c70	380102	309947	전북 전주
+Starbucks	c70	380566	311129	전북 전주
+Starbucks	c70	380784	454816	대구 달서구
+Starbucks	c70	381417	452447	대구 달서구
+Starbucks	c70	381457	312344	전북 전주
+Starbucks	c70	381464	310613	전북 전주
+Starbucks	c70	381485	454107	대구 달서구
+Starbucks	c70	382108	463972	대구 수성구
+Starbucks	c70	382445	452537	대구 달서구
+Starbucks	c70	382576	462176	대구 수성구
+Starbucks	c70	382733	462583	대구 수성구
+Starbucks	c70	382898	470647	대구 수성구
+Starbucks	c70	382947	461175	대구 수성구
+Starbucks	c70	383031	471972	대구 수성구
+Starbucks	c70	383235	312030	전북 전주
+Starbucks	c70	383325	475695	경북 경산
+Starbucks	c70	383405	521522	경북 경주
+Starbucks	c70	383438	311589	전북 전주
+Starbucks	c70	383464	472071	대구 수성구
+Starbucks	c70	383536	457973	대구 남구
+Starbucks	c70	383664	307803	전북 전주
+Starbucks	c70	383744	461645	대구 수성구
+Starbucks	c70	383823	305927	전북 전주
+Starbucks	c70	383832	520328	경북 경주
+Starbucks	c70	383875	528599	경북 경주
+Starbucks	c70	383960	470821	대구 수성구
+Starbucks	c70	384077	461391	대구 수성구
+Starbucks	c70	384199	313741	전북 전주
+Starbucks	c70	384202	521250	경북 경주
+Starbucks	c70	384320	456708	대구 남구
+Starbucks	c70	384687	458533	대구 남구
+Starbucks	c70	384981	453783	대구 달서구
+Starbucks	c70	385326	526873	경북 경주
+Starbucks	c70	385365	447965	대구 달서구
+Starbucks	c70	385639	465035	대구 수성구
+Starbucks	c70	385781	455630	대구 달서구
+Starbucks	c70	386009	461398	대구 수성구
+Starbucks	c70	386578	459206	대구 중구
+Starbucks	c70	386596	455553	대구 서구
+Starbucks	c70	386601	462684	대구 수성구
+Starbucks	c70	386637	458956	대구 중구
+Starbucks	c70	386760	522424	경북 경주
+Starbucks	c70	386793	307450	전북 전주
+Starbucks	c70	387075	463718	대구 수성구
+Starbucks	c70	387088	459408	대구 중구
+Starbucks	c70	387297	463891	대구 수성구
+Starbucks	c70	387500	462106	대구 동구
+Starbucks	c70	387729	466677	대구 동구
+Starbucks	c70	387952	459608	대구 북구
+Starbucks	c70	388392	462437	대구 동구
+Starbucks	c70	389673	461448	대구 북구
+Starbucks	c70	390782	481210	경북 경산
+Starbucks	c70	392888	464184	대구 동구
+Starbucks	c70	394231	456365	대구 북구
+Starbucks	c70	394242	463080	대구 동구
+Starbucks	c70	394251	456058	대구 북구
+Starbucks	c70	395188	455325	대구 북구
+Starbucks	c70	395876	271506	전북 군산
+Starbucks	c70	396281	269544	전북 군산
+Starbucks	c70	396459	298015	전북 익산
+Starbucks	c70	398270	273497	전북 군산
+Starbucks	c70	401292	535052	경북 포항
+Starbucks	c70	401847	534792	경북 포항
+Starbucks	c70	403060	536591	경북 포항
+Starbucks	c70	403559	537943	경북 포항
+Starbucks	c70	406096	537021	경북 포항
+Starbucks	c70	407425	538416	경북 포항
+Starbucks	c70	408232	435642	경북 구미
+Starbucks	c70	409410	534319	경북 포항
+Starbucks	c70	409558	443088	경북 구미
+Starbucks	c70	410356	436361	경북 구미
+Starbucks	c70	411631	418165	경북 김천
+Starbucks	c70	412227	432357	경북 구미
+Starbucks	c70	412801	410143	경북 김천
+Starbucks	c70	413251	411767	경북 김천
+Starbucks	c70	413828	441958	경북 구미
+Starbucks	c70	413845	431681	경북 구미
+Starbucks	c70	416091	434318	경북 구미
+Starbucks	c70	418184	309975	충남 논산
+Starbucks	c70	425148	537340	경북 포항
+Starbucks	c70	426515	326183	충남 계룡
+Starbucks	c70	430143	316200	충남 논산
+Starbucks	c70	430390	334868	대전 서구
+Starbucks	c70	430752	334096	대전 서구
+Starbucks	c70	431861	339814	대전 중구
+Starbucks	c70	431872	345129	대전 동구
+Starbucks	c70	432274	339352	대전 중구
+Starbucks	c70	432312	341130	대전 중구
+Starbucks	c70	433273	341106	대전 중구
+Starbucks	c70	433517	339692	대전 서구
+Starbucks	c70	434338	338442	대전 서구
+Starbucks	c70	434878	333264	대전 유성구
+Starbucks	c70	435142	334028	대전 유성구
+Starbucks	c70	435147	337055	대전 서구
+Starbucks	c70	435330	338055	대전 서구
+Starbucks	c70	435331	334368	대전 유성구
+Starbucks	c70	435345	338774	대전 서구
+Starbucks	c70	435422	344405	대전 대덕구
+Starbucks	c70	435867	342328	대전 대덕구
+Starbucks	c70	436072	334428	대전 유성구
+Starbucks	c70	436115	337723	대전 서구
+Starbucks	c70	436206	333664	대전 유성구
+Starbucks	c70	436214	335766	대전 유성구
+Starbucks	c70	439959	340033	대전 유성구
+Starbucks	c70	441688	339275	대전 유성구
+Starbucks	c70	442554	339278	대전 유성구
+Starbucks	c70	446816	314304	충남 공주
+Starbucks	c70	447133	325133	세종 연기
+Starbucks	c70	447441	314020	충남 공주
+Starbucks	c70	447749	328667	세종 연기
+Starbucks	c70	448007	325304	세종 공주
+Starbucks	c70	448028	326144	세종 공주
+Starbucks	c70	448661	326946	세종 연기
+Starbucks	c70	449446	325507	세종 연기
+Starbucks	c70	449789	331003	세종 연기
+Starbucks	c70	450400	324936	세종 연기
+Starbucks	c70	450450	327034	세종 연기
+Starbucks	c70	451877	325720	세종 연기
+Starbucks	c70	452368	326809	세종 연기
+Starbucks	c70	456245	474018	경북 안동
+Starbucks	c70	457482	448536	경북 예천
+Starbucks	c70	460585	349490	충북 청주
+Starbucks	c70	461976	331529	충북 청주
+Starbucks	c70	462756	345856	충북 청주
+Starbucks	c70	463370	345967	충북 청주
+Starbucks	c70	464682	346491	충북 청주
+Starbucks	c70	466624	349307	충북 청주
+Starbucks	c70	467142	349689	충북 청주
+Starbucks	c70	471653	342351	충북 청주
+Starbucks	c70	473194	344957	충북 청주
+Starbucks	c70	477432	300858	충남 아산
+Starbucks	c70	477471	305411	충남 아산
+Starbucks	c70	477618	302855	충남 아산
+Starbucks	c70	478137	315276	충남 천안
+Starbucks	c70	478355	299290	충남 아산
+Starbucks	c70	478413	301675	충남 아산
+Starbucks	c70	478589	315761	충남 천안
+Starbucks	c70	478712	308379	충남 아산
+Starbucks	c70	478856	301591	충남 아산
+Starbucks	c70	479229	306957	충남 아산
+Starbucks	c70	479522	316431	충남 천안
+Starbucks	c70	479756	310591	충남 천안
+Starbucks	c70	479858	305821	충남 아산
+Starbucks	c70	480023	310470	충남 천안
+Starbucks	c70	480399	315855	충남 천안
+Starbucks	c70	480564	310648	충남 천안
+Starbucks	c70	481665	310622	충남 천안
+Starbucks	c70	482020	316148	충남 천안
+Starbucks	c70	482071	310967	충남 천안
+Starbucks	c70	483286	314609	충남 천안
+Starbucks	c70	485079	312486	충남 천안
+Starbucks	c70	488808	264745	충남 당진
+Starbucks	c70	495485	305956	경기 평택
+Starbucks	c70	495902	392374	충북 충주
+Starbucks	c70	496698	394734	충북 충주
+Starbucks	c70	498605	326798	경기 안성
+Starbucks	c70	500477	318210	경기 안성
+Starbucks	c70	500766	307906	경기 평택
+Starbucks	c70	501433	311384	경기 평택
+Starbucks	c70	508172	304140	경기 평택
+Starbucks	c70	511633	291083	경기 화성
+Starbucks	c70	513190	291009	경기 화성
+Starbucks	c70	514933	422643	충북 제천
+Starbucks	c70	515895	309242	경기 오산
+Starbucks	c70	516438	308706	경기 화성
+Starbucks	c70	516739	310516	경기 화성
+Starbucks	c70	517205	310621	경기 화성
+Starbucks	c70	517702	304553	경기 오산
+Starbucks	c70	518387	310732	경기 화성
+Starbucks	c70	518979	305842	경기 오산
+Starbucks	c70	519266	297883	경기 화성
+Starbucks	c70	519377	309767	경기 화성
+Starbucks	c70	519749	306503	경기 오산
+Starbucks	c70	519791	309847	경기 화성
+Starbucks	c70	520089	282595	경기 화성
+Starbucks	c70	520123	308993	경기 화성
+Starbucks	c70	520409	306941	경기 화성
+Starbucks	c70	520508	307177	경기 화성
+Starbucks	c70	520679	311131	경기 화성
+Starbucks	c70	520683	281935	경기 화성
+Starbucks	c70	520695	307452	경기 화성
+Starbucks	c70	520824	306389	경기 화성
+Starbucks	c70	520902	357037	경기 여주
+Starbucks	c70	520954	309911	경기 화성
+Starbucks	c70	521104	281332	경기 화성
+Starbucks	c70	521113	308978	경기 화성
+Starbucks	c70	521209	255005	경기 안산
+Starbucks	c70	521269	303857	경기 화성
+Starbucks	c70	521868	295532	경기 화성
+Starbucks	c70	522006	305798	경기 화성
+Starbucks	c70	522318	311449	경기 용인
+Starbucks	c70	522348	294756	경기 화성
+Starbucks	c70	522586	307071	경기 화성
+Starbucks	c70	522826	297155	경기 화성
+Starbucks	c70	523075	307099	경기 용인
+Starbucks	c70	523932	298857	경기 수원
+Starbucks	c70	524274	361545	경기 여주
+Starbucks	c70	524359	301727	경기 수원
+Starbucks	c70	524396	321807	경기 용인
+Starbucks	c70	524517	305655	경기 수원
+Starbucks	c70	524591	304777	경기 수원
+Starbucks	c70	524659	303091	경기 수원
+Starbucks	c70	524841	245406	인천
+Starbucks	c70	524936	308755	경기 용인
+Starbucks	c70	525128	321204	경기 용인
+Starbucks	c70	525547	307428	경기 수원
+Starbucks	c70	525740	305469	경기 수원
+Starbucks	c70	525770	348285	경기 이천
+Starbucks	c70	525821	304575	경기 수원
+Starbucks	c70	526120	303443	경기 수원
+Starbucks	c70	526480	299834	경기 수원
+Starbucks	c70	526534	303324	경기 수원
+Starbucks	c70	527075	306010	경기 수원
+Starbucks	c70	527105	314769	경기 용인
+Starbucks	c70	527260	311032	경기 용인
+Starbucks	c70	527447	294123	경기 수원
+Starbucks	c70	527449	295446	경기 수원
+Starbucks	c70	527471	307179	경기 용인
+Starbucks	c70	527775	302811	경기 수원
+Starbucks	c70	527806	303374	경기 수원
+Starbucks	c70	528091	311086	경기 용인
+Starbucks	c70	528334	301566	경기 수원
+Starbucks	c70	528539	305715	경기 수원
+Starbucks	c70	528723	299171	경기 수원
+Starbucks	c70	528826	303490	경기 수원
+Starbucks	c70	529109	300409	경기 수원
+Starbucks	c70	529200	302864	경기 수원
+Starbucks	c70	529469	311023	경기 용인
+Starbucks	c70	529527	301578	경기 수원
+Starbucks	c70	529903	340791	경기 이천
+Starbucks	c70	530060	283808	경기 안산
+Starbucks	c70	530069	304423	경기 수원
+Starbucks	c70	530135	300872	경기 수원
+Starbucks	c70	530773	284789	경기 안산
+Starbucks	c70	530776	299834	경기 수원
+Starbucks	c70	530845	285161	경기 안산
+Starbucks	c70	530989	283048	경기 안산
+Starbucks	c70	531855	282619	경기 안산
+Starbucks	c70	532044	311026	경기 용인
+Starbucks	c70	532056	309847	경기 용인
+Starbucks	c70	532146	310425	경기 용인
+Starbucks	c70	532297	309508	경기 용인
+Starbucks	c70	532322	398084	강원 원주
+Starbucks	c70	532496	384168	강원 원주
+Starbucks	c70	532838	395361	강원 원주
+Starbucks	c70	532951	309261	경기 용인
+Starbucks	c70	533092	278452	경기 안산
+Starbucks	c70	533314	393057	강원 원주
+Starbucks	c70	534043	321993	경기 용인
+Starbucks	c70	534077	392371	강원 원주
+Starbucks	c70	534901	310887	경기 성남
+Starbucks	c70	534902	324935	경기 용인
+Starbucks	c70	535847	293233	경기 군포
+Starbucks	c70	535890	311970	경기 성남
+Starbucks	c70	535895	310546	경기 성남
+Starbucks	c70	535953	305579	경기 용인
+Starbucks	c70	536005	315108	경기 광주
+Starbucks	c70	536024	310761	경기 성남
+Starbucks	c70	536347	311408	경기 성남
+Starbucks	c70	536487	310601	경기 성남
+Starbucks	c70	536544	292930	경기 군포
+Starbucks	c70	536653	295622	경기 안양
+Starbucks	c70	536675	265911	인천 연수구
+Starbucks	c70	537060	265033	인천 연수구
+Starbucks	c70	537064	280759	경기 시흥
+Starbucks	c70	537089	295918	경기 안양
+Starbucks	c70	537222	293575	경기 군포
+Starbucks	c70	537241	294893	경기 안양
+Starbucks	c70	537268	294430	경기 군포
+Starbucks	c70	537386	311932	경기 성남
+Starbucks	c70	537517	300308	경기 의왕
+Starbucks	c70	537661	310476	경기 성남
+Starbucks	c70	537791	311346	경기 성남
+Starbucks	c70	537794	285047	경기 시흥
+Starbucks	c70	537816	278915	경기 시흥
+Starbucks	c70	537967	394890	강원 원주
+Starbucks	c70	538161	265783	인천 연수구
+Starbucks	c70	538255	295243	경기 안양
+Starbucks	c70	538259	284071	경기 시흥
+Starbucks	c70	538294	263707	인천 연수구
+Starbucks	c70	538309	296001	경기 안양
+Starbucks	c70	538367	315025	경기 성남
+Starbucks	c70	538374	293457	경기 안양
+Starbucks	c70	538414	312010	경기 성남
+Starbucks	c70	538741	266357	인천 연수구
+Starbucks	c70	538898	297691	경기 의왕
+Starbucks	c70	538956	309096	경기 성남
+Starbucks	c70	539004	294984	경기 안양
+Starbucks	c70	539017	264540	인천 연수구
+Starbucks	c70	539149	307718	경기 성남
+Starbucks	c70	539222	311037	경기 성남
+Starbucks	c70	539270	294305	경기 안양
+Starbucks	c70	539418	310925	경기 성남
+Starbucks	c70	539497	312242	경기 성남
+Starbucks	c70	539654	297122	경기 안양
+Starbucks	c70	539853	293527	경기 안양
+Starbucks	c70	539958	272523	인천 남동구
+Starbucks	c70	540006	297676	경기 안양
+Starbucks	c70	540174	310878	경기 성남
+Starbucks	c70	540354	309965	경기 성남
+Starbucks	c70	540398	311553	경기 성남
+Starbucks	c70	540551	308733	경기 성남
+Starbucks	c70	540566	323139	경기 광주
+Starbucks	c70	541259	266444	인천 연수구
+Starbucks	c70	541305	309846	경기 성남
+Starbucks	c70	541333	298126	경기 과천
+Starbucks	c70	541370	312839	경기 성남
+Starbucks	c70	541398	382238	강원 원주
+Starbucks	c70	541491	262453	인천 연수구
+Starbucks	c70	541748	297712	경기 과천
+Starbucks	c70	542106	264542	인천 연수구
+Starbucks	c70	542278	288480	경기 광명
+Starbucks	c70	542379	275014	인천 남동구
+Starbucks	c70	543366	312778	경기 성남
+Starbucks	c70	543661	280206	경기 시흥
+Starbucks	c70	543720	269244	인천 미추홀구
+Starbucks	c70	543881	314220	경기 성남
+Starbucks	c70	543933	270703	인천 남동구
+Starbucks	c70	544023	266360	인천 미추홀구
+Starbucks	c70	544150	278773	경기 시흥
+Starbucks	c70	544185	269308	인천 미추홀구
+Starbucks	c70	544720	305595	서울 서초구
+Starbucks	c70	544778	264968	인천 미추홀구
+Starbucks	c70	544869	290325	서울 금천구
+Starbucks	c70	544947	270118	인천 남동구
+Starbucks	c70	544970	315916	경기 성남
+Starbucks	c70	544978	312714	경기 성남
+Starbucks	c70	545084	268628	인천 미추홀구
+Starbucks	c70	545145	270784	인천 남동구
+Starbucks	c70	545246	263234	인천 미추홀구
+Starbucks	c70	545370	266833	인천 미추홀구
+Starbucks	c70	545573	271452	인천 남동구
+Starbucks	c70	545677	244665	인천 중구
+Starbucks	c70	545826	268103	인천 미추홀구
+Starbucks	c70	546107	281358	경기 부천
+Starbucks	c70	546339	270064	인천 남동구
+Starbucks	c70	546385	268071	인천 미추홀구
+Starbucks	c70	546481	314085	경기 성남
+Starbucks	c70	546580	238948	인천 중구
+Starbucks	c70	546632	265400	인천 미추홀구
+Starbucks	c70	546700	311839	서울 강남구
+Starbucks	c70	546965	269087	인천 남동구
+Starbucks	c70	546991	289576	서울 금천구
+Starbucks	c70	547049	266699	인천 미추홀구
+Starbucks	c70	547138	262527	인천 중구
+Starbucks	c70	547151	289853	서울 금천구
+Starbucks	c70	547204	281616	경기 부천
+Starbucks	c70	547282	314091	경기 성남
+Starbucks	c70	547310	310214	서울 강남구
+Starbucks	c70	547316	299617	서울 서초구
+Starbucks	c70	547372	286943	서울 금천구
+Starbucks	c70	547536	288686	서울 금천구
+Starbucks	c70	547541	286606	서울 금천구
+Starbucks	c70	547607	286816	서울 금천구
+Starbucks	c70	547774	296108	서울 관악구
+Starbucks	c70	547851	314324	경기 성남
+Starbucks	c70	547932	299940	서울 서초구
+Starbucks	c70	547949	288756	서울 금천구
+Starbucks	c70	547965	285447	경기 광명
+Starbucks	c70	547998	312266	서울 송파구
+Starbucks	c70	548005	269842	인천 부평구
+Starbucks	c70	548076	288110	서울 금천구
+Starbucks	c70	548093	290836	서울 관악구
+Starbucks	c70	548114	295371	서울 관악구
+Starbucks	c70	548119	288343	서울 금천구
+Starbucks	c70	548122	295126	서울 관악구
+Starbucks	c70	548183	299743	서울 서초구
+Starbucks	c70	548205	312373	서울 송파구
+Starbucks	c70	548279	306057	서울 강남구
+Starbucks	c70	548405	302994	서울 서초구
+Starbucks	c70	548414	278269	경기 부천
+Starbucks	c70	548433	299592	서울 서초구
+Starbucks	c70	548478	298057	서울 동작구
+Starbucks	c70	548501	301673	서울 서초구
+Starbucks	c70	548537	312264	서울 송파구
+Starbucks	c70	548590	311770	서울 송파구
+Starbucks	c70	548592	304527	서울 강남구
+Starbucks	c70	548660	294840	서울 관악구
+Starbucks	c70	548730	310309	서울 강남구
+Starbucks	c70	548751	298158	서울 동작구
+Starbucks	c70	548756	301489	서울 서초구
+Starbucks	c70	548833	300922	서울 서초구
+Starbucks	c70	548852	303221	서울 강남구
+Starbucks	c70	549020	303349	서울 강남구
+Starbucks	c70	549042	305531	서울 강남구
+Starbucks	c70	549121	275564	경기 부천
+Starbucks	c70	549153	311614	서울 송파구
+Starbucks	c70	549157	292565	서울 관악구
+Starbucks	c70	549161	299101	서울 서초구
+Starbucks	c70	549162	312627	서울 송파구
+Starbucks	c70	549198	300916	서울 서초구
+Starbucks	c70	549364	314372	서울 송파구
+Starbucks	c70	549397	272201	인천 부평구
+Starbucks	c70	549415	303317	서울 강남구
+Starbucks	c70	549445	312180	서울 송파구
+Starbucks	c70	549513	302694	서울 서초구
+Starbucks	c70	549543	295484	서울 동작구
+Starbucks	c70	549561	302505	서울 서초구
+Starbucks	c70	549589	303922	서울 강남구
+Starbucks	c70	549634	301322	서울 서초구
+Starbucks	c70	549641	305225	서울 강남구
+Starbucks	c70	549695	295282	서울 동작구
+Starbucks	c70	549704	305535	서울 강남구
+Starbucks	c70	549712	313641	서울 송파구
+Starbucks	c70	549769	304479	서울 강남구
+Starbucks	c70	549799	306865	서울 강남구
+Starbucks	c70	549807	302590	서울 서초구
+Starbucks	c70	549872	306049	서울 강남구
+Starbucks	c70	549907	303226	서울 강남구
+Starbucks	c70	549922	285807	서울 구로구
+Starbucks	c70	549972	303497	서울 강남구
+Starbucks	c70	550001	291930	서울 영등포구
+Starbucks	c70	550014	277678	경기 부천
+Starbucks	c70	550029	293198	서울 동작구
+Starbucks	c70	550035	290841	서울 영등포구
+Starbucks	c70	550143	276841	경기 부천
+Starbucks	c70	550152	288261	서울 구로구
+Starbucks	c70	550196	303730	서울 강남구
+Starbucks	c70	550205	302661	서울 강남구
+Starbucks	c70	550225	311035	서울 송파구
+Starbucks	c70	550285	304444	서울 강남구
+Starbucks	c70	550313	278569	경기 부천
+Starbucks	c70	550326	294841	서울 동작구
+Starbucks	c70	550327	305878	서울 강남구
+Starbucks	c70	550344	277071	경기 부천
+Starbucks	c70	550386	305136	서울 강남구
+Starbucks	c70	550404	275686	경기 부천
+Starbucks	c70	550436	291027	서울 영등포구
+Starbucks	c70	550466	299960	서울 서초구
+Starbucks	c70	550467	310612	서울 송파구
+Starbucks	c70	550520	276259	경기 부천
+Starbucks	c70	550535	294299	서울 동작구
+Starbucks	c70	550567	293912	서울 동작구
+Starbucks	c70	550634	312041	서울 송파구
+Starbucks	c70	550665	309685	서울 송파구
+Starbucks	c70	550685	303155	서울 강남구
+Starbucks	c70	550687	295829	서울 동작구
+Starbucks	c70	550701	273441	인천 부평구
+Starbucks	c70	550709	300977	서울 서초구
+Starbucks	c70	550728	309099	서울 송파구
+Starbucks	c70	550768	315461	서울 송파구
+Starbucks	c70	550786	303651	서울 강남구
+Starbucks	c70	550786	306519	서울 강남구
+Starbucks	c70	550964	310524	서울 송파구
+Starbucks	c70	551026	300747	서울 서초구
+Starbucks	c70	551084	308600	서울 송파구
+Starbucks	c70	551096	311029	서울 송파구
+Starbucks	c70	551163	308102	서울 송파구
+Starbucks	c70	551166	304844	서울 강남구
+Starbucks	c70	551198	309413	서울 송파구
+Starbucks	c70	551288	294682	서울 동작구
+Starbucks	c70	551355	305301	서울 강남구
+Starbucks	c70	551368	305966	서울 강남구
+Starbucks	c70	551369	312309	서울 송파구
+Starbucks	c70	551487	301956	서울 서초구
+Starbucks	c70	551490	303577	서울 강남구
+Starbucks	c70	551549	285954	서울 양천구
+Starbucks	c70	551576	275859	경기 부천
+Starbucks	c70	551582	311639	서울 송파구
+Starbucks	c70	551668	304150	서울 강남구
+Starbucks	c70	551701	290916	서울 영등포구
+Starbucks	c70	551727	310319	서울 송파구
+Starbucks	c70	551748	289507	서울 영등포구
+Starbucks	c70	551752	310706	서울 송파구
+Starbucks	c70	551885	290952	서울 영등포구
+Starbucks	c70	551912	302844	서울 강남구
+Starbucks	c70	551924	300786	서울 서초구
+Starbucks	c70	551965	303439	서울 강남구
+Starbucks	c70	551967	288963	서울 영등포구
+Starbucks	c70	551999	294035	서울 영등포구
+Starbucks	c70	552043	292931	서울 영등포구
+Starbucks	c70	552068	286869	서울 양천구
+Starbucks	c70	552127	292314	서울 영등포구
+Starbucks	c70	552131	296909	서울 용산구
+Starbucks	c70	552189	285891	서울 양천구
+Starbucks	c70	552213	305642	서울 강남구
+Starbucks	c70	552250	303598	서울 강남구
+Starbucks	c70	552252	292908	서울 영등포구
+Starbucks	c70	552255	313406	서울 강동구
+Starbucks	c70	552304	288584	서울 영등포구
+Starbucks	c70	552348	290498	서울 영등포구
+Starbucks	c70	552388	297053	서울 용산구
+Starbucks	c70	552406	312873	서울 강동구
+Starbucks	c70	552419	287628	서울 양천구
+Starbucks	c70	552654	287525	서울 양천구
+Starbucks	c70	552667	286396	서울 양천구
+Starbucks	c70	552679	313766	서울 강동구
+Starbucks	c70	552683	290546	서울 영등포구
+Starbucks	c70	552693	302814	서울 강남구
+Starbucks	c70	552701	272237	인천 계양구
+Starbucks	c70	552793	287051	서울 양천구
+Starbucks	c70	552823	291732	서울 영등포구
+Starbucks	c70	552829	306777	서울 광진구
+Starbucks	c70	552893	293468	서울 영등포구
+Starbucks	c70	552916	311620	서울 송파구
+Starbucks	c70	552967	280553	경기 부천
+Starbucks	c70	552968	296470	서울 용산구
+Starbucks	c70	553025	292123	서울 영등포구
+Starbucks	c70	553169	265229	인천 서해구
+Starbucks	c70	553230	275656	인천 계양구
+Starbucks	c70	553251	264020	인천 서해구
+Starbucks	c70	553312	290368	서울 영등포구
+Starbucks	c70	553410	265251	인천 서해구
+Starbucks	c70	553426	264919	인천 서해구
+Starbucks	c70	553430	289670	서울 영등포구
+Starbucks	c70	553469	309201	서울 광진구
+Starbucks	c70	553487	299766	서울 용산구
+Starbucks	c70	553499	289988	서울 영등포구
+Starbucks	c70	553532	306895	서울 광진구
+Starbucks	c70	553635	308781	서울 광진구
+Starbucks	c70	553649	288291	서울 양천구
+Starbucks	c70	553664	287882	서울 양천구
+Starbucks	c70	553675	312863	서울 강동구
+Starbucks	c70	553735	289468	서울 영등포구
+Starbucks	c70	553855	298743	서울 용산구
+Starbucks	c70	554016	294630	서울 마포구
+Starbucks	c70	554062	306660	서울 광진구
+Starbucks	c70	554097	321599	경기 하남
+Starbucks	c70	554117	309561	서울 광진구
+Starbucks	c70	554138	320803	경기 하남
+Starbucks	c70	554239	309980	서울 광진구
+Starbucks	c70	554288	295360	서울 마포구
+Starbucks	c70	554312	301322	서울 성동구
+Starbucks	c70	554453	305541	서울 성동구
+Starbucks	c70	554483	296486	서울 용산구
+Starbucks	c70	554589	295287	서울 마포구
+Starbucks	c70	554603	305922	서울 성동구
+Starbucks	c70	554606	307367	서울 광진구
+Starbucks	c70	554649	283613	서울 강서구
+Starbucks	c70	554708	306647	서울 성동구
+Starbucks	c70	554738	310618	서울 광진구
+Starbucks	c70	554768	292313	서울 마포구
+Starbucks	c70	554769	307134	서울 광진구
+Starbucks	c70	554781	304498	서울 성동구
+Starbucks	c70	554800	301535	서울 성동구
+Starbucks	c70	554809	294154	서울 마포구
+Starbucks	c70	554863	287818	서울 강서구
+Starbucks	c70	554894	286803	서울 양천구
+Starbucks	c70	554922	293191	서울 마포구
+Starbucks	c70	554925	283604	서울 강서구
+Starbucks	c70	555061	294339	서울 마포구
+Starbucks	c70	555083	291240	서울 마포구
+Starbucks	c70	555084	295335	서울 마포구
+Starbucks	c70	555084	318678	서울 강동구
+Starbucks	c70	555106	317418	서울 강동구
+Starbucks	c70	555126	312817	서울 강동구
+Starbucks	c70	555182	307660	서울 광진구
+Starbucks	c70	555225	293744	서울 마포구
+Starbucks	c70	555241	320931	경기 하남
+Starbucks	c70	555253	314394	서울 강동구
+Starbucks	c70	555350	320510	경기 하남
+Starbucks	c70	555355	301143	서울 중구
+Starbucks	c70	555356	315762	서울 강동구
+Starbucks	c70	555393	289549	서울 마포구
+Starbucks	c70	555439	297151	서울 중구
+Starbucks	c70	555461	285287	서울 강서구
+Starbucks	c70	555475	283693	서울 강서구
+Starbucks	c70	555486	302019	서울 성동구
+Starbucks	c70	555495	313008	서울 강동구
+Starbucks	c70	555626	294048	서울 서대문구
+Starbucks	c70	555631	304388	서울 성동구
+Starbucks	c70	555743	317354	서울 강동구
+Starbucks	c70	555757	307925	서울 광진구
+Starbucks	c70	555799	284440	서울 강서구
+Starbucks	c70	555829	295628	서울 서대문구
+Starbucks	c70	555847	280283	서울 강서구
+Starbucks	c70	555862	283519	서울 강서구
+Starbucks	c70	555878	293700	서울 서대문구
+Starbucks	c70	555917	298071	서울 중구
+Starbucks	c70	555934	300581	서울 중구
+Starbucks	c70	555978	284012	서울 강서구
+Starbucks	c70	555981	297189	서울 중구
+Starbucks	c70	555989	318556	서울 강동구
+Starbucks	c70	556053	282955	서울 강서구
+Starbucks	c70	556059	303506	서울 성동구
+Starbucks	c70	556109	281155	서울 강서구
+Starbucks	c70	556144	296341	서울 서대문구
+Starbucks	c70	556161	299856	서울 중구
+Starbucks	c70	556168	285365	서울 강서구
+Starbucks	c70	556226	306517	서울 동대문구
+Starbucks	c70	556253	282713	서울 강서구
+Starbucks	c70	556255	303353	서울 성동구
+Starbucks	c70	556269	297213	서울 중구
+Starbucks	c70	556278	293735	서울 서대문구
+Starbucks	c70	556300	297437	서울 중구
+Starbucks	c70	556346	298206	서울 중구
+Starbucks	c70	556371	296499	서울 서대문구
+Starbucks	c70	556421	319196	경기 하남
+Starbucks	c70	556496	302792	서울 성동구
+Starbucks	c70	556497	290256	서울 마포구
+Starbucks	c70	556526	308424	서울 광진구
+Starbucks	c70	556529	301430	서울 중구
+Starbucks	c70	556590	301638	서울 중구
+Starbucks	c70	556600	280021	서울 강서구
+Starbucks	c70	556617	299738	서울 중구
+Starbucks	c70	556628	280611	서울 강서구
+Starbucks	c70	556673	293076	서울 서대문구
+Starbucks	c70	556678	284081	서울 강서구
+Starbucks	c70	556681	282237	서울 강서구
+Starbucks	c70	556685	315801	서울 강동구
+Starbucks	c70	556725	296806	서울 중구
+Starbucks	c70	556751	302394	서울 성동구
+Starbucks	c70	556788	298934	서울 중구
+Starbucks	c70	556801	297894	서울 중구
+Starbucks	c70	556831	305730	서울 동대문구
+Starbucks	c70	556832	305122	서울 동대문구
+Starbucks	c70	556892	283598	서울 강서구
+Starbucks	c70	556956	318338	경기 하남
+Starbucks	c70	557028	299023	서울 종로구
+Starbucks	c70	557127	296144	서울 종로구
+Starbucks	c70	557221	317463	서울 강동구
+Starbucks	c70	557264	307008	서울 동대문구
+Starbucks	c70	557354	299137	서울 종로구
+Starbucks	c70	557506	291629	서울 서대문구
+Starbucks	c70	557573	298035	서울 종로구
+Starbucks	c70	557647	302573	서울 동대문구
+Starbucks	c70	557725	297252	서울 종로구
+Starbucks	c70	557758	299972	서울 종로구
+Starbucks	c70	557913	303864	서울 동대문구
+Starbucks	c70	557938	298653	서울 종로구
+Starbucks	c70	557961	287026	서울 덕양구
+Starbucks	c70	558010	304818	서울 동대문구
+Starbucks	c70	558049	291167	서울 서대문구
+Starbucks	c70	558153	288883	서울 마포구
+Starbucks	c70	558294	299860	서울 종로구
+Starbucks	c70	558404	300212	서울 종로구
+Starbucks	c70	558447	314732	경기 구리
+Starbucks	c70	558536	298194	서울 종로구
+Starbucks	c70	558638	303085	서울 성북구
+Starbucks	c70	558735	313988	경기 구리
+Starbucks	c70	558761	308772	서울 중랑구
+Starbucks	c70	558883	294406	서울 서대문구
+Starbucks	c70	558931	291306	서울 은평구
+Starbucks	c70	559019	313061	경기 구리
+Starbucks	c70	559025	301540	서울 성북구
+Starbucks	c70	559069	305659	서울 동대문구
+Starbucks	c70	559095	301890	서울 성북구
+Starbucks	c70	559249	271304	인천 서구
+Starbucks	c70	559256	313822	경기 구리
+Starbucks	c70	559338	307471	서울 중랑구
+Starbucks	c70	559387	271732	인천 서구
+Starbucks	c70	559690	308646	서울 중랑구
+Starbucks	c70	559853	278571	경기 김포
+Starbucks	c70	559878	289272	서울 덕양구
+Starbucks	c70	559947	309759	서울 중랑구
+Starbucks	c70	560134	292699	서울 은평구
+Starbucks	c70	560209	304041	서울 성북구
+Starbucks	c70	560333	272150	경기 김포
+Starbucks	c70	560542	309567	서울 중랑구
+Starbucks	c70	560648	310604	서울 중랑구
+Starbucks	c70	560753	302939	서울 성북구
+Starbucks	c70	560931	315910	경기 남양주
+Starbucks	c70	561045	273734	경기 김포
+Starbucks	c70	561066	302988	서울 성북구
+Starbucks	c70	561095	316820	경기 남양주
+Starbucks	c70	561111	316428	경기 남양주
+Starbucks	c70	561175	291728	서울 은평구
+Starbucks	c70	561200	292893	서울 은평구
+Starbucks	c70	561494	315499	경기 남양주
+Starbucks	c70	561550	307661	서울 중랑구
+Starbucks	c70	561750	268957	인천 서구
+Starbucks	c70	561803	305153	서울 성북구
+Starbucks	c70	561842	271821	경기 김포
+Starbucks	c70	561846	302133	서울 강북구
+Starbucks	c70	561921	307934	서울 노원구
+Starbucks	c70	562017	292010	서울 은평구
+Starbucks	c70	562640	307237	서울 노원구
+Starbucks	c70	562944	305730	서울 노원구
+Starbucks	c70	563227	312253	경기 구리
+Starbucks	c70	563240	270087	경기 김포
+Starbucks	c70	563335	283145	경기 고양
+Starbucks	c70	563507	262762	경기 김포
+Starbucks	c70	563672	302320	서울 강북구
+Starbucks	c70	563687	287038	경기 고양
+Starbucks	c70	563815	302595	서울 강북구
+Starbucks	c70	564121	279094	경기 고양
+Starbucks	c70	564147	282948	경기 고양
+Starbucks	c70	564502	368218	강원 홍천
+Starbucks	c70	564832	306269	서울 노원구
+Starbucks	c70	564943	287673	경기 고양
+Starbucks	c70	564964	291454	서울 덕양구
+Starbucks	c70	565007	293628	서울 은평구
+Starbucks	c70	565041	311227	경기 남양주
+Starbucks	c70	565044	307597	서울 노원구
+Starbucks	c70	565068	265443	경기 김포
+Starbucks	c70	565090	301327	서울 도봉구
+Starbucks	c70	565155	306120	서울 노원구
+Starbucks	c70	565163	304687	서울 도봉구
+Starbucks	c70	565223	289596	경기 고양
+Starbucks	c70	565305	277719	경기 고양
+Starbucks	c70	565507	304993	서울 도봉구
+Starbucks	c70	565530	294791	서울 은평구
+Starbucks	c70	565674	306645	서울 노원구
+Starbucks	c70	565707	278807	경기 고양
+Starbucks	c70	565970	277026	경기 고양
+Starbucks	c70	566107	305810	서울 노원구
+Starbucks	c70	566116	304177	서울 도봉구
+Starbucks	c70	566410	301045	서울 강북구
+Starbucks	c70	566478	275684	경기 고양
+Starbucks	c70	566637	276679	경기 고양
+Starbucks	c70	566821	471044	강원 평창
+Starbucks	c70	566847	275120	경기 고양
+Starbucks	c70	566943	304606	서울 도봉구
+Starbucks	c70	567261	275665	경기 고양
+Starbucks	c70	567343	278696	경기 고양
+Starbucks	c70	567627	280593	경기 고양
+Starbucks	c70	567751	278248	경기 고양
+Starbucks	c70	567767	276784	경기 고양
+Starbucks	c70	567776	279614	경기 고양
+Starbucks	c70	567804	281206	경기 고양
+Starbucks	c70	568273	261932	경기 김포
+Starbucks	c70	569219	275687	경기 고양
+Starbucks	c70	569435	276272	경기 고양
+Starbucks	c70	569514	276452	경기 고양
+Starbucks	c70	569832	338503	경기 가평
+Starbucks	c70	569913	305454	서울 도봉구
+Starbucks	c70	570334	275957	경기 파주
+Starbucks	c70	570949	290547	경기 고양
+Starbucks	c70	571009	274538	경기 파주
+Starbucks	c70	571226	274453	경기 파주
+Starbucks	c70	572675	306388	경기 의정부
+Starbucks	c70	573270	304769	경기 의정부
+Starbucks	c70	573590	275984	경기 파주
+Starbucks	c70	574024	308570	경기 의정부
+Starbucks	c70	574272	249193	인천
+Starbucks	c70	574312	310246	경기 의정부
+Starbucks	c70	574434	309830	경기 의정부
+Starbucks	c70	574533	309381	경기 의정부
+Starbucks	c70	575224	276560	경기 파주
+Starbucks	c70	575546	259532	경기 김포
+Starbucks	c70	576322	322524	서울 용산구
+Starbucks	c70	576375	490017	강원 강릉
+Starbucks	c70	576995	489228	강원 강릉
+Starbucks	c70	577188	492283	강원 강릉
+Starbucks	c70	579602	312717	경기 포천
+Starbucks	c70	580341	307929	경기 양주
+Starbucks	c70	581602	298750	경기 양주
+Starbucks	c70	581862	309435	경기 양주
+Starbucks	c70	583959	305487	경기 양주
+Starbucks	c70	585639	373930	강원 춘천
+Starbucks	c70	588071	305544	경기 동두천
+Starbucks	c70	588117	483160	강원 강릉
+Starbucks	c70	588910	305699	경기 동두천
+Starbucks	c70	601203	306883	경기 연천
+Starbucks	c70	618980	458456	강원 속초
+Starbucks	c70	620249	458952	강원 속초
+Starbucks	c70	620915	458038	강원 속초
+Starbucks	c70	621169	449415	강원 고성
+Starbucks	c70	621355	457729	강원 속초
+Starbucks	c80	148767	248190	제주 서귀포
+Starbucks	c80	272466	370895	전남 여수
+Starbucks	c80	312287	291402	광주 남구
+Starbucks	c80	312551	291130	광주 남구
+Starbucks	c80	312578	289748	광주 남구
+Starbucks	c80	312686	287970	광주 서구
+Starbucks	c80	314259	293187	광주 동구
+Starbucks	c80	315289	502250	부산 부산진구
+Starbucks	c80	315514	505764	부산 부산진구
+Starbucks	c80	315817	505747	부산 부산진구
+Starbucks	c80	315858	285096	광주 서구
+Starbucks	c80	316883	513543	부산 해운대구
+Starbucks	c80	317853	455860	경남 창원
+Starbucks	c80	317864	289517	광주 북구
+Starbucks	c80	320552	289796	광주 북구
+Starbucks	c80	320716	286419	광주 북구
+Starbucks	c80	324011	465354	경남 창원
+Starbucks	c80	326152	452303	경남 창원
+Starbucks	c80	326401	508477	부산 금정구
+Starbucks	c80	331713	500150	경남 양산
+Starbucks	c80	352080	542866	울산 동구
+Starbucks	c80	382267	453373	대구 달서구
+Starbucks	c80	383204	475327	경북 경산
+Starbucks	c80	383699	475307	경북 경산
+Starbucks	c80	383973	470489	대구 수성구
+Starbucks	c80	384738	461257	대구 수성구
+Starbucks	c80	386724	459788	대구 중구
+Starbucks	c80	386890	472613	대구 동구
+Starbucks	c80	392206	463961	대구 동구
+Starbucks	c80	396437	540278	경북 포항
+Starbucks	c80	401757	536172	경북 포항
+Starbucks	c80	401815	534200	경북 포항
+Starbucks	c80	432047	340852	대전 중구
+Starbucks	c80	432789	342660	대전 중구
+Starbucks	c80	434641	338789	대전 서구
+Starbucks	c80	463422	350508	충북 청주
+Starbucks	c80	477657	244878	충남 서산
+Starbucks	c80	481243	310834	충남 천안
+Starbucks	c80	489117	263905	충남 당진
+Starbucks	c80	499083	291341	경기 평택
+Starbucks	c80	506600	306347	경기 평택
+Starbucks	c80	524583	305138	경기 수원
+Starbucks	c80	527124	312609	경기 용인
+Starbucks	c80	528753	305988	경기 수원
+Starbucks	c80	529258	312200	경기 용인
+Starbucks	c80	529883	297157	경기 수원
+Starbucks	c80	529886	306941	경기 수원
+Starbucks	c80	530516	310526	경기 용인
+Starbucks	c80	532442	312496	경기 용인
+Starbucks	c80	533125	310935	경기 용인
+Starbucks	c80	533598	309100	경기 용인
+Starbucks	c80	533862	310928	경기 용인
+Starbucks	c80	536944	273023	경기 시흥
+Starbucks	c80	537950	311417	경기 성남
+Starbucks	c80	538811	312309	경기 성남
+Starbucks	c80	538844	299841	경기 의왕
+Starbucks	c80	539461	264153	인천 연수구
+Starbucks	c80	539594	296510	경기 안양
+Starbucks	c80	539876	263625	인천 연수구
+Starbucks	c80	543104	290349	경기 안양
+Starbucks	c80	544336	315455	경기 성남
+Starbucks	c80	544428	314136	경기 성남
+Starbucks	c80	546262	303675	서울 서초구
+Starbucks	c80	547654	271018	인천 부평구
+Starbucks	c80	548831	275261	경기 부천
+Starbucks	c80	549144	272212	인천 부평구
+Starbucks	c80	549238	303083	서울 강남구
+Starbucks	c80	549359	306198	서울 강남구
+Starbucks	c80	550375	277412	경기 부천
+Starbucks	c80	550763	306062	서울 강남구
+Starbucks	c80	551072	306352	서울 강남구
+Starbucks	c80	551150	303215	서울 강남구
+Starbucks	c80	551446	289986	서울 영등포구
+Starbucks	c80	552652	291810	서울 영등포구
+Starbucks	c80	553468	313726	서울 강동구
+Starbucks	c80	553603	313306	서울 강동구
+Starbucks	c80	554064	307076	서울 광진구
+Starbucks	c80	554127	264707	인천 서구
+Starbucks	c80	554531	308724	서울 광진구
+Starbucks	c80	555712	286179	서울 강서구
+Starbucks	c80	556450	299024	서울 중구
+Starbucks	c80	559290	305274	서울 동대문구
+Starbucks	c80	559312	301840	서울 성북구
+Starbucks	c80	560058	314191	경기 구리
+Starbucks	c80	560400	299581	서울 성북구
+Starbucks	c80	562373	283430	경기 고양
+Starbucks	c80	565403	324289	경기 남양주
+Starbucks	c80	566292	330267	경기 남양주
+Starbucks	c80	573828	304636	경기 의정부
+Starbucks	c80	575493	489611	강원 강릉
+Starbucks	c80	576442	487717	강원 강릉
+Starbucks	c80	588000	372752	강원 춘천
+Starbucks	c80	589266	305347	경기 동두천
+Starbucks	c90	120671	228986	제주 서귀포
+Starbucks	c90	124830	256380	제주 서귀포
+Starbucks	c90	125113	241261	제주 서귀포
+Starbucks	c90	125498	241589	제주 서귀포
+Starbucks	c90	129185	228431	제주 서귀포
+Starbucks	c90	130625	231662	제주 서귀포
+Starbucks	c90	146285	293554	제주 서귀포
+Starbucks	c90	151239	248454	제주 여수
+Starbucks	c90	151333	252529	제주 서귀포
+Starbucks	c90	154248	266863	제주 서귀포
+Starbucks	c90	274625	367093	전남 여수
+Starbucks	c90	275979	366711	전남 여수
+Starbucks	c90	279694	243496	전남 목포
+Starbucks	c90	280395	241981	전남 목포
+Starbucks	c90	281032	246051	전남 무안
+Starbucks	c90	284353	470280	경남 거제
+Starbucks	c90	285478	442826	경남 통영
+Starbucks	c90	289078	462222	경남 거제
+Starbucks	c90	297196	352097	전남 순천
+Starbucks	c90	302255	278783	전남 나주
+Starbucks	c90	307717	501794	부산 서구
+Starbucks	c90	308115	408366	경남 사천
+Starbucks	c90	309830	503513	부산 중구
+Starbucks	c90	309898	502840	부산 중구
+Starbucks	c90	310104	480991	경남 창원
+Starbucks	c90	310362	502021	부산 중구
+Starbucks	c90	310514	503593	부산 중구
+Starbucks	c90	310644	496597	부산 사하구
+Starbucks	c90	311264	501675	부산 중구
+Starbucks	c90	311622	504173	부산 동구
+Starbucks	c90	313804	279144	광주 광산구
+Starbucks	c90	314136	510677	부산 수영구
+Starbucks	c90	314211	285768	광주 서구
+Starbucks	c90	314804	291746	광주 동구
+Starbucks	c90	315444	506356	부산 부산진구
+Starbucks	c90	315486	284892	광주 서구
+Starbucks	c90	315499	285445	광주 서구
+Starbucks	c90	315501	512084	부산 수영구
+Starbucks	c90	315645	514434	부산 해운대구
+Starbucks	c90	315783	518233	부산 해운대구
+Starbucks	c90	315913	288343	광주 서구
+Starbucks	c90	316180	506188	부산 부산진구
+Starbucks	c90	316257	281036	광주 광산구
+Starbucks	c90	316937	517613	부산 해운대구
+Starbucks	c90	317156	286623	광주 북구
+Starbucks	c90	317485	409290	경남 진주
+Starbucks	c90	317631	481286	경남 김해
+Starbucks	c90	317837	409368	경남 진주
+Starbucks	c90	317908	283013	광주 광산구
+Starbucks	c90	319040	282479	광주 광산구
+Starbucks	c90	319585	510696	부산 동래구
+Starbucks	c90	320383	511935	부산 해운대구
+Starbucks	c90	321466	284340	광주 광산구
+Starbucks	c90	321925	284242	광주 광산구
+Starbucks	c90	322450	468394	경남 창원
+Starbucks	c90	322848	487304	경남 김해
+Starbucks	c90	322940	486279	경남 김해
+Starbucks	c90	322987	468189	경남 창원
+Starbucks	c90	323212	508454	부산 금정구
+Starbucks	c90	323368	501319	부산 북구
+Starbucks	c90	324215	522015	부산
+Starbucks	c90	325533	486646	경남 김해
+Starbucks	c90	330886	500945	경남 양산
+Starbucks	c90	332117	517696	부산 해운대구
+Starbucks	c90	332872	501431	경남 양산
+Starbucks	c90	333676	502680	경남 양산
+Starbucks	c90	337607	515557	경남 양산
+Starbucks	c90	349963	542960	울산 동구
+Starbucks	c90	353103	533012	울산 남구
+Starbucks	c90	353218	529383	울산 남구
+Starbucks	c90	353718	531348	울산 남구
+Starbucks	c90	354050	533878	울산 남구
+Starbucks	c90	354243	526020	울산 남구
+Starbucks	c90	355326	532046	울산 중구
+Starbucks	c90	362744	544131	울산 북구
+Starbucks	c90	369341	445917	대구 대구
+Starbucks	c90	381348	314857	전북 전주
+Starbucks	c90	381559	310930	전북 전주
+Starbucks	c90	381975	314450	전북 전주
+Starbucks	c90	382746	473687	경북 경산
+Starbucks	c90	383767	459284	대구 남구
+Starbucks	c90	383909	462582	대구 수성구
+Starbucks	c90	384292	312681	전북 전주
+Starbucks	c90	384439	453666	대구 달서구
+Starbucks	c90	385077	452023	대구 달서구
+Starbucks	c90	385502	451026	대구 달서구
+Starbucks	c90	385576	449380	대구 달서구
+Starbucks	c90	385887	456164	대구 달서구
+Starbucks	c90	385914	462914	대구 수성구
+Starbucks	c90	386059	461797	대구 수성구
+Starbucks	c90	386077	462327	대구 수성구
+Starbucks	c90	386810	462704	대구 수성구
+Starbucks	c90	386843	459248	대구 중구
+Starbucks	c90	387783	462846	대구 동구
+Starbucks	c90	388011	465311	대구 동구
+Starbucks	c90	388747	459184	대구 북구
+Starbucks	c90	389233	460859	대구 북구
+Starbucks	c90	390561	461327	대구 북구
+Starbucks	c90	391544	261889	전북 군산
+Starbucks	c90	392677	454798	대구 북구
+Starbucks	c90	395808	297379	전북 익산
+Starbucks	c90	396422	271720	전북 군산
+Starbucks	c90	398781	463637	대구 동구
+Starbucks	c90	399179	539849	경북 포항
+Starbucks	c90	402528	533955	경북 포항
+Starbucks	c90	403870	536410	경북 포항
+Starbucks	c90	405493	537713	경북 포항
+Starbucks	c90	410166	438583	경북 구미
+Starbucks	c90	410783	441850	경북 구미
+Starbucks	c90	428838	324444	충남 계룡
+Starbucks	c90	429865	333802	대전 서구
+Starbucks	c90	430699	345628	대전 동구
+Starbucks	c90	431730	345346	대전 동구
+Starbucks	c90	434854	338371	대전 서구
+Starbucks	c90	435029	343662	대전 동구
+Starbucks	c90	435097	338952	대전 서구
+Starbucks	c90	435292	337774	대전 서구
+Starbucks	c90	435451	333954	대전 유성구
+Starbucks	c90	435764	336299	대전 서구
+Starbucks	c90	435820	338998	대전 서구
+Starbucks	c90	436757	338206	대전 서구
+Starbucks	c90	437344	331952	대전 유성구
+Starbucks	c90	437484	338342	대전 유성구
+Starbucks	c90	442509	338963	대전 유성구
+Starbucks	c90	444875	341973	대전 대덕구
+Starbucks	c90	448656	325094	세종 공주
+Starbucks	c90	456632	473112	경북 안동
+Starbucks	c90	462524	342955	충북 청주
+Starbucks	c90	462979	333333	충북 청주
+Starbucks	c90	463434	349088	충북 청주
+Starbucks	c90	463535	348601	충북 청주
+Starbucks	c90	464162	342818	충북 청주
+Starbucks	c90	464381	342712	충북 청주
+Starbucks	c90	471271	342751	충북 청주
+Starbucks	c90	478901	357893	충북 증평
+Starbucks	c90	481930	315772	충남 천안
+Starbucks	c90	482538	314035	충남 천안
+Starbucks	c90	483391	313496	충남 천안
+Starbucks	c90	494750	302530	경기 평택
+Starbucks	c90	499150	308551	경기 평택
+Starbucks	c90	508309	303412	경기 평택
+Starbucks	c90	514268	307682	경기 오산
+Starbucks	c90	514371	421320	충북 제천
+Starbucks	c90	520169	307293	경기 화성
+Starbucks	c90	521193	305366	경기 화성
+Starbucks	c90	521453	307948	경기 화성
+Starbucks	c90	523428	306303	경기 수원
+Starbucks	c90	523474	320297	경기 용인
+Starbucks	c90	524243	361231	경기 여주
+Starbucks	c90	524794	307674	경기 수원
+Starbucks	c90	525017	302120	경기 수원
+Starbucks	c90	525233	348981	경기 이천
+Starbucks	c90	526707	307487	경기 수원
+Starbucks	c90	526736	300265	경기 수원
+Starbucks	c90	526794	302794	경기 수원
+Starbucks	c90	527052	302757	경기 수원
+Starbucks	c90	527106	303520	경기 수원
+Starbucks	c90	527485	311655	경기 용인
+Starbucks	c90	527806	344635	경기 이천
+Starbucks	c90	527970	304336	경기 수원
+Starbucks	c90	529034	304960	경기 수원
+Starbucks	c90	529188	306717	경기 수원
+Starbucks	c90	529475	320327	경기 용인
+Starbucks	c90	529644	304747	경기 수원
+Starbucks	c90	529739	298270	경기 수원
+Starbucks	c90	530307	281198	경기 안산
+Starbucks	c90	531407	307916	경기 용인
+Starbucks	c90	531871	283762	경기 안산
+Starbucks	c90	531892	283424	경기 안산
+Starbucks	c90	531977	308332	경기 용인
+Starbucks	c90	532553	310983	경기 용인
+Starbucks	c90	533146	312476	경기 용인
+Starbucks	c90	534385	393111	강원 원주
+Starbucks	c90	534465	273739	경기 시흥
+Starbucks	c90	536047	293156	경기 군포
+Starbucks	c90	536674	310666	경기 성남
+Starbucks	c90	537189	310703	경기 성남
+Starbucks	c90	537932	273579	경기 시흥
+Starbucks	c90	538458	264119	인천 연수구
+Starbucks	c90	538597	312397	경기 성남
+Starbucks	c90	539228	295653	경기 안양
+Starbucks	c90	539610	298439	경기 안양
+Starbucks	c90	539665	265172	인천 연수구
+Starbucks	c90	539735	311134	경기 성남
+Starbucks	c90	540028	292221	경기 안양
+Starbucks	c90	540445	268132	인천 연수구
+Starbucks	c90	540981	326019	경기 광주
+Starbucks	c90	541078	312966	경기 성남
+Starbucks	c90	541672	288200	경기 광명
+Starbucks	c90	542820	299096	경기 과천
+Starbucks	c90	543483	287927	경기 광명
+Starbucks	c90	544264	270844	인천 남동구
+Starbucks	c90	544400	279092	경기 시흥
+Starbucks	c90	544644	270122	인천 남동구
+Starbucks	c90	544866	288397	경기 광명
+Starbucks	c90	544943	244997	인천 중구
+Starbucks	c90	546258	288058	서울 금천구
+Starbucks	c90	546587	243258	인천 중구
+Starbucks	c90	547617	296507	서울 관악구
+Starbucks	c90	547717	288386	서울 금천구
+Starbucks	c90	547848	298135	서울 서초구
+Starbucks	c90	548059	301240	서울 서초구
+Starbucks	c90	548163	289321	서울 구로구
+Starbucks	c90	548303	265984	인천 서구
+Starbucks	c90	548316	289887	서울 구로구
+Starbucks	c90	548350	280928	경기 부천
+Starbucks	c90	548376	303479	서울 서초구
+Starbucks	c90	548408	293026	서울 관악구
+Starbucks	c90	548570	289564	서울 구로구
+Starbucks	c90	548592	302151	서울 서초구
+Starbucks	c90	548959	256145	인천 중구
+Starbucks	c90	549154	272446	인천 부평구
+Starbucks	c90	549220	303939	서울 강남구
+Starbucks	c90	549234	301422	서울 서초구
+Starbucks	c90	549404	249277	인천 중구
+Starbucks	c90	549484	311883	서울 송파구
+Starbucks	c90	549618	284485	서울 구로구
+Starbucks	c90	549700	348176	경기 양평
+Starbucks	c90	549800	277702	경기 부천
+Starbucks	c90	549923	299854	서울 서초구
+Starbucks	c90	550010	302555	서울 강남구
+Starbucks	c90	550011	274445	인천 원미구
+Starbucks	c90	550162	301154	서울 서초구
+Starbucks	c90	550234	304080	서울 강남구
+Starbucks	c90	550426	300444	서울 서초구
+Starbucks	c90	550499	304676	서울 강남구
+Starbucks	c90	550524	275237	경기 부천
+Starbucks	c90	550528	302369	서울 강남구
+Starbucks	c90	550577	305801	서울 강남구
+Starbucks	c90	550852	312667	서울 송파구
+Starbucks	c90	550853	301193	서울 서초구
+Starbucks	c90	550995	306021	서울 강남구
+Starbucks	c90	551019	302225	서울 강남구
+Starbucks	c90	551053	307906	서울 송파구
+Starbucks	c90	551073	304456	서울 강남구
+Starbucks	c90	551160	302068	서울 강남구
+Starbucks	c90	551395	310699	서울 송파구
+Starbucks	c90	551459	310274	서울 송파구
+Starbucks	c90	551462	303077	서울 강남구
+Starbucks	c90	551535	309937	서울 송파구
+Starbucks	c90	551728	290353	서울 영등포구
+Starbucks	c90	551731	302340	서울 강남구
+Starbucks	c90	551820	293123	서울 영등포구
+Starbucks	c90	551864	297730	서울 용산구
+Starbucks	c90	551880	273211	인천 부평구
+Starbucks	c90	551946	304954	서울 강남구
+Starbucks	c90	552025	292636	서울 영등포구
+Starbucks	c90	552191	302264	서울 강남구
+Starbucks	c90	552386	304686	서울 강남구
+Starbucks	c90	552401	302789	서울 강남구
+Starbucks	c90	552437	305158	서울 강남구
+Starbucks	c90	552577	287027	서울 양천구
+Starbucks	c90	552659	304057	서울 강남구
+Starbucks	c90	552676	303474	서울 강남구
+Starbucks	c90	552759	296540	서울 용산구
+Starbucks	c90	552888	287357	서울 양천구
+Starbucks	c90	552896	299180	서울 용산구
+Starbucks	c90	552928	312385	서울 송파구
+Starbucks	c90	552952	283237	서울 양천구
+Starbucks	c90	553229	284609	서울 강서구
+Starbucks	c90	553234	264730	인천 서구
+Starbucks	c90	553478	301091	서울 용산구
+Starbucks	c90	553712	308258	서울 광진구
+Starbucks	c90	553870	314004	서울 강동구
+Starbucks	c90	553891	312521	서울 강동구
+Starbucks	c90	553981	273498	인천 계양구
+Starbucks	c90	554147	294883	서울 마포구
+Starbucks	c90	554415	297192	서울 용산구
+Starbucks	c90	554493	322441	경기 하남
+Starbucks	c90	554543	314322	서울 강동구
+Starbucks	c90	555018	292319	서울 마포구
+Starbucks	c90	555058	308993	서울 광진구
+Starbucks	c90	555120	298814	서울 중구
+Starbucks	c90	555164	297263	서울 중구
+Starbucks	c90	555338	291856	서울 마포구
+Starbucks	c90	555467	292030	서울 마포구
+Starbucks	c90	555494	296847	서울 중구
+Starbucks	c90	555574	291071	서울 마포구
+Starbucks	c90	555648	293713	서울 마포구
+Starbucks	c90	555718	297354	서울 중구
+Starbucks	c90	555754	292512	서울 마포구
+Starbucks	c90	555808	284043	서울 강서구
+Starbucks	c90	555844	294595	서울 마포구
+Starbucks	c90	556080	298309	서울 중구
+Starbucks	c90	556129	299299	서울 중구
+Starbucks	c90	556146	294112	서울 서대문구
+Starbucks	c90	556163	294737	서울 서대문구
+Starbucks	c90	556199	298583	서울 중구
+Starbucks	c90	556214	303794	서울 성동구
+Starbucks	c90	556515	300739	서울 중구
+Starbucks	c90	556525	297872	서울 중구
+Starbucks	c90	556701	319035	경기 하남
+Starbucks	c90	556738	300904	서울 중구
+Starbucks	c90	556814	282616	서울 강서구
+Starbucks	c90	557024	293385	서울 서대문구
+Starbucks	c90	557120	297635	서울 종로구
+Starbucks	c90	557143	299812	서울 종로구
+Starbucks	c90	557433	281641	서울 강서구
+Starbucks	c90	557610	288912	서울 마포구
+Starbucks	c90	557764	289066	서울 마포구
+Starbucks	c90	557958	308795	서울 중랑구
+Starbucks	c90	558154	300234	서울 종로구
+Starbucks	c90	558389	302969	서울 성북구
+Starbucks	c90	558898	300491	서울 종로구
+Starbucks	c90	559194	303606	서울 성북구
+Starbucks	c90	559336	267547	인천 서구
+Starbucks	c90	559613	306077	서울 동대문구
+Starbucks	c90	559981	272043	인천 서구
+Starbucks	c90	560039	292027	서울 은평구
+Starbucks	c90	560109	303377	서울 성북구
+Starbucks	c90	560568	313933	경기 구리
+Starbucks	c90	560611	296722	서울 종로구
+Starbucks	c90	560934	293039	서울 은평구
+Starbucks	c90	561246	334181	경기 양평
+Starbucks	c90	561400	283433	경기 고양
+Starbucks	c90	561814	292039	서울 은평구
+Starbucks	c90	562315	306070	서울 노원구
+Starbucks	c90	562474	269674	경기 김포
+Starbucks	c90	562752	306144	서울 노원구
+Starbucks	c90	563384	311614	경기 구리
+Starbucks	c90	563443	291885	서울 은평구
+Starbucks	c90	564399	278618	경기 고양
+Starbucks	c90	564412	262837	경기 김포
+Starbucks	c90	564532	303312	서울 도봉구
+Starbucks	c90	564697	289552	경기 고양
+Starbucks	c90	564777	323473	경기 남양주
+Starbucks	c90	564783	312340	경기 남양주
+Starbucks	c90	565399	305776	서울 노원구
+Starbucks	c90	565438	268401	경기 김포
+Starbucks	c90	565441	277331	경기 고양
+Starbucks	c90	565473	305998	서울 노원구
+Starbucks	c90	565665	277259	경기 고양
+Starbucks	c90	565813	283763	경기 고양
+Starbucks	c90	566210	280090	경기 고양
+Starbucks	c90	566224	274398	경기 고양
+Starbucks	c90	566381	289120	경기 고양
+Starbucks	c90	566985	276273	경기 고양
+Starbucks	c90	567536	274819	경기 고양
+Starbucks	c90	571160	318576	경기 남양주
+Starbucks	c90	571220	275957	경기 파주
+Starbucks	c90	573057	308431	경기 의정부
+Starbucks	c90	573305	303889	경기 의정부
+Starbucks	c90	575285	307047	경기 의정부
+Starbucks	c90	575848	304024	경기 의정부
+Starbucks	c90	576391	277426	경기 파주
+Starbucks	c90	576898	269633	경기 파주
+Starbucks	c90	577137	494875	강원 강릉
+Starbucks	c90	586358	371918	강원 춘천
+Starbucks	c90	587273	374506	강원 춘천
+Starbucks	c90	587936	375063	강원 춘천
+Starbucks	c90	588841	377594	강원 춘천
+Starbucks	c90	621055	452862	강원 속초
+Starbucks	f90	289383	469183	경남 거제
+Starbucks	f90	579078	307275	경기 양주
+Starbucks	s70	384481	463903	대구 수성구
+Starbucks Anguk	c80	557735	298567	서울 종로구
+Starbucks Camp Casey	c90	592027	305967	경기 동두천
+Starbucks Itaewon Station	c80	553432	299482	서울 용산구
+Starbucks Jang Chung Lounge	c70	558743	299873	서울 종로구
+Starbucks Korea	c70	550864	288921	서울 구로구
+Starbucks Korea	c80	288715	441805	경남 통영
+Starbucks Korea	c80	553408	298949	서울 용산구
+Starbucks Korea	c90	148590	249067	제주 청주
+Starbucks Korea	c90	276040	366200	전남 여수
+Starbucks Mokdong Hyperion	c80	552489	287015	서울 양천구
+Starbucks R	c95	557424	297352	서울 종로구
+Starbucks Reserve	c70	130593	231694	제주 서귀포
+Starbucks Reserve	c70	143534	273125	제주
+Starbucks Reserve	c70	315278	505958	부산 부산진구
+Starbucks Reserve	c70	321099	500825	부산 북구
+Starbucks Reserve	c70	322020	458207	경남 창원
+Starbucks Reserve	c70	335896	535924	울산
+Starbucks Reserve	c70	385781	462536	대구 수성구
+Starbucks Reserve	c70	432787	342629	대전 중구
+Starbucks Reserve	c70	499392	314661	경기 평택
+Starbucks Reserve	c70	525925	303098	경기 수원
+Starbucks Reserve	c70	526588	300009	경기 수원
+Starbucks Reserve	c70	538054	265916	인천 연수구
+Starbucks Reserve	c70	538447	312318	경기 성남
+Starbucks Reserve	c70	539730	311298	경기 성남
+Starbucks Reserve	c70	540133	292267	경기 안양
+Starbucks Reserve	c70	547623	298133	서울 관악구
+Starbucks Reserve	c70	547928	295268	서울 관악구
+Starbucks Reserve	c70	548016	314853	서울 송파구
+Starbucks Reserve	c70	548518	303649	서울 강남구
+Starbucks Reserve	c70	549176	292313	서울 동작구
+Starbucks Reserve	c70	550360	277328	경기 부천
+Starbucks Reserve	c70	550742	302306	서울 강남구
+Starbucks Reserve	c70	551552	309895	서울 송파구
+Starbucks Reserve	c70	551956	303629	서울 강남구
+Starbucks Reserve	c70	552536	304152	서울 강남구
+Starbucks Reserve	c70	552537	292853	서울 영등포구
+Starbucks Reserve	c70	552558	303777	서울 강남구
+Starbucks Reserve	c70	552658	291836	서울 영등포구
+Starbucks Reserve	c70	552737	303319	서울 강남구
+Starbucks Reserve	c70	552743	296577	서울 용산구
+Starbucks Reserve	c70	552934	292539	서울 영등포구
+Starbucks Reserve	c70	553490	301067	서울 용산구
+Starbucks Reserve	c70	554755	295347	서울 마포구
+Starbucks Reserve	c70	555063	291370	서울 마포구
+Starbucks Reserve	c70	556069	283383	서울 강서구
+Starbucks Reserve	c70	556108	300743	서울 중구
+Starbucks Reserve	c70	556616	298310	서울 중구
+Starbucks Reserve	c70	556712	322842	경기 남양주
+Starbucks Reserve	c70	557078	298341	서울 종로구
+Starbucks Reserve	c70	558091	289189	서울 마포구
+Starbucks Reserve	c80	553778	312735	서울 강동구
+Starbucks Reserve	c90	381837	453645	대구 달서구
+Starbucks Reserve	c90	524529	306190	경기 수원
+Starbucks Sinsa Garosugil Branch	c50	551842	302301	서울 강남구
+Starbucks Yongsan	c50	553809	298080	서울 용산구
+Starbucks 분당아름마을점	c70	540544	312269	경기 성남
+Starbucks 영도청학DT점	c70	309388	506515	부산 영도구
+Starbucks 충주성서점	c70	497061	393269	충북 충주
+Starbucks, Olympic Park, Seoul	c80	552230	311637	서울 송파구
+Starfield Coex Mall,.seoul	m70	555945	319765	경기 하남
+Starfield MARKET	m70	566160	274493	경기 고양
+Starfield Market	m70	383491	472060	대구 수성구
+Starfield Suwon	m70	528790	299216	경기 수원
+Starfish Swim School	s50	385928	464497	대구 수성구
+Starhostel Seoul	h72	557850	302245	서울 종로구
+Starlight Hotel	h70	551848	290812	서울 영등포구
+Starpark	s70	567065	311835	경기 남양주
+Starpark 하늘공원	s50	536107	310544	경기 성남
+Starria Hostel	h90	555856	298605	서울 중구
+Starry Night	c80	567496	277769	경기 고양
+Start Coffee	c60	377458	549450	경북 경주
+Start House	f70	566706	368607	강원 홍천
+Start of Myeondong Shopping Street	m70	556418	298611	서울 중구
+Starus	f70	555229	285184	서울 강서구
+Stater 감남역점	f80	550293	302685	서울 강남구
+Station Bar	f70	499210	311301	경기 평택
+Statue of Admiral Yi Sun-sin	s80	557101	297694	서울 종로구
+Statue of Brothers	s50	553508	297617	서울 용산구
+Statue of Gangnam Style	s60	551222	306068	서울 강남구
+Statue of King Sejong the Great	s90	557284	297688	서울 종로구
+Stay	c7x	399715	440153	경북 칠곡
+Stay	f7x	546776	516851	강원 삼척
+Stay 201	h40	513010	420846	충북 제천
+Stay 256	h80	558307	298105	서울 종로구
+Stay 7 Residence Suwon	h70	526208	303110	경기 수원
+Stay Aall Seoul	h70	555324	297464	서울 중구
+Stay Alive Coffee	c90	558581	321178	경기 남양주
+Stay Awhile	c70	554597	308851	서울 광진구
+Stay Birthday Cafe	c70	554024	306009	서울 성동구
+Stay Bread	f70	527483	311679	경기 용인
+Stay By Leblossom	h50	554495	298991	서울 용산구
+Stay Calm Cafe	c70	280540	469433	경남 거제
+Stay Classy	c70	396577	491639	경북 영천
+Stay Coffee	c80	383307	461065	대구 수성구
+Stay Coffee and Bar	c80	556112	283934	서울 강서구
+Stay DalRing	h70	154555	279630	제주
+Stay Dearmoon	h70	309805	503112	부산 중구
+Stay Dooroo	h70	294699	349046	전남 순천
+Stay For U	h50	556587	301641	서울 중구
+Stay For U Hongdae	h80	555956	292787	서울 마포구
+Stay Gangnam	h70	551774	301834	서울 서초구
+Stay Hansowon	h90	556119	292821	서울 서대문구
+Stay High Residence	s40	555667	292311	서울 마포구
+Stay Hostel, Sokcho	h80	620714	459357	강원 속초
+Stay Inn Hotel	h70	402503	536774	경북 포항
+Stay Khaki	h60	553398	299993	서울 용산구
+Stay Lost	m70	556580	299084	서울 중구
+Stay Mallae	h60	571449	349799	경기 가평
+Stay Motel	h70	309668	502143	부산 중구
+Stay Ohana Jongno	h70	556947	298475	서울 중구
+Stay On	f80	564761	268337	경기 김포
+Stay Orosy	c90	619483	454133	강원 속초
+Stay PLAN B	h70	555430	293542	서울 마포구
+Stay Permeate	h50	132292	216909	제주
+Stay Salty	c60	155498	279765	제주
+Stay See	f60	570935	270460	경기 파주
+Stay Tempo	c70	559193	305456	서울 동대문구
+Stay Warm	f80	386563	461190	대구 중구
+Stay With Coffee	c80	145817	245589	제주
+Stay here, today	f80	322922	508715	부산 금정구
+Stay lazy	f60	548203	297544	서울 서초구
+Stay lazy	f60	551483	301598	서울 강남구
+Stay on coffee	f80	434619	338868	대전 서구
+Stay, on	h50	556193	300497	서울 중구
+Stay-G lobby Pool Villa cafe	c70	625656	456063	강원 고성
+Stay1538 평창	h70	566125	467223	강원 평창
+Stay52	h50	380105	526237	경북 경주
+Stay550	c70	383646	520907	경북 경주
+Stay7 Hotel	h50	315985	515771	부산 해운대구
+Stay7 Myeongdong	h90	556241	298579	서울 중구
+StayD	h6x	637492	450533	강원 고성
+StayNamhae	h80	288055	402538	남해
+Staybhotel	h90	556329	299274	서울 중구
+Staycation	c70	302425	277905	전남 나주
+Staymoire	h50	557659	299128	서울 종로구
+Staymoor	h70	135151	276381	제주 서귀포
+Staymore	c60	553818	300255	서울 용산구
+Stayslow	c70	556902	292891	서울 마포구
+Staz Hotel Dongtan	h90	521817	307890	경기 화성
+Steadfast coffee and works	c70	538933	309217	경기 성남
+Steadilycoffee	c80	573921	487850	강원 강릉
+Steady Coffee	c70	447066	328512	세종 연기
+Steak 1st Avenue	f60	546287	268079	인천 미추홀구
+Steak Box	f50	561361	315411	경기 남양주
+Steak House	f92	148588	248101	제주 서귀포
+Steak House	f94	553947	299792	서울 용산구
+Steak Rave	f80	574176	305005	경기 의정부
+Steak Us	f60	555839	284237	서울 강서구
+Steak Zone	f70	521171	309061	경기 화성
+Steak by Angus Restaurant	f80	553897	294428	서울 마포구
+Steak'n	f70	555553	292363	서울 마포구
+Steaking	f70	575405	489616	강원 강릉
+Steakist스테이키스트	f90	556473	292265	서울 마포구
+Steakoutbistro	f70	550425	302206	서울 서초구
+Stealer	f70	526423	303137	경기 수원
+Steam Bello	f70	552635	303753	서울 강남구
+Steamers Coffeebar	f90	552813	291985	서울 영등포구
+Steamers Coffeefactory	f90	552209	301982	서울 강남구
+Steamers Factory Shop	f80	370455	357893	서울 중구
+Steel As Ever	c70	554692	292787	서울 마포구
+Steff Hotdog	f70	570202	354635	경기 가평
+Steff Hotdog 안동휴게소 춘천	f60	455351	464468	경북 안동
+Steffy Forrester	s50	561988	292105	서울 은평구
+Steiff Cafe	c70	556374	300075	서울 중구
+Stein Und Baum	f70	554348	298803	서울 용산구
+Stele of State Preceptor Jingak	s70	528680	301874	경기 수원
+Stella Tteokbokki	f70	516956	306544	경기 오산
+Stellamaris	h90	547695	260045	인천 중구
+Stellar Hotel	h70	549172	258087	인천 중구
+Stellaria Gift Shop	m70	315514	506487	부산 부산진구
+Stellavida-스텔라비다	s60	505389	304145	경기 평택
+Stem Coffee	c70	398519	311701	전북 완주
+Stem Coffee	c72	549560	301791	서울 서초구
+Stem Coffee	c80	556813	289902	서울 마포구
+Step Inn Myeongdong	h90	556409	298536	서울 중구
+Stepost	c90	554499	304882	서울 성동구
+Stereobooks	m82	317960	507600	부산 부산진구
+Stereobooks	m82	319199	510296	부산 동래구
+Stereophonic Sound	c70	555258	292361	서울 마포구
+Stereotype Lounge and Pub	f50	383180	462228	대구 수성구
+Stereotype Of Busan	f70	315487	506466	부산 부산진구
+Stetch	f80	554286	305597	서울 성동구
+Steve	c92	552269	304200	서울 강남구
+Steve Sherk Photography	s70	549813	302769	서울 강남구
+Stick With Me	f70	552836	303666	서울 강남구
+Sticky Floor	c70	554980	300774	서울 중구
+Sticky Ricky's Ice Cream	f80	554579	297413	서울 용산구
+Still Books	m72	555741	297742	서울 중구
+Still Hungry 스틸헝그리	f50	552290	302915	서울 강남구
+Still in the mood	f70	384424	462083	대구 수성구
+Stillhouse	f70	550855	287974	서울 구로구
+Stitch Coffee Roasters	c90	532188	309827	경기 용인
+Stock	c9x	555957	316979	서울 강동구
+Stockholm Salad	f70	555039	291376	서울 마포구
+Stockin Nette	c70	556757	292922	서울 마포구
+Stoked and Stoned	m90	553305	300593	서울 용산구
+Stone	c70	366490	423492	경북 고령
+Stone Age	f70	128011	227628	제주 서귀포
+Stone Creek	c70	537060	379636	강원 원주
+Stone Falls	c70	402116	367866	서울 강남구
+Stone Gangneung	f80	575209	489642	강원 강릉
+Stone Hill	c90	289201	465559	경남 거제
+Stone Hill	h90	550005	348672	경기 양평
+Stone Like Yellow	c70	548223	303902	서울 강남구
+Stone Market	m50	556436	300249	서울 중구
+Stone Valley	f50	553167	322938	경기 하남
+Stone+Water	c90	551314	311980	서울 송파구
+Stonebon Bakeshop	f80	444710	342202	대전 대덕구
+Stonecoffee	f6x	563524	301816	서울 강북구
+Stonecoffeebar	c70	528850	314268	경기 용인
+Stoneislandtaphouse	m90	149246	249331	제주 가시버
+Stop Over	m80	549534	302792	서울 강남구
+Storage Book & Film	m90	554470	298314	서울 용산구
+Storant	c80	434640	340099	대전 유성구
+Story	f7x	315507	465827	경남 창원
+Story Cafe	c80	549060	292583	서울 관악구
+Story cafe	c80	556652	318570	경기 하남
+StoryGuesthouse	h50	316246	516526	부산 해운대구
+StoryVille	h70	124068	253164	제주 서귀포
+Storytown English Cafe	c50	537214	279757	경기 시흥
+Storyway김밥.호두과자	f70	311529	504215	부산 동구
+Stove Kitchen 9505	f80	565759	312691	경기 남양주
+Str.eat	f70	539318	311221	경기 성남
+StrEAT	f70	556392	280296	서울 강서구
+StrEAT	f72	546968	243492	인천 중구
+Strada 146	c60	552902	289934	서울 영등포구
+Strada Roasters	c72	553709	296990	서울 용산구
+Strada Roasters	c72	554585	295492	서울 마포구
+Straitgatejeju	f80	124630	256310	제주 서귀포
+Strava Coffee	c50	556119	304090	서울 성동구
+Strawbeige	f70	384628	456637	대구 남구
+Strawberry Plantation	s50	427105	309272	논산
+Strawberry32	f70	554686	304623	서울 성동구
+Strawberrymoon	f90	383329	472547	경북 경산
+Streat	f90	549431	303027	서울 강남구
+Street 767	f70	549400	298493	서울 서초구
+Street Churros	c70	556375	280353	서울 강서구
+Street Churros	f60	551348	310422	서울 송파구
+Street Churros	f70	526465	299825	경기 수원
+Street Churros	f70	551708	290335	서울 영등포구
+Street Churros	f70	556138	303830	서울 성동구
+Street Churros	f70	570208	354699	경기 가평
+Street Coffee	c63	555949	298040	서울 중구
+Street Coffee	c73	556084	300106	서울 중구
+Street Coffee	c73	556354	297298	서울 중구
+Street Pancake Cafe	c70	549130	308039	서울 강남구
+Street Pub Duo House	f80	556823	282594	서울 강서구
+Street coffee	c50	564450	311032	경기 구리
+Street27	f90	315500	512025	부산 수영구
+Street36	c70	528011	318629	경기 용인
+Street555	c50	546712	313906	경기 성남
+Street760 cafe	c60	312508	275764	광주 광산구
+Strength Coffee	c70	556303	296832	서울 서대문구
+Strength Jongno	c70	556977	298834	서울 중구
+Stretto	c82	554884	295513	서울 마포구
+Stretto di Myeongnyang	s70	256833	230778	전남 진도
+Strix Aluco	f90	532118	310981	경기 용인
+Stroll Seoul	h70	557326	301865	서울 종로구
+Stronghold 스트롱홀드 테크놀로지	c60	560657	284374	경기 고양
+Strut Coffee	c70	322977	491493	경남 김해
+Strutcoffee	c70	315408	506693	부산 부산진구
+Stubborn Hotel	h90	277764	464371	경남 거제
+Student Hall Cafeteria	f80	529440	297379	경기 수원
+Studio	s80	564754	342356	경기 양평
+Studio 41	h80	556148	292151	서울 마포구
+Studio Aube	s70	555564	291735	서울 마포구
+Studio Bis	h70	315528	506284	부산 부산진구
+Studio Concrete	s80	554230	300249	서울 용산구
+Studio DIOIO	s80	556555	292265	서울 마포구
+Studio DSP Gallery	s50	317960	507600	부산 부산진구
+Studio Dia	s70	371325	323785	서울 강남구
+Studio Ease	s70	316081	517378	부산 해운대구
+Studio Epic Live Post	s70	551483	301598	서울 강남구
+Studio Epic Live Post	s70	554708	291449	서울 마포구
+Studio INGAM 유적 박물관	s50	357444	519001	울산
+Studio Kleur	m80	550788	272395	인천 부평구
+Studio M cafe	c70	567604	305606	서울 노원구
+Studio Mai	s60	555386	292944	서울 마포구
+Studio PLOT	s80	553849	305218	서울 성동구
+Studio Purefive	s70	315885	506618	부산 진구
+Studio Sorra	c80	554810	297794	서울 용산구
+Studio Taste Seoul	m80	556175	297887	서울 중구
+Studio Tong	h60	557187	301603	서울 종로구
+Studio Toro	s70	531466	323567	경기 용인
+Studio curve 스튜디오커브	c60	554890	292021	서울 마포구
+Studio litelim	s60	572171	268916	경기 파주
+Studio moon	s70	435166	337645	대전 서구
+Studio musee	m50	555495	291692	서울 마포구
+Studio ookii	f80	555718	293107	서울 마포구
+Studio 비밀의 정원	s60	556719	306680	서울 동대문구
+Studio 유럽	m60	386026	459873	대구 중구
+Studio.Damda	s70	551186	310827	서울 송파구
+Studio79	s60	553404	299106	서울 용산구
+StudioMonkey	s80	548124	301209	서울 서초구
+StudioTheBox	s70	559466	301615	서울 성북구
+Studiokula	s70	553987	296538	서울 용산구
+Study Cafe Sinchon	c90	555718	293668	서울 서대문구
+Studybox첨단점	s60	320743	285957	광주 광산구
+Stun Hous	c70	554542	297264	서울 용산구
+Stunning Coffee Roasters	c70	549722	301845	서울 서초구
+Style Coffee	c70	550769	305389	서울 강남구
+Style Jieum	m60	551925	302125	서울 강남구
+Style Lab	m50	478255	300100	충남 아산
+StyleVegan	f80	551873	304005	서울 강남구
+Stylish M Hotel	h70	556178	307130	서울 동대문구
+Suji-gu Office Station	t70	532283	309541	경기 용인
+Sun actors studio	s80	548418	299544	서울 서초구
+Sunae Station	t70	537855	311428	경기 성남
+Suncheon Station	t70	294640	350201	전남 순천
+Sungkyunkwan University Station	t80	530028	297223	경기 수원
+Supermarket White Burger Stand	f80	139619	226359	제주
+Surisan Station	t70	535018	292545	경기 군포
+Suseong District Stadium Station	s70	385239	462505	대구 수성구
+Suwon Station	s60	485156	344516	충북 진천
+Suwon World Cup Stadium	s90	528647	303682	경기 수원
+Sweet Step	c70	407889	540105	경북 포항
+TIME CH@AMBER by STEM COFFEE	c70	572839	276505	경기 파주
+TYCHE STAY 티케스테이	h70	553373	295055	서울 용산구
+Table Star	f60	551123	305889	서울 강남구
+Table Star	f70	552014	302337	서울 강남구
+Taco Stand	f90	554144	298730	서울 용산구
+Taejeon Station	t70	391970	454701	대구 북구
+Take a Step	c70	538415	311134	경기 성남
+Tap Station 탭스테이션	f70	315392	505798	부산 부산진구
+Taurus Steakhouse	f60	309918	502981	부산 중구
+Tbh Department Store In Seoul	m70	554100	306111	서울 성동구
+Tea House Whitebirch Story	c70	557848	298175	서울 종로구
+Tea Story	c70	544879	245267	인천 중구
+Terie’s flower studio	m60	557476	298092	서울 종로구
+Thai Story	f90	555842	294553	서울 서대문구
+The Beer Store	f50	553941	298747	서울 용산구
+The Biscuit Studio & Cafe	c80	541182	291153	경기 안양
+The First Stay Hotel	h90	555964	283623	서울 강서구
+The Grill&Stew	f60	579087	352560	강원 춘천
+The Ocean Hill Stay	h70	123670	230894	제주 서귀포
+The Old Stand	f60	553485	299287	서울 용산구
+The Pizza Stand	f72	551001	302291	서울 강남구
+The Plant Station	c70	571708	269440	경기 파주
+The Sharp Centum Star	s70	317776	512447	부산 해운대구
+The Stage	m70	556949	298243	서울 중구
+The Standard	c70	553992	305048	서울 성동구
+The Star	f80	315145	506068	부산 부산진구
+The Star Busan Premium Buffet	f50	320729	506920	부산 동래구
+The Star Thai Club	f80	322943	488377	경남 김해
+The Station	f80	348092	541614	울산 동구
+The Stay Classic Hotel Myeongdong	h70	556137	297855	서울 중구
+The Stay Healing Park	h82	566310	352232	경기 가평
+The Stay Hotel	h70	556154	298663	서울 중구
+The Stay Korea	h70	556892	298718	서울 중구
+The Steak House	f90	552478	292537	서울 영등포구
+The Storage	c80	556056	304681	서울 성동구
+The Story	c7x	412436	438271	경북 구미
+The Story	f72	556389	292451	서울 마포구
+The Story of Alice	c90	547510	287054	서울 금천구
+The Story of Alice	s90	463887	342220	충북 청주
+The Street Pub&Lounge	m50	307705	407842	경남 사천
+The premium study cafe whitepencil	c80	315756	505611	부산 부산진구
+The 행복한 Stage	s60	530170	281352	경기 안산
+Third Coffee Stand	c80	386629	459718	대구 중구
+Three 7 Stay Hotel 1층 레스토랑	h70	552841	292017	서울 영등포구
+Three Stooges Bar	f80	496128	304580	경기 평택
+Tokyo Steak	f50	555108	298844	서울 중구
+Tokyo Steak	f60	481772	315560	충남 천안
+Tokyo Steak	f70	353695	533088	울산 남구
+Toyoko Inn Busan Jungang Station	h90	310908	503666	부산 중구
+Tre Stelle	c70	550751	306063	서울 강남구
+Tteottta Andong steamed chicken	f50	555906	283699	서울 강서구
+Tum Story	f50	513127	291042	경기 화성
+U+Sea Ocean Stay	h70	127545	270976	제주 서귀포
+URBAN STAY	c73	557167	298147	서울 종로구
+URBAN STAY	f93	556314	297277	서울 중구
+Ugly Stove	f60	353905	533379	울산 남구
+Ugly Stove	f70	550079	302823	서울 강남구
+Ugly Stove	f70	559709	309209	서울 중랑구
+Ugly Stove	f90	524520	306169	경기 수원
+Uhoo Stay	h70	556294	298212	서울 중구
+Uijeongbu City Hall Station	t70	573910	303481	경기 의정부
+Uijeongbu Jung-ang Station	t60	574370	304981	경기 의정부
+Uldolmok Tidal Power Station	s70	256534	230993	전남 진도
+Ulsan Munsu Football Stadium	s90	353526	525956	울산 남구
+Ulsan Pinoy store & resto.com	f60	355492	532075	울산 중구
+Under the stars	f80	549090	301414	서울 서초구
+Unseo Station	t70	549278	249361	인천 중구
+Ununion store	s70	554568	304569	서울 성동구
+Urban Stay	h70	482699	314433	충남 천안
+Usual coffee stand	f70	387084	459777	대구 중구
+VAVID Studio 바비드 스튜디오	f80	551393	304877	서울 강남구
+VIPS Premier Banpo Station	f90	550856	301192	서울 서초구
+Valeska steak&wine	f60	538422	264354	인천 연수구
+Vangundy Steak	f90	549931	299774	서울 서초구
+Vault Steakhouse	f90	552500	304502	서울 강남구
+Vege Studio	f70	550542	300423	서울 서초구
+Vege Studio	f70	554538	294669	서울 마포구
+Venga Stay	h70	145084	291470	제주 서귀포
+Very Best Steak	f50	556251	292691	서울 마포구
+Vibra Coffee Studio	c50	539055	295208	경기 안양
+Vietnam Street Food Market	f80	549893	302612	서울 강남구
+View Studio	s50	552394	303785	서울 강남구
+Viva Music Studio	s72	565000	279999	경기 고양
+Viva Music Studio	s82	567334	277743	경기 고양
+W Hand Steak	f50	555894	292525	서울 마포구
+W Stage Jeju	s60	151005	252651	제주 서귀포
+W Style	f90	532136	310910	경기 용인
+WECO STAY Insadong	h70	556943	298989	서울 중구
+WECO STAY dongdaemun	h70	556409	300393	서울 중구
+WORK ON WORK STUDIO 워크온워크 스튜디오	s70	557475	297053	서울 종로구
+Waegwan Station	t70	399210	439991	경북 칠곡
+Waffle Story	f90	558338	305491	서울 동대문구
+Walking Street	m60	148822	249007	제주 청주
+Wall Street Financier	f70	554001	305617	서울 성동구
+Wangsimni Station	t70	556131	303863	서울 성동구
+Waste Store	m80	552320	303576	서울 강남구
+We Stan Coffee	c70	554153	305794	서울 성동구
+Western story	f70	537941	266055	인천 연수구
+White Birch Store Cafe	c90	557871	298180	서울 종로구
+Wine Story	f70	555438	292722	서울 마포구
+Winwin Style Korea	m80	552030	302583	서울 강남구
+Wirye Storybox	s80	546320	314189	경기 성남
+Withhour Studio	s60	354659	532519	울산 남구
+Wolfgang’s Steakhouse	f70	556805	297567	서울 중구
+Wolfgang’s Steakhouse Korea	f90	552434	304132	서울 강남구
+Wollong Station	t70	579525	279295	경기 파주
+Wolmyeong Main Stadium	s70	396389	274633	전북 군산
+Wonju Stadium	s70	533738	394423	강원 원주
+Wowfactor STAY	h70	555622	291885	서울 마포구
+W미술관	s80	395279	298866	전북 익산
+Yangdong Market Station	t90	315432	290135	광주 동구
+Yangjeong Station	t72	560540	319399	경기 남양주
+Yangjeong Station	t72	561015	319358	경기 남양주
+Yangpyeong Station	t70	552547	288612	서울 양천구
+Yangyang Sokcho Kinship Stay	h80	615229	460278	강원 양양
+Yeojwacheon Stream	s70	315832	466120	경남 창원
+Yeongdeungpo Station	t80	551524	290673	서울 영등포구
+Yeonji Park Station	t70	324970	486900	경남 김해
+Yeonsinnae Stn. GTX-A	t70	561897	292059	서울 은평구
+Yido Ceramic Studio	m70	529955	368920	경기 여주
+Yong stay guesthouse	h70	149453	249314	제주 가시버
+Yongdap Station	t60	556188	305090	서울 동대문구
+Yongsan Station	t90	384942	452880	대구 달서구
+Yonsei University Eagle Statue	s70	556319	293740	서울 서대문구
+Yuhee Stay	h70	555144	290880	서울 마포구
+Zeit Coffee Stand	c70	547881	295348	서울 관악구
+Zen Seoul Stay	h70	557292	299003	서울 종로구
+Zero Store	m70	551650	311239	서울 송파구
+angel station	c50	301919	279417	전남 나주
+cafe stakke	c80	554052	306062	서울 성동구
+cafe stay	c70	551870	301298	서울 서초구
+coffee on the street	c70	552741	296847	서울 용산구
+decent study cafe & book 디센트 스터디카페	c50	386105	459943	대구 중구
+hollywood star	f40	565669	306245	서울 노원구
+jeffrey Cauendish st. london	c50	558033	300339	서울 종로구
+josephine store	c70	552288	302251	서울 강남구
+k star metro hotel	h70	556622	300713	서울 중구
+labo steak house	f70	552587	304226	서울 강남구
+momo steak	f60	322957	508837	부산 금정구
+nestō by FIRST STAY	h70	555647	293820	서울 마포구
+rAW rAW studio store	m70	549453	306660	서울 강남구
+riehen studio	f80	541837	288271	경기 광명
+seoul station residence	h50	555086	297277	서울 중구
+stance coffee	c80	554873	292251	서울 마포구
+stanfordhotel	h82	555886	299989	서울 중구
+star	c74	563747	264439	경기 김포
+starch	f72	556307	299359	서울 중구
+stay550 Gumi	c90	411653	434972	경북 구미
+staystudio	m80	550576	300577	서울 서초구
+steam125	f60	550266	302462	서울 강남구
+stella hostel	h70	550527	305420	서울 강남구
+stem coffee	c72	549834	302649	서울 서초구
+sting grey	f50	393785	456937	대구 북구
+stl	c80	384759	458517	대구 남구
+stoel.seoul	f80	553249	297186	서울 용산구
+stone	f72	524272	303136	경기 수원
+stoneflower	c90	515566	329751	경기 용인
+stoneisland	m60	146692	257600	서울 강남구
+stories	f50	533262	393002	강원 원주
+strEAT	f72	544999	244661	인천 중구
+studi5	s70	549125	249662	인천 중구
+studio	f50	537047	306847	경기 성남
+studio	f70	397860	271101	전북 군산
+studio	s70	569150	337091	경기 남양주
+studio-mozzi	s40	551707	285465	서울 양천구
+studio-mozzi	s50	555766	292815	서울 마포구
+studycafe.foret	c72	549890	306136	서울 강남구
+studycafe.foret	c82	550400	305864	서울 강남구
+stumphills coffee	c70	554792	305846	서울 성동구
+stupid	c50	546826	289014	서울 금천구
+tebah stay	h50	155265	271448	제주
+the Star Plate 샤브샤브&샐러드뷔페	f50	556220	299038	서울 중구
+가마솥 뼈다귀 해장국 진장점	f50	357456	535700	울산 북구
+갓바다 해물왕창	f70	397882	463287	대구 동구
+갓바위관광농원	f70	396418	479020	경북 경산
+갓바위산골순두부보쌈	f50	383912	472398	대구 수성구
+갓바위산장	h50	610873	347559	강원 화천
+갓바위식당	f50	289241	460612	경남 거제
+고깃집 민식당	f70	555802	291724	서울 마포구
+공백 Art Studio	s80	516566	309938	경기 화성
+교동 Art Studio	s50	381576	315178	전북 전주
+구멍가게	f62	315966	515368	부산 해운대구
+구멍가게식당	f70	315987	515359	부산 해운대구
+구멍난 솥뚜껑	f70	560405	313952	경기 구리
+글램인스타 Glam in Star 정선 힐링 글램핑	h80	521909	485810	강원 정선
+꽃아트방	m70	530750	285220	경기 안산
+낭만 Golf Studio	s60	433063	333890	대전 서구
+뉴멕시칸참숯바베큐	f60	564333	302303	서울 강북구
+다시오다 cafe & stay	c90	528153	408501	강원 원주
+달꿍	f70	556504	302003	서울 중구
+더피자스탠드 The Pizza Stand	f80	549493	299902	서울 서초구
+더피자스탠드 The Pizza Stand	f80	549716	306367	서울 강남구
+더호텔수 Stay on the Ocean	h60	273339	364337	전남 여수
+도예공방 수 Soo Ceramic Studio	s60	539936	262991	인천 연수구
+도자기공방 studio dishfactory	m80	548609	295532	서울 관악구
+도쿄스탠드 TOKYO STAND	f70	550131	302461	서울 강남구
+도향	f70	539667	297218	경기 안양
+도향	f70	576294	487031	강원 강릉
+도향촌	f60	141305	226943	제주
+도향촌	f70	556218	298240	서울 중구
+동부이촌동 Stabucks	c70	553335	300574	서울 용산구
+돼식가	f60	312494	286883	광주 서구
+때론 347	f60	544642	516721	강원 삼척
+떡안 Cake Studio	f50	317806	288683	광주 북구
+또 다른 여행 Book Cafe & Yoga Studio	c80	551483	301598	서울 강남구
+라라의 안목	m80	577284	494595	강원 강릉
+러브스토리 Love Story	c70	559392	307555	서울 중랑구
+레코드스톡 Record Stock	m90	556798	299898	서울 중구
+롯데리아 용산역사 St 점	f80	552978	296475	서울 용산구
+롯데리아 진장점	f80	357598	535885	울산 북구
+루아프 스튜디오-Ruaff Studio	s70	531348	283787	경기 안산
+마이 페이보릿 가든 Flower Studio	m60	554611	304663	서울 성동구
+마치 st. 118	c50	565423	326441	경기 남양주
+마카나이 시립대점	f80	555886	299989	서울 중구
+만지작 Leather studio	m70	520120	304665	경기 화성
+맛드린	f72	577722	487492	강원 강릉
+맛드린해장국감자탕	f60	576702	487911	강원 강릉
+맛드림 김밥랜드	f70	294508	350214	전남 순천
+맛드림 김밥랜드	f70	313692	279302	광주 광산구
+맛드림김밥나라	f70	318200	287333	광주 북구
+맛드림생돈가스	f70	552239	305762	서울 강남구
+맛드림생태탕	f70	554440	297307	서울 용산구
+맛드림푸드 소야소야	f80	544504	314459	경기 성남
+망고스튜디오 Mango Studio	s50	564282	263969	경기 김포
+매니아스트리트케이 Mania Street Kay	f70	553603	296053	서울 용산구
+먹자골목 Food Street	f80	310100	503046	부산 중구
+목동 Up Studio	s70	552591	286212	서울 양천구
+목포 갓바위	s80	279213	242577	전남 목포
+무브촬영스튜디오 MU:V Studio SEOUL	s60	553258	285644	서울 양천구
+무주리조트 st. 휴 club	h70	389030	373749	전북 무주
+문경 Stx 리조트 그랜드볼룸	h80	456915	396382	경북 문경
+문경 Stx리조트	h60	385494	450929	대구 달서구
+미스틱스토리 Mystic Story	s80	553491	300917	서울 용산구
+박희욱 ART Studio 갤러리	s50	364730	473400	경북 청도
+베니르 Flower Studio	m60	565852	312913	경기 남양주
+베니플라워 :: Flower Studio & shop	m60	463667	348467	충북 청주
+별내 Steak9	f60	566972	311838	경기 남양주
+별내한화꿈에그린The Star	s50	564285	311234	경기 구리
+블루밍 342	c70	433887	538212	경북 영덕
+비밥	f70	555544	292456	서울 마포구
+비밥돈까스	f80	572951	270445	경기 파주
+비치스테이 Beach Stay	h70	316214	516303	부산 해운대구
+사농동334	f70	591520	372021	강원 춘천
+사미커피 Sami Coffee 1st Store	c60	322841	488345	경남 김해
+산중명월	c50	321513	414140	경남 진주
+산중스토리	f60	391968	368133	무주
+산중식당	f70	399012	469453	대구 동구
+산중에 자연밥상	f70	476202	407705	경북 문경
+산중에불쭈꾸미	f70	398315	463633	대구 동구
+산중토방	h70	382976	380516	거창
+산중한담	h50	556702	341828	경기 양평
+산중호걸 글램핑 카라반	h80	609044	337199	경기 포천
+삿뽀로	f50	350096	542907	울산 동구
+삿뽀로	f62	551051	301006	서울 서초구
+삿뽀로	f70	436533	337965	대전 서구
+삿뽀로	f70	557242	298431	서울 종로구
+삿뽀로	f73	551784	270588	인천 부평구
+삿뽀로	f80	413246	432247	경북 구미
+삿뽀로	f80	539385	295959	경기 안양
+삿뽀로	f82	549923	301258	서울 서초구
+삿뽀로 가좌점	f90	548544	266119	인천 서구
+삿뽀로 계산점	f90	553413	273767	인천 계양구
+삿뽀로 구월점	f70	545029	270287	인천 남동구
+삿뽀로 당산점	f70	552899	289471	서울 영등포구
+삿뽀로 대구점	f80	382361	462365	대구 수성구
+삿뽀로 동탄점	f90	519879	305757	경기 화성
+삿뽀로 등촌점	f80	555809	284658	서울 강서구
+삿뽀로 디큐브점	f80	550810	288818	서울 구로구
+삿뽀로 목동점	f90	551901	287049	서울 양천구
+삿뽀로 바다한상 노원점	f70	567197	305628	서울 노원구
+삿뽀로 방이점	f70	551456	310789	서울 송파구
+삿뽀로 부평삼산점	f80	550717	273469	인천 부평구
+삿뽀로 블랙	f70	552574	292664	서울 영등포구
+삿뽀로 송도점	f90	541420	265728	인천 연수구
+삿뽀로 수원점	f90	525097	307592	경기 수원
+삿뽀로 안산점	f90	531880	283146	경기 안산
+삿뽀로 야끼	f80	550979	305643	서울 강남구
+삿뽀로 우동초밥모밀 전문점	f50	561715	292160	서울 은평구
+삿뽀로 울산점	f80	353480	535037	울산 남구
+삿뽀로 일산백석점	f90	564352	278667	경기 고양
+삿뽀로 참치	f60	148260	248727	제주 서귀포
+삿뽀로 창동점	f80	565898	304132	서울 도봉구
+삿뽀로 창원점	f90	322325	468050	경남 창원
+삿뽀로 청주점	f80	462456	343075	충북 청주
+삿뽀로 판교점	f90	539558	311358	경기 성남
+삿뽀로 하남점	f70	556292	320019	경기 하남
+삿뽀로 한옥마을점	f80	539041	263897	인천 연수구
+삿뽀로 홍대점	f90	555636	292052	서울 마포구
+삿뽀로돈까스	f70	464334	346836	충북 청주
+삿뽀로미가 원주단계점	f50	534784	392767	강원 원주
+삿뽀로우동	f70	383575	316761	전북 전주
+삿뽀로우동집	f82	124706	256233	제주 서귀포
+삿뽀로우동집 동홍	f60	125721	257582	제주 서귀포
+삿뽀로참치	f80	525944	304489	경기 수원
+삿뽀루	f50	551806	512128	강원 동해
+서산 Mma Story	s70	478170	245200	충남 서산
+서울탄츠스테이션 seoul tanz station	s70	417905	439767	서울 중구
+세요도자기공방 SEYO ceramic studio	s80	434964	329855	대전 유성구
+소호스테이 Soho Stay	h70	433060	316831	충남 공주
+송도스터디카페 위스터디카페 we study cafe	c60	530028	265039	인천 연수구
+송우리 Starbucks	c90	582746	314494	경기 포천
+수시아 아파트 106동 3-4라인	s50	296904	356883	전남 광양
+순두부젤라또 안목점	f90	577146	494733	강원 강릉
+순천만 346 펜션	h70	289949	350507	전남 순천
+슈타데 Stade	c70	552116	303507	서울 강남구
+스벅	c70	386882	459605	대구 중구
+스타리코 Staricco	c60	433550	344376	대전 동구
+스타필드 안성 Starfield Anseong	m80	499485	314844	경기 안성
+스태틱 static	f70	551977	302470	서울 강남구
+스탠다드번 용산점 Standardbun yongsan	c60	552484	296308	서울 용산구
+스탠포드호텔부산 Stanford Hotel Busan	h90	309792	502994	부산 중구
+스텀프커피 stumpcoffee	c60	575099	322057	서울 용산구
+스테이 리틀롱거 STAY a Little longer	h50	150452	254024	제주 서귀포
+스테이로우 staylow yeonhui	c50	557922	293666	서울 서대문구
+스톡드 Stoked	f80	552509	296239	서울 용산구
+스튜디오 공이이공 Studio 0220	f50	554852	297758	서울 용산구
+스튜디오 디 Studio-D	s80	445623	312412	충남 공주
+스튜디오 로티니 Studio Rotiny	m80	527963	301575	경기 수원
+스튜디오 킨드 ⎮ studio KYND	s70	550667	311384	서울 송파구
+스튜디오디코 studiodico	s60	556470	292361	서울 마포구
+스트링 인 String In	m40	548891	300877	서울 서초구
+스틸북스 Still Books	m70	553383	300211	서울 용산구
+시가 있는 구멍가게	m70	421606	334118	대전 서구
+시립대봉구비어	f60	558499	305221	서울 동대문구
+시립서울천문대	s90	554638	310619	서울 광진구
+시립청소년성문화센터 동작사무소 더하기	s80	549545	292091	서울 동작구
+십이 Story	c50	388049	522480	경북 경주
+아녹. Anok stay	h60	144097	227807	제주
+아천스타디움 Acheson stadium	s80	556656	311748	서울 강동구
+아티스트스테이-Artist's Stay-제주한달살기숙소	h50	124180	256664	제주 서귀포
+안동 조탑리 오층전탑	s50	448234	463515	안동
+안동게스트하우스Andong Guest House STAY	h80	454640	473412	경북 안동
+안목	f70	311672	504144	부산 동구
+안목	f70	314495	511071	부산 수영구
+안목	f70	315152	505810	부산 부산진구
+안목	f70	551292	310799	서울 송파구
+안목	f70	551778	289880	서울 영등포구
+안목 강남역삼점	f80	550505	304200	서울 강남구
+안목 수비드목살구이	f70	554960	305023	서울 성동구
+안목가돈	f70	554944	291518	서울 마포구
+안목당	h80	456094	471496	경북 안동
+안목바다식당	f72	575942	492699	강원 강릉
+안목바다식당	f82	576311	493647	강원 강릉
+안목반점	f80	577146	494822	강원 강릉
+안목수구레국밥	f80	577146	494826	강원 강릉
+안목스테이 안목5감도	h70	146749	239677	제주
+안목애	f60	577173	494811	강원 강릉
+안목역 선물상점	m80	577261	494616	강원 강릉
+안목있는춘향	h80	573470	495843	강원 강릉
+안목있는춘향	h80	576613	493862	강원 강릉
+안목해변	s72	577315	494727	강원 강릉
+안목해수욕장	s80	577221	494802	강원 강릉
+안용복기념관	s80	553541	690691	경북 울릉
+안용준 우렁 추어탕	f60	555239	291251	서울 마포구
+에이비씨마트 St 수원터미널Nc점	m70	525018	301990	경기 수원
+에코라이더 안목점	s50	577042	494955	강원 강릉
+오류역 Station Park	s50	549419	284403	서울 구로구
+온천천 Oncheoncheon Stream	s70	319605	508337	부산 연제구
+옹동 삼리 폐백	m60	356990	285599	전북 정읍
+유정역 City Train Station	t60	581675	371468	강원 춘천
+은송	f70	561112	293097	서울 은평구
+은송원김치찌개	f80	534908	392528	강원 원주
+이꼬이&stay	f70	151518	252669	제주 서귀포
+이덕분추어탕	f90	572785	341321	경기 가평
+이덕수과자점	f72	333297	501653	경남 양산
+이덕수과자점 석산점	f70	331710	502563	경남 양산
+일식당 삿뽀로식 양고기	f80	532685	398360	강원 원주
+잇초	c60	420390	308501	충남 논산
+자연이 Stay	f80	447959	328592	세종 연기
+잔월.Janwol stay	h60	138733	226537	제주
+전남 목포시 청호로219번길 34-15	c70	280793	236557	전남 목포
+정우네 구멍가게	f70	464880	347599	충북 청주
+정자동작업실 Art Studio	s70	536955	311520	경기 성남
+제주고궁한복카페 jeju gogung hanbok studio	c80	149021	248756	제주 가시버
+조마루감자탕 시립대점	f80	558451	305258	서울 동대문구
+조병관숙성회	f90	554877	284934	서울 강서구
+좌항마트	m50	520316	332141	경기 용인
+중식당 수녹	f62	550982	305148	서울 강남구
+중식당 수녹	f72	552268	303655	서울 강남구
+진장어탕구이	f80	533488	285783	경기 안산
+진장회수산센터	f60	357719	535529	울산 북구
+찐족발보쌈	f60	555107	309128	서울 광진구
+청남대 stay 풀빌라	h70	496759	393797	충북 충주
+카페 데이원 Ausrtalian Style Cafe	f70	538817	312324	경기 성남
+카페 스탠포드 Cafe Stanford	f70	558270	288688	서울 마포구
+카페 안목역	c70	577249	494607	강원 강릉
+커피빈 여의도 34번지점	c50	552275	292963	서울 영등포구
+커피스튜디오 Coffee Studio	c70	555300	291790	서울 마포구
+크로스핏 STB	s60	317586	287393	광주 북구
+큰맘할매순대국 시립대점	f50	558400	305298	서울 동대문구
+팔곡밀면 진장본점	f70	356406	535688	울산 북구
+퍼즈앤스틸 pause and still	m70	553032	297134	서울 용산구
+평내중흥 S클래스 3단지 아파트	s50	564442	324284	경기 남양주
+한정희게장&게국지	f70	536990	272845	경기 시흥
+한창포차	f50	318640	508495	부산 연제구
+한창희 천하일면	f7x	531363	283246	경기 안산
+한창희 천하일면 일산역본점	f90	568351	277048	경기 고양
+한창희천하일면	f7x	566956	304437	서울 도봉구
+한창희천하일면 라페스타점	f70	566391	276455	경기 고양
+한창희천하일면 마포점	f80	554575	293979	서울 마포구
+한창희천하일면웨스턴돔	f60	565632	277048	경기 고양
+항동 중흥 S-클래스 베르데카운티	s50	548128	282065	경기 부천
+햇쌈불냉면 둔산동본점	f40	435326	338987	대전 서구

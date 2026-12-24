@@ -1,0 +1,2867 @@
+1059-3 Bagel & Coffee House	f80	525470	302193	경기 수원
+10department, 십화점	c80	552755	303805	서울 강남구
+129 Ramen House	f70	555546	301071	서울 중구
+16 Hommage	c80	432441	342544	대전 중구
+1950 Hotel	c70	552015	302133	서울 강남구
+1974 Way Home	c70	481761	315737	충남 천안
+19th St Guest House	h60	556502	292440	서울 마포구
+1st Story Handdrip Coffee House	c70	547196	262557	인천 중구
+2018 South Korea Hotels	h50	540163	270933	인천 남동구
+202 House Seoul Station	h70	555516	296831	서울 중구
+24 Guesthouse Sinchon Hongdae	h80	555792	293771	서울 마포구
+24guesthouse Hongdae	h60	555838	291969	서울 마포구
+25 Hours Design Hotel	h80	314797	506059	부산 부산진구
+29 Play House	h70	549940	250134	인천 중구
+2F Room & Hof	f50	483161	313549	충남 천안
+2U Hotel	h80	556837	299899	서울 중구
+2heaven hotel	h70	314804	506066	부산 부산진구
+2月 Hotel the Signature	h80	386952	459280	대구 대구
+473st Coffee House	c70	462644	343304	충북 청주
+52nd Street Coffee House	c80	149567	252705	제주 성남
+52도 coffee house	c70	534163	268633	경기 시흥
+56 HOUSE	f90	591726	305565	경기 동두천
+57 Myeongdong Hostel	h90	556098	298342	서울 중구
+64 Inn Hotel	h80	354832	533042	울산 남구
+8 AUGUST boutique hotel	h70	570102	349730	경기 가평
+88 Hoe Daege Restaurant	f50	432317	538090	경북 영덕
+88 Hostel	h70	555488	292644	서울 마포구
+99 Guest House	h80	555580	292750	서울 마포구
+99 House	f50	554940	291929	서울 마포구
+A One Hotel Itaewon	h82	552007	302383	서울 강남구
+A One Hotel Itaewon	h82	553721	299180	서울 용산구
+A Strange Day Guest House	h80	143626	292084	제주 서귀포
+A-NA Hotel	h60	550116	304053	서울 강남구
+A-in Hotel	h90	552138	301907	서울 강남구
+A1 Hotel	h80	481908	315998	충남 천안
+ABC Seoul House	h80	555559	293359	서울 마포구
+AC Hotels	h90	550139	303545	서울 강남구
+ACC Design Hotel	h90	314873	291647	광주 동구
+ACT HOTEL	h80	383639	468343	대구 수성구
+ADO hotel	h80	552497	285448	서울 양천구
+AFIRST Hotel Myeongdong	h60	556766	298111	서울 중구
+AG405 Hotel	h90	315645	513458	부산 수영구
+AJ House	h80	309451	503667	부산 중구
+AM Ort Hotel	h80	275651	365937	전남 여수
+ANNA HOUSE Pension	h50	583150	351000	경기 가평
+AREA HOTEL	h80	482189	462551	경북 영주
+ASEAN Culture House	s80	317516	518189	부산 해운대구
+ASEAN House	f50	434640	340099	대전 서구
+AT Business Hotel	h90	322433	467851	경남 창원
+AW Hotel	h90	385442	450669	대구 달서구
+Aank Hotel Incheon Guwol, Incheon	h70	545233	270237	인천 남동구
+Aark House	h80	575873	490659	강원 강릉
+Acid House	c70	551993	302007	서울 강남구
+Acube Hotel	h90	556615	300172	서울 중구
+Admiral Hotel Breakfast Resturant	h70	288985	468806	경남 거제
+Adonis Club House	f90	596531	316544	경기 포천
+Afeel Hotel	h80	511604	291266	경기 화성
+Ahn's Honey Cafe	c70	552526	290932	서울 영등포구
+Aiola Hongdae	h50	556296	292441	서울 마포구
+Air Hostel Seoul	h90	557163	300354	서울 종로구
+Air Sky Hotel	h90	316677	495428	부산 강서구
+Airag House	f60	555045	309091	서울 광진구
+Airport Hotel Busan	h80	316567	495438	부산 강서구
+Aju Park Hotel	h60	289384	469292	경남 거제
+Al Hoor	f50	553319	299644	서울 용산구
+Al-Go 알고 Tap House	f70	554807	307289	서울 광진구
+Alice Hotel	h80	394579	255894	전북 군산
+Alive Home	f70	575874	489315	강원 강릉
+Allee Hotel	h80	528872	309813	경기 용인
+Alliswell Coffee House	c70	324420	466412	경남 창원
+Alma Hotel	h70	556613	301590	서울 중구
+Almond Hotel	h70	319056	408637	경남 진주
+Almond Hotel	h90	311377	504070	부산 동구
+Almond Tourist Hotel	h70	314390	467194	경남 창원
+Almost Home Cafe	f80	552957	296415	서울 용산구
+Am Residence Hotel	h90	567086	471154	강원 평창
+Amanti Hotel Seoul	h90	555704	291848	서울 마포구
+Amber PureHill Hotels & Resorts	s80	142650	248731	제주
+American Pho House	f70	556578	299287	서울 중구
+Ami Boutique Hotel	h72	522552	310433	경기 용인
+Ami Boutique Hotel Yongin	h70	522576	310438	경기 용인
+Amiga Inn Seoul Hotel	h80	557275	299943	서울 종로구
+Anchovy Hotel	h80	284286	443147	경남 통영
+Ann Brunch Healing House	h70	150636	246405	제주 여수
+Ansan Bandi Hotel	h60	533257	280920	경기 안산
+Ansan Solti Hotel	h70	532831	278963	경기 안산
+Apple Guest House	h80	309807	503083	부산 중구
+Apple House Mini Hotel	h60	384014	520544	경북 경주
+Apple Mango Guest House	h60	555808	291130	서울 마포구
+Appletree Hotel	h90	401392	535183	경북 포항
+Ara Hotel	h70	557370	301987	서울 종로구
+Arabic House	f90	553708	298698	서울 용산구
+Arban Hotel	h82	317793	507848	부산 부산진구
+Arban Hotel	h92	315460	505733	부산 부산진구
+Arbon Youth Hostel	h70	143130	241887	제주
+Aria Hotel	h80	125579	241557	제주 서귀포
+Arirang Hill Hotel Dongdaemun	h90	559358	301648	서울 성북구
+Ark Blue Hotel	h90	315959	515656	부산 해운대구
+Aroha Guest House	h52	555177	297439	서울 중구
+Art Nouveau Suite Hotel	h90	289186	461709	경남 거제
+Artravel Home	h80	556152	298397	서울 중구
+Artspace Hoseo	s90	548147	301242	서울 서초구
+Artview Hotel	h80	556289	299222	서울 중구
+Ashton Hotel	h90	353986	531107	울산 남구
+Asia Hotel	h7x	148637	248592	제주 서귀포
+Asia Hotel Osan	h80	507904	305103	경기 평택
+Asia Lakeside Hotel	h90	317617	403382	경남 진주
+Assem Hotel	h60	564108	268526	경기 김포
+Asti Hotel Busan	h90	311617	504177	부산 동구
+Attirance Hotel and Pool Villa	h90	147757	290935	제주 서귀포
+August Hill Steak House	f90	550335	302756	서울 강남구
+August House	s80	546226	348977	경기 양평
+Aurora Hotel	h60	148934	244213	제주
+Avani Central Busan Hotel	h90	314874	506528	부산 부산진구
+Aven House	c90	528689	299143	경기 수원
+Aventree Hotel Busan	h90	309975	502955	부산 중구
+Aventree Hotel Jongno	h70	557310	298321	서울 종로구
+Avia Hotel	h80	148612	248609	제주 서귀포
+Avvio Hotel	h90	578676	492790	강원 강릉
+B'amu Hotel & Spa	h70	315541	511993	부산 수영구
+BAMU Hotel	h8x	303145	306908	서울 수영구
+BB Hongdae Line	h90	556149	292493	서울 마포구
+BCD Tofu House	f70	521302	309454	경기 화성
+BCD Tofu House	f70	554604	295586	서울 마포구
+BEANZ Social House	c80	524160	310150	경기 용인
+BEST WESTERN Plus Jeonju Hotel	h90	382218	314716	전북 전주
+BHC Chicken Hongdae Seogyo	f70	555391	292086	서울 마포구
+BK Hotel	h92	124110	256430	제주 서귀포
+BK Hotel Jeju	h60	124478	256181	제주 서귀포
+BLVD HOTEL	h70	551837	291060	서울 영등포구
+BORO HOSTEL 보로 호스텔	h70	555789	298522	서울 중구
+BROWN DOT HOTEL	h70	387155	462824	대구 동구
+Backpacker's Home	h90	124711	255902	제주 서귀포
+Bada Hotel & Resort	h80	362699	246911	전북 부안
+Baguni Hostel	h90	294631	349836	전남 순천
+Baiton Seoul Dongdaemun Hotel	h90	556515	300270	서울 중구
+Bake Hone	f70	317515	510351	부산 수영구
+Bake House Un Po Piu	f70	136426	236333	제주 서귀포
+Bali Holiday Restaurant	f70	556208	298239	서울 중구
+Bali Tourist Hotel	h90	552919	313500	서울 강동구
+Bamu Hotel	s82	315456	512415	부산 수영구
+Banana backpackers hostel	h80	554643	297911	서울 용산구
+Bandal Hotel	h90	310596	503530	부산 중구
+Baon House	c70	556408	291753	서울 마포구
+Bar 2nd Home	f80	477220	306729	충남 아산
+Bar HorseRabbit	f70	550706	302158	서울 강남구
+Bar House Cheongdam	f90	552454	304149	서울 강남구
+Bar in House	f50	545466	312767	경기 성남
+Bareve Hotel	h90	125277	250668	제주 서귀포
+Bay Hound Hotel	h90	309314	503846	부산 중구
+Bcent Hotel	h70	311076	503931	부산 동구
+Bean Brothers Coffee House Seoul	c70	554529	292447	서울 마포구
+Beetz Home Meal Market	f60	537016	310591	경기 성남
+Bellagio Hotel	h90	275645	365842	전남 여수
+Ben Hur Hotel Seoul	h40	553038	292039	서울 영등포구
+Benikea Ariul Hotel	h70	394607	256171	전북 군산
+Benikea Asia Hotel	h90	507881	305095	경기 평택
+Benikea Central Hotel	h60	295569	441306	통영
+Benikea Home The M Hotel	h70	556395	291003	서울 마포구
+Benikea Hotel Bears	h80	587103	369904	강원 춘천
+Benikea Hotel KP	h90	558957	305683	서울 동대문구
+Benikea Hotel Pohang	h90	402457	536858	경북 포항
+Benikea Hotel Yeosu	h90	275656	365913	전남 여수
+Benikea Jazz Around Hotel	h60	383157	317342	전북 전주
+Benikea Premier Hotel Haeundae	h90	316225	516483	부산 해운대구
+Benikea Rest Hotel	h70	564029	268488	경기 김포
+Benikea Seowon Tourist Hotel	h90	530211	285001	경기 안산
+Benikea Top Hotel	h60	497636	284222	경기 평택
+Berlin House	f70	554682	306039	서울 성동구
+Best Louis Hamilton Hotel Changwon	h90	321955	468072	경남 창원
+Best Western Asan Hotel	h70	480937	306857	충남 아산
+Best Western Gunsan Hotel	h90	394893	258410	전북 군산
+Best Western Haeundae Hotel	h90	316037	516129	부산 해운대구
+Best Western Hotels & Resorts	h90	148782	248186	제주 서귀포
+Best Western Incheon Airport Hotel	h70	541406	265484	인천 연수구
+Best Western Insadong Hotel	h90	557245	298953	서울 종로구
+Best Western Legend Hotel Daejeon	h60	435261	334465	대전 유성구
+Best Western Niagara Hotel	h70	554898	287849	서울 강서구
+Best Western Plus Hotel	h70	450025	325834	세종 연기
+Best Western Plus Hotel Sejong	h70	459245	329224	세종 청주
+Bexco Hostel B&B	h70	315402	512559	부산 수영구
+Beyond Hotel	h70	554443	267499	인천 서구
+Bharath Guest House	f50	410468	441850	경북 구미
+Bingo Hostel	h70	557097	298430	서울 종로구
+Birdsnest Hostel	h90	556119	292149	서울 마포구
+Bistro Home	f80	551483	301598	서울 강남구
+Black Honey Beans Market	c70	539865	313193	경기 성남
+Black Sands Hotel	h90	152199	258734	제주
+Bless Ocean Hotel	h70	469469	221175	충남 태안
+Blue Backpackers Hostel	h90	315248	505526	부산 부산진구
+Blue Boat Guest house	h70	381858	314738	전북 전주
+Blue Boat Hostel	h90	556304	299063	서울 중구
+Blue House Generations	f70	496323	305248	경기 평택
+Blue One Waterpark Hot Spring	s50	382662	528823	경북 경주
+Blueboat Hostel Gyeongju	h80	384299	521743	경북 경주
+Blues House	f70	289100	469157	경남 거제
+Blues House	f90	555258	290700	서울 마포구
+BoA Travel House	h90	555904	292837	서울 마포구
+Bob House	s70	542515	310076	경기 성남
+Bobo Hotel	h90	555229	291816	서울 마포구
+Bobos Hotel	h70	151584	252780	제주 서귀포
+Bodeum Guest House Seoul Tower	h80	555770	298350	서울 중구
+Bomgoro Guest House	h90	386804	459049	대구 중구
+Bon Boarding House	h50	530155	311206	경기 용인
+Bong House	h80	558450	299763	서울 종로구
+Bonne House 보네 하우스	f60	433382	344482	대전 동구
+Book Hotel	h70	150622	252796	제주 서귀포
+Book House	m90	578897	269789	경기 파주
+Bookmark Guest House	h90	123872	223157	제주 서귀포
+Borjomi Boutique Seoul Hotel	h50	556610	306709	서울 동대문구
+Boseung Hall Hongdae	f80	555613	292437	서울 마포구
+Boston Salad House	f90	556641	301791	서울 중구
+Boutique Hotel Aria	h70	310078	503399	부산 중구
+Boutique Hotel K	h90	556356	305759	서울 동대문구
+Boutique Hotel Villa de Aewol	h90	147723	235921	제주
+Boutique Hotel Wine	h70	314974	285371	광주 서구
+Boutique Hotel Xym	h90	550962	306468	서울 강남구
+Boutique ON Hotel	h50	316198	515702	부산 해운대구
+Bread House 빵집	f50	477185	305650	충남 아산
+Bread In Da House	f80	386771	459824	대구 대구
+Breeze Bay Hotel	h90	146652	293077	제주 서귀포
+Bridge Hotel	h90	314862	511478	부산 수영구
+Brooks Hotel	h90	284589	443093	경남 통영
+Brother Hood	c62	619147	460357	강원 속초
+Brother Hood	c62	620830	459100	강원 속초
+Brown Dot Hotel Gun	h60	528100	297034	경기 수원
+Brown Dot Hotel Songdo	h70	541611	265138	인천 연수구
+Brown Holic	c90	550093	302865	서울 강남구
+Brown House	s70	532185	284798	경기 안산
+Brown-Dot Hotel	h90	311637	503854	부산 동구
+Brown-Dot Hotel Beomcheon	h90	314849	506031	부산 부산진구
+Brown-Dot Hotel Suyeong	h70	316871	511433	부산 수영구
+Browndot hotel namchuncheon	h70	586356	373040	강원 춘천
+Bucheon Hotel	h50	550604	275713	경기 부천
+Bulgogi House	f60	508089	305350	경기 평택
+Bundang Mate Tourist Hotel	h80	538610	312153	경기 성남
+Bundang Regency Hotel	h80	538672	312415	경기 성남
+Bunk Guest House	h90	555492	292709	서울 마포구
+Bunker House	c60	124040	251921	제주 서귀포
+Buono Bakery House	c70	546489	312692	경기 성남
+Burger House	f80	398825	270799	전북 군산
+Busan Central Hotel	h90	318810	508137	부산 연제구
+Busan Lotte Hotel	h60	311454	504052	부산 동구
+Busan Station View Hotel	h70	311334	504054	부산 동구
+Busan Tourist Hotel	h90	311523	504224	부산 동구
+Busan station City Hotel	h80	312277	504420	부산 동구
+Business Design Hotel Luv	h90	539932	273608	인천 남동구
+Business Hotel Busan Station	h80	311244	503993	부산 동구
+Business Hotel Jewelry	h70	527082	310708	경기 용인
+Butcheli House	f90	553683	301279	서울 강남구
+Butter Coffee House	c70	552584	291805	서울 영등포구
+Butty Sandwich House	f70	554074	306020	서울 성동구
+CAFE HOOT	c60	385255	467216	대구 수성구
+CALIF HOUSE	c70	552495	303649	서울 강남구
+CGV Hongdae	s90	555644	292260	서울 마포구
+CH Coffee House	c90	467899	284468	충남 예산
+CHA'cha coffe house	f70	534554	294400	경기 군포
+CM Park Hotel	h90	457571	449519	경북 예천
+CNC Hotel	h70	540130	292042	경기 안양
+CNN Hotel	h80	322344	468307	경남 창원
+CNT Homesharing	h60	558331	291220	서울 은평구
+COCORO Tea house	c60	383578	457616	대구 남구
+COEX B&B HouseᆞCOEX 벽난로 쉐어하우스	h60	551215	305925	서울 강남구
+COEX Hotel	h80	551281	305625	서울 강남구
+COTICE Ambassador Hotel	h70	316229	516081	부산 해운대구
+CRAFTBROS BOTTLE SHOP TAP HOUSE	f70	549872	299774	서울 서초구
+CS Avenue Hotel	h80	559908	293649	서울 은평구
+CS Hotel	h90	314922	285259	광주 서구
+CS Premier Hotel	h90	541597	291695	경기 안양
+Cafe 704 Ho	c80	553864	307740	서울 광진구
+Cafe Bee & Honey	c90	493521	295838	평택
+Cafe Bella's Homestay	f40	553790	298698	서울 용산구
+Cafe Daeso Old House	c70	504052	313377	경기 안성
+Cafe HO	c5x	559980	291928	서울 은평구
+Cafe HONG	f80	523534	320622	경기 용인
+Cafe HodooR	c60	556088	298720	서울 중구
+Cafe Hollywood	c80	557352	298409	서울 종로구
+Cafe Homie	c90	557798	297977	서울 종로구
+Cafe Hong	c60	413773	442474	경북 구미
+Cafe Horang Horang	c70	144943	292161	제주 서귀포
+Cafe Howdy	c70	286708	472639	경남 거제
+Cafe Second Home	f50	550324	294360	서울 동작구
+Cafe Second House	c80	555707	301337	서울 중구
+Cafe Seoul Hour	c70	556685	297681	서울 중구
+Caffe Beeon Hoo	c70	550725	296644	서울 동작구
+California Hotel	h70	523483	320659	경기 용인
+Calistar Hotel	h90	556470	298365	서울 중구
+Camping&Cafe hola	h80	618765	376999	
+Canvas Hostel	h90	315937	515298	부산 해운대구
+Capsule Hotel Darakhyu	h92	546909	243438	인천 중구
+Capsule Hotel Darakhyu T1	h90	544760	245238	인천 중구
+Card hobby	m70	550594	305804	서울 강남구
+Carib Hotel	h80	317641	519662	부산 해운대구
+Casa Mini Hotel & Guesthouse	h70	384098	520391	경북 경주
+Casaville shinchon family hotel	h80	555468	293578	서울 마포구
+Cassia Coffee House	c80	556571	284141	서울 강서구
+Casual House Sono	h90	386064	459376	대구 중구
+Cathay Ho	f90	544916	244830	인천 중구
+Center Mark Hotel	h90	557236	298430	서울 종로구
+Central Hotel	h90	556879	299288	서울 중구
+Central Park Boat House	s80	539031	264344	인천 연수구
+Central Park Hotel	h90	310042	503593	부산 중구
+Central Plaza Hotel	h70	526602	303006	경기 수원
+Centro Hotel	h80	548667	301414	서울 서초구
+Centrol Tourist Hotel	h50	539971	297662	경기 안양
+Centum House Apartments	h50	289540	460665	경남 거제
+Centum Premier Hotel	h70	316690	513158	부산 해운대구
+Ceramic House 옹기집	f80	552067	302854	서울 강남구
+Chanyang House	f70	557283	299031	서울 종로구
+Charm Hotel	h70	555801	294392	서울 마포구
+Charmant Hotel	h80	280424	242663	전남 목포
+Chason Hotel	h80	125285	251019	제주 서귀포
+Check Inn Hotel	h90	151635	252782	제주 서귀포
+Cheonan Central Tourist Hotel	h50	482742	314447	충남 천안
+Cheong Ho	f70	555931	292436	서울 마포구
+Cheong Yeon Jae Hanok Hotel	h80	558044	298575	서울 종로구
+Cheonhyangbu Lamb Skewer & Hot Pot	f70	520979	306422	경기 화성
+ChereVile House	h70	555876	293064	서울 마포구
+Chereville Spa Tourist Hotel	h80	546832	353092	경기 양평
+Cherim Holdem Bar	f80	495238	393446	충북 충주
+Chicken Holic	f50	589268	305686	경기 동두천
+Chicory hotel	h80	552108	299603	서울 용산구
+China House	f70	148558	248085	제주 서귀포
+Chinese Hot Pot	f70	548217	295274	서울 관악구
+Chisun Hotel Seoul Myeongdong	h70	556416	299847	서울 중구
+Chloe Guest House	h80	551713	301971	서울 강남구
+Chosun Tourist Hotel	h70	484555	399393	충북 충주
+Chou Cake House	f50	555241	292141	서울 마포구
+Chucks Tap House	f90	554290	301562	서울 성동구
+Chungmuro Residence & Hotel	h80	556256	299905	서울 중구
+Ciel Hotel	h50	551904	290184	서울 영등포구
+Cima Hotel	h80	590598	305467	경기 동두천
+Circle Hotel Seoul	h90	554885	291074	서울 마포구
+Citadines Apart' Hotel	h80	316315	515844	부산 해운대구
+City HOF Chicken	f90	556220	297767	서울 중구
+Clara House	h70	554969	297455	서울 용산구
+Cleopatra Hotel ILSAN	h72	564152	278919	경기 고양
+Cleopatra Hotel ILSAN	h82	565000	279999	경기 고양
+Cloud Hookah Bar	f80	552577	303678	서울 강남구
+CnC Hotel	h70	289073	469237	경남 거제
+Co'op City Hotel Stayco	h70	549558	284499	서울 구로구
+Co'op Stay Hotel	h80	497572	284283	경기 평택
+Co-Op City Hotel Harborview	h80	127425	265912	제주 서귀포
+Co-Op City Hotel Seongsan	h70	146590	293193	제주 서귀포
+Co-op City hotel Jeju-Beach	h70	154339	266356	제주 서귀포
+Cocky Pub Hongdae	f80	555209	292289	서울 마포구
+Cocoon House	s50	557795	300459	서울 종로구
+Cocoon Stay Hongdae	h90	555695	292645	서울 마포구
+Coffe Hole	f40	301578	279044	전남 나주
+Coffee Hole	c50	550597	309950	서울 송파구
+Coffee Hole	c70	305140	296932	전남 화순
+Coffee Holic	c70	548523	303816	서울 강남구
+Coffee Home	c70	559862	293731	서울 은평구
+Coffee Hospital	c70	555526	290504	서울 마포구
+Coffee House	c70	539314	290956	경기 안양
+Coffee House	c70	543004	271652	인천 남동구
+Coffee House	c70	612320	420435	강원 인제
+Coffee House	c76	550332	302748	서울 강남구
+Coffee Roasting House Ryu	c80	539902	312660	경기 성남
+Coffee The Horang E	c60	548825	303150	서울 서초구
+Coffee and House	c50	324686	490408	경남 김해
+Coffeebar Hoja	c80	557242	297412	서울 종로구
+Come Home Coffee	c80	539138	305929	경기 성남
+Commodore Hotel Gyeongju	h90	384468	528506	경북 경주
+Companion Pet Hotel	h90	399746	442797	경북 칠곡
+Concorde Hotel Gyeongju	h70	384547	528426	경북 경주
+Connect Busan Hotel	h90	310055	503747	부산 중구
+Connected Hotel Guro	h90	550197	288337	서울 구로구
+Continental Hotel	h80	280218	236890	전남 목포
+Coop City Hotel	h82	549574	284494	서울 구로구
+Cordelia Hotel	h80	289270	461042	경남 거제
+Corner House	f70	551160	303986	서울 강남구
+Countryside Coffee House	c70	535409	296018	경기 군포
+Cozy House	f60	323470	501142	부산 북구
+Cozy House	f70	322866	509130	부산 금정구
+Cozy House	f70	520855	305309	경기 화성
+Cozy House	h70	387652	467989	대구 동구
+Cozy House Hongdae	h50	555671	292348	서울 마포구
+Cozy House 기장	f70	328280	525784	부산
+Cozy House 코지하우스	f70	314998	500538	부산 사상구
+Cozy House 파주운정점	f70	572325	275172	경기 파주
+Cozy Tree Hotel	h70	314816	506184	부산 부산진구
+Craft House	f70	451593	325807	세종 연기
+Crown Harbor Hotel Busan	h90	310756	503664	부산 중구
+Crown Hoffe Sookdaeipgu Branch	f70	554416	297186	서울 용산구
+Crown Hotel Changwon	h90	323781	464005	경남 창원
+Cullinan Hotel Guro	h70	551483	301598	서울 강남구
+Cygnus Hotel	h60	492016	305740	충남 아산
+D Hotel	h6x	555606	293767	서울 마포구
+D-Haus Hostel	h70	556419	300472	서울 중구
+DADA Tea House 다다티하우스	c70	538253	273586	인천 남동구
+DAOL Guest House	h80	555932	292446	서울 마포구
+DELICATESSEN at Hotel Riviera	f80	552390	305422	서울 강남구
+DH Naissance Hotel	h90	559269	301856	서울 성북구
+DIM hongdae	f80	555656	292474	서울 마포구
+Da-L'Ki House	f70	548623	312122	서울 송파구
+Da-on House	h70	555926	292545	서울 마포구
+Da-woo House	h80	555481	292806	서울 마포구
+Daecheon Hotel	h70	430486	253617	충남 보령
+Daega Hotpot Oxtail Bone Soup	f70	550121	293323	서울 동작구
+Daegu Exco Hotel Pied Exco	h80	390796	460848	대구 북구
+Daegu Grand Hotel	h90	385772	462516	대구 수성구
+Daegu Ondo Hotel	h90	385447	455801	대구 달서구
+Dalkom Guest House	h80	556348	299667	서울 중구
+Dancing Hong Kong	f70	551295	310371	서울 송파구
+Dandelion Tea House	c70	523281	313518	경기 용인
+Dangjin Hotel	h80	490196	270144	충남 당진
+Danyang Tourist Hotel Edelweiss	h60	498202	434846	충북 단양
+Dasan House	h80	556090	280994	서울 강서구
+Dawn Beach Hotel	h60	315044	511507	부산 수영구
+De Black Hong Kong	f70	553555	313269	서울 강동구
+Deep house	f70	279685	243133	전남 목포
+Deer House	f70	547515	303787	서울 서초구
+Defac Honor Cafe Yongsan	c50	553976	298135	서울 용산구
+Dehomme hotel gwanganri	h90	529219	379266	서울 수영구
+Del Pino Hotel	h70	621209	449407	강원 고성
+Den Hookah Bar	f80	553366	299118	서울 용산구
+Design Hotel Daniel Campanella	h70	563743	302577	서울 강북구
+Diamond Hotel	h70	526668	302799	경기 수원
+Diamond Tourist Hotel	h90	547540	259970	인천 중구
+Dip By Hooking Taste	f60	548892	303394	서울 서초구
+Dm Hotel	h70	557334	301931	서울 종로구
+Dobong Hotel Bay	h90	566780	304361	서울 도봉구
+Dodo House	h70	150970	252200	제주 서귀포
+Dongdaemun hwashin hostel	h80	556534	300352	서울 중구
+Dongducheon G7 Hotel	h80	590333	305456	경기 동두천
+Donggyeong Hotel	h70	556906	306892	서울 동대문구
+Donghae Hilden Tourist Hotel	h50	552469	510212	강원 동해
+Dono Hotel 1796	h90	528709	301391	경기 수원
+Doonggle House	h80	547731	296542	서울 관악구
+Doosan Guest House	h90	318989	459942	경남 창원
+DormyInn Seoul Hotel	h90	550577	302939	서울 강남구
+Dosan Hoikwan	f90	552302	303638	서울 강남구
+Dott Hotel Myeongdong	h70	556194	298779	서울 중구
+Douglas House	h90	555591	310899	서울 광진구
+Dragon Valley Hotel	h90	564566	468043	강원 평창
+Dubai Hotel	h90	315407	285282	광주 서구
+Dublin Hotel	h80	315505	505663	부산 부산진구
+Dunkin Coffee House	c90	544942	244753	인천 중구
+Dunkin’s coffee house	f90	555674	297345	서울 중구
+Dunsan Graytone Hotel	h90	435298	338709	대전 서구
+Dustin Guest House	h50	555543	292392	서울 마포구
+Dynasty Hotel Seoul	h60	550670	302972	서울 강남구
+ENA Suite Hotel Namdaemun	h90	556225	297389	서울 중구
+Earth and Sky Galbi House	f50	400030	441180	경북 칠곡
+East9 Hotel	h50	576215	487739	강원 강릉
+Eastern Hotel Lions Park	h70	383973	468818	대구 수성구
+Eastgate Tower Hotel	h60	556846	300758	서울 중구
+Easy Residence Hotel	h60	525836	303300	경기 수원
+Ebenezer Hotel	h80	154240	266694	제주 서귀포
+Ecahe Hotel	h60	148913	249485	제주 청주
+Eco House 韓國東大門小清新民宿	h52	556684	301482	서울 중구
+Eco House 韓國東大門小清新民宿	h52	556890	297701	서울 중구
+Eco Land Hotel	h72	145105	267253	제주
+Ecoland Hotel, WorldHotels Elite	h70	145480	266849	제주
+Ehwa Hotel Myeong-Dong	h70	556384	298776	서울 중구
+Eins Hotel	h80	124542	256649	제주 서귀포
+Ekonomy Hotel	h9x	412826	433413	경북 구미
+Ekonomy Hotel Incheon	h90	551852	272626	인천 부평구
+Ekonomy Hotel Mokpo	h62	279360	238901	전남 목포
+Ekonomy Hotel Mokpo	h62	280512	236935	전남 목포
+Ekonomy Hotel Myeongdong Central	h90	556406	298525	서울 중구
+Ekonomy Hotel Myeongdong Premier	h70	556128	298444	서울 중구
+Eldis Regent Hotel	h90	386641	458627	대구 중구
+Elim Guest House	h50	556014	299287	서울 중구
+Elim Hostel	h70	556900	300131	서울 중구
+Ellui Hotel	h90	150019	252189	제주 서귀포
+Elysee Hotel	h90	310105	503405	부산 중구
+Elysia Boutique Hotel	h90	316017	516222	부산 해운대구
+Embassy Housing Yongsan	h80	552275	298505	서울 용산구
+Encore Hotel	h90	388771	470608	대구 동구
+Eve Guest House	h70	555875	292563	서울 마포구
+Ever 8 Hotel	h70	555715	294260	서울 서대문구
+Ever Green Hotel	h70	280038	243045	전남 목포
+Ever Hotel	h50	148989	249475	제주 청주
+Ewha Hostel	h70	555540	292641	서울 마포구
+Ewha Hotel	h80	149480	249226	제주 가시버
+FM Coffee House	c90	315462	506377	부산 부산진구
+FOREVE HOUSE	c70	552387	303123	서울 강남구
+FRANKLIN STEAK HOUSE	f70	555922	293951	서울 서대문구
+Fairmont Seoul Hotel	h70	552654	292835	서울 영등포구
+Family House Hongdae	h80	555959	292336	서울 마포구
+Feel House	c70	382057	308675	전북 전주
+Feliz Hostel at Seoul	h50	555472	296764	서울 용산구
+Feliz casa Guest house	h80	556215	300085	서울 중구
+Fiona Hotel	h70	555663	294006	서울 마포구
+Fontana Beach Hotel	h90	279648	243245	전남 목포
+Forestar Hotel	h80	551104	308144	서울 송파구
+Fortune Hongdae Hostel	h72	554961	292074	서울 마포구
+Fortune Hongdae Hostel in Seoul	h70	555692	293443	서울 마포구
+Four Seasons Hotel Seoul	h80	557065	297540	서울 종로구
+Four Seasons House	h70	555134	291017	서울 마포구
+Fox Hotel Seoul	h50	548307	295451	서울 관악구
+Fresh Home Mart 프레쉬 홈 마트	m70	315888	515308	부산 해운대구
+Friemily Hotel	h80	281822	470469	경남 거제
+Friends House Restaurant	f80	591721	305943	경기 동두천
+Frieze House Seoul	s80	555609	300871	서울 중구
+Fullmoon Hostel	h70	547676	259904	인천 중구
+G Guest House In Seoul, Itaewon	h90	553332	299498	서울 용산구
+G House 게스트하우스	h90	384141	520342	경북 경주
+G-Stay Hotel Myeongdong	h90	555687	297761	서울 중구
+G2 Hotel	h70	556329	299029	서울 중구
+G7 Hotel	h80	314903	506101	부산 부산진구
+GL City Hotel	h80	549070	249947	인천 중구
+GLAD Hotel Yeouido	h90	552741	291727	서울 영등포구
+GUEST HOUSE	h73	548186	305576	서울 강남구
+GURO JS HOTEL	h70	547952	289130	서울 금천구
+Gaga Hotel Dongdaemun	h70	557369	301996	서울 종로구
+Gaga House Euljiro	h70	556283	299218	서울 중구
+Gajok Hoegwan	f70	555396	297266	서울 중구
+Galaxy Hotel	h80	150319	251257	제주 서귀포
+Gallery HOJAK	s60	313468	505308	부산 동구
+Gallery HoM	s90	558646	298180	서울 종로구
+Gangjeongi Neomcjineun House	f70	551878	304855	서울 강남구
+Gangnam Artnouveau Hotel	h70	547826	307864	서울 강남구
+Gangnam Family Hotel	h90	550642	303019	서울 강남구
+Gangneung Hockey Centre	s90	577619	490093	강원 강릉
+Gapyeong Sorak Tourist Hotel	h50	567806	347378	경기 가평
+Gary Cooper Hotel	h90	316203	515906	부산 해운대구
+Gaya Mini Hotel	h80	384146	521609	경북 경주
+Gaya Tourist Hotel	h70	469234	266294	충남 예산
+Gee Hotel	h90	471568	343084	충북 청주
+Genuine Coffee House	c80	568100	278819	경기 고양
+Geoje Island Hotel	h70	289116	469607	경남 거제
+Geoje Legend Hotel	h60	289208	469630	경남 거제
+Geoje Oasis Hotel	h80	288574	460386	경남 거제
+Geoje Ocean Hotel	h90	289069	469634	경남 거제
+Geojebusiness HOTEL	h80	288060	462099	경남 거제
+Gimhae The Gentle Hotel	h50	324572	490688	경남 김해
+Gingerbread House	s70	496219	304334	경기 평택
+Girls Generation Hostel	h50	556613	299304	서울 중구
+Global Inn Busan Nampodong Hotel	h70	309799	503339	부산 중구
+Glocaloca Hotel	h70	556826	297746	서울 중구
+Gloucester Hotel Jeju	h70	148998	249280	제주 청주
+Gloucester Hotels & Resorts	h90	150452	254024	제주 서귀포
+Glouceter hotel kintex	h70	566830	274805	경기 고양
+Glue Hotel	h90	557577	300400	서울 종로구
+GnB Hotel	h90	310126	502483	부산 중구
+Go Hostel	h80	387089	459684	대구 중구
+Gogo House	h60	543920	246028	인천 중구
+Gogos Hongdae	f70	555022	292226	서울 마포구
+Gold River Hotel	h90	547833	287691	서울 금천구
+Golden City Hotel Dongdaemun	h90	556224	306097	서울 동대문구
+Golden Hotel Incheon	h90	546559	270865	인천 남동구
+Golden Seoul Hotel	h90	554787	287807	서울 양천구
+Gom Guest House Seoul Station	h60	555174	297420	서울 중구
+Good Ol' Days Hotel	h90	310112	503590	부산 중구
+Good Time Hotel	h70	549221	272718	인천 부평구
+Goodigli Guest House	h60	145898	243394	제주
+Goodstay Dove Hotel	h50	321906	507967	부산 동래구
+Goodstay Q Hotel	h50	528690	321599	경기 용인
+Google Hotel In Korea	h70	547397	259851	인천 중구
+Goyooinn&Homes	h70	550648	305173	서울 강남구
+Gr8 Hookah Bar Gangnam	f60	550098	302505	서울 강남구
+Grabel Hotel	h90	149245	242867	제주
+Grammos Hotel	h90	550255	303979	서울 강남구
+Grand Bleu Hotel & Residence	h70	548865	256174	인천 중구
+Grand Palace Hotel	h90	540179	270937	인천 남동구
+Grand Tourist Hotel	h70	497026	391547	충북 충주
+Grandis Hotel	h70	313541	509123	부산 남구
+Granny's Home 할머니네집	f70	528576	301575	경기 수원
+Gray Ground Hotel	h70	316138	515870	부산 해운대구
+Greasy House	f90	550873	310493	서울 송파구
+Great Hookah Bar	f80	555004	292183	서울 마포구
+Greenhof Hof & Chicken Special	f70	556094	299155	서울 중구
+Grey 193 Hotel	h70	315389	512441	부산 수영구
+Grey Honey Roastery	c50	553923	294800	서울 마포구
+Grey Hotel	h70	576656	487600	강원 강릉
+Gridt Hotel	h70	384433	520470	경북 경주
+Grill House	f70	240039	232877	전남 진도
+Guest House	h92	620466	459209	강원 속초
+Guest House Myeongdong	h86	556122	298749	서울 중구
+Guest House The Hill	h80	555771	298538	서울 중구
+Guest house Becky	h50	381708	314942	전북 전주
+Guest house The Friends	h70	343772	530653	울산
+Guest house at Gangneung Station	h80	576308	490430	강원 강릉
+Guro Hotel Oasis	h70	548333	290082	서울 구로구
+Guwol Hotel	h52	544078	270832	인천 남동구
+GwangJu SunFlower Hostel	h80	317351	291647	광주 북구
+Gwangalli Hotel Ryokan Bada	h70	315505	512431	부산 수영구
+Gwangju Hound Hotel	h70	314420	291575	광주 동구
+Gwangju Madrid Hotel	h80	313864	279352	광주 광산구
+Gwangmyeong JS Boutique Hotel	h90	547422	286886	서울 금천구
+Gwangmyeong Valt Hotel	h70	547474	286993	서울 금천구
+Gyeongju Guest House	h50	384232	521763	경북 경주
+Gyeongju Hostel	h80	384025	520458	경북 경주
+Gyeongju Kids & Family Hotel	h70	378398	532854	경북 경주
+Gyeongju Park Tourist Hotel	h90	383900	520441	경북 경주
+Gyeongju SHIHYO Hotel	h70	384042	520301	경북 경주
+H Avenue Hotel	h70	315074	285419	광주 서구
+H Avenue Hotel Dongdaemun Sungshin	h80	559421	301910	서울 성북구
+H Avenue Hotel Gwangalli	h90	315360	512463	부산 수영구
+H Avenue Hotel Idae	h80	555618	294256	서울 마포구
+H Avenue Hotel Kondae Seongsoo	h90	554606	306647	서울 광진구
+H Hostel Itaewon	h90	553207	299458	서울 용산구
+H' Oven	f72	547780	312470	서울 송파구
+H'otte Praha	c80	528679	301229	경기 수원
+H.Y Palace Hotel	h60	124708	255836	제주 서귀포
+HHSS HOUSE	c70	555846	290761	서울 마포구
+HO CHICKEN	f70	550833	308329	서울 송파구
+HO CHICKEN	f70	560960	301997	서울 성북구
+HO CHICKEN 호치킨 광교중흥어뮤즈점	f70	528251	305747	경기 수원
+HOANG VIET	f70	550597	310882	서울 송파구
+HOANG VIET	f73	552556	302756	서울 강남구
+HOAVY	m50	483598	380248	충북 괴산
+HODIBOX	f70	549912	304839	서울 강남구
+HOF BEAN	f70	553020	292630	서울 영등포구
+HOHO Plus	s70	148050	245641	제주
+HOHODANG 호호당	m90	552500	304900	서울 강남구
+HOLIDAYPACKERS.official	m70	553116	307906	서울 광진구
+HOLLYS	c70	570935	318515	경기 남양주
+HOLLYS	c74	548987	278374	경기 부천
+HOLLYS	c74	549864	276291	경기 부천
+HOLLYS	c75	553700	288014	서울 양천구
+HOLLYS	f72	561521	306415	서울 노원구
+HOLLYS COFFEE	c70	316184	498766	부산 사상구
+HOLLYS COFFEE	c70	321208	411327	경남 진주
+HOLLYS COFFEE	c70	323067	508804	부산 금정구
+HOLLYS COFFEE	c70	327795	471540	경남 김해
+HOLLYS COFFEE	c70	338092	524873	부산
+HOLLYS COFFEE	c70	349255	543171	울산 동구
+HOLLYS COFFEE	c70	383160	510922	경북 경주
+HOLLYS COFFEE	c70	401195	443055	경북 칠곡
+HOLLYS COFFEE	c70	401248	534974	경북 포항
+HOLLYS COFFEE	c70	462044	415022	경북 문경
+HOLLYS COFFEE	c70	514357	288104	경기 화성
+HOLLYS COFFEE	c70	523815	356877	경기 여주
+HOLLYS COFFEE	c70	526395	303233	경기 수원
+HOLLYS COFFEE	c70	533654	281086	경기 안산
+HOLLYS COFFEE	c70	534641	270153	경기 시흥
+HOLLYS COFFEE	c70	534909	394955	강원 원주
+HOLLYS COFFEE	c70	538499	312071	경기 성남
+HOLLYS COFFEE	c70	539243	264906	인천 연수구
+HOLLYS COFFEE	c70	540309	310644	경기 성남
+HOLLYS COFFEE	c70	547786	300687	서울 서초구
+HOLLYS COFFEE	c70	548103	288176	서울 금천구
+HOLLYS COFFEE	c70	548804	310191	서울 강남구
+HOLLYS COFFEE	c70	549944	303587	서울 강남구
+HOLLYS COFFEE	c70	549992	288847	서울 구로구
+HOLLYS COFFEE	c70	550159	277058	경기 부천
+HOLLYS COFFEE	c70	550664	289066	서울 구로구
+HOLLYS COFFEE	c70	551818	302267	서울 강남구
+HOLLYS COFFEE	c70	552243	287013	서울 양천구
+HOLLYS COFFEE	c70	552815	287491	서울 양천구
+HOLLYS COFFEE	c70	553061	284729	서울 강서구
+HOLLYS COFFEE	c70	555480	292279	서울 마포구
+HOLLYS COFFEE	c70	555840	283866	서울 강서구
+HOLLYS COFFEE	c70	556000	280451	서울 강서구
+HOLLYS COFFEE	c70	557109	299942	서울 종로구
+HOLLYS COFFEE	c70	557954	289944	서울 마포구
+HOLLYS COFFEE	c70	558085	291210	서울 서대문구
+HOLLYS COFFEE	c70	558784	267529	인천 서구
+HOLLYS COFFEE	c70	565369	305927	서울 노원구
+HOLLYS COFFEE	c70	565882	312775	경기 남양주
+HOLLYS COFFEE	c70	606892	417234	강원 인제
+HOLLYS Coffee	c70	539760	311096	경기 성남
+HOLLYS Coffee	c80	311524	504278	부산 동구
+HOLY MOLY Cafe & Pet Salon	c60	384414	459563	대구 남구
+HOLZ	f70	142439	239652	제주
+HOMAC	f50	548731	278118	경기 부천
+HOMAC	f70	154256	266807	제주 서귀포
+HOME Bistro and Cafe	f90	316418	516372	부산 해운대구
+HOME LOVER COOKIE	f70	547683	304797	서울 강남구
+HOMEO Cigar And Furniture	f70	551444	305223	서울 강남구
+HOMES Stay Suwon 홈즈스테이 수원	h70	526815	302702	경기 수원
+HON	f79	552252	302082	서울 강남구
+HON Sukiyaki	f80	552285	302054	서울 강남구
+HONOHONO bakeshop	c70	524766	304233	경기 수원
+HOP CHOU CREAM 홉슈	f70	551608	290720	서울 영등포구
+HOPS	f5x	480640	315199	충남 천안
+HOSEO Arthall	s90	557065	284161	서울 강서구
+HOT-T	m50	315277	505811	부산 부산진구
+HOTDOGI	f70	127421	228027	제주 서귀포
+HOTEL 166	h60	526539	303509	경기 수원
+HOTEL ALL GEOJE	h70	284036	469956	경남 거제
+HOTEL AU	h80	386724	459812	대구 중구
+HOTEL BLANC	h70	550443	304320	서울 강남구
+HOTEL Banana	h80	321965	284973	광주 광산구
+HOTEL CLIO	h50	548058	295087	서울 관악구
+HOTEL COMO	h60	526507	302763	경기 수원
+HOTEL GRIM JONGNO	h70	557217	298968	서울 종로구
+HOTEL May	h50	558859	305433	서울 동대문구
+HOTEL SOHSUL	h70	548635	301387	서울 서초구
+HOTEL STAY INN	h72	556703	300636	서울 중구
+HOTEL STAY inn	h72	555190	297385	서울 용산구
+HOTEL Soosunhwa	c90	556564	299177	서울 중구
+HOTEL Sunshine	h90	434913	343798	대전 동구
+HOTEL yaja	h7x	463331	348539	충북 청주
+HOU cook & wine, 서교동	f80	555129	291888	서울 마포구
+HOURS	f72	554216	298742	서울 용산구
+HOXY	c70	318548	504801	부산 부산진구
+HOY	c70	433660	339072	대전 서구
+HO•HO	f73	556063	299254	서울 중구
+Haema Hotel	h90	148972	248962	제주 청주
+Haengju House	f70	528498	301149	경기 수원
+Haeundae Beach House Guesthouse	h80	316214	516717	부산 해운대구
+Haeundae Business Hotel S	h80	316165	515697	부산 해운대구
+Haeundae Central Hotel	h70	316085	516831	부산 해운대구
+Haeundae GT Hotel	h70	316069	515624	부산 해운대구
+Haeundae Hound Signature Hotel	h70	316106	515684	부산 해운대구
+Haeundae Marianne Hotel	h90	316153	516456	부산 해운대구
+Haevichi Hotel&Resort Jeju	h90	132312	284473	제주 서귀포
+Haeya Boutique Hotel	h60	354072	535127	울산 남구
+Haha Guest House	h90	553184	297299	서울 용산구
+Hai DiLao Hot Pot	f70	556428	298307	서울 중구
+Hana Hotel	h80	124989	240816	제주 서귀포
+Handpicked Hotel and Collections	h90	550120	293356	서울 동작구
+Haneul Arae Hotel	h50	321677	507833	부산 동래구
+Hannah Guest House	h90	148588	241649	제주
+Hanok Hotel DAAM	h90	557642	298960	서울 종로구
+Hanok Hotel Hallagung	h80	124848	257831	제주 서귀포
+Hans House	h80	557738	297051	서울 종로구
+Hanyang Guest House	h80	529830	283869	경기 안산
+Happy Garden Guest House	h80	555798	298601	서울 중구
+Harbor Grill & Guest house	c60	578461	493038	강원 강릉
+Harbor Hotel	h80	151771	253835	제주 서귀포
+Harmony Hotel	h90	553825	313808	서울 강동구
+Haru Coffee House	c70	554192	305386	서울 성동구
+Hawaii Hotel Jeju	h70	148290	249146	제주 청주
+Hearts House	c70	554917	306538	서울 성동구
+Hello Guest House	h70	316071	515852	부산 해운대구
+Hello Jeju Hotel and Guest House	h50	124085	256140	제주 서귀포
+Hello Stranger Guesthouse Hongdae	h70	556180	292127	서울 마포구
+Hera Hotel	h80	388156	463030	대구 동구
+Herington Tourist Hotel	h50	478250	299828	충남 아산
+Heritage Design Hotel	h70	310048	492884	부산 강서구
+Hermes Hotel	h80	309921	502522	부산 중구
+Heungdae Grand Hotel Busan, Korea	h60	318785	507975	부산 연제구
+Heyy, Seogwipo hotel	h80	124635	256005	제주 서귀포
+Hi Guest House, Seoul Korea	h50	557435	289923	서울 마포구
+Hi Korea Hostel	h70	315971	515371	부산 해운대구
+Hidden Bay Hotel	h70	356910	535917	울산 북구
+Hidden Bay Hotel	h90	272164	369943	전남 여수
+Hidden Cliff Hotel & Nature	h90	125457	240277	제주 서귀포
+Hidy House	f90	555594	301245	서울 중구
+High Holborn	f70	554757	302187	서울 성동구
+High1 Convention Hotel	h70	521348	482154	강원 정선
+Hill House Hotel	h60	555680	298199	서울 중구
+Ho Bar	f70	463324	345990	충북 청주
+Ho Chicken	f50	550715	273352	인천 부평구
+Ho Chicken	f70	554198	295167	서울 마포구
+Ho Chicken	f70	558405	287983	서울 마포구
+Ho Lee Chow	f70	556423	298512	서울 중구
+Ho Myoung San Valley	h40	576929	346893	경기 가평
+Ho bar	f70	316035	516184	부산 해운대구
+HoKo	c9x	152508	258202	제주
+HoNe-호네	f80	620830	459100	강원 속초
+Hoabinh	f70	556403	297609	서울 중구
+Hoam	s80	513963	403555	서울 양천구
+Hoam-san	s60	429388	309501	충남 논산
+Hoam-san	s70	285306	442001	경남 통영
+Hoam-san	s70	308750	443084	경남 창원
+Hoam-san	s70	358056	464056	
+Hoam-san	s70	544306	395027	
+Hoang Viet	f70	552963	292192	서울 영등포구
+Hoang Viet	f73	548276	304404	서울 강남구
+Hoang Viet	f73	548780	301286	서울 서초구
+Hoang Viet Moc	f70	550302	302775	서울 강남구
+Hoankiem Cafe	f70	556178	292664	서울 마포구
+Hobar	c50	323166	508614	부산 금정구
+Hobby	f6x	553286	297372	서울 용산구
+Hobby shop&Electric scooter shop	m60	495942	304318	경기 평택
+Hobhob	f80	435218	337343	대전 서구
+Hobin Ⅱ	s80	550606	302021	서울 강남구
+Hobong Toastwich	f70	151320	252559	제주 서귀포
+Hoboss Pizza	f70	413852	442095	경북 구미
+Hodu King	f70	556441	298266	서울 중구
+Hodu-Gwaja	f70	478759	317354	충남 천안
+Hodu-san	s50	275305	384112	경남 남해
+Hoeamgogae	s50	584511	311562	경기 포천
+Hoebong-san	s50	530228	417828	강원 영월
+Hoedong Reservoir	s60	324614	511825	부산 금정구
+Hoehyeon City	m70	555842	298099	서울 중구
+Hoejin-myeon	s70	248300	293900	전남 장흥
+Hoejin-myeon	s70	248545	297623	
+Hoek-kogae	s50	492222	504362	경북
+Hoemunsan	s60	349981	310604	
+Hoengak-san	s50	492833	508750	
+Hoengsŏng-daem	s60	554389	403167	
+Hoffen coffee	c70	560567	291603	서울 은평구
+Hofmann Bakery	f70	552273	302135	서울 강남구
+Hogupo Station	t90	540162	270869	인천 남동구
+Hogwadang	f70	554645	304362	서울 성동구
+Hohitcoffee	f50	567882	276467	경기 고양
+Hoho Miyol	f90	554874	292303	서울 마포구
+Hohohobeach	s50	550913	288878	서울 구로구
+Hohoon Table	f80	356671	524738	울산 남구
+Hoi Polloi Coffee Roasters	c90	562528	307654	서울 노원구
+Hoikwan	f80	556389	299028	서울 중구
+Hoja	f70	152143	285758	제주
+Hoji Bobo Steak House	f70	553404	298959	서울 용산구
+HojiBobo Halal Meat Store	m60	561453	270911	경기 김포
+Hokumoku	f90	536238	310606	경기 성남
+Hola Avo	f70	552976	296407	서울 용산구
+Hola Losa	f80	322179	284351	광주 광산구
+Hola Mexico 올라 메히꼬	f70	528376	301165	경기 수원
+Hola Tapas	f90	540706	297266	경기 안양
+Hola 진주	f90	318693	409086	경남 진주
+Holawa’bar-올라와	f70	553426	297335	서울 용산구
+Holding coffee	c70	520360	484991	강원 정선
+Holibanum	c60	556206	316197	서울 강동구
+Holic Babe	f70	386024	459994	대구 중구
+Holiday	c7x	563567	302006	서울 강북구
+Holiday Inn Express Seoul Hongdae	h90	555757	292668	서울 마포구
+Holiday Inn Express Suwon Ingye	h70	526736	303021	경기 수원
+Holiday Inn Gwangju, Korea	h90	314771	283810	광주 서구
+Holiday Inn Incheon Songdo	h90	539319	263290	인천 연수구
+Holiday Inn Resort Hotel	h80	565687	467362	강원 평창
+Holiday Karaoke Club	f60	462404	343286	충북 청주
+Holiday Seoul	f80	552571	303734	서울 강남구
+Holiday Thai clup karaoke	f70	453044	336746	세종 청원
+Hollain	h90	554821	292200	서울 마포구
+Holland & Barrett	m60	549596	302763	서울 강남구
+Hollen	c80	555542	283685	서울 강서구
+Holllys Coffee 할리스커피 공덕역북카페점	c60	554359	295131	서울 마포구
+Holly Bear	c70	516865	262769	경기 화성
+Holly hock	f50	560582	282900	경기 고양
+Holly's Coffee	c60	548595	278180	경기 부천
+Holly's Coffee	c70	387877	481007	경북 경산
+Holly's Coffee	c80	549097	272251	인천 부평구
+Hollys	c70	306778	456251	경남 창원
+Hollys	c70	396691	271635	전북 군산
+Hollys	c70	430571	251658	충남 보령
+Hollys	c70	521331	305265	경기 화성
+Hollys	c70	554493	332355	경기 양평
+Hollys	c70	555891	303690	서울 성동구
+Hollys	c72	545579	244443	인천 중구
+Hollys Coffe	c9x	353790	533585	울산 남구
+Hollys Coffee	c40	556774	293068	서울 마포구
+Hollys Coffee	c50	295410	348540	전남 순천
+Hollys Coffee	c50	435107	337725	대전 서구
+Hollys Coffee	c50	498226	394097	충북 충주
+Hollys Coffee	c50	527542	307206	경기 수원
+Hollys Coffee	c50	527817	301601	경기 수원
+Hollys Coffee	c50	532470	312528	경기 용인
+Hollys Coffee	c50	547682	304487	서울 서초구
+Hollys Coffee	c50	550436	304996	서울 강남구
+Hollys Coffee	c50	550592	300703	서울 서초구
+Hollys Coffee	c50	550668	307433	서울 강남구
+Hollys Coffee	c50	553806	314014	서울 강동구
+Hollys Coffee	c50	557592	292774	서울 서대문구
+Hollys Coffee	c50	557747	297229	서울 종로구
+Hollys Coffee	c50	564567	267057	경기 김포
+Hollys Coffee	c60	315495	505900	부산 진구
+Hollys Coffee	c60	383878	446812	대구 달서구
+Hollys Coffee	c60	432674	342748	대전 중구
+Hollys Coffee	c60	450838	326266	세종 연기
+Hollys Coffee	c60	482471	313723	충남 천안
+Hollys Coffee	c60	483226	313251	충남 천안
+Hollys Coffee	c60	514844	307518	경기 오산
+Hollys Coffee	c60	534612	393194	강원 원주
+Hollys Coffee	c60	546317	413389	강원 횡성
+Hollys Coffee	c60	546427	268088	인천 미추홀구
+Hollys Coffee	c60	547574	286838	서울 금천구
+Hollys Coffee	c60	550000	292042	서울 영등포구
+Hollys Coffee	c60	550127	298686	서울 서초구
+Hollys Coffee	c60	550858	306679	서울 강남구
+Hollys Coffee	c60	552377	292416	서울 영등포구
+Hollys Coffee	c60	555829	297797	서울 중구
+Hollys Coffee	c60	558895	300707	서울 종로구
+Hollys Coffee	c60	573953	304830	경기 의정부
+Hollys Coffee	c60	576468	277464	경기 파주
+Hollys Coffee	c70	302340	480700	부산 강서구
+Hollys Coffee	c70	314429	503501	부산 부산진구
+Hollys Coffee	c70	315194	284847	광주 서구
+Hollys Coffee	c70	323926	458353	경남 창원
+Hollys Coffee	c70	326461	522561	부산
+Hollys Coffee	c70	372376	519244	울산
+Hollys Coffee	c70	385518	450671	대구 달서구
+Hollys Coffee	c70	389115	455398	대구 서구
+Hollys Coffee	c70	410670	441912	경북 구미
+Hollys Coffee	c70	419960	400332	경북 김천
+Hollys Coffee	c70	420045	400068	경북 김천
+Hollys Coffee	c70	431894	307039	충남 공주
+Hollys Coffee	c70	433946	338901	대전 서구
+Hollys Coffee	c70	463259	345345	충북 청주
+Hollys Coffee	c70	478892	300143	충남 아산
+Hollys Coffee	c70	520738	298840	경기 화성
+Hollys Coffee	c70	534805	394600	강원 원주
+Hollys Coffee	c70	535173	312314	경기 성남
+Hollys Coffee	c70	538662	264404	인천 연수구
+Hollys Coffee	c70	539323	296317	경기 안양
+Hollys Coffee	c70	544813	245083	인천 중구
+Hollys Coffee	c70	547149	293386	서울 관악구
+Hollys Coffee	c70	548648	301557	서울 서초구
+Hollys Coffee	c70	553393	273560	인천 계양구
+Hollys Coffee	c70	554460	294669	서울 마포구
+Hollys Coffee	c70	557932	299915	서울 종로구
+Hollys Coffee	c70	561838	307755	서울 노원구
+Hollys Coffee	c70	566556	311990	경기 남양주
+Hollys Coffee	c70	618990	458633	강원 속초
+Hollys Coffee	c70	621820	459393	강원 속초
+Hollys Coffee	c80	150919	247298	제주 여수
+Hollys Coffee	c80	313677	510049	부산 남구
+Hollys Coffee	c80	320524	508175	부산 동래구
+Hollys Coffee	c80	382765	317040	전북 전주
+Hollys Coffee	c80	426510	457673	경북 군위
+Hollys Coffee	c80	435145	339889	대전 서구
+Hollys Coffee	c80	435546	334246	대전 유성구
+Hollys Coffee	c80	506691	306245	경기 평택
+Hollys Coffee	c80	516578	306461	경기 오산
+Hollys Coffee	c80	525091	307408	경기 수원
+Hollys Coffee	c80	525375	404868	강원 원주
+Hollys Coffee	c80	527966	344511	경기 이천
+Hollys Coffee	c80	538399	285555	경기 시흥
+Hollys Coffee	c80	547803	515899	강원 삼척
+Hollys Coffee	c80	548449	304618	서울 강남구
+Hollys Coffee	c80	548590	292922	서울 관악구
+Hollys Coffee	c80	549836	302786	서울 강남구
+Hollys Coffee	c80	553549	309548	서울 광진구
+Hollys Coffee	c80	565372	269824	경기 김포
+Hollys Coffee	c80	575917	400640	강원 홍천
+Hollys Coffee	c90	280098	242345	전남 목포
+Hollys Coffee	c90	314171	467071	경남 창원
+Hollys Coffee	c90	315895	518247	부산 해운대구
+Hollys Coffee	c90	315991	516164	부산 해운대구
+Hollys Coffee	c90	317475	519660	부산 해운대구
+Hollys Coffee	c90	322151	468441	경남 창원
+Hollys Coffee	c90	499314	308686	경기 평택
+Hollys Coffee	c90	526013	302442	경기 수원
+Hollys Coffee	c90	535860	293332	경기 군포
+Hollys Coffee	c90	539104	263929	인천 연수구
+Hollys Coffee	c90	551067	306081	서울 강남구
+Hollys Coffee	c90	553344	290134	서울 영등포구
+Hollys Coffee	c90	554767	314309	서울 강동구
+Hollys Coffee	c90	554863	291382	서울 마포구
+Hollys Coffee	c90	557064	297627	서울 종로구
+Hollys Coffee	c90	611975	463113	강원 양양
+Hollys Coffee	f60	531386	283036	경기 안산
+Hollys Coffee	f70	381405	241049	전북 군산
+Hollys Coffee Ansan Jungang Branch	c70	531454	283860	경기 안산
+Hollys Coffee Bongmu Park Branch	c90	392161	464562	대구 동구
+Hollys Coffee Itaewon	c70	553439	299418	서울 용산구
+Hollys Coffee Still Land Branch	c60	534699	270242	경기 시흥
+Hollys Coffee 부산해운대비치점	c60	316232	515986	부산 해운대구
+Hollys Coffee 인천 검단사거리점	c70	560162	265633	인천 서구
+Hollys Coffee 할리스 커피	c50	553444	265123	인천 서구
+Hollys Coffee, Busan Gwangbok-dong	f70	309874	503246	부산 중구
+Hollys coffee	c70	556357	296905	서울 중구
+Hollys coffee 공주점	c80	445560	312500	충남 공주
+Hollywood	f70	556520	294570	서울 서대문구
+Hollywood Manbald DVD Cinema	s50	539912	292313	경기 안양
+Hollywood club KOREA	f60	565504	262548	경기 김포
+Hololok Coffee	c80	557407	301525	서울 종로구
+Holy Bean Coffee	c50	551039	284313	서울 양천구
+Holy Cross	c90	435214	337691	대전 서구
+Holy Papa	s60	387030	459101	대구 중구
+Holy Seat Coffee Supply	c80	149482	254141	제주 서귀포
+Holywood 홀리우드	f80	432545	342371	대전 중구
+Holz공방	m70	387010	454017	대구 서구
+Homac	f72	554848	291788	서울 마포구
+Homac	f82	555961	292436	서울 마포구
+Home Hotel	h80	315641	506175	부산 부산진구
+Home Korean Cuisine	f70	557785	298027	서울 종로구
+Home Mart	m60	553398	299379	서울 용산구
+Home Plus Supermarket	m90	557451	303826	서울 동대문구
+Home Star Cafe	f70	556431	298404	서울 중구
+Home Sukki	f90	551633	303567	서울 강남구
+Home of The	c80	564303	278823	경기 고양
+Home plus	m70	349917	542790	울산 동구
+Home plus express	m50	554769	304442	서울 성동구
+Homebodycoffeeclub	c90	561004	313711	경기 구리
+Homebound	f50	446057	312012	충남 공주
+Homedown	f90	555284	290489	서울 마포구
+Homemade	c50	316160	517655	부산 해운대구
+Homeo	f80	578872	269798	경기 파주
+Homeplus	m70	499000	291607	경기 평택
+Homeplus	m70	544639	516827	강원 삼척
+Homeplus	m70	553877	321229	경기 하남
+Homeplus Asiad	m50	319133	506417	부산 동래구
+Homeplus Express	m70	311250	501649	부산 서구
+Homeplus Express	m70	316189	511375	부산 수영구
+Homeplus Express	m70	316787	517922	부산 해운대구
+Homeplus Express	m70	317563	406501	경남 진주
+Homeplus Express	m70	317898	512264	부산 해운대구
+Homeplus Express	m70	326363	501968	부산 북구
+Homeplus Express	m70	380878	453223	대구 달서구
+Homeplus Express	m70	389047	459196	대구 북구
+Homeplus Express	m70	430823	333617	대전 서구
+Homeplus Express	m70	433782	339346	대전 서구
+Homeplus Express	m70	434799	338995	대전 서구
+Homeplus Express	m70	436009	339519	대전 서구
+Homeplus Express	m70	436196	337839	대전 서구
+Homeplus Express	m70	483360	314582	충남 천안
+Homeplus Express	m70	520984	306016	경기 화성
+Homeplus Express	m70	524696	306136	경기 수원
+Homeplus Express	m70	526449	307785	경기 수원
+Homeplus Express	m70	527453	304398	경기 수원
+Homeplus Express	m70	529248	303123	경기 수원
+Homeplus Express	m70	530428	299256	경기 수원
+Homeplus Express	m70	530473	304708	경기 수원
+Homeplus Express	m70	531100	311187	경기 용인
+Homeplus Express	m70	531399	311031	경기 용인
+Homeplus Express	m70	532261	309556	경기 용인
+Homeplus Express	m70	532461	294484	경기 의왕
+Homeplus Express	m70	533192	312635	경기 용인
+Homeplus Express	m70	533509	308922	경기 용인
+Homeplus Express	m70	533945	312120	경기 성남
+Homeplus Express	m70	534947	292648	경기 군포
+Homeplus Express	m70	536445	312795	경기 성남
+Homeplus Express	m70	536522	311485	경기 성남
+Homeplus Express	m70	536984	310634	경기 성남
+Homeplus Express	m70	537036	314366	경기 성남
+Homeplus Express	m70	537164	293499	경기 군포
+Homeplus Express	m70	538249	292927	경기 안양
+Homeplus Express	m70	538571	296182	경기 안양
+Homeplus Express	m70	539221	272641	인천 남동구
+Homeplus Express	m70	539630	263911	인천 연수구
+Homeplus Express	m70	540524	312189	경기 성남
+Homeplus Express	m70	540782	289883	경기 안양
+Homeplus Express	m70	543014	271622	인천 남동구
+Homeplus Express	m70	545574	312713	경기 성남
+Homeplus Express	m70	547214	304665	서울 서초구
+Homeplus Express	m70	547723	312770	서울 송파구
+Homeplus Express	m70	548060	283943	서울 구로구
+Homeplus Express	m70	548307	305293	서울 강남구
+Homeplus Express	m70	548353	299674	서울 서초구
+Homeplus Express	m70	548394	294628	서울 관악구
+Homeplus Express	m70	548467	286927	서울 금천구
+Homeplus Express	m70	548522	280296	경기 부천
+Homeplus Express	m70	548560	298618	서울 서초구
+Homeplus Express	m70	548913	274037	인천 부평구
+Homeplus Express	m70	549311	314576	서울 송파구
+Homeplus Express	m70	549571	304278	서울 강남구
+Homeplus Express	m70	549577	287346	서울 구로구
+Homeplus Express	m70	549613	305270	서울 강남구
+Homeplus Express	m70	549651	291312	서울 영등포구
+Homeplus Express	m70	549727	294478	서울 동작구
+Homeplus Express	m70	549755	313531	서울 송파구
+Homeplus Express	m70	549835	305969	서울 강남구
+Homeplus Express	m70	549871	277798	경기 부천
+Homeplus Express	m70	549933	301276	서울 서초구
+Homeplus Express	m70	550120	277195	경기 부천
+Homeplus Express	m70	550210	309667	서울 송파구
+Homeplus Express	m70	550242	304961	서울 강남구
+Homeplus Express	m70	550416	273970	인천 부평구
+Homeplus Express	m70	550606	290993	서울 영등포구
+Homeplus Express	m70	550623	310871	서울 송파구
+Homeplus Express	m70	550688	301382	서울 서초구
+Homeplus Express	m70	550771	275134	경기 부천
+Homeplus Express	m70	551040	301949	서울 서초구
+Homeplus Express	m70	551054	305502	서울 강남구
+Homeplus Express	m70	551210	292631	서울 동작구
+Homeplus Express	m70	551503	286132	서울 양천구
+Homeplus Express	m70	552577	262968	인천 서구
+Homeplus Express	m70	552809	303680	서울 강남구
+Homeplus Express	m70	553038	265251	인천 서구
+Homeplus Express	m70	553418	301015	서울 용산구
+Homeplus Express	m70	553632	288068	서울 양천구
+Homeplus Express	m70	553828	314037	서울 강동구
+Homeplus Express	m70	554092	294141	서울 마포구
+Homeplus Express	m70	554116	301123	서울 성동구
+Homeplus Express	m70	554151	283951	서울 강서구
+Homeplus Express	m70	554513	286234	서울 양천구
+Homeplus Express	m70	554695	304897	서울 성동구
+Homeplus Express	m70	554767	284932	서울 강서구
+Homeplus Express	m70	554953	301804	서울 성동구
+Homeplus Express	m70	555233	313508	서울 강동구
+Homeplus Express	m70	555286	282709	서울 강서구
+Homeplus Express	m70	555373	308976	서울 광진구
+Homeplus Express	m70	555446	285133	서울 강서구
+Homeplus Express	m70	555759	308012	서울 광진구
+Homeplus Express	m70	556001	284619	서울 강서구
+Homeplus Express	m70	556282	301560	서울 중구
+Homeplus Express	m70	556471	292008	서울 마포구
+Homeplus Express	m70	557061	297523	서울 종로구
+Homeplus Express	m70	557373	301593	서울 종로구
+Homeplus Express	m70	558841	299970	서울 종로구
+Homeplus Express	m70	559080	314500	경기 구리
+Homeplus Express	m70	559931	306193	서울 동대문구
+Homeplus Express	m70	560596	296764	서울 종로구
+Homeplus Express	m70	561126	291650	서울 은평구
+Homeplus Express	m70	561773	293295	서울 은평구
+Homeplus Express	m70	565009	311294	경기 남양주
+Homeplus Express	m70	565770	283791	경기 고양
+Homeplus Express	m70	567816	276467	경기 고양
+Homeplus Hapjeong	m80	555093	291370	서울 마포구
+Homeplus Shopping Mall	m80	575215	307080	경기 의정부
+Homer	f72	553576	299983	서울 용산구
+Homer Pizza	f80	553716	298767	서울 용산구
+Homers Hotel	h90	315341	511802	부산 수영구
+Homestead Coffee	c50	556284	298443	서울 중구
+Homestead Coffee	c70	315556	513340	부산 수영구
+Homestead Coffee	c70	553939	307098	서울 광진구
+Homestead Gwangalli	c60	315565	513328	부산 수영구
+Homestead Retro Table I’m Home	c70	532200	311026	경기 용인
+Hometown Katsu Cheongsapo Branch	f70	316079	519169	부산 해운대구
+Homewood Coffee	c60	554432	304954	서울 성동구
+Homi-ro 170 Sandwich and Coffee	c80	462397	351800	충북 청주
+Homibing	f50	555468	292281	서울 마포구
+Homidam	f70	383908	462629	대구 수성구
+Homie Coffee	c70	556023	296665	서울 중구
+Homie's Pizza	f80	537200	311521	경기 성남
+Homies	f70	528556	301393	경기 수원
+Homigot Hannah Restaurant	f70	407818	556397	경북 포항
+Homigot Sunrise Plaza	s70	407667	556930	경북 포항
+Homiro170	f62	462397	351796	충북 청주
+Homm Marina Sokcho	s92	619025	459574	강원 속초
+Hommage	f70	550689	302241	서울 강남구
+Homsari Gogae	s40	615055	377973	
+Homyeong Lake Park	s80	575079	347680	서울 강동구
+Homyeongsan	s70	577333	299584	경기 양주
+Hon	f78	550403	300459	서울 서초구
+Honda Ramen	f60	548168	295251	서울 관악구
+Honda 혼다모터사이클 마포점	m80	555291	291228	서울 마포구
+Honeske	f70	549633	301443	서울 서초구
+Honest Coffee	c70	550484	304297	서울 강남구
+Honest Harvest	c60	549982	299912	서울 서초구
+Honest Milk	f80	145042	287193	제주 서귀포
+Honest Pancakes	f90	556326	292567	서울 마포구
+Honest gym	s80	523610	320100	경기 용인
+Honest 고깃간	f70	540206	311045	경기 성남
+Honesty Plastic Surgery	m60	555886	299989	서울 중구
+Honey Coffee	c60	264271	278267	전남 강진
+Honey Day	f70	382502	472947	경북 경산
+Honey cream	c50	551884	293066	서울 영등포구
+Honeyba Ice Cream	f70	316160	516236	부산 해운대구
+Honeybee Seoul	f70	553510	300095	서울 용산구
+Honeybuffet น้ำผึ้งบุฟเฟ่	f80	459987	267559	충남 홍성
+Honfleur	f70	553891	299506	서울 용산구
+Hong Bar	f80	556220	298579	서울 중구
+Hong Chun Cheon	f70	492363	305706	충남 아산
+Hong Kong Banjeom 0410	f90	555479	292368	서울 마포구
+Hong Kong Day	f70	556283	292625	서울 마포구
+Hong Pan	f60	546538	238947	인천 중구
+Hong Rice Bakery	f70	316899	513055	부산 해운대구
+Hong Si Coffee Roastery	c70	566108	278635	경기 고양
+Hong Yuan	f90	556441	297971	서울 중구
+Hong's Makgeolli	f60	555399	292183	서울 마포구
+Hong-Dae The Hill	f60	555362	292452	서울 마포구
+Hong-Yudan	f50	310015	502648	부산 중구
+Hong-san	s60	383611	308694	전북 전주
+Honga-san	s50	486611	295112	충남 아산
+Hongcho Red Station	f50	315152	466181	경남 창원
+Hongdae BLS clinic	h60	555427	292152	서울 마포구
+Hongdae Choidaepo	f80	555762	292679	서울 마포구
+Hongdae Donburi	f70	556056	297379	서울 중구
+Hongdae Donburi World Tower Branch	f50	551366	310389	서울 송파구
+Hongdae Food Street	f50	555299	292166	서울 마포구
+Hongdae Gaemi	f70	315621	505634	부산 부산진구
+Hongdae Guesthouse Cocoonstay	h90	555709	292660	서울 마포구
+Hongdae Hommy House	h80	555750	292421	서울 마포구
+Hongdae Korean BBQ AYCE Pork Store	f70	555342	292152	서울 마포구
+Hongdae Lai Lai House	h80	555489	292765	서울 마포구
+Hongdae Lazy Fox Hostel In Seoul	h70	555352	291394	서울 마포구
+Hongdae PZPZ	f60	554952	292141	서울 마포구
+Hongdae Pencil Guesthouse	h90	556004	292546	서울 마포구
+Hongdae Penthouse	h70	555775	292437	서울 마포구
+Hongdae Ramen Salt Noodle Lab	f70	555018	292192	서울 마포구
+Hongdae Sirloin Twoplus	f50	555506	292177	서울 마포구
+Hongdae Station	s80	556344	292483	서울 마포구
+Hongdae Style Guesthouse	h90	555746	292082	서울 마포구
+Hongdae hwangsorang	f80	555626	292358	서울 마포구
+Hongdaeshopping Street	m70	555593	292245	서울 마포구
+Hongdukkae-san	s60	369055	461167	경북 청도
+Honggyedong Bapsang	f70	327412	522732	부산
+Honghoa	f70	555889	294315	서울 서대문구
+Hongi-gongwon	s50	550101	312498	서울 송파구
+Hongik	f7x	551270	270808	인천 부평구
+Hongik Jjamppong Restaurant	f40	557652	302545	서울 동대문구
+Hongik University Station	t80	555667	292361	서울 마포구
+Hongilpoom	f80	554806	291869	서울 마포구
+Hongkeopi	c60	555439	292330	서울 마포구
+Hongkong Banjum 0410	f80	522341	306187	경기 화성
+Hongkong Banjum 0410	f90	315539	506144	부산 부산진구
+Hongruiwon	f70	541295	310009	경기 성남
+Hongsawoo Coffee House	c70	496519	306018	경기 평택
+Hongsi Guesthouse 2	h70	555774	292442	서울 마포구
+Hongsi Korean Table	f70	384516	520238	경북 경주
+Hongstay in Hongdae 홍대 게스트하우스	h90	555744	292451	서울 마포구
+Hongsu.net , cafedaumnet	s60	359010	509133	울산 금천구
+Hongviet	f70	554913	291525	서울 마포구
+Honkatsu	f90	555260	292200	서울 마포구
+Honors Cafe Dining Facility	c70	557491	298118	서울 종로구
+Honoya	f50	554951	292245	서울 마포구
+Hoody Koffee & Shop	c80	559303	314939	경기 구리
+Hoody goody	c60	554344	297324	서울 용산구
+Hooka	f7x	316497	279758	광주 광산구
+Hookah Place Hongdae	f80	555053	292286	서울 마포구
+Hooked Poke	f90	556659	298875	서울 중구
+Hoolala Chicken	f50	496302	305846	경기 평택
+Hoolie's	f70	535850	310640	경기 성남
+Hooligan Coffee	c90	555571	292634	서울 마포구
+Hoon Jang Gol	f70	549264	248452	인천 중구
+Hoon korean cooking class	f50	556886	297740	서울 종로구
+Hoonhoon Hotteok	f70	555578	290630	서울 마포구
+Hoonie’s	f50	555243	300821	서울 중구
+Hoopee Coffee	c70	553683	305727	서울 성동구
+Hooray	f70	546317	266084	인천 미추홀구
+Hop Inn Myeongdong	h70	556349	299255	서울 중구
+Hop's pizzeria	f70	349677	542783	울산 동구
+Hope so	f80	551037	312547	서울 송파구
+Hope.co	c90	553721	300169	서울 용산구
+Hope501	f50	124620	233234	제주 서귀포
+Hopers Seoul	f70	552676	303883	서울 강남구
+Hophopp	f70	434640	340131	대전 유성구
+Hopo	f70	554126	300754	서울 용산구
+Hoppy	f70	552620	289799	서울 영등포구
+Hoppy Duck	f50	555450	292307	서울 마포구
+HoppyDuck	f90	547904	304217	서울 서초구
+Horang's Jolla ddeok 호랑이졸라떡	s70	324020	465224	경남 창원
+Horangi Jella Tteok Rice Cake	f70	315856	517083	부산 해운대구
+Horangii	c70	557695	296969	서울 종로구
+Hori Art Space	s60	558373	298114	서울 종로구
+Horibe	h50	356648	269431	서울 마포구
+Horibe	h70	124373	238391	제주 서귀포
+Horim Museum	s80	548077	291845	서울 관악구
+Horizon	f70	463560	350060	충북 청주
+Horizon Cafe	c70	550498	300427	서울 서초구
+Horizon Coffee	c70	451753	323189	세종 연기
+Horn Garment 청담	s80	552203	303616	서울 강남구
+Horno	f62	552459	296169	서울 용산구
+Horno	f70	554062	305902	서울 성동구
+Horno 오르노 서울역점	f80	555513	297091	서울 중구
+Horno 오르노목동점	f60	552807	287582	서울 양천구
+Horong Coffee	c90	386521	459185	대구 중구
+Horse Park Jeju	s70	135454	224322	제주
+Horseland Jeju 홀스랜드 어승생	s90	142574	249097	제주
+Hosan	s40	291556	426888	고성
+Hosan Haesuyokchang	s60	516695	534666	강원 삼척
+Hose	f52	553377	299229	서울 용산구
+Hoshi Katsu	f70	555490	297211	서울 중구
+Hoshikuse	f80	554384	294797	서울 마포구
+Hosi	f70	275919	365324	전남 여수
+Hosigi Dumari Chicken	f90	391014	481460	경북 경산
+Hostel Beige	h80	557255	301320	서울 종로구
+Hostel CLEO	h90	556138	292673	서울 마포구
+Hostel Chloe	h80	556870	298860	서울 중구
+Hostel Haru	h90	556896	298430	서울 중구
+Hostel Hongdae	h64	555953	292071	서울 마포구
+Hostel KW Gangnam	h60	550426	302204	서울 강남구
+Hostel KW Hongdae	h50	556133	292564	서울 마포구
+Hostel KW Myeongdong	h70	556168	299013	서울 중구
+Hostel KW Sinsa	h90	551260	301865	서울 강남구
+Hostel Korea	h73	557557	302048	서울 종로구
+Hostel Korea 10th Branch	h50	557406	301984	서울 종로구
+Hostel Korea 11th	h90	557610	299031	서울 종로구
+Hostel Kpop	h70	556446	299390	서울 중구
+Hostel Tommy	h90	557442	299114	서울 종로구
+Hostel Vanilla 2 Dongdaemun	h80	557489	301633	서울 종로구
+Hostel Vanilla 3 Suite Dongdaemun	h80	557239	301166	서울 종로구
+Hostel du Temps Passe	h50	556175	298991	서울 중구
+Hostel in Seoul	h50	558338	299880	서울 종로구
+Hosting House	f50	554720	305671	서울 성동구
+Hot & Fry	f60	555829	300645	서울 중구
+Hot Bread	f72	558965	305823	서울 동대문구
+Hot Bread	f7x	548536	290105	서울 구로구
+Hot Bread 매봉역점	f70	548663	304645	서울 강남구
+Hot Bread 면목역	f70	558851	308768	서울 중랑구
+Hot Dog & Chips	f70	457061	311227	충남 공주
+Hot In Here	f60	551435	302910	서울 강남구
+Hot Pho	f70	513449	291083	경기 화성
+Hot Pizza	f83	591371	305644	경기 동두천
+HotDog Truck & Coffee	f50	557915	298516	서울 종로구
+Hotang	f90	146409	231899	제주
+Hotbread Yangjae station	f90	548407	303452	서울 서초구
+Hotbread 역삼역4번출입구	c70	550036	303554	서울 강남구
+Hotcho	f80	552090	302354	서울 강남구
+Hotel	h59	557558	299869	서울 종로구
+Hotel	h69	553509	299586	서울 용산구
+Hotel	h69	555628	292175	서울 마포구
+Hotel	h99	149962	253118	제주 성남
+Hotel	h99	556264	299486	서울 중구
+Hotel 1	h70	313277	510595	부산 남구
+Hotel 28 Myeongdong	h90	556431	298394	서울 중구
+Hotel 500th	h50	435892	334278	대전 유성구
+Hotel 7Bricks	h70	316227	290876	광주 북구
+Hotel 8 hours	h90	556211	297798	서울 중구
+Hotel 9	h80	557059	307136	서울 동대문구
+Hotel Acro	h40	397313	267639	전북 군산
+Hotel Air City	h90	148966	249258	제주 청주
+Hotel Airstay	h70	549446	248969	인천 중구
+Hotel Amare	h70	541696	265088	인천 연수구
+Hotel And	h7x	528111	297078	경기 수원
+Hotel Angel	h90	315401	506188	부산 부산진구
+Hotel Anteroom Seoul	h90	551883	302520	서울 강남구
+Hotel Arina	h90	347888	475384	경남 밀양
+Hotel Armadillo 호텔 아르마딜로	c80	554793	292102	서울 마포구
+Hotel Aroha Jeju	h90	146631	293113	제주 서귀포
+Hotel Around Pyeongchang	h60	557651	433330	강원 평창
+Hotel Arrive Euljiro TUM	h70	556537	299158	서울 중구
+Hotel Arte	h90	526615	302906	경기 수원
+Hotel Atrium	h90	557182	299808	서울 종로구
+Hotel Aura	h80	530786	284892	경기 안산
+Hotel Aventree Jongno	h70	557307	298332	서울 종로구
+Hotel B	h9x	315376	285247	광주 서구
+Hotel B&Beach	h70	275652	365958	전남 여수
+Hotel BNN	h70	549620	302985	서울 강남구
+Hotel Bali	h70	525265	307620	경기 수원
+Hotel Bay204	h70	566783	304366	서울 도봉구
+Hotel Bernoui	h90	549742	284610	서울 구로구
+Hotel Biz Inn	h90	534113	392379	강원 원주
+Hotel Biz Jongno Insadong	h60	557328	298850	서울 종로구
+Hotel BlanC	h70	387302	462617	대구 동구
+Hotel Blue Marine	h70	547546	259817	인천 중구
+Hotel Boutique 9	h80	557643	302660	서울 동대문구
+Hotel Bridge Restaurant	f80	552373	288265	서울 양천구
+Hotel Brown Dot Hotel Terrace	h70	405353	537612	경북 포항
+Hotel Brown Dot Waterpark	h80	319333	479907	경남 김해
+Hotel Busan, South Korea	h72	309224	504084	부산 중구
+Hotel Busan, South Korea	h72	311437	504050	부산 동구
+Hotel CHOWON	h80	315485	505491	부산 부산진구
+Hotel CRETO	h80	556192	298804	서울 중구
+Hotel California	h70	564196	278928	경기 고양
+Hotel Cappuccino	h90	550680	303154	서울 강남구
+Hotel Carlton	h80	550779	303722	서울 강남구
+Hotel Cello	h80	559772	313594	경기 구리
+Hotel Charis	h90	552631	272303	인천 계양구
+Hotel Charlot Castle	h90	497642	284292	경기 평택
+Hotel Ciel Bleu Jeju	h70	151168	248428	제주 여수
+Hotel Cinema	h50	559362	301663	서울 성북구
+Hotel Cont	h70	310188	503146	부산 중구
+Hotel Core 나주	h80	302830	271699	전남 나주
+Hotel Core 나주	h90	302017	278625	전남 나주
+Hotel Cozy Myeongdong	h90	556045	297960	서울 중구
+Hotel Crescendo Seoul	h90	551094	304687	서울 강남구
+Hotel Crown Itaewon	h80	553138	299059	서울 용산구
+Hotel Cullinan	h80	555080	306914	서울 광진구
+Hotel Cullinan Jeju	h90	148536	249282	제주 청주
+Hotel DaeYoung Seoul	h90	555836	298035	서울 중구
+Hotel Dawson 호텔도슨	s70	552215	301952	서울 강남구
+Hotel De And You	f70	552615	304086	서울 강남구
+Hotel Delight	h70	551506	310918	서울 송파구
+Hotel Denim Seoul	h90	547614	304661	서울 서초구
+Hotel Diamant	h80	554842	281931	서울 강서구
+Hotel Dong Seoul	h60	553432	309181	서울 광진구
+Hotel Douce	f90	549954	299887	서울 서초구
+Hotel Douce	f90	556828	297881	서울 중구
+Hotel Drip&Drop	h50	579879	400002	서울 북구
+Hotel ENTRA Gangnam	h90	552403	304851	서울 강남구
+Hotel Eliena	h70	551109	303164	서울 강남구
+Hotel Elle Inn	h80	554031	297217	서울 용산구
+Hotel Elysia	h80	498564	284531	경기 평택
+Hotel En	h80	553007	284123	서울 강서구
+Hotel Eunpa Palace	h50	395371	269006	전북 군산
+Hotel FLEX	h80	526220	303346	경기 수원
+Hotel Factory	h90	557214	298832	서울 종로구
+Hotel First Stay	h70	556288	297722	서울 중구
+Hotel Forest 701	h70	386887	462719	대구 동구
+Hotel Foret 부산역	h70	312271	504459	부산 동구
+Hotel Forêt The Spa	h90	312258	504459	부산 동구
+Hotel Four Seasons Jeju	h50	148641	248402	제주 서귀포
+Hotel Fox Arthall	h70	386652	459596	대구 중구
+Hotel GMS, Seoul	h70	551737	290891	서울 영등포구
+Hotel Gaden	h80	525716	302138	경기 수원
+Hotel Gallery	h50	387361	459406	대구 중구
+Hotel Gallery	h50	390813	460886	대구 북구
+Hotel Gallery	h70	282908	443233	경남 통영
+Hotel Gallery	h70	464326	346052	충북 청주
+Hotel Gangneung	h9x	575159	489477	강원 강릉
+Hotel Gaon	h72	557152	301195	서울 종로구
+Hotel Gaon Golden Park	h70	557081	301457	서울 종로구
+Hotel Gaon Jay Stay	h60	124940	256039	제주 서귀포
+Hotel Geumosan	h60	411021	430973	경북 구미
+Hotel Gite	h70	293370	351932	전남 순천
+Hotel Gloria	h70	527200	343501	경기 이천
+Hotel Gogi Buffet	f50	557304	301672	서울 종로구
+Hotel Golden Park Myeongdong	h70	556191	299400	서울 중구
+Hotel GonggamGonggan Busan station	h90	311077	503930	부산 동구
+Hotel Good Morning	h90	351752	543057	울산 동구
+Hotel Gracery Seoul	h90	556161	297691	서울 중구
+Hotel Grida	h70	577910	295760	경기 양주
+Hotel H Avenue	h60	317274	511601	부산 해운대구
+Hotel Haru	h70	149110	248959	제주 가시버
+Hotel Hertz	h90	557268	298894	서울 종로구
+Hotel Highland	h70	551875	302688	서울 강남구
+Hotel Hilton	h50	555341	297581	서울 중구
+Hotel Hu Incheon Airport	h90	543889	246105	인천 중구
+Hotel Hue Loft	h80	542596	242059	인천 중구
+Hotel Hyundai by Lahan Mokpo	h90	273366	238720	전남 영암
+Hotel ILMARE	h60	525915	303003	경기 수원
+Hotel Iam	h70	294541	350024	전남 순천
+Hotel Icon	h80	557482	298888	서울 종로구
+Hotel If	h60	462866	343039	충북 청주
+Hotel Illua	h90	315892	517449	부산 해운대구
+Hotel Inter Burgo Daegu	h90	387445	465971	대구 동구
+Hotel Inter-Burgo Exco	h90	390707	461132	대구 북구
+Hotel Interciti	h90	435426	334784	대전 유성구
+Hotel Intercontinental @ Alpensia	h70	565817	466979	강원 평창
+Hotel Intro	h80	315903	515347	부산 해운대구
+Hotel Irene City	h90	556215	297794	서울 중구
+Hotel J.Hill	h50	556368	298497	서울 중구
+Hotel Jamsil Stay	h90	550485	308807	서울 송파구
+Hotel Jara	h90	582262	351485	경기 가평
+Hotel Jeonggwanru	h90	578780	352700	강원 춘천
+Hotel Jin	h70	545216	270588	인천 남동구
+Hotel Joy	h80	496056	304792	경기 평택
+Hotel K World	h90	554054	306342	서울 광진구
+Hotel Karak	h90	549379	311893	서울 송파구
+Hotel Kenny Story Jeju	h80	149245	249026	제주 가시버
+Hotel Kenny Yeosu	h80	274134	373164	전남 여수
+Hotel Khan	h80	552562	290962	서울 영등포구
+Hotel Klaum	h70	567521	274804	경기 고양
+Hotel Kobos	h90	553017	292068	서울 영등포구
+Hotel Konst	h80	139340	224061	제주
+Hotel Kukdo	h80	556614	299630	서울 중구
+Hotel L'art City	h50	540190	270921	인천 남동구
+Hotel LAS.SA	h70	555611	293739	서울 서대문구
+Hotel LETS	h70	556846	298863	서울 종로구
+Hotel La Casa	h72	552208	301968	서울 강남구
+Hotel La Casa Seoul	h80	552114	303513	서울 강남구
+Hotel Lala Vianco	h70	315888	505598	부산 부산진구
+Hotel Laon	h90	317766	519726	부산 해운대구
+Hotel Laonzena	h90	385356	462267	대구 수성구
+Hotel Legend	h70	549143	249615	인천 중구
+Hotel Lemong	h90	556886	298849	서울 중구
+Hotel Leo	h90	148979	248827	제주 청주
+Hotel Libero	h50	148942	249239	제주 청주
+Hotel Lie	h60	289050	469251	경남 거제
+Hotel Loft	h90	553460	289874	서울 영등포구
+Hotel Logenir	h80	411759	418200	경북 김천
+Hotel Ludi	h60	555306	293645	서울 마포구
+Hotel MFELICE	h90	555987	283524	서울 강서구
+Hotel MIDO Myeongdong	h90	555844	298056	서울 중구
+Hotel Mali	h80	478611	214472	충남 태안
+Hotel Manu Seoul	h90	555710	297484	서울 중구
+Hotel Marcher	h80	310022	502531	부산 중구
+Hotel Mare	h40	144179	291892	제주 서귀포
+Hotel Mare	h90	314547	511257	부산 수영구
+Hotel Maui	h80	557356	302106	서울 종로구
+Hotel Migliore Seoul	h80	556799	300835	서울 중구
+Hotel Min	h70	446987	313109	충남 공주
+Hotel Mind	h50	547887	289093	서울 금천구
+Hotel Mini	h70	315286	505480	부산 부산진구
+Hotel Mondavi	h90	278772	238826	전남 목포
+Hotel Monolith	h70	463331	348631	충북 청주
+Hotel Morning Sky	h90	556359	299937	서울 중구
+Hotel Museo	h90	462541	342795	충북 청주
+Hotel N	h8x	552898	284709	서울 양천구
+Hotel Nafore	h90	556892	299071	서울 중구
+Hotel Namoo Cheong-ju	h50	465680	352816	충북 청주
+Hotel Naru Seoul	h80	553719	294427	서울 마포구
+Hotel New Castle	h70	549387	272892	인천 부평구
+Hotel Nine	h50	551840	290850	서울 영등포구
+Hotel Noah	h80	309749	502929	부산 중구
+Hotel Noblesse	h70	315310	285175	광주 서구
+Hotel Nyx Fox	h80	508286	305730	경기 평택
+Hotel Obje	f80	432592	342736	대전 중구
+Hotel Ocean View	h90	349348	542764	울산 동구
+Hotel Olympia	h50	498828	344644	충북 진천
+Hotel On	h60	538026	297453	경기 안양
+Hotel Ora	h90	545410	241795	인천 중구
+Hotel Oslo	h70	151726	248803	제주 여수
+Hotel PJ	h70	556489	299564	서울 중구
+Hotel POP	h72	557116	299030	서울 종로구
+Hotel POP3 Jongno	h90	557110	298962	서울 종로구
+Hotel PRIMA 마이센	f50	552424	304942	서울 강남구
+Hotel Park Habio	h90	548180	312349	서울 송파구
+Hotel Parkwood Incheon Airport	h90	542622	242183	인천 중구
+Hotel Pasta 양산호텔파스타	h70	334918	503973	경남 양산
+Hotel Peyto Gangnam	h90	548655	303262	서울 서초구
+Hotel Peyto Samseong	h90	550841	305869	서울 강남구
+Hotel Pino	h70	124119	256329	제주 서귀포
+Hotel Plain	h70	586377	369241	강원 춘천
+Hotel Poco	h80	551483	301598	서울 강남구
+Hotel Poco	h90	554353	305692	서울 성동구
+Hotel Prince Seoul	h90	556066	298625	서울 중구
+Hotel Prumir	h90	520896	298509	경기 화성
+Hotel Q	h80	587050	372295	강원 춘천
+Hotel QB Seoul Dongdaemun	h90	557178	301341	서울 종로구
+Hotel RG	h80	550443	271405	인천 부평구
+Hotel Rang	h80	579999	491305	강원 강릉
+Hotel Raum	h70	294145	350821	전남 순천
+Hotel Rhangju	h50	125394	250802	제주 서귀포
+Hotel Ribe	h52	387030	459100	대구 중구
+Hotel Ribe	h52	387606	459281	대구 중구
+Hotel River	h60	553574	273592	인천 계양구
+Hotel River Park	h60	554870	287833	서울 양천구
+Hotel Riviera Geoje	h80	281123	470472	경남 거제
+Hotel Royal	h60	499115	291286	경기 평택
+Hotel S Seoul	h70	553025	284467	서울 강서구
+Hotel SR	h90	556110	283941	서울 강서구
+Hotel Savoy Incheon	h50	544952	238918	인천 중구
+Hotel Secret	h90	547455	260053	인천 중구
+Hotel Shire	h90	318676	508323	부산 연제구
+Hotel Sirius	h90	149346	249108	제주 가시버
+Hotel Skypark Central Myeongdong	h70	556458	298521	서울 중구
+Hotel Skypark Central Seoul Pangyo	h70	538631	312132	경기 성남
+Hotel Skypark Dongdaemun I	h90	556415	300210	서울 중구
+Hotel Skypark Jeju 1	h90	148953	249178	제주 청주
+Hotel Skypark Myeongdong	h93	556126	298411	서울 중구
+Hotel Skypark Myeongdong II	h92	556491	298503	서울 중구
+Hotel Skypark Myeongdong III	h70	556111	298714	서울 중구
+Hotel Smith	h60	322763	488177	경남 김해
+Hotel Society	h80	316163	515791	부산 해운대구
+Hotel Solaire	h90	431387	251209	충남 보령
+Hotel Soo, Seoul	h80	551802	290975	서울 영등포구
+Hotel Sopra	h90	554440	267432	인천 서구
+Hotel Soulhada	h90	549869	303247	서울 강남구
+Hotel Spa Story	h50	616745	453143	강원 속초
+Hotel Star Gangnam	h90	549953	303542	서울 강남구
+Hotel Star 서초호텔스타	h50	548508	301140	서울 서초구
+Hotel Sumorum	h80	123286	251015	제주 서귀포
+Hotel Sunbee Cafeteria	c90	557301	298473	서울 종로구
+Hotel Sunshine Jeju	h70	154411	266208	제주 서귀포
+Hotel Sunshine Seoul	h90	552056	302875	서울 강남구
+Hotel Suntree	h70	315973	518357	부산 해운대구
+Hotel Sweet Castle	h70	154414	265700	제주 서귀포
+Hotel Sweetmay, Jeju Island	h60	125254	250759	제주 서귀포
+Hotel TJ	h80	554795	282009	서울 강서구
+Hotel Tate	h80	526361	303503	경기 수원
+Hotel Technovalley	h70	442617	339222	대전 유성구
+Hotel The Blue Terra	h90	618485	460149	강원 속초
+Hotel The Born Jeju	h70	125948	240617	제주 서귀포
+Hotel The Class	h80	527585	344775	경기 이천
+Hotel The Designers	h70	550699	305549	서울 강남구
+Hotel The Designers	h80	545106	270713	인천 남동구
+Hotel The Designers Dongdaemun	h90	556367	300562	서울 중구
+Hotel The Designers Hongdae	h80	555199	291762	서울 마포구
+Hotel The Designers Kondae	h80	555863	307656	서울 광진구
+Hotel The Dijon	h80	369187	445623	대구 대구
+Hotel The Grang	h70	124740	255817	제주 서귀포
+Hotel The Lua	h90	310086	503532	부산 중구
+Hotel The Mark Haeundae	h80	316122	516665	부산 해운대구
+Hotel The One	h90	148276	249133	제주 청주
+Hotel The Spot	h50	322072	285317	광주 광산구
+Hotel The Terrace	h60	319136	480161	경남 김해
+Hotel Thesoom Forest	h90	528674	320852	경기 용인
+Hotel Tirol	h80	551510	301699	서울 강남구
+Hotel Tirol	h90	389078	373850	전북 무주
+Hotel Tong Andante Insadong	h70	557123	298523	서울 종로구
+Hotel Tong Jeju	h50	124935	256039	제주 서귀포
+Hotel Tong Yeondong	h90	148537	249270	제주 청주
+Hotel Top	h8x	385427	450842	대구 달서구
+Hotel Tops 10	h80	565524	505138	강원 강릉
+Hotel Tops Ten Gangneung -호텔탑스텐강릉	h80	564740	504128	강원 강릉
+Hotel Tree	h60	555759	294251	서울 마포구
+Hotel TreeShade	h60	556540	300584	서울 중구
+Hotel Two-Y	h70	613186	462087	강원 양양
+Hotel Twosome	h70	280174	242873	전남 목포
+Hotel U-Castle	h80	274781	364123	전남 여수
+Hotel Uri	h90	550889	305759	서울 강남구
+Hotel VEN	h80	550070	303986	서울 강남구
+Hotel Vincent	h70	462456	332004	충북 청주
+Hotel Vine	h80	543608	313927	경기 성남
+Hotel Vision	h60	556448	303612	서울 성동구
+Hotel W2	h70	577706	268832	경기 파주
+Hotel White House	h70	151239	248456	제주 여수
+Hotel Win Sky	h70	125324	250852	제주 서귀포
+Hotel With Jeju	h90	148580	248381	제주 서귀포
+Hotel YD27	h80	549344	272907	인천 부평구
+Hotel Yaja 용인터미널점	h82	523279	320912	경기 용인
+Hotel Yaja 용인터미널점	h82	523610	320100	경기 용인
+Hotel Yam	h70	315026	285475	광주 서구
+Hotel Yegrina	h80	542639	242046	인천 중구
+Hotel Yeongildae	h90	401473	533463	경북 포항
+Hotel Yogi	h70	556672	298248	서울 중구
+Hotel Youdang	h50	556494	300788	서울 중구
+Hotel eila	h72	403980	536933	경북 포항
+Hotel eila	h72	404249	536941	경북 포항
+Hotel hollain	h70	149503	290613	제주
+Hotel in 9	h90	551553	306004	서울 강남구
+Hotel le o 호텔르오	h70	551483	301598	서울 강남구
+Hotel remi	h50	553575	313648	서울 강동구
+Hotel the Ann	h60	322107	467689	경남 창원
+Hotel the Designers	h74	556913	298928	서울 종로구
+Hotel the Designers Seoul Station	h90	554556	297159	서울 용산구
+Hotel the Hound, Busan Korea	h70	315501	505588	부산 부산진구
+Hotel the May	h90	564667	312521	경기 남양주
+Hotel venue G	h90	556856	299085	서울 종로구
+Hotel, theilma	h90	541186	311330	경기 성남
+Hotel648	h80	549996	303191	서울 강남구
+Hotel707	f90	551467	289344	서울 영등포구
+Hotelette Seoul Station	h80	555463	297380	서울 중구
+Hoteliers' Coffee 서초점	c90	548772	301423	서울 서초구
+Hotelparkhill	h80	555777	298167	서울 중구
+Hotpizza & Burger	f82	591697	305632	경기 동두천
+Hotpizza & Burger	f92	590340	306100	경기 동두천
+Hotstory	f90	551087	305829	서울 강남구
+Hotto	f80	550342	303922	서울 강남구
+Hound Hotel	h7x	362761	544118	울산 북구
+Hound Hotel	h7x	498773	392933	충북 충주
+Hound Hotel Gunsan	h70	398673	271630	전북 군산
+Hound Hotel Seomyeon-Bumcheon	h70	314826	506060	부산 부산진구
+Hour Passion Outlet Namyangju	s80	561590	315267	경기 남양주
+Hour Passion Outlet Siheung	s90	537927	273659	경기 시흥
+Hourglass Restaurant	f70	314744	283810	광주 서구
+Hours Coffee	c50	316238	515545	부산 해운대구
+Hour’s cafe	c70	383815	468290	대구 수성구
+House 371	c80	316366	460764	경남 창원
+House M	c7x	548364	304548	서울 강남구
+House Of Choi	c70	383039	521703	경북 경주
+House Of Red Rock	f70	555100	292041	서울 마포구
+House Of Vinyl	c70	554786	305519	서울 성동구
+House Of Wild	c70	553489	299688	서울 용산구
+House Plant	c90	554722	319929	경기 하남
+House Ulsan	f90	353722	533335	울산 남구
+House of Jabez	h50	139313	224320	제주
+House of Korea	h90	555367	292539	서울 마포구
+House of Shinsegae	m80	550408	300313	서울 서초구
+House of Shinsegae Dessert Salon	f70	556082	298044	서울 중구
+House of Vinyl	c70	555461	290329	서울 마포구
+House of Yi Sanghwa	s70	386723	458782	대구 중구
+Housekeke	c70	555725	292851	서울 마포구
+Houssse Muru	c70	552110	302352	서울 강남구
+Hoveround coffee roasters	c80	543673	287657	경기 광명
+How's	f60	544433	270105	인천 남동구
+Howard Johnson Jeju Seogwipo	h70	125473	255975	제주 서귀포
+Howling Hookah bar	f70	555038	292094	서울 마포구
+Hoxy	f70	149267	248690	제주 경산
+Hoya 호야	f70	529440	305578	경기 수원
+Hoàng Sa Beer Lounge	c50	436163	335036	대전 유성구
+Hoàng Việt	f72	556992	298666	서울 종로구
+Huayuan House	h90	555831	291975	서울 마포구
+Hwaseong Guest House	h80	527942	301605	경기 수원
+Hype Rooftop Hookah Lounge	f90	553399	298890	서울 용산구
+Hyundai Hotel Swimming Pool	s70	384991	527726	경북 경주
+I'm Home	c90	538399	311140	경기 성남
+I-Jin Hotel	h80	148235	249483	제주 청주
+I.T.W Hotel	h50	553417	299629	서울 용산구
+IBC Hotel	h80	557321	302286	서울 종로구
+ICOS Hanok Guest House1	h90	555468	293863	서울 마포구
+IKSEON HOUSE	c70	557785	298583	서울 종로구
+IM Guest House	h6x	311726	504188	부산 동구
+IMI Hotel	h60	550106	303972	서울 강남구
+IP Boutique Hotel Seoul	h70	553514	299849	서울 용산구
+Ihwa Guest House	h90	557869	296960	서울 종로구
+Iksan Business Tourist Hotel	h50	393038	294978	전북 익산
+Iksan Grand Palace Hotel	h90	393026	294466	전북 익산
+Imperial Palace Hotel	h80	551392	303567	서울 강남구
+Incheon Airport Beach Hotel	h90	545104	237174	인천 중구
+Incheon Airport Guest House	h80	543911	245995	인천 중구
+Incheon Airport Hotel June	h90	549438	249254	인천 중구
+Incheon Airport Hotel Queen	h80	545406	248956	인천 중구
+Incheon Airport Ocean View Hotel	h80	544187	237871	인천 중구
+Incheon Airport Oceanside Hotel	h90	542649	242120	인천 중구
+Incheon Airport Transit Hotel	h72	544721	244828	인천 중구
+Incheon Airport Transit Hotel	h72	545062	245425	인천 중구
+Incheon Guwol Hotel Bay	h60	544417	270244	인천 남동구
+Incheon Hotel Cacao	h90	540069	273638	인천 남동구
+Incheon Hyatt Hotel	h40	537464	294661	경기 안양
+Incheon Stay Hotel	h90	541923	264952	인천 연수구
+Incheon The Hotel Yeongjong	h72	549482	249169	인천 중구
+Incheon The Hotel Yeongjong	h92	549425	248901	인천 중구
+Incheon guest house	h90	543874	246046	인천 중구
+Incheonairport Hotel	h92	543843	245983	인천 중구
+Inje Speedium Hotel	h90	600294	429543	서울 서초구
+Inn The City Business Hotel	h70	551058	302339	서울 강남구
+Inno Hostel & Pub Lounge Hongdae	h90	555365	291425	서울 마포구
+Inside Busan Hostel	h90	311342	503620	부산 동구
+Inter Burgo Hotel Annex Daegu	h60	386989	464828	대구 수성구
+Intercontinental Hotel, Seoul	h80	551554	310980	서울 송파구
+Interfrenz3 House	h50	550768	303230	서울 강남구
+Internation hotel mujur	h70	322163	467704	경남 창원
+International house	h72	558608	299439	서울 종로구
+Intro Hotel	h70	550282	304015	서울 강남구
+Ipe guest house	s50	146240	231295	제주
+Ire Pizza House	f70	555344	296719	서울 용산구
+Iris Hall in MVL Hotel	h60	566206	275093	경기 고양
+Iris Hotel	h60	526667	303135	경기 수원
+Iruda Hotel	h70	538955	293289	경기 안양
+Isam Savoy Hotel	h50	322119	458599	경남 창원
+Ivy House	c90	557388	298364	서울 종로구
+Iwell Hotel	h60	148570	248779	제주 청주
+Izone Hotel	h70	148902	248793	제주 청주
+J Mini Hotel	h82	556980	299129	서울 중구
+J mini Hotel Jongno Insadong	h50	556981	299131	서울 중구
+J. Hidden House	c70	557143	300791	서울 종로구
+J2 Family Hotel	h70	149015	249189	제주 가시버
+JA Guest House	h8x	318843	508207	부산 연제구
+JANG Coffee House	c50	527090	295880	경기 수원
+JB Design Hotel	h90	316173	515807	부산 해운대구
+JEJU Grace Hotel 그레이스관광호텔	h70	148998	248843	제주 청주
+JI Hotel	h80	431647	250996	충남 보령
+JJ Hof	f70	555814	297966	서울 중구
+JJ Inn Hotel	h80	316053	515827	부산 해운대구
+JJBRO Hostel	h70	279360	238901	전남 목포
+JK Blossom Hotel	h90	555676	286766	서울 강서구
+JK House Seoul	h70	555787	293442	서울 서대문구
+JR Craft Tap House	f70	508063	305094	경기 평택
+JS King Hotel	h80	535040	310944	경기 성남
+JS The Classic Hotel	h70	521787	307915	경기 화성
+Jack House	f70	619054	458167	강원 속초
+James Blue Hostel	h80	620767	459331	강원 속초
+Jang Soo Sake House	f50	555654	292445	서울 마포구
+Jangan Hotel Bellus 장안 호텔 벨루스	h70	557059	307137	서울 동대문구
+Jangsu Hanwoo House	f70	325203	521740	부산
+Jangyeon Diamond Hotel	h40	318778	507934	부산 연제구
+January house	m80	481423	315253	충남 천안
+Jawoori Hotel	h60	383011	317371	전북 전주
+Jay's Computer & Hobby Shop	m90	495988	304314	경기 평택
+Jeju Aerospace Hotel	h90	130216	229444	제주 서귀포
+Jeju Bricks Hotel	h70	124440	253575	제주 서귀포
+Jeju GoldOne Hotel and Suites	h90	124421	252196	제주 서귀포
+Jeju Island Hotel Prices	h70	151011	252200	제주 서귀포
+Jeju Kal Hotel Sky Lounge	f70	150594	252617	제주 서귀포
+Jeju Lux Hotel	h60	144906	291631	제주 서귀포
+Jeju Oriental Hotel	h90	151726	251991	제주 서귀포
+Jeju Pacific Hotel	h90	151053	251933	제주 서귀포
+Jeju Palace Hotel	h80	151685	252376	제주 서귀포
+Jeju R Hotel Seogwipo	h80	124729	255793	제주 서귀포
+Jeju Special House	f70	555228	292117	서울 마포구
+Jeju Stay Hotel	h70	151450	252058	제주 서귀포
+Jeju zamong Guest House 자몽자몽 & 사랑채	h60	145544	245796	제주
+Jennie's Coffee House	c80	556716	292828	서울 마포구
+Jeongeup Korean Hospital	h80	356946	284467	전북 정읍
+Jeongwansu Coffee House	c90	552107	303702	서울 강남구
+Jeonju Hoegwan	f90	556261	297851	서울 중구
+Jeonpoong Hotel	f80	556388	303512	서울 성동구
+Jimi Stay Boutique Hotel & Cafe	h80	151288	289811	제주
+Jimimoon Lake House	s70	528325	305801	경기 수원
+Jin 1926 Hongdae	f60	554811	292062	서울 마포구
+Jiwoljang Guest House	h90	554723	297916	서울 용산구
+Jm Guesthouse Hongdae	h70	555860	293527	서울 마포구
+Jongro Amare Hotel	h90	557139	298974	서울 종로구
+Jung-Un Bulgigi House	f60	508024	305145	경기 평택
+Junibin HOTEL	h90	554842	291156	서울 마포구
+K City Hotel	h70	557961	304507	서울 동대문구
+K Grand Hostel Shinchon	h70	555375	293388	서울 마포구
+K Stay Guest House	h92	556198	298846	서울 중구
+K-Grand Hostel Yeosu	h90	274014	373102	전남 여수
+K-Grand Hotel Myeongdong	h90	556206	298472	서울 중구
+K-POP Hotel Dongdaemun	h90	556641	300655	서울 중구
+K2 Hotel	h80	548526	293136	서울 관악구
+K9 Myeongdong Hotel	h70	556190	298691	서울 중구
+KD Hostel	h70	557314	301942	서울 종로구
+KENT HOTEL Gwangalli by KENSINGTON	h70	315428	511895	부산 수영구
+KOBE Steak House	f70	539273	296101	경기 안양
+KS Hotel	h70	480714	314892	충남 천안
+Kabo Hotel	h90	499317	311304	경기 평택
+Kame House	h70	553374	299268	서울 용산구
+Kang Ho-dong Chicken 678	f50	466698	347897	충북 청주
+Kate's Coffee House	c70	563669	321408	경기 남양주
+Kensington Jeju Hotel	h90	125245	240805	제주 서귀포
+Kevin Stay Guest House	h80	551348	311075	서울 송파구
+Khaosan Guest House	h72	556890	297701	서울 중구
+Khaosan Guest House	h72	556983	299120	서울 중구
+Kidari Guest House	h80	316154	515779	부산 해운대구
+Kimchi Guest House	h83	557678	296979	서울 종로구
+Kingkong Hotel	h70	555931	298009	서울 중구
+Kismet Boutique Hotel	h90	557122	441383	강원 평창
+Kolon Hotel	h90	378770	532185	경북 경주
+Kolon Hotels	h70	554868	298463	서울 용산구
+Korea Tourist Hotel	h90	526428	302897	경기 수원
+Korean BBQ Dr Hong	f70	551913	302793	서울 강남구
+Korean bbq Doma Hongdae	f70	555305	292140	서울 마포구
+Koreana Hotel	h90	556818	297651	서울 중구
+Kstar House	m80	555807	296909	서울 중구
+Kyung Nam Tourist Hotel	h60	557027	307054	서울 동대문구
+L'Art Hotel	h90	560269	276917	경기 김포
+L'Escape Hotel	h90	556006	297964	서울 중구
+L7 hotel Hongdae	h90	555572	292162	서울 마포구
+LA Hof	f90	541933	290944	경기 안양
+LCDC HOME	f80	553948	306146	서울 성동구
+LES AMIS HONNÊTES	f70	554606	304321	서울 성동구
+LINSY HOME	s60	547355	304861	서울 서초구
+LOTTE Hotels & Resorts	h90	353764	532974	울산 남구
+LUCKYMOON homecafe	c80	551483	301598	서울 강남구
+La Bella Hotel	h60	282825	443241	경남 통영
+La Tree Hotel	h90	551582	301820	서울 강남구
+Lacky Boutique Hotel	h70	435204	338062	대전 서구
+Lahan Hotel	h90	385028	527763	경북 경주
+Lahan Hotel Pohang	h90	406154	537974	경북 포항
+Lake 45 Hotel	h80	301878	278569	전남 나주
+Lake Hills Hotel Songnisan	h90	453470	382536	충북 보은
+Lake Tourist Hotel	h90	550671	310092	서울 송파구
+Lamia Hotel	h80	435314	338058	대전 서구
+Lantana Hotel	h70	388787	463058	대구 동구
+Lapia House	h70	139861	225255	제주
+Lapis Hotel	h90	291903	402663	경남 남해
+Latree Hotel	h70	551607	311374	서울 송파구
+Latte Is Horse 라떼 이즈 홀스	c70	525853	305798	경기 수원
+Lava Hookah Lounge Bar	f80	551379	310871	서울 송파구
+Lavi De Atlan Hotel 2	h90	316082	516099	부산 해운대구
+Lavita Hotel	h90	552140	305689	서울 강남구
+Lazy Morning Ariana Hotel Branch	c80	383280	462292	대구 수성구
+Lazzi Hotel	h50	316318	498432	부산 사상구
+Lct Hotel	h60	320076	457577	경남 창원
+Le IDEA Hotel Busan Station	h90	311211	504005	부산 동구
+Leaflyene House	c70	558133	298069	서울 종로구
+Lee Chef House	f70	381811	314359	전북 전주
+Lee Design Hotel	h50	527235	315033	경기 용인
+Lee and Hoy's Coffee	c70	510703	319358	경기 용인
+Leein Stay Hotel	h90	286803	468983	경남 거제
+Lemon House 레몬하우스	h50	535433	316161	경기 광주
+Leo Leo Krub Tomyum House	f70	552284	299093	서울 용산구
+Les Amis Honnetes	f80	551209	302295	서울 강남구
+Les Amis Honnetes -레자미오네뜨 서울숲점	f60	341198	286034	서울 성동구
+Lex Hotel	h90	551434	302043	서울 강남구
+Libero Hotel	h90	316270	516134	부산 해운대구
+Light House	c7x	621855	459374	강원 속초
+Line Hotel Myeongdong	h90	556533	298366	서울 중구
+Lion Hotel	h90	315519	505619	부산 부산진구
+Liv Life Hotel	h60	534308	273618	경기 시흥
+Living Coffee House	c70	556331	301761	서울 중구
+Lodging House Korea	h50	557602	302282	서울 종로구
+Lokilora House	f70	315801	514915	부산 해운대구
+Lombard House	h52	555446	291679	서울 마포구
+Lombard House 롬바드 하우스	h50	555890	291803	서울 마포구
+Londoner Hotel	h70	316125	515717	부산 해운대구
+Lord Beach Hotel Haeundae	h80	316091	515995	부산 해운대구
+Lotte Cinema Hongik University	s70	555721	292501	서울 마포구
+Lotte Hotel Club Lounge	f70	315669	505546	부산 부산진구
+Lotte Hotel Indoor Pool	s60	556544	298040	서울 중구
+Lotte Hotel Ruby Room	h50	550976	309735	서울 송파구
+Lotte Hotel Seoul Business Center	h60	556597	298195	서울 중구
+Lotte Hotel, Pusan, Korea	h50	320656	507899	부산 동래구
+Lotte World Hotel Seoul Korea	h70	556173	297417	서울 중구
+Lotteria Homeplus Geoje Branch	f80	289106	461640	경남 거제
+Louis Boutique Hotel	h70	314442	467240	경남 창원
+Louis Hotel	h70	576076	490119	강원 강릉
+Lumia Hotel	h90	555800	297972	서울 중구
+Luvo Signature Hotel	h70	550996	305675	서울 강남구
+Luwi Jeju Dream Hotel Management	h60	148949	249185	제주 청주
+Luxury Hotel	h50	567539	274790	경기 고양
+Luxury Hotel	h70	514568	307322	경기 오산
+M Hotel	h80	575996	277788	경기 파주
+M-Stay Hotel Naju	h90	301634	271818	전남 나주
+M. Steak House	f70	551303	310203	서울 송파구
+MARU Guest House Seoul Station	h70	554981	296925	서울 용산구
+MD Hotel Doksan	h90	556699	299124	서울 중구
+MGM Hotel	h80	316103	280557	광주 광산구
+MINARI HOUSE	h70	557777	300620	서울 종로구
+MJ Hotel	h70	557501	298900	서울 종로구
+MJ Hotel	h80	148901	248846	제주 청주
+MK Hotel	h80	275672	365837	전남 여수
+MK Liberty House	h90	555456	296859	서울 용산구
+MK guest house	h70	550402	295042	서울 동작구
+MOM House	h90	556054	298666	서울 중구
+MONO HOUSE	h82	556299	292433	서울 마포구
+MTD Burger House	f80	602343	472308	강원 양양
+MTT Guest House	h80	549571	303513	서울 강남구
+Magpie Hotel	h70	557058	298532	서울 종로구
+Maison Mini Hotel	h70	384041	520483	경북 경주
+Major Hotel	h60	148293	249097	제주 청주
+Mango Home 망고홈	m70	383569	520946	경북 경주
+Maple House	f70	554304	298756	서울 용산구
+Maple Tree House	f90	553505	299391	서울 용산구
+Maple Tree House	f90	558684	298196	서울 종로구
+Maremons Hotel Sokcho	h90	616693	460639	강원 속초
+Marevo Beach Hotel	h90	144823	230393	제주
+Marinbay Hotel	h80	275642	365868	전남 여수
+Maro Hostel and Lounge	h80	150977	254230	제주 서귀포
+Maruji house in hongdae	h70	556165	292023	서울 마포구
+Marushabu Hot Pot Buffet	f80	556310	296502	서울 중구
+Masan Almond Hotel	h70	318064	456502	경남 창원
+Masan Tourist Hotel	h90	320607	458445	경남 창원
+Mask House	f70	550787	310439	서울 송파구
+Maxwell House	c70	475845	348177	충북 청주
+Mayone Hotel	h90	556263	298592	서울 중구
+Mazia Bread House	f70	538364	314978	경기 성남
+Meatogether Sandwich House	f70	314788	511436	부산 수영구
+Medal House Korea	f60	567328	470101	강원 평창
+Media House	m50	551242	290514	서울 영등포구
+Mei the Hotel	h80	155217	270641	제주
+Melly and house	m80	552728	304175	서울 강남구
+Mercure Ambassador Seoul Hongdae	h90	555510	292255	서울 마포구
+Mercure Hotels	h70	551502	301649	서울 강남구
+Mercy Guest House	h70	555666	292536	서울 마포구
+Merdi Hotel	h70	526042	302563	경기 수원
+Merdian Hotel	h50	384220	448731	대구 달서구
+Merdian Hotel	h50	517239	499032	강원 태백
+Meriel Tourist Hotel	h50	316185	516495	부산 해운대구
+Metro Hotel	h92	556512	298373	서울 중구
+Metro Pol Tourist Hotel	h50	499270	308701	경기 평택
+Metro Pol Tourist Hotel	h50	506675	306105	경기 평택
+Michael Jordan's Steak House	f90	546665	238940	인천 중구
+Mido Hostel	h90	125002	256649	제주 서귀포
+Midopa Coffee House	c90	556653	292535	서울 마포구
+Midtown Hostel	h90	386836	459084	대구 중구
+Miffy House Seoul	m70	554214	305803	서울 성동구
+Miju Hostel	h70	558548	305028	서울 동대문구
+Mike's Cabin Hongdae	f90	555312	292244	서울 마포구
+Milk And Honey Bakery	f80	552902	296644	서울 용산구
+Milk and Honey	f70	532583	310995	경기 용인
+Millennium Hotel	h70	567493	274831	경기 고양
+Mini Bagel House	f70	315854	511485	부산 수영구
+Mini Hotel Dalkom	h70	557104	301192	서울 종로구
+Mini Hotel Ivy	h80	526845	300290	경기 수원
+Mini Hotel May Nampo	h80	309830	503230	부산 중구
+Mitasuya Ryokan And Hotel	h70	436852	325491	충남 공주
+Mitch House	c70	550938	311004	서울 송파구
+Mohenic Hotel Seoul Myeongdong	h70	556084	298404	서울 중구
+Moj hotel	h70	555407	292091	서울 마포구
+Mok hostel	h80	556211	298408	서울 중구
+Mokmyeoksan Horaengi	f70	555533	298527	서울 중구
+Mokpo Ocean Hotel	h70	278818	239085	전남 목포
+Momento Hostel	h70	556930	298459	서울 중구
+Monaco Hotel	h70	148921	248920	제주 청주
+Mono Home	h40	555657	293021	서울 마포구
+Mono house1號店	h80	555579	291880	서울 마포구
+Moses House	s60	549722	294651	서울 동작구
+Moynat Seoul Shilla Hotel Store	m70	555624	300591	서울 중구
+Mr Egg Hostel Original Nampo	h70	310001	503567	부산 중구
+Mr. Egg Hostel Nampo	h70	310240	503449	부산 중구
+Mstay Hotel giheung	h60	523610	320100	경기 용인
+Must Stay Hotel Myeongdong	h80	555687	297761	서울 중구
+Myeong Dong Biz Hotel Seoul	h70	556549	299159	서울 중구
+Myeongdong Artmonstay Guest House	h70	555745	298528	서울 중구
+Myeongdong ECO House	h70	556029	298664	서울 중구
+Myeongdong Jungang Hoegwan	f70	556117	298394	서울 중구
+Myeongdong Sweet House Unit 403	h70	555895	298359	서울 중구
+Myeongdong hotel	h82	555880	298641	서울 중구
+Myungrang Hotdog	f80	556244	298186	서울 중구
+Myunu house	m70	556117	298378	서울 중구
+N Fourseason Hotel	h70	555697	297968	서울 중구
+N Guest House Itaewon, Seoul	h80	553231	299312	서울 용산구
+N285 Hotel Insadong	h70	557235	298740	서울 종로구
+Naadam Coffee House	c90	309999	503497	부산 중구
+Nabi Hostel and Tour	h90	555790	292474	서울 마포구
+NagNe House	h90	557672	297168	서울 종로구
+Najoo Gomtang House	f50	556504	298450	서울 중구
+Namoo Hotel	h80	490447	354879	충북 음성
+Nampo Hound Hotel Premier	h90	309909	502522	부산 중구
+Nampo Ocean 2 Heaven Hotel&Spa	h90	309665	502676	부산 중구
+Namsan Gil House	h90	555806	298457	서울 중구
+Namsun Hotel	h50	322268	467696	경남 창원
+Nansan Grand House 난산리큰집	h50	139932	287203	제주 서귀포
+Naru House	h70	554742	295484	서울 마포구
+Natzam guest house	h70	556519	292155	서울 마포구
+Navi Hotel Residence	h80	549470	301781	서울 서초구
+Navy Hotel	h80	310479	511652	부산 남구
+Neat House	h90	555428	291899	서울 마포구
+Neighbor Hobby Korea	m80	555974	292635	서울 마포구
+Nest Hostel	h90	317869	519782	부산 해운대구
+Nest Hotel Kunst Lounge	f90	542488	242799	인천 중구
+New Cheonji Hotel	h90	556589	300335	서울 중구
+New Korea Hotel	h80	555817	297965	서울 중구
+New Kukje Hotel	h90	556792	297797	서울 중구
+New Oriental Hotel	h70	556024	298367	서울 중구
+New Rasung Tourist Hotel	h90	530212	286369	경기 안산
+New Seoul Hotel	h80	507939	305131	경기 평택
+New Seoul Hotel Songtan Korea	h60	499270	308701	경기 평택
+New Suwon Hotel	h70	528457	301683	경기 수원
+New World Hotel	h70	554429	297365	서울 용산구
+New York Hotdog	f70	564597	468542	강원 평창
+New day hostel	h80	316391	515966	부산 해운대구
+Newvera Hotel	h70	462803	343003	충북 청주
+Newyork Custard House	c70	553847	305379	서울 성동구
+Nice Hotel	h50	148292	244247	제주
+Nice Hotel	h60	573696	304523	경기 의정부
+Nice Vary Hot	m70	528380	301482	경기 수원
+Nin-nin Ramen House	f70	555515	292329	서울 마포구
+Nine Tree Hotel Dongdaemun	h90	556663	300300	서울 중구
+Nine Tree Hotel Lounge 11th Floor	h50	557000	298614	서울 중구
+Nine Tree Hotel Myeongdong	h90	556153	298598	서울 중구
+Nine Tree Premier Hotel Insadong	h90	557458	298349	서울 종로구
+Nineth Hotel	h80	548631	301362	서울 서초구
+No.25 Hotel	h72	315291	505689	부산 부산진구
+No.25 Hotel	h7x	308175	408592	경남 사천
+Noble Hotel	h90	557666	298963	서울 종로구
+Noble Stay Hotel	h90	387170	459727	대구 중구
+Noblesse Hotel	h80	550134	303578	서울 강남구
+Noblesse Tourist Hotel	h80	565522	305930	서울 노원구
+Nol Guest House	h50	309953	502755	부산 중구
+Nomad house Itaewon	h70	553766	299058	서울 용산구
+Nonstop GUEST HOUSE	h70	556096	292425	서울 마포구
+Noona Holdak	f72	555372	297453	서울 중구
+Noona Holdak	f72	556447	298332	서울 중구
+Noona Holdak	f90	548418	290079	서울 구로구
+Nop's Steak House	f70	553478	289885	서울 영등포구
+Notte La Mia Hotel	h90	311175	503964	부산 동구
+Now Hotel	h60	581840	350721	경기 가평
+Nox Boutique Hotel	h80	550270	303978	서울 강남구
+Nyx Hotel	h70	552976	283957	서울 양천구
+O.R.P House	c80	554386	307012	서울 광진구
+ODE Audio House	m70	552067	302679	서울 강남구
+OH BLUE Guest house	h80	555857	292192	서울 마포구
+OK House	h60	613637	461709	강원 양양
+OLDIES HOTDOG	f70	556309	299141	서울 중구
+ONE Bukchon House Cafe	c90	558151	298441	서울 종로구
+OSULLOC Tea House	c70	555290	292170	서울 마포구
+OSULLOC Tea House	c73	556508	298201	서울 중구
+OSULLOC Tea House	c90	550806	305962	서울 강남구
+OYO Hostel Myeongdong 3	h90	556288	298573	서울 중구
+OYO Myeongdong Hostel 6	h70	555946	298527	서울 중구
+OYO Rooftop Hostel	h90	555821	298655	서울 중구
+Oasita Hostel	h70	315470	291599	광주 동구
+Oat House	f70	149628	290756	제주
+Ocean Grand Hotel	h90	154252	266522	제주 서귀포
+Ocean Palace Hotel	h70	124586	256213	제주 서귀포
+Ocean Suites Jeju Hotel	h90	151824	252318	제주 서귀포
+Ocloud Hotel	h90	550304	302383	서울 강남구
+Ofco House	c60	554779	304373	서울 성동구
+Off Hookah Lounge	f70	558451	299576	서울 종로구
+Oh! Meal Hongdae	f70	555747	292547	서울 마포구
+Ohana House	h80	551483	301598	서울 강남구
+Oia Hotel Dadaepo, Busan	h90	305739	497274	부산 사하구
+Okpo Honey Bar	f90	289045	469172	경남 거제
+Olympos Hotel	h80	547432	261674	인천 중구
+On City Hotel	h90	481100	311142	충남 천안
+On Hotel	h7x	556131	306047	서울 동대문구
+Onyang Grand Hotel	h70	478325	300654	충남 아산
+Oppa Hostel	h90	555685	293855	서울 서대문구
+Orakai Songdo Park Hotel	h90	538813	264085	인천 연수구
+Orange Hotel Jeju	h60	124720	255743	제주 서귀포
+Orange Tree Hotel & Cafe	h90	151246	252434	제주 서귀포
+Orbit Cafe and Guest House	c80	555955	292400	서울 마포구
+Oriens Hotel & Residences	h90	555988	299103	서울 중구
+Oscar Hotel	h80	315214	505708	부산 진구
+Oscar Space Coffee House	c70	558752	300253	서울 종로구
+Oslo Hotel	h80	542173	264349	인천 연수구
+Osulloc Tea House	f92	557429	298443	서울 종로구
+Otgol Village House	h80	390626	468655	대구 동구
+Outdark Hongdae	f90	555004	292187	서울 마포구
+Oyo Hostel Myeongdong 2	h70	556169	298684	서울 중구
+O’SULLOC Tea House	c70	554435	305912	서울 성동구
+O’sulloc Tea House	f72	553850	300116	서울 용산구
+PHO HOAI	f70	548678	302387	서울 서초구
+PIMAc House	f70	551740	289590	서울 영등포구
+PLOV HOUSE	f50	542528	268228	인천 연수구
+PLang English Hongdae	c50	555627	292357	서울 마포구
+POCA SPOT Hongdae	m60	556381	290840	서울 마포구
+PORT Grill Steak House	f90	124053	256250	제주 서귀포
+PUDDLE HOUSE	c70	539310	327882	경기 광주
+Pacific Hotel	h90	555980	298543	서울 중구
+Panda 2nd house	s70	529513	320391	경기 용인
+Pandora Hotel	h80	353890	534968	울산 남구
+Paper Bird Coffee House	c80	553761	314590	서울 강동구
+Paradais City Hotell	h70	543714	245777	인천 중구
+Paradise Hotel Busan	h80	315854	515467	부산 해운대구
+Paradise Hotel Lounge	f60	316002	516514	부산 해운대구
+Park Avenue Guest House	h80	556245	292293	서울 마포구
+Park Chung-Hee's House	s70	556146	301988	서울 중구
+Parnas Hotel Jeju	h90	124162	255005	제주 서귀포
+Patio59 Hongdae's Head	h50	556240	291998	서울 마포구
+Patty House	f70	548334	306149	서울 강남구
+Pearl Business Hotel	h70	413546	441936	경북 구미
+Pearl Hotel Jeju	h90	148380	249075	제주 청주
+Petercat Hotel Hongdae	h90	555416	293655	서울 마포구
+Petercat Hotel Insadong	h90	557506	298959	서울 종로구
+Philos Hotel	h70	402986	535727	경북 포항
+Philstay Hotel	h70	555813	294481	서울 마포구
+Pho Hoa	f92	548108	301351	서울 서초구
+Pho Hoang Viet	f70	554575	304597	서울 성동구
+Phoenix Pyeongchang Ski House	f50	558340	432539	강원 평창
+Phyps HOME	c70	552994	297227	서울 용산구
+Phở, Hoàng Việt	f70	551650	311239	서울 송파구
+Phở, Hoàng Việt	f70	552974	292221	서울 영등포구
+PiMac House	f90	554371	297284	서울 용산구
+Pilsner House	f62	545227	270293	인천 남동구
+Pilsner House	f72	544181	270932	인천 남동구
+Pine Grove Hotel	h90	319293	479789	경남 김해
+Pine Hill Hotel	h90	124122	256448	제주 서귀포
+Pine tree beach Guest house	h60	577446	493948	강원 강릉
+Pizzeria Hokey Pokey	f90	548308	301012	서울 서초구
+Plan A Hostel	h80	556401	301042	서울 중구
+Plate D Cake House	f72	552629	296555	서울 용산구
+Plate D Cake House	f72	554507	294720	서울 마포구
+Platinum Hotel & Residence	h70	309910	503048	부산 중구
+Plaza Hotel	h50	311207	503948	부산 동구
+Plum Whisky House	f70	552009	302697	서울 강남구
+Pohang Hound Hotel Songdo Beach	h50	403672	537789	경북 포항
+Polo Hotel	h80	540097	273537	인천 남동구
+Poong Gyung Hotel	h60	124491	255343	제주 서귀포
+Popcorn Hostel Busan Station	h80	311937	504127	부산 동구
+Popcorn Hostel Haeundae Original	h80	316227	516531	부산 해운대구
+Porridge Specialty House	f50	555428	293615	서울 마포구
+Positive Hotel	f92	552240	303535	서울 강남구
+Positive Hotel 파지티브호텔 선릉	h50	550527	305032	서울 강남구
+Pot Rice House	f70	556136	292580	서울 마포구
+Prada Hotel	h80	552512	292671	서울 영등포구
+Prado Hotel	h60	313535	290115	광주 남구
+Praha Hotel	h50	319634	407853	경남 진주
+Prana Hotel	h70	369062	445518	대구 대구
+Premiers Hotel	h80	547393	259793	인천 중구
+Premium Ava Hotel	h90	316134	498293	부산 사상구
+Prime Tourist Hotel	h80	313046	505032	부산 동구
+Prime in Seoul Hotel	h50	561682	292397	서울 은평구
+Princess Hotel	h80	552742	303661	서울 강남구
+Propark Hotel Yeoju 프로파크 모텔 여주	h70	537368	358665	경기 여주
+Provista Hotel	h90	549480	301863	서울 서초구
+Publico Hotel	h50	125284	250707	제주 서귀포
+PuzzleStay House	h90	561054	300449	서울 성북구
+Pyeongchang Green and Blue Hotel	h70	567396	470290	강원 평창
+Pyunkang Yul Flagship & Tea House	c80	558101	298126	서울 종로구
+Q Hotel Yongin	h80	528662	321606	경기 용인
+Q5 Hotel	h80	311244	504028	부산 동구
+Q5 Hotel	h80	314282	506301	부산 부산진구
+Quartz Hostel	h70	387327	459956	대구 중구
+Queen Cruise Hotel	h50	277525	464408	경남 거제
+Queen Hotel	h60	279739	243330	전남 목포
+Queen Sheba African Coffee House	c90	557908	297369	서울 종로구
+Queensberry Donut House	f70	548180	304530	서울 강남구
+Queensberry Donut House	f70	555738	301023	서울 중구
+Quiznos Ajou Hospital	f50	527942	304748	경기 수원
+Qvist Hotel	h50	494861	277788	충남 당진
+R&T Hotel	h8x	151113	252119	제주 서귀포
+RA Hotel	h7x	148199	250512	제주 청주
+RGB Sky Hotel	h90	549089	258051	인천 중구
+RUSTIC SMOKE HOUSE	f70	532125	311231	경기 용인
+Rabbit Hole Burger Company	f90	554612	307652	서울 광진구
+Rainbow Hotel	h82	554140	297212	서울 용산구
+Rainbow Hotel Myeongdong	h90	556247	299212	서울 중구
+Ralph Lauren Holiday Experience	m70	554424	305813	서울 성동구
+Ramada Hotel & Suites	h70	556045	297195	서울 중구
+Ramada Hotel Gangwon Sokcho	h70	617414	461030	강원 속초
+Ramada Hotel&Suites Pyeongchang	h90	565997	471812	강원 평창
+Ramada Incheon Hotel	h80	540022	273527	인천 남동구
+Rani House	h90	545379	310128	서울 수정구
+Ranka House Pub and Bar	f80	556960	298679	서울 중구
+Raon Stay in Perla Hotel Classic	h80	317808	413957	경남 진주
+Rasung Tourist Hotel	h50	532696	280128	경기 안산
+Raum 169 Hotel	h70	555799	297516	서울 중구
+Recenz Hotel	h90	556222	306162	서울 동대문구
+Red Marble House	f70	549660	303897	서울 강남구
+Red Smoke House	f70	564913	267107	경기 김포
+Red Stone Guest House	h70	555979	291988	서울 마포구
+Red panda hotel	h80	556191	297831	서울 중구
+Refee House	h70	552373	305244	서울 강남구
+Renaissance Hotel	h80	316217	498251	부산 사상구
+Renaissance Seoul Hotel	h50	550318	304152	서울 강남구
+Residence Hotel i	h90	288972	469297	경남 거제
+Restaurant Hot Eatsue	f60	550680	303149	서울 강남구
+Reve Boutique Hotel	h80	526478	302802	경기 수원
+Reve Hotel Jeju	h80	148908	249418	제주 청주
+Rex Hotel	h82	481067	313955	충남 천안
+Rex Hotel Cheonan	h80	481073	313973	충남 천안
+Rexton Hotel	h60	573648	304398	경기 의정부
+Rexville Hotel	h50	544117	278662	경기 시흥
+Rich Diamond Hotel	h90	564777	301562	서울 강북구
+Rich Hotel	h60	567618	274916	경기 고양
+Rich House	c72	556967	298986	서울 중구
+Rich House Dongdaemun	h70	557788	302241	서울 종로구
+Richell Hotel	h90	456828	478205	경북 안동
+Richwell Hotel	h90	550291	303980	서울 강남구
+Rio House Hongdae	h80	555779	292421	서울 마포구
+Rio Tourist Hotel	h50	530987	286803	경기 안산
+Risen Ocean Park Hotel	h80	618922	460296	강원 속초
+Ritz Plaza Hotel	h70	395826	269290	전북 군산
+Riviera Hotel	h60	320072	457557	경남 창원
+Riviera Verium Hotel	h90	548506	256143	인천 중구
+Roasting House COFFEE TREE	c70	553206	302712	서울 강남구
+Roasting House Ryu 로스팅 하우스 류	c80	386877	459936	대구 중구
+Robero Hotel Jeju	h70	151309	252201	제주 서귀포
+Rock Hotpot	f70	546648	238972	인천 중구
+Rodem house	h70	550763	302658	서울 강남구
+Roi Guest House	h70	556306	292399	서울 마포구
+Roll Cake House	f70	551806	310165	서울 송파구
+Ronnefeldt Tea House	f90	556535	296574	서울 중구
+Rosabell Hotel	h80	533380	279150	경기 안산
+Rosana Boutique Hotel	h90	550596	309756	서울 송파구
+Royal Emporium Hotel	h90	549186	257826	인천 중구
+Royal Hotel	h60	496024	304575	경기 평택
+Royal Hotel Seoul	h90	556427	298559	서울 중구
+Royal Square Hotel	h80	556076	281033	서울 강서구
+Roynet Hotel SEOUL MAPO	h70	554186	294833	서울 마포구
+Rue De Paris Bake House	f70	551884	290644	서울 영등포구
+Rumi House	s80	315691	506011	부산 부산진구
+S Hotel	h92	149543	247152	제주 여수
+S Hotel Jeju	h90	149543	247152	제주 여수
+S Stay Hotel	h70	526874	300340	경기 수원
+S& Hotel	h7x	442587	339333	대전 유성구
+SALT HOUSE	f70	550436	300457	서울 서초구
+SALT HOUSE DELI	f70	550345	304148	서울 강남구
+SEAMARQ Hotel	h90	579797	491535	강원 강릉
+SG Hotel	h70	554523	267436	인천 서구
+SHUBH Indo Curry House	f90	539937	292355	경기 안양
+SK Global House	h60	556571	294392	서울 서대문구
+SL Hotel Gangneung	h70	588911	482529	강원 강릉
+SL Hotel Myeongdong	h70	556253	298964	서울 중구
+SM Boutique Hotel	h80	556674	305353	서울 동대문구
+SOSO Guest House	h80	464184	230454	충남 태안
+SOYU Hotel	h80	310083	503439	부산 중구
+SR Hotel Sadang	h90	547710	298039	서울 서초구
+SS Hotel	h40	539939	291913	경기 안양
+ST. LUKEMARI COFFEE HOUSE	c70	554493	306327	서울 성동구
+STANFORD HOTEL MYEONGDONG	h70	556471	298270	서울 중구
+STEFF HOTDOG	f70	555984	280262	서울 강서구
+SUM hookah bar	f80	551863	302004	서울 강남구
+Sacheon Hongdaepo	f50	306292	406992	경남 사천
+Sadang House	h70	548307	297625	서울 서초구
+Saigon Hot Pot	f70	553201	302615	서울 강남구
+Saigon Hot Pot	f80	536148	310597	경기 성남
+Saint Boutique Hotel	h50	397073	273377	전북 군산
+Sajana Ocean Hill Hotel	h70	123689	230926	제주 서귀포
+Salt House Deli	f70	528797	299274	경기 수원
+Salt House Deli	f70	554462	305137	서울 성동구
+Samho Park Hotel	h70	556614	305411	서울 동대문구
+Samsam Hoetjip	f70	315909	517072	부산 해운대구
+Samsung Hotel Geoje	h80	289619	461231	경남 거제
+Samwon Plaza Hotel	h90	539811	292265	경기 안양
+Sanbon Stay On Hotel	h50	535977	293295	경기 군포
+Sancheong Sisters Hot Pot Buffet	f80	555766	294428	서울 마포구
+Sandwich House	f90	559159	302005	서울 성북구
+Sangju Hotel Seoul	h80	551013	308070	서울 송파구
+Sea Bay Hotel	h70	588924	482548	강원 강릉
+Sea Moon Tourist Hotel	h90	547356	259807	인천 중구
+Sea Stay Hotel	h80	146752	233915	제주
+Sea and Hotel	h90	149368	244704	제주
+Second Home	f50	552620	303715	서울 강남구
+Second House	c72	556089	301186	서울 중구
+Sejong Hotel	h90	556134	298792	서울 중구
+Sejong Hotel Chunchon	h90	588658	373133	강원 춘천
+Seochon Guest House	h90	557905	297064	서울 종로구
+Seomyeon Residence Mumum Hotel	h80	315880	506191	부산 부산진구
+Seoul City Hotel	h90	555876	298091	서울 중구
+Seoul Grand Hostel Ehwa Univ	h70	555678	294337	서울 서대문구
+Seoul Homebrew	m70	554644	304429	서울 성동구
+Seoul Homebrew	m70	556890	297701	서울 중구
+Seoul Hoseo Art Hall	s70	558451	300116	서울 종로구
+Seoul Hostel	h70	557186	298111	서울 종로구
+Seoul Hotel ShinShin Myeongdong	h90	556231	297890	서울 중구
+Seoul Inn Hotel	h70	550087	303908	서울 강남구
+Seoul Jongno Hostel	h70	556919	298642	서울 중구
+Seoul Kimchi Academy House	f90	556182	298650	서울 중구
+Seoul N Hostel	h90	556546	300610	서울 중구
+Seoul N Hotel Dongdaemun	h90	557328	302080	서울 종로구
+Seoul Residence Hotel	h80	550333	304732	서울 강남구
+Seoul Rex Hotel	h70	555876	298091	서울 중구
+Seoul Station Pencil Hostel	h60	554410	296792	서울 용산구
+Seoul Student Housing 42share	h60	554675	293960	서울 마포구
+Seven Luck Casino Hilton Hotel	h90	555568	297568	서울 중구
+Shalom Hotel Jeju	h70	150243	253339	제주 서귀포
+Shangri-La Hotel	h50	146446	245412	제주
+Shangria Hotel	h90	279707	243344	전남 목포
+Sheraton Grand Incheon Hotel	h90	539024	264550	인천 연수구
+Sheraton Jeju Hotel	h90	151843	251780	제주 서귀포
+Shin Migyeong Hongdae Dakgalbi	f80	555209	292186	서울 마포구
+Shin Shin Hotel	h90	315980	505897	부산 부산진구
+Shin Yang Park Hotel	h60	315393	294323	광주 동구
+ShinChon Hostel	h60	555789	294418	서울 서대문구
+Shinchon Vogue Hotel Seoul	h60	555308	293596	서울 마포구
+Shinevalley Pension & Hotel	h70	537030	439300	강원 평창
+Shinshin Hotel Seogwipo	h70	124553	256254	제주 서귀포
+Shin’s House	c50	316001	505949	부산 부산진구
+Shixing Hotel	h80	533785	275015	경기 시흥
+Show Hotel	h80	316230	515756	부산 해운대구
+Siaro House 시아로 하우스	c70	566687	278455	경기 고양
+Sichan's Guest House	h80	290438	427447	고성
+Sichan's Guest House	h80	297280	432400	경남 고성
+Siheung Seoul Tourist Hotel	h80	534516	273335	경기 시흥
+Siheung Tourist Hotel	h90	533779	274993	경기 시흥
+Simmerdim coffee house	c80	385820	458793	대구 중구
+SimpleStay Hotel	h80	557225	298970	서울 종로구
+Sims Hotel	h90	151793	253960	제주 서귀포
+Sinchon Korea HomeStyle Buffet	f70	555627	293760	서울 마포구
+Sio Hostel L-Suite	h60	556385	292347	서울 마포구
+Sizzle House	f90	372995	444460	대구 대구
+Ski House	h80	533689	329331	경기 광주
+Sky Cycle Guest House	h40	554784	294296	서울 마포구
+Sky Hill Business Hotel	h80	149949	252322	제주 서귀포
+Sky Hotel Icheon	h50	527523	344463	경기 이천
+Sky Island Guest House In Nampo	h80	309985	503538	부산 중구
+Skypark Hotel	s90	538510	263838	인천 연수구
+Slow Citi Guest House	h90	125059	256046	제주 서귀포
+Slowon Hotel 슬로우온 호텔 홍대	h70	555367	292046	서울 마포구
+Small House Big Door	h80	556691	298195	서울 중구
+Smile House	c70	564388	310931	경기 구리
+Sob Coffee House	c70	517048	311983	경기 화성
+Sogeum Bread House	f70	128190	272756	제주 서귀포
+Soho Hotel Daegu Airport	h70	389288	464454	대구 동구
+Sokcho & Guest House	h80	620460	459202	강원 속초
+Sokcho Esher House Pension	h70	618222	460747	강원 속초
+Sokcho Scenic House Pension	h50	617987	460612	강원 속초
+Sol Beach Hotel & Resort	h90	608850	466599	강원 양양
+Sol Beach Hotel & Resort Jindo	h70	239997	232836	전남 진도
+Sol Beach Hotel and Resort	h80	240063	232786	전남 진도
+Sol Beach Hotel and Resort	h90	547133	516387	강원 삼척
+Solaria Nishitetsu Hotel Busan	h90	315233	505810	부산 부산진구
+Solsot Pot Rice House	f70	550176	303938	서울 강남구
+Soma Hotel	h90	545876	268283	인천 남구
+Song Jung Hotel	h90	318107	520307	부산 해운대구
+Songdo Central Park Hotel	h90	539082	263708	인천 연수구
+Songjeong-Dong Hot Dog	f70	318931	522112	부산 해운대구
+Sonotel Hotels & Resorts	h70	497769	436249	충북 단양
+Soo Song Guest House	h90	557304	298110	서울 종로구
+Sophia Guest House	h60	557792	298118	서울 종로구
+South Vandeco Hotel	h80	315079	505814	부산 부산진구
+Sport Tourist Hotel Yusimcheon	h70	297303	348495	전남 순천
+Stacky Coffee House	c70	552010	302354	서울 강남구
+Stanford Hotel & Resort	h90	285440	443301	경남 통영
+Stanford Hotel Seoul	h90	558228	288670	서울 마포구
+Star Hostel Insadong	h80	557284	299053	서울 종로구
+Star Hostel Myeongdong Family	h70	556061	299535	서울 중구
+Star Hostel Seoul Dongdaemun	h90	557166	300333	서울 종로구
+Star guest house	h60	126137	241213	제주 서귀포
+StarHills Hotel	h70	556147	297757	서울 중구
+Starlight Hotel	h70	551848	290812	서울 영등포구
+Starria Hostel	h90	555856	298605	서울 중구
+Start House	f70	566706	368607	강원 홍천
+Stay For U Hongdae	h80	555956	292787	서울 마포구
+Stay Hostel, Sokcho	h80	620714	459357	강원 속초
+Stay Inn Hotel	h70	402503	536774	경북 포항
+Stay7 Hotel	h50	315985	515771	부산 해운대구
+Staz Hotel Dongtan	h90	521817	307890	경기 화성
+Steak House	f92	148588	248101	제주 서귀포
+Steak House	f94	553947	299792	서울 용산구
+Steff Hotdog	f70	570202	354635	경기 가평
+Steff Hotdog 안동휴게소 춘천	f60	455351	464468	경북 안동
+Stellar Hotel	h70	549172	258087	인천 중구
+Street Pub Duo House	f80	556823	282594	서울 강서구
+Stubborn Hotel	h90	277764	464371	경남 거제
+Stun Hous	c70	554542	297264	서울 용산구
+Stylish M Hotel	h70	556178	307130	서울 동대문구
+Suanbo Sangnok Hotel	h80	484784	398914	충북 충주
+Summit Hotel	h90	556225	300675	서울 중구
+Sun Cruise Hotel	h90	568348	504386	강원 강릉
+Sun House Hotel	h70	275744	365913	전남 여수
+Sun Valley Hotel	h90	529306	366057	경기 여주
+Sunnyhill Guesthouse Hongdae	h90	556250	292129	서울 마포구
+Sunnyhill Hostel Hongdae	h70	556056	292105	서울 마포구
+Sunrise Hotel	h90	620176	458886	강원 속초
+Sushi Hoshikai	f90	148784	251765	제주 성남
+Suwon Silkroad Hotel	h90	526709	302865	경기 수원
+Suwon Vella Suite Hotel	h90	526259	303368	경기 수원
+Sweet Hong Kong Cafe	c70	550857	306073	서울 강남구
+Swiss Rosen Hotel Gyeongyu	h70	384044	529261	경북 경주
+T.POINT Hotel	h70	482754	314236	충남 천안
+TARTINE Coffee Bar @ Ryse Hotel	c70	555406	292092	서울 마포구
+TETTO House	h70	556179	292611	서울 마포구
+TOP Castle HOTEL	h80	314622	291444	광주 동구
+TORi HOTEL	h70	555589	294591	서울 마포구
+Taco House	f50	589201	305289	경기 동두천
+Tae Pyung Yang Hotel Ansan	h50	530209	285109	경기 안산
+Take Hotel	h90	541885	288288	경기 광명
+Tanibay Hotel	h70	349309	543122	울산 동구
+Tartan House	f70	554836	302209	서울 성동구
+Tea House Eden	c90	526174	339502	경기 이천
+Tea House Nani	c90	559934	309515	서울 중랑구
+Tea House Whitebirch Story	c70	557848	298175	서울 종로구
+Tea house 만휴	c80	555903	293842	서울 마포구
+Teddy Beurre House	f70	551721	290395	서울 영등포구
+Tenne House	f70	552521	302605	서울 강남구
+Terminal Espresso House	c70	550472	300092	서울 서초구
+Thai Holic	f70	550059	303417	서울 강남구
+Thai holic ร้านอาหารไทยในซูวอน	f90	526451	302638	경기 수원
+That House	h90	555787	293048	서울 마포구
+The 7 Hotel	h70	413543	441927	경북 구미
+The Arco Hotel	h70	383670	468226	대구 수성구
+The B; Hand Drip Coffee House	c70	462466	332896	충북 청주
+The BS Hotel	h70	311854	504276	부산 동구
+The Bliss Hotel	h90	547286	259737	인천 중구
+The Blue Door Hostel	h80	618208	460690	강원 속초
+The Central Plaza Hotel ANESE	h70	539094	263708	인천 연수구
+The Childhood Home	m80	553034	296941	서울 용산구
+The Classic Hotel	h90	383745	305775	전북 전주
+The Club Tourist Hotel	h40	315477	505656	부산 부산진구
+The Coffee House	c70	548602	289598	서울 구로구
+The Coffee House	c70	552243	302657	서울 강남구
+The Coolest Hotel	h80	317984	519885	부산 해운대구
+The Craic House	f90	553398	299230	서울 용산구
+The Cube Hotel	h90	555876	298617	서울 중구
+The DADA Guest House	h90	556004	298599	서울 중구
+The Damyang House	h70	318804	300867	광주 북구
+The Dog House	f60	289315	461028	경남 거제
+The Dream House	h80	123470	229393	제주 서귀포
+The Dutch House	m50	340997	338593	전북 남원
+The Empress Hotel	h80	435706	336343	대전 서구
+The First 70 Hotel	h90	124744	256687	제주 서귀포
+The First Hotel	h80	321982	467527	경남 창원
+The First Stay Hotel	h90	555964	283623	서울 강서구
+The Flying Hog	f70	124256	253870	제주 서귀포
+The Food House	f80	546319	243312	인천 중구
+The Grand Hotel Myeongdong	h90	556166	298717	서울 중구
+The H Hotel	h90	520024	282821	경기 화성
+The Heritage Nursing Home	s80	535814	310027	경기 성남
+The Ho	f7x	541609	298286	경기 과천
+The Home	c70	542371	291209	경기 안양
+The Home Seoul	c90	558890	301735	서울 성북구
+The Honors	f70	559789	309006	서울 중랑구
+The Hoon	f60	553464	300993	서울 용산구
+The Hotel Soo	h80	273297	374783	전남 여수
+The Hottest dog	f70	313634	510412	부산 남구
+The Hound Hotel	h70	549453	249164	인천 중구
+The Hound Hotel	h90	310201	503402	부산 중구
+The House	c90	555553	296739	서울 중구
+The House Hostel	h80	620920	459222	강원 속초
+The House Yohan	f50	550910	306054	서울 강남구
+The House of Changwon	s80	324446	468165	경남 창원
+The Jackson9s Hotel	h90	587365	371399	강원 춘천
+The Kidz by Home From Gui	f70	553448	298789	서울 용산구
+The Last Hotel	h90	309883	503376	부산 중구
+The Light House	f70	354390	533595	울산 남구
+The Lounge, Lotte Hotel, Seoul	h70	556525	298058	서울 중구
+The Malt House	f90	519660	309833	경기 화성
+The McKithan Hotel	h70	556108	299533	서울 중구
+The Ocean Hotel and Resort	h70	273302	364362	전남 여수
+The Ocean Hotel and Resort	h70	275299	370937	전남 여수
+The One Hostel Hongdae	h60	555009	292052	서울 마포구
+The Original Pancake House	f70	495143	303010	경기 평택
+The Original Pancake House	f70	557188	297625	서울 종로구
+The Original Pancake House	f90	553463	299342	서울 용산구
+The Original Pancake House Dogok	f70	548742	304705	서울 강남구
+The Owl House	f70	315899	505466	부산 부산진구
+The Park Guest House	h80	315474	511787	부산 수영구
+The Park Hotel	h90	564800	368353	강원 홍천
+The Red Hotel	h40	150120	253177	제주 서귀포
+The Rest Aank Hotel	h60	549199	272705	인천 부평구
+The Riverside Hotel	h90	551848	301823	서울 서초구
+The Rose & Crown Ale House	f90	553472	299197	서울 용산구
+The Seven Wine & Hof	f50	554138	295064	서울 마포구
+The Sherlock Holmes	f50	315682	506019	부산 부산진구
+The Simple House	h60	555835	293461	서울 마포구
+The Stay Classic Hotel Myeongdong	h70	556137	297855	서울 중구
+The Stay Hotel	h70	556154	298663	서울 중구
+The Steak House	f90	552478	292537	서울 영등포구
+The Suites Hotel Jeju	h90	124927	240839	제주 서귀포
+The Sun Hotel	h50	316213	515728	부산 해운대구
+The Timber House	f90	550845	306417	서울 강남구
+The Tree House	f50	551122	305645	서울 강남구
+The Triny Hotel	h90	523745	318113	경기 용인
+The Way Hotel	h70	311625	503930	부산 동구
+The White Hotel 더화이트호텔	h82	557451	434058	강원 평창
+The White Hotel 더화이트호텔	h92	557629	433372	강원 평창
+The tap house	f70	540164	310931	경기 성남
+The-K Seoul Hotel	h60	546609	303267	서울 서초구
+Thema Hotel	h50	550669	291068	서울 영등포구
+Theme Park Hotel	h50	550605	274981	인천 원미구
+This is Hot	h42	151014	289313	제주
+This is Hot	h42	151304	289765	제주
+Thomas Hotel	h90	556312	297834	서울 중구
+Three 7 Stay Hotel 1층 레스토랑	h70	552841	292017	서울 영등포구
+Tilda House	h60	131064	223766	제주
+Tim Ho Wan	f70	551169	309813	서울 송파구
+Tim Horton	c73	556563	297936	서울 중구
+Tim Hortons	c70	538494	312141	경기 성남
+Tim Hortons	c70	548463	293059	서울 관악구
+Tim Hortons	c70	556298	319355	경기 하남
+Tim Hortons	c72	555782	297413	서울 중구
+Tim Hortons	c72	556175	282675	서울 강서구
+Tim Hortons	c72	556684	282570	서울 강서구
+Tim Hortons	c72	557061	298612	서울 종로구
+Tim Hortons	c75	549303	301238	서울 서초구
+Tim Hortons	c75	549531	302939	서울 강남구
+Tim Hortons	c75	552765	302929	서울 강남구
+Tim Hortons	c75	552780	304020	서울 강남구
+Tim Hortons	c76	550243	304338	서울 강남구
+Tim Hortons	c76	550475	302473	서울 강남구
+Tim Hortons	c76	551759	302235	서울 강남구
+Tim Hortons	f70	536812	273006	경기 시흥
+Tim Hortons 삼성역점	c70	550822	306081	서울 강남구
+Tinto Hotel	h90	313831	506081	부산 동구
+TnE House	h50	554748	291133	서울 마포구
+To Go Smoky House	f80	565000	279999	경기 고양
+Toast Coffee House	c70	555255	297676	서울 용산구
+Tommy's Chicken House	f70	554610	304703	서울 성동구
+Tong Hotel	h60	557148	300293	서울 종로구
+Tong Tong Petit Hotel	h90	557347	299184	서울 종로구
+Top Castle Hotel	h52	315316	285121	광주 동구
+Top Castle Hotel	h82	315950	285101	광주 동구
+Top Guest House	h72	555277	296697	서울 중구
+Top Hotel Myeongdong	h90	555901	297974	서울 중구
+Top Hotel Residence	h90	557353	298897	서울 종로구
+Top guest house in seoul	h70	555275	296698	서울 용산구
+Topcloud Hotel	h70	322044	284820	광주 광산구
+Tourist Hotel	h82	551948	511724	강원 동해
+Tower Hill Hotel	h90	310119	503432	부산 중구
+Town House	f72	437505	338318	대전 유성구
+Town House Bar	f70	437502	338312	대전 유성구
+Travelers Planet Hostel	h70	555922	292078	서울 마포구
+Tria Hotel	h90	550261	303948	서울 강남구
+Trinity hotel	h90	315319	505592	부산 부산진구
+Tropical Hideaway Hotel	h80	120935	229147	제주 서귀포
+Tteuran Tea House	c60	557364	298940	서울 종로구
+Ttowa House	h80	555835	298500	서울 중구
+Tunisian Home Kitchen	f90	557785	297116	서울 종로구
+Twinkle Twinkle Tea House	c80	557332	298576	서울 종로구
+Twins Hotel	h70	150944	251940	제주 서귀포
+Two H Hotel 투 에이치 호텔	h70	314064	506178	부산 부산진구
+TwoTwo House	h90	556150	292477	서울 마포구
+Uhwa Hongdae	f70	555366	292145	서울 마포구
+Ulsan City Hotel	h90	353840	533401	울산 남구
+Umu Grill House	f70	516933	312043	경기 화성
+Uncle Pretzel House	f70	154136	267420	제주 서귀포
+Uni Hotel Jeju	h90	147952	237354	제주
+Union Hotel	h60	556528	301726	서울 중구
+Uovo House	f70	556841	297828	서울 중구
+Upflo House	h50	553518	290259	서울 영등포구
+Urban Boutique Hotel	h90	539842	297644	경기 안양
+Ushin Hotel	h90	382233	314402	전북 전주
+Utop Ubless Hotel	h90	154234	266618	제주 서귀포
+V.Vanilla House	m70	316021	511848	부산 수영구
+VANTT HOTEL SWIMMING POOL	s70	556660	315700	서울 강동구
+VER'S HOUSE	c70	556524	292054	서울 마포구
+VIP Holde'm PUB	f50	463723	348904	충북 청주
+VIP Hotel	h80	551754	291341	서울 영등포구
+VIP Hotel Mokpo	h70	279717	242734	전남 목포
+VIP House	h50	548877	348940	경기 양평
+VV Hotel	h70	576652	487688	강원 강릉
+Valentine Hotel	h50	406028	537951	경북 포항
+Valentine Hotel	h90	384078	529124	경북 경주
+Value Hotel Busan	h90	309394	503732	부산 중구
+Value Hotel Worldwide Seogwipo JS	h70	125136	251037	제주 서귀포
+ValueStay Hotel 6AA	h80	555971	283586	서울 강서구
+Vanga Dakgalbi Hongdae	f70	555667	292626	서울 마포구
+Vatica Hotel	h70	557036	301583	서울 종로구
+Vedu Hotel Herb	h90	546042	267886	인천 미추홀구
+Venetian Hotel, Las Vegas	h70	551714	306332	서울 강남구
+Venetian Hotel, Las Vegas	h70	559850	304232	서울 동대문구
+Venezia Hotel and Resort Yeosu	h90	274576	375198	전남 여수
+Ventimo Hotel	h80	149347	249377	제주 가시버
+Venture Business Hotel	h50	315066	284949	광주 서구
+Vienna Coffee House	c70	323797	486819	경남 김해
+Vienna Coffee House	c70	499938	311332	경기 평택
+Vienna Coffee House	c80	548523	299543	서울 서초구
+Vienna Coffee House	c80	549432	311964	서울 송파구
+Vienna Coffee House	c80	552727	302763	서울 강남구
+Vienna Coffee House	c82	563844	278851	경기 고양
+Vienna Coffee House	c82	564453	278999	경기 고양
+Vienna coffee house	c60	554847	291823	서울 마포구
+Viennese Coffee House	c70	533862	310225	경기 용인
+View Hotel	h80	405685	537778	경북 포항
+Vistacay Hotel World Cup	h80	125201	251002	제주 서귀포
+Voll Hotel	h50	552858	284663	서울 양천구
+Vt Pink House	f60	555378	292493	서울 마포구
+W Mini Hotel	h80	560149	302053	서울 성북구
+W Tourist Hotel	h80	478189	300588	충남 아산
+W728 Cafe and House	c80	155910	279233	제주
+WA Hotel	h90	309910	503495	부산 중구
+WD Hotel	h70	548568	292945	서울 관악구
+WONS HOUSE	c70	532445	394370	강원 원주
+WS Hotel Sinchon	h80	555466	293515	서울 마포구
+WUI Tea House & Restaurant	f70	552710	296381	서울 용산구
+Waffle House 숙대입구	f90	554450	296854	서울 용산구
+Walkerhill Hotels and Resorts	h90	555444	311057	서울 광진구
+Walking House New York	s80	553260	300889	서울 용산구
+Wallu Coffee House	c50	480674	462394	경북 영주
+Wanaka CURRY HOUSE	f50	554321	307193	서울 광진구
+Wappen House	m70	554629	304364	서울 성동구
+Wappen House	m70	557274	298659	서울 종로구
+Wate Hotel	h70	276077	366616	전남 여수
+Water House	s90	319765	522901	부산
+Wave M west Hotel	h70	532016	267783	경기 시흥
+We Guest House	h50	316063	515882	부산 해운대구
+Wegoinn Hostel	h90	555691	294158	서울 마포구
+Welcome Mistakes House	h70	559207	296373	서울 종로구
+Welcome To My Home	c70	558938	306248	서울 동대문구
+Welcome guest house	h90	527449	305251	경기 수원
+Well Plus Guest House	h70	555844	298573	서울 중구
+West Hill Hotel	h50	578318	268458	경기 파주
+West Raven Hotel Oido	h60	534782	269292	경기 시흥
+West Social Coffee House	c70	553777	282789	서울 강서구
+Western Bay Marina Hotel	h90	497698	284227	경기 평택
+Western Hotel	h60	392780	261868	전북 군산
+Western International Hotel	h80	549114	258122	인천 중구
+Western co-op residence hotel	h70	556652	300303	서울 중구
+White Horse Hill	s50	627167	316545	강원 철원
+White House	f70	348440	541315	울산 동구
+White Rabbit Tap House	f90	553914	298734	서울 용산구
+Wine House Saint Michelle	m70	549906	301300	서울 서초구
+Winners Tourist Hotel	h90	546121	236867	인천 중구
+Winstory Hotal	h90	124757	255782	제주 서귀포
+Wonnie's guest house	h50	556022	292205	서울 마포구
+Woody Hoody	c50	535640	310429	경기 성남
+Wooridul Spine Hospital Korea	s70	550982	305148	서울 강남구
+Woorim Hotel	h70	148430	239368	제주
+Working Holiday	c70	315987	516158	부산 해운대구
+Working Holiday	c72	315471	511993	부산 수영구
+World Executive Hotel	h90	507863	304952	경기 평택
+World Sky Residence Hotel	h80	620098	458656	강원 속초
+Wow Hills Guest House	h80	555214	292664	서울 마포구
+Wow hotel	h50	549324	272844	인천 부평구
+XOXO HOTDOG	f70	559214	305173	서울 동대문구
+Xenia Hotel	h80	148910	249320	제주 청주
+Xystum House	h80	556458	297866	서울 중구
+Y's House in Hongdae	h60	556051	292248	서울 마포구
+YE'4 guest house-예포	h90	556751	291962	서울 마포구
+YMCA Hotel Seoul	h70	557026	298570	서울 종로구
+YOLO Guest House	h90	555900	298550	서울 중구
+YaKorea Hostel	h90	553415	297481	서울 용산구
+YaKorea Hostel Gangnam	h80	550455	304369	서울 강남구
+YaKorea Hostel Hongdae	h80	555870	292950	서울 마포구
+Yaho Beach House	h90	154394	267389	제주 서귀포
+Yakorea Hostel Dongdaemun	h90	555973	301308	서울 중구
+Yeoju Rice House 여주쌀밥집	f60	529776	363950	경기 여주
+Yeoksam Artnouveau Hotel	h90	550339	304284	서울 강남구
+Yeon House	h80	557803	293456	서울 서대문구
+Yeongdo Grandbern Hotel	h70	309801	505959	부산 영도구
+Yeosu Hotel, Yeosu	h60	556423	297906	서울 중구
+Yeosu Rivera Hotel	h70	276077	366616	전남 여수
+Yeoubi Hotel	h80	353931	534946	울산 남구
+Yoido Hotel	h90	553010	292527	서울 영등포구
+Yongga Hotpot	f70	316036	516180	부산 해운대구
+Yongin Central Coop Hotel	h70	523740	318004	경기 용인
+Yongin M7 Hotel	h40	526857	310519	경기 용인
+Yongin SR Design Hotel	h70	523489	320651	경기 용인
+Yonsei Severance Hospital 6층 옥상 정원	s60	556197	294150	서울 서대문구
+Yoo's Home Guest House	h70	557647	299072	서울 종로구
+Yoogane Chicken Ribs Hongdae 2	f80	555304	292164	서울 마포구
+Young Dong Hotel Seoul	h80	551766	302440	서울 강남구
+Youngbin Hotel	h90	556307	300560	서울 중구
+Yujin Hotel	h52	435392	334727	대전 유성구
+Yujin Hotel	h52	435840	335015	대전 유성구
+Yul Hanok Hotel	h70	556375	300715	서울 중구
+Zacks House	c80	566167	276793	경기 고양
+Zaza Backpackers Hostel	h90	555879	298637	서울 중구
+Zeumes Hotel Incheon	h90	549435	249294	인천 중구
+apt coffee house 압트커피하우스	c70	315650	506565	부산 부산진구
+busan seomyeon hotel artwork	h70	315476	505680	부산 부산진구
+cafe HOME BREAD	c70	571978	320023	경기 남양주
+elune coffee house	c70	315509	512127	부산 수영구
+harlan + holden coffee	f60	557134	298111	서울 종로구
+ho	c60	149744	252741	제주 성남
+hoho	h6x	524359	248032	인천
+hoho식당	f70	558195	300024	서울 종로구
+hola coffee&brunch	c60	385149	448623	대구 달서구
+holaBuenavista	f80	556431	296417	서울 서대문구
+hollymolly	s80	561665	291732	서울 은평구
+hollys	c73	559711	289374	서울 덕양구
+hollys coffee	c70	542259	288652	경기 광명
+hollys coffee	c70	550693	295830	서울 동작구
+hollywood star	f40	565669	306245	서울 노원구
+homecha	f90	552615	303681	서울 강남구
+honey.porkbelly	f60	562037	302788	서울 강북구
+hongcho	m60	309122	490437	부산 강서구
+hongdorestaurant	f50	313155	290340	광주 남구
+hongturn홍턴살롱	c80	555780	292182	서울 마포구
+hoohoo Bake	f70	554506	304874	서울 성동구
+hoonhyuk kitchen	f70	315695	506165	부산 부산진구
+horizon 16	f70	556606	292178	서울 마포구
+horno	f63	554585	294409	서울 마포구
+hot dog house	c70	415767	430679	경북 구미
+hotaco	f60	552493	295606	서울 용산구
+hotel	h96	318176	520536	부산 해운대구
+hotel don	h7x	322896	468020	경남 창원
+hotel momo	h70	555631	293759	서울 서대문구
+hotel skypark kingstown dongdaemun	h70	556123	298780	서울 중구
+hotel soul	h60	559604	308974	서울 중랑구
+houseplan	f60	565785	267619	경기 김포
+hovercoffee	c70	555536	290335	서울 마포구
+hoyasushi1	f60	500390	293134	경기 평택
+jeju gaia hotel	h80	148944	249062	제주 청주
+k star metro hotel	h70	556622	300713	서울 중구
+ky heritage hotel	h80	556469	300736	서울 중구
+labo steak house	f70	552587	304226	서울 강남구
+milk&honey	f80	279676	243134	전남 목포
+mono coffee house	c70	147882	248093	제주 서귀포
+no.25 hotel busan	h70	315906	505947	부산 부산진구
+reve house coffee	c70	521322	465228	강원 정선
+ripple boutique hotel	h80	550540	343245	경기 양평
+shisha nuevo hookah bar	f70	556188	292476	서울 마포구
+skypark hotel	h60	442518	339770	대전 유성구
+stella hostel	h70	550527	305420	서울 강남구
+sweet house 마법당	f60	555002	291908	서울 마포구
+tate coffee house	c80	555995	291878	서울 마포구
+the bright house coffee	c70	549283	282315	경기 부천
+the leo house	f80	499529	308971	경기 평택
+the sharp hotel	h70	576106	490063	강원 강릉
+voco Seoul Gangnam, an IHG Hotel	h82	551843	304795	서울 강남구
+voco Seoul Gangnam, an IHG Hotel	h92	551790	302438	서울 강남구
+wakyu holic	f80	544404	270332	인천 남동구
+ÊTRE BAKE HOUSE	f70	554332	305347	서울 성동구
+新羅Hotel	h79	555660	300508	서울 중구
+明洞住宿 Hotel Tong 首爾明洞店	h52	556217	297656	서울 중구
+東大門 Western Coop Residence Hotel	h70	544737	245041	인천 중구
+東大門宜必思快捷酒店 Ibis Hotel	h80	556472	300851	서울 중구
+沒有設計 HOTEL MMMIO Myeongdong Seoul	h80	556548	299159	서울 중구
+首爾民宿Kiwi House	h70	556561	301557	서울 중구
+首爾諾富特hotel	h79	556644	300470	서울 중구
+가야호텔 Gaya Hotel	h90	394682	423482	경북 성주
+거북선 호텔 Geobukseon hotel	h72	282805	440499	경남 통영
+거북선 호텔 Geobukseon hotel	h82	283204	440643	경남 통영
+경주 the K Hotel	h80	383746	529163	경북 경주
+경주한옥스테이 신달하우스 Sindal house	h90	384134	521209	경북 경주
+계동 배렴 가옥 Bae Ryum's House	s80	558129	298671	서울 종로구
+고기를 굽다 고기당	f80	556135	303051	서울 성동구
+고려대학교 CJ International House	h70	559229	302749	서울 성북구
+광미산	c90	563413	253025	인천
+교자와 홍대점 Gyozawa Hongdae	f60	552597	289702	서울 영등포구
+교자와 홍대점 Gyozawa Hongdae	f60	556890	297701	서울 중구
+교집합 hongdae cocktail bar	f90	554846	291493	서울 마포구
+구구호스텔 googoo hostel	h80	124946	234048	제주 서귀포
+군산 양푸니	f80	398709	270795	전북 군산
+굴국밥 홍어보쌈	f70	554402	294742	서울 마포구
+굽다 503.15	f70	559293	307638	서울 중랑구
+그플하우스-gpl house	c50	315950	285101	광주 서구
+그플하우스-gpl house	c80	313860	291354	광주 남구
+글리지핫도그 glizzy hotdogs	f80	557568	298936	서울 종로구
+기장대게하우스 Gijang Snow Crab House	f70	324452	521578	부산
+김진호호떡 at SEVERANCE HOSPITAL	c60	556241	294042	서울 서대문구
+남이섬 HOTEL 정관루	h70	578784	352685	강원 춘천
+노네집 Nohne House	c80	319280	408500	경남 진주
+노을민박 Guest house	h70	257420	259801	전남 해남
+누들하우스 noodle house	f80	547778	295731	서울 관악구
+능파대	s50	630377	454423	강원 고성
+당고개공원	s60	566935	307636	서울 노원구
+당고개냉면	f72	571239	310574	경기 의정부
+당고개냉면	f92	570743	312322	경기 남양주
+당고네	f70	528480	301111	경기 수원
+당고집	f70	557590	289084	서울 마포구
+당고집	f90	554721	291929	서울 마포구
+더 맛있는 뼈해장국	f70	355209	526659	울산 남구
+더 맛있는 족발 보쌈	f70	537020	294305	경기 안양
+더 맛있는 족발보쌈	f60	574384	305711	경기 의정부
+더 맛있는 족발보쌈	f70	534856	311081	경기 성남
+더 맛있는 족발보쌈	f70	547556	304464	서울 서초구
+더 맛있는 족발보쌈 구리점	f70	559923	314220	경기 구리
+더맛	f70	313112	510105	부산 남구
+더맛	f70	383457	316299	전북 전주
+더맛나반점	f70	585818	279401	경기 파주
+더맛있는 족발 보쌈 야탑본점	f80	541088	313063	경기 성남
+더맛있는 족발보쌈 명일점	f80	555143	314347	서울 강동구
+더맛있는대구왕뽈찜	f70	439100	331431	대전 유성구
+더맛있는밥집	f50	551879	297770	서울 용산구
+더맛있는족발보쌈	f50	550135	272230	인천 부평구
+더맛있는족발보쌈	f60	541098	325913	경기 광주
+더맛있는족발보쌈	f70	520112	282640	경기 화성
+더맛있는족발보쌈	f82	551386	310892	서울 송파구
+더맛있는족발보쌈 가락점	f80	549638	312036	서울 송파구
+더맛있는족발보쌈 광명소하	f70	544753	288384	경기 광명
+더맛있는족발보쌈 사가정역점	f80	558138	308782	서울 중랑구
+더맛있는족발보쌈 서울방학점	f60	566710	303973	서울 도봉구
+더맛있는족발보쌈보정점	f50	532004	311088	경기 용인
+더맛존숯불닭바베큐	f80	551929	293143	서울 영등포구
+더맛쪽갈비	f52	520573	307327	경기 화성
+더맛쪽갈비	f8x	530236	300301	경기 수원
+더맛쪽갈비 반송점	f60	520923	306599	경기 화성
+더모놀로그하우스 The Monologue House	c90	554875	298225	서울 용산구
+더윈아트하우스 The Win Art House	h80	555151	291574	서울 마포구
+더윈아트하우스 The Win Art House	h80	556890	297701	서울 중구
+더하우스이노 The house INNO	f70	553863	273775	인천 계양구
+덕림산방	h80	314976	289971	광주 남구
+덕림산채식당	f90	453306	382416	충북 보은
+데일리 픽스	f70	549205	301156	서울 서초구
+도도관광호텔 HOTEL DODO	h70	552002	291222	서울 영등포구
+동귀리갈칫집	f80	149175	247241	제주 여수
+동귀어촌계횟집	f60	148632	240832	제주
+동귀포구식당	f60	148491	240804	제주
+동지구	f70	315162	292240	광주 동구
+동지섣달 꽃본듯이	f70	544315	305555	서울 서초구
+디아넥스 호텔 The Annex Hotel	h90	130353	239253	제주 서귀포
+램하우스 Lamb House	f60	459290	329201	세종 청주
+레포빌 보드하우스 Lepovill Board House	h60	537030	439300	강원 평창
+로맨틱홀리데이-Romantic Holiday	c80	387163	459473	대구 대구
+로맨틱홀리데이-Romantic Holiday	c80	390490	463888	대구 대구
+로빈훗 Archery Cafe Robin Hood	s70	555886	299989	서울 중구
+롯데시티호텔 Lotte City Hotel Jeju	h70	149034	248667	제주 경산
+루캘 by homi	c90	513197	331123	경기 용인
+리베라호텔 거제 Ribera Hotel	h90	281126	470411	경남 거제
+만들다brunch house&pub	f80	549487	314928	서울 송파구
+명달근린공원	s80	549851	302125	서울 서초구
+모멘트하우스 Moment House	f70	535986	306107	경기 용인
+목포라면 홍어라면	f70	278545	238319	전남 목포
+무침프로젝트 홍어무침	f70	555619	290647	서울 마포구
+문래 HOME	c60	551533	289189	서울 영등포구
+밸류호텔 강릉-Value Hotel Gangneung	h70	588925	482569	강원 강릉
+베러영홈스테이 Betteryoung Homestay	h50	316940	517330	부산 해운대구
+벽오동	c70	572731	342364	경기 가평
+벽오동	f50	280550	242657	전남 목포
+벽오동	f90	323141	300931	전남 담양
+벽오동	f90	557877	298247	서울 종로구
+벽오동	f92	292039	348006	전남 순천
+벽오동 도곡점	f80	304016	290534	전남 화순
+벽오동 족발	f70	530949	308590	경기 용인
+벽오동 화순점	f60	307619	300341	전남 화순
+벽오동보리밥	f70	301279	282272	전남 나주
+벽오동보리밥	f90	305072	295146	전남 화순
+부산 Hotel Marine View	h70	315409	512441	부산 수영구
+블루클리프 bluecliff guest House	h60	132496	283812	제주 서귀포
+빅몬스터	f80	548541	273669	인천 부평구
+빵드림	f50	637927	446761	강원 고성
+빵드주아	c70	549791	283982	서울 구로구
+서래 정칼국수	f80	549769	299888	서울 서초구
+솔하우스 Sol House	h60	607390	462099	강원 양양
+송계옥 홍대점 Song.Gye.ok hongdae	f80	555385	292083	서울 마포구
+수원 The Ho bar	f70	526818	300334	경기 수원
+순천시 벽오동	f60	292036	348180	전남 순천
+숲길 holzwege	c80	555522	291330	서울 마포구
+슈미에르 hotel	h70	555626	293665	서울 서대문구
+스위스 그랜드 호텔 Swiss Grand Hotel	h90	558879	293458	서울 서대문구
+스탠포드호텔부산 Stanford Hotel Busan	h90	309792	502994	부산 중구
+승철이네칼국수	f70	419765	311072	충남 논산
+시애틀 핫도그 Seattle Hotdog	f80	553240	313261	서울 강동구
+실안 Coffee hole	c70	296253	404142	경남 사천
+쌩판 연신내본점	f80	561875	291749	서울 은평구
+아루미호텔 Aroomi Hotel	h80	125410	256001	제주 서귀포
+안동게스트하우스Andong Guest House STAY	h80	454640	473412	경북 안동
+약다방 봄동	c40	539313	311208	경기 성남
+업타운팬케이크하우스 UPTOWN PANCAKE HOUSE	c70	529572	299516	경기 수원
+업투유	f70	539742	311205	경기 성남
+여의도 Marriott Hotel	h82	551717	290942	서울 영등포구
+여의도 Marriott Hotel	h82	552121	291838	서울 영등포구
+여의도 생각놀이터 HOW's	c80	552980	292180	서울 영등포구
+여주카페 홀츠가르텐 holzgarten	c80	529800	363701	경기 여주
+연어 Our House	f60	142554	239584	제주
+영등포 신길동 홍어거리	s70	551095	291223	서울 영등포구
+온즈워크룸 honze workroom	s70	556176	291736	서울 마포구
+올라포케 합정 Hola Poke	f70	555082	291695	서울 마포구
+왕삼돈	f70	548487	303294	서울 서초구
+웅차 woongcha tea house	c50	559922	290929	서울 은평구
+유래동산 Share House	h70	125410	256001	제주 서귀포
+육갈탕	f70	551333	294064	서울 동작구
+육갈탕	f70	574795	248392	인천
+이웃집수달 Otter's Home	s50	380929	477731	경북 경산
+일번지통닭&HOF	f80	552765	303886	서울 강남구
+전광수 Coffee House	c80	556593	297244	서울 중구
+전광수 Coffee house	c70	538272	312209	경기 성남
+정칼국수	f92	353934	533318	울산 남구
+제주 핫팟 Jeju Hotpot	f70	148586	248027	제주 서귀포
+제주도 Seaes Hotel	h70	124257	241975	제주 서귀포
+제주도 썬라이즈호텔 Sunrise HOTEL	h90	125410	256001	제주 서귀포
+제주센트럴시티호텔 Jeju Central City Hotel	h80	150452	254024	제주 서귀포
+족의보감	f50	432346	341092	대전 중구
+족의한수	f70	559635	306205	서울 동대문구
+족의한수 종로본점	f80	556958	298914	서울 중구
+중미산 자연 휴양림 제2야영장	h60	558436	345422	서울 성동구
+중미산마포소금구이	f70	553513	346738	경기 양평
+중미산막국수	f90	553519	346715	경기 양평
+중미산제빵소	f90	553532	346693	경기 양평
+중미산천문대	s90	558173	345934	서울 성동구
+쪽갤러리	f70	551358	310867	서울 송파구
+천유 흑산도 홍어	f50	310280	504000	부산 중구
+청주 산남동 Hongmade Waffle	c50	461402	350278	충북 청주
+초량 더맛있는반찬	f60	312124	504397	부산 동구
+코지하우스 Cozy House	f70	322438	487966	경남 김해
+톰하우스 Tom's House	h70	316636	399080	경남 진주
+통개항	s60	472507	214255	충남 태안
+통발	f60	288060	462099	경남 거제
+통발	f70	146102	293411	제주 서귀포
+통발회수산	f60	434002	339592	대전 서구
+통발횟집	f70	317239	406542	경남 진주
+평내동 Hof&Hof	f50	564714	323539	경기 남양주
+평택 Original hobar	f60	505783	307200	경기 평택
+픽스 게스트하우스	h80	549726	272475	인천 부평구
+픽스다인	m80	550743	303347	서울 강남구
+픽스앤조이 계양본점	s70	554329	272793	인천 계양구
+픽스치킨	f82	552208	262512	인천 서구
+픽스치킨 인천청라점	f90	552455	263060	인천 서구
+픽스커피	c60	151468	257199	제주
+하비코리아 Hobbykorea	m80	550207	302439	서울 강남구
+하트파트 Hott Pott	f70	551380	310377	서울 송파구
+할리스커피 Hollys Coffee	c60	466044	268107	충남 홍성
+해비치호텔 HAE BEACH HOTEL	h70	275592	365713	전남 여수
+헬로홈셰프 Hello Home Chef	f70	537156	310613	경기 성남
+호러메이즈 Horror Maze	s60	529020	320418	경기 용인
+호리아트스페이스 Hori Art Space	s70	552475	304463	서울 강남구
+호보스피자 Hobos Pizza	f70	321989	468354	경남 창원
+호수갤러리 Hosu Gallery	s70	565517	276910	경기 고양
+호수속초 HosuSokcho	f90	619426	458138	강원 속초
+호아빈 HoaBinh	f70	315518	514652	부산 해운대구
+호앙비엣 Hoàng Việt	f80	556296	299696	서울 중구
+호작도, Hozakdo	f90	528631	301644	경기 수원
+호주반 Hojuban	f50	554125	272222	인천 계양구
+호지안 hozian	m80	551197	308675	서울 송파구
+호텔 더 디자이너스 Hotel The Designers	h80	556981	297695	서울 중구
+호텔 테라마르- Hotel Terramar	h90	424110	253351	충남 보령
+호텔K Hotel K	h70	543619	313886	경기 성남
+호텔이목 The nature hotel EMOK	h70	320454	508326	부산 동래구
+호텔이본 Hotel LeeBon	f90	552301	305226	서울 강남구
+홀리라운지 holi lounge	f80	317804	519758	부산 해운대구
+홀리혹 Dessercafe Hollyhock	f70	563894	283305	경기 고양
+홈마리나속초 Homm Marina Sokcho	h90	618474	458143	강원 속초
+홈술. homesul	f80	552660	303883	서울 강남구
+홍라드 2호점 hongrard	c70	528464	300978	경기 수원
+홍어	f50	554124	313926	서울 강동구
+홍어 1번지	f80	303206	271578	전남 나주
+홍어1번지	f90	299975	271044	전남 나주
+홍어가	f70	557784	289605	서울 마포구
+홍어가 막걸리를 만났을때	f70	557548	298403	서울 종로구
+홍어골	f80	303012	271484	전남 나주
+홍어나라	f60	549218	301495	서울 서초구
+홍어단 광안점	f80	315323	512472	부산 수영구
+홍어대가	f50	531056	282921	경기 안산
+홍어마을	f40	550255	276967	경기 부천
+홍어마을	f80	557182	298107	서울 종로구
+홍어모녀	f70	555526	309298	서울 광진구
+홍어본가	f80	556890	297701	서울 중구
+홍어삼합전문점	f50	549414	279153	경기 부천
+홍어야울지마라	f80	551075	291178	서울 영등포구
+홍어와과메기	f60	567233	275516	경기 고양
+홍어일번지	f50	149171	249769	제주 가시버
+홍어장터	f70	312585	290966	광주 남구
+홍어전문 목포서영수산	m50	281160	242548	전남 목포
+홍어전문점 남촌	f70	525886	302967	경기 수원
+홍어전문점홍애집	f70	314685	285712	광주 서구
+홍어천국	f90	558958	308712	서울 중랑구
+홍어한마리	f80	555425	291260	서울 마포구
+홍어한마리칼국수	f60	430147	357109	충북 옥천
+홍어한마리칼국수	f80	430241	345110	대전 동구
+홍익돈까스 Hongik Pork Cutlet	f70	542181	272317	인천 남동구
+홍작짬뽕 HONGJAK	f70	552693	280454	경기 부천
+홍피아플레르 Hongpia FLEUR	m70	539392	264123	인천 연수구
+황쉐프 중화비빔밥	f70	535597	271902	경기 시흥
+후버,hoover	f60	380695	475228	경북 경산
+후카바 데비존스 Hookah bar davyjones	f80	549212	272559	인천 부평구
+훈스파이 Hoon's Pie	f90	536976	309882	경기 성남

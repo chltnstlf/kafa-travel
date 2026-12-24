@@ -1,0 +1,8 @@
+25 전쟁 체험 전시관	s80	658400	437369
+DMZ Museum	s80	657643	438253
+Dmz North Korea-South Korea Border	s60	658446	437478
+Dmz 평화의 길	s70	658682	437598
+Geumgangsan.Train restaurant	f70	658636	437521
+고성 Dmz박물관	s80	657652	438287
+고성지역전투 충혼탑	s50	658551	437577
+제진역	t70	656700	439010

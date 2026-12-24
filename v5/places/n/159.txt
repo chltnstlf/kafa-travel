@@ -1,0 +1,694 @@
+Anook Edition Seoul Dongdaemun	h70	557014	300353	서울 종로구
+Cafe Edge 0123	c40	542459	275056	인천 남동구
+Cafe Edia	c60	542062	313080	경기 성남
+Chapter1 edit	m90	551540	301701	서울 서초구
+Danyang Tourist Hotel Edelweiss	h60	498202	434846	충북 단양
+E.D.C Cafe	c50	562475	291627	서울 은평구
+EDDY's Kitchen	f50	318531	478855	경남 김해
+EDIT	s63	553909	299529	서울 용산구
+EDIT Hannam	s60	553907	299511	서울 용산구
+EDITION COFFEE	c70	550173	285870	서울 구로구
+EDIYA	c74	384219	312755	전북 전주
+EDIYA	c76	527934	301660	경기 수원
+EDIYA	c84	532668	284428	경기 안산
+EDIYA COFFE	c70	571360	276008	경기 파주
+EDIYA COFFE	c73	385262	463474	대구 수성구
+EDIYA COFFEE	c70	311312	503959	부산 동구
+EDIYA COFFEE	c70	311848	504063	부산 동구
+EDIYA COFFEE	c70	312727	504561	부산 동구
+EDIYA COFFEE	c70	313774	279082	광주 광산구
+EDIYA COFFEE	c70	313777	510770	부산 수영구
+EDIYA COFFEE	c70	315258	410583	경남 진주
+EDIYA COFFEE	c70	315486	506219	부산 부산진구
+EDIYA COFFEE	c70	315657	505836	부산 부산진구
+EDIYA COFFEE	c70	316049	410630	경남 진주
+EDIYA COFFEE	c70	316439	505334	부산 부산진구
+EDIYA COFFEE	c70	318886	508256	부산 연제구
+EDIYA COFFEE	c70	318937	522170	부산 해운대구
+EDIYA COFFEE	c70	319243	521371	부산 해운대구
+EDIYA COFFEE	c70	323424	486660	경남 김해
+EDIYA COFFEE	c70	325159	486753	경남 김해
+EDIYA COFFEE	c70	325490	509113	부산 금정구
+EDIYA COFFEE	c70	353069	530701	울산 남구
+EDIYA COFFEE	c70	378725	313144	전북 전주
+EDIYA COFFEE	c70	379856	311465	전북 전주
+EDIYA COFFEE	c70	380308	289368	전북 김제
+EDIYA COFFEE	c70	382234	310222	전북 전주
+EDIYA COFFEE	c70	384934	452848	대구 달서구
+EDIYA COFFEE	c70	387456	449706	대구 달서구
+EDIYA COFFEE	c70	429814	356664	충북 옥천
+EDIYA COFFEE	c70	439196	514260	경북 청송
+EDIYA COFFEE	c70	470953	341678	충북 청주
+EDIYA COFFEE	c70	473279	345098	충북 청주
+EDIYA COFFEE	c70	482610	314125	충남 천안
+EDIYA COFFEE	c70	483246	314767	충남 천안
+EDIYA COFFEE	c70	485446	344185	충북 진천
+EDIYA COFFEE	c70	488830	473812	경북 봉화
+EDIYA COFFEE	c70	491190	314149	충남 천안
+EDIYA COFFEE	c70	508123	305569	경기 평택
+EDIYA COFFEE	c70	519977	307438	경기 화성
+EDIYA COFFEE	c70	520725	309736	경기 화성
+EDIYA COFFEE	c70	524505	304110	경기 수원
+EDIYA COFFEE	c70	524788	307844	경기 수원
+EDIYA COFFEE	c70	525195	349020	경기 이천
+EDIYA COFFEE	c70	525263	307361	경기 수원
+EDIYA COFFEE	c70	525914	304446	경기 수원
+EDIYA COFFEE	c70	526331	304903	경기 수원
+EDIYA COFFEE	c70	526617	296121	경기 수원
+EDIYA COFFEE	c70	528262	297106	경기 수원
+EDIYA COFFEE	c70	529214	304987	경기 수원
+EDIYA COFFEE	c70	529572	299457	경기 수원
+EDIYA COFFEE	c70	529716	306998	경기 용인
+EDIYA COFFEE	c70	531423	283907	경기 안산
+EDIYA COFFEE	c70	532398	309710	경기 용인
+EDIYA COFFEE	c70	533577	310832	경기 용인
+EDIYA COFFEE	c70	533982	310830	경기 성남
+EDIYA COFFEE	c70	534338	294852	경기 군포
+EDIYA COFFEE	c70	535813	270550	경기 시흥
+EDIYA COFFEE	c70	536160	311430	경기 성남
+EDIYA COFFEE	c70	536613	310779	경기 성남
+EDIYA COFFEE	c70	536655	312687	경기 성남
+EDIYA COFFEE	c70	538234	292958	경기 안양
+EDIYA COFFEE	c70	538615	312419	경기 성남
+EDIYA COFFEE	c70	539690	311023	경기 성남
+EDIYA COFFEE	c70	539787	293396	경기 안양
+EDIYA COFFEE	c70	539963	262978	인천 연수구
+EDIYA COFFEE	c70	540216	272264	인천 남동구
+EDIYA COFFEE	c70	541113	313804	경기 성남
+EDIYA COFFEE	c70	546383	312685	경기 성남
+EDIYA COFFEE	c70	546823	294534	서울 관악구
+EDIYA COFFEE	c70	547354	281218	경기 부천
+EDIYA COFFEE	c70	547623	289848	서울 금천구
+EDIYA COFFEE	c70	547843	312025	서울 송파구
+EDIYA COFFEE	c70	548018	288399	서울 금천구
+EDIYA COFFEE	c70	548346	301174	서울 서초구
+EDIYA COFFEE	c70	548387	289812	서울 구로구
+EDIYA COFFEE	c70	548490	301825	서울 서초구
+EDIYA COFFEE	c70	548615	281212	경기 부천
+EDIYA COFFEE	c70	548675	291370	서울 관악구
+EDIYA COFFEE	c70	548770	299378	서울 서초구
+EDIYA COFFEE	c70	548862	306749	서울 강남구
+EDIYA COFFEE	c70	548979	301417	서울 서초구
+EDIYA COFFEE	c70	549058	308157	서울 강남구
+EDIYA COFFEE	c70	549202	301135	서울 서초구
+EDIYA COFFEE	c70	549365	301718	서울 서초구
+EDIYA COFFEE	c70	549423	302810	서울 서초구
+EDIYA COFFEE	c70	549464	284445	서울 구로구
+EDIYA COFFEE	c70	549510	303075	서울 강남구
+EDIYA COFFEE	c70	549516	277921	경기 부천
+EDIYA COFFEE	c70	549542	288908	서울 구로구
+EDIYA COFFEE	c70	549940	289808	서울 영등포구
+EDIYA COFFEE	c70	550041	306313	서울 강남구
+EDIYA COFFEE	c70	550048	303077	서울 강남구
+EDIYA COFFEE	c70	550276	294836	서울 동작구
+EDIYA COFFEE	c70	550384	303649	서울 강남구
+EDIYA COFFEE	c70	550425	292227	서울 동작구
+EDIYA COFFEE	c70	550427	275247	경기 부천
+EDIYA COFFEE	c70	550429	304820	서울 강남구
+EDIYA COFFEE	c70	550530	302323	서울 서초구
+EDIYA COFFEE	c70	550582	300594	서울 서초구
+EDIYA COFFEE	c70	550618	312100	서울 송파구
+EDIYA COFFEE	c70	550658	267228	인천 서구
+EDIYA COFFEE	c70	550666	310839	서울 송파구
+EDIYA COFFEE	c70	550689	305943	서울 강남구
+EDIYA COFFEE	c70	550707	309006	서울 송파구
+EDIYA COFFEE	c70	550897	288866	서울 구로구
+EDIYA COFFEE	c70	550943	288202	서울 구로구
+EDIYA COFFEE	c70	551035	306540	서울 강남구
+EDIYA COFFEE	c70	551093	302040	서울 서초구
+EDIYA COFFEE	c70	551158	307919	서울 송파구
+EDIYA COFFEE	c70	551218	421075	강원 횡성
+EDIYA COFFEE	c70	551305	292852	서울 동작구
+EDIYA COFFEE	c70	551334	293768	서울 동작구
+EDIYA COFFEE	c70	551365	305347	서울 강남구
+EDIYA COFFEE	c70	551558	313242	서울 송파구
+EDIYA COFFEE	c70	551652	310949	서울 송파구
+EDIYA COFFEE	c70	551704	303466	서울 강남구
+EDIYA COFFEE	c70	551784	290617	서울 영등포구
+EDIYA COFFEE	c70	551928	300781	서울 서초구
+EDIYA COFFEE	c70	552062	297517	서울 용산구
+EDIYA COFFEE	c70	552688	291787	서울 영등포구
+EDIYA COFFEE	c70	552828	312232	서울 강동구
+EDIYA COFFEE	c70	552863	281587	경기 부천
+EDIYA COFFEE	c70	552871	289758	서울 영등포구
+EDIYA COFFEE	c70	552943	292326	서울 영등포구
+EDIYA COFFEE	c70	552999	291959	서울 영등포구
+EDIYA COFFEE	c70	553147	297067	서울 용산구
+EDIYA COFFEE	c70	553229	308559	서울 광진구
+EDIYA COFFEE	c70	553243	295162	서울 용산구
+EDIYA COFFEE	c70	553340	290196	서울 영등포구
+EDIYA COFFEE	c70	553480	300670	서울 용산구
+EDIYA COFFEE	c70	553581	296115	서울 용산구
+EDIYA COFFEE	c70	553597	308390	서울 광진구
+EDIYA COFFEE	c70	553711	313965	서울 강동구
+EDIYA COFFEE	c70	553823	289417	서울 영등포구
+EDIYA COFFEE	c70	553988	294751	서울 마포구
+EDIYA COFFEE	c70	554038	296960	서울 용산구
+EDIYA COFFEE	c70	554084	283667	서울 강서구
+EDIYA COFFEE	c70	554096	312389	서울 강동구
+EDIYA COFFEE	c70	554205	295039	서울 마포구
+EDIYA COFFEE	c70	554324	272803	인천 계양구
+EDIYA COFFEE	c70	554421	295102	서울 마포구
+EDIYA COFFEE	c70	554517	305759	서울 성동구
+EDIYA COFFEE	c70	554532	301545	서울 성동구
+EDIYA COFFEE	c70	554562	286274	서울 양천구
+EDIYA COFFEE	c70	554591	267660	인천 서구
+EDIYA COFFEE	c70	554682	313467	서울 강동구
+EDIYA COFFEE	c70	554955	291074	서울 마포구
+EDIYA COFFEE	c70	555010	295415	서울 마포구
+EDIYA COFFEE	c70	555176	308976	서울 광진구
+EDIYA COFFEE	c70	555432	292948	서울 마포구
+EDIYA COFFEE	c70	555805	282953	서울 강서구
+EDIYA COFFEE	c70	555821	297250	서울 중구
+EDIYA COFFEE	c70	555885	293755	서울 서대문구
+EDIYA COFFEE	c70	556051	296799	서울 중구
+EDIYA COFFEE	c70	556091	306614	서울 성동구
+EDIYA COFFEE	c70	556130	303482	서울 성동구
+EDIYA COFFEE	c70	556134	297890	서울 중구
+EDIYA COFFEE	c70	556143	299618	서울 중구
+EDIYA COFFEE	c70	556146	299849	서울 중구
+EDIYA COFFEE	c70	556214	297455	서울 중구
+EDIYA COFFEE	c70	556246	299148	서울 중구
+EDIYA COFFEE	c70	556363	297755	서울 중구
+EDIYA COFFEE	c70	556382	303614	서울 성동구
+EDIYA COFFEE	c70	556445	298491	서울 중구
+EDIYA COFFEE	c70	556460	300645	서울 중구
+EDIYA COFFEE	c70	556489	284913	서울 강서구
+EDIYA COFFEE	c70	556518	301408	서울 중구
+EDIYA COFFEE	c70	556768	298055	서울 중구
+EDIYA COFFEE	c70	556797	289894	서울 마포구
+EDIYA COFFEE	c70	556826	305134	서울 동대문구
+EDIYA COFFEE	c70	556830	296932	서울 중구
+EDIYA COFFEE	c70	556942	298797	서울 종로구
+EDIYA COFFEE	c70	556947	297572	서울 중구
+EDIYA COFFEE	c70	557007	303756	서울 성동구
+EDIYA COFFEE	c70	557044	299159	서울 종로구
+EDIYA COFFEE	c70	557069	300220	서울 종로구
+EDIYA COFFEE	c70	557192	300828	서울 종로구
+EDIYA COFFEE	c70	557243	280669	서울 강서구
+EDIYA COFFEE	c70	557349	298777	서울 종로구
+EDIYA COFFEE	c70	557350	299793	서울 종로구
+EDIYA COFFEE	c70	557373	300211	서울 종로구
+EDIYA COFFEE	c70	557636	302546	서울 동대문구
+EDIYA COFFEE	c70	557642	297530	서울 종로구
+EDIYA COFFEE	c70	557771	305967	서울 동대문구
+EDIYA COFFEE	c70	558185	300305	서울 종로구
+EDIYA COFFEE	c70	558609	300065	서울 종로구
+EDIYA COFFEE	c70	558628	300984	서울 성북구
+EDIYA COFFEE	c70	559121	302080	서울 성북구
+EDIYA COFFEE	c70	559199	305245	서울 동대문구
+EDIYA COFFEE	c70	559324	269884	인천 검단구
+EDIYA COFFEE	c70	559365	301784	서울 성북구
+EDIYA COFFEE	c70	559590	308446	서울 중랑구
+EDIYA COFFEE	c70	559934	309824	서울 중랑구
+EDIYA COFFEE	c70	559969	303429	서울 성북구
+EDIYA COFFEE	c70	560158	292947	서울 은평구
+EDIYA COFFEE	c70	560891	316123	경기 구리
+EDIYA COFFEE	c70	561708	292324	서울 은평구
+EDIYA COFFEE	c70	561953	271928	경기 김포
+EDIYA COFFEE	c70	562096	292014	서울 은평구
+EDIYA COFFEE	c70	562240	308684	서울 노원구
+EDIYA COFFEE	c70	562294	269944	경기 김포
+EDIYA COFFEE	c70	563268	283340	경기 고양
+EDIYA COFFEE	c70	563584	307115	서울 노원구
+EDIYA COFFEE	c70	563605	291973	서울 은평구
+EDIYA COFFEE	c70	564049	306806	서울 노원구
+EDIYA COFFEE	c70	564808	301431	서울 강북구
+EDIYA COFFEE	c70	565158	301305	서울 도봉구
+EDIYA COFFEE	c70	565293	304362	서울 도봉구
+EDIYA COFFEE	c70	565494	304363	서울 도봉구
+EDIYA COFFEE	c70	565684	303863	서울 도봉구
+EDIYA COFFEE	c70	565859	317651	경기 남양주
+EDIYA COFFEE	c70	566282	275335	경기 고양
+EDIYA COFFEE	c70	570802	304627	경기 의정부
+EDIYA COFFEE	c70	571282	318744	경기 남양주
+EDIYA COFFEE	c70	573159	308304	경기 의정부
+EDIYA COFFEE	c70	573852	305183	경기 의정부
+EDIYA COFFEE	c70	575501	487908	강원 강릉
+EDIYA COFFEE	c70	593039	378323	강원 춘천
+EDIYA COFFEE 롯데마트 주엽점	c70	567277	275588	경기 고양
+EDIYA COFFEE 법원점	c70	319139	507472	부산 동래구
+EDIYA Coffee	c50	315881	469820	경남 창원
+EDIYA Coffee	c70	319291	512974	부산 해운대구
+EDIYA Coffee	c70	403518	536811	경북 포항
+EDIYA Coffee	c70	439794	340331	대전 유성구
+EDIYA Coffee	c70	547559	261795	인천 중구
+EDIYA Coffee	c70	552098	292395	서울 영등포구
+EDIYA Coffee	c70	586422	372420	강원 춘천
+EDIYA Coffee 광주송정점	c72	312184	277732	광주 광산구
+EDIYA Coffee 광주송정점	c72	314342	279602	광주 광산구
+EDIYA Coffee 이디야커피 대관령점	c60	537030	439300	강원 평창
+EDIYA Espresso	c70	536000	293053	경기 군포
+EDIYA 제주영어도시점	c70	129114	228391	제주 서귀포
+EDIYA 팔달문	c80	527531	301686	경기 수원
+EDLE	m50	314606	511402	부산 수영구
+Edge Bar	f70	551348	294009	서울 동작구
+Edison Coffee Roasters	c80	312472	410180	경남 진주
+Edit	c9x	464284	342460	충북 청주
+Edith Cafe	c50	532977	278689	경기 안산
+Edition Coffee	c70	557395	302328	서울 종로구
+Edition Denmark	c90	557946	296976	서울 종로구
+Edition M	c70	558213	300084	서울 종로구
+Edition riverview	h70	566179	337972	경기 가평
+Editorial Jeju	h50	129194	258993	제주 서귀포
+Ediya	c60	281268	246370	전남 무안
+Ediya	c70	496466	306009	경기 평택
+Ediya Cafe	c70	426413	537454	경북 포항
+Ediya Coffe	c74	553540	322843	경기 하남
+Ediya Coffe	c77	553834	312367	서울 강동구
+Ediya Coffe	c78	550619	294717	서울 동작구
+Ediya Coffe 군산나운점	c72	396147	270037	전북 군산
+Ediya Coffe 군산나운점	c72	396605	270607	전북 군산
+Ediya Coffee	c50	124844	250921	제주 서귀포
+Ediya Coffee	c50	284624	442416	경남 통영
+Ediya Coffee	c50	308411	408668	경남 사천
+Ediya Coffee	c50	312029	503831	부산 동구
+Ediya Coffee	c50	315555	291669	광주 동구
+Ediya Coffee	c50	320087	506527	부산 동래구
+Ediya Coffee	c50	320674	507642	부산 동래구
+Ediya Coffee	c50	322601	488294	경남 김해
+Ediya Coffee	c50	386723	520249	경북 경주
+Ediya Coffee	c50	390902	481339	경북 경산
+Ediya Coffee	c50	395835	297593	전북 익산
+Ediya Coffee	c50	400131	440844	경북 칠곡
+Ediya Coffee	c50	409378	443638	경북 구미
+Ediya Coffee	c50	428847	324310	충남 계룡
+Ediya Coffee	c50	434961	338942	대전 서구
+Ediya Coffee	c50	447296	314162	충남 공주
+Ediya Coffee	c50	447822	329002	세종 연기
+Ediya Coffee	c50	451646	234583	충남 태안
+Ediya Coffee	c50	496313	269209	충남 당진
+Ediya Coffee	c50	497230	393134	충북 충주
+Ediya Coffee	c50	521811	305747	경기 화성
+Ediya Coffee	c50	529571	363602	경기 여주
+Ediya Coffee	c50	536082	315260	경기 성남
+Ediya Coffee	c50	545895	312684	경기 성남
+Ediya Coffee	c50	550350	305089	서울 강남구
+Ediya Coffee	c50	552000	280503	경기 부천
+Ediya Coffee	c50	554121	320696	경기 하남
+Ediya Coffee	c50	555411	315522	서울 강동구
+Ediya Coffee	c50	556002	283421	서울 강서구
+Ediya Coffee	c50	556129	294054	서울 서대문구
+Ediya Coffee	c50	556356	308663	서울 광진구
+Ediya Coffee	c50	556382	303024	서울 성동구
+Ediya Coffee	c50	557151	297566	서울 종로구
+Ediya Coffee	c50	562255	272124	경기 김포
+Ediya Coffee	c50	568800	286388	경기 고양
+Ediya Coffee	c50	570429	290235	경기 고양
+Ediya Coffee	c50	584255	306256	경기 양주
+Ediya Coffee	c50	585236	374468	강원 춘천
+Ediya Coffee	c60	292851	369414	전남 광양
+Ediya Coffee	c60	309934	502627	부산 중구
+Ediya Coffee	c60	313219	509223	부산 남구
+Ediya Coffee	c60	314813	284822	광주 서구
+Ediya Coffee	c60	318299	409473	경남 진주
+Ediya Coffee	c60	323646	457673	경남 창원
+Ediya Coffee	c60	386418	521166	경북 경주
+Ediya Coffee	c60	413885	441650	경북 구미
+Ediya Coffee	c60	463548	348970	충북 청주
+Ediya Coffee	c60	478046	300346	충남 아산
+Ediya Coffee	c60	487019	452570	경북 영주
+Ediya Coffee	c60	508120	305245	경기 평택
+Ediya Coffee	c60	523546	320740	경기 용인
+Ediya Coffee	c60	530371	391994	강원 원주
+Ediya Coffee	c60	532342	307793	경기 용인
+Ediya Coffee	c60	539403	296357	경기 안양
+Ediya Coffee	c60	539760	292212	경기 안양
+Ediya Coffee	c60	544514	270258	인천 남동구
+Ediya Coffee	c60	547463	285242	경기 광명
+Ediya Coffee	c60	548563	279095	경기 부천
+Ediya Coffee	c60	549034	290792	서울 구로구
+Ediya Coffee	c60	549304	274374	경기 부천
+Ediya Coffee	c60	551307	270586	인천 부평구
+Ediya Coffee	c60	552044	270436	인천 계양구
+Ediya Coffee	c60	552143	286259	서울 양천구
+Ediya Coffee	c60	552750	303882	서울 강남구
+Ediya Coffee	c60	554222	284418	서울 강서구
+Ediya Coffee	c60	555925	283932	서울 강서구
+Ediya Coffee	c60	556414	281068	서울 강서구
+Ediya Coffee	c60	559084	291715	서울 은평구
+Ediya Coffee	c60	562044	302872	서울 강북구
+Ediya Coffee	c60	563425	301666	서울 강북구
+Ediya Coffee	c60	564717	312156	경기 남양주
+Ediya Coffee	c60	564943	303472	서울 도봉구
+Ediya Coffee	c60	565635	306280	서울 노원구
+Ediya Coffee	c60	566286	276992	경기 고양
+Ediya Coffee	c60	567801	304504	서울 도봉구
+Ediya Coffee	c60	574548	248767	인천
+Ediya Coffee	c60	575215	489500	강원 강릉
+Ediya Coffee	c60	577002	491445	강원 강릉
+Ediya Coffee	c60	577128	316340	경기 포천
+Ediya Coffee	c60	586735	375444	강원 춘천
+Ediya Coffee	c60	620526	458865	강원 속초
+Ediya Coffee	c70	126036	255956	제주 서귀포
+Ediya Coffee	c70	149020	243111	제주
+Ediya Coffee	c70	280337	242956	전남 목포
+Ediya Coffee	c70	289136	461514	경남 거제
+Ediya Coffee	c70	294502	350183	전남 순천
+Ediya Coffee	c70	311542	504237	부산 동구
+Ediya Coffee	c70	316721	517077	부산 해운대구
+Ediya Coffee	c70	316782	511658	부산 수영구
+Ediya Coffee	c70	316864	518292	부산 해운대구
+Ediya Coffee	c70	316940	513865	부산 해운대구
+Ediya Coffee	c70	317077	513368	부산 해운대구
+Ediya Coffee	c70	317195	406339	경남 진주
+Ediya Coffee	c70	317308	494740	부산 강서구
+Ediya Coffee	c70	320690	499810	부산 북구
+Ediya Coffee	c70	327362	509293	부산 금정구
+Ediya Coffee	c70	330391	396600	경남 산청
+Ediya Coffee	c70	349878	542187	울산 동구
+Ediya Coffee	c70	351857	531460	울산 남구
+Ediya Coffee	c70	369340	446093	대구 대구
+Ediya Coffee	c70	381400	248222	전북 김제
+Ediya Coffee	c70	385912	463755	대구 수성구
+Ediya Coffee	c70	386423	459919	대구 중구
+Ediya Coffee	c70	428345	291080	충남 부여
+Ediya Coffee	c70	434075	339468	대전 서구
+Ediya Coffee	c70	435259	537830	경북 영덕
+Ediya Coffee	c70	436017	337746	대전 서구
+Ediya Coffee	c70	441723	416962	경북 상주
+Ediya Coffee	c70	454006	333652	세종
+Ediya Coffee	c70	471141	342816	충북 청주
+Ediya Coffee	c70	489724	263577	충남 당진
+Ediya Coffee	c70	520499	307323	경기 화성
+Ediya Coffee	c70	520967	309728	경기 화성
+Ediya Coffee	c70	524498	306113	경기 수원
+Ediya Coffee	c70	524989	292367	경기 화성
+Ediya Coffee	c70	525299	335444	경기 이천
+Ediya Coffee	c70	528489	305270	경기 수원
+Ediya Coffee	c70	528717	301711	경기 수원
+Ediya Coffee	c70	529956	302979	경기 수원
+Ediya Coffee	c70	532021	311011	경기 용인
+Ediya Coffee	c70	532974	394984	강원 원주
+Ediya Coffee	c70	534349	268724	경기 시흥
+Ediya Coffee	c70	534803	269109	경기 시흥
+Ediya Coffee	c70	536702	265383	인천 연수구
+Ediya Coffee	c70	536725	295576	경기 안양
+Ediya Coffee	c70	537971	313004	경기 성남
+Ediya Coffee	c70	539039	281525	경기 시흥
+Ediya Coffee	c70	539975	273599	인천 남동구
+Ediya Coffee	c70	545338	272083	인천 남동구
+Ediya Coffee	c70	546282	304452	서울 서초구
+Ediya Coffee	c70	547026	330637	경기 광주
+Ediya Coffee	c70	547084	270047	인천 부평구
+Ediya Coffee	c70	548000	290266	서울 관악구
+Ediya Coffee	c70	548163	294923	서울 관악구
+Ediya Coffee	c70	549274	311804	서울 송파구
+Ediya Coffee	c70	549297	249020	인천 중구
+Ediya Coffee	c70	549574	304051	서울 강남구
+Ediya Coffee	c70	549754	312085	서울 송파구
+Ediya Coffee	c70	549926	277631	경기 부천
+Ediya Coffee	c70	550395	277283	경기 부천
+Ediya Coffee	c70	550482	275742	경기 부천
+Ediya Coffee	c70	550562	310439	서울 송파구
+Ediya Coffee	c70	550627	308044	서울 송파구
+Ediya Coffee	c70	550791	273141	인천 부평구
+Ediya Coffee	c70	550794	274972	인천 원미구
+Ediya Coffee	c70	551245	312007	서울 송파구
+Ediya Coffee	c70	551408	302814	서울 강남구
+Ediya Coffee	c70	552398	290591	서울 영등포구
+Ediya Coffee	c70	553754	305456	서울 성동구
+Ediya Coffee	c70	554053	306824	서울 광진구
+Ediya Coffee	c70	554506	322108	경기 하남
+Ediya Coffee	c70	554579	284742	서울 강서구
+Ediya Coffee	c70	554639	273962	인천 계양구
+Ediya Coffee	c70	555045	291336	서울 마포구
+Ediya Coffee	c70	555335	297508	서울 용산구
+Ediya Coffee	c70	555555	302455	서울 성동구
+Ediya Coffee	c70	555641	293639	서울 서대문구
+Ediya Coffee	c70	555831	320425	경기 하남
+Ediya Coffee	c70	556090	290559	서울 마포구
+Ediya Coffee	c70	556112	296242	서울 서대문구
+Ediya Coffee	c70	556123	303824	서울 성동구
+Ediya Coffee	c70	556323	290557	서울 마포구
+Ediya Coffee	c70	556773	301331	서울 중구
+Ediya Coffee	c70	557167	297073	서울 종로구
+Ediya Coffee	c70	557550	297984	서울 종로구
+Ediya Coffee	c70	558508	314715	경기 구리
+Ediya Coffee	c70	559543	305141	서울 동대문구
+Ediya Coffee	c70	560113	292218	서울 은평구
+Ediya Coffee	c70	561189	316519	경기 남양주
+Ediya Coffee	c70	561197	291760	서울 은평구
+Ediya Coffee	c70	561881	291989	서울 은평구
+Ediya Coffee	c70	563523	287227	경기 고양
+Ediya Coffee	c70	563928	302670	서울 강북구
+Ediya Coffee	c70	564881	302724	서울 도봉구
+Ediya Coffee	c70	568749	304372	서울 도봉구
+Ediya Coffee	c70	570531	236744	인천
+Ediya Coffee	c70	571965	263412	경기 김포
+Ediya Coffee	c70	571981	320283	경기 남양주
+Ediya Coffee	c70	579216	492085	강원 강릉
+Ediya Coffee	c70	581361	351160	경기 가평
+Ediya Coffee	c70	581802	371544	강원 춘천
+Ediya Coffee	c70	583571	376033	강원 춘천
+Ediya Coffee	c70	584358	365955	강원 춘천
+Ediya Coffee	c70	586215	371987	강원 춘천
+Ediya Coffee	c70	620270	459011	강원 속초
+Ediya Coffee	c80	151325	252611	제주 서귀포
+Ediya Coffee	c80	276287	366599	전남 여수
+Ediya Coffee	c80	316050	505709	부산 부산진구
+Ediya Coffee	c80	317156	507041	부산 부산진구
+Ediya Coffee	c80	349121	543565	울산 동구
+Ediya Coffee	c80	358081	285456	전북 정읍
+Ediya Coffee	c80	382970	311568	전북 전주
+Ediya Coffee	c80	384225	457981	대구 남구
+Ediya Coffee	c80	386637	460329	대구 중구
+Ediya Coffee	c80	407123	534203	경북 포항
+Ediya Coffee	c80	438589	337901	대전 유성구
+Ediya Coffee	c80	477919	246529	충남 서산
+Ediya Coffee	c80	498901	344292	충북 진천
+Ediya Coffee	c80	499254	359199	충북 음성
+Ediya Coffee	c80	506659	306322	경기 평택
+Ediya Coffee	c80	524549	305556	경기 수원
+Ediya Coffee	c80	526582	300098	경기 수원
+Ediya Coffee	c80	527745	344699	경기 이천
+Ediya Coffee	c80	529817	297030	경기 수원
+Ediya Coffee	c80	529996	286349	경기 안산
+Ediya Coffee	c80	534707	311021	경기 성남
+Ediya Coffee	c80	535013	394809	강원 원주
+Ediya Coffee	c80	535908	310674	경기 성남
+Ediya Coffee	c80	536819	273068	경기 시흥
+Ediya Coffee	c80	539139	295332	경기 안양
+Ediya Coffee	c80	540003	297637	경기 안양
+Ediya Coffee	c80	547033	293913	서울 관악구
+Ediya Coffee	c80	549102	272522	인천 부평구
+Ediya Coffee	c80	549345	314417	서울 송파구
+Ediya Coffee	c80	549682	291667	서울 동작구
+Ediya Coffee	c80	549963	292001	서울 동작구
+Ediya Coffee	c80	550873	306454	서울 강남구
+Ediya Coffee	c80	551444	301939	서울 서초구
+Ediya Coffee	c80	551707	267306	인천 서구
+Ediya Coffee	c80	551989	293878	서울 영등포구
+Ediya Coffee	c80	552195	293011	서울 영등포구
+Ediya Coffee	c80	552446	288380	서울 영등포구
+Ediya Coffee	c80	553591	273683	인천 계양구
+Ediya Coffee	c80	554900	308929	서울 광진구
+Ediya Coffee	c80	555557	292064	서울 마포구
+Ediya Coffee	c80	555633	291019	서울 마포구
+Ediya Coffee	c80	556711	281860	서울 강서구
+Ediya Coffee	c80	556774	300767	서울 중구
+Ediya Coffee	c80	557526	302158	서울 종로구
+Ediya Coffee	c80	557932	292393	서울 서대문구
+Ediya Coffee	c80	558428	302957	서울 성북구
+Ediya Coffee	c80	559154	313936	경기 구리
+Ediya Coffee	c80	559759	309433	서울 중랑구
+Ediya Coffee	c80	560130	295612	서울 종로구
+Ediya Coffee	c80	561636	309264	서울 중랑구
+Ediya Coffee	c80	565043	307777	서울 노원구
+Ediya Coffee	c80	566656	304610	서울 도봉구
+Ediya Coffee	c80	575049	311746	경기 의정부
+Ediya Coffee	c80	590614	305427	경기 동두천
+Ediya Coffee	c90	307626	502364	부산 서구
+Ediya Coffee	c90	354235	525990	울산 남구
+Ediya Coffee	c90	381424	314866	전북 전주
+Ediya Coffee	c90	420773	309155	충남 논산
+Ediya Coffee	c90	499301	308736	경기 평택
+Ediya Coffee	c90	518261	309254	경기 화성
+Ediya Coffee	c90	543883	246161	인천 중구
+Ediya Coffee	c90	545188	265469	인천 미추홀구
+Ediya Coffee	c90	549411	298985	서울 서초구
+Ediya Coffee	c90	551046	303288	서울 서초구
+Ediya Coffee	c90	555031	284879	서울 강서구
+Ediya Coffee	c90	555341	307745	서울 광진구
+Ediya Coffee	c90	555631	292657	서울 마포구
+Ediya Coffee	c90	556081	298323	서울 중구
+Ediya Coffee	c90	556175	298540	서울 중구
+Ediya Coffee	c90	564270	278791	경기 고양
+Ediya Coffee	c90	564475	300552	서울 강북구
+Ediya Coffee	c90	566934	470989	강원 평창
+Ediya Coffee	c90	571824	340229	경기 가평
+Ediya Coffee	c90	572557	304850	경기 의정부
+Ediya Coffee	c90	576538	487809	강원 강릉
+Ediya Coffee	c90	589206	305372	경기 동두천
+Ediya Coffee	c90	618691	460506	강원 속초
+Ediya Coffee	f70	531935	283189	경기 안산
+Ediya Coffee City Hall	c70	556705	297875	서울 중구
+Ediya Coffee Euljiro 3-ga	c80	556536	298965	서울 중구
+Ediya Coffee Kkachisan-ro Branch	c80	555334	285392	서울 강서구
+Ediya Coffee Lab	c70	551042	303294	서울 강남구
+Ediya Coffee 강남ymca점	c50	550989	303575	서울 강남구
+Ediya Coffee 고성경동대점	c60	625301	456199	강원 고성
+Ediya Coffee 대부도메르블루점	c70	522360	260402	경기 안산
+Ediya Coffee 수송동	c90	396444	271779	전북 군산
+Ediya Coffee 위례푸른초교점	c60	547361	314997	경기 성남
+Ediya Coffee 이디야	c7x	564368	262682	경기 김포
+Ediya Coffee 이디야커피	c52	389289	460891	대구 북구
+Ediya Coffee 이디야커피	c72	388415	460633	대구 북구
+Ediya Coffee 이디야커피	c80	545603	271426	인천 남동구
+Ediya Espresso	c80	383482	312901	전북 전주
+Ediya Esspresso Coffee	c70	550352	302418	서울 강남구
+Ediya Gangneung Naegok Branch	c50	574125	487995	강원 강릉
+Ediya coffee	c70	557935	298272	서울 종로구
+Ediya 부산구서역점	c70	309846	503339	부산 중구
+Edm	f60	462300	332701	충북 청주
+Edm Stardium	s70	551843	302856	서울 강남구
+Edya Coffee 양지점	c50	569716	320467	경기 남양주
+Edyia Coffee	c70	531629	306902	경기 용인
+K-POP Education Centre	s50	559686	305186	서울 동대문구
+Mezinárodní letiště Čedžu	t70	151222	249278	제주 여수
+Quiznos Jeju Global Edu City	f50	129585	228951	제주 서귀포
+Recordia Edu & Art Center	s60	556889	297860	서울 중구
+Slow Edition	m70	575426	489175	강원 강릉
+Specialty Coffee Education	c60	573923	304491	경기 의정부
+Tea House Eden	c90	526174	339502	경기 이천
+The Edge Cafe and Bar	f90	556589	299108	서울 중구
+ed.by.t coffee	c90	550959	305193	서울 강남구
+edge	c80	467762	286571	충남 예산
+edit76	c70	552701	292776	서울 영등포구
+ediya coffee	c70	318427	507986	부산 연제구
+ediya coffee	c70	527312	310947	경기 용인
+ediya coffee	c70	567887	305489	서울 노원구
+ediya coffee	c70	586311	373159	강원 춘천
+ediya coffee	c70	606906	417268	강원 인제
+edor jeju	c60	141712	231346	제주 서귀포
+경림수산	f70	517374	347984	경기 이천
+곡성 독도사진전시관	s80	314801	336013	전남 곡성
+공담	f60	320647	507922	부산 동래구
+광안리 독도 꽃새우 대게 회	f60	315461	512415	부산 수영구
+광자네순대	f80	525598	302474	경기 수원
+광자네식당 Kbbq	f70	549550	308381	서울 강남구
+광자네족발	f50	522478	297316	경기 화성
+광자네족발	f70	525613	302454	경기 수원
+달인 겉절이 칼국수	f70	556704	298413	서울 중구
+달인명동칼국수 보쌈 겉절이달인	f90	555764	297534	서울 중구
+덕암 연잎밥	f60	565796	294733	서울 은평구
+덕암사	s90	565620	295930	서울 은평구
+덕암현대아파트	s50	295043	351026	전남 순천
+덕암호캠핑장	h70	506257	310697	경기 평택
+독도16도	f70	558611	296928	서울 종로구
+독도게찜	f50	557440	290533	서울 마포구
+독도게찜	f80	559995	310274	서울 중랑구
+독도골뱅이	f90	549302	306068	서울 강남구
+독도꽃새우독도오징어	f50	309890	502642	부산 중구
+독도네꼬막	f90	575934	490046	강원 강릉
+독도는우리땅	f60	294940	352605	전남 순천
+독도는우리땅	f80	341381	505807	경남 양산
+독도박물관	s72	548600	689710	경북 울릉
+독도박물관	s92	548339	690090	경북 울릉
+독도반점	f82	548340	690665	경북 울릉
+독도별미 자연산 회해물 장터	f80	409764	435674	경북 구미
+독도볼태기	f70	529785	343977	경기 이천
+독도사랑 막회	f70	554540	305415	서울 성동구
+독도새우	f50	548262	690829	경북 울릉
+독도새우	f70	442356	339276	대전 유성구
+독도생선구이	f70	620235	459107	강원 속초
+독도수산	f60	396015	297817	전북 익산
+독도수산	f70	526040	347527	경기 이천
+독도수산	f70	549398	690970	경북 울릉
+독도수산	f70	551484	293684	서울 영등포구
+독도수산	f70	553708	306591	서울 광진구
+독도식당	f50	548364	690635	경북 울릉
+독도야	f50	577209	488131	강원 강릉
+독도왕새우튀김	f70	549163	258095	인천 중구
+독도왕새우튀김 대치점	f70	550764	306448	서울 강남구
+독도육선	f80	524986	307504	경기 수원
+독도의용수비대기념관	s90	553879	690253	경북 울릉
+독도전망대	s60	556062	285220	서울 강서구
+독도전망대	s80	548000	690409	경북 울릉
+독도정	f70	408087	540044	경북 포항
+독도집	m90	314941	285780	광주 서구
+독도집광주공원점	f90	314848	291111	광주 동구
+독도쭈꾸미	f50	559990	313875	경기 구리
+독도쭈꾸미	f54	551240	311241	서울 송파구
+독도쭈꾸미	f54	553698	312627	서울 강동구
+독도쭈꾸미	f60	547974	295383	서울 관악구
+독도쭈꾸미	f60	550935	303887	서울 강남구
+독도쭈꾸미	f64	553692	312190	서울 강동구
+독도쭈꾸미	f70	557603	318995	경기 하남
+독도쭈꾸미	f73	555053	312637	서울 강동구
+독도쭈꾸미	f82	551012	308181	서울 송파구
+독도참가자미	f60	318697	507771	부산 연제구
+독도참치	f50	536170	293501	경기 군포
+독도참치	f60	385459	450431	대구 달서구
+독도참치	f62	548451	290115	서울 구로구
+독도참치	f70	532358	307748	경기 용인
+독도참치	f70	561762	306369	서울 노원구
+독도참치	f80	530209	300803	경기 수원
+독도참치	f80	546268	268001	인천 남구
+독도참치	f80	549406	249105	인천 중구
+독도참치	f90	553306	300672	서울 용산구
+독도참치 계양점	f80	553486	273673	인천 계양구
+독도참치 대치점	f80	549792	305399	서울 강남구
+독도참치 성수점	f80	554501	305373	서울 성동구
+독도참치 신대방점	f80	549910	292802	서울 동작구
+독도참치 신천점	f40	551024	308502	서울 송파구
+독도참치 안산고잔직영점	f60	531438	283263	경기 안산
+독도참치 창원상남점	f70	321972	468182	경남 창원
+독도참치 포천신읍점	f50	589926	320282	경기 포천
+독도참치전복	f70	552441	292691	서울 영등포구
+독도초밥	f50	549240	690968	경북 울릉
+독도해물	f60	377279	530480	경북 경주
+독도해물뷔페	f80	596249	332169	경기 포천
+독도해물탕	f50	548456	292760	서울 관악구
+독도호텔	h60	549391	690954	경북 울릉
+독도홍게	f70	383422	453079	대구 달서구
+독도회세꼬시	f70	416095	434928	경북 구미
+독도횟집	f50	538550	524175	강원 삼척
+독도횟집	f80	628971	454762	강원 고성
+동녘	f50	150384	291285	제주
+동녘	f90	386423	460754	대구 중구
+동녘댁	f70	579250	491491	강원 강릉
+동류암	c62	144833	291666	제주 서귀포
+동하 돈까스	f70	563183	301852	서울 강북구
+동하네포차	f50	532235	395840	강원 원주
+동하막국수	f60	534984	395127	강원 원주
+동하화덕	f70	151143	252401	제주 서귀포
+띵굴스토어	m70	531316	308076	경기 용인
+띵굴스토어	m70	555674	293654	서울 서대문구
+먹꾸바 바베큐치킨	f70	554487	296927	서울 용산구
+멍때리41	h70	534125	341116	경기 광주
+멍때리는강아지	f50	536170	293501	경기 군포
+멍때림	c80	560714	241032	인천
+백우	f70	560846	317040	경기 남양주
+백우갈비	f70	314858	466064	경남 창원
+백우산	s40	584297	408236	
+복 담은집	f70	388647	465470	대구 동구
+복담가	f60	309706	498530	부산 사하구
+복담복국	f70	551947	290380	서울 영등포구
+복담칼국수	f70	546616	298962	서울 서초구
+삼맛종합분식	f70	550433	300433	서울 서초구
+삼맛종합분식 본점	f90	555972	303316	서울 성동구
+삼맛호오떡	c50	559799	309115	서울 중랑구
+삼맛호오떡	f50	535875	293321	경기 군포
+삼맛호오떡 홍대점	f80	555526	293068	서울 마포구
+석순이네민물매운탕	f70	386563	461442	대구 수성구
+쏙 하노이	f70	555026	297576	서울 용산구
+양감성	f70	318537	291966	광주 북구
+에덴밸리 edge-ski	s80	339540	500851	경남 양산
+울릉도 & 독도	s62	545965	687322	경북 울릉
+울릉도 & 독도	s62	548440	690600	경북 울릉
+윤꽃정원	c70	438572	509123	경북 청송
+이디야 Ediya	c80	533323	309510	경기 용인
+이디야 Ediya coffee	c70	550246	271288	인천 부평구
+이디야 커피 EDIYA COFFEE	c70	538596	293833	경기 안양
+이디야커피 Ediya	c80	555829	283874	서울 강서구
+이사부 독도 기념관	s70	543583	518520	강원 삼척
+저동 독도반점	f70	549204	691003	경북 울릉
+주성엔지니어링 R&D 센터 Ediya coffee	c70	527809	310326	경기 용인
+짱큰대구대가리	f80	383313	462485	대구 수성구
+채Chef	f70	556141	296730	서울 서대문구
+청재설헌	h70	128915	257183	제주 서귀포
+칭구짬뽕 본점	f70	388205	461781	대구 동구
+칭구짬뽕 사직점	f60	319660	506057	부산 동래구
+홍테이블	c80	519833	297607	경기 화성
+홍테이블	f60	549043	350151	경기 양평

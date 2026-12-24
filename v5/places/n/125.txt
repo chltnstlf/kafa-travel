@@ -1,0 +1,797 @@
+1.5 Dakgalbi	f90	587633	375308	강원 춘천
+101 Dalmations	f70	556163	292566	서울 마포구
+1900 Lounge Daegu	f60	386903	459159	대구 중구
+247 Club Lounge Daegu	f50	386673	459066	대구 중구
+40 Days, 공유공간공감카페	c80	553412	307623	서울 광진구
+5.5 Dakgalbi	f90	432693	342816	대전 중구
+531 DalDalBakBak	f70	556233	299644	서울 중구
+88 Hoe Daege Restaurant	f50	432317	538090	경북 영덕
+A Perfect Day 찡쪽바	f70	558358	299807	서울 종로구
+A Strange Day Guest House	h80	143626	292084	제주 서귀포
+ALL DAY brunch service	f60	547653	304041	서울 서초구
+Alice Dalton Brown Retrospective	s70	552605	292790	서울 영등포구
+All Day Brunch	f70	553200	306763	서울 광진구
+All Day Financier	f70	553961	306145	서울 성동구
+All Day Lounge	f70	316743	513241	부산 해운대구
+All Day Soup	f70	555728	295058	서울 서대문구
+All Day Udon	f70	556530	292216	서울 마포구
+All Day in the Kitchen	f50	547254	262485	인천 중구
+Ananti at Busan Cove Da MOIM	f90	319775	522848	부산
+Andong Dam	s70	458472	477389	경북 안동
+Ashok Das korea	f60	551461	301691	서울 강남구
+BHC Chicken Eumseong Daeso Branch	f60	496883	348578	충북 음성
+Back In The Day Seoul	f60	554839	291970	서울 마포구
+Baengnok Dam	s70	136113	253572	제주 서귀포
+Bake a day 베이크 어 데이	c70	559688	306092	서울 동대문구
+Banwoldang Dakgangjeong	f80	386552	459399	대구 중구
+Bar Da	f90	555398	292225	서울 마포구
+Bbandak Bbandak Dal-Galbi	f70	556177	298413	서울 중구
+Bella Dabon	f60	552064	292594	서울 영등포구
+Below Daegu City Hall	c80	387172	460078	대구 중구
+Best Western Legend Hotel Daejeon	h60	435261	334465	대전 유성구
+Bing Dong Dang	f70	556689	305856	서울 동대문구
+Black of DARAJA	c70	573900	487943	강원 강릉
+Bokcheon Dakgalbi	f70	587926	372759	강원 춘천
+Bonto Dakgalbi	f70	550236	302714	서울 강남구
+Boucheron Daegu Hyundai	s80	386675	459060	대구 중구
+Boucheron Daejeon Shinsegae	s80	437957	336073	대전 유성구
+Bread In Da House	f80	386771	459824	대구 대구
+Bugudang in Dangsan-dong	s70	553357	290603	서울 영등포구
+CAFE, cleaning day	c70	556834	296402	서울 서대문구
+CELINE HYUNDAI DAEGU MEN & WOMEN	s80	386611	459057	대구 중구
+CGV Daegu Suseong	s90	382112	464047	대구 수성구
+CGV Daehakro	s90	558343	299982	서울 종로구
+CGV Dangjin	s90	490196	263018	충남 당진
+Cafe D'asti	c90	555933	298578	서울 중구
+Cafe Da	c7x	153748	261813	제주 서귀포
+Cafe Daban	c90	551025	310881	서울 송파구
+Cafe Daepeng	f50	488676	262427	충남 당진
+Cafe Daeso Old House	c70	504052	313377	경기 안성
+Cafe Daheeyeon In the Cave	c70	148709	270639	제주
+Cafe Daisy	c70	551262	301138	서울 서초구
+Cafe Daisy One	c70	528766	297655	경기 수원
+Cafe Dal'U	c50	438770	335013	대전 유성구
+Cafe Dam	s70	317440	409382	경남 진주
+Cafe Dangsan	c50	339151	514173	경남 양산
+Cafe Dansang	c80	556499	292253	서울 마포구
+Cafe Darak	c80	556451	297560	서울 중구
+Cafe Dark	c90	559405	291533	서울 은평구
+Cafe Davi	c50	547474	262010	인천 중구
+Cafe Dazzle	c70	554207	304641	서울 성동구
+Cafe Dazzling	f70	558683	303236	서울 성북구
+Cafe May Day	c50	439010	331416	대전 유성구
+Cafe Sogeum Dabang	c60	555149	286608	서울 강서구
+Cafe day1	c90	529004	363609	경기 여주
+Cafe in Danyang	c50	498643	437116	충북 단양
+Call it a Day	c60	320783	470602	경남 창원
+Capsule Hotel Darakhyu	h92	546909	243438	인천 중구
+Capsule Hotel Darakhyu T1	h90	544760	245238	인천 중구
+Carong.c 카롱씨	c70	549609	303029	서울 강남구
+Charcoal Dakgalbi	f50	549503	249025	인천 중구
+Cheating Day	f90	382019	313810	전북 전주
+Cheongpyeong Dam	s72	571981	343237	경기 가평
+Cheongpyeong Dam	s72	572541	342117	경기 가평
+Cheongsapo Daritdol Observatory	s60	316400	519666	부산 해운대구
+Cheongsapo Daritdol Skywalk	s60	316481	519695	부산 해운대구
+Chinatown, Davao City	s60	561281	266084	인천 서구
+Choigojip Sutbul Dak-galbi	f60	556288	298515	서울 중구
+Chuncheon Dak-galbi 1985	f80	386906	459409	대구 중구
+Chuncheon Dam Sam	s70	596857	366830	춘천
+Chuncheonjip Dakgalbi & Makguksu	f90	555699	293605	서울 마포구
+Chungju Dam	s72	500482	399070	충북 충주
+Chungju Dam	s72	502016	397057	충북 충주
+Church and Dancehall	c90	432772	342658	대전 중구
+Cock Dad	f60	555679	292672	서울 마포구
+Coffee 15 Days	c50	550563	304649	서울 강남구
+Crabber Daege Nara	f80	539454	264018	인천 연수구
+Crabber Daegenara	f90	539645	311004	경기 성남
+D'ani	c6x	539144	295347	경기 안양
+D.ate Studio	s70	555722	304102	서울 성동구
+DADA Tea House 다다티하우스	c70	538253	273586	인천 남동구
+DADDY'S SANDWICH	f70	549294	302848	서울 서초구
+DAEDO ribbon	m70	556023	297770	서울 중구
+DAL TABLE	f40	148423	247935	제주 서귀포
+DALDARAN	f70	551999	262422	인천 서구
+DAMANEGI	f70	524033	361079	경기 여주
+DAMI Flower & DECO	m62	513610	421200	충북 제천
+DAMI Flower & DECO	m62	514235	420608	충북 제천
+DAMO	c7x	450614	323440	세종 연기
+DANGOL COFFEE	c70	551240	293466	서울 동작구
+DAOL	f70	556322	298400	서울 중구
+DAOL Guest House	h80	555932	292446	서울 마포구
+DARE Dreamer Gallery-Cafe	c80	356741	285143	전북 정읍
+DASARANG Chicken	f70	556962	298649	서울 종로구
+DASH studio	s50	552010	302235	서울 강남구
+DAUM Cafeteria	f50	553704	300545	서울 용산구
+DAUNT	c90	315556	506412	부산 부산진구
+DAVI Roasters Coffee	c52	353720	531699	울산 중구
+DAVI Roasters Coffee	c52	355089	529969	울산 중구
+DAVINCI COFFEE	c70	383642	471601	대구 수성구
+DAVINCI COFFEE 다빈치 커피	c70	387100	459412	대구 중구
+DAWNING	c70	553067	296968	서울 용산구
+DAY OUT	c70	316332	411686	경남 진주
+DAYLONG COFFEE	c70	548482	302097	서울 서초구
+Da	f70	463658	348693	충북 청주
+Da Alli	f90	438760	331677	대전 유성구
+Da Antonio	f90	552494	345628	경기 양평
+Da Capo	f70	552529	304061	서울 강남구
+Da Enrico	f90	525977	305830	경기 수원
+Da Paolo	f70	557276	293693	서울 서대문구
+Da Pitta	f93	548296	300635	서울 서초구
+Da Pitta Signature	f70	548562	298320	서울 서초구
+Da Vue	c60	368310	471693	경북 청도
+Da dino	f90	542882	299168	경기 과천
+Da-L'Ki House	f70	548623	312122	서울 송파구
+Da-on House	h70	555926	292545	서울 마포구
+Da-woo House	h80	555481	292806	서울 마포구
+DaDa티하우스	f80	383344	507729	경북 경주
+DaGarage	s70	554328	305296	서울 성동구
+Dabok Red Crab Ramen	f70	620495	459026	강원 속초
+Dabudong War Memorial Museum	s80	404668	451762	경북 칠곡
+Dachae	f70	128623	244414	제주 서귀포
+Dackjang Macju	f70	555284	292134	서울 마포구
+Dada Busan	f70	316158	516232	부산 해운대구
+Dadareum Guesthouse	h80	550722	291042	서울 영등포구
+Daddy Ray 아빠레이	f70	550264	272216	인천 부평구
+Dadepo Beach	s70	304804	496763	부산 사하구
+Dadidan	m40	359219	476034	경북 청도
+Dae Jang Geum Theme Park	s70	556641	299998	서울 중구
+Dae Ryu Do	f70	549351	303226	서울 강남구
+Dae gu KiKi	f70	386773	459902	대구 중구
+Dae-dong Station	t70	432950	344299	대전 동구
+DaeKyo Book Center	m70	552958	296449	서울 용산구
+Daeamsan	s70	621121	413509	
+Daebak Chicken	f50	554409	306962	서울 광진구
+Daebandong 201	c90	278776	236737	전남 목포
+Daebangjang	c70	520992	309935	경기 화성
+Daebonggyo Station	t70	385450	460600	대구 중구
+Daebudohwetjip	f50	528702	257418	경기 안산
+Daecheon Beach	s83	430537	251630	충남 보령
+Daecheon Beach	s83	430972	251389	충남 보령
+Daecheon Beach	s83	432036	250707	충남 보령
+Daecheon Hotel	h70	430486	253617	충남 보령
+Daecheon Park	s90	318115	516749	부산 해운대구
+Daecheong Dam	s80	447751	348083	충북 청주
+Daecheong Park	s50	549255	308255	서울 강남구
+Daecheongbong peak 韓國雪嶽山頂峰攻頂	s60	620830	459100	강원 속초
+Daecheongho Lake	s70	447357	347104	충북 청주
+Daecheongmaru	f80	619807	453669	강원 속초
+Daechon Beach	s60	431541	251756	충남 보령
+Daechumoo Fine Art	s80	573966	485160	강원 강릉
+Daedam Museum	s90	332523	298344	전남 담양
+Daedeok Science Town	s72	437437	339343	대전 유성구
+Daedeok Science Town	s72	437797	339358	대전 유성구
+Daedeoksan	s60	558667	286382	서울 덕양구
+Daedeoksan	s70	502500	323083	경기 안성
+Daedeoksan	s70	503945	414944	
+Daedeoksan	s70	505306	323555	경기 안성
+Daedeoksan	s70	508417	407389	제천
+Daedo Brewery	f90	386073	460647	대구 중구
+Daedo Shopping Mall	m70	555904	297757	서울 중구
+Daedunsan	s60	412006	332332	충남 논산
+Daega Hotpot Oxtail Bone Soup	f70	550121	293323	서울 동작구
+Daega Samgyetang	f60	289148	469889	경남 거제
+Daega Sundubu Dukbaegi Stew	f70	567600	274548	경기 고양
+Daege Restaurant	f80	556173	297734	서울 중구
+Daegehouse	f80	324507	521508	부산
+Daegeum San	s60	294944	469916	경남 통영
+Daegeumsan	s60	581888	342104	
+Daegu Arboretum 대구수목원	s80	380003	452201	대구 달서구
+Daegu Art Factory	s90	387550	458457	대구 중구
+Daegu Bar GOGO PUB	f70	386782	459902	대구 중구
+Daegu Casino Poker Room	h90	387429	465977	대구 동구
+Daegu Citizen Baseball Stadium	s70	388090	458642	대구 북구
+Daegu City Center	m70	387083	459815	대구 중구
+Daegu Commissary	m90	384068	458697	대구 남구
+Daegu Exco Hotel Pied Exco	h80	390796	460848	대구 북구
+Daegu FC Team Store	m70	388154	458909	대구 북구
+Daegu Grand Hotel	h90	385772	462516	대구 수성구
+Daegu International Airport	t70	389417	465888	대구 동구
+Daegu Noriteo	c90	386927	459682	대구 중구
+Daegu Ondo Hotel	h90	385447	455801	대구 달서구
+Daegu Onna Guesthouse	h60	387180	458950	대구 중구
+Daegu Shooting Range	s80	391192	452319	대구 북구
+Daegu 대구	s50	385789	459496	대구 중구
+Daegue Tower 스카이라운지	s60	384745	456846	대구 남구
+Daegwallyeong	s70	568472	475425	강원 평창
+Daegwallyeong-myeon	s72	566666	470001	강원 평창
+Daegwallyeong-myeon	s72	568497	467458	평창
+Daehan Samgyetang	f70	556083	298319	서울 중구
+Daehwa Station	t80	567643	274764	경기 고양
+Daejeo Station	t70	321318	496093	부산 강서구
+Daejeob 대접	f70	553457	298835	서울 용산구
+Daejeon Aquarium	s90	430995	342106	대전 중구
+Daejeon Creek	s40	442327	341383	대전 대덕구
+Daejeon Dünya Kupası Stadyumu	s70	436523	332505	대전 유성구
+Daejeon Expo Science Park	s50	437624	338805	대전 유성구
+Daejeon Guesthouse Sky Garden	h70	432368	342501	대전 중구
+Daejeon Hyundai Premium Outlet	m90	442386	339873	대전 유성구
+Daejeon Museum of Art	s60	436680	338574	대전 서구
+Daejeon Yangjojang Yeonnam Branch	f70	556066	292600	서울 마포구
+Daejeon Yuseong Jawoori	h50	435833	334199	대전 유성구
+Daejeop.chicken	f60	316665	511343	부산 수영구
+Daeju Park Ville	s50	564570	323624	경기 남양주
+Daelasoo Awesome Bridge	s60	311488	289783	광주 남구
+Daemo Mountain	s70	547758	309559	서울 강남구
+Daemosan Station	t60	549134	307236	서울 강남구
+Daemyeongsan	s50	520527	352833	경기 여주
+Daemyung Resort Baveldi Park	h50	565231	368728	강원 홍천
+Daemyung Resort Byeonsan	h70	363161	247052	전북 부안
+Daemyung Resort Geoje 1408호	h70	284327	470263	경남 거제
+Daemyung Resort Gyeongju 慶州大明度假村	h82	384450	528556	경북 경주
+Daemyung Resort Gyeongju 慶州大明度假村	h92	384675	528141	경북 경주
+Daemyung Resort Sono Felice	h80	564666	368100	강원 홍천
+Daenakk Restaurant	f70	554341	305395	서울 성동구
+Daenerys	c90	559748	333902	경기 남양주
+Daepae Doldolmari Speciality Store	f70	447734	328908	세종 연기
+Daepo Jusangjeollidae	s60	123715	242738	제주 서귀포
+Daeposan	s40	523305	361472	경기 여주
+Daepyeong Discount Mart	m70	446358	328012	세종 연기
+Daerah Geumsan	s70	410306	348888	충남 금산
+Daerimsan	s50	493706	394504	충북 충주
+Daeroo Coffee	c90	555359	290994	서울 마포구
+Daeseongsan	s50	623083	354278	
+Daeseongseok-san	s50	538195	365389	서울
+Daeseungwon Temple	s90	527950	301271	경기 수원
+Daeso	f82	496633	348862	충북 음성
+Daeudeurimwoldeu	s60	534222	295139	경기 군포
+Daeungjeon	s50	328092	506585	부산 금정구
+Daewangam Park	s72	349079	543610	울산 동구
+Daewangam Park	s72	349224	544355	울산 동구
+Daewoo Inn	h90	556274	297787	서울 중구
+Daewoo Worldmark Yongsan	s50	553717	297298	서울 용산구
+Daeyasan	s60	467057	393249	서울 강북구
+Daf	f72	555248	300835	서울 중구
+Dagiya	f70	320600	508088	부산 동래구
+Dahongsan	s50	503611	351502	충북 음성
+Dahuinjeong	f70	556209	298119	서울 중구
+Daichi 다이치	f90	555917	290118	서울 마포구
+Daiki	f70	551010	308214	서울 송파구
+Daily Beer	f70	550129	303499	서울 강남구
+Daily Beer	f72	556463	298383	서울 중구
+Daily Beer	f73	309920	503455	부산 중구
+Daily Beer	f73	309950	502660	부산 중구
+Daily Beer	f90	551726	290726	서울 영등포구
+Daily Beer	m72	556239	297765	서울 중구
+Daily Brown	f80	384347	469944	대구 수성구
+Daily Cafe	c60	317681	291405	광주 북구
+Daily Cheongdam	c90	552448	304145	서울 강남구
+Daily Coffee	c80	549043	302112	서울 서초구
+Daily Fix	f90	549764	303249	서울 강남구
+Daily Fix Euljiro	f70	556719	298128	서울 중구
+Daily Fix SNU	f70	547979	295279	서울 관악구
+Daily Oasis	c60	322308	468421	경남 창원
+Daily Oasis	f70	540991	313004	경기 성남
+Daily Practice Studio	f50	289057	469019	경남 거제
+Daily Record	f80	383839	475170	경북 경산
+Daily Roast Coffee	c70	430687	335027	대전 서구
+Daily Table	c60	524657	304138	경기 수원
+Daily b ke	f70	386782	459240	대구 중구
+Daily beer	f73	307626	502367	부산 서구
+Daily roast coffee 만년점	c50	436637	338200	대전 서구
+DailyCha-E Corporation	m70	537954	311479	경기 성남
+Dairy Queen Korea	f60	555451	292170	서울 마포구
+Daiso	m50	589266	305478	경기 동두천
+Daiso	m70	311444	503896	부산 동구
+Daiso	m70	313698	509985	부산 남구
+Daiso	m70	315474	505897	부산 부산진구
+Daiso	m70	520842	310613	경기 화성
+Daiso	m70	525192	335360	경기 이천
+Daiso	m70	542628	299182	경기 과천
+Daiso	m70	549463	249320	인천 중구
+Daiso	m70	555843	285480	서울 강서구
+Daiso	m70	556434	302872	서울 성동구
+Daiso	m72	519324	306702	경기 화성
+Daiso	m72	522402	306258	경기 화성
+Daiso	m72	547693	304488	서울 서초구
+Daiso	m72	550617	300700	서울 서초구
+Daiso	m72	551732	304163	서울 강남구
+Daiso	m72	552227	289554	서울 영등포구
+Daiso	m72	554837	291727	서울 마포구
+Daiso	m73	520101	307137	경기 화성
+Daiso Myeongdong	m80	556107	298650	서울 중구
+Daiso 다이소	m70	316897	517466	부산 해운대구
+Daiso 다이소	m80	526517	303289	경기 수원
+Daiso 다이소	m80	552234	511611	강원 동해
+Daiso 다이소 강남역점	m50	550038	302692	서울 강남구
+Daisy	f7x	620223	459434	강원 속초
+Daisy Restaurant	f50	551483	301598	서울 강남구
+Daisy136	f90	442635	338420	대전 유성구
+Daitoku-san	s50	524083	492944	삼척
+Dakgyesan	s50	564805	334637	경기 남양주
+Dakpo	f90	482035	315887	충남 천안
+Daks	f52	353688	533389	울산 남구
+Daks	f62	353720	531699	울산 남구
+Dakzip	f70	549720	275768	경기 부천
+Dal Coffee	c70	553682	314036	서울 강동구
+Dal Komm Coffee	c70	315978	516947	부산 해운대구
+Dal Oasis	f50	317155	406644	경남 진주
+Dal Roll	f70	559324	300047	서울 성북구
+Dal Sikdang	f80	552329	302256	서울 강남구
+Dal floral design	m80	438681	331770	대전 유성구
+Dal-dong	s70	353690	532603	울산 남구
+Dal-i	c80	477035	306508	충남 아산
+Dal.Komm	c50	389947	463720	대구 동구
+Dal.Komm	c70	492447	291718	경기 평택
+Dal.Komm Coffee	c60	400460	534083	경북 포항
+Dal.Komm Coffee	c60	559452	305244	서울 동대문구
+Dal.komm Coffee	c70	307644	502371	부산 서구
+Dal.komm Coffee	c80	555887	280293	서울 강서구
+Dal.komm coffee	c72	549082	303168	서울 강남구
+Dalak	f70	528874	310828	경기 용인
+Dalbaksan	s50	512665	310299	경기 평택
+Dalbitse Bakery&Cafe	f70	569420	316349	경기 남양주
+Dalbodre Coffee	c40	536037	311449	경기 성남
+Dalbosan	s50	503528	336000	경기 안성
+Daldal	f50	307838	408417	경남 사천
+Daldalspoon	f50	369499	444120	대구 대구
+Daldha	c72	548616	273949	인천 부평구
+Daldha.1078	f50	550450	271201	인천 부평구
+Daldy Coffee	c50	318611	508245	부산 연제구
+Dalgang	c70	555858	299361	서울 중구
+Dalglad	f90	304870	496500	부산 사하구
+Dalgrian	s90	149766	296793	제주 서귀포
+Dalim Bread	f70	554281	305375	서울 성동구
+Dalin Laver Museum	s60	552671	296435	서울 용산구
+Dalkom Factory	f50	554304	267247	인천 서구
+Dalkom Guest House	h80	556348	299667	서울 중구
+DallCheeze	f70	152401	286211	제주
+Dallas Barbecue	f60	551241	309833	서울 송파구
+Dalleob	f90	315506	511222	부산 수영구
+Dallondor 달롱도르	f70	557758	297195	서울 종로구
+Dalmac Super	f70	553932	298762	서울 용산구
+Dalmagodo Trail	s80	237213	256491	
+Dalmaji Motel	h80	315999	517107	부산 해운대구
+Dalmaji Pub	f70	520418	305275	경기 화성
+Dalmatian	c70	552604	303432	서울 강남구
+Dalmatian Suwon	f70	528759	299313	경기 수원
+Dalnuna Cafe	c90	554740	273186	인천 계양구
+Dalock	f50	550134	277286	경기 부천
+Dalpaengi-san	s60	527167	367111	경기 여주
+Dalpub Oak Grill + Pub	f90	551759	310337	서울 송파구
+Dalsenyo	c70	563594	302023	서울 강북구
+Dalseong Park	s60	387399	457787	대구 중구
+Dalteo Neighborhood Park	s40	548560	306071	서울 강남구
+Dalton Playground	s50	554690	262351	인천 서구
+Dambi	c50	557771	296789	서울 종로구
+Damda Jeju	c80	136046	276609	제주 서귀포
+Damga Hwarogui	f70	520909	306245	경기 화성
+Dami	f8x	391243	482027	경북 경산
+Dami Hansongwon	m70	556496	291232	서울 마포구
+Dammann Freres	c70	130616	231694	제주 서귀포
+Dammann Freres	c90	556846	297806	서울 중구
+Damn Good	f70	553405	297298	서울 용산구
+Damoa	f90	552017	303194	서울 강남구
+Dampercoffee	c70	383384	457658	대구 남구
+Damso	f9x	555573	292770	서울 마포구
+Damso Coffee	c70	555888	297705	서울 중구
+Damsot Ikseon	f70	557305	298959	서울 종로구
+Damtaek	f70	555320	291412	서울 마포구
+Dan Sushi	f90	551515	303571	서울 강남구
+Dan1986	c70	295428	352192	전남 순천
+Dance Academy	f70	554725	304480	서울 성동구
+Dance Dance Dance	f70	553382	300813	서울 용산구
+Danchu	c80	555579	292554	서울 마포구
+Dancing Caffeine	c70	315443	505756	부산 부산진구
+Dancing Caffeine	c90	587378	370201	강원 춘천
+Dancing Cup	c70	315458	512626	부산 수영구
+Dancing Cup	c70	516957	306541	경기 오산
+Dancing Hong Kong	f70	551295	310371	서울 송파구
+Dancing Mauris	s70	319696	521481	부산 해운대구
+Dancing cup 댄싱컵	c70	316779	517684	부산 해운대구
+Danco	f92	553494	299459	서울 용산구
+Dandelion Sinsa	h70	552133	302608	서울 강남구
+Dandelion Tea House	c70	523281	313518	경기 용인
+Dandihera Guesthouse	h40	146640	291193	제주 서귀포
+Dangdo	f70	554465	304527	서울 성동구
+Dangdusan	s50	504722	418362	충북 제천
+Dangerous Sports Pub&Grill	f80	497239	393446	충북 충주
+Dangjin Hotel	h80	490196	270144	충남 당진
+Dangjin, South Korea	s80	498746	273294	충남 당진
+Dangmisan	s40	519306	351944	경기 이천
+Dangsan Railway Bridge	s90	554112	290805	서울 마포구
+Dangsan Seoul korea	h80	553844	289317	서울 영등포구
+Dangsanbong	s50	130789	217306	제주 서귀포
+Dangung	c80	577599	295893	경기 양주
+Daniel Campanella Seoul	h70	563744	302582	서울 강북구
+Daniels Tribe	c90	315445	511497	부산 수영구
+Danim Backpackers	h80	386295	459785	대구 중구
+Danke Schnitzel	f50	282011	403596	
+Danno	c70	151207	252754	제주 서귀포
+Danny's Supermarket	f70	554267	305946	서울 성동구
+Dansang	f90	557792	298640	서울 종로구
+Dansho	f70	554456	298681	서울 용산구
+Dansungsa	s70	557093	299240	서울 종로구
+Danyang Guesthouse Rio127	h70	498450	436601	충북 단양
+Danyang Tourist Hotel Edelweiss	h60	498202	434846	충북 단양
+Danzare	f80	555380	291370	서울 마포구
+Daon	f80	557093	297441	서울 종로구
+Daon Guesthouse	h90	575930	489315	강원 강릉
+Dap 印刷電路板安山廠	s80	532198	276251	경기 안산
+Dapitta	f70	556890	297701	서울 중구
+Dapsimni	f70	556802	305145	서울 동대문구
+Daraja Espresso	c80	571097	487257	강원 강릉
+Daraja Espresso	c80	573900	487942	강원 강릉
+Darak Maeul	f50	556446	298819	서울 중구
+Darak Two	f80	555268	292355	서울 마포구
+Darakhyu Yeosu	h90	275075	374829	전남 여수
+Darakmaeul	f60	513139	292313	경기 화성
+Darangshe	c70	150890	250946	제주 서귀포
+Darc en Ciel	f70	555569	290774	서울 마포구
+Dargye	f70	553229	297324	서울 용산구
+Dari Gallery Cafe	c50	150116	252943	제주 서귀포
+Daritdol Skywalk Stn	t70	316418	519607	부산 해운대구
+Dark Cube	c70	349184	508685	경남 양산
+Dark Forest	s70	529157	320063	경기 용인
+Dark Knight Cafe	c50	482976	314127	충남 천안
+Dark Onyx	c70	563091	279242	경기 고양
+Darling Harbour	c60	150452	254024	제주 서귀포
+Darling Kitchen	c90	552212	302326	서울 강남구
+Darling Kitchen Galleria Gwanggyo	f90	528519	305744	경기 수원
+Dart shop SHOT	f80	149967	252888	제주 성남
+Dartflex	f70	551724	302274	서울 강남구
+Dartflex	f70	555162	292151	서울 마포구
+Darts Bar Thor	f70	555832	293681	서울 마포구
+Darts Factory hanyang	f80	555989	303992	서울 성동구
+Dasa Station	t70	386528	445777	대구 대구
+Dasan House	h80	556090	280994	서울 강서구
+Daseulgi Yori Jeonmoonjeom	f90	561921	291982	서울 은평구
+Dashan Uygur Helal Resturant	f70	556172	298780	서울 중구
+Dasique Seongsu Flagship Store	c70	554352	305236	서울 성동구
+Dasom	h50	557569	298962	서울 종로구
+Dassai	f70	550963	313290	서울 송파구
+Datzzang Donkatsu	f80	547861	299916	서울 서초구
+Daughter	c90	554266	307015	서울 광진구
+Daul	f50	518312	420606	충북 제천
+Davich Optical Chain Store	m40	551701	301354	서울 강남구
+David & Jane	f70	563951	307434	서울 노원구
+David & rules	f70	539141	309959	경기 성남
+Dawis Roastery	m60	557266	296796	서울 종로구
+Dawn Bagel	f90	554215	298749	서울 용산구
+Dawn Beach Hotel	h60	315044	511507	부산 수영구
+Dawntodusk	c70	552717	312698	서울 강동구
+Dawntown	m80	387440	461689	대구 동구
+Dawny Coffee	c70	556815	292896	서울 서대문구
+Dawon Sikdang	f70	328485	509573	부산 금정구
+Day For Record	c80	554901	291792	서울 마포구
+Day Haus	c70	314490	287460	광주 서구
+Day Of Butler	c70	307650	501693	부산 서구
+Day Off Day	c80	315573	506591	부산 부산진구
+Day One Coffee Bar	c90	554223	297373	서울 용산구
+Day Out	f70	536281	310618	경기 성남
+Day&Night	c70	540452	289265	경기 안양
+Day169	m50	353720	531699	울산 남구
+Daydawns	c50	524198	311719	경기 용인
+Dayglow	f70	587566	377113	강원 춘천
+Dayglow	m50	550394	309144	서울 송파구
+Daylong Cafe	c70	538423	296221	경기 안양
+Days Like This Espresso Bar	c90	548113	290166	서울 구로구
+Daytona Records Shop	c60	554576	291364	서울 마포구
+Dazai	f70	320034	522071	부산 해운대구
+Design Hotel Daniel Campanella	h70	563743	302577	서울 강북구
+Dialogue in the Dark	s90	558330	298488	서울 종로구
+Different days	c90	322837	508758	부산 금정구
+Donas Day	f70	524282	297034	경기 수원
+Dong-gu, Daegu	s70	389000	464001	대구 동구
+Dongmyeong Dakjip	f70	533618	281146	경기 안산
+Donhwamun Dakhanmari	f90	557160	299079	서울 종로구
+Dough Daddy	f90	555869	301202	서울 중구
+EZ DANCE Academy Jamsil	s90	551136	308283	서울 송파구
+Every Day카페	f80	383015	454470	대구 달서구
+Ewha Dabang 꽃피다 이화다방	c80	555904	294424	서울 마포구
+Eworld Daegu, South Korea	s80	385270	456571	대구 달서구
+F45 Training Dalseo	s70	387030	459100	대구 중구
+GEEK DAEGU	f70	387286	459945	대구 중구
+Gelateria Dangdo	f90	555641	290479	서울 마포구
+Gimsukseong Daeheung Main Branch	f70	556471	297513	서울 중구
+Go Woon Dang	h50	557896	297284	서울 종로구
+Gongsan Dam	s70	394278	465084	대구 동구
+Good Day Airtel	h80	543884	246291	인천 중구
+Good Day Museum	s90	321863	459774	경남 창원
+Good Ol' Days Hotel	h90	310112	503590	부산 중구
+Goryeong Daegaya Historic Site	s80	372148	425837	경북 고령
+Gosu Dakgalbi	f90	550062	302559	서울 강남구
+Graphic By Daishin	m70	547784	314404	경기 성남
+Green Dakgalbi	f70	581811	371918	강원 춘천
+Green Vill Daegu	s70	386330	459244	대구 중구
+Guinness Days	f70	528569	301394	경기 수원
+Haagen dazs	f70	524569	361237	경기 여주
+Hae sin dang park	s60	544990	516500	강원 삼척
+Haeundae Giwajip Daegutang	f70	316111	516993	부산 해운대구
+Hanok Hotel DAAM	h90	557642	298960	서울 종로구
+Hanokstay Darak	h70	383779	520803	경북 경주
+Hantangang Dam	s70	606372	313254	
+Haru & One Day	c70	554500	305441	서울 성동구
+Heuk Hwa Dang	c50	556215	298569	서울 중구
+Honey Day	f70	382502	472947	경북 경산
+Hong Kong Day	f70	556283	292625	서울 마포구
+Hotel DaeYoung Seoul	h90	555836	298035	서울 중구
+Hotel Dawson 호텔도슨	s70	552215	301952	서울 강남구
+Hotel Inter Burgo Daegu	h90	387445	465971	대구 동구
+Hwacheon Dam	s70	611723	377889	
+Imha Dam	s72	453545	487624	안동
+Imha Dam	s72	453750	488334	안동
+Inter Burgo Hotel Annex Daegu	h60	386989	464828	대구 수성구
+J.Brew all day coffee	c70	297985	358328	전남 광양
+JJ Dance academy	s80	565717	307248	서울 노원구
+Jamgok Dam	s60	616166	345694	철원
+Jammy dance	f80	463746	348788	충북 청주
+Jangin Dakgalbi	f70	555418	292291	서울 마포구
+Jangin Dakgalbi	f70	556865	298586	서울 종로구
+Jay’s Bakery, Daegu	f80	384467	454189	대구 달서구
+Jeju 5 Day Folk Market	h70	149794	247592	제주 경산
+Jeju dawa	h90	124227	236813	제주 서귀포
+Jinokhwa Halmae Wonjo Dalk Hanmari	f90	557034	300586	서울 종로구
+Jinsa Daek	f90	556345	298398	서울 중구
+Jj night and day	c50	383204	462081	대구 수성구
+Jo&Dawson	c70	557088	298144	서울 종로구
+Join the dance	f80	555890	292194	서울 마포구
+KKM Daejeon PD	s70	433454	343748	대전 동구
+Kkot Dam	f60	557234	298634	서울 종로구
+KoreaTech Dazzle Coffee Shop	c60	476340	328142	충남 천안
+Kyochon Chicken Daehakro	f90	558204	300029	서울 종로구
+Lambs Day	f90	567593	274593	경기 고양
+Lay Day Coffee	c60	384631	453268	대구 달서구
+Lazy Days	c90	558553	313341	경기 구리
+Le Da	f90	550708	298470	서울 서초구
+Leeahn Gallery Daegu	s80	383011	461796	대구 수성구
+Leeahn Gallery Daegu	s90	385789	459916	대구 중구
+Lotte Cinema Daeyeong	s80	309877	502892	부산 중구
+Louis Daddy Coffee	c60	555291	293708	서울 마포구
+Maison De Dawl	f70	323846	509116	부산 금정구
+Mangxlang82 Heuk Hwa Dang	f70	544273	270113	인천 남동구
+Marque d'Amour	f90	555998	297957	서울 중구
+Michigan Dakgalbi	f70	567222	348806	경기 가평
+Mini Hotel Dalkom	h70	557104	301192	서울 종로구
+Mongchon Dakgalbi	f80	551159	310799	서울 송파구
+Monster PUB & DART	f90	386783	459795	대구 중구
+Motoplex Daegu	m60	386275	464314	대구 수성구
+Mr. Dakgalbi	f80	580551	352589	경기 가평
+NEIN DANKE	c50	555908	292526	서울 마포구
+New At Dawn	c80	554643	304410	서울 성동구
+New day hostel	h80	316391	515966	부산 해운대구
+Nonggong Daegu South Korea	h60	372779	444807	대구 대구
+Noodle Eating Day	f70	496307	305165	경기 평택
+OST Daegu	f80	384714	459582	대구 중구
+OVEN DAY	f70	547532	305049	서울 강남구
+Ogyon-Ji, Okpo-Myeon, Daegu	s70	376836	448795	대구
+Oh, lolly day!	m70	554406	305006	서울 성동구
+Oia Hotel Dadaepo, Busan	h90	305739	497274	부산 사하구
+Omokdae Dalbeach Guesthouse	h80	381426	315443	전북 전주
+On days when I want to eat sashimi	f70	520637	309831	경기 화성
+One Cup a Day	f90	316527	515881	부산 해운대구
+Ordinary Day	f80	388472	456557	대구 서구
+PDK Darts Stadium 다트스타디움	s80	555029	292266	서울 마포구
+PHOENIX DARTS	f70	553896	312701	서울 강동구
+POKE ALL DAY	f70	555754	303439	서울 성동구
+Pain d'amour	f90	316947	517454	부산 해운대구
+Parc d'attractions de Ttukseom	s70	553167	306667	서울 광진구
+Peace Dam	s70	621219	384817	강원 화천
+Pension Dasolgang	h70	379750	519842	경북 경주
+Pizzeria Da Moon	f90	532164	310976	경기 용인
+Pizzeria Dalforno	f60	556153	304082	서울 성동구
+Pizzeria da beut	f80	550294	310046	서울 송파구
+Poke All Day	f70	552905	287487	서울 양천구
+Poke All Day	f70	556955	298867	서울 종로구
+Poke all day	f70	536181	310571	경기 성남
+Poke all day	f70	539433	311263	경기 성남
+Poke all day	f70	548194	289358	서울 구로구
+Poke all day 신사점	f70	551941	302464	서울 강남구
+Poke all day 포케&샐러드	f70	532135	310922	경기 용인
+Poke all day 포케&샐러드	f70	554395	294754	서울 마포구
+Premium Jangin Dakalbi	f90	556457	298472	서울 중구
+Quan An Dao	f90	551845	302148	서울 강남구
+RIMOWA Shinsegae Daejeon	m80	437519	338205	대전 유성구
+Rainy Day	c60	554443	314041	서울 강동구
+Ramada by Wyndham Daejeon	h50	435306	334464	대전 유성구
+Roasting Day	c70	544762	288414	경기 광명
+Robert Bosch Korea in Daejeon	s70	444151	340173	대전 대덕구
+Salad Days	f80	556307	296967	서울 중구
+San Damiano	c90	556755	297015	서울 중구
+Seize the day	h40	138890	223021	제주
+Sejong Daero	f80	556229	297399	서울 중구
+Seogwipo Dawa Pool Villa Pension	h90	124222	236816	제주 서귀포
+Seongsu Darak 성수다락	f70	549859	303224	서울 강남구
+Seoul Dalbit Dongdaemun Guesthouse	h90	557190	301453	서울 종로구
+Sewing dabang	m60	386175	458309	대구 중구
+Shin Migyeong Hongdae Dakgalbi	f80	555209	292186	서울 마포구
+Silla Dang	f70	557376	298992	서울 종로구
+Sincheon River, Daegu	s80	383639	460653	대구 수성구
+Soho Hotel Daegu Airport	h70	389288	464454	대구 동구
+Songhwa Shanxi Daoxiao Mian	f70	553782	306652	서울 광진구
+Soyang Dam	s70	594555	381444	강원 춘천
+Spring at DAAP	c60	307783	372219	전남 광양
+Stay DalRing	h70	154555	279630	제주
+Sunny Day in Jandari	c70	555521	291580	서울 마포구
+Tepanyakki Daguo	f50	538914	295076	경기 안양
+The DADA Guest House	h90	556004	298599	서울 중구
+The Daily Cafe in Euljiro	c70	556410	299237	서울 중구
+The Damyang House	h70	318804	300867	광주 북구
+The Dandy Lion	f80	539146	308993	경기 성남
+The Ludy Daegu	f90	385402	461034	대구 중구
+Toasty Days	f70	554521	298483	서울 용산구
+Trattoria da Fabio	f90	288904	469414	경남 거제
+U DALLY	c50	550928	310538	서울 송파구
+U Dally	c50	435170	338763	대전 서구
+UH FLAT Signature Daegu	h80	387531	462769	대구 동구
+Uiam Dam Observatory	s60	583539	367735	강원 춘천
+Ulsan Jeongja Daege Chongpan	f60	361672	544901	울산 북구
+Unduk Dabang	f60	552578	299671	서울 용산구
+VIPS Daebang Branch	f90	551221	292575	서울 영등포구
+Vanga Dakgalbi Hongdae	f70	555667	292626	서울 마포구
+Viện da Banobagi	s90	550129	303637	서울 강남구
+Western BAR DAO	f90	499188	309034	경기 평택
+Yangsubaljeonhabu Dam	s60	602084	455416	
+Yangsubaljeonsangbu Dam	s70	601917	449639	
+Yeon Da 디저트 & 케이크	f40	353545	530210	울산 남구
+Yeontral Dabang	c70	556373	292345	서울 마포구
+Yoogane Dakgalbi	f60	514552	307039	경기 오산
+Yoogane Dakgalbi	f80	386991	459434	대구 중구
+Young & Daughters	c70	554788	295426	서울 마포구
+caffé Da Oh	c70	558416	300255	서울 종로구
+da Pitta	f73	548890	300703	서울 서초구
+da.hee	c50	324058	442220	경남 함안
+dacoffee2022	c70	549607	341258	경기 양평
+daegu	c69	386331	460401	대구 중구
+daegu	f50	386767	449293	대구 달서구
+daegu	f87	383998	456068	대구 대구
+daehan	f60	353467	532284	울산 남구
+daejoongso	f80	316083	516114	부산 해운대구
+daepyeongpuertea	m50	436340	344087	대전 대덕구
+daily brew coffee & roasters	c80	398264	268214	전북 군산
+daily flower	m40	356226	523118	울산 중구
+daiso	m70	537875	266261	인천 연수구
+daiso	m73	315664	514408	부산 해운대구
+daiso	m73	316298	515971	부산 해운대구
+dakbal	f50	555863	292305	서울 마포구
+dal.gomango	c70	548111	288384	서울 금천구
+dal.kkom	c50	435311	338058	대전 서구
+dal.komm	c50	551800	290537	서울 영등포구
+dal.komm	c62	551346	310383	서울 송파구
+dal.komm COFFEE	c50	556924	297976	서울 중구
+dal.komm COFFEE	c52	549539	313097	서울 송파구
+dal.komm COFFEE	c70	316143	288347	광주 서구
+dal.komm COFFEE	c72	547963	312541	서울 송파구
+dal.komm COFFEE 달콤커피	c60	385520	455964	대구 달서구
+dal.komm coffee	c60	564304	278862	경기 고양
+dal.komm coffee	c62	551510	306454	서울 강남구
+dalcu	f90	575629	486887	강원 강릉
+daldalsangja	m60	548416	312212	서울 송파구
+dalgona	f50	385465	522208	경북 경주
+dalsalt	f80	148442	240658	제주
+dami	f4x	573625	275286	경기 파주
+dancohol	f50	555592	297035	서울 중구
+danil seoul	c80	554296	304549	서울 성동구
+danzo	c80	559241	307680	서울 중랑구
+darkside	f70	538446	264309	인천 연수구
+darkssal	m50	309756	495788	부산 사하구
+darling harbour	c70	134577	221135	제주
+das ist PROBAT	c70	554719	291785	서울 마포구
+dasique cafe	c80	554361	305243	서울 성동구
+dawon	f70	513283	424297	충북 제천
+day none	c70	553730	308494	서울 광진구
+dayann	m60	577356	274290	경기 파주
+dayonestay	h80	432030	250871	충남 보령
+daystem 데이스템	c80	556716	299560	서울 중구
+jangin dakhalbi	f70	556450	298473	서울 중구
+milk dabang	c60	549858	304424	서울 강남구
+ฉันชื่อ Kim Dani	f50	564686	261332	경기 김포
+ㅋㅋDabang	c7x	548012	289543	서울 구로구
+경주 남산 미륵곡 석조여래좌상	s60	381166	523554	경북 경주
+괴산 미륵산성	s50	464601	381841	
+구파발 인공폭포	s50	563664	291930	서울 은평구
+금산사 미륵전	s90	372310	305395	전북 김제
+기청산식물원	s70	433812	532449	
+기청산식물원	s80	419601	533327	경북 포항
+꼬숩	f70	315591	506840	부산 부산진구
+꼬숩다	f70	556488	303398	서울 성동구
+꼬숩야들	f70	528879	311154	경기 용인
+꼬숩집	f80	561246	303346	서울 강북구
+다기야 dagiya	f50	322057	468333	경남 창원
+다님길 Danim gil	c60	562611	307850	서울 노원구
+다락 낙산성곽길 Darak	f70	557610	300837	서울 종로구
+다소유 Dasoyou	c80	552501	290531	서울 영등포구
+다이린 광안점 Dairin Gawnanlli	f50	315625	512124	부산 수영구
+다이소 Daiso	m70	388070	461155	대구 북구
+다팀 Da Tim	f70	547279	304173	서울 서초구
+다호정육 dahomeat	m60	322850	488899	경남 김해
+단색 Dansaek	c80	554850	291670	서울 마포구
+단테 Danté	f80	553496	296175	서울 용산구
+단편선 Danpyunsun	m70	445110	312372	충남 공주
+달담케이크 daldamcake	f72	279360	238901	전남 목포
+달담케이크 daldamcake	f72	280632	237313	전남 목포
+담양갤러리, Damyang Gallery	c80	328063	295853	담양
+담잔느 Dame-Jeanne	f80	317793	507848	부산 연제구
+대명콘텍 Dae Myung Contec	s80	520001	283064	경기 화성
+대산미술관 Daesanart	s80	329439	471102	경남 창원
+던모스 Dawn Moss	c70	562596	307571	서울 노원구
+데이그린나이트레드 day green night red	f80	537221	310772	경기 성남
+데이르카페 Dayre Cafe	c70	553041	290440	서울 영등포구
+데일리디 Daily D	f80	547368	304311	서울 서초구
+데일리연신내 Daily Yeonsinnae	c80	561751	291804	서울 은평구
+데일리일산 Daily Ilsan	c70	384048	396875	경기 고양
+데일리파이포스트 Daily Pie Post	f90	552657	296285	서울 용산구
+도너스데이 DONAS DAY	f70	529160	312637	경기 용인
+두껍다 회선생	f60	555256	309302	서울 광진구
+두껍다 회선생	f70	558997	300454	서울 성북구
+두껍다 회선생	f70	563123	301823	서울 강북구
+두껍다회선생	f60	551483	301598	서울 강남구
+두껍삼	f60	500044	311290	경기 평택
+두껍삼	f70	554291	294939	서울 마포구
+두껍삼	f72	549776	303176	서울 강남구
+두껍삼	f80	414368	431014	경북 구미
+두껍삼	f92	549360	302902	서울 강남구
+두껍삼 가산디지털단지역점	f90	548011	288179	서울 금천구
+두껍삼 명동직영점	f80	556451	299206	서울 중구
+두껍삼 성서점	f60	385454	450323	대구 달서구
+두껍집	f70	503998	305003	경기 평택
+두껍집	f70	520723	311205	경기 화성
+두껍집	f70	526001	304414	경기 수원
+디저트카페 Dal Dal Ee	c60	538935	308946	경기 성남
+로앙카페	c60	528240	301829	경기 수원
+르 마땅	c70	538456	296394	경기 안양
+모담산공원 인공폭포	s70	565064	267732	경기 김포
+모옥살	f70	310155	503490	부산 중구
+무성그린슈퍼	m50	399971	440034	경북 칠곡
+무성봉	s70	534533	290930	경기 군포
+무성서원	s90	360175	298392	전북 정읍
+무성식당	f50	327958	468819	경남 창원
+미륵대원사	s50	481862	409539	충북 충주
+미륵리석불입상	s70	482160	409515	충북 충주
+미륵미륵	h92	284306	442988	경남 통영
+미륵미륵	h92	285440	443301	경남 통영
+미륵바위	s60	608643	374017	강원 화천
+미륵사	s50	327443	504903	부산
+미륵사	s50	484125	401180	충북 충주
+미륵사	s80	293884	279932	나주
+미륵사	s80	479509	358521	충북 증평
+미륵사지석탑	s72	401173	303022	전북 익산
+미륵산	s52	519575	385275	원주
+미륵산	s62	518612	385306	원주
+미륵산 곰장어 & 장어	f60	316108	516198	부산 해운대구
+미륵산 돌담 한정식	f70	400510	304160	전북 익산
+미륵산 봉수대	s80	281058	441621	경남 통영
+미륵산 정상	s60	281025	441695	경남 통영
+미륵산 정상	s80	402525	303945	전북 익산
+미륵산순두부	f72	401167	302437	전북 익산
+미륵세계사	s70	482199	409466	충북 충주
+미륵암	s60	573241	310009	경기 의정부
+부평 플렉스	f80	549245	272564	인천 부평구
+솔랑커피	c70	565596	277205	경기 고양
+수봉공원 인공폭포	s50	546272	266592	인천 미추홀구
+시동순대	f70	569660	389224	강원 홍천
+신음동 두껍삼	f90	413443	411649	경북 김천
+신탄진 bistro DADI	f80	444801	343227	대전 대덕구
+안양예술공원 인공폭포	s70	541987	292734	경기 안양
+여름날 Summer Days	m60	566760	276724	경기 고양
+연희104고지 전적비	s70	556776	292627	서울 서대문구
+영국군 전적비	s70	594724	293343	경기 파주
+오, 카롱	c40	528480	301112	경기 수원
+오산 두껍삼	f40	514500	306899	경기 오산
+온솥	f50	386850	459957	대구 중구
+온솥	f70	150921	247528	제주 여수
+온향	f70	315886	512015	부산 수영구
+익산 미륵사지 석탑	s70	401241	303058	전북 익산
+인공위성	f70	557607	298946	서울 종로구
+인공위성	m50	128356	230074	제주 서귀포
+인사동 와인 레스토랑 갤러리 담 dam	f80	557349	298599	서울 종로구
+제주 할망	f70	546828	303921	서울 서초구
+제주달 Jeju Dahl	c70	124857	242673	제주 서귀포
+질문서점 인공위성	m80	549757	288663	서울 구로구
+철석갈매기	f70	396551	271898	전북 군산
+추랑	f80	559107	301525	서울 성북구
+충주 미륵대원지 석조귀부	s50	482230	409518	충북 충주
+카롱앤쥬	c70	529110	300204	경기 수원
+카페 DADA	c50	337446	471012	경남 밀양
+카페 그날의 분위기, mood of the day	c50	463729	348981	충북 청주
+카페 누 대구 cafe noo in daegu	c90	386918	458677	대구 중구
+카페, 담 cafe dam	f80	541916	268111	인천 연수구
+카페다원 Cafe Dawon	c80	514618	358473	경기 이천
+팔광포차	f70	539771	311109	경기 성남
+팔광호횟집	f50	644898	446088	강원 고성
+플렉스빌	f90	559165	305311	서울 동대문구
+플렉스짐 목포	s70	281191	238486	전남 목포
+화정천 인공폭포	s50	534899	281998	경기 안산
+황토현 전적지	s80	363318	282832	전북 정읍
+후카바 데비존스 Hookah bar davyjones	f80	549212	272559	인천 부평구
+히팅스튜디오	c60	554823	305299	서울 성동구

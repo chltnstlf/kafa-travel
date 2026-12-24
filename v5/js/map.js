@@ -61,7 +61,7 @@
     const m = new maplibregl.Map({ container, style: style(), dragRotate: false, pitchWithRotate: false, touchPitch: false, maxPitch: 0, renderWorldCopies: true, fadeDuration: 120, locale: words, attributionControl: false,
       localIdeographFontFamily: '"Pretendard Variable","Apple SD Gothic Neo","Malgun Gothic",sans-serif', ...opt });
     m.touchZoomRotate.disableRotation(); m.keyboard.disableRotation();
-    m.addControl(new maplibregl.AttributionControl({ compact: true }), 'bottom-left');
+    m.addControl(new maplibregl.AttributionControl({ compact: true, customAttribution: '가게 자료 <a href="https://overturemaps.org" target="_blank" rel="noopener">Overture Maps</a>' }), 'bottom-left');
     /* 작은 지도에서는 출처를 접어 둠. (i)를 누르면 펼쳐짐 */
     if (!App.wide.matches) m.once('idle', () => { const a = m.getContainer().querySelector('.maplibregl-ctrl-attrib'); a?.classList.remove('maplibregl-compact-show'); a?.removeAttribute('open'); });
     return m;
@@ -184,16 +184,20 @@
   };
 
   /* ---------- 위치 고르기 창: 핀은 가운데 고정, 지도를 움직임 ---------- */
-  App.pickPlace = ({ scope = 'domestic', from = null, title = '어디였나요?' }) => new Promise(done => {
+  App.pickPlace = ({ scope = 'domestic', from = null, bias = null, title = '어디였나요?' }) => new Promise(done => {
     let place = null, seq = 0, timer, moved = false, chosen = null;
     const out = h('p', { class: 'pick-now', 'aria-live': 'polite' }, '지도를 움직이거나 이름으로 찾아 주세요.');
     const ok = App.btn('여기로 정하기', () => d.close('ok'), 'main', 'check'); ok.disabled = true;
     const list = h('div', { class: 'pick-list' });
-    const q = h('input', { type: 'search', id: 'pick-q', placeholder: scope === 'domestic' ? '가게, 명소, 동네 이름' : '도시, 명소 이름', autocomplete: 'off', enterkeyhint: 'search', 'aria-label': '장소 이름으로 찾기' });
+    const q = h('input', { type: 'search', id: 'pick-q', oninput: () => typed(), onfocus: () => { if (!q.value.trim()) idle(); }, onpaste: e => { const t = e.clipboardData?.getData('text') || ''; if (App.places.isShared(t)) { e.preventDefault(); q.value = ''; bring(t); } }, placeholder: scope === 'domestic' ? '가게, 명소, 동네 이름' : '도시, 명소 이름', autocomplete: 'off', enterkeyhint: 'search', 'aria-label': '장소 이름으로 찾기' });
     const box = h('div', { class: 'pick-map' }), center = h('div', { class: 'pick-pin', 'aria-hidden': 'true' }); center.innerHTML = pinSvg(null, RED);
+    /* 지도 앱에서 고른 곳 가져오기: 공유 → 비행운(설치한 안드로이드), 또는 링크를 복사해 붙여넣기 */
+    const go2 = (text, link) => h('a', { class: 'btn ghost small', ...link }, text), paste = () => navigator.clipboard?.readText ? navigator.clipboard.readText().then(t => t.trim() ? bring(t) : App.toast('복사한 내용이 없어요. 지도 앱에서 링크를 먼저 복사해 주세요.'), () => { q.focus(); App.toast('검색 칸을 길게 눌러 붙여넣어 주세요.'); }) : (q.focus(), App.toast('검색 칸을 길게 눌러 붙여넣어 주세요.'));
+    const ways = h('div', { class: 'pick-ways' }, h('button', { type: 'button', class: 'link', 'aria-expanded': 'false', onclick: e => { const on = ways.classList.toggle('open'); e.currentTarget.setAttribute('aria-expanded', String(on)); if (on) list.replaceChildren(); } }, '네이버 지도, 구글 지도에서 가져오기'),
+      h('div', { class: 'pick-how' }, h('p', null, '지도 앱에서 장소를 열고 공유를 눌러 링크를 복사한 다음, 여기로 돌아와 붙여넣기를 눌러 주세요.'), h('div', { class: 'row wrap' }, go2('네이버 지도 열기', App.geo.naverFind(from?.name || '')), go2('구글 지도 열기', { href: 'https://www.google.com/maps', target: '_blank', rel: 'noopener' }), App.btn('붙여넣기', paste, 'main small'))));
     const d = h('dialog', { class: 'pick', 'aria-label': title },
       h('header', null, h('h2', { tabindex: -1, autofocus: true }, title), h('button', { type: 'button', class: 'round', 'aria-label': '닫기', onclick: () => d.close('') }, App.icon('x'))),
-      h('form', { class: 'searchbar', onsubmit: e => { e.preventDefault(); find(); } }, App.icon('search'), q, h('button', { type: 'submit', class: 'btn main small' }, '찾기')), list,
+      h('form', { class: 'searchbar', onsubmit: e => { e.preventDefault(); find(true); } }, App.icon('search'), q, h('button', { type: 'submit', class: 'btn main small' }, '찾기')), ways, list,
       h('div', { class: 'pick-area' }, box, center,
         h('button', { type: 'button', class: 'round here', 'aria-label': '지금 있는 곳으로', onclick: locate }, App.icon('here'))),
       h('footer', null, out, ok));
@@ -203,41 +207,66 @@
     let m;
     const say = p => {
       const block = App.blockedArea(p) || (p.military && { name: '군 시설' });
-      place = block ? null : p; ok.disabled = !place;
+      place = block ? null : p; ok.disabled = !place || taking > 0;
       out.replaceChildren(...(block ? [h('b', null, '이 위치는 올릴 수 없어요.'), h('small', null, `${block.name} 안이나 바로 옆이에요. 다른 곳을 골라 주세요.`)] : [h('b', null, p.name || p.area || '이름 없는 곳'), h('small', null, p.address || `${p.lat.toFixed(5)}, ${p.lng.toFixed(5)}`)]));
+    };
+    /* 이름과 좌표는 고른 그대로 두고 주소만 채움 */
+    const fill = async () => {
+      const keep = chosen, mine = ++seq; if (keep.address && keep.region) return say(chosen = { ...keep, poi: keep.poi ?? true });
+      ok.disabled = true; out.replaceChildren(h('b', null, keep.name), h('small', null, keep.area || '주소 찾는 중'));
+      const a = await App.geo.at(keep.lat, keep.lng).catch(() => null); if (mine !== seq) return;
+      say(chosen = { ...keep, poi: keep.poi ?? true, scope: a?.region ? a.scope : App.geo.inKorea(keep.lat, keep.lng) ? 'domestic' : 'overseas', region: a?.region || keep.region || keep.area?.split(' ')[0] || '', area: a?.area || keep.area || '', address: keep.address || a?.address || keep.area || '', military: a?.military });
     };
     const look = async () => {
       const c = m.getCenter(), mine = ++seq, z = m.getZoom();
       if (z < 9 && !chosen) { place = null; ok.disabled = true; out.textContent = '조금 더 확대해서 정확한 곳을 골라 주세요.'; return; }
-      if (chosen && App.km(chosen, { lat: c.lat, lng: c.lng }) < .012) return say(chosen);
+      if (chosen && App.km(chosen, { lat: c.lat, lng: c.lng }) < .012) return fill();
       chosen = null; ok.disabled = true; out.textContent = '주소 찾는 중';
       const at = { lat: +c.lat.toFixed(6), lng: +c.lng.toFixed(6) };
-      try { const p = await App.geo.at(at.lat, at.lng); if (mine === seq) { const n = z > 14.5 && near(m, at, 25)[0]; say({ ...p, ...(n && { name: n.name, poi: true }) }); } }
+      try { const p = await App.geo.at(at.lat, at.lng); if (mine === seq) { const n = z > 14.5 && [...near(m, at, 25), ...await App.places.near(at, 20).catch(() => [])].sort((a, b) => a.d - b.d)[0]; if (mine === seq) say({ ...p, ...(n && { name: n.name, poi: true, kind: n.kind }) }); } }
       catch { if (mine === seq) say({ ...at, name: '', area: '', region: '', address: '', scope: App.geo.inKorea(at.lat, at.lng) ? 'domestic' : 'overseas' }); }
     };
-    const go = (p, zoom = 16) => { chosen = p.name ? p : null; m ? m.jumpTo({ center: [p.lng, p.lat], zoom }) : say(p); list.replaceChildren(); };
-    async function find() {
-      const t = q.value.trim(); if (!t) return q.focus();
-      const xy = App.geo.fromText(t); if (xy) return go(xy);
-      if (/^https?:/.test(t)) return list.replaceChildren(h('p', null, '짧은 지도 링크는 읽을 수 없어요. 장소 이름으로 찾아 주세요.'));
-      list.replaceChildren(h('p', null, '찾는 중'));
+    const go = (p, zoom = 16) => { chosen = p.name ? p : null; if (m) { ok.disabled = true; m.jumpTo({ center: [p.lng, p.lat], zoom }); clearTimeout(timer); timer = setTimeout(look, 260); } else if (chosen) fill(); else say(p); list.replaceChildren(); };
+    /* 결과 한 줄: 종류 그림, 이름, 동네, 떨어진 거리 */
+    const ICON = { food: 'fork', cafe: 'cup', stay: 'bed', sight: 'mount' }, base = () => bias || (from?.lat != null ? from : null) || App.here || null;
+    const item = p => { const b = base(), km = b ? App.km(b, p) : Infinity; return h('button', { type: 'button', onclick: () => go(p) }, App.icon(ICON[p.kind] || 'pin'), h('span', null, h('b', null, p.name), h('small', null, p.address || p.area)), h('em', null, p.cadet ? '생도 추천' : km < 100 && km > .005 && App.dist(km))); };
+    const draw = (L, ...more) => { ways.classList.remove('open'); list.replaceChildren(...L.map(item), ...more); list.scrollTop = 0; };
+    let ask = 0, wait = 0, taking = 0;
+    /* 아무것도 안 적었을 때: 최근에 고른 곳, 사진이나 핀 가까이에 있는 곳 */
+    async function idle() {
+      const mine = ++ask, b = base(), old = App.places.recent(scope).slice(0, 3); if (old.length) draw(old);
+      const L = b && (bias || from) ? (await App.places.near(b, 150).catch(() => [])).filter(p => !old.some(o => o.name === p.name)).slice(0, 5) : []; if (mine === ask && !q.value.trim() && L.length) draw([...L, ...old]);
+    }
+    function typed() { clearTimeout(wait); const t = q.value.trim(); if (t.length < 2) { ask++; list.replaceChildren(); if (!t) idle(); return; } wait = setTimeout(() => find(false), 220); }
+    /* 지도 앱에서 복사해 온 글이나 링크 */
+    async function bring(t) {
+      clearTimeout(wait); const mine = taking = ++ask; ok.disabled = true; /* 찾는 동안 앞에 고른 곳으로 정해지지 않게 */ ways.classList.remove('open'); list.replaceChildren(h('p', null, '가져온 곳을 찾는 중'));
+      const p = await App.places.bring(t).catch(e => { console.warn('bring', e); return {}; }); if (taking === mine) { taking = 0; ok.disabled = !place; } if (mine !== ask) return;
+      if (p.lat != null) { go(p, 17); App.toast(p.exact ? '지도 앱에서 고른 곳을 가져왔어요.' : '주소로 찾았어요. 핀이 맞는지 봐 주세요.'); return; }
+      if (p.name) { q.value = p.name; return find(true); } list.replaceChildren(h('p', null, '이 내용에서는 위치를 못 찾았어요. 장소 이름으로 찾아 주세요.'));
+    }
+    async function find(deep) {
+      clearTimeout(wait); const t = q.value.trim(), mine = ++ask; if (!t) return q.focus();
+      const xy = App.geo.fromText(t); if (xy && !App.places.isShared(t)) return go(xy); if (App.places.isShared(t)) return bring(t);
+      if (deep) { q.blur(); list.replaceChildren(h('p', null, '찾는 중')); }
+      const wider = h('button', { type: 'button', class: 'wider', onclick: () => find(true) }, App.icon('search'), h('span', null, `‘${t}’ 더 넓게 찾기`));
       try {
-        const r = await App.geo.search(t, scope);
-        list.replaceChildren(...(r.length ? r.map(p => h('button', { type: 'button', onclick: () => go(p) }, App.icon('pin'), h('span', null, h('b', null, p.name), h('small', null, p.address))))
-          : [h('p', null, `‘${t}’을(를) 못 찾았어요. 동네 이름으로 찾은 다음 지도를 움직여 맞춰 주세요.`)]));
-      } catch (e) { console.error(e); list.replaceChildren(h('p', null, '장소 찾기 서버가 잠깐 쉬고 있어요. 지도를 직접 움직여 골라 주세요.')); }
+        const r = await App.places.find(t, { scope, bias: base(), deep, onmore: L => { if (mine === ask && (L.length || !deep)) draw(L, ...(deep ? [] : [wider])); } }), less = r.less && h('p', null, `‘${t}’은(는) 못 찾아서 ‘${r.less}’(으)로 찾았어요.`); if (mine !== ask) return;
+        if (!deep) return draw(r, wider);
+        if (r.length) { draw(r); if (less) list.prepend(less); } else list.replaceChildren(h('p', null, `‘${t}’을(를) 못 찾았어요. 위의 ‘네이버 지도, 구글 지도에서 가져오기’를 쓰거나, 동네 이름으로 찾은 다음 지도를 움직여 맞춰 주세요.`));
+      } catch (e) { if (mine !== ask) return; console.warn(e); list.replaceChildren(h('p', null, '장소 찾기 서버가 잠깐 쉬고 있어요. 지도를 직접 움직여 골라 주세요.')); }
     }
     function locate() {
-      if (!navigator.geolocation) return App.toast('이 브라우저는 현재 위치를 지원하지 않아요.');
-      navigator.geolocation.getCurrentPosition(p => go({ lat: p.coords.latitude, lng: p.coords.longitude }, 16.5), () => App.toast('현재 위치를 켜야 쓸 수 있어요. 브라우저 설정에서 위치를 허용해 주세요.'), { enableHighAccuracy: true, timeout: 9000 });
+      App.toast('현재 위치를 찾는 중'); App.locateFine().then(p => { if (!d.isConnected) return; go({ lat: p.lat, lng: p.lng }, p.err > 200 ? 15 : 17); App.toast(p.err > 60 ? `오차가 약 ${App.dist(p.err / 1000)}예요. 지도를 움직여 맞춰 주세요.` : '지금 있는 곳이에요.'); }, App.fail);
     }
     App.load(LIB).then(() => {
       if (!d.isConnected) return; m = make(box, chosen ? { center: [chosen.lng, chosen.lat], zoom: 16 } : start);
       m.on('movestart', () => center.classList.add('up'));
       m.on('moveend', () => { center.classList.remove('up'); clearTimeout(timer); timer = setTimeout(look, 260); });
-      m.on('load', () => { if (from) { chosen = from.name ? from : null; look(); } });
+      m.on('load', () => { if (chosen) return look(); if (from) { chosen = from.name ? from : null; look(); } });
     }).catch(e => { console.error(e); center.hidden = true; if (!place) out.textContent = '여기서는 지도를 그릴 수 없어요. 이름으로 찾아 주세요.'; });
-    if (App.wide.matches && !from) q.focus();
-    d.addEventListener('close', () => { clearTimeout(timer); seq++; m?.remove(); d.remove(); done(d.returnValue === 'ok' && place ? { ...place, geo: 'pin' } : null); });
+    if (App.wide.matches && !from) q.focus(); else if (from?.ask) idle(); /* 사진 위치가 아니라고 했을 때: 그 둘레의 가게를 바로 보여 줌 */
+    d.addEventListener('close', () => { clearTimeout(timer); seq++; m?.remove(); d.remove(); if (d.returnValue !== 'ok' || !place) return done(null); const { type, trust, sure, echo, key, d: away, cadet, exact, ask: asked, prior, err, ...p } = place; App.places.remember(p); done({ ...p, geo: 'pin' }); });
+    if (App.brought) { const t = App.brought; App.brought = ''; bring(t); }
   });
 })();

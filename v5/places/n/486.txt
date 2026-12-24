@@ -1,0 +1,167 @@
+2001 OUTLET	m70	554087	312581	서울 강동구
+BBQ Outpost	f70	592041	305878	경기 동두천
+BIFF Outdoor Movie Theater	s50	317107	512730	부산 해운대구
+Bar Out Of Time	f70	556578	299265	서울 중구
+BrewDog Itaewon Outpost	s80	553487	299690	서울 용산구
+Busan Premium Outlets	m50	332357	523594	부산
+Cafe In Our Time	c70	384593	521401	경북 경주
+Chaek Out Books	m80	436926	333712	대전 유성구
+Chilling out	f60	544403	270535	인천 남동구
+Cote Ouest	f80	129785	224392	제주
+DAY OUT	c70	316332	411686	경남 진주
+Daejeon Hyundai Premium Outlet	m90	442386	339873	대전 유성구
+Day Out	f70	536281	310618	경기 성남
+Forest Outings	c70	542014	265269	인천 연수구
+Forest Outings	c80	566557	281331	경기 고양
+Hang Out	f9x	557353	299033	서울 종로구
+Hour Passion Outlet Namyangju	s80	561590	315267	경기 남양주
+Hour Passion Outlet Siheung	s90	537927	273659	경기 시흥
+Hyundai City Outlet	m80	547748	288913	서울 금천구
+In and out	m70	547197	262440	인천 중구
+In&out	f70	551971	302049	서울 강남구
+LF Outlet	m70	548899	312163	서울 송파구
+LOTTE Premium Outlets	m90	522530	312180	경기 용인
+Lotte Premium Outlets	m80	319193	521339	부산 해운대구
+Lotte Yicheon Outlet 롯데이천아울렛	m70	524280	339928	경기 이천
+MODA Outlet	m80	383610	449139	대구 달서구
+NC Outlet Gyeongsan Branch	m90	382176	473147	경북 경산
+Newcore Outlet	m90	323453	464222	경남 창원
+Newcore Outlet Bucheon	m80	550449	275713	경기 부천
+OU Korean Cuisine Yeonnam	f90	555825	292011	서울 마포구
+OUDO	f90	554537	304995	서울 성동구
+OUL	f99	557057	297524	서울 종로구
+OUR BAKERY	f72	554249	301648	서울 성동구
+OUR Bakery	c72	553929	309309	서울 광진구
+OUR Bakery	f70	554527	322555	경기 하남
+OUR Bakery	f72	553000	296418	서울 용산구
+OUR Bakery	f73	552084	302153	서울 강남구
+OUR HERTZ	c70	549318	301798	서울 서초구
+OURHOME University Club	f50	550644	295900	서울 동작구
+OUTDOOR KITCHEN 아웃도어키친	f70	569424	275543	경기 고양
+OUTDOOR POOL	s70	277792	385403	경남 남해
+OUVRIR BAKERY	f70	556356	299218	서울 중구
+Ola LOTTE Premium Outlet Uiwang	f40	537582	300951	경기 의왕
+One Our	c70	543008	299091	경기 과천
+Oublier AirBnb	f70	555253	296520	서울 중구
+Oud Lune	c70	435594	335140	대전 유성구
+Oude	c90	554411	306192	서울 성동구
+Oui Bakery	c80	539102	308116	경기 성남
+Oui Cafe	c70	529352	338318	경기 이천
+Oui Coffee	c70	382450	310304	전북 전주
+Ouimomoment	m70	554360	307224	서울 광진구
+Ounew	c80	556333	302181	서울 중구
+Our	f79	555820	297392	서울 중구
+Our Bakery	c72	556874	297178	서울 중구
+Our Bakery	f72	557448	298376	서울 종로구
+Our Bakery	f80	448335	326354	세종 연기
+Our Bakery	f82	551267	304279	서울 강남구
+Our Bakery 용리단길점	f70	553034	297039	서울 용산구
+Our Coffer	c80	550343	302631	서울 강남구
+Our Commune	f60	553966	299069	서울 용산구
+Our Livingroom	c70	556063	308281	서울 광진구
+Our Onz	c70	556871	293121	서울 서대문구
+Ourhour	c70	551483	301598	서울 강남구
+Ourjubilee	f80	554705	301927	서울 성동구
+Oursblanc	f70	551822	304549	서울 강남구
+Ourwave	f80	557725	304880	서울 동대문구
+Out Chicken Bucheon Hyundai Branch	f80	550328	276360	경기 부천
+Out Of All	m50	561740	319132	경기 남양주
+Outback Steakhouse	f50	297189	352241	전남 순천
+Outback Steakhouse	f60	544999	270162	인천 남동구
+Outback Steakhouse	f70	288067	462110	경남 거제
+Outback Steakhouse	f70	317945	293036	광주 북구
+Outback Steakhouse	f70	397606	273835	전북 군산
+Outback Steakhouse	f70	435208	337830	대전 서구
+Outback Steakhouse	f70	435611	334231	대전 유성구
+Outback Steakhouse	f70	531799	283289	경기 안산
+Outback Steakhouse	f70	538987	294989	경기 안양
+Outback Steakhouse	f70	541865	288287	경기 광명
+Outback Steakhouse	f70	549869	285950	서울 구로구
+Outback Steakhouse	f80	288931	462118	경남 거제
+Outback Steakhouse	f80	315940	288350	광주 서구
+Outback Steakhouse	f80	514652	307344	경기 오산
+Outback Steakhouse	f80	532500	310829	경기 용인
+Outback Steakhouse	f80	538780	312479	경기 성남
+Outback Steakhouse	f80	544588	270194	인천 남동구
+Outback Steakhouse	f80	555913	293886	서울 마포구
+Outback Steakhouse	f90	148557	247836	제주 서귀포
+Outback Steakhouse	f90	280992	246571	전남 무안
+Outback Steakhouse	f90	316035	516189	부산 해운대구
+Outback Steakhouse	f90	321895	467509	경남 창원
+Outback Steakhouse	f90	384978	453768	대구 달서구
+Outback Steakhouse	f90	401796	536057	경북 포항
+Outback Steakhouse	f90	479818	310175	충남 천안
+Outback Steakhouse	f90	499163	308530	경기 평택
+Outback Steakhouse	f90	520481	306903	경기 화성
+Outback Steakhouse	f90	525513	307391	경기 수원
+Outback Steakhouse	f90	526727	299963	경기 수원
+Outback Steakhouse	f90	538099	265661	인천 연수구
+Outback Steakhouse	f90	547762	288921	서울 금천구
+Outback Steakhouse	f90	548402	278265	경기 부천
+Outback Steakhouse	f90	559883	278587	경기 김포
+Outback Steakhouse	f90	563918	291718	서울 은평구
+Outback Steakhouse	f90	565501	306117	서울 노원구
+Outback Steakhouse	f90	575303	307153	경기 의정부
+Outback Steakhouse	f90	576919	269624	경기 파주
+Outback Steakhouse Coex	f90	551171	305871	서울 강남구
+Outback Steakhouse Jamsil	f90	550791	310525	서울 송파구
+Outback Steakhouse Seomyeon	f80	315295	505958	부산 부산진구
+Outback Steakhouse Yangsan	f80	333903	502740	경남 양산
+Outback Steakhouse 아웃백스테이크하우스	f70	387783	462840	대구 동구
+Outdak	f80	315579	506188	부산 부산진구
+Outdark	f40	323624	486763	경남 김해
+Outdark	f70	549291	272527	인천 부평구
+Outdark	f70	561963	291845	서울 은평구
+Outdark	f70	565686	277029	경기 고양
+Outdark	f80	527602	304420	경기 수원
+Outdark	f92	555833	294481	서울 마포구
+Outdark Chicken, Gwangan Branch	f90	315453	511842	부산 수영구
+Outdark Hongdae	f90	555004	292187	서울 마포구
+Outdoor Main Pool	s50	319820	522890	부산
+Outdoor kitchen	f50	541998	292812	경기 안양
+Outlanders	f80	552538	287328	서울 양천구
+Outlet Bar 비어퐁당	f80	553082	296783	서울 용산구
+Outoftime.seongsu	f70	554399	305441	서울 성동구
+Outputbusan	s80	315639	505975	부산 부산진구
+Outstand	c80	318370	406985	경남 진주
+Ouver	f72	553323	298980	서울 용산구
+Ouvert	c72	555948	292638	서울 마포구
+Ouvert Coffee Bar Seochon	c70	557648	296903	서울 종로구
+Ouvert Seoul	c70	555211	291872	서울 마포구
+Ouvert Seoul	c70	555735	300906	서울 중구
+Ouya Espresso Bar	c70	122162	225072	제주 서귀포
+Pouring Out	c90	556726	292811	서울 마포구
+Puff Out	c90	554136	305851	서울 성동구
+Sculpstore Outlet	m70	554037	300792	서울 용산구
+Shiheung Premium Outlets	m90	537924	273615	경기 시흥
+Snack Outlet	f70	555785	292471	서울 마포구
+Spill Out	f72	556176	292485	서울 마포구
+Spill Out . Pizza Bar	f90	556174	292486	서울 마포구
+T-CUP by look our tea	f60	551334	305981	서울 강남구
+Take Out 죽&비빔밥	f80	535169	312315	경기 성남
+Wine Outlet 라빈	m60	560251	282672	경기 고양
+ou	m50	550207	302568	서울 강남구
+our	c95	519143	306673	경기 화성
+our.deep.crave	c50	407931	540667	경북 포항
+ourcampos	h60	556044	377463	경기 양평
+ourkuku	c70	556331	301627	서울 중구
+ours blanc	f70	554145	296230	서울 용산구
+out of office	f60	522506	312161	경기 용인
+outofthebrew	c50	150452	254024	제주 서귀포
+樂天outlate	m70	571964	269312	경기 파주
+驪洲outlet	m7x	524258	361259	경기 여주
+별관 Outhouse	s90	555720	290498	서울 마포구
+아워올드밀 our old mill	f70	434104	470081	서울 강남구
+아워즈 OURS	f80	555841	293310	서울 마포구
+연어 Our House	f60	142554	239584	제주
+예닮	f90	459255	465031	대전 북구
+예닮곳간	f70	575367	489967	강원 강릉
+예닮만나펜션	h60	551375	252584	인천 중구
+예닮맛고을	f90	554555	286131	서울 강서구
+예닮상회	f70	563534	335519	경기 남양주
+우토포스 Ou Topos	c90	549447	298666	서울 서초구
+우프하우스 Ouef Haus	m70	560832	337746	경기 양평
+집 밖으로	h70	560031	360751	경기 양평
+짚풀촌	h60	253123	258365	
+행아웃 Hang Out	f52	431346	338108	대전 서구
+행아웃 Hang Out	f52	431427	337901	대전 서구

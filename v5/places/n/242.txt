@@ -1,0 +1,137 @@
+BEFS Gymnastics	s80	320603	506954	부산 동래구
+Bakso Bejo Korea Gyeongju	f70	384191	521528	경북 경주
+Blueboat Hostel Gyeongju	h80	384299	521743	경북 경주
+Bomun Lake Gyeongju S.korea	s70	384453	528596	경북 경주
+Bomun Lake, Gyeongju	s80	384327	518444	경북 경주
+Cafe Gyeol	c90	557193	298347	서울 종로구
+Chong Gye Plaza	m70	556824	299592	서울 중구
+Coffee Temple Gyeongju	c70	384082	521668	경북 경주
+Commodore Hotel Gyeongju	h90	384468	528506	경북 경주
+Concorde Hotel Gyeongju	h70	384547	528426	경북 경주
+Daemyung Resort Gyeongju 慶州大明度假村	h82	384450	528556	경북 경주
+Daemyung Resort Gyeongju 慶州大明度假村	h92	384675	528141	경북 경주
+Dee Gym	h70	386933	454914	대구 서구
+Fitness Gym승	s60	310015	499491	부산 사하구
+Flashback Gyerim	s70	384451	529000	경북 경주
+Gangnam Gyoza	f70	551159	305920	서울 강남구
+Gyebangsan	s70	572824	446552	
+Gyejoksan Mountain Red Clay Trail	s80	440555	344295	대전 대덕구
+Gyemyeongbong	s60	329001	507362	부산 금정구
+Gyemyeongsan	s60	601111	396388	
+Gyemyeongsan	s62	498461	398061	충북 충주
+Gyemyeongsan	s62	499000	397701	충북 충주
+Gyeojadong 831	f50	323103	508506	부산 금정구
+Gyeolisikdang	s70	386349	459699	대구 중구
+GyeongGi Cultural Foundation	s70	526588	303690	경기 수원
+Gyeongbok Palace, Seoul	s50	551740	290421	서울 영등포구
+Gyeongbokgung	s74	557586	297984	서울 종로구
+Gyeongbokgung Station	t80	557606	297330	서울 종로구
+Gyeongcheon Aein 2237	f90	550596	305256	서울 강남구
+Gyeongchun Line Forest Park	s70	562397	309070	서울 노원구
+Gyeongdong Galbi	f70	557740	303800	서울 동대문구
+Gyeonggi	s72	550000	325000	서울
+Gyeonggi	s72	550008	323188	경기 하남
+Gyeonggi Ceramic Museum	s90	527553	342368	경기 이천
+Gyeonggi Children's Museum	s70	526744	310988	경기 용인
+Gyeonggi Creation-Center	s60	402116	367866	서울 강남구
+Gyeonggido Ilsan South Korea	h70	571350	279196	경기 고양
+Gyeonggijeon Shrine	s70	381533	314980	전북 전주
+Gyeonghoeru	s60	558021	297534	서울 종로구
+Gyeonghuigung Palace	s70	557123	296817	서울 종로구
+Gyeongju Bonghwangmansion	h70	384153	521227	경북 경주
+Gyeongju Guest House	h50	384232	521763	경북 경주
+Gyeongju Happy Village Syeobul	h90	383677	521168	경북 경주
+Gyeongju Historic Areas	s70	378889	522666	경북 경주
+Gyeongju Hostel	h80	384025	520458	경북 경주
+Gyeongju Kids & Family Hotel	h70	378398	532854	경북 경주
+Gyeongju National Museum	s80	381354	519830	경북 경주
+Gyeongju National Park	s60	386750	522250	경북 경주
+Gyeongju Park Tourist Hotel	h90	383900	520441	경북 경주
+Gyeongju Park-ga Gukbap	f60	315588	505851	부산 부산진구
+Gyeongju Restaurant Tiger Katsu	f70	383774	520936	경북 경주
+Gyeongju SHIHYO Hotel	h70	384042	520301	경북 경주
+Gyeongju Teddy Bear Museum	s70	385184	527694	경북 경주
+Gyeongju Utopia	h50	384209	521755	경북 경주
+Gyeongju World Amusement Park	s80	383664	528217	경북 경주
+Gyeongju 慶州 SouthKorea	f70	384439	528571	경북 경주
+Gyeongjujang Inn	h70	384136	521540	경북 경주
+Gyeonglidalg	f50	553924	298762	서울 용산구
+Gyeongnam Art Gallery	m50	557419	298489	서울 종로구
+Gyeongnyonggwan	s70	528177	301311	경기 수원
+Gyeongpo Aquarium	s80	579085	490614	강원 강릉
+Gyeongpo Beach	s72	580041	491276	강원 강릉
+Gyeongpo Lake, Gyeongpo Beach	s80	579231	489678	강원 강릉
+Gyeongpo Provincial Park	s50	578725	489387	강원 강릉
+Gyeongsang Brulee	c70	386777	460636	대구 중구
+Gyeongsang-gamyeong Park	s80	387220	459222	대구 중구
+Gyeongseong Chicken	f70	556995	297541	서울 종로구
+Gyeongseong Jumak 1929 Suyu Branch	f50	563895	302425	서울 강북구
+Gyerim Forest	s60	383485	522076	경북 경주
+Gyerim Guesthouse	h70	555985	298579	서울 중구
+Gyeryong Station	t70	427271	326565	충남 계룡
+Gyeryongsan	s70	287131	460801	경남 거제
+Gyeryongsan	s70	434333	320612	충남 공주
+Gyeyeolsa	f80	559287	296561	서울 종로구
+Gym Club Seoul	f90	553344	299575	서울 용산구
+Gym Kitchen	f70	315390	506240	부산 부산진구
+Gyochon Village	s70	382984	521479	경북 경주
+Gyodae Icheungjip	f70	557129	297497	서울 종로구
+Gyodong Art Museum	s70	381549	315112	전북 전주
+Gyodong Sssambap	f80	383325	521066	경북 경주
+Gyodong Tteokgalbi	f80	381535	315231	전북 전주
+Gyodongdhourn	f90	381407	315089	전북 전주
+Gyoha Winsle County	s50	571965	271761	경기 파주
+Gyoungju Bird Park	s60	384049	521529	경북 경주
+Gyoza	f63	556253	298561	서울 중구
+Gyoza Bar	f40	553898	298869	서울 용산구
+Gyro Snack	s70	550903	310056	서울 송파구
+Gyro Swing	s40	550826	309972	서울 송파구
+Gyuban	f70	480081	254443	서울 강남구
+Gyukatsu-Omosiroi	f70	550231	302703	서울 강남구
+Gyulhanga 귤한가	c70	138827	226273	제주
+Gyumin Sushi	f70	524706	304296	경기 수원
+Gyungju	s70	386057	526838	경북 경주
+HERO GYM	s70	528240	301801	경기 수원
+Haeundae Gyeongdong Jade	s50	315880	515257	부산 해운대구
+Hanok 24 Guesthouse Gyeongbokgung	h90	557853	297023	서울 종로구
+Hanwha Resort Gyeongju	h80	385984	527023	경북 경주
+Hilton Gyeongju	h70	388150	524081	경북 경주
+Hilton Gyeongju	h90	384003	528594	경북 경주
+Honest gym	s80	523610	320100	경기 용인
+Hwa Gye Sa international seon	s60	558223	288570	서울 마포구
+Jungle Gym	f70	435078	337424	대전 서구
+Kensington Resort Gyeongju Bomun	h80	386072	526838	경북 경주
+Lahan Select Gyeongju	h90	385038	527714	경북 경주
+McDonald's Gyeongju Hwangnam DT	f90	383888	520495	경북 경주
+Myeongdong Gyoja	s60	553904	299702	서울 용산구
+NC Outlet Gyeongsan Branch	m90	382176	473147	경북 경산
+Nga Tun Gyi Bar & Barbecue	f80	549213	272219	인천 부평구
+Olympic Weightlifting Gymnasium	s50	551673	312502	서울 송파구
+Poong Gyung Hotel	h60	124491	255343	제주 서귀포
+SUM Guesthouse Gyeongju	h80	384695	521571	경북 경주
+Seaside GYM CrossFit	s80	317960	507600	부산 해운대구
+Seongnam, Gyeonggi, South Korea	h60	544507	314901	경기 성남
+Seoul Gypsy	f70	553587	300049	서울 용산구
+Seoul Gypsy Fermenteria Seochon	f80	558164	297114	서울 종로구
+Shabuchon by Gyebaekjib	f70	551182	305926	서울 강남구
+Sono Calm Gyeongju	h70	384670	528165	경북 경주
+Sunday gyodong 썬데이교동	f70	387120	460018	대구 중구
+Swiss Rosen Hotel Gyeongyu	h70	384044	529261	경북 경주
+Tomb of Queen Jindeok, Gyeongju	s60	388683	520171	경북 경주
+V 모텔	h50	309753	502680	부산 중구
+WOW Gyeongju	c82	384090	521667	경북 경주
+WOW Gyeongju	c82	384716	521618	경북 경주
+Zoeckler Gym Field	s80	496165	303945	경기 평택
+original mma gym	s70	483933	312972	충남 천안
+경복궁- Gyeongbokgung Palace	s80	555664	297224	서울 중구
+교자와 홍대점 Gyozawa Hongdae	f60	552597	289702	서울 영등포구
+교자와 홍대점 Gyozawa Hongdae	f60	556890	297701	서울 중구
+더클래식 500 Gym	s70	553811	307044	서울 광진구
+마음 gym	s70	548514	272018	인천 부평구
+메꿀다이어트 GYM	s80	520343	312298	경기 화성
+삼익 커피 Bori Gyeong	f70	482057	313180	충남 천안
+송계옥 교대점 Song.Gye.ok Gyodae	f90	549163	301199	서울 서초구
+송정 가연장 미역국정찬 부산본점 Busan GYJ	f90	318102	519947	부산 해운대구
+이잌 Gye Dong	f80	557917	298650	서울 종로구
+잊으리	f70	551638	303374	서울 강남구
+잼짐 GEM GYM	s90	550099	301167	서울 서초구

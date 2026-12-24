@@ -1,0 +1,3 @@
+Geollyeongsan	s50	399083	451916
+Myeongbongsan	s70	397416	452778
+동락갤러리	s80	399683	453071

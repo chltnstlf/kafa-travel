@@ -29,7 +29,22 @@
 
 지도는 국내 글이 네이버 지도, 해외 글이 구글 지도로 이어집니다(`v5/js/geo.js`). 국내 길찾기는 휴대폰에서는 네이버 지도 앱, 컴퓨터에서는 카카오맵으로 열립니다. 사이트 안에 네이버 지도를 직접 띄우려면 네이버 클라우드의 Maps 키가 필요하고, 아직 넣지 않았습니다.
 
-안드로이드에서 사이트를 홈 화면에 설치하면 갤러리의 **공유 → 비행운**으로 사진을 바로 보낼 수 있습니다. 받는 일은 `sw.js`가 하고, 버전 폴더와 상관없이 하나만 씁니다. 새 버전 폴더를 만들 때는 `manifest.webmanifest`의 `share_target`을 그대로 옮기면 됩니다.
+안드로이드에서 사이트를 홈 화면에 설치하면 갤러리의 **공유 → 비행운**으로 사진을 바로 보낼 수 있습니다. 받는 일은 `sw.js`가 하고, 버전 폴더와 상관없이 하나만 씁니다. 새 버전 폴더를 만들 때는 `manifest.webmanifest`의 `share_target`을 그대로 옮기면 됩니다. 네이버 지도와 구글 지도에서도 같은 방법으로 고른 장소를 보낼 수 있습니다. 전에 설치한 앱에는 크롬이 며칠 안에 저절로 반영하고, 지웠다가 다시 설치하면 바로 됩니다.
+
+## 장소 찾기
+
+| 차례 | 무엇 | 어디에 |
+|---|---|---|
+| 1 | 생도가 올린 곳 | 사이트 안 |
+| 2 | 가게와 명소 28만 곳 | `v5/places/` (작은 조각으로 나눠 두고 찾을 때 필요한 것만 받음) |
+| 3 | 열린 지도 | Photon(적는 동안), Nominatim(**찾기**를 눌렀을 때). 둘 다 여럿이 쓰는 무료 서버라 1, 2에 없을 때만 물음 |
+| 4 | 네이버 지도, 구글 지도에서 고른 곳 | 공유하거나 링크를 붙여넣음. 짧은 링크는 `worker.js`의 `link`가 풀어 줌 |
+
+2026년 12월 24일에 잰 것: 유명한 곳과 주소 30개를 찾았을 때 첫 결과가 맞은 것이 22개에서 26개로 늘었습니다. 청주, 대전, 강릉의 OpenStreetMap 가게 899곳 가운데 31%가 우리 자료에 있고, 자리 차이는 절반이 12m 안입니다. 없는 가게는 4번으로 가져오면 됩니다.
+
+카카오, 네이버, 구글의 검색 서비스는 쓰지 않습니다. 받은 이름과 좌표를 글에 저장해 두는 것을 막거나 기간을 정해 두었기 때문입니다.
+
+가게 자료는 달마다 새로 나옵니다. 고치려면 `pip install duckdb` 다음에 `python tools/places.py 2026-12-16.0`처럼 새 날짜를 넣어 돌립니다.
 
 2026년 12월 23일에 1~4번을 마쳤습니다. 서버 주소는 `https://kafa-travel.cf-local.workers.dev`이고, 열었을 때 `"invite":true`가 보이면 입장 코드까지 들어간 것입니다. 저장소가 서울에 있어서 서버도 서울 가까이에서 돌게 했습니다.
 
@@ -127,5 +142,5 @@ where p.id = '글 번호';
 
 ## 가져다 쓴 것
 
-지도 [OpenFreeMap](https://openfreemap.org)과 [OpenStreetMap](https://www.openstreetmap.org/copyright), 장소 찾기 [Nominatim](https://nominatim.org)과 [Photon](https://photon.komoot.io), 글꼴 Pretendard(`v1`, `v2`는 Gaegu도 사용), 그림 Nano Banana 3(안티그래비티, 제미나이).
+지도 [OpenFreeMap](https://openfreemap.org)과 [OpenStreetMap](https://www.openstreetmap.org/copyright), 장소 찾기 [Nominatim](https://nominatim.org)과 [Photon](https://photon.komoot.io), 가게 자료 [Overture Maps](https://overturemaps.org)(조건은 `v5/places/LICENSE.txt`), 글꼴 Pretendard(`v1`, `v2`는 Gaegu도 사용), 그림 Nano Banana 3(안티그래비티, 제미나이).
 프로그램 MapLibre GL(BSD-3), exifr(MIT), heic-to(LGPL-3.0), supabase-js(MIT).

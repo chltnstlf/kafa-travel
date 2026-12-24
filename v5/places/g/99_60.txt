@@ -1,0 +1,165 @@
+292lu	f70	497030	304086
+2YU	c90	496103	304608
+Again BBQ	f70	495963	304865
+Alice Restaurant Filipino Cuisine	f80	495932	304342
+Angry Crab	f70	495889	304427
+Anjeong Rodeo Street	s70	495929	304305
+Anjeong-ri	s72	496000	304501
+Anjeong-ri	s72	497592	303960
+Arati Indian Restaurant Humphreys	f90	495961	304372
+BHC치킨 안정	f80	496070	304602
+Back Porch	f80	495894	304434
+Bake Town	c70	496602	304717
+Bear Paw Sports Pub and Grill	f90	495858	304374
+Bglz	f70	497088	304067
+Biltong Box and Deli	f60	496137	304520
+Boiling Crab	f60	495820	304396
+Bone SOUP	f50	496066	304872
+Braai Republic Pyeongtaek	f90	496000	304460
+Bravo	f70	496134	304919
+Brix Pizzeria	f80	495935	304306
+Brownstone Humphreys	s80	496445	304822
+Bruxie Humphreys	f50	496088	304350
+Bun-D 헬시 푸드	f60	496300	300932
+Cafe Louis	c80	495889	304629
+CaffÉ Pascucci	c90	496194	304771
+Camp Humphrey's PX Food court	f80	495216	303765
+Camp Humphreys Commissary	m80	496418	300236
+Capitolium	s82	496180	304764
+Capitolium-Humphries Shared-House	h70	496188	304784
+Chaihnang Chinese Restaurant	f90	495851	304582
+Changnae Shrimp Farm	m70	498245	302406
+Chicken on a Stick	f60	496006	304477
+Coco Salsa	f83	496055	304535
+Coco Salsa	f83	497467	303768
+Coco's Curry	f90	496206	304793
+Cocosalsa01	f70	496514	304919
+Coffee Bay	c60	495790	304541
+Coffeeville	c90	495891	304405
+Crown Club	f90	496043	304503
+Crystal Bar	f90	496068	304491
+DewDrop Coffee	c90	496385	304743
+Do-Re Korean Restaurant	f80	495439	304974
+Dongchang-Ri Village Rest Area	s70	497201	303420
+Dr. Yoo Chinese	f70	495807	304526
+Dr. Yoo's Chinese Kitchen	f70	497057	304153
+Eastern Pines Village	h80	497143	303607
+Eathai	f90	495857	304387
+Eight Ball Bar and Grill	f80	495925	304451
+Eldora Restaurant	f90	496435	304907
+Ephphatha	f90	496084	304589
+Family Theater	s60	496459	300085
+Flightline Tap Room	f80	495769	304294
+Flying Geckos	f60	497063	304079
+Four Nerd Cafe	c70	497366	303844
+Gingerbread House	s70	496219	304334
+Gombag-I	f50	496240	304153
+Good Kebab	f80	495916	304346
+Guacamole	f90	496071	304337
+Hanla Katusa Snack Bar	f70	496744	303410
+Hobby shop&Electric scooter shop	m60	495942	304318
+Hotel Joy	h80	496056	304792
+IMP Lounge	f82	497400	303082
+IMP Lounge	f82	498144	304617
+Istanbul Kebab Turkish Restaurant	f80	496039	304508
+JANZ Medical Supply	m80	496490	300016
+JIGWANSEOGA	c70	496164	304507
+JJ's American Diner	f90	496038	304358
+Jay's Computer & Hobby Shop	m90	495988	304314
+Joayo	f50	496742	300601
+Juicy Burger and Fries	f60	495943	304353
+Katsuya Base Chow Hall	f70	496056	303912
+Kim's Cook	f70	496068	304438
+King Hamburger	f90	495896	304362
+Korean Frying	f60	496025	304540
+La Cucina Italiana	f90	495851	304392
+La Salud	f9x	496212	304217
+Le pain	f80	496614	304792
+Loft 33	f90	496060	304607
+Louis' Pizza Pub	f80	495929	304373
+MG 도너케밥	f90	495928	304361
+MVP Restaurant	f80	496599	303246
+Mars Burger Co	f70	496011	304554
+NARU Korean Restaurant	f60	497579	303613
+Naan Curry Restaurant and BBQ	f80	495947	304418
+Naeri Camping Grounds	h70	497533	303284
+Naeri Culture Park	s70	497483	303057
+Northern Luzon	f80	496115	304525
+NōM BeEr Co	f70	496086	304620
+O'lounge Humphreys	f50	496034	304495
+OMG FARM Market	f80	496435	304823
+Ocean floor	f90	497373	304269
+Over The Rice	f50	495933	304359
+Paik’s Coffee	c70	496104	304636
+Paks Mall	m70	495832	304462
+Pande Batang	f50	495874	301142
+Pinoy Bar and Grill	f60	496001	304318
+Popeyes Louisiana Kitchen	f70	496489	300022
+Provider Grill DFAC	c50	496450	303918
+Pub 210	f90	496045	304471
+Que Rico	f80	496104	304644
+Quiznos Humphreys	f70	496811	300338
+Red Onion	f90	495873	304410
+Resolver	f90	497346	303419
+Restaurant Savory	f80	497337	303867
+Royal Hotel	h60	496024	304575
+Sam's BBQ	f70	495960	304524
+Sam's Sushi	f80	496063	304327
+Sharon Flower Farm	m70	498234	302496
+Snow Pea	f70	496187	304764
+Sododuk	f90	497417	303902
+Splish & Splash	s60	495773	304227
+Suji's Grill	f90	496021	304510
+Tacoma Teriyaki	f70	495980	304380
+Takoma	f50	495961	304349
+Taste Of Thailand	f90	495939	304340
+Texas Roadhouse camp Humphreys	f92	496373	300520
+Texas Roadhouse camp Humphreys	f92	496534	300180
+The BIG BITE	f70	496327	304456
+The Block Bar	f70	496140	304524
+The Cottage	c90	496004	304816
+The Original Pancake House	f70	495143	303010
+The Wall	f80	496052	304489
+Three Stooges Bar	f80	496128	304580
+Tiny Sweets	f80	496178	304414
+Ttobongee Chicken	f80	496597	304813
+UJ Smokehouse Pyeongtaek	f90	495913	304234
+Unofficial: AWOL	f80	495988	304346
+Venezia Bakery	f70	496138	304705
+Verve Coffee	c70	497554	303674
+Western Pub 2nd	f80	495882	304387
+Wichcraft	f90	495949	304352
+Zoeckler Gym Field	s80	496165	303945
+bigcarrotmarket	m70	497073	304137
+epic	f7x	496025	304497
+the W Tavern Club	f70	497229	303757
+구이가평택안정점	f80	496204	304852
+농성	s80	496530	304440
+두레 식당 Doure Restaurant	f80	496061	304340
+라카사	f90	495989	304343
+로엠커피	c50	496102	304612
+메가MGC커피	c90	495995	304456
+모티마할	f90	495587	304726
+바토스	f70	495928	304553
+스모크타운	f90	496563	304693
+안정리커피	c80	495797	304787
+여포꾸이꾸이	f80	496149	304464
+유박사칼국수	f90	497087	304070
+이집고기	f70	497173	304067
+이태원한신공인중개사사무소	f70	495915	304676
+정진원 커피볶는집	c70	496044	304835
+참맛있는 돈가스 Cutlet	f70	496135	304588
+창내리묵집	f60	498926	302856
+천안댁	f70	496133	304585
+춘천댁닭갈비	f90	496287	304421
+코다리네	f50	496948	304118
+코코이찌방야	f70	496201	304801
+파파이스	f70	496738	303297
+파파이스	f70	498410	302155
+팽성민속5일장	m70	496128	304657
+팽성생활사박물관	s60	496062	304728
+퍼핀	f70	495909	304324
+푸른바다왕새우	f70	498428	302419
+화화	f50	496049	304838
+회전화화	f70	496020	304803
+희망식당	f70	496124	304506

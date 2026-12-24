@@ -1,0 +1,321 @@
+22 FOOD TRUCK PIAZZA	f70	552580	292819	서울 영등포구
+3D tricks art museum	s50	147069	248772	제주 서귀포
+40 tredentrap	s70	310389	503452	부산 중구
+4242샌드위치	f70	323700	508489	부산 금정구
+4242온다	h60	518718	447279	강원 영월
+427 크래프트 스튜디오	m80	529087	338261	경기 이천
+428 레스토랑 앤 루프탑 바	f70	551083	304691	서울 강남구
+42Street	c60	550608	311014	서울 송파구
+42casualdining	f90	547743	304559	서울 강남구
+42factory	f70	554997	297835	서울 용산구
+96 BUN'Z Travelers Lodge	h80	556475	300976	서울 중구
+AMERICAN TRAILER	c70	552533	292562	서울 영등포구
+Acorn Tree	c60	580718	290747	경기 파주
+Alice&Trunk	h90	148544	249306	제주 청주
+Allibaba Treasure	f70	436287	335152	대전 유성구
+American Trailer	c70	546374	243288	인천 중구
+American Trailer	c70	551309	310375	서울 송파구
+American Tray	f90	549395	272392	인천 부평구
+Antica Trattoria	f72	548184	300597	서울 서초구
+Antica trattoria 안티카 트라토리아	f80	548154	300590	서울 서초구
+Apple Tree Gift & Thrift Shop	m80	383555	458927	대구 남구
+Ash Tree Brewery	f80	553787	308448	서울 광진구
+Banga Traditional Restaurant	f90	553595	299995	서울 용산구
+Banker's Club By Banyan Tree	f90	556498	298545	서울 중구
+Banyan tree cub & spa seoul	h90	555009	300043	서울 중구
+Bar 420	f90	556855	298906	서울 중구
+Bean Tree 20025	f50	558707	302988	서울 성북구
+Been Tree	c70	557330	297372	서울 종로구
+Bermuda Triangle	f70	553496	299270	서울 용산구
+Big Bird Food truck Zone	f70	528762	303751	경기 수원
+Blue Train	f80	566952	276052	경기 고양
+BoA Travel House	h90	555904	292837	서울 마포구
+Brooklyn Food Trailer	f70	556379	301722	서울 중구
+Bukchon Traditional Crafts Center	s90	558243	298596	서울 종로구
+Cafe Coffee Tree Wood	c50	273251	371993	전남 여수
+Cafe DEL TREN	c70	551393	294302	서울 동작구
+Cafe DEL TREN	c70	556125	300723	서울 중구
+Cafe TRI	c70	550948	313295	서울 송파구
+Cafe Travel	c90	557997	300647	서울 종로구
+Cafe Tree In Blue	c80	351250	485830	경남 밀양
+Cafe Tree Plus	c60	555123	312742	서울 강동구
+Cafe Triniti Black 카페 트리니티 블랙	c80	547773	288093	서울 금천구
+Cafe Trip Or Treat	c70	555618	292774	서울 마포구
+Cafe treez	c60	383700	475169	경북 경산
+Cafe,happy tree	c70	433682	337865	대전 서구
+Caffe Tramonto	c90	563436	237498	인천
+Caffe Urban Trees	c90	544325	270379	인천 남동구
+Cha Tra Mue	c70	562668	285819	경기 고양
+Coffee Tree	c70	529674	297014	경기 수원
+Coffee Tree & more	c40	545248	267959	인천 미추홀구
+Cozy Tree Hotel	h70	314816	506184	부산 부산진구
+Dalmagodo Trail	s80	237213	256491	
+Daniels Tribe	c90	315445	511497	부산 수영구
+Dee True Kitchen	f80	147636	254025	제주
+Diễm Trang Quán	f50	377734	472639	경북 경산
+Dongjin Trading	c70	571670	483100	강원 강릉
+Double Trouble Gangnam	f60	550338	302653	서울 강남구
+Elm Tree Guesthouse	h60	556147	297853	서울 중구
+Emart Traders	m70	554576	322360	경기 하남
+Eoseungsaengak Trail	s60	139658	248910	제주
+F45 Training Dalseo	s70	387030	459100	대구 중구
+F45 Training Gagyeong	s80	463729	348981	충북 청주
+F45 Training Jamsil	s50	551752	308932	서울 송파구
+F45 Training Sangnam	s80	321930	457330	경남 창원
+F45 Training Uijeongbu Station	s70	573810	303400	경기 의정부
+F45 Training Yeongtong	s80	559360	313139	경기 구리
+F45 Training Yeouido	s80	556011	285579	서울 강서구
+F45 Training Yeouido	s90	552120	292880	서울 영등포구
+FAIR TRADE CAFE	c70	556510	298451	서울 중구
+Food Truck@당정	f70	534894	295481	경기 군포
+Gallery @ Banyan Tree Club & Spa	s70	555067	300115	서울 중구
+Gate 42	c70	352631	525027	울산 남구
+Ginger and Treacle	f90	567103	277716	경기 고양
+Ginkgo Tree Guesthouse	h50	381314	315181	전북 전주
+Giving Tree	c70	556940	297512	서울 종로구
+Glass Train	f40	555282	290643	서울 마포구
+Golden Tree Cafe	c70	575511	353910	경기 가평
+Gyejoksan Mountain Red Clay Trail	s80	440555	344295	대전 대덕구
+Haeundae Traditional Market	s90	316145	516227	부산 해운대구
+Hallim Tropical Garden	s70	139017	223813	제주
+Han River Trump World 3 Apartments	s70	552306	296291	서울 용산구
+Hey Traveler Cafe	c80	540157	263999	인천 연수구
+Hilltop Treasure	h70	553842	301368	서울 강남구
+HotDog Truck & Coffee	f50	557915	298516	서울 종로구
+Hotel Tree	h60	555759	294251	서울 마포구
+Hotel TreeShade	h60	556540	300584	서울 중구
+Ihwasu Traditional Yukgaejang	f70	521084	309206	경기 화성
+Imperial Treasure	f90	543735	245657	인천 중구
+Incheon Airport Transit Hotel	h72	544721	244828	인천 중구
+Incheon Airport Transit Hotel	h72	545062	245425	인천 중구
+Island Tree	h50	124394	233602	제주 서귀포
+Jeju Tropical Hallim Park	s60	124879	256058	제주 서귀포
+Kith Treats Seoul	f80	554176	305705	서울 성동구
+Korea Traditional Bibimbap 문화체험관	f50	562085	289383	경기 고양
+Korea Traditional Culture Centre	f80	544900	244914	인천 중구
+Korean Traditional Culture Center	s70	545059	245207	인천 중구
+Korean Traditional Tofu Restaurant	f70	556474	297632	서울 중구
+La Tree Hotel	h90	551582	301820	서울 강남구
+La Trobe 151	c70	530214	309872	경기 용인
+La Trouville	f70	550261	300356	서울 서초구
+Lemon Tree Guesthouse 2	h80	122185	225269	제주 서귀포
+Lotte Trevi Plaza	m70	316906	513128	부산 해운대구
+MX global trade	h60	555629	293041	서울 마포구
+Ma Non Troppo	f70	554708	304323	서울 성동구
+Maple Tree Coffee	c70	535057	310573	경기 성남
+Maple Tree House	f90	553505	299391	서울 용산구
+Maple Tree House	f90	558684	298196	서울 종로구
+Maremma Trattoria	f80	553724	300006	서울 용산구
+Mochi Tree	f70	548575	310409	서울 송파구
+Mori N @ Banyan Tree Club & Spa	f70	555012	300204	서울 중구
+Namsan Pine Trail	s70	554525	299507	서울 용산구
+Namsan Trapalace Apartment	s70	555378	297594	서울 중구
+Nha Trang	f70	555875	294248	서울 마포구
+Nine Tree By Parnas Seoul Insadong	h70	557455	298312	서울 종로구
+Nine Tree Hotel Dongdaemun	h90	556663	300300	서울 중구
+Nine Tree Hotel Lounge 11th Floor	h50	557000	298614	서울 중구
+Nine Tree Hotel Myeongdong	h90	556153	298598	서울 중구
+Nine Tree Premier Hotel Insadong	h90	557458	298349	서울 종로구
+Nine Tree by Parnas Seoul Pangyo	h70	541304	309812	경기 성남
+Northeast Asia Trade Tower	s70	538917	264388	인천 연수구
+Old tree	c50	435941	363193	충남 옥천
+Olle trail	s60	130024	218402	제주 서귀포
+One's Tricking Center	c70	566587	306653	서울 노원구
+Orange Tree Hotel & Cafe	h90	151246	252434	제주 서귀포
+Oryukdo Haeparang Trail	s60	310144	512290	부산 남구
+Palm Tree	c90	564136	267963	경기 김포
+Patio 42	f80	552317	302729	서울 강남구
+Pine Tree Avenue	m70	552486	292570	서울 영등포구
+Pine tree beach Guest house	h60	577446	493948	강원 강릉
+Pumpkin Train	c70	555356	296964	서울 용산구
+Pyeongtaek Train Station!	t70	499010	308590	경기 평택
+Ramen Truck	f70	556505	307047	서울 동대문구
+Ramen Truck Lab	f80	554748	292261	서울 마포구
+Retro Cafe Trader	c70	548563	301886	서울 서초구
+Roasting House COFFEE TREE	c70	553206	302712	서울 강남구
+Rodem Tree	c70	529796	296874	경기 수원
+Rolling Tribe	c70	528861	309920	경기 용인
+Sea&Tree	c90	331261	526147	부산
+Seoul Student Housing 42share	h60	554675	293960	서울 마포구
+Seoul Trail	s60	546822	294627	서울 관악구
+Seoul Truck 서울트럭	f50	553190	291418	서울 영등포구
+Shade Tree	f70	551993	296973	서울 용산구
+Snoopy's Food Truck	f70	144533	278036	제주
+Soul Train	f80	553507	299218	서울 용산구
+Square and Triangle	m70	559044	306207	서울 동대문구
+THE 100 FOOD TRUCK	f70	554733	298412	서울 용산구
+TRACK3	c80	554045	321310	경기 하남
+TRAF	c70	575746	489108	강원 강릉
+TRAY712	f60	133693	226767	제주
+TRC	f90	555614	292780	서울 마포구
+TREEZ	c70	540740	307586	경기 성남
+TRINI Coffee	c70	567475	278746	경기 고양
+TRIPLE C	c70	560451	304199	서울 성북구
+TRIT	c70	552582	296790	서울 용산구
+TRIVIEW	c70	557494	303936	서울 동대문구
+TROMBA COFFEE	c70	551561	304301	서울 강남구
+TROPICAL FISH IN ARCTIC	c70	554914	305436	서울 성동구
+TRUEUS COFFEE	c70	554369	305823	서울 성동구
+TRVR	f92	553824	299341	서울 용산구
+TRYGROUND	s70	552287	289586	서울 영등포구
+Thanh Truc Food	f70	550067	266989	인천 서구
+The Travel Light	m70	320351	346362	전남 구례
+The Tree House	f50	551122	305645	서울 강남구
+The Triny Hotel	h90	523745	318113	경기 용인
+The Truffle Bakery	f70	553510	300052	서울 용산구
+Tongbok Traditional Market	m60	499719	308397	경기 평택
+Traders Cafe	c70	519388	309724	경기 화성
+Traders Cafe	f70	556097	282511	서울 강서구
+Tradgard Coffee	c50	548603	303413	서울 서초구
+Traditional Liqour Gallery 전통주갤러리	s70	557843	298593	서울 종로구
+Traditional Park	s70	520529	305318	경기 화성
+Tradiup By The Designers	h70	557314	298835	서울 종로구
+Traffic	f70	552734	303853	서울 강남구
+Trafford	c62	317793	507848	부산 부산진구
+Trafford	f82	315901	506631	부산 부산진구
+Traga	f92	550345	303484	서울 강남구
+Train Burger	f70	550658	306059	서울 강남구
+Tramonto	c70	279699	458330	거제
+Tramonto	c70	326933	501925	부산 북구
+Trampoline Cafe- hellobangbang	c50	352334	543151	울산 동구
+Tram트램	f80	587263	370781	강원 춘천
+Tranchoir	c70	535855	311675	경기 성남
+Transfer Lounge	f80	546535	243238	인천 중구
+Tratar	f90	558560	303069	서울 성북구
+Tratoria felice	f90	318833	282948	광주 광산구
+Trattoria Conme	f60	550490	310822	서울 송파구
+Trattoria Fresca	f60	557143	293470	서울 서대문구
+Trattoria Il Phenomenon	f70	448638	330359	세종 연기
+Trattoria Moro	f90	551069	305080	서울 강남구
+Trattoria Romagna	f80	529782	304562	경기 수원
+Trattoria Romagna 뜨라또리아 로마냐	f90	549775	299445	서울 서초구
+Trattoria Sown	f50	539737	264922	인천 연수구
+Trattoria Vini e Olii	f50	532124	311042	경기 용인
+Trattoria da Fabio	f90	288904	469414	경남 거제
+TraveLight	h80	315468	505825	부산 부산진구
+Travel Break Coffee	c90	459746	233739	충남 태안
+Travel Lounge	s70	433044	343005	대전 동구
+Travel Maker	f90	555984	292421	서울 마포구
+Travel Mate 트래블메이트	m70	546771	243427	인천 중구
+Travel cafe & pub	c90	575729	487067	강원 강릉
+Traveler's A	h70	556838	299896	서울 중구
+Traveler21go	h50	557692	298034	서울 종로구
+Travelers Planet Hostel	h70	555922	292078	서울 마포구
+Travelodge Dongdaemun	h90	556642	300202	서울 중구
+Travelodge Myeongdong City Hall	h90	556321	297807	서울 중구
+Travelodge Myeongdong Euljiro	h90	556661	298926	서울 중구
+Travelodge Myeongdong Namsan	h80	556254	299061	서울 중구
+Travelrabbit24	f50	560335	439446	강원 횡성
+Travertine Coffee	c70	538194	265767	인천 연수구
+Travertine Coffee	c90	552486	296207	서울 용산구
+Travertine Segment	c70	550870	305984	서울 강남구
+Tre Stelle	c70	550751	306063	서울 강남구
+Treasures	c72	315574	506715	부산 부산진구
+Treasures 부산 전포	c50	315574	506715	부산 부산진구
+Treats	c90	550734	280939	경기 부천
+Trebol coffee brewers	c80	556383	319501	경기 하남
+Tree Farm	c90	398556	462043	대구 동구
+Treeanon	f90	552037	304469	서울 강남구
+Treeanon	f90	567081	274807	경기 고양
+Treehouse Itaewon	h70	553538	299115	서울 용산구
+Treever	c50	551498	329663	경기 남양주
+Treff	c80	553810	298882	서울 용산구
+Trekkers Bean	c60	518603	381736	
+Tremor Coffeeworks	m80	555489	292800	서울 마포구
+Trench Town	f60	553222	299449	서울 용산구
+Trend By Me	m50	553650	299995	서울 용산구
+Trendhunt	f70	553830	298978	서울 용산구
+Tres Bon	f70	314610	511347	부산 수영구
+Tressed	f70	550977	308472	서울 송파구
+Tretar	c80	553248	314137	서울 강동구
+Tretar	f90	552202	302071	서울 강남구
+Tretar Coffee	c90	576245	246571	인천
+Trevi	f80	439995	339745	대전 유성구
+Trevia	c70	398905	271024	전북 군산
+Trevier	f80	355072	526089	울산 남구
+Trey Lorenz. cafe G12	c50	550497	300108	서울 서초구
+Tria Hotel	h90	550261	303948	서울 강남구
+Triangel Guesthouse	h80	555644	293037	서울 마포구
+Trianon	f80	540420	312688	경기 성남
+Triassic	f72	481441	310312	충남 천안
+Triassic	f82	480374	310939	충남 천안
+Tribe	c70	555361	292258	서울 마포구
+Tribe record bar	f80	317503	291495	광주 북구
+Tribowl	s60	539415	263476	인천 연수구
+Trick Eye Museum	s60	310161	503371	부산 중구
+Trickeye Museum 트릭아이뮤지엄	s90	555354	292197	서울 마포구
+Trig coffee bar	c50	520693	306079	경기 화성
+Trinione Pool	s70	550017	298840	서울 서초구
+Trinity Restaurant	f70	316892	513026	부산 해운대구
+Trinity bistro	f70	434640	340099	대전 서구
+Trinity hotel	h90	315319	505592	부산 부산진구
+Trio	f70	555332	300379	서울 중구
+Trip Asia 트립아시아	f50	525859	301598	경기 수원
+Tripin	c70	384981	316182	전북 전주
+Tripin	c70	479411	310448	충남 천안
+Tripitaka Koreana Depository	s70	380172	409873	경남 합천
+Triple A Coffee	c70	552326	304896	서울 강남구
+Triple Bagel	f90	555214	291916	서울 마포구
+Triple2	c70	516837	306210	경기 오산
+Tripons	f60	345393	507464	경남 양산
+Tripstay Myeongdong	h70	556599	299315	서울 중구
+Trivium I 트리비움	m50	557133	299711	서울 종로구
+Troop Theater	s70	497279	299481	서울 마포구
+Tropical Hideaway Hotel	h80	120935	229147	제주 서귀포
+Troubles	c70	552309	302258	서울 강남구
+Troy	f90	553400	299417	서울 용산구
+Troycoffee 범서중앙점	c80	358090	525048	울산 중구
+Tru	f80	432308	341812	대전 중구
+Truedan	c70	556140	299480	서울 중구
+Truegem korea	m50	535228	310555	경기 성남
+Truffle di Alba	f52	553408	300839	서울 용산구
+Truffle di Alba	f82	553417	300287	서울 용산구
+Truly Baker	f70	548005	304288	서울 강남구
+Truman Lodge	h70	493979	299036	경기 평택
+Trunk Room	c70	555535	290913	서울 마포구
+Trvr Cafe Sinsa	c80	552267	302548	서울 강남구
+Trésor	f70	309310	503280	부산 중구
+VASKIT 423	c60	548389	304537	서울 강남구
+Vaunce Trampoline Park	f90	550243	301131	서울 서초구
+Vaunce Trampoline 잠실	s50	551567	309899	서울 송파구
+WE TRUST Coffee	c80	548477	289905	서울 구로구
+We Trust	c80	567182	274834	경기 고양
+We Trust Coffee	c70	554147	295028	서울 마포구
+Wolmi Traditional Park	s70	547214	261960	인천 중구
+Yeongsil Trail	s80	134590	249532	서귀포
+del tren	c70	557160	273615	인천 계양구
+track9	m70	382123	309672	전북 전주
+tranquilojeju	s70	142132	228069	제주
+trattoria rialto	f90	552319	304655	서울 강남구
+treeb	f7x	516957	305913	경기 오산
+treelikeswater	m50	556499	299424	서울 중구
+trekkers	c82	516031	380134	강원 원주
+trevicoffeeroasters	f90	554895	307069	서울 광진구
+trid	f90	552668	304167	서울 강남구
+trieste.eso	c50	315227	506722	부산 부산진구
+tros	s6x	389788	461486	대구 대구
+ÊTRE BAKE HOUSE	f70	554332	305347	서울 성동구
+게이트 42	c90	352630	525027	울산 남구
+그레이트리 grey tree	c80	554050	299603	서울 용산구
+대나무 베트남쌀국수 Quán Tre- Cơ sở 2	f90	544066	266929	인천 미추홀구
+더 버거샵 424	f70	556671	291690	서울 마포구
+두에시스 Trattoria Duesis	f90	575501	489855	강원 강릉
+뜨라또리아소띠 trattoriasotti	f80	550272	299831	서울 서초구
+뜨라또리아소띠 trattoriasotti	f80	552649	304090	서울 강남구
+라온트리-Raon Tree	c90	547428	279876	경기 부천
+세종전통시장-Sejong traditional market	m80	459290	329201	세종 청주
+아트와떵 à trois temps	f90	556334	292737	서울 마포구
+앞발뒷발	f60	408944	538766	경북 포항
+앨리스 42	c80	549255	257677	인천 중구
+여행카페 보야져스 Travel Cafe	c70	315224	286483	광주 서구
+외빅짐Korean Traditional BBQ	f80	556177	298632	서울 중구
+용문 트로께 Yongmun Troquet	f70	553823	295895	서울 용산구
+유정역 City Train Station	t60	581675	371468	강원 춘천
+카페 429-1 지내리	c80	589913	373188	강원 춘천
+카페 429-1 지내리	c80	594728	373358	강원 춘천
+커피트레인 Coffee Train	c80	531732	294428	경기 의왕
+키브 42번지	f80	525077	298529	경기 수원
+트래블카페 샬레 Travel Cafe Chalet	c80	555681	292423	서울 마포구
+티비에이 Try better again	c80	321723	457969	경남 창원
+파티오 42	f50	555833	283764	서울 강서구
+파티오 42 합정역점	f50	555105	291362	서울 마포구

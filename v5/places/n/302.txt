@@ -1,0 +1,11 @@
+I Wanna Chicken	f50	555712	292806	서울 마포구
+I will	c70	567075	275047	경기 고양
+IWAWA	s50	465080	347987	충북 청주
+IWC Schaffhausen Boutique	f80	437544	338201	대전 유성구
+IWLT	c80	383379	462455	대구 수성구
+IWLT Seoul	c70	555308	308469	서울 광진구
+Iwalu	f80	564004	266542	경기 김포
+Iwell Hotel	h60	148570	248779	제주 청주
+K9 Myeongdong Hotel	h70	556190	298691	서울 중구
+iwasaboy	s80	555849	290369	서울 마포구
+숯굽는마을	f60	581286	290561	경기 파주

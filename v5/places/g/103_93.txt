@@ -1,0 +1,4 @@
+K-GuestHouse Premium Busan station	h70	516032	467188
+Paet-chae	s70	518611	467083
+Yomizan	s50	518640	465745
+미평종합사회복지관	s70	516032	467188

@@ -1,0 +1,575 @@
+22 FOOD TRUCK PIAZZA	f70	552580	292819	서울 영등포구
+79 Founyard	c70	549072	301391	서울 서초구
+ACCN Grocery for Gwangju Migrants	m50	318046	291310	광주 북구
+AK Food Street	f70	526735	300013	경기 수원
+Acro Seoul Forest	s80	554441	304389	서울 성동구
+Ak Foodhall	m70	526623	300075	경기 수원
+Al madina halal food &restaurant	f82	576110	277499	경기 파주
+Al madina halal food &restaurant	f82	576542	277470	경기 파주
+Alice Forest	c90	533795	317706	경기 용인
+All For Kids	s70	498501	345467	충북 음성
+Ansan Local Food Market	m70	531946	281976	경기 안산
+Around Follie	h80	141499	283585	제주 서귀포
+Art Fore	m70	539368	263232	인천 연수구
+Art for Life	f80	559495	296947	서울 종로구
+Au Fond du Bois	c90	375255	461822	대구
+B.K. Thai food	f70	578168	284486	경기 파주
+Bamboo Forest, GeoJe Island	s70	296781	465043	경남 거제
+Bank of Korea Fountain	s70	556141	298101	서울 중구
+Bar Foresta	f50	552690	303843	서울 강남구
+Beer for Geeks	f50	553926	298762	서울 용산구
+Berg Seoul Forest	c70	554698	304370	서울 성동구
+Big Bird Food truck Zone	f70	528762	303751	경기 수원
+Blackstone Belle Foret	h80	484523	358347	충북 증평
+Body&soul Forest	s60	588965	336697	경기 가평
+Bonda Vinci Museum Seoul Forest	s60	554569	304288	서울 성동구
+Bongja food	f70	556215	303217	서울 성동구
+Bridge Food Market	f90	538393	285541	경기 시흥
+Brooklyn Food Trailer	f70	556379	301722	서울 중구
+Bycdol Happy Food	f90	553593	299996	서울 용산구
+C Four	c70	540315	272417	인천 남동구
+C Four	c70	552922	287542	서울 양천구
+C Four Cafe	c70	505575	277797	경기 화성
+CAFE H132	c70	563352	302275	서울 강북구
+CJ FOODWORLD	f70	544884	245210	인천 중구
+CJ FOODWORLD	f70	551138	305868	서울 강남구
+CJ Foodworld	f70	556366	300312	서울 중구
+Cafe Foluite	c80	556962	298537	서울 중구
+Cafe Fond	c80	383155	474627	경북 경산
+Cafe Foret	c7x	550340	271877	인천 부평구
+Cafe Foyer	c70	553363	299431	서울 용산구
+Cafe folk	c60	551483	301598	서울 강남구
+Cafe folk	c70	561097	291605	서울 은평구
+Cafe forest,971	c80	314940	291106	광주 남구
+Caffe Foresta	c40	559073	305504	서울 동대문구
+Café Forêt	c90	307836	374022	경남 하동
+Camp Humphrey's PX Food court	f80	495216	303765	경기 평택
+Centro di sci di fondo di Alpensia	s70	566429	468529	강원 평창
+Champlus+ food&shopping	f50	548792	253634	인천 중구
+Cheese Forest	f80	554104	304935	서울 성동구
+City Air Tower Food Street	f70	550982	305915	서울 강남구
+Cj Foodworld	f60	551215	309697	서울 송파구
+Club h1	s70	520741	484409	강원 정선
+Come For Coffee	c90	563490	302811	서울 강북구
+Confections By Four Seasons	f90	557069	297540	서울 종로구
+DOD CAFE by Fruiterie Forest	f70	318952	520396	부산 해운대구
+Dark Forest	s70	529157	320063	경기 용인
+Day For Record	c80	554901	291792	서울 마포구
+Dining Forest	f70	311748	488923	부산 강서구
+Doux Foret	c80	151854	250005	제주 서귀포
+EID Halal Korean Food	f90	553323	299638	서울 용산구
+East Forest	f90	149589	289883	제주
+FONFO	c50	550156	304261	서울 강남구
+FOOD CAFE	f80	315445	505560	부산 부산진구
+FOODSQUAE	f70	563384	291682	서울 은평구
+FOREON LOUNGE	f70	552731	313876	서울 강동구
+FOREST	c78	554681	304073	서울 성동구
+FOREVE HOUSE	c70	552387	303123	서울 강남구
+FORGET ME NOT SWEETS	f70	554287	300353	서울 용산구
+FORTNUM & MASON	c70	556063	298122	서울 중구
+FOTO Seongbuk	c60	559088	301714	서울 성북구
+FOTO Studio Winebar	f80	554044	299422	서울 용산구
+FOUR B	f72	552882	296868	서울 용산구
+FOUR B	f72	555745	292391	서울 마포구
+FOURB	c70	556617	315826	서울 강동구
+FOURB 강남	f90	550295	300440	서울 서초구
+FOURB 대전	c70	437519	338240	대전 유성구
+FOURB 여의도	f70	552420	292929	서울 영등포구
+FOURB 제주	c80	124065	229479	제주 서귀포
+FOURB 포비	f90	552865	296408	서울 용산구
+FOURB 포비	f92	556772	298855	서울 중구
+FOURBASIC	f70	555187	291112	서울 마포구
+FOUREST	c50	357225	531355	울산 중구
+FOX Bar	f70	589165	305466	경기 동두천
+FOX단란주점	f50	556142	297801	서울 중구
+FOY	f72	528032	299815	경기 수원
+Fantasy Forest	s80	551023	309904	서울 송파구
+Floor for Fiction	c50	557973	298223	서울 종로구
+Flower Atelier Foret	c50	313695	510267	부산 남구
+FoFt Coffee	c90	551843	291418	서울 영등포구
+Focabello	f70	554546	294704	서울 마포구
+Focaccia Della Strada	f70	553125	297094	서울 용산구
+Focal Point	c90	555411	296880	서울 중구
+Focapo	f90	558738	301557	서울 성북구
+Focus on now	c80	526402	294447	경기 수원
+Fofos	f7x	309780	500868	부산 사하구
+Fog Coffee	c80	549077	272224	인천 부평구
+Fogata	f70	516691	310515	경기 화성
+Foggy Forest	f70	555166	292287	서울 마포구
+Fogogrillsteak	f70	526442	303097	경기 수원
+Fol Coffee Bar	c90	319158	510461	부산 동래구
+Folder 광복점	c90	309943	503039	부산 중구
+Folki	c90	557646	296877	서울 종로구
+Fond	c80	555611	291412	서울 마포구
+Fondue Bakery	f80	546480	271423	인천 남동구
+Fontana Beach Hotel	h90	279648	243245	전남 목포
+Food & Culture Korea	f80	558373	297032	서울 종로구
+Food Avenue	f72	556465	298167	서울 중구
+Food Avenue	f9x	315689	505625	부산 부산진구
+Food Cafe	f60	546138	287958	서울 금천구
+Food Cafe	f70	535931	311951	경기 성남
+Food Cafe 김밥천국	f73	551817	302137	서울 강남구
+Food Cafe 김밥천국	f74	549832	303455	서울 강남구
+Food Cafe 김밥천국	f74	552511	305042	서울 강남구
+Food Cafe 김밥천국	f93	552278	305675	서울 강남구
+Food Café Kimbap Cheonguk	f70	556978	298738	서울 중구
+Food Court	f53	550977	299290	서울 서초구
+Food Court	f60	556440	298130	서울 중구
+Food Court	f70	400155	441689	경북 칠곡
+Food Court	f70	492368	291754	경기 평택
+Food Court	f72	552435	297762	서울 용산구
+Food Court Area	f50	538208	266740	인천 연수구
+Food Does Matter	f72	551483	301598	서울 서초구
+Food Does Matter	f82	549624	299737	서울 서초구
+Food Exchange	f90	553177	296310	서울 용산구
+Food Exchange	f90	556630	300452	서울 중구
+Food For You	f70	546868	289569	서울 금천구
+Food Gallery Bin	f70	554584	304691	서울 성동구
+Food Garden	f70	544778	245007	인천 중구
+Food Market	f7x	564615	368180	강원 홍천
+Food Politan	f50	385302	456658	대구 달서구
+Food Square	f60	545203	245172	인천 중구
+Food Square	f70	564048	313384	경기 남양주
+Food Street-푸드스트리트	f60	526735	300013	경기 수원
+Food Terrace	f50	524249	340089	경기 이천
+Food Truck@당정	f70	534894	295481	경기 군포
+Food at the west village	f70	558386	297144	서울 종로구
+Food cafe	f80	311642	504067	부산 동구
+Food street	f7x	124944	256303	제주 서귀포
+FoodSpeed25	f62	531999	283339	경기 안산
+FoodSpeed25	f62	532360	282201	경기 안산
+Foodeome	f70	143317	275051	제주
+Foodhall 인하대병원푸드코트	f50	545826	263377	인천 미추홀구
+Foodies’ Pub Beer & Chips	f80	546754	243588	인천 중구
+Foodieum	f70	150676	249308	제주 여수
+Fooding푸딩	f50	293960	369601	전남 광양
+Foody Goody	f60	554624	297878	서울 용산구
+Foolishlab	f70	554522	298621	서울 용산구
+Fopm Coffee	c80	551951	304884	서울 강남구
+For Rest Cafe	c90	631856	452560	강원 고성
+For You Resort	h70	623407	451977	강원 고성
+For,rest 포레스트카페	c70	565316	288174	경기 고양
+For;rest 포레스트	c60	537766	265552	인천 연수구
+ForYouhostel	h80	275036	371882	전남 여수
+Foraday	c80	555634	323633	경기 남양주
+Forbidden Place	c70	589542	273234	경기 파주
+Foreign Food Mart	m90	553346	299573	서울 용산구
+Foreign Mart	m82	353553	534058	울산 남구
+Foreign Mart 포린마트	m80	352873	531272	울산 남구
+Foreign Restaurant	f90	553388	299573	서울 용산구
+Forepeak Bakery	c70	556154	292766	서울 마포구
+Foreplan	c90	554823	304751	서울 성동구
+Forest Cabin	h70	520865	312907	경기 화성
+Forest Coffee	f80	478973	317530	충남 천안
+Forest Dessert Cafe	f70	554762	304222	서울 성동구
+Forest For Rest	c70	564082	267837	경기 김포
+Forest Green	c70	524478	343533	경기 이천
+Forest Kitchen	f70	551401	310490	서울 송파구
+Forest Of Morning Calm	h60	563999	449148	강원 평창
+Forest Outings	c70	542014	265269	인천 연수구
+Forest Outings	c80	566557	281331	경기 고양
+Forest Park	h70	555759	310952	서울 광진구
+Forest Pho	f80	520704	306207	경기 화성
+Forest ROZI 포레스트 로지	f50	554218	306997	서울 광진구
+Forest Resom	h80	515790	404633	충북 제천
+Forest Soul	c80	571363	344583	경기 가평
+Forest Story	f70	556528	297788	서울 중구
+Forest, Seongsu	f70	554771	304317	서울 성동구
+Foresta	c50	578918	269788	경기 파주
+Forestar	c50	355791	506937	울산
+Forestar Hotel	h80	551104	308144	서울 송파구
+Foresti	f50	559832	305589	서울 동대문구
+Foret Foret	m50	551483	301598	서울 강남구
+Foret M	f90	577739	295074	경기 양주
+Forfork	c70	556493	292223	서울 마포구
+Forguest Coffee	c80	544539	238370	인천 중구
+Fork	f70	565545	304243	서울 도봉구
+Forkner	f70	535151	310592	경기 성남
+Forkner	f70	550155	277602	경기 부천
+Forktwo	f60	385373	459098	대구 남구
+Formare	f90	553051	312506	서울 강동구
+Formula Coffee	c70	554325	298782	서울 용산구
+Formulier 포뮬리에	c80	441365	340336	대전 유성구
+Forno Seoul	f92	552356	299792	서울 용산구
+Forno Seoul	f92	554205	298737	서울 용산구
+Forrest Picnic	c80	562075	290202	서울 은평구
+Forthenight	f72	331911	499998	경남 양산
+Forthenight	f72	332649	499865	경남 양산
+Fortnum & Mason	c80	550414	300308	서울 서초구
+Fortunasflower	m50	517278	309043	경기 화성
+Fortune	f9x	556460	300498	서울 중구
+Fortune Chicken & Pub	f50	531672	282443	경기 안산
+Fortune Hongdae Hostel	h72	554961	292074	서울 마포구
+Fortune Hongdae Hostel in Seoul	h70	555692	293443	서울 마포구
+FortyFive	c70	381965	314985	전북 전주
+Forum And Space	s70	552341	303506	서울 강남구
+Foster	f70	564995	289691	경기 고양
+Found Local	c90	551517	301700	서울 강남구
+Foundry Seoul	s80	553543	299858	서울 용산구
+Fountain	f92	553504	299300	서울 용산구
+Four B 포비 청와대점	f70	558375	297978	서울 종로구
+Four Barrel Coffee	c70	554427	304435	서울 성동구
+Four Brothers	f70	549368	311657	서울 송파구
+Four Brothers	f90	557069	298373	서울 종로구
+Four Brothers Dogok	f90	548402	304527	서울 강남구
+Four Chairs	f60	547807	297913	서울 서초구
+Four Chairs	f90	551483	301598	서울 강남구
+Four Chairs	f92	554127	294599	서울 마포구
+Four Chairs Selection	f80	554765	292400	서울 마포구
+Four Inch Tiger Coffee	c70	539544	263169	인천 연수구
+Four Nerd Cafe	c70	497366	303844	경기 평택
+Four Points By Sheraton	h90	548324	289902	서울 구로구
+Four Points By Sheraton	h90	552022	302847	서울 강남구
+Four Points By Sheraton	h90	555099	297276	서울 중구
+Four Points by Sheraton Suwon	h90	526223	303567	경기 수원
+Four Season	f50	525193	321101	경기 용인
+Four Season	f72	565000	279999	경기 고양
+Four Season	f72	566076	277365	경기 고양
+Four Seasons Hotel Seoul	h80	557065	297540	서울 종로구
+Four Seasons House	h70	555134	291017	서울 마포구
+Four Seasons Pension	h70	124851	258335	제주 서귀포
+Four Stones	c7x	558467	298174	서울 종로구
+Four Stones Coffee Roasters	c70	550986	306417	서울 강남구
+Four and Twenty	f90	386541	459833	대구 중구
+FourB	c95	557070	297869	서울 종로구
+FourB DMZ	c90	588943	274061	경기 파주
+Fourb Bagel	f70	130562	238694	제주 서귀포
+Fourb 현대캐피탈	f60	555781	297454	서울 중구
+Fourbarrel DF	c90	554427	304436	서울 성동구
+Fourbright	c90	556975	297317	서울 중구
+Fournine	c70	566191	288969	경기 고양
+Fourpm	m60	555170	290558	서울 마포구
+Fourseason	f75	557103	297545	서울 중구
+Fourstones	c72	550924	306168	서울 강남구
+Fov	c70	386302	463486	대구 수성구
+Fox Hotel Seoul	h50	548307	295451	서울 관악구
+Fox Lounge Club	s50	559430	313000	경기 구리
+Fox.thegreen	s60	552216	301987	서울 강남구
+Foy 포이	c70	528293	301668	경기 수원
+Foyer Roasters	c70	555971	283176	서울 강서구
+Galleria Foret	s70	554570	304243	서울 성동구
+Ganghwasanseong Fortress	s50	574771	247674	인천
+Global Village Folklore Museum	s60	555467	298128	서울 중구
+Golden Forest Residence	h62	557022	304959	서울 동대문구
+Golden Forest Residence River	h70	556148	306988	서울 동대문구
+Goofy Foot Surf And Bar	f70	149893	252899	제주 성남
+Green Food	f60	556472	298386	서울 중구
+Grey Fox	c60	539341	296103	경기 안양
+Grimm Forest 스토리캐슬 Ep.1 더 신데렐라	s70	125024	241235	제주 서귀포
+Gwangbok-ro Fountain Square	m70	309868	503567	부산 중구
+Gwongeumseong Fortress	s70	616305	448498	강원 속초
+GyeongGi Cultural Foundation	s70	526588	303690	경기 수원
+Gyeongchun Line Forest Park	s70	562397	309070	서울 노원구
+Gyerim Forest	s60	383485	522076	경북 경주
+H123	f90	538164	265780	인천 연수구
+H2T FOOD	m60	516011	293139	경기 화성
+HAJJ Korea Halal Food	f70	553330	299798	서울 용산구
+HUE; Healing Food 휴	f70	556776	298518	서울 중구
+Haengjusansong Fortress	s70	559509	282870	경기 고양
+Hahoe Folk Village	s50	455063	452830	경북 안동
+Halalco Food Mart	m70	541854	264977	인천 연수구
+Hanoi food	f50	525852	301616	경기 수원
+Hanyang Food	f50	576257	278464	경기 파주
+Hilltop Forest Residence	s90	507860	305273	경기 평택
+Hongdae Food Street	f50	555299	292166	서울 마포구
+Hongdae Lazy Fox Hostel In Seoul	h70	555352	291394	서울 마포구
+Hotel Forest 701	h70	386887	462719	대구 동구
+Hotel Foret 부산역	h70	312271	504459	부산 동구
+Hotel Forêt The Spa	h90	312258	504459	부산 동구
+Hotel Four Seasons Jeju	h50	148641	248402	제주 서귀포
+Hotel Fox Arthall	h70	386652	459596	대구 중구
+Hotel Nyx Fox	h80	508286	305730	경기 평택
+Hotel Thesoom Forest	h90	528674	320852	경기 용인
+Hwaseong Fortress	s63	528073	301021	경기 수원
+Hwaseong Fortress	s63	528861	301416	경기 수원
+Hygge Forest	h70	569829	447637	강원 평창
+IL FORNO	f70	551333	310331	서울 송파구
+INSPIRE Forest Tower	h90	546588	238720	인천 중구
+Il Forno	f70	387756	462882	대구 동구
+Imperia Foods Jinyeong	m80	330786	473539	경남 김해
+Ipsil Halal Food & Restaurants	m60	371431	532392	경북 경주
+JEJU BEER FOUNTAIN	f70	124900	256273	제주 서귀포
+JH Food Mart	m60	581752	313554	경기 포천
+Jangtaesan Mt. Recreation Forest	s70	422174	333926	대전 서구
+Jeju 5 Day Folk Market	h70	149794	247592	제주 경산
+Jeju Folk Village	s70	149944	284277	제주 서귀포
+Jeju Folk Village	s90	132433	284171	제주 서귀포
+Jisan Forest Parks	s90	555990	283671	서울 강서구
+Jisan Forest Resort	h90	521717	334444	경기 이천
+Jisan Forest Ski Resort, 지산포레스트리조	h70	556711	300816	서울 중구
+K.PRAPUSSON MART Thai food style	f70	409328	442782	경북 구미
+Khalsa Foods Korea	m60	582987	314856	경기 포천
+Korean Cuisine Food Capital	f50	545475	244298	인천 중구
+Korean Folk Village	s60	523610	320100	경기 용인
+Korean Folk Village	s80	525894	311812	경기 용인
+Korean Folk Village, Yongin, Korea	f70	550325	303947	서울 강남구
+Korean Food Court	f80	545008	245128	인천 중구
+Korean Food o6AB	m60	551082	305481	서울 강남구
+Korean Temple Food Center	f90	557601	298381	서울 종로구
+Krishna food korea	m60	589490	320001	경기 포천
+La Folia	f70	549479	302044	서울 서초구
+La Fontina	f50	525925	303110	경기 수원
+La Foresta	c70	459534	328169	세종 연기
+La Foresta	f70	562240	303969	서울 강북구
+La Foret	c70	553138	322954	경기 하남
+La Foret	f70	562470	348052	경기 가평
+Lanna Thai Food	f80	507976	305013	경기 평택
+Laughing Fox	c90	556746	292834	서울 마포구
+Le Fontina	f50	528240	301801	경기 수원
+Le Four Doré	f40	532541	310962	경기 용인
+Le Four Doré	f90	551071	305804	서울 강남구
+Like for likes l4l	f80	554317	284218	서울 강서구
+Lobby The Four Seasons Seoul	h70	557027	297527	서울 종로구
+Lost & Found	f90	556507	299315	서울 중구
+Lotte Premium Food Market	m70	548817	305229	서울 강남구
+Lotte Premium Food Market	m70	551417	310039	서울 송파구
+Love for night	f52	386632	459859	대구 중구
+Love for night	f52	387030	459100	대구 중구
+Lá Sichuan Food Studio	f70	556148	282561	서울 강서구
+Mad For Galic	f70	547775	288905	서울 금천구
+Mad For Garlic	f60	316068	288469	광주 서구
+Mad For Garlic	f73	549943	303387	서울 강남구
+Mad For Garlic	f73	556722	298524	서울 중구
+Mad For Garlic	f93	547779	298224	서울 서초구
+Mad for Garlic	f70	435570	338068	대전 서구
+Mad for Garlic	f70	520478	306902	경기 화성
+Mad for Garlic	f70	551363	310420	서울 송파구
+Mad for Garlic	f70	560816	302886	서울 성북구
+Mad for Garlic	f72	539511	310919	경기 성남
+Mad for Garlic	f72	551663	290501	서울 영등포구
+Mad for Garlic	f72	552809	287211	서울 양천구
+Mad for Garlic	f72	552960	296474	서울 용산구
+Mad for Garlic	f72	556085	303792	서울 성동구
+Mad for Garlic	f73	557130	297898	서울 종로구
+Mad for Garlic	f74	548289	301211	서울 서초구
+Mad for Garlic	f74	556703	300705	서울 중구
+Mad for Garlic	f90	322286	468078	경남 창원
+Mad for Garlic	f90	526437	299721	경기 수원
+Mad for Garlic	f90	558003	289152	서울 마포구
+Mad for Garlic	f92	538427	312288	경기 성남
+Mad for Garlic	f93	549612	302700	서울 강남구
+Mad for Garlic Uijeongbu	f90	573765	304624	경기 의정부
+Mad for Garlic 매드포갈릭	f70	386681	459113	대구 중구
+Maeheon Citizens' Forest	s60	547068	303561	서울 서초구
+Maison De Petit Four	f70	554123	306563	서울 광진구
+Maison de petite Four	f80	149235	254358	제주 서귀포
+Make Folio	m70	557933	297014	서울 종로구
+Mapo Happiness Sharing Food Market	m50	556506	289816	서울 마포구
+Masjid Mart & Food	m80	594402	318402	경기 포천
+MiSo Food	f50	383861	520353	경북 경주
+Midnight Forest	f70	554474	298508	서울 용산구
+Montbell de foret	s90	569044	275414	경기 고양
+N Fourseason Hotel	h70	555697	297968	서울 중구
+NC백화점 Food Court	f70	547760	312521	서울 송파구
+Nagan Folk Village	s72	290567	334309	전남 순천
+Nagan Folk Village	s72	290972	334341	전남 순천
+Naganeupseong Folk Village 낙안읍성	s60	553285	307344	서울 광진구
+Namsan Forest in Myeongdong	h90	555914	298395	서울 중구
+National Foods Market	m80	553373	299553	서울 용산구
+National Foods Mart	m80	569050	260018	경기 김포
+Neo Food	f50	511479	291298	경기 화성
+Nepali & Thai Food	f90	557212	301177	서울 종로구
+O'ngo Food Communications	f80	557371	298866	서울 종로구
+ORGA WHOLE FOODS	m70	315687	505654	부산 부산진구
+ORGA Whole Foods	f82	551038	312622	서울 송파구
+Orange Food	f70	494917	301128	경기 평택
+Orga Whole Foods	m70	548825	299335	서울 서초구
+Orga Whole Foods	m72	551198	309946	서울 송파구
+Osan Air Base Food Court	f70	508334	303414	경기 평택
+POMI Food	m60	315657	505659	부산 부산진구
+Paju National Football Center	s90	577560	268529	경기 파주
+Pasta For 4	f70	549784	299447	서울 서초구
+Pho for You	f62	553962	298740	서울 용산구
+Pho for you	f72	552912	296840	서울 용산구
+Pinnacle Four Hike	s72	489575	299425	충남 아산
+Pinnacle Four Hike	s82	488803	298459	충남 아산
+Pokemon Secret Forest	s70	554518	303732	서울 성동구
+Pub For You	f90	538456	312136	경기 성남
+Px Food Court	f70	496512	299985	경기 평택
+Pyeongchang Forest Morning Pension	h60	563997	449128	강원 평창
+ROTTI FOR:REST	f70	322091	507969	부산 금정구
+Record Forum	s60	555364	292614	서울 마포구
+Restaurant Italien Slow Food	f70	557300	298305	서울 종로구
+Roof Forest	f50	530112	311785	경기 용인
+Rust & Fog	c70	556263	296807	서울 서대문구
+SHINSEGAE FOOD MARKET	f70	387770	462917	대구 동구
+SKY 31 Food Avenue	f70	551267	310262	서울 송파구
+SKY31 Food Avenue	f70	317324	494681	부산 강서구
+SNACKBEAN FOOD&CAFE	f70	462040	332868	충북 청주
+SNOW FOG	f80	523808	356937	경기 여주
+SSG Food Market	m90	548989	305474	서울 강남구
+Salt Forest	c70	556212	292574	서울 마포구
+Samarkand Uzbekistan Halal Food	f80	311390	503796	부산 동구
+Sangdang Sanseong Fortress	s50	466170	354071	충북 청주
+Sangsodong Forest park	s70	433824	345231	대전 동구
+Saunamee Seoul Forest 사우나미 서울숲	f70	554660	304145	서울 성동구
+School Food	f60	544997	245279	인천 중구
+School Food	f70	309795	503600	부산 중구
+School Food	f70	532108	311132	경기 용인
+School Food	f70	553846	307353	서울 광진구
+School Food	f80	559831	309144	서울 중랑구
+Seochon For Intelligentsia	c70	557908	297173	서울 종로구
+Seongeup Folk Village 성읍민속마을	s70	149348	244724	제주
+Seoul Dream Forest	s60	562290	304914	서울 강북구
+Seoul Forest Park	s70	556890	297701	서울 중구
+Seoul Forest Stay	h90	554735	304475	서울 성동구
+Seoul forest guesthouse	h70	554702	304274	서울 성동구
+Shalimar foreign halal mart	f50	347997	541091	울산 동구
+Simancha Fog	c70	579238	491418	강원 강릉
+Sky 1995 Food	f50	527703	304401	경기 수원
+Sky 31 Food Avenue	f70	557149	298341	서울 종로구
+Sky31 Gimpo Food Avenue	f70	555887	280294	서울 강서구
+Slowly in Forest	f60	532680	267441	경기 시흥
+Snoopy's Food Truck	f70	144533	278036	제주
+Song for BnB	h60	539706	263905	인천 연수구
+Ssg Food Market	m90	552348	304413	서울 강남구
+Stay For U	h50	556587	301641	서울 중구
+Stay For U Hongdae	h80	555956	292787	서울 마포구
+Steffy Forrester	s50	561988	292105	서울 은평구
+Suwon Football Museum	s70	528750	303481	경기 수원
+Suwon Hwaseong Fortress	s60	528369	301617	경기 수원
+THAI FOOD	m72	595329	324000	경기 보천
+THE 100 FOOD TRUCK	f70	554733	298412	서울 용산구
+THE KITCHEN IL FORNO	f70	552939	291886	서울 영등포구
+THE KITCHEN IL FORNO	f72	550411	300442	서울 강남구
+Tapzin: 'Forever Young at Heart'	s70	556759	297615	서울 중구
+Thai Food	f82	594929	323265	경기 포천
+Thai foot	f60	387335	482360	경북 경산
+Thanh Truc Food	f70	550067	266989	인천 서구
+The Food House	f80	546319	243312	인천 중구
+The Forest	f72	564329	337479	경기 남양주
+The Forest Bakery&Coffee	f70	564286	337476	경기 양평
+The Four Graces Resort	h70	147325	291074	제주 서귀포
+The Kitchen Il Forno	f70	539278	311245	경기 성남
+The Mei Forest Villae 더메이포레스트빌	h80	556237	300735	서울 중구
+The National Folk Museum Gallery	s50	555806	298409	서울 중구
+The Royal Food & Drink	f70	554740	298402	서울 용산구
+TheHaru Foodcourt	f70	551483	301598	서울 강남구
+Time for Thai	f50	538282	315159	경기 성남
+Ttukseom Music Fountain	s60	552857	307220	서울 광진구
+UN Forces First Battle Memorial	s90	518434	304902	경기 오산
+Ulsan Folk Museum	s70	343632	528098	울산
+Ulsan Munsu Football Stadium	s90	353526	525956	울산 남구
+University Forest 서울대 태화산학술림	s50	532498	333754	경기 광주
+Urban Food Office	f80	550593	275716	경기 부천
+Vietnam Street Food Market	f80	549893	302612	서울 강남구
+Vita Via Food Court	f70	545171	245191	인천 중구
+W-Mall Food Court	f50	547759	288780	서울 금천구
+WOO'Z Forest	f90	380480	475909	경북 경산
+Welly& Food Court	f40	549226	304695	서울 강남구
+What The Fork	f90	549289	272408	인천 부평구
+Win Fortune09	c70	554993	292001	서울 마포구
+Wine Forum	f70	549793	299761	서울 서초구
+Woojoo Food Market	m80	549321	311747	서울 송파구
+Yoon Forest	f70	555908	308280	서울 광진구
+cafe for	c7x	273891	374007	전남 여수
+coffee for you	c70	551315	304589	서울 강남구
+fooluck	f80	315306	506750	부산 부산진구
+for rest coffee	c70	326528	489632	경남 김해
+forest	f8x	419639	326271	충남 논산
+four	f66	554605	292244	서울 마포구
+gamegol food	f50	568762	320348	경기 남양주
+leaf for tea	c70	542011	292874	경기 안양
+maison de petite four	f70	148366	247815	제주 서귀포
+sound forest	s70	552569	292880	서울 영등포구
+경호네 kyungho korean food restaurant	f60	555117	292226	서울 마포구
+고배우의 깜장떡볶이	f80	562885	307699	서울 노원구
+깜장드럼통	f60	556266	303220	서울 성동구
+깜장연탄구이	f50	618988	455654	강원 속초
+깜장커피	c70	555712	304263	서울 성동구
+깜장콩	c70	499681	313820	경기 평택
+대평가든	f80	285583	439822	경남 통영
+대평갈비	f90	560694	297014	서울 종로구
+대평뜰	f60	383578	473377	경북 경산
+대평리 맛있는집	f70	446593	328155	세종 연기
+대평리시장	m60	387804	455894	대구 서구
+대평밥상	f90	123314	236636	제주 서귀포
+대평수산회센타	f70	123662	236406	제주 서귀포
+대평시장	m80	446657	328209	세종 연기
+대평포구	s82	123758	236202	제주 서귀포
+돌댕이 석촌골	f50	528079	344969	경기 이천
+돌댕이 석촌골 농가맛집	f60	519481	343272	경기 이천
+로향양꼬치	f80	547998	295459	서울 관악구
+롯데마트맥스 푸드코트 3층 Food court	m90	315238	285238	광주 서구
+르포르테, Le Forte	f90	553546	289957	서울 영등포구
+맛을담은강된장	f80	561213	245606	인천
+매드포갈릭 Mad for Garlic	f50	550319	295663	서울 동작구
+먹자골목 Food Street	f80	310100	503046	부산 중구
+미음넷증류소 Fourmieum Distillery	s80	572136	276973	경기 파주
+뱃사공	f70	576349	322555	서울 용산구
+범식당	f60	553423	284700	서울 강서구
+벨롱공방	m80	549829	265478	인천 서구
+벨롱벨롱	c80	435626	337135	대전 서구
+벨롱에스프레소	c50	553890	307576	서울 광진구
+보배반점 명동점 Korean Chinese Food	f70	556423	298369	서울 중구
+볼빅골프웨어 평촌점	m90	538712	292458	경기 안양
+블록베이커리 식빵공장	f50	549890	278301	경기 부천
+설국	f50	536047	311384	경기 성남
+설국	f70	548929	305280	서울 강남구
+설국	f80	555278	283359	서울 강서구
+설국 아트샵	m70	564530	468057	강원 평창
+설국장작불설렁탕	f70	561159	367853	강원 홍천
+순흥골	f70	560541	309650	서울 중랑구
+순흥골	f73	552853	290551	서울 영등포구
+순흥골	f83	552210	289222	서울 영등포구
+순흥골 노고산점	f80	555365	293381	서울 마포구
+순흥골 신길점	f80	549928	291051	서울 구로구
+순흥기지떡	f72	482683	461854	경북 영주
+순흥기지떡	f90	491752	457465	경북 영주
+순흥기지떡 영주점	f70	482297	462524	경북 영주
+순흥식당	f80	341252	338255	전북 남원
+순흥식당	f80	555546	370914	경기 양평
+순흥옥	f80	556722	300027	서울 중구
+순흥전통묵음식점	f80	491326	457499	경북 영주
+순흥전통묵집	f70	491692	457505	경북 영주
+순흥향교	s40	493012	457677	경북 영주
+숲속정원 The forest garden	c62	565000	279999	경기 고양
+숲속정원 The forest garden	c62	566981	277748	경기 고양
+씨엘드포레 Ciel De Foret	f70	378848	463351	대구 대구
+아우라지 뱃사공	h80	547649	472230	강원 정선
+아쿠아몰 Musical Water Fountain	s60	309813	503602	부산 중구
+안광 광안리점	f50	315681	512170	부산 수영구
+안중 & 한산도가	f60	314652	506696	부산 남구
+안중 설빙	f90	497949	291928	경기 평택
+안중근동상	s80	555377	298074	서울 중구
+안중근린공원	s40	498507	291985	경기 평택
+안중나주곰탕	f70	499530	293507	경기 평택
+안중상회	f72	498200	292853	경기 평택
+안중상회	f72	498445	293479	경기 평택
+안중숯불갈비	f80	498214	292743	경기 평택
+안중아구찜	f80	499514	293649	경기 평택
+안중장수촌	f50	499121	293055	경기 평택
+양평해장국 안중점	f50	499130	291183	경기 평택
+어리숙회-물고기를 숙성하여 좋은 회 맛을 얻다	f90	550604	302846	서울 강남구
+예술숲 Arts Forêt	s70	550781	272539	인천 부평구
+오른손 푸드카페 Right hand Food Cafe	f90	547798	295850	서울 관악구
+오픈스페이스 블록스	s50	544654	313118	경기 성남
+올레8코스 종점 대평포구	s80	123709	236155	제주 서귀포
+용평 Forest Residence	s90	565025	468650	강원 평창
+월석	f70	463958	349055	충북 청주
+윗관들어린이공원	s40	442284	339113	대전 유성구
+육즙연구소 왓삼	f70	412310	436318	경북 구미
+이립	f90	555993	283462	서울 강서구
+이립스	c80	558956	301891	서울 성북구
+이립커피	c70	403330	537409	경북 포항
+이바돔 감자탕 안중점	f70	497870	292005	경기 평택
+이한빵집 대평직영점	f70	446912	326818	세종 연기
+인 천 별 미 Incheon Fast Food	f70	546748	243600	인천 중구
+인천공항 Food Capital	f70	545134	245203	인천 중구
+전주 포레스트 For,rest	f60	384353	306448	전북 전주
+정통일식 설국	f70	549464	301399	서울 서초구
+제주도 대평리	s70	123557	236263	제주 서귀포
+중식포차 안중	f60	498183	292515	경기 평택
+찰싹	f50	548175	299663	서울 서초구
+카페 깜장콩	c70	546040	290483	서울 금천구
+카페포모사 Cafe Formosa	c70	357800	524136	울산 중구
+태옥	f80	386642	461230	대구 중구
+포레스트 청담 Forest Cheongdam	c90	552388	303911	서울 강남구
+포레스트리 Forestree Jeonju	c90	384115	314516	전북 전주
+포인치타이거 fourinchtiger	c80	539539	263200	인천 연수구
+포천이동갈비 Go Fortune	f70	387171	462864	대구 동구
+포틀리에 Fortelier	c70	560872	300471	서울 성북구
+푸리 Foori	c70	556468	290569	서울 마포구
+홍차의숲tea Forest	c80	505419	305719	경기 평택
+히응커피	c72	620535	458161	강원 속초
+히응커피	c82	618474	458143	강원 속초

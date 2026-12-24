@@ -1,0 +1,2215 @@
+10 Corso Como MAGAZZINI	m80	552298	302203	서울 강남구
+18 May Street	f70	552521	286033	서울 양천구
+1898 Myeongdong Cathedral Mall	m70	556408	298653	서울 중구
+1959 Marathon	f70	315511	505708	부산 부산진구
+1LL Maestro	c70	385446	447864	대구 달서구
+24 Guesthouse Dongdaenum Market	h80	557058	301032	서울 종로구
+52 Market Place	f80	555846	297864	서울 중구
+7.8 Makgeolli	f90	556844	299939	서울 중구
+89 Mansion	c50	552140	302093	서울 강남구
+99 Asian Mart	f60	569422	259695	경기 김포
+A.P.T Market	m50	553533	300099	서울 용산구
+AAFES Mini Mall	m90	494760	302548	경기 평택
+AR 갤러리 에이알 creator space 연희동 0도씨	s70	557922	293666	서울 서대문구
+Against the Machine	f80	553629	300127	서울 용산구
+Aging Master Jeju 숙성왕 제주흑돼지	f70	148778	249295	제주 청주
+Al madina halal food &restaurant	f82	576110	277499	경기 파주
+Al madina halal food &restaurant	f82	576542	277470	경기 파주
+Alma Marceau	m70	526460	299819	경기 수원
+Aloey Mag-Mag	f90	557904	297056	서울 종로구
+Ansan Local Food Market	m70	531946	281976	경기 안산
+Apple Mango Guest House	h60	555808	291130	서울 마포구
+Arabica Seoul Magazine B	c70	553833	296555	서울 용산구
+Art Malling Hadan	m50	310655	496633	부산 사하구
+Asia Mart	c60	284453	443092	경남 통영
+Asian Mart 왕십리	f50	556360	303515	서울 성동구
+Aslewa Male	f50	532627	398162	강원 원주
+Aspesi Hyundai Main Store	m70	552764	302750	서울 강남구
+B&C MARKET	m70	554246	305152	서울 성동구
+BHC Chicken Haeundae Marina	f70	315885	514330	부산 해운대구
+BIFC MALL	m70	314679	506548	부산 남구
+BO MARKET	m70	555309	306808	서울 성동구
+Baccarat Maison Seoul Korea	s90	552243	303552	서울 강남구
+Baegyangsa Mahavira Hall	s80	343963	288287	전남 장성
+Baekusaeng Makgeolli	f70	440527	493075	서울 수영구
+Baekusaeng Makgeolli	f70	555682	295248	서울 마포구
+Bake Make Roast	c70	124947	241135	제주 서귀포
+Bakery Maison	f70	313286	278870	광주 광산구
+Bali in Mangwon	f90	555326	290597	서울 마포구
+Bangsan Market	m60	556870	300081	서울 중구
+Bangtae Makguksu	f70	555109	298843	서울 용산구
+Banyeo Agricultural Market Station	s70	321776	512405	부산 해운대구
+Bar Maja	f70	555721	292780	서울 마포구
+Bar Mario	f90	558242	299966	서울 종로구
+Bar del Mar	f70	552478	302578	서울 강남구
+Bar old man	f80	315311	505689	부산 부산진구
+Barun Jjigae & Makchang	f70	521026	309705	경기 화성
+Beef Maeul	f70	556606	303429	서울 성동구
+Beer Mall	f50	560319	276952	경기 김포
+Beetz Home Meal Market	f60	537016	310591	경기 성남
+Belle Maison	f70	537755	311074	경기 성남
+Big mama ppippi	f80	555126	292180	서울 마포구
+BigC Mart	m80	387190	462803	대구 동구
+Black Honey Beans Market	c70	539865	313193	경기 성남
+Blend Makes Harmony. 아티클서촌	m70	558010	296877	서울 종로구
+Bless Macom	f80	535394	310262	경기 성남
+Block & Mason Gallery Cafe	c60	552775	290842	서울 영등포구
+Blue Moon Mix&malt	f50	552551	303998	서울 강남구
+Blue Moon Mix&malt	f50	556890	297701	서울 중구
+Bonjour Madame	f60	125258	250336	제주 서귀포
+Bread Mama	f80	451323	326681	세종 연기
+Bridge Food Market	f90	538393	285541	경기 시흥
+Bukhansan Manam's Square	s60	564380	300339	서울 강북구
+Bundang Mate Tourist Hotel	h80	538610	312153	경기 성남
+Buoying Khangtong Night Market	f70	310126	502572	부산 중구
+Bupyeong Market Station	t72	549828	272221	인천 부평구
+Bupyeong Market Station	t72	551204	274385	인천 원미구
+Busan Asiad Main Stadium	s90	319009	505830	부산 동래구
+Byeongcheon Asian Mart	f60	476170	329971	충남 천안
+CAFE DE MATINEE	c70	538489	312355	경기 성남
+CAFE MARE	c60	400768	546737	경북 포항
+CAFE MAROS	c80	554816	291891	서울 마포구
+COCO’S MATCHA	c70	552159	302407	서울 강남구
+COFFEE MARSSO 커피마르소	c70	538450	296034	경기 안양
+COFFEE THE MAN	c70	556618	295894	서울 서대문구
+CREME de MARRONS	f70	527026	315034	경기 용인
+CU 평창북악점	f80	561163	297484	서울 종로구
+Cafe 60 Mansion	c60	387742	460732	대구 중구
+Cafe De March	c40	524823	304335	경기 수원
+Cafe De Matinee	c70	526601	300037	경기 수원
+Cafe Del MAR	c50	450202	233627	충남 태안
+Cafe Heaven Mall	c50	552653	303481	서울 강남구
+Cafe IL MARE	f40	381880	311596	전북 전주
+Cafe Il Mare Via	c70	123951	255857	제주 서귀포
+Cafe MAHSIL	c70	556816	297566	서울 중구
+Cafe Madang	c90	552275	303532	서울 강남구
+Cafe Maggio	c72	555692	294508	서울 서대문구
+Cafe Maggio	c72	557422	297879	서울 종로구
+Cafe Magnolia	c80	569377	351994	경기 가평
+Cafe Maju	c60	384191	523273	경북 경주
+Cafe Mama Guns	f50	548824	278009	경기 부천
+Cafe Mamas	c50	293323	351429	전남 순천
+Cafe Mamas	c90	539420	311189	경기 성남
+Cafe Mamas	c90	557454	297900	서울 종로구
+Cafe Manderley	c80	563243	301884	서울 강북구
+Cafe Mandi	c80	310043	500477	부산 서구
+Cafe Mani	c90	153751	283759	제주
+Cafe Mano	f60	523937	305465	경기 수원
+Cafe Manwolgyung	c70	548656	290002	서울 영등포구
+Cafe Mapi	c70	558177	299951	서울 종로구
+Cafe Mare	c80	461405	336072	충북 청주
+Cafe Maren	c80	308115	504122	부산 중구
+Cafe Marie	c90	552506	303065	서울 강남구
+Cafe Marjorie	f92	323580	486739	경남 김해
+Cafe Marjorie	f92	323788	486758	경남 김해
+Cafe Marly	c60	619486	457986	강원 속초
+Cafe Maru	c70	556317	297515	서울 중구
+Cafe Maru	c70	567439	279086	경기 고양
+Cafe Maru	c80	406981	444753	경북 칠곡
+Cafe Masil	c70	311120	454310	경남 창원
+Cafe Masiro	c60	480161	313116	충남 천안
+Cafe Mass	c80	536467	312987	경기 성남
+Cafe Matri	c70	554737	304296	서울 성동구
+Cafe Maummaru 카페마음마루	c60	322841	488345	경남 김해
+Cafe Mauve	c90	557526	296976	서울 종로구
+Cafe Maven	c80	528454	302309	경기 수원
+Cafe May 6	c80	531539	292288	경기 군포
+Cafe May Day	c50	439010	331416	대전 유성구
+Cafe May-B	c90	124500	256431	제주 서귀포
+Cafe Rose Madder	c70	382206	314768	전북 전주
+Cafe bonjour Madame	f70	549876	282935	서울 구로구
+Café MAMAS	c70	556722	297920	서울 중구
+Café MAMAS	c70	558160	288797	서울 마포구
+Café MAMAS	c72	549600	302548	서울 서초구
+Café MAMAS	c72	550430	300398	서울 서초구
+Café MAMAS	c72	552829	304011	서울 강남구
+Café MAMAS	c73	551810	290360	서울 영등포구
+Café MAMAS	c73	552479	292572	서울 영등포구
+Café MAMAS	c73	552967	291896	서울 영등포구
+Café MAMAS	c80	553039	296430	서울 용산구
+Café MAMAS	c90	551414	310062	서울 송파구
+Café MAMAS	f82	551369	305965	서울 강남구
+Café madal	c62	550603	309146	서울 송파구
+Casey Main DFAC	f70	592155	306386	경기 동두천
+Center Mark Hotel	h90	557236	298430	서울 종로구
+Ceox Mall	m70	556890	297701	서울 중구
+Cha Masineun Tteul	f50	558261	298140	서울 종로구
+Chakhan Jeju Mackerel	f70	151443	253033	제주 서귀포
+Chang 2020 Mart	m70	299762	270555	전남 나주
+Changwon Marine Park	s90	309018	472056	경남 창원
+Cheongdamdong Manyeo Gimbap	f70	557038	297659	서울 종로구
+Chimney Mansion	c70	555202	291994	서울 마포구
+Chowudang Makguksu	f70	578512	491529	강원 강릉
+Chuncheonjip Dakgalbi & Makguksu	f90	555699	293605	서울 마포구
+Chunli Malatang	f70	554439	295281	서울 마포구
+Clair de Lune Macrame 끌레드륀느 마크라메	m60	555532	290075	서울 마포구
+Coex Mall, Gangnam	s70	550952	306200	서울 강남구
+Coffee Bean The City 7 Mall	c60	323966	465443	경남 창원
+Coffee Lab Keopilaeb Mapo	c90	555493	292922	서울 마포구
+Coffee MAGA	c50	547275	285250	경기 광명
+Coffee MAP	c50	322810	468101	경남 창원
+Coffee Mall	c60	508070	305210	경기 평택
+Coffee Mallard	c80	561642	307825	서울 중랑구
+Coffee Mama	c70	275312	245689	전남 영암
+Coffee Mama	c70	474914	230332	충남 태안
+Coffee Mama	c80	299418	270658	전남 나주
+Coffee Man	c70	549796	302766	서울 강남구
+Coffee Mario	c70	549916	291005	서울 영등포구
+Coffee Market	c90	554281	307111	서울 광진구
+Coffee Mate	c50	551050	306602	서울 강남구
+Coffee The Man	f60	553872	296864	서울 용산구
+Coffee at Market	c70	556616	302000	서울 중구
+Coffee mama	c80	582337	298550	경기 양주
+Coffee the Man	f60	560930	293182	서울 은평구
+Comic Cafe Manava	c90	275246	370342	전남 여수
+Common Mansion	f70	557266	296963	서울 종로구
+Cotto A Mano	c80	556967	306326	서울 동대문구
+Country Man's	f50	318028	413969	경남 진주
+Country Man's	f60	321123	507803	부산 동래구
+Country Mans	f80	556879	298563	서울 종로구
+Courtyard By Marriott	h90	539765	311066	경기 성남
+Courtyard By Marriott	h90	556113	297694	서울 중구
+Courtyard By Marriott	h90	556695	282932	서울 강서구
+Courtyard by Marriott Pyeongtaek	s90	502375	304491	경기 평택
+Courtyard by Marriott Sejong	h90	449605	326664	세종 연기
+Crème de Marrons	f72	544035	245766	인천 중구
+Crème de Marrons	f82	544714	245005	인천 중구
+Cueva Matera	c90	554523	298521	서울 용산구
+Dackjang Macju	f70	555284	292134	서울 마포구
+Daedo Shopping Mall	m70	555904	297757	서울 중구
+Daepyeong Discount Mart	m70	446358	328012	세종 연기
+Dancing Mauris	s70	319696	521481	부산 해운대구
+Darak Maeul	f50	556446	298819	서울 중구
+De La Mano Seoul Cigar Lounge	f90	550586	304234	서울 강남구
+De Mar	f8x	354098	533292	울산 남구
+De Marigny	f80	313409	511295	부산 남구
+Delicate Macaron	f60	315355	506277	부산 부산진구
+Din Tai Fung Gimpo Lotte Mall	f80	556354	280383	서울 강서구
+Donam Market	m50	559173	301595	서울 성북구
+Dongmun Fish Market	m70	151262	252625	제주 서귀포
+Don’t Tell Mama	f70	552426	304045	서울 강남구
+Doota Shopping Mall	m80	556205	297643	서울 중구
+Dragon Mandoo	f80	556178	292449	서울 마포구
+Dream Maid Cafe	s90	315441	506184	부산 부산진구
+Dream asian mart pinoy resto	f52	353720	531699	울산 남구
+Dream asian mart pinoy resto	f52	355469	532264	울산 중구
+Dukong Market	c70	546580	302319	서울 서초구
+Duri mart naju	m80	299308	270788	전남 나주
+Dyer Maker	f70	538457	264313	인천 연수구
+Dynamic Maze	s90	557178	298725	서울 종로구
+EL Mariachi	f90	436278	335281	대전 유성구
+Eert Mangwon	f90	555644	290458	서울 마포구
+Egg Maca Chou	f70	555852	297713	서울 중구
+El Mariachi	f70	550011	305321	서울 강남구
+El Mariachi Coffee Lab	c70	533904	395647	강원 원주
+FORTNUM & MASON	c70	556063	298122	서울 중구
+FRENCH MADE	f70	381815	453917	대구 달서구
+Fairfield by Marriott Busan	h90	316165	516483	부산 해운대구
+Farmer’s Market	m70	578098	227974	인천
+February Roastera Maseok	c80	563266	328990	경기 남양주
+Fish Man	f60	594952	477660	강원 양양
+Fish Market	f70	554896	292313	서울 마포구
+Flat Mate	c70	381542	314419	전북 전주
+Flor Del Mar	c50	433878	334386	대전 유성구
+Flower Man Cafe	c90	548074	279235	경기 부천
+Flower Market	m60	550477	300564	서울 서초구
+Food Does Matter	f72	551483	301598	서울 서초구
+Food Does Matter	f82	549624	299737	서울 서초구
+Food Market	f7x	564615	368180	강원 홍천
+Foreign Food Mart	m90	553346	299573	서울 용산구
+Foreign Mart	m82	353553	534058	울산 남구
+Foreign Mart 포린마트	m80	352873	531272	울산 남구
+Fortnum & Mason	c80	550414	300308	서울 서초구
+Fresh Home Mart 프레쉬 홈 마트	m70	315888	515308	부산 해운대구
+Friture Martin Zwerts	f70	552744	303824	서울 강남구
+Fu Man Tian Xia	f50	553937	306544	서울 광진구
+G MART	m50	435749	334336	대전 유성구
+G mart	m70	315680	514428	부산 해운대구
+G-Tower Mall	m90	548003	289538	서울 구로구
+G-Valley Mall	m90	548520	289629	서울 구로구
+GFC Mall	m70	550004	303623	서울 강남구
+Ga Magongnaru	t70	556722	282944	서울 강서구
+Gaesung Mandu	f70	557432	298547	서울 종로구
+Gaesung Son Mandu	f70	555117	291320	서울 마포구
+Gallery MAF 갤러리 마프	s70	555961	299665	서울 중구
+Gallery Mare	s70	316023	516495	부산 해운대구
+Gallery marron	s90	558711	298275	서울 종로구
+Garak Market Station	t60	549305	311805	서울 송파구
+Gardening Market	m70	551560	290734	서울 영등포구
+General Yong Yong Maradowon	f70	555008	305184	서울 성동구
+Gijang Crab Market	m70	324481	521561	부산
+Gimsukseong Daeheung Main Branch	f70	556471	297513	서울 중구
+Giảm Cân Matxicorp Tại Korea	m50	323115	486469	경남 김해
+Global Mart	m50	586916	371915	강원 춘천
+Go Ssine Donghae Makguksu	f70	557446	298466	서울 종로구
+Good Mart	m70	447155	312869	충남 공주
+Good mart	m70	549316	248907	인천 중구
+Good morning mart	m80	556650	300661	서울 중구
+Gop Mapo	f80	554099	294937	서울 마포구
+Gotomall Underground Shopping Mall	m90	550621	300501	서울 서초구
+Granhand Mapo	s90	555596	293030	서울 마포구
+Grey Mansion	m70	558347	298126	서울 종로구
+Guesthouse Mago page	h50	555638	299496	서울 중구
+Gulliver Makchang	f70	386634	459853	대구 중구
+Guten Machten	c70	290977	451609	경남 거제
+Gwangjang Market	f80	557084	300161	서울 종로구
+Gwangju Madrid Hotel	h80	313864	279352	광주 광산구
+Gwangju Yangdong Market	m90	315396	290211	광주 동구
+Gwangun Mansion	f90	557369	298602	서울 종로구
+H MARKET	c72	552102	303977	서울 강남구
+H MART	m70	520203	305338	경기 화성
+H Mart	m70	552630	310911	서울 송파구
+H Mart	m70	556217	319366	경기 하남
+HOTEL May	h50	558859	305433	서울 동대문구
+Haenyeo Fishery Market	m70	306699	506585	부산 영도구
+Haeundae I Park Marina	h70	315631	514181	부산 해운대구
+Haeundae Marianne Hotel	h90	316153	516456	부산 해운대구
+Haeundae Traditional Market	s90	316145	516227	부산 해운대구
+Hahoe Mask Museum	s80	454883	452766	경북 안동
+Hakuna Matata	f90	551082	305571	서울 강남구
+Halal World Mart	m90	394471	461424	대구 대구
+Halalco Food Mart	m70	541854	264977	인천 연수구
+Haltavoca Manchon	f90	385448	465308	대구 수성구
+Hanaro Mart	m7x	446517	328212	세종 연기
+Hanaro Mart Jagalchi 하나로마트 자갈치점	m70	309751	502795	부산 중구
+Hanguk lanka machan	f60	382242	473499	경북 경산
+Hannam La Maison	c90	553489	300972	서울 용산구
+Happier Mart	m70	554279	305804	서울 성동구
+Happy700 평창시네마	s80	558114	432752	강원 평창
+Happy700 평창시네마	s90	559010	441506	강원 평창
+Hard Material	f70	555708	290847	서울 마포구
+Harmony Mart	m70	508587	304998	경기 평택
+Harry's Flower Market	m80	555900	292489	서울 마포구
+Hello Mango	c70	152352	286247	제주
+High Street Market	m50	553530	299847	서울 용산구
+Hollywood Manbald DVD Cinema	s50	539912	292313	경기 안양
+Home Mart	m60	553398	299379	서울 용산구
+Homeplus Shopping Mall	m80	575215	307080	경기 의정부
+Homm Marina Sokcho	s92	619025	459574	강원 속초
+Hong's Makgeolli	f60	555399	292183	서울 마포구
+Hotel Blue Marine	h70	547546	259817	인천 중구
+Hotel Mali	h80	478611	214472	충남 태안
+Hotel Manu Seoul	h90	555710	297484	서울 중구
+Hotel Marcher	h80	310022	502531	부산 중구
+Hotel Mare	h40	144179	291892	제주 서귀포
+Hotel Mare	h90	314547	511257	부산 수영구
+Hotel Maui	h80	557356	302106	서울 종로구
+Hotel The Mark Haeundae	h80	316122	516665	부산 해운대구
+Hotel the May	h90	564667	312521	경기 남양주
+Hyundai City Mall	m50	547619	312116	서울 송파구
+Hyundai Main Store Kiton	m70	552760	302741	서울 강남구
+IFC Mall	m95	552509	292572	서울 영등포구
+IL MARE	f70	549729	298540	서울 서초구
+IL MARE In 동편마을	f60	540763	297044	경기 안양
+ILHO MARKET	c70	557059	300050	서울 종로구
+INSPIRE Main Lobby	f80	546542	238781	인천 중구
+INSPIRE Mall	m80	546647	238805	인천 중구
+India Mahal	f93	481780	315489	충남 천안
+Indian Cuisine Masala 마살라- 인도 음식점	f80	381681	314798	전북 전주
+International Macsabal Museum	s60	390653	306458	전북 완주
+International Market Busan, Korea	m70	309901	502944	부산 중구
+Isquare Mall, Gimhae, South Korea	m70	323076	488271	경남 김해
+Italian Market	f70	390882	481410	경북 경산
+Izakaya Mankai	f70	552617	303664	서울 강남구
+Izakaya Manzi	f70	520861	306454	경기 화성
+JH Food Mart	m60	581752	313554	경기 포천
+JJ Mahoney's	f70	553956	299805	서울 용산구
+JN Shopping Mall	m80	556159	298627	서울 중구
+JOURNEY MAN	f70	553129	307535	서울 광진구
+JW Marriott	h90	550388	300474	서울 서초구
+JW Marriott Jeju Lobby	h70	124327	253773	제주 서귀포
+Jeju 5 Day Folk Market	h70	149794	247592	제주 경산
+Jeju Masil Guesthouse	h90	149890	251361	제주 서귀포
+Jeju Shinhwa World Marriott Resort	h90	130765	231716	제주 서귀포
+Jeongok Marina	s70	518553	265031	경기 화성
+Jin's Mara	f70	551912	302402	서울 강남구
+John & Matt Taco	f70	557610	319087	경기 하남
+John&Maria	f70	314808	291124	광주 동구
+John&Matt 존맛타코	f70	557671	318836	경기 하남
+Jonga mando	f70	556888	298955	서울 중구
+Joseph Marant Bindery	s70	548980	297136	서울 서초구
+Joyang Mart	m70	553890	306741	서울 광진구
+Jukdo Fish Market	m70	403661	536936	경북 포항
+Jungbu Dried Seafoods Market	m70	556534	300045	서울 중구
+K Mart	m70	592023	322098	경기 포천
+K.PRAPUSSON MART Thai food style	f70	409328	442782	경북 구미
+KARY MARKET SINSA	m70	552353	302266	서울 강남구
+KN Master Entertainment	s80	555808	292269	서울 마포구
+Kafe Mari	c60	551428	303754	서울 강남구
+Kampungku Malaysian Cuisine	f90	555902	298601	서울 중구
+Katsu Mama	f80	316524	516874	부산 해운대구
+Keepers Market	c72	548463	304640	서울 강남구
+Keepers Market	c72	548826	305237	서울 강남구
+Kim Boknam Maekju	f70	524654	305811	경기 수원
+Kim Sungmin Coffee Main Branch	c70	524701	304127	경기 수원
+Kitchen De Matine	f80	538481	312359	경기 성남
+Kkangdaehu Night Market	f70	310205	502581	부산 중구
+KoVi Mart	f70	314604	292969	광주 동구
+Krispy Cream At Sentry Mini Mall	m70	494760	302548	경기 평택
+Kyoto Marble	f90	552286	297362	서울 용산구
+Kyoto Marble Sandwich	f70	550234	305039	서울 강남구
+Kyoto Perfect Matcha	c70	539652	311332	경기 성남
+Kyoto Perfect Matcha	f70	550100	302515	서울 강남구
+Kyoto Perfect Matcha	s70	556143	282524	서울 강서구
+L.Fort Mall	m80	528650	305702	경기 수원
+LES MAINS DOREES	f70	549976	299901	서울 서초구
+LES MAINS DOREES	f70	556736	297903	서울 중구
+LOTTE Mall	m70	542415	288451	경기 광명
+LOTTE Market 999	m70	550136	309911	서울 송파구
+LOTTE Market 999	m70	550577	302220	서울 서초구
+LOTTE Market 999	m70	556117	298247	서울 중구
+LOTTE Mart	m70	357972	283942	전북 정읍
+LOTTE Mart	m90	315671	505633	부산 부산진구
+LOTTE Mart	m90	323992	465438	경남 창원
+LOTTE Mart	m90	552610	289127	서울 영등포구
+LOTTE Mart	m90	563851	291821	서울 은평구
+LOTTE Mart Gwangbok	m60	309759	503628	부산 중구
+La Cuisine De Maman	f80	383542	457858	대구 남구
+La Main Douce	f70	555438	292704	서울 마포구
+La Main de Chef	f90	549044	303303	서울 강남구
+La Maison Boutique	f70	556021	297894	서울 중구
+La Maison Du Chocolat	f50	556060	298122	서울 중구
+La Marzocco Korea	f80	551385	304068	서울 강남구
+La Petite Maison	f70	553157	297221	서울 용산구
+La malina	f80	560099	279124	경기 김포
+La matinee	f70	315899	515444	부산 해운대구
+Lahongbang Malatang	f70	520830	306294	경기 화성
+Lampang Mart	f90	322115	282339	광주 광산구
+Lang man	f80	553388	299123	서울 용산구
+Las Margaritas	f90	532205	310967	경기 용인
+Le Bon Mariage	f60	552038	311383	서울 송파구
+Le Bunmie Main	f90	552052	297517	서울 용산구
+Le Mardi 25	m50	571619	276636	경기 파주
+Lehmann Maupin	s70	553493	299761	서울 용산구
+Lemon Mart	m70	556553	298448	서울 중구
+Leon & Matilda	c60	552144	302477	서울 강남구
+Les Mains Magiques	m80	554922	293741	서울 마포구
+Liberty Mangwon	c80	556021	290401	서울 마포구
+Life on Mars Coffee Factory	c80	553342	306866	서울 광진구
+Little Manly	f70	409911	466538	대구
+Lotte Mall Eunpyeong	m80	563697	291809	서울 은평구
+Lotte Mall Gunsan	m80	397629	273849	전북 군산
+Lotte Market 999	m50	555560	293514	서울 마포구
+Lotte Mart	m60	550871	273635	인천 부평구
+Lotte Mart	m70	272801	372147	전남 여수
+Lotte Mart	m70	301334	271285	전남 나주
+Lotte Mart	m70	318011	414010	경남 진주
+Lotte Mart	m70	321656	285194	광주 광산구
+Lotte Mart	m70	322395	458541	경남 창원
+Lotte Mart	m70	322590	468086	경남 창원
+Lotte Mart	m70	323495	501339	부산 북구
+Lotte Mart	m70	386059	312103	전북 전주
+Lotte Mart	m70	386845	469303	대구 동구
+Lotte Mart	m70	402811	532441	경북 포항
+Lotte Mart	m70	413538	411797	경북 김천
+Lotte Mart	m70	430031	332465	대전 유성구
+Lotte Mart	m70	432932	344207	대전 동구
+Lotte Mart	m70	449493	373728	충북 보은
+Lotte Mart	m70	462662	343154	충북 청주
+Lotte Mart	m70	464501	342201	충북 청주
+Lotte Mart	m70	477347	243897	충남 서산
+Lotte Mart	m70	482578	314031	충남 천안
+Lotte Mart	m70	500841	319945	경기 안성
+Lotte Mart	m70	529640	298248	경기 수원
+Lotte Mart	m70	531762	284617	경기 안산
+Lotte Mart	m70	534513	392778	강원 원주
+Lotte Mart	m70	538629	312080	경기 성남
+Lotte Mart	m70	541476	267540	인천 연수구
+Lotte Mart	m70	544301	279230	경기 시흥
+Lotte Mart	m70	549002	300626	서울 서초구
+Lotte Mart	m70	549194	311772	서울 송파구
+Lotte Mart	m70	550491	270365	인천 부평구
+Lotte Mart	m70	550794	273164	인천 부평구
+Lotte Mart	m70	555590	297051	서울 중구
+Lotte Mart	m70	556309	280404	서울 강서구
+Lotte Mart	m70	565049	330941	경기 남양주
+Lotte Mart	m70	574326	308403	경기 의정부
+Lotte Mart	m70	582747	305321	경기 양주
+Lotte Mart	m80	438425	332169	대전 유성구
+Lotte Mart	m80	549015	272348	인천 부평구
+Lotte Mart	m80	554075	273596	인천 계양구
+Lotte Mart	m90	277702	365144	전남 여수
+Lotte Mart	m90	286071	442821	경남 통영
+Lotte Mart	m90	316328	504954	부산 부산진구
+Lotte Mart	m90	353401	531591	울산 남구
+Lotte Mart	m90	462042	351612	충북 청주
+Lotte Mart	m90	586669	375919	강원 춘천
+Lotte Mart Maxx	m80	279722	242948	전남 목포
+Lotte Mart 롯데마트	m90	388371	459094	대구 북구
+Lotte Mate	m80	478484	301627	충남 아산
+Lotte Premium Food Market	m70	548817	305229	서울 강남구
+Lotte Premium Food Market	m70	551417	310039	서울 송파구
+Lotte Premium Mart	m60	571878	269317	경기 파주
+Lotte World Mall	m62	551290	310143	서울 송파구
+Lotte World Mall	m7x	555460	296916	서울 중구
+Lotte World Mall Smoking Room	m70	551304	310432	서울 송파구
+Lounge Manh 라운지 많	f70	551205	302192	서울 강남구
+Lounge Market	c60	555872	292481	서울 마포구
+Lowa Mansion	f90	325915	524352	부산
+Lucky Market	f80	398911	271060	전북 군산
+Luwi Jeju Dream Hotel Management	h60	148949	249185	제주 청주
+M'ama Non M'ama 펜션	h80	286044	445087	경남 통영
+M'ama non M'ama	f70	552261	302116	서울 강남구
+MAAT COFFEE BREWERS	c70	554951	305381	서울 성동구
+MABRO	s80	555607	292766	서울 마포구
+MAC MOC	m50	558064	302359	서울 성북구
+MAD Coffee	c70	465094	444706	서울 중구
+MADE Restaurant	f90	552405	302592	서울 강남구
+MADEV	f80	435338	337821	대전 서구
+MAHOGANY	c7x	556885	293147	서울 서대문구
+MAHOGANY COFFEE	c72	551610	290704	서울 영등포구
+MAHOGANY COFFEE COMPANY	c70	558020	304766	서울 동대문구
+MAHONG	f7x	557336	299017	서울 종로구
+MAIL ROOM	c70	556615	301890	서울 중구
+MAIN COFFEE	c70	550312	303481	서울 강남구
+MAINZ DOM	f60	550576	300589	서울 서초구
+MAINZ DOM	f60	563763	306473	서울 노원구
+MAISON de gigi	c70	555023	291246	서울 마포구
+MAITO CAFE	c60	540082	263865	인천 연수구
+MAJESTEA Tavalon Tea Lounge	f70	552303	303756	서울 강남구
+MAKE 메이크	f70	385932	454911	대구 대구
+MAKI	m72	558136	298693	서울 종로구
+MALKA COFFEE 말카커피	c70	381626	464330	대구 수성구
+MALT SHOP farkas	m80	554668	287200	서울 양천구
+MAM Bakery Café	f80	532079	283309	경기 안산
+MAMA Buffet	f80	316694	513155	부산 해운대구
+MAMA Guesthouse Haeundae	h90	316210	516334	부산 해운대구
+MAMAN GELATO	f70	554292	305598	서울 성동구
+MAMATHIRA	f80	547106	516457	강원 삼척
+MAMMOTH COFFEE	c70	533165	312616	경기 용인
+MAMMOTH COFFEE	c70	540192	310736	경기 성남
+MAMMOTH COFFEE	c70	549727	305360	서울 강남구
+MAMMOTH COFFEE	c70	552674	291655	서울 영등포구
+MAMMOTH COFFEE	c70	554682	305011	서울 성동구
+MAMMOTH COFFEE	c70	555098	297279	서울 용산구
+MAMMOTH COFFEE	c70	561387	307783	서울 중랑구
+MAMMOTH COFFEE EXPRESS	c70	552148	293087	서울 영등포구
+MAMMOTH EXPRESS	c70	552645	292728	서울 영등포구
+MAMMOTH EXPRESS	c74	556771	296580	서울 종로구
+MANN	m5x	295162	350886	전남 순천
+MANSION5	c70	386935	459226	대구 중구
+MAON ; cafe & more	c60	558290	301867	서울 성북구
+MAPLE AGIT	c70	549548	302913	서울 강남구
+MARIONE	f70	554888	305434	서울 성동구
+MARIPOSA	f90	552527	292914	서울 영등포구
+MARK LANE Coffee	c70	552585	303773	서울 강남구
+MARKT HALLE	m70	564297	278881	경기 고양
+MARS	m60	554939	290929	서울 마포구
+MARSIL	f70	548250	300478	서울 서초구
+MARU Guest House Seoul Station	h70	554981	296925	서울 용산구
+MASS COFFEE	c70	552974	292172	서울 영등포구
+MASSA COFFEE 공항점	c70	389959	463711	대구 동구
+MATIE Osiria	h90	318879	521439	부산 해운대구
+MAVERICK	f70	564779	312457	경기 남양주
+MAY	c73	551307	305967	서울 강남구
+MAZE MA!ZE	c70	354330	533785	울산 남구
+MAZIK	h60	135182	276318	제주 서귀포
+MBC Mall	f70	558024	289114	서울 마포구
+MEGA MART	m70	322647	490078	경남 김해
+MGM Casino & Magic Pub	f60	310280	504000	부산 중구
+MGM Casino & Magic Pub	f60	315231	505798	부산 부산진구
+MONO MART	m70	551655	303646	서울 강남구
+MUG Marine	c90	315560	514282	부산 해운대구
+MUTAN Apgujeong Main Branch	f90	552734	303027	서울 강남구
+Ma	f60	552728	303503	서울 강남구
+Ma Bellie Prime Buffet	f90	539216	295959	경기 안양
+Ma Cantine	f70	558308	298128	서울 종로구
+Ma Cherie	c70	556825	297876	서울 중구
+Ma Jolie Bouteille	m90	553950	299540	서울 용산구
+Ma Non Troppo	f70	554708	304323	서울 성동구
+MaCa COFFEE & PENSION	c70	532226	526844	강원 삼척
+Mabangjin	f70	554957	292007	서울 마포구
+Mabok-san	s50	253674	338888	전남 고흥
+Mabong-san	s60	363528	353564	전북 장수
+Mabongsan	s60	503527	352834	
+Mabré	c70	559443	299934	서울 종로구
+Mabuhay	f90	311501	503863	부산 동구
+Mabun-san	s50	425667	346388	대전 동구
+Macan Coffee	c70	564999	289588	경기 고양
+Macaodoulao	f80	556399	298539	서울 중구
+Macaron31.coffee	f60	527424	307368	경기 수원
+Macaw	c80	536019	311398	경기 성남
+Macdonald's 메세나폴리스점	f70	555536	292175	서울 마포구
+Macfactory Pt	s70	396087	271567	전북 군산
+Mach'i-gogae	s40	564167	351973	
+Mach'i-san	s50	243084	353138	고흥
+Machasan	s50	594305	302667	동두천
+Macheonsan	s50	389972	446111	대구
+Machi Machi	c63	556120	298202	서울 중구
+Machi Rabbit Salad	f70	549684	303001	서울 강남구
+Macho Grill	f70	148379	249183	제주 청주
+Macho Grill	f90	151476	252499	제주 서귀포
+Macho Steak	f70	146310	231001	제주
+Macho Steak	f70	554000	305533	서울 성동구
+Macholu	f60	550524	304745	서울 강남구
+Machon Park	s50	550156	314574	서울 송파구
+Machupicchu Restaurant	f70	591657	305654	경기 동두천
+Macizo Army Base Stew Budaejigae	f70	554354	305559	서울 성동구
+Macjoozip	c60	545230	265712	인천 남구
+Mack Fries	f70	436140	337808	대전 서구
+Mackerel Restaurant	f70	549759	303114	서울 강남구
+Mad Dogs	f70	315456	511974	부산 수영구
+Mad For Galic	f70	547775	288905	서울 금천구
+Mad For Garlic	f60	316068	288469	광주 서구
+Mad For Garlic	f73	549943	303387	서울 강남구
+Mad For Garlic	f73	556722	298524	서울 중구
+Mad For Garlic	f93	547779	298224	서울 서초구
+Mad Hungry	f60	381729	310940	전북 전주
+Mad Lounge	f60	381810	310751	전북 전주
+Mad Max	f70	526603	303062	경기 수원
+Mad Queen	c80	529426	305148	경기 수원
+Mad Tables	f70	524669	305916	경기 수원
+Mad Tables	f90	520227	307169	경기 화성
+Mad for Garlic	f70	435570	338068	대전 서구
+Mad for Garlic	f70	520478	306902	경기 화성
+Mad for Garlic	f70	551363	310420	서울 송파구
+Mad for Garlic	f70	560816	302886	서울 성북구
+Mad for Garlic	f72	539511	310919	경기 성남
+Mad for Garlic	f72	551663	290501	서울 영등포구
+Mad for Garlic	f72	552809	287211	서울 양천구
+Mad for Garlic	f72	552960	296474	서울 용산구
+Mad for Garlic	f72	556085	303792	서울 성동구
+Mad for Garlic	f73	557130	297898	서울 종로구
+Mad for Garlic	f74	548289	301211	서울 서초구
+Mad for Garlic	f74	556703	300705	서울 중구
+Mad for Garlic	f90	322286	468078	경남 창원
+Mad for Garlic	f90	526437	299721	경기 수원
+Mad for Garlic	f90	558003	289152	서울 마포구
+Mad for Garlic	f92	538427	312288	경기 성남
+Mad for Garlic	f93	549612	302700	서울 강남구
+Mad for Garlic Uijeongbu	f90	573765	304624	경기 의정부
+Mad for Garlic 매드포갈릭	f70	386681	459113	대구 중구
+Mad4coffee.kar	c50	528420	301901	경기 수원
+Madam SAL Mart	f50	534882	357368	여주
+Madam Thai	f80	551955	302378	서울 강남구
+Madame Mi	f70	552725	302751	서울 강남구
+Madame Mimi	f90	549797	299630	서울 서초구
+Madang	f50	539060	263937	인천 연수구
+Madang Flower Cafe	f90	557369	299013	서울 종로구
+Madang-gol	s60	430667	353751	충북 옥천
+Madang-jae	s60	292686	321700	
+Madang-jae	s60	366639	331473	
+Madang-jae	s70	370583	380584	
+Madang-jae	s70	412000	365749	충북 영동
+Madang-jae	s70	435417	354138	
+Madangjae	s50	501083	456416	영주
+Madangjaesan	s50	505416	421723	제천
+Madangsoi Wangsogeumjaengi	f70	315534	505729	부산 부산진구
+Maddux Pizza Itaewon	f90	553331	299360	서울 용산구
+Made Bean	f50	549345	272465	인천 부평구
+Made In Chicago	f60	551997	293188	서울 영등포구
+Made In Chicago Pizza	f50	548239	299622	서울 서초구
+Made In Yangjae	c70	547624	303989	서울 서초구
+Made In j	f52	310280	504000	부산 중구
+Made U	f70	524457	253154	인천
+Madeleine	f80	477748	308072	충남 아산
+Madfry Chicken	f60	537142	310598	경기 성남
+Madfry Chicken	f80	525421	311036	경기 용인
+Madiu	f70	552731	302756	서울 강남구
+Madlyngreen	m60	548121	301066	서울 서초구
+Madoka	h70	384242	520406	경북 경주
+Madonna Lily	f80	555502	292867	서울 마포구
+Madu-san	s70	443417	320638	세종 공주
+Madu-san	s70	510806	406973	제천
+Madung-san	s50	531972	466389	
+Madŭng-san	s70	342278	426417	거창
+Mae-bong	s60	420120	329369	논산
+Mae-bong	s60	550777	387528	
+Mae-bong	s70	360777	336191	전북 임실
+Mae-bong	s70	422528	359056	
+Mae-bong	s70	423910	524499	
+Mae-bong	s70	475330	436750	
+Mae-bong	s70	576555	471055	
+Mae-bong	s70	599970	354021	
+Mae-bong	s70	603416	425584	
+Mae-bong	s70	607720	376611	
+Mae-bong	s72	528778	415112	
+Mae-bong	s72	594167	399334	
+Mae-orŭm	s50	131777	281334	제주 서귀포
+Mae-san	s7x	333750	240723	전남 영광
+Maeam-san	s50	301888	445528	
+Maebawi-san	s60	294834	429472	
+Maebeorik	f80	564785	312444	경기 남양주
+Maebong	s60	303667	483611	부산 강서구
+Maebong	s70	428666	383584	충북 영동
+Maebong	s70	495833	413500	
+Maebong	s70	506000	349638	충북 청주
+Maebong	s70	585670	341579	
+Maebong-jae	s70	404617	528385	
+Maebong-nyŏng	s60	590305	457027	
+Maebong-san	s70	216222	290973	
+Maebong-san	s70	244584	266000	전남 해남
+Maebong-san	s70	270333	231473	
+Maebong-san	s70	272556	305083	
+Maebong-san	s70	289667	432944	대구
+Maebong-san	s70	298920	300710	화순
+Maebong-san	s70	356750	387944	
+Maebong-san	s70	377361	307278	전북 전주
+Maebong-san	s70	398972	400472	경북 김천
+Maebong-san	s70	406910	406620	경북 오산
+Maebong-san	s70	420639	418333	경북 김천
+Maebong-san	s70	432167	510833	
+Maebong-san	s70	439055	471111	
+Maebong-san	s70	439972	301251	
+Maebong-san	s70	443361	475777	경북 의성
+Maebong-san	s70	445528	378417	충북 보은
+Maebong-san	s70	480333	271249	충남 당진
+Maebong-san	s70	485306	240610	서산
+Maebong-san	s70	485528	225556	
+Maebong-san	s70	511611	304472	경기 평택
+Maebong-san	s70	514389	477389	
+Maebong-san	s70	515639	463389	
+Maebong-san	s70	521861	274417	경기 화성
+Maebong-san	s70	522465	513131	
+Maebong-san	s70	527500	412417	
+Maebong-san	s70	531389	465640	
+Maebong-san	s70	532361	369750	경기 여주
+Maebong-san	s70	535306	356139	경기 여주
+Maebong-san	s70	537972	362167	경기 여주
+Maebong-san	s70	546334	351221	경기 양평
+Maebong-san	s70	549334	341222	경기 양평
+Maebong-san	s70	549945	364111	경기 양평
+Maebong-san	s70	556833	481973	
+Maebong-san	s70	561278	401028	
+Maebong-san	s70	562750	370723	강원 홍천
+Maebong-san	s70	567278	486944	
+Maebong-san	s70	578639	423583	
+Maebonggogae	s50	593833	400805	
+Maebongjae	s60	502277	343057	경기 안성
+Maebongjae	s70	499334	349806	
+Maebongjae	s70	594472	422834	
+Maebongjae-san	s60	478472	269333	충남 당진
+Maebongjae-san	s70	428222	315723	충남 논산
+Maebongjae-san	s70	431305	310916	충남 논산
+Maebongsan	s70	493417	469750	
+Maebongsan	s70	595305	423000	
+Maebongsan	s70	623222	430778	
+Maegok-san	s50	432750	425445	경북 구미
+Maegoksan	s50	562112	339751	경기 양평
+Maeheon Citizens' Forest	s60	547068	303561	서울 서초구
+Maehwa-san	s70	562195	383416	
+Maehwasan	s60	376344	410149	
+Maehyang Whole Chicken	f80	528240	301829	경기 수원
+Maeil	f60	124905	256148	제주 서귀포
+Maekban	f70	383806	520907	경북 경주
+Maenakkol-gogae	s50	439251	337360	대전 유성구
+Maeng-gogae	s40	484862	290057	충남 아산
+Maengjasan	s50	505632	424256	
+Maengsan	s50	476138	293002	충남 아산
+Maengsŏn-jae	s50	214111	264083	
+Maenjae-san	s60	536723	358445	경기 여주
+Maesjib	c50	323279	487947	경남 김해
+Maetan Park	s60	526822	304540	경기 수원
+Maeul	c90	436236	335031	대전 유성구
+Maeunjesan	s50	500723	358833	충북 음성
+Mafia Dessert	f70	553553	298843	서울 용산구
+Mafia Pizza&Pub	f60	548448	289968	서울 구로구
+Magal BBQ- No1 Korean BBQ	f62	547022	263410	인천 중구
+Magal BBQ- No1 Korean BBQ	f62	547184	262556	인천 중구
+Magamil	c70	558434	302153	서울 성북구
+Magasin Pof	m50	450419	327190	세종 연기
+Magazine	m84	555836	293504	서울 마포구
+Magazine NOTES	f80	553798	295963	서울 용산구
+Magazineland	m80	555221	292009	서울 마포구
+Magazzino Cafe	c90	553953	305508	서울 성동구
+Magia Resto	f70	278740	237927	전남 목포
+Magma Coffee	c92	550941	304449	서울 강남구
+Magma Coffee	c92	550982	305148	서울 강남구
+Magna Carta M Coffee	c80	547299	314188	경기 성남
+Magnet World	m70	557941	298338	서울 종로구
+Magnettt	f70	557523	297141	서울 종로구
+Mago 1582	c80	306066	498153	부산 사하구
+Mago-san	s50	443861	527944	경북 영덕
+Magok Railway Bridge	s60	558095	283986	서울 강서구
+Magomi	f80	556856	300892	서울 중구
+Magpie	f9x	550991	281297	경기 부천
+Magpie And Tiger	f70	554359	305672	서울 성동구
+Magpie Brewery	f70	150303	261745	제주
+Magpie Hotel	h70	557058	298532	서울 종로구
+Magpie Mini	f70	556215	298972	서울 중구
+Magpie and Tiger Bukchon	c70	557707	298399	서울 종로구
+Maguksan	s60	514861	345028	경기 이천
+Maha Coffee & Dessert	c70	434557	329235	대전 유성구
+Mahalo 마할로	f70	553478	299185	서울 용산구
+Mahamevnawa Asapuwa	s50	372842	444598	대구 대구
+Mahamevnawa South Korea	s80	533097	278683	경기 안산
+Mahina Vegan Table	f92	551483	301598	서울 강남구
+Mahina Vegan Table	f92	552365	302307	서울 강남구
+Mahogany Coffee	c82	564686	289572	경기 고양
+Mahogany Coffee	c92	552475	292379	서울 영등포구
+Mahogany Coffee By Doredore	c90	562942	286229	경기 고양
+Mahogany Coffee Company	c70	556840	297800	서울 중구
+Mahogany Ganghwa	c90	560683	242489	인천
+Mai-san	s7x	404444	345916	
+Maikatsu	f80	386835	459786	대구 중구
+Maildeu	c60	555428	291790	서울 마포구
+Maillard Coffee & Bakery	f90	576164	311173	경기 의정부
+Maillet	f90	549897	299759	서울 서초구
+Main	c7x	307579	504809	부산 영도구
+Main Street	c50	508047	305178	경기 평택
+Main Street	c90	496235	285457	경기 평택
+Maincafe	c60	555283	292130	서울 마포구
+Mainstreet Investment	s70	550506	303020	서울 강남구
+Mainzer Haus	h60	279901	404034	경남 남해
+Maisan Eunsusa	s80	375946	341447	전북 진도
+Maisan Geumdangsa	s60	375776	339761	전북 진안
+Maisan Provincial Park	s70	376234	341100	전북 진안
+Maisan Temple	s80	379170	342499	전북 진안
+Maisha Coffee	c90	555201	290680	서울 마포구
+Maison	f83	556196	292596	서울 마포구
+Maison 246	c80	551485	303653	서울 강남구
+Maison Alice	f60	551594	305031	서울 강남구
+Maison Coffee	c60	305450	497138	부산 사하구
+Maison Cote	c50	316055	517056	부산 해운대구
+Maison De Amy	c70	560582	282900	경기 고양
+Maison De Avecel	c80	558382	300513	서울 종로구
+Maison De Cake	f60	532360	282201	경기 안산
+Maison De Dawl	f70	323846	509116	부산 금정구
+Maison De Paris	f70	557227	298984	서울 종로구
+Maison De Paris Express	f70	552585	292783	서울 영등포구
+Maison De Petit Four	f70	554123	306563	서울 광진구
+Maison De Saucisson	c70	558335	297070	서울 종로구
+Maison GLAD	h90	148497	248858	제주 청주
+Maison Gaudin	f70	549250	299106	서울 서초구
+Maison Goyard	s70	550855	305971	서울 강남구
+Maison Hannam V	f80	553426	301312	서울 강남구
+Maison Jo	f90	548197	301011	서울 서초구
+Maison M'O	f90	548930	299415	서울 서초구
+Maison MO	c60	555985	297947	서울 중구
+Maison Margiela	c70	553427	300214	서울 용산구
+Maison Mer Minou 메종 메르 미누	c90	127170	221603	제주 서귀포
+Maison Mini Hotel	h70	384041	520483	경북 경주
+Maison Navie	s70	554764	302447	서울 성동구
+Maison NotreTerre 메종 노트르테르	c80	127077	234912	제주 서귀포
+Maison Ohlala	c70	549085	298563	서울 서초구
+Maison Popular	f50	554704	304082	서울 성동구
+Maison bota’N	f70	548995	303536	서울 서초구
+Maison de Compagnon	f90	549389	300736	서울 서초구
+Maison de Fraisier	c70	553809	309387	서울 광진구
+Maison de Jeju Villa	h80	135690	218155	제주
+Maison de Lamb	f60	551957	303745	서울 강남구
+Maison de Margarett	f70	554476	305184	서울 성동구
+Maison de Objet	f60	305940	298499	전남 화순
+Maison de Rouge	f72	559035	301347	서울 성북구
+Maison de Rouge	f72	559096	301922	서울 성북구
+Maison de Thomas Rhee	h50	548986	303153	서울 서초구
+Maison de ZOÉ	f82	550873	305982	서울 강남구
+Maison de Zoe	f80	552332	304900	서울 강남구
+Maison de petite Four	f80	149235	254358	제주 서귀포
+Maison des Vins by Evan Kim	f60	538762	266786	인천 연수구
+Maison ee	f60	317654	511755	부산 수영구
+Maison once year	f40	552743	304044	서울 강남구
+Maison optique	m80	556890	297701	서울 중구
+Maison210	f82	394800	295749	전북 익산
+Maison210	f82	395125	294381	전북 익산
+Maisongony	m60	578359	491673	강원 강릉
+Maisonkitchen	f80	574040	306039	경기 의정부
+Maitre Artisan	f80	314144	511028	부산 수영구
+Maj & Bazyli	m50	554369	305151	서울 성동구
+Majang Lake	s70	577539	293356	경기 파주
+Majang Meat Market	m80	556999	303799	서울 성동구
+Maje Cake Boutique	f90	385687	462135	대구 수성구
+Majeoksan	s70	595000	379999	강원 춘천
+Maji	f80	557765	297094	서울 종로구
+Majo Chicken	f90	521842	307782	경기 화성
+Majo Chicken	f90	525858	305812	경기 수원
+Major Hotel	h60	148293	249097	제주 청주
+Maju Hanwoo	f70	516040	281868	경기 화성
+Maju 마주	h50	557340	298923	서울 종로구
+Majung Haus Guesthouse	h70	555257	297572	서울 중구
+Majungoreum	s60	133465	227153	제주
+Mak-kogae	s40	498972	257805	충남 당진
+Makan Halal Restaurant	f60	553258	299827	서울 용산구
+Make A Cake	f90	539737	311342	경기 성남
+Make Better Things	f60	555566	290803	서울 마포구
+Make Folio	m70	557933	297014	서울 종로구
+Make sense 메이크센스	f90	554308	298757	서울 용산구
+MakeShop Art Space	s50	571119	268590	경기 파주
+Makea Coffee	c82	619042	459184	강원 속초
+Makea Coffee	c82	619210	459058	강원 속초
+Makeitcountcoffee	c90	524737	304286	경기 수원
+Makercity Sewoon	m80	557026	299516	서울 종로구
+Makers	m60	323677	508592	부산 금정구
+Makers Space 작당	c60	322288	468659	경남 창원
+Makesea coffee	f90	330836	525931	부산
+Maki	f7x	552928	510081	강원 동해
+Makijin	f80	551804	301977	서울 강남구
+Makijin	f80	556890	297701	서울 중구
+MakingUnion	c80	551483	301598	서울 강남구
+Mal-chae	s70	429417	261805	충남 보령
+Mal-chae	s70	440667	322138	충남 공주
+Mal-gogae	s70	600528	370972	강원 춘천
+Mal-gol	s50	441573	365944	
+Mal-kogae	s50	525001	358334	여주
+Malang minute	c70	559674	313233	경기 구리
+Malbongsan	s50	292751	307388	
+Malch'i-gogae	s60	449916	378999	충북 보은
+Malch'i-gogae	s70	356195	344501	
+Malchi-gogae	s60	555000	363889	
+Malddong Doughnut Dessert Town	f80	573030	270450	경기 파주
+Malgeum	f90	436332	335912	대전 유성구
+Malgogae	s70	575472	403249	
+Malgogae	s70	601222	363278	강원 춘천
+Malgogae	s70	618889	427056	
+Malgol-chae	s60	408195	325833	전북 완주
+Malgu-ch'i	s40	523862	462722	
+Malguri-gogae	s70	514750	427305	
+Mali Restaurant	f70	370455	357893	서울 중구
+Malic coffee	c90	555559	292578	서울 마포구
+Malijeu	c70	556535	292316	서울 마포구
+Malisol	c90	327224	524886	부산
+Malle-san	s60	485362	334250	충북 천안
+Mallihwa Chinese Restaurant	f70	314629	292276	광주 동구
+Mallim-san	s60	296861	431167	경남 고성
+Mallipo Haesuyokchang	s60	478642	214235	충남 태안
+Mallipo orai	f70	478623	214474	충남 태안
+Malmi-san	s70	437667	262611	충남 보령
+Malmokchae-gol	s70	434389	372250	
+Malmudeom-san	s60	528278	307167	경기 수원
+Malmudeom-san	s60	537694	357362	경기 여주
+Malona Cafe	f80	144581	229507	제주
+Malona Stay 말로나스테이	h80	144614	229489	제주
+Malong197	s60	549607	303086	서울 강남구
+Malsan	s50	354695	436945	
+Malt Bar	f70	556563	296588	서울 중구
+Malt Bar Barrel	f90	551073	305548	서울 강남구
+Malt Bar Soma	f90	540103	310728	경기 성남
+Malttong-san	s50	473834	237834	서산
+Maltu-san	s50	337862	441001	
+Malty’s Brew Pub	f50	567429	278690	경기 고양
+Mam ma mia Thai Club	f60	499210	309200	경기 평택
+Mama Ana's restaurant	f82	590340	306100	경기 동두천
+Mama Ana's restaurant	f82	592655	305328	경기 동두천
+Mama Plate	f80	385401	463851	대구 수성구
+MamaDoctor	f50	551402	306171	서울 강남구
+Mamadon	f80	553737	296894	서울 용산구
+Mamaneos	m70	573821	309081	경기 의정부
+Mamanim	f80	543901	246001	인천 중구
+Maman•윤	f70	532117	310983	경기 용인
+Mamas Papas	h80	554944	292060	서울 마포구
+Mama’s Pho	f60	540175	310823	경기 성남
+Mami Mamma	f50	552494	304910	서울 강남구
+Mamma Comma	c70	554768	304005	서울 성동구
+Mammooth Express	c70	556401	282734	서울 강서구
+Mammoth Coffee	c60	539402	311273	경기 성남
+Mammoth Coffee	c70	539309	293813	경기 안양
+Mammoth Coffee	c70	545097	270291	인천 남동구
+Mammoth Coffee	c70	545146	265726	인천 미추홀구
+Mammoth Coffee	c70	545389	272121	인천 남동구
+Mammoth Coffee	c70	546228	303420	서울 서초구
+Mammoth Coffee	c70	546510	302214	서울 서초구
+Mammoth Coffee	c70	547086	293401	서울 관악구
+Mammoth Coffee	c70	547603	288001	서울 금천구
+Mammoth Coffee	c70	548019	288184	서울 금천구
+Mammoth Coffee	c70	551382	292672	서울 영등포구
+Mammoth Coffee	c70	551629	304059	서울 강남구
+Mammoth Coffee	c70	551813	276389	경기 부천
+Mammoth Coffee	c70	553012	289857	서울 영등포구
+Mammoth Coffee	c70	553796	288148	서울 양천구
+Mammoth Coffee	c70	554600	304492	서울 성동구
+Mammoth Coffee	c70	554854	286720	서울 양천구
+Mammoth Coffee	c70	555522	296886	서울 용산구
+Mammoth Coffee	c70	555671	286423	서울 강서구
+Mammoth Coffee	c70	555925	298302	서울 중구
+Mammoth Coffee	c70	556074	299311	서울 중구
+Mammoth Coffee	c70	556526	299532	서울 중구
+Mammoth Coffee	c70	556559	284779	서울 강서구
+Mammoth Coffee	c70	556745	298718	서울 중구
+Mammoth Coffee	c70	557982	288835	서울 마포구
+Mammoth Coffee	c80	552284	292375	서울 영등포구
+Mammoth Coffee	c80	556399	298128	서울 중구
+Mammoth Coffee Coex	c90	550991	305691	서울 강남구
+Mammoth Coffee Express	c70	550511	275414	경기 부천
+Mammoth Coffee Express	c70	557414	298926	서울 종로구
+Mammoth Coffee Express	c70	559350	271481	인천 서구
+Mammoth Coffee Express	c72	548506	312202	서울 송파구
+Mammoth Coffee Express	c72	548737	310136	서울 송파구
+Mammoth Coffee Express	c72	549504	303719	서울 강남구
+Mammoth Coffee Express	c72	550616	302249	서울 서초구
+Mammoth Express	c70	546163	316612	경기 성남
+Mammoth Express	c70	555332	316869	서울 강동구
+Mammoth Express	c73	547704	303655	서울 서초구
+Mammoth Express	c73	548572	303659	서울 강남구
+Mammoth Express	c73	548836	301405	서울 서초구
+Mammoth Express	c73	558348	305466	서울 동대문구
+Mammoth Express	c74	557817	305157	서울 동대문구
+Mammoth Express	c75	556887	298746	서울 종로구
+Mammoth Express	c75	556997	298933	서울 종로구
+Mammoth Express	c75	557030	301958	서울 중구
+Mammoth Express	c75	557432	302175	서울 종로구
+Mammoth coffee	c70	551526	310313	서울 송파구
+Mammoth 고기부페 & 샐러드	f60	521050	306294	경기 화성
+Mamonde Cafe	c80	547714	303947	서울 서초구
+Mamre Croissant	f70	555955	283776	서울 강서구
+Mamuk Lounge	f70	515770	404784	충북 제천
+Mamy Blue Jazz Bar	f90	554320	307198	서울 광진구
+Man From Okinawa	f90	547801	295416	서울 관악구
+Man in Moon	f70	556028	296491	서울 서대문구
+Man in the Kitchen	f70	383951	470522	대구 수성구
+Manaus Grill	f70	507932	305115	경기 평택
+Manbu Budae Jjigae	f70	316261	515989	부산 해운대구
+Manbul Temple	s70	390866	503149	경북 경주
+Mancheon3	f70	385551	465040	대구 수성구
+Manchu Wok	f70	496490	299999	경기 평택
+Mandae-san	s50	365290	416363	
+Mandae-san	s70	258333	263110	전남 해남
+Mandae-san	s70	261333	260195	
+Mandae-san	s70	560945	397306	
+Mandae-san	s70	564194	397028	
+Mandala Indian Lounge	f70	556297	290975	서울 마포구
+Mandarin	f70	548783	310200	서울 강남구
+Mandok-san	s50	379165	327244	서울 강남구
+Mandon	f90	565483	277261	경기 고양
+Manet & Monet	c60	315742	514712	부산 해운대구
+Mang-Wondo	f90	555372	290567	서울 마포구
+Mang-orum	s60	136583	226084	제주
+Mang-san	s60	234638	305334	
+Mang-san	s70	249280	378220	여수
+Mang-san	s70	271666	460000	경남 거제
+Mang-san	s70	277111	449166	경남 통영
+Mang-san	s70	277417	440389	경남 통영
+Mang-san	s70	297500	443555	통영
+Mang-san	s70	481916	216084	충남 태안
+Mang-san	s70	526972	425805	강원 영월
+Mangata	f90	558013	298096	서울 종로구
+Mangbu-san	s40	242805	283417	
+Mangch'i-san	s70	230138	252138	전남 해남
+Mangch'i-san	s70	286030	404639	
+Mangdaeam-san	s60	605778	441723	
+Mangdaesan	s60	603695	450001	
+Mangdok-san	s70	393077	385029	
+Mangdok-san	s70	557894	382763	강원 홍천
+Manggaek-san	s60	489056	278834	충남 당진
+Manggi-san	s50	275666	385638	경남 남해
+Manggyeongsan	s60	288055	305972	
+Manggyong-san	s60	470751	305833	충남 천안
+Manggyŏngdae-san	s70	516139	461973	강원 영월
+Manggŭm-bong	s60	358583	227944	
+Mangik 만끽	f70	273932	364811	전남 여수
+Mangil-san	s70	362139	401917	
+Mangil-san	s70	493805	245001	충남 서산
+Mangisa Buddhist Temple	s70	510765	310107	경기 평택
+Mangjae-san	s50	536750	350111	경기 여주
+Mangjae-san	s60	523944	372805	경기 여주
+Mangjeonsan	s60	580305	412444	
+Mangjusan	s50	276472	338751	
+Mangmi-san	s60	487667	239444	서산
+Mangmoe-san	s70	491944	243471	서산
+Mango Guesthouse	h60	148786	248598	제주 서귀포
+Mango Home 망고홈	m70	383569	520946	경북 경주
+Mango Ray Philippines Dessert Cafe	c70	143659	292072	제주 서귀포
+Mangosix Cafe	c80	381256	309029	전북 전주
+Mangosix 망고식스	c40	395180	477570	경북 경산
+Mangosix 전주한옥마을점	c60	381470	314941	전북 전주
+Mangp'o-dae	s70	363028	253861	
+Mangpha	f60	478937	308130	충남 아산
+Mangpo	s50	275862	464277	경남 거제
+Mangpo Makhoe Sanghoe	f70	524673	305947	경기 수원
+Mangpo Sports Park	s70	523678	304983	경기 수원
+Mangrove Goseong	h50	628718	454792	강원 고성
+Mangsan	s50	379424	518794	경북 경주
+Mangsang Beach	s63	559374	509092	강원 동해
+Mangsang Beach	s63	559459	508314	강원 동해
+Mangsang Beach	s63	559985	508083	강원 동해
+Mangu Station	t70	559920	309235	서울 중랑구
+Manguri Gogae	s50	560139	311555	서울 중랑구
+Mangwol-bong	s50	360527	230418	전북 부안
+Mangwol-san	s60	459111	345027	충북 청주
+Mangwol-san	s70	294584	472333	경남 거제
+Mangwolsan	s60	499916	417388	충북 제천
+Mangwolsan	s70	501972	387667	충북 충주
+Mangwŏl-san	s70	213667	251306	완도
+Mangwŏl-san	s70	483722	225973	충남 태안
+Mangxlang82 Heuk Hwa Dang	f70	544273	270113	인천 남동구
+Mangyang-ri	s70	345010	528660	울산
+Mangyeong-dae	s60	614778	442194	인제
+Mangyong-san	s70	435085	435090	
+Mangyŏng-dae	s70	251361	282639	
+Manhang-jae	s50	390888	333695	
+Manhang-jae	s70	514833	489889	
+Manhattan Grill & Bar	f90	558227	288686	서울 마포구
+Manhattan Roast & Co	c70	556047	283312	서울 강서구
+Mani	m73	355551	531945	울산 중구
+Mania Street	f72	550605	302214	서울 서초구
+Mania Street 1	f60	553903	298908	서울 용산구
+Mania Street J	f70	551831	302141	서울 강남구
+Maniac	c70	556857	284004	서울 강서구
+Manila Internation Airport	t70	544805	245036	인천 중구
+Manila Smoke	f70	551498	289484	서울 영등포구
+Manila Town	f70	355500	532023	울산 중구
+Manilog	f90	553409	300617	서울 용산구
+Manimal Smokehouse	f90	553451	298843	서울 용산구
+Manisan	s72	561160	243482	인천
+Manisan	s72	561667	243333	인천
+Manjis Coffee	f70	557083	320106	경기 하남
+Manjo	f80	554501	298508	서울 용산구
+Manjo 카페만조	c90	487309	236920	서산
+Mankind	c90	322970	508677	부산 금정구
+Manmade Cafe	c90	552471	303652	서울 강남구
+Manmyeong-gogae	s40	512027	390751	충주
+Manner Coffee	c70	554680	304648	서울 성동구
+Mano	f9x	381636	310556	전북 전주
+Mano Coffee	c90	479728	306202	충남 아산
+Mano Di Chef	f80	551557	309911	서울 송파구
+Mano Di Chef	f92	549994	303232	서울 강남구
+Mano Sapore	f80	557710	289480	서울 마포구
+Mano di Chef	f72	549829	302958	서울 강남구
+Mano di Chef	f90	556344	298374	서울 중구
+Mano-san	s40	345583	485223	경남 밀양
+Manoa	c50	530989	308566	경기 용인
+Manoah Coffee	c80	550450	271201	인천 부평구
+Manoffin	c50	561931	292059	서울 은평구
+Manoffin	c70	315813	505935	부산 부산진구
+Manoffin	f70	551670	302077	서울 강남구
+Manokamana	f5x	558262	299883	서울 종로구
+Manokamana	f9x	537957	266097	인천 연수구
+Manokamana Restaurant	f70	555902	293617	서울 마포구
+Manokamana Sinchon	f80	555880	293600	서울 마포구
+Manolaeb	m70	555970	299245	서울 중구
+Manor Blanc Seogwipo	c60	124909	256800	제주 서귀포
+Manorei	f80	559225	305312	서울 동대문구
+Manri199	f90	555489	296750	서울 중구
+Manrijae Bistro	f70	555556	296789	서울 중구
+Mansanhyeon	s40	614444	354916	
+Manseok Park	s70	530000	300000	경기 수원
+Mansion 1102	f80	515600	311009	경기 화성
+Mansion37.5	h70	138653	226685	제주
+Mansion9	s70	549989	304127	서울 강남구
+Mansu Chae	f80	548818	255839	인천 중구
+Mansu-san	s70	312778	433805	
+Mansujeong	f70	528343	310292	경기 용인
+Manta	c70	385971	456564	대구 달서구
+Manta	f90	550307	304015	서울 강남구
+Mantoku-san	s50	259223	274389	전남 강진
+Manu Terrace	f90	548215	304564	서울 강남구
+Manual Coffee	c70	566880	278426	경기 고양
+Manuals	c70	549494	312119	서울 송파구
+Manufact Coffee	c70	551804	295806	서울 용산구
+Manufact Coffee	c70	557859	296798	서울 종로구
+Manufact Coffee Roasters	c70	554537	322407	경기 하남
+Manufact Coffee Roasters Yeonhui	c90	556779	292962	서울 마포구
+Manwolbong	s60	586444	457362	
+Manwolsan	s60	595321	469369	
+Manzizak	f50	527457	315047	경기 용인
+Mao	f90	548566	300379	서울 서초구
+Maosan	s40	516916	344973	경기 이천
+Map'a-san	s50	280806	443806	경남 통영
+Mapdal Seoul	s60	554129	305724	서울 성동구
+Mapdang	f50	548159	292960	서울 관악구
+MapieCafe&Pub	c60	507916	305115	경기 평택
+Mapingpa	c90	555381	290580	서울 마포구
+Maple Hill	c70	342698	287850	전남 장성
+Maple House	f70	554304	298756	서울 용산구
+Maple Top Pancake Club	f90	554150	305695	서울 성동구
+Maple Tree Coffee	c70	535057	310573	경기 성남
+Maple Tree House	f90	553505	299391	서울 용산구
+Maple Tree House	f90	558684	298196	서울 종로구
+Maple: Store	m70	550938	310016	서울 송파구
+Mapo Charcoal Grilled Short Ribs	f70	315478	511875	부산 수영구
+Mapo Eight	c70	553782	294405	서울 마포구
+Mapo Global Mart	m70	554157	294125	서울 마포구
+Mapo Happiness Sharing Food Market	m50	556506	289816	서울 마포구
+Mapo Jokbal & Jeon	f70	521013	305305	경기 화성
+Mapo Sutbul Galbi	f90	552078	303275	서울 강남구
+Mapo-gu Office Station	t70	556389	290306	서울 마포구
+Mar,Rueda	f80	396410	295484	전북 익산
+Marado Island	s80	112203	226934	제주 서귀포
+Maraesan	s60	276361	374222	전남 여수
+Marah Coffee Rosters	f70	523924	313521	경기 용인
+Marble Bake	f60	552914	296931	서울 용산구
+MarblePlus	m50	541100	311800	경기 성남
+Marcel Cafe&bar	c80	552115	291849	서울 영등포구
+Marcel Yeonnam	c70	556163	292423	서울 마포구
+Marcelle	f80	552323	303480	서울 강남구
+March 9 coffee	c70	555858	291527	서울 마포구
+March Coffee	c50	551887	293190	서울 영등포구
+MarcoShop	s60	552387	302776	서울 강남구
+MarcoWorks Roasting Lab	f80	554380	305790	서울 성동구
+Mardi Mercredi	s72	554963	300968	서울 용산구
+Mardi Mercredi HQ 마르디 메크르디	m90	553593	300120	서울 용산구
+Mare 1992	f60	578852	269693	경기 파주
+Mare E Cielo	f70	274256	375472	전남 여수
+Mare Vento	f80	146259	231171	제주
+Maremma Trattoria	f80	553724	300006	서울 용산구
+Maremons Hotel Sokcho	h90	616693	460639	강원 속초
+Marenkim Flower art Studio	m60	551343	289389	서울 영등포구
+Maret	c70	438623	335319	대전 유성구
+Marevo Beach Hotel	h90	144823	230393	제주
+Margaux	c80	132224	284490	제주 서귀포
+Margaux-plain	f82	382330	473800	경북 경산
+Margaux-plain	f82	384003	473075	대구 수성구
+Mari Coffee	c70	551389	290589	서울 영등포구
+Mari Meokja	f70	556070	298440	서울 중구
+Mari garden	m50	397860	271101	전북 군산
+Mari's Cake	f80	560716	292406	서울 은평구
+Marie	m70	132231	284480	제주 서귀포
+Marie mon dieu	m70	551970	302214	서울 강남구
+Marigold	c50	576392	487421	강원 강릉
+Marigold	c70	565440	301114	서울 강북구
+Marilyn Wine	m70	549509	301530	서울 서초구
+Marilyn 마릴린	f50	549377	301377	서울 서초구
+Marina Bistro	f70	560090	279094	경기 김포
+Marina Buffet	f80	293885	353367	전남 순천
+Marina Korea	s50	554511	295223	서울 마포구
+Marina Lounge korea	f60	546743	243550	인천 중구
+Marina Snack	f70	588597	369849	강원 춘천
+Marina bay cafe	f50	578530	304600	경기 양주
+Marinabay	h90	278665	238845	전남 목포
+Marinbay	c70	307508	456355	경남 창원
+Marinbay Hotel	h80	275642	365868	전남 여수
+Marine City, HaeUnDae Beach	s80	315623	514562	부산 해운대구
+Marine Coffee	c90	551826	297900	서울 용산구
+Marine Guesthouse	h60	556737	297355	서울 중구
+Marine Park	s80	124093	233475	제주 서귀포
+Marion Coffee & Picnic	c70	348692	475423	경남 밀양
+Marion Coffee & Picnic	c70	355113	471040	경남 밀양
+Mariposa 마리포사	c70	386908	459386	대구 대구
+Mariscoffee	c90	483433	317294	충남 천안
+Maristella	c70	619215	458996	강원 속초
+Maritime City	m80	310125	502879	부산 중구
+Marito e Moglie	f80	553469	300888	서울 용산구
+Mariwhale Macaron	f80	555505	292313	서울 마포구
+Mariwhale Macaron	f80	557656	298418	서울 종로구
+Mari’s Table by Mare di Mari	f60	548629	301569	서울 서초구
+Mark69	f90	554796	304006	서울 성동구
+Market 728	c70	552442	303205	서울 강남구
+Market Cafe	c70	543958	245568	인천 중구
+Market Lane Coffee	c70	550428	300457	서울 서초구
+Market M	m70	558076	297015	서울 종로구
+Market M Stable	f70	564455	467947	강원 평창
+Market Vinoflower	f70	549912	299612	서울 서초구
+Marly	c70	554273	305468	서울 성동구
+Maro Hostel and Lounge	h80	150977	254230	제주 서귀포
+Marong	f50	318127	408382	경남 진주
+Maroon Coffee Roasters	c80	529959	304578	경기 수원
+Marque d'Amour	f90	555998	297957	서울 중구
+Marrakech Restaurant	f90	553420	299226	서울 용산구
+Marrickville	f72	123064	229688	제주 서귀포
+Marrickville	f72	124118	230080	제주 서귀포
+Marriott	h9x	387534	462765	대구 동구
+Marron Bakery	c70	519013	297846	경기 화성
+Marrr	f70	550315	300442	서울 서초구
+Marrr	f90	552520	303879	서울 강남구
+Marrsam	f70	448503	330096	세종 연기
+Mars Bakery	f70	524823	305726	경기 수원
+Mars Burger Co	f70	496011	304554	경기 평택
+Marshall & Lily	f60	560582	282900	경기 고양
+Martin606	c52	313362	276930	광주 광산구
+Martin606	c52	314994	276573	광주 광산구
+Martre2018	f70	555652	290472	서울 마포구
+Maru	f52	436283	335745	대전 유성구
+Maru Jayeonsik Gimbap	f90	557354	298489	서울 종로구
+Maru Shabu	f70	319064	281727	광주 광산구
+Maruji house in hongdae	h70	556165	292023	서울 마포구
+Marushabu Hot Pot Buffet	f80	556310	296502	서울 중구
+Marusim	f70	550191	301079	서울 서초구
+Marvel Monkey	f70	551280	301798	서울 서초구
+Mary Bong	c50	316147	513052	부산 해운대구
+Mary Jane	c50	549831	305463	서울 강남구
+Marymond global	m70	554769	304292	서울 성동구
+Maryong-san	s70	468389	540417	
+Maryŏng-jae	s60	362278	345390	전북 진안
+Masa Tacos	f70	552196	302174	서울 강남구
+Masan Almond Hotel	h70	318064	456502	경남 창원
+Masan Dotseom Marine Park	s50	317713	456342	경남 창원
+Masan Tourist Hotel	h90	320607	458445	경남 창원
+Maseok Station	t80	565230	331235	경기 남양주
+Masi Meat	f90	561273	302873	서울 강북구
+Masigdang	f80	554487	293236	서울 마포구
+Masil	c60	513610	421200	충북 제천
+Masil	f70	535965	293208	경기 군포
+Masil	m70	445470	312419	충남 공주
+Masimo	f80	540162	310704	경기 성남
+Masipub	f60	567690	281019	경기 고양
+Masirange	c70	381457	314883	전북 전주
+Masis	f70	591499	305788	경기 동두천
+Masitte	f70	322720	467985	경남 창원
+Masiwa	f90	579581	491781	강원 강릉
+Masizzim	f50	552947	296452	서울 용산구
+Masizziron	f70	547791	296260	서울 관악구
+Masjid Itaewon	s70	556118	300285	서울 중구
+Masjid Mart & Food	m80	594402	318402	경기 포천
+Mask House	f70	550787	310439	서울 송파구
+Masla	f70	554024	294530	서울 마포구
+Maslow Vape	m70	555590	292647	서울 마포구
+Masong-san	s70	426929	355184	
+Mass Burger	f80	525009	307376	경기 수원
+Mass Coffee	c60	387150	460229	대구 중구
+Mass Coffee	c80	550220	303616	서울 강남구
+Masseria	c90	550662	306055	서울 강남구
+Massi 마씨 성수	f80	561286	315166	경기 남양주
+Massim Gelato	f70	556829	282691	서울 강서구
+Massimodecarlo	s70	552756	303782	서울 강남구
+Massiss	c70	554070	312331	서울 강동구
+Master Coffee	c60	580545	352499	경기 가평
+Master Haibol	f70	556192	292420	서울 마포구
+Masterpiece	m70	554828	287762	서울 양천구
+Mat	f82	148539	247608	제주 서귀포
+Matassa	f72	554167	296262	서울 용산구
+Matborae	f50	557180	298625	서울 종로구
+Matchandeul Wang Sogeum Gui	f80	310280	504000	부산 중구
+Matchandeul Wang Sogeum Gui	f80	315535	505566	부산 부산진구
+Matches	f90	554277	297395	서울 용산구
+Matches 매치스 성수	f90	554128	305809	서울 성동구
+Mate jazz	f82	552241	304372	서울 강남구
+Mate jazz	f92	551483	301598	서울 강남구
+Mater	f90	552338	303465	서울 강남구
+Matiere마띠에르	c70	551502	301649	서울 강남구
+Matiere마띠에르	c70	558548	300839	서울 종로구
+Matilda	f82	554080	299179	서울 용산구
+Matin Kim	m70	554733	305396	서울 성동구
+Matina Lounge	f60	545036	245422	인천 중구
+Matiss Beach Spa Pension	h70	283498	439246	경남 통영
+Matsu	f5x	616224	459985	강원 속초
+Matsue Ramen & Izakaya	f50	555239	291194	서울 마포구
+Matsugaze	f90	551075	305788	서울 강남구
+Matsumi	f70	550230	309544	서울 송파구
+Matt And Mel	c50	372712	283614	서울 중구
+Matt Cafe	c90	551393	304060	서울 강남구
+Mattacco Chicken	f70	553349	299419	서울 용산구
+Mattacco Chicken	f72	554436	305710	서울 성동구
+Mattacco Chicken	f82	554132	306840	서울 광진구
+Mattarello	f90	539556	263197	인천 연수구
+Matte Black	c70	539281	311238	경기 성남
+Matte Black	c70	551367	310429	서울 송파구
+Matte Factory	c80	557624	303016	서울 동대문구
+Matthew Park	c80	557796	296877	서울 종로구
+Mau	f70	435263	342906	대전 동구
+Mau Green Thing	s70	554106	299126	서울 용산구
+Mau Loa	f50	555816	308028	서울 광진구
+Maudie	f90	556747	293014	서울 마포구
+Mauritia Coffee	c70	554689	305228	서울 성동구
+Mauritius Brown	c70	540592	262910	인천 연수구
+Maven Coffee Roasters	c90	557756	289658	서울 마포구
+Mavinos Coffee	c70	575045	307188	경기 의정부
+Mavis Coffee	c90	321058	500842	부산 북구
+Maxim’s De Paris	c80	309453	503905	부산 영도구
+Maxteler	f70	539741	263801	인천 연수구
+Maxwell House	c70	475845	348177	충북 청주
+May	f70	413689	409217	경북 김천
+May And Sugar	c90	563741	278704	경기 고양
+May Bloom	c80	478273	453165	경북 영주
+May Cafe	c60	579076	352516	강원 춘천
+May Clinic Myeongdong	s70	555592	297035	서울 중구
+May. W	c70	551347	306152	서울 강남구
+May26	m50	440527	493075	서울 수영구
+May29	m90	555107	290610	서울 마포구
+Maya mart dongdemun	m60	557175	301141	서울 종로구
+Maybell Bakery	f60	553578	299934	서울 용산구
+Mayjune Gallery	s70	552309	304913	서울 강남구
+Mayo	f70	148953	247877	제주 서귀포
+Mayone Hotel	h90	556263	298592	서울 중구
+Mayplace Seoul Dongdaemun	h90	557613	299869	서울 종로구
+Mayqueen	f70	559611	306149	서울 동대문구
+Mazal Roasters	f60	313748	511257	부산 남구
+Mazarine Office	c90	315025	292379	광주 동구
+Maze Park at Jeju	s80	148939	280074	제주
+Mazeland迷路公園	s72	150970	252200	제주 서귀포
+Mazeland迷路公園	s72	151844	252309	제주 서귀포
+Mazia Bread House	f70	538364	314978	경기 성남
+Meat and Malt	f60	551934	290530	서울 영등포구
+Mega Mall	m60	559330	319774	경기 남양주
+Mercure Ambassador Seoul Magok	h90	556614	282563	서울 강서구
+Mestolata Majung	c90	493100	342876	충북 진천
+Metapolis Mall	m70	520567	306873	경기 화성
+Metro Center Mall	m80	386593	459304	대구 중구
+Mi Manchi	f60	551483	301598	서울 강남구
+Mi Manchi	f60	554769	303965	서울 성동구
+Michael Kors Suwon Lotte Mall	m70	526432	299764	경기 수원
+Midnight Market	f80	553405	299452	서울 용산구
+Millac the Market-밀락더마켓	m90	315419	512704	부산 수영구
+Millakhoe Town Live Fish Market	m60	315559	512380	부산 수영구
+Mini Hotel May Nampo	h80	309830	503230	부산 중구
+Mirador Namhae and Marina	h60	285852	405695	
+Miseong Mandu	f70	315952	515331	부산 해운대구
+Mish Mash	f80	539840	265131	인천 연수구
+Momos Coffee Marine City	c70	315447	514431	부산 해운대구
+Monthly Coffee Magazine	c50	554596	296980	서울 용산구
+More Than Mabel	c80	574952	489033	강원 강릉
+Mother-in-Law’s Mandu	f70	497423	392862	충북 충주
+Mr Princess Mangwon	f70	555307	290509	서울 마포구
+Mugyodong Yujeong Nakji Main	f80	556759	297602	서울 중구
+Muji IFC Mall	m80	552473	292529	서울 영등포구
+Museum Cafe Masil	c70	552630	296542	서울 용산구
+My Secret Mate	c90	555819	293909	서울 마포구
+Myeongdong Jjigae Maeul	f70	521125	309824	경기 화성
+Myeongdong Market	m40	556448	298422	서울 중구
+Myeongdong Matjip The Sic-ddang	f80	556228	298556	서울 중구
+Myeongdong Night Market	m80	556152	298492	서울 중구
+NAGAHAMA MANGETSU	f70	316662	515763	부산 해운대구
+NH Nonghyup Hanaro Mart	m70	520819	310552	경기 화성
+Nagano Market	m70	554126	306004	서울 성동구
+Namdaemun Market	m50	556366	298057	서울 중구
+Namkyung Makguksu	f60	533229	395169	강원 원주
+National Foods Market	m80	553373	299553	서울 용산구
+National Foods Mart	m80	569050	260018	경기 김포
+National Maritime Museum	s80	307829	508001	부산 영도구
+Navy Market	m50	552878	312346	서울 송파구
+Nba Kids Lotte Mall Jinju	m80	318011	413993	경남 진주
+New Mapogalmaegi	f70	549430	249056	인천 중구
+New Taj Mahal	f80	436278	335242	대전 유성구
+New Taj Mahel	f50	533044	279159	경기 안산
+Nice Mangwon	f80	555317	290507	서울 마포구
+Nice Mart 나이스마트	m50	387577	471426	대구 동구
+Nice Weather Market	m80	552072	302116	서울 강남구
+No Matter	f80	552118	302749	서울 강남구
+Noho Marino	c70	554598	291517	서울 마포구
+Nos Mart	m70	524478	306842	경기 용인
+O MANGIA	f70	553401	300980	서울 용산구
+O Mali	f80	571950	269328	경기 파주
+OK Mart	m50	554072	299135	서울 용산구
+OMG FARM Market	f80	496435	304823	경기 평택
+ONLY GO & CO MARKET	c70	554433	304427	서울 성동구
+Oh Mae	f80	275962	366886	전남 여수
+Old Man	f7x	556038	283446	서울 강서구
+Old Mansion	f70	315510	506434	부산 부산진구
+Olive Mart	m70	556528	300713	서울 중구
+Orong Matcha	c70	550604	304842	서울 강남구
+Osan Market	m70	515031	306977	경기 오산
+Outdoor Main Pool	s50	319820	522890	부산
+O’ Malley	f90	524269	340050	경기 이천
+PHYPS MART	m70	556599	301781	서울 중구
+PK Market	m60	554587	322226	경기 하남
+Paks Mall	m70	495832	304462	경기 평택
+Palgong Makchang	f70	386843	459791	대구 중구
+Paolo De Maria	f70	557269	293692	서울 서대문구
+Parnas Mall 파르나스몰	m70	550929	306183	서울 강남구
+Pension Maple	h70	360519	248122	부안
+Peter, Paul and Mary	f90	552496	302676	서울 강남구
+Pierre Marcolini	f70	550415	300393	서울 서초구
+Pikt Roastery Mangwon	c70	555587	290735	서울 마포구
+Pizza Mall	f70	550462	275696	경기 부천
+Pizza Mall	f70	555982	284058	서울 강서구
+Pizza Mall	f72	555624	292303	서울 마포구
+Pizza Mall	f90	550971	300815	서울 서초구
+Pizza Mall	f92	555494	293607	서울 마포구
+Pohang marina	s50	404255	537249	경북 포항
+Pop Mart	m70	557732	298593	서울 종로구
+Premium Market	m70	561662	315138	경기 남양주
+Pyeongtaek Marine	s60	491821	291779	경기 평택
+RADORI MARATANG	f70	520719	306576	경기 화성
+RIMOWA Hyundai Main	s90	552750	302743	서울 강남구
+Rabanne Makeup	m50	551483	301598	서울 강남구
+Rakkojae Seoul Main Hanok	h90	558026	298598	서울 종로구
+Red Marble House	f70	549660	303897	서울 강남구
+Remark Mall	m70	313777	510149	부산 남구
+Rich Mango	c70	130506	231605	제주 서귀포
+Rossi Mango	f90	550640	302460	서울 강남구
+Rosting Masters Hapjeong Branch	c90	555288	291384	서울 마포구
+Roynet Hotel SEOUL MAPO	h70	554186	294833	서울 마포구
+Russian MART	m72	384280	521200	경북 경주
+Russian MART	m72	384527	520678	경북 경주
+Ryusenso Main Store	f70	316144	515627	부산 해운대구
+S'more Market	m70	557901	298238	서울 종로구
+SAN MAR	f50	371325	323785	서울 중구
+SEIO macaron	f70	446383	241608	충남 태안
+SEOUL MARINA Club & Yacht	s50	553480	291144	서울 영등포구
+SEPHORA IFC MALL	m80	552599	292690	서울 영등포구
+SEPHORA PARNAS MALL 세포라 파르나스 몰	m90	550913	306084	서울 강남구
+SHINSEGAE FOOD MARKET	f70	387770	462917	대구 동구
+SJ Flower Market	m50	529105	300753	경기 수원
+SLICE PIZZA MARKET Munjeong Joint	f80	548303	312161	서울 송파구
+SLTD Malong	c70	549817	302956	서울 강남구
+SNOW MAC	s70	550928	303274	서울 강남구
+SSG Food Market	m90	548989	305474	서울 강남구
+SUPER MATCHA	c70	551432	310438	서울 송파구
+Saigon Market	f80	554508	296645	서울 용산구
+Samick Mall Seoul Namdemun	m80	556010	297894	서울 중구
+Sanrio Market	m70	555572	297072	서울 중구
+Sapporo IFC Mall	f70	552537	292610	서울 영등포구
+Seafood Market	f70	620492	459052	강원 속초
+Sejong Mauel Chicken	f80	557639	297166	서울 종로구
+Seojeong-ri Market	m80	505714	305666	경기 평택
+Seosan Mart	m80	478404	245869	충남 서산
+Seoul Mansion	h90	555947	292602	서울 마포구
+Shabu Maksim	f70	316739	513346	부산 해운대구
+Shabu Maksim	f70	383457	461692	대구 수성구
+Shalimar foreign halal mart	f50	347997	541091	울산 동구
+Shensegi Mall	m50	316884	512986	부산 해운대구
+Shin Jang Shopping Mall	m90	508015	304993	경기 평택
+Shindonga Market	m60	309682	502915	부산 중구
+Shinsegae Market	m70	550480	300451	서울 서초구
+Shipbuilding Marine Museum	s60	283437	470129	경남 거제
+Simple Matter Coffee Roasters	c90	552936	284600	서울 양천구
+Slice Pizza Market Seocho	f80	549524	301968	서울 서초구
+Slice Pizza Market Seocho	f80	556848	306857	서울 동대문구
+Sokcho Tourist Fish Market	f50	620443	459019	강원 속초
+Songjeong Marina Resort	h50	317415	519775	부산 해운대구
+Soopter Grove Hub Mangwon	c70	555400	290526	서울 마포구
+Sorae Seafood Market	f70	539983	273610	인천 남동구
+Souvenirs Market	m70	557325	298613	서울 종로구
+Sparkling Atelier MATO	f80	551964	303844	서울 강남구
+Spice Market	f70	553878	312408	서울 강동구
+Spoon The Market	f60	532814	398614	강원 원주
+Ssg Food Market	m90	552348	304413	서울 강남구
+St. Luke Mari	c70	551673	302814	서울 강남구
+Star City Mall	m90	553858	307294	서울 광진구
+Starfield Coex Mall,.seoul	m70	555945	319765	경기 하남
+Starfield MARKET	m70	566160	274493	경기 고양
+Starfield Market	m70	383491	472060	대구 수성구
+Stay Mallae	h60	571449	349799	경기 가평
+Stay1538 평창	h70	566125	467223	강원 평창
+Stone Market	m50	556436	300249	서울 중구
+Studio Mai	s60	555386	292944	서울 마포구
+Sua Mano	f90	587791	372961	강원 춘천
+Suntan Market	m50	508096	305768	경기 평택
+Super Matcha	c70	556815	297818	서울 중구
+Super Matcha	c90	554745	304369	서울 성동구
+Super Matcha	f70	528748	299197	경기 수원
+Super Matcha	f70	552029	302315	서울 강남구
+Super Matcha	f70	552953	296488	서울 용산구
+Super Matcha	f70	554536	322257	경기 하남
+Sushi Mahn	f50	550583	300571	서울 서초구
+Sushi Maiu	f90	316150	516103	부산 해운대구
+Sushi Maiu Gangnam CGV	f90	550191	302702	서울 강남구
+Sushi Matsumoto	f70	552460	304603	서울 강남구
+Sweet Bay Mart	m80	351524	543227	울산 동구
+THE MAKAN	f70	552478	292418	서울 영등포구
+THE ROADTING MASTERS	c70	555982	292160	서울 마포구
+TOP Mart	m50	307814	507067	부산 영도구
+Taco Maco Pub and Grill	f80	555873	298616	서울 중구
+Taean Coast National Marine Park	s50	475816	229069	충남 태안
+Taean Nonghyup Hanaro Mart	m70	521123	305771	경기 화성
+Taj Mahal Halal Indian Restaurant	f80	322257	467655	경남 창원
+Taj Mahal Indian Restaurant	f90	323495	488232	경남 김해
+Tasty Seoul Market	m70	552597	292841	서울 영등포구
+Tax Free Shopping Big Market	m60	149984	246191	제주
+Taxco Market	f70	547189	263100	인천 중구
+Thai Thai Martไทยไทย มาร์ท	f70	411313	412321	경북 김천
+The Bean Market	c80	548567	291797	서울 관악구
+The Cafe Maroon F	c50	552391	304292	서울 강남구
+The City 7 Mall	m82	324042	465319	경남 창원
+The Coffee Market 13	c70	555501	301962	서울 성동구
+The Hyudai fresh market	m50	550976	305776	서울 강남구
+The Island Marina	h80	145213	291470	제주 서귀포
+The J Market	m70	516831	310741	경기 화성
+The Makan	f80	551335	311053	서울 송파구
+The Malt House	f90	519660	309833	경기 화성
+The Malt Shop	m70	551036	304443	서울 강남구
+The Manjock	f70	354413	526104	울산 남구
+The Mansion	c72	553608	299912	서울 용산구
+The Marevo	h90	525355	307262	경기 수원
+The Margaux Grill	f90	550389	300475	서울 서초구
+The Mart	m70	519407	305896	경기 오산
+The Martin	f70	558091	297159	서울 종로구
+The Maruji Guesthouse	h80	556165	292023	서울 마포구
+The Masala	f80	556339	298282	서울 중구
+The Mat Zone	f80	556293	299131	서울 중구
+The POONGLIM Mart	m70	551864	250339	인천 중구
+The Pizzeria Market HBC	f60	554104	298727	서울 용산구
+The Town Mall Yeonsu	m70	540420	268112	인천 연수구
+The river mall	m60	556607	315794	서울 강동구
+Tim & Mary	c70	556175	299181	서울 중구
+Tommy's TOY market	s50	557229	301396	서울 종로구
+Tong Bok Market	m60	499645	308392	경기 평택
+Tong Yeong Marina Resort	h60	282755	443993	경남 통영
+Tongbok Traditional Market	m60	499719	308397	경기 평택
+Tongyeong Hansan Marina Resort	h70	280496	443453	경남 통영
+Top Mart	m60	323073	485819	경남 김해
+Top Mart	m70	405020	535908	경북 포항
+Top Mart Haeundae	m60	316893	517101	부산 해운대구
+Top+ Mart	m70	287786	469297	경남 거제
+Travel Maker	f90	555984	292421	서울 마포구
+Travel Mate 트래블메이트	m70	546771	243427	인천 중구
+Two Matter Coffee	c70	547648	304260	서울 서초구
+U MARKET 24	m70	555872	292721	서울 서대문구
+Ultra Marine	c70	136946	220602	제주
+V mansion	h70	554518	292577	서울 마포구
+VERSACE Seoul Shinsegae Main	s90	556037	298083	서울 중구
+Veloso Mangwon	s70	555711	290440	서울 마포구
+Vietnam Street Food Market	f80	549893	302612	서울 강남구
+Votre Maison	f50	552627	303507	서울 강남구
+W Macaron	f60	553476	299659	서울 용산구
+Walyong Market	s60	385427	449825	대구 달서구
+Wanda Mansion	f90	576382	488392	강원 강릉
+Wellbeing Mart	m80	553907	298933	서울 용산구
+Western Bay Marina Hotel	h90	497698	284227	경기 평택
+Wholesale Mart	m70	325767	509121	부산 금정구
+With Macaroon	f70	558062	308675	서울 중랑구
+Wolmyeong Main Stadium	s70	396389	274633	전북 군산
+Woo Marble	f60	536221	310521	경기 성남
+Woojoo Food Market	m80	549321	311747	서울 송파구
+World Magazine	m70	551670	302260	서울 강남구
+Xpress Mart	m70	582385	298591	경기 양주
+Xxcoffee Maker	c70	557546	297350	서울 종로구
+Yago Mandoo	f80	553410	299573	서울 용산구
+Yangdong Market Station	t90	315432	290135	광주 동구
+Yido Mansion	f82	554375	294872	서울 마포구
+Yido Mansion Live	f50	552347	292374	서울 영등포구
+Yongsan Market	m90	553436	297456	서울 용산구
+Yonsei University Maeji Lake	s60	527921	390657	강원 원주
+Yonsei University Main Gate	s70	527667	390661	강원 원주
+Zozo Asian Mart	f60	316617	416303	경남 진주
+a bamboo, songjoeng main branch	f60	317371	519660	부산 해운대구
+bread mama	f60	433281	333831	대전 유성구
+cafe MARIS	c70	483434	317298	충남 천안
+cafe mate	c50	574219	305062	경기 의정부
+café madal	c72	550991	310873	서울 송파구
+carbo MAMA's	f70	547225	304108	서울 서초구
+chicken maru	f60	549576	284364	서울 구로구
+hmm market	m70	554182	298692	서울 용산구
+issue 이슈모리 스시 전문 이자까야	f90	315280	505820	부산 부산진구
+la marguerite	f70	550031	306114	서울 강남구
+ma chance	c60	557937	297160	서울 종로구
+ma.미	f70	554478	293260	서울 마포구
+machu	c50	316292	288393	광주 서구
+mad coffee	c70	550785	306209	서울 강남구
+madame 마담	m70	558074	296682	서울 종로구
+madang	c70	354087	533794	울산 남구
+made by yeonnam	m70	556382	292575	서울 마포구
+magictree	f60	500390	293134	경기 용인
+magnolia design cafe	c70	553261	299061	서울 용산구
+mahlwerk	s90	555913	300463	서울 중구
+maidreamin	c70	555199	292082	서울 마포구
+maison crokee	c70	546557	288795	서울 금천구
+maison de ALOHA	m50	555600	292845	서울 마포구
+maison de petite four	f70	148366	247815	제주 서귀포
+maison fabric	m50	551740	305217	서울 강남구
+majangdongkimc	f60	315687	506115	부산 부산진구
+makioreum	f80	483437	313466	충남 천안
+makkkeulline	f90	551108	305607	서울 강남구
+maldives	f70	395922	297911	전북 익산
+maldives	s90	524623	305921	경기 수원
+mammoth coffee express	c70	554546	304302	서울 성동구
+mammoth express	c70	521073	309750	경기 화성
+mammoth express	c74	556319	296838	서울 서대문구
+mammy blue	f90	554320	307175	서울 광진구
+mammy mammy	f50	554862	292208	서울 마포구
+mamre	f60	539451	265110	인천 연수구
+mamu	c5x	533479	284922	경기 안산
+manchenje 만천재 cafe	c80	554582	296870	서울 용산구
+maneground	h80	155067	269245	제주
+manetkim	f50	337627	276468	
+mangti	c60	463650	348850	충북 청주
+manhole	c90	552300	289936	서울 영등포구
+manoffin gallery	f70	557105	300848	서울 종로구
+mansion de nuance-맨션 드 뉘앙스	c60	579797	395541	서울 용산구
+marbella	s60	549885	303714	서울 강남구
+marge coffee	c70	396615	492426	경북 영천
+marimekko	m70	550868	306125	서울 강남구
+marimekko	m70	552010	302302	서울 강남구
+marin	s72	551915	300790	서울 서초구
+mariola bakery	f50	565622	277007	경기 고양
+maru	c63	551483	301598	서울 강남구
+masklab	m60	555957	292503	서울 마포구
+massisso	f70	500152	322344	경기 안성
+matassa	f72	554111	295436	서울 마포구
+matwang	f80	435067	338784	대전 서구
+mava	f90	557722	299161	서울 종로구
+may.b	c60	276493	362022	전남 여수
+may.de.meal	f60	552931	264130	인천 서구
+may26	f70	551547	301426	서울 서초구
+mayB	c70	548495	290048	서울 구로구
+spice market	f90	555512	297356	서울 중구
+บิ็กซีมาร์ทไทย ชางวอน BigC Mart	m80	321554	468681	경남 창원
+ร้าน Look chin mai ka ฮงแด	f70	555258	292163	서울 마포구
+ร้านไทยมกโพ ,Asia Mart, 아시아마트	m60	280588	242230	전남 목포
+ร้านไทยเจ้าพระยาasia mart คูมี	f80	409909	436123	경북 구미
+又 MATA	f7x	551004	310871	서울 송파구
+首爾弘益大學-弘益公園free Market	s70	555240	292347	서울 마포구
+가솔린앤로지스	f70	315505	506312	부산 부산진구
+갈천약수	s52	589800	449999	
+갈천약수가든	f70	590864	450337	
+갈천오토캠핑장	h80	591179	450046	
+강FF Mansion	h60	555742	292007	서울 마포구
+강릉 해품달펜션	h80	579017	481492	강릉
+강원도 평창 한화리조트 휘닉스파크	h60	558676	431875	강원 평창
+강원도 평창 휘닉스파크 스키장	h80	558187	432439	강원 평창
+갤러리 0도씨 연희동	s80	557822	293298	서울 서대문구
+갤러리카페 다미아	c90	574482	309023	경기 의정부
+고카페	c60	434640	340099	대전 유성구
+고카페 Gokaffe	c90	552976	296456	서울 용산구
+골프존카운티 선운	s90	343580	270200	전북 고창
+광교 짐앤골프	s70	529979	304353	경기 수원
+금뚜껑	f70	559028	301878	서울 성북구
+김녕미로공원 Jeju Kimnyoung Maze Park	s90	153658	277234	제주
+김밥마을 Gimbap Maeul	f70	315949	505798	부산 부산진구
+김종욱 셰프의 중국요리	f50	576521	488023	강원 강릉
+꺄페두	c70	405996	537618	경북 포항
+꾸까 강남점	m70	549666	302865	서울 서초구
+나무늘보 Manbo의 카툰&북카페	c80	555886	299989	서울 중구
+나주산포 Big Asia Mart	m80	303599	280336	전남 나주
+남대문시장 Namdaemun Global Market	m90	555923	297768	서울 중구
+노 타메노 스키야키	f90	151418	252023	제주 서귀포
+노렌	f70	620423	459112	강원 속초
+노렌스시	f90	319865	457308	경남 창원
+노렌인	f70	541406	297992	경기 과천
+니나노 고카트	s70	543268	301841	경기 과천
+다미	f60	552806	303103	서울 강남구
+다미	f70	551998	292748	서울 영등포구
+다미	f70	564865	291505	서울 은평구
+다미	f80	385546	455242	대구 달서구
+다미 손칼국수	f70	556421	294499	서울 서대문구
+다미 죽	f90	556194	298414	서울 중구
+다미가	f50	568655	503590	강원 강릉
+다미가 한방카페	c80	557878	303675	서울 동대문구
+다미곱창	f72	551758	302129	서울 강남구
+다미곱창 강남본점	f70	550125	302703	서울 강남구
+다미관	f70	565404	262047	경기 김포
+다미국수집	f90	554551	305468	서울 성동구
+다미국시	f70	555984	296274	서울 서대문구
+다미김밥	f70	510132	537310	경북 울진
+다미김밥왕	f70	549981	302763	서울 강남구
+다미돈까스	f70	552465	289325	서울 영등포구
+다미돈까스	f70	556061	298708	서울 중구
+다미로띠	f70	482242	313323	충남 천안
+다미만두	f82	553422	295842	서울 용산구
+다미만두 송내점	f70	548922	275629	경기 부천
+다미만두원효본점	f60	553430	295836	서울 용산구
+다미보쌈	f70	514749	420696	충북 제천
+다미복전문점	f80	314958	511309	부산 수영구
+다미부대찌개	f70	386107	312582	전북 전주
+다미선	f70	556006	282932	서울 강서구
+다미선	f90	549536	302825	서울 강남구
+다미소	f70	550506	304280	서울 강남구
+다미수제왕돈까스	f60	610181	307702	경기 연천
+다미식당	f70	264586	327352	전남 고흥
+다미아	f50	563202	336019	경기 남양주
+다미안	f50	123713	251163	제주 서귀포
+다미안 베이커리 평택점	f50	477271	307194	충남 아산
+다미안베이커리	f70	139050	222887	제주
+다미야	f70	148386	248277	제주 서귀포
+다미왕돈까스	f80	563201	302509	서울 강북구
+다미원	f50	434782	329227	대전 유성구
+다미일식	f60	547206	262534	인천 중구
+다미재	c60	610750	371400	강원 화천
+다미재	c70	558216	299757	서울 종로구
+다미정	f70	355533	476179	경남 밀양
+다미정	f70	410956	440295	경북 구미
+다미정	f70	549396	311624	서울 송파구
+다미정	f90	312843	288535	광주 서구
+다미정	f90	542533	328459	경기 광주
+다미정일식	f70	319656	283946	광주 광산구
+다미참치	f50	550197	277389	경기 부천
+다미초밥	f70	411722	434058	경북 구미
+다미초밥	f80	321966	508018	부산 동래구
+다미추어탕	f50	609122	327351	경기 포천
+다미카츠 매봉점	f60	548568	304538	서울 강남구
+다미포차	f60	403220	536500	경북 포항
+다미포차	f60	577925	285062	경기 파주
+다미해물탕	f70	551870	310245	서울 송파구
+다미향	c70	307012	374455	경남 하동
+다미헌	f70	354077	533958	울산 남구
+다미회	f90	150047	253123	제주 서귀포
+다미회집	f40	323573	468685	경남 창원
+다미횟집	f50	482892	313452	충남 천안
+다미횟집	f80	450526	233641	충남 태안
+단일메뉴 김치찌개 전문점 양푼이집 압구정 본점	f70	552221	302761	서울 강남구
+달케디저트카페	c70	434236	338538	대전 서구
+닭공방X김희은 셰프	f70	549687	305367	서울 강남구
+담금 올림픽점	c80	552532	312843	서울 강동구
+담금젤라또	f90	556479	319692	경기 하남
+당항포 관광지	s40	305439	439533	경남 고성
+당항포그린횟집	f70	304626	438305	경남 고성
+대백손칼국수 Hand Made Noodles	f70	386728	462423	대구 수성구
+대익차 태티아	c60	551839	291299	서울 영등포구
+더 레스토랑 다미아노	f50	520511	311062	경기 화성
+더 마켓 키친 The Market Kitchen	f90	557046	297552	서울 종로구
+더 맨션 the mansion	f90	553493	299371	서울 용산구
+더빨강	f80	537989	311591	경기 성남
+도스마스 Dos mas	f70	555839	304040	서울 성동구
+동탄 꽃집 Lee & Lee Flower Market	s80	525236	291988	경기 화성
+동홍분식	f60	126680	256822	제주 서귀포
+디차이나	f50	554955	291072	서울 마포구
+라마다호텔앤스위트 평창	h70	568850	475278	강원 평창
+라메종뒤땅 La Maison du Temps	f90	549626	301397	서울 서초구
+라멘, 모으다	f70	565430	268509	경기 김포
+라베니체-Laveniche March Avenue	m80	561520	271600	경기 김포
+라붐	f50	416093	539732	경북 포항
+라붐팩토리	c80	539463	297621	경기 안양
+라붐펜션	h60	366862	546455	경북 경주
+레디유 lediu korea makeup kbeauty	s80	555768	291982	서울 마포구
+레오마켓 :: leo market	m70	313316	508895	부산 남구
+롯데슈퍼 평창진부	m90	563859	455856	강원 평창
+루키 더 셰프	f70	548198	298354	서울 서초구
+르번미	f52	549441	305213	서울 강남구
+르번미	f62	551588	304017	서울 강남구
+르번미	f62	551807	298707	서울 용산구
+르번미	f62	552048	297526	서울 용산구
+르번미	f70	555534	307906	서울 광진구
+르번미 신세계백화점 천안아산점	f70	481929	315598	충남 천안
+르번미 진주점	f70	320891	411103	경남 진주
+르번미 태릉점	f70	561867	307632	서울 중랑구
+리스토란테 셰프스키친	f70	270332	402532	경남 남해
+리지 대만식당	f90	535076	393194	강원 원주
+리지코티지	c90	129106	232789	제주 서귀포
+마넷 MANET	m60	551483	301598	서울 강남구
+마듀 MADIU	f70	386067	460688	대구 중구
+마라와라 malawara	f80	550352	303972	서울 강남구
+마라쿠시 Malakushi	f90	553316	297543	서울 용산구
+마로 MARO	s60	132478	283855	제주 서귀포
+마루 Maru	f90	557026	297546	서울 종로구
+마르르 marrr	f70	551371	310429	서울 송파구
+마마 제이미 Mama Jamie	f70	538461	296408	경기 안양
+마망갸또 Maman Gateau	f70	437496	338205	대전 유성구
+마메종 Ma Maison	m80	438345	331930	대전 유성구
+마벨 MaBelle	c70	401671	534264	경북 포항
+마빈 Mabeans	c80	496850	393181	충북 충주
+마주 MAZOO	f70	554611	294389	서울 마포구
+마치마치 가로수길 machi machi	f70	551915	302250	서울 강남구
+마치마치 강남역점 machi machi	c82	549947	302788	서울 강남구
+마치마치 강남역점 machi machi	c82	551502	301649	서울 강남구
+마치마치 안국 Machi Machi	c80	557869	298656	서울 종로구
+마치마치 종로 Machi Machi	c70	556912	298451	서울 중구
+마크로스터스 Marc Roasters	c90	541547	272911	인천 남동구
+마티뇽서울 Matignon Seoul	f80	552742	303815	서울 강남구
+마포 술집 이자카야 하나미 Mapo event izakaya	f60	553963	294878	서울 마포구
+막지 연희점 MAKJI Yeonhui	f70	556911	292997	서울 마포구
+만평우동 manpyeongudon	f70	558009	288883	서울 마포구
+말리가 Maligawa	c60	150452	254024	제주 서귀포
+말앤북스	m90	544772	269679	인천 남동구
+말차이트 Mahlzeit	f80	149419	295516	제주 서귀포
+맑음 Malgum	f82	547022	263410	인천 중구
+맑음 Malgum	f82	547169	262588	인천 중구
+망고스튜디오 Mango Studio	s50	564282	263969	경기 김포
+매니아스트리트케이 Mania Street Kay	f70	553603	296053	서울 용산구
+매드포갈릭 Mad for Garlic	f50	550319	295663	서울 동작구
+매튜 matthew	f90	553921	306197	서울 성동구
+맥스그릴 평창점	f60	558735	432252	강원 평창
+맴맴 Maem Maem	f70	548357	292924	서울 관악구
+맹그로브 mangrove	h50	628727	454793	강원 고성
+메가마트 MEGA MART	m70	325459	522263	부산
+메가마트 MEGA MART	m70	337315	515078	경남 양산
+메이드인제이 madeinj	f80	310280	504000	부산 중구
+메이포 May Pho	f70	316508	516906	부산 해운대구
+메종렁뜨멍 Maison Lentement	m70	541020	313603	경기 성남
+메종플레장 Maison Plaisant	s70	555886	299989	서울 중구
+모리티아 Mauritia	f90	509186	345367	서울 성동구
+모물펜션	h50	145236	230825	제주
+묘리순대 홍대본점	f80	555673	292551	서울 마포구
+무언막걸리 Mooun Makgeolli	f60	310071	502634	부산 중구
+무의도 실미도 해수욕장	s70	540238	240118	인천 중구
+문헌근린공원	s40	517370	305374	경기 오산
+문헌서원	s70	409134	278506	충남 서천
+문헌전통호텔	h60	409092	278359	충남 서천
+믈로	s70	315743	511636	부산 수영구
+미슌	f90	549591	301447	서울 서초구
+민들레영토 평창리조트	h60	558760	431605	강원 평창
+배 수사	f82	556682	298174	서울 중구
+배도니	f62	317960	507600	부산 부산진구
+배도니	f72	319507	507134	부산 동래구
+백운호수 라붐	f90	538392	300671	경기 의왕
+백장미경화점	f50	315526	468595	경남 창원
+백장암	s82	344275	361970	전북 남원
+베툴라	c70	511084	335188	경기 용인
+벨피아또	f50	553818	307088	서울 광진구
+보레브	f70	545288	270518	인천 남동구
+부뚜막 산채돌솥밥	f70	354123	525492	울산 남구
+부띠끄 풀빌라펜션 소토보체	h80	569700	388901	강원 홍천
+부산 Hotel Marine View	h70	315409	512441	부산 수영구
+북한산 평창동길	s50	562227	297702	서울 종로구
+북한산둘레길 평창마을길	s82	560831	297552	서울 종로구
+북한산둘레길 평창마을길	s82	561709	297502	서울 종로구
+블렌딩바 망원 blending bar mangwon	f70	555331	290821	서울 마포구
+비바플렉스 몰 VivaPlex Mall	m90	564603	368177	강원 홍천
+비전스트롤 망원점Visionstroll Mangwon	c90	555717	290382	서울 마포구
+비콘	c50	552082	262515	인천 서구
+비콘그라운드	m50	317198	510976	부산 수영구
+빼삐	f70	554523	292443	서울 마포구
+산채	f70	552729	291628	서울 영등포구
+산채가	f70	550549	292220	서울 영등포구
+산채고을	f70	541058	295138	경기 안양
+산채따라 맛따라	f70	528473	339698	경기 이천
+산채랑 황태랑	f90	557535	433950	강원 평창
+산채마을	f70	552105	292972	서울 영등포구
+산채마을능이백숙	f60	584741	306168	경기 양주
+산채명가	f72	466104	263092	충남 예산
+산채식당 팔공산본점	f90	398875	469341	대구 동구
+산채왕 산채촌 삼성동직영점	f80	551204	305499	서울 강남구
+산채왕본가	f80	558628	317204	경기 남양주
+산채이야기	f70	467149	264140	충남 예산
+산채정식	f70	531330	284834	경기 안산
+산채정원	f70	554242	294810	서울 마포구
+산채촌	f70	567202	274900	경기 고양
+산채향	f72	556876	297814	서울 중구
+산채향	f92	557080	297209	서울 종로구
+산채향기	f50	578353	268349	경기 파주
+삼원	f70	319652	408131	경남 진주
+삼원 소문난순대국	f70	547376	297585	서울 관악구
+삼원가든	f80	550036	306692	서울 강남구
+삼원갤러리	s90	556162	306412	서울 동대문구
+삼원돈	f80	560293	292276	서울 은평구
+삼원레저타운	h90	477707	234963	충남 서산
+삼원레저타운	h90	478170	245200	충남 서산
+삼원명가	f70	549864	303091	서울 강남구
+삼원부대찌개전문	f40	554817	268013	인천 서구
+삼원상사	f90	387647	459849	대구 중구
+삼원새드	c80	558218	300125	서울 종로구
+삼원송어장	f60	571034	312562	경기 남양주
+삼원수상레저	s90	570848	344806	경기 가평
+삼원식당	f70	557286	297691	서울 종로구
+삼원유리건업 손칼국수	f70	547396	304721	서울 서초구
+삼원일식	f50	550677	275504	경기 부천
+삼원일식	f72	556597	296532	서울 중구
+삼원일식	f72	558909	294495	서울 서대문구
+삼원장 모텔	h90	309777	503022	부산 중구
+삼원장어수산	f60	151163	252621	제주 서귀포
+삼원정	f80	552859	292065	서울 영등포구
+삼원정	f90	125773	241408	제주 서귀포
+삼원칼국수	f70	318207	520037	부산 해운대구
+삼원티앤비	f60	551508	302190	서울 강남구
+삼원페이퍼갤러리	s80	555756	307933	서울 광진구
+삼원해천탕	f90	553981	301408	서울 강남구
+삼원화방	s70	381132	315385	전북 전주
+삼월책방 March Bookstore	m80	524727	304336	경기 수원
+삿뽀로우동집 동홍	f60	125721	257582	제주 서귀포
+새한매실농원	m80	347372	476707	경남 밀양
+새한밭식당	f80	431081	341012	대전 중구
+새한서점	m80	495942	431362	충북 단양
+서해 땅끝 파도리 아치내 캠핑장	h60	471970	212753	
+선운사	c60	557316	298325	서울 종로구
+선운사	s84	349698	257865	전북 고창
+선운사 참당암	s80	349285	256350	전북 고창
+선운사민물장어	f50	545267	273339	인천 남동구
+선운사숯불장어구이	f80	321710	468536	경남 창원
+선운사에서	f50	350408	259587	전북 고창
+선운사풍천장어집	f50	350476	259897	전북 고창
+선운산	f82	525118	303511	경기 수원
+선운산	s75	350818	259904	전북 고창
+선운산	s75	351664	259601	전북 고창
+선운산 낙조대	s50	347814	255986	전북 고창
+선운산 력 풍천장어	f60	550730	275745	경기 부천
+선운산 민물장어	f70	525831	304141	경기 수원
+선운산 수리봉	s80	349861	256891	전북 고창
+선운산 천마봉	h52	347806	256184	전북 고창
+선운산 천마봉	h52	348091	256356	고창
+선운산갯벌풍천장어	f70	559425	294833	서울 서대문구
+선운산송도두툼장어	f70	541388	266035	인천 연수구
+선운산유스호스텔	h90	350345	258321	전북 고창
+선운산장	f90	565824	300250	서울 강북구
+선운산캠핑장	h60	350291	258651	전북 고창
+선운산풍천장어	f80	385287	450204	대구 달서구
+선운산풍천장어	f80	544873	286164	경기 광명
+선운산풍천장어 서오능본점	f70	562658	289569	경기 고양
+선운스테이크	f50	314820	277020	광주 광산구
+선운식당	f50	350326	258556	전북 고창
+선운지구공원	s82	312679	275688	광주 광산구
+선운지구공원	s82	313181	276659	광주 광산구
+성신여대 마룸 ma room	c80	559286	301749	서울 성북구
+세종전통시장-Sejong traditional market	m80	459290	329201	세종 청주
+셰프 PC	c70	567107	275204	경기 고양
+셰프들의 수다	f70	565062	288425	경기 고양
+셰프들의 심야식당	f50	554242	307044	서울 광진구
+셰프리푸드트럭	f70	551342	310413	서울 송파구
+셰프뮤지엄718	f70	319084	521618	부산 해운대구
+셰프스 키친	f80	546580	238684	인천 중구
+셰프스위트	f90	527994	301512	경기 수원
+셰프스키친	f70	284343	470292	경남 거제
+셰프스토리	f50	333860	503899	경남 양산
+셰프앤셰프	f42	565177	306100	서울 노원구
+셰프앤셰프	f52	565452	306026	서울 노원구
+셰프앤피자	m50	310278	504028	부산 중구
+셰프와흑돼지	f70	127835	236245	제주 서귀포
+셰프우전	f70	538067	399508	강원 원주
+셰프의 고깃집	f80	527560	304507	경기 수원
+셰프의 국수 N 육개장	f70	551055	308121	서울 송파구
+셰프의 국수전 부산대	f70	323114	508556	부산 금정구
+셰프의 아이들	c70	552373	289641	서울 영등포구
+셰프의 연어	f70	587385	374169	강원 춘천
+셰프의국수전	f70	548054	288132	서울 금천구
+셰프의국수전 교대역점	f80	549301	301629	서울 서초구
+셰프의비밀주방 feat.진심카츠	f70	544641	315659	경기 성남
+셰프의육개장	f80	552253	303217	서울 강남구
+셰프의포차	f70	527528	304506	경기 수원
+셰프의포차	f70	536986	294315	경기 군포
+셰프의한정식	f70	551788	310435	서울 송파구
+셰프정현	f70	553025	297005	서울 용산구
+셰프하우스	f40	396417	267967	전북 군산
+셰프헤페	f70	528479	301055	경기 수원
+셰프혁	f70	325491	462171	경남 창원
+소금강 켄싱턴호텔 평창	f50	537030	439300	강원 평창
+소토골가든	f50	490127	331509	충북 진천
+소토보체	c90	545872	300069	서울 서초구
+소토쉼터	f80	339017	504690	경남 양산
+소토커피	c70	339194	504874	경남 양산
+소토한우판매장	f70	339583	505035	경남 양산
+속리산 산채순대	f70	462530	349863	충북 청주
+송암골 평창송어 덕소점	f50	559093	322517	경기 남양주
+수사	f50	539066	295141	경기 안양
+수사	f60	531856	283372	경기 안산
+수사	f60	534966	310812	경기 성남
+수사	f60	550455	275658	경기 부천
+수사 Soosa Sushi & Grill	f80	524980	302027	경기 수원
+수사 강서NC백화점	f80	556000	284083	서울 강서구
+수사 인천 논현No점	f50	540064	272553	인천 남동구
+수사soosa	f60	557073	297902	서울 종로구
+순배순대국	f70	548161	288045	서울 금천구
+스푼더마켓 Spoon The Market	f70	552186	511349	강원 동해
+신존떡볶이연구실	f50	387313	471570	대구 동구
+신한카드 판스퀘어 드림홀	s60	557002	297617	서울 종로구
+실미도	f62	540304	239305	인천 중구
+실미도조개구이	f50	544093	238663	인천 중구
+실미도회수산	f40	436627	343066	대전 대덕구
+실미유원지	s90	540258	240337	인천 중구
+실미해수욕장	s70	540049	239186	인천 중구
+실상사 백장암	s60	344230	362502	남원
+싸얌 안양범계점	f70	539261	295412	경기 안양
+써니스피자마켓 Sunny's Pizza Market	f70	532279	309547	경기 용인
+아웃도어 셰프	f70	548255	303858	서울 서초구
+아치뮤직	s70	552273	289812	서울 영등포구
+아치베이커리	f80	310179	503004	부산 중구
+아치서울 용산점	f90	553199	297289	서울 용산구
+아치서재	m70	556343	290631	서울 마포구
+아치치갓포원주점	f60	534717	393265	강원 원주
+아치한상	f80	306844	508128	부산 영도구
+안덕 Andok Mandu	f90	558144	296961	서울 종로구
+애담찹쌀떡	f70	381545	315262	전북 전주
+앰프일레븐 AMP11	f70	537919	311435	경기 성남
+야자미	f70	548673	305123	서울 강남구
+야자수마을	h82	513297	268121	경기 화성
+야자수마을카페	c80	513389	267927	경기 화성
+야자수지붕	f80	387162	459992	대구 중구
+야자수캠핑바베큐	f70	566456	267487	경기 김포
+야자수펜션	h70	279285	466589	경남 거제
+에버랜드 Cucina Mario	f70	529097	319943	경기 용인
+에버랜드 미스테리 맨션 Mystery Mansion	s40	529138	320238	경기 용인
+에버랜드 타운즈마켓 Town's Market	f70	529327	319957	경기 용인
+엘림커피 홀리데이인 평창	c70	565686	467362	강원 평창
+엘크루아파트	s50	475057	298774	충남 아산
+엘크카페	c80	553978	406265	강원 횡성
+여의도 IFC Mall CoffeeBean	c60	552470	292566	서울 영등포구
+여의도 Marriott Hotel	h82	551717	290942	서울 영등포구
+여의도 Marriott Hotel	h82	552121	291838	서울 영등포구
+연분이야기	f40	384646	462324	대구 수성구
+영도 남항동 다미복국	f90	308993	503779	부산 영도구
+오늘통닭 앤 해품달	f70	562110	308302	서울 노원구
+요거트마마-Yogurt mama	f60	387030	459100	대구 북구
+우마린 갤러리 Woo Marine Gallery	s70	315817	515060	부산 해운대구
+울산 평창 리비에르	s60	355191	535685	울산 남구
+원조 괸돌 순두부 보리밥	f60	594091	330861	경기 포천
+월성맨션 Wolseong Mansion	h70	577624	493546	강원 강릉
+웨일로 서울김포공항점	h70	554895	284772	서울 강서구
+웨일집 더블루테라 오션 스테이	h60	618349	460139	강원 속초
+웨일하우스	f70	545183	265751	인천 미추홀구
+웰빙 산채명가	f70	518157	307770	경기 화성
+이민우 산채비빔밥	f70	462075	347016	충북 청주
+이슈나인	m70	529940	297176	경기 수원
+이화마라 Ehwa Mala	f80	556551	267496	인천 서구
+인마치 cafe In March	c90	306939	375076	경남 광양
+인브리즈	f60	409224	539060	경북 포항
+인브스키친	f90	549505	272217	인천 부평구
+인브스키친 구월	f80	546317	266084	인천 미추홀구
+인브스키친 송도점	f70	539289	264314	인천 연수구
+일식 삼원	f70	556883	297989	서울 중구
+장척만포가든	s50	328818	492490	경남 김해
+잼짐 GEM GYM	s90	550099	301167	서울 서초구
+전북대 마실 Masil	c82	384461	312633	전북 전주
+전북대 마실 Masil	c92	382190	314899	전북 전주
+정평 마할로 mahalo	c70	383545	472735	경북 경산
+제기동 한신아파트 111동	s70	558973	303980	서울 동대문구
+제기동마약고기	f70	571315	304654	경기 의정부
+제기시장	m50	558630	303497	서울 성북구
+제기식당	f70	558576	304165	서울 동대문구
+제기집	f80	558572	303447	서울 성북구
+제주 MAMMA	f50	150970	252200	제주 서귀포
+제주 MAMMA	f50	151894	258588	제주
+제주 귀더크-Jeju	c80	144176	228134	제주
+제주 은희네 해장국 제기점	f70	557617	303807	서울 동대문구
+제주면장 평창점	f80	560629	296993	서울 종로구
+조간대	f70	155768	275311	제주
+종로구 평창동 일식 호림	f62	560584	296690	서울 종로구
+종로구 평창동 일식 호림	f72	560809	297015	서울 종로구
+중앙시장 Anyang Central Market	m60	539832	292223	경기 안양
+지리산 산채식당	f70	337380	357963	전북 남원
+지코바	f70	438070	331637	대전 유성구
+지코바	f72	319931	511864	부산 해운대구
+지코바	f72	538322	295203	경기 안양
+지코바 백석점	f70	563876	278908	경기 고양
+지코바 송파1호점	f80	550444	311121	서울 송파구
+지코바 숯불 치킨 둔산 1호점	f80	435545	337833	대전 서구
+지코바 숯불치킨 문덕점	f60	403220	536500	경북 포항
+지코바 신촌점	f70	555741	293534	서울 서대문구
+지코바 아라점	f50	147547	254810	제주
+지코바 영등1호점	f50	394398	295402	전북 익산
+지코바숯불양념치킨	f70	326234	462736	경남 창원
+지코바숯불치킨	f80	352371	543259	울산 동구
+지코바숯불통닭	f80	289227	460520	경남 거제
+지코바원평점	f80	412892	432677	경북 구미
+지코바치킨	f53	550962	302149	서울 강남구
+지코바치킨	f70	320692	512299	부산 해운대구
+지코바치킨	f70	335900	504374	경남 양산
+지코바치킨	f70	354579	533161	울산 남구
+지코바치킨	f70	435457	335764	대전 유성구
+지코바치킨	f70	536917	311446	경기 성남
+지코바치킨	f70	539940	297499	경기 안양
+지코바치킨	f70	547463	310494	서울 강남구
+지코바치킨	f70	553950	321764	경기 하남
+지코바치킨	f70	555545	302501	서울 성동구
+지코바치킨	f70	558603	320908	경기 남양주
+지코바치킨	f72	532594	311233	경기 용인
+지코바치킨	f72	533794	309275	경기 용인
+지코바치킨	f72	544768	314502	경기 성남
+지코바치킨	f72	545055	316503	경기 성남
+지코바치킨	f73	549174	303662	서울 강남구
+지코바치킨	f73	549838	305236	서울 강남구
+지코바치킨	f80	430189	335381	대전 서구
+지코바치킨 고현점	m70	288229	462631	경남 거제
+지코바치킨 문덕	f70	396757	540789	경북 포항
+지코바치킨 원성점	f60	480090	315888	충남 천안
+지코바치킨 탄현점	f80	568927	276486	경기 고양
+지코바치킨 해운대역점	f70	316278	515846	부산 해운대구
+지코바태전1호점	f70	539332	322746	경기 광주
+차삼집 운서역점	f80	548433	248613	인천 중구
+창원 중앙동 셰프의 거리	f80	322513	467959	경남 창원
+창원 중앙동 셰프의 거리	f80	326119	463677	경남 창원
+천우목장	f70	551721	290675	서울 영등포구
+천우목장	f70	578475	308330	경기 양주
+천우보쌈	f50	466565	348201	충북 청주
+천우재	f70	557184	307230	서울 동대문구
+청와삼대 팽성점	f60	496339	305285	경기 평택
+촌선이네행복농장	m50	341560	387299	경남 산청
+추남	f70	553963	312672	서울 강동구
+치킨매니아 평창한화리조트점	f70	557903	433123	강원 평창
+카즈	f70	555032	291016	서울 마포구
+카즈야	f70	550192	303854	서울 강남구
+카즈오	f70	565927	303482	서울 도봉구
+카즈카레	f60	279348	238369	전남 목포
+카즈카잔	f50	555861	297327	서울 중구
+카즈키라멘	f60	410946	442066	경북 구미
+카페 다미	c60	527353	295422	경기 수원
+카페 메이드 Café MADE	c80	556904	300765	서울 종로구
+카페메리골드 cafe marigold	c80	554774	267213	인천 서구
+카페비니 아치울점	c80	557412	312004	경기 구리
+카페플로리 켄싱턴호텔 평창	c60	555903	296608	서울 중구
+칼라 디 소토	c50	579147	269514	경기 파주
+캠프마켓 Camp Market	s70	547022	263410	인천 중구
+커미유	c60	555655	289879	서울 마포구
+커피마마 Coffee Mama	c70	415016	431492	경북 구미
+켄싱턴 호텔 평창	h90	568864	459759	강원 평창
+쿠르몽	f80	553565	273055	인천 계양구
+쿠르베오디오	s60	547636	304238	서울 서초구
+톰아저씨 돈까스	f50	477595	321028	충남 천안
+톰아저씨밥집	f70	551191	304717	서울 강남구
+톰아저씨빵집	f80	380400	290019	전북 김제
+판스시	f60	555804	291714	서울 마포구
+팥집 Farmers Market	f70	539020	308321	경기 성남
+팽성민속5일장	m70	496128	304657	경기 평택
+팽성생활사박물관	s60	496062	304728	경기 평택
+퍼즐	f70	319751	511185	부산 동래구
+퍼즐	f70	540152	310729	경기 성남
+퍼즐Bar	f50	554729	307091	서울 광진구
+퍼즐갤러리	m50	563667	321416	경기 남양주
+퍼즐레코딩스튜디오	s80	550099	295500	서울 동작구
+퍼즐카페 '물루'	c52	531028	284836	경기 안산
+퍼즐카페 '물루'	c52	532360	282201	경기 안산
+퍼즐커피앤하이볼	c70	554806	307253	서울 광진구
+평창 닭다리살 고추장불고기	f90	553204	307983	서울 광진구
+평창 대관령한우프라자	f80	559767	434066	강원 평창
+평창 더화이트호텔 앤 리조트	h90	557578	433375	강원 평창
+평창 숲속의아침	h60	563993	449085	강원 평창
+평창 에델바이스 펜션	h40	566432	471108	강원 평창
+평창 에스뜨레야펜션	h80	537030	439300	강원 평창
+평창 올림피아 리조트	h80	568738	467083	평창
+평창 장평 장터식당	f80	558567	441459	강원 평창
+평창 치유의 숲	c70	536735	439838	강원 평창
+평창 코업스위트하우스	h80	559441	431823	강원 평창
+평창 펜트하우스	h80	537030	439300	강원 평창
+평창 흥정스케치펜션	h50	565067	432004	강원 평창
+평창88송어	m52	534405	450375	강원 평창
+평창88송어횟집	f70	533869	450340	강원 평창
+평창갈비	f52	553914	309302	서울 광진구
+평창갈비	f7x	471527	342146	충북 청주
+평창갈비 방이점	f90	551349	312264	서울 송파구
+평창갈비 호평점	f90	565393	324193	경기 남양주
+평창갈비평내점	f80	565420	325188	경기 남양주
+평창강	f80	558305	441033	강원 평창
+평창강 미다리 야영장	h50	529349	433358	강원 영월
+평창곤드레밥상	f70	549850	268609	인천 서구
+평창군 농특산품판매장	m50	567317	470582	강원 평창
+평창군 미탄면	s60	529215	454011	강원 평창
+평창군 미탄면	s60	534124	449908	강원 평창
+평창군 봉평면 슬로우26	c80	561592	437063	강원 평창
+평창냉면숯불갈비	f70	553198	307501	서울 광진구
+평창대관령한우	f50	558163	441673	강원 평창
+평창대관령한우	f70	556399	435775	강원 평창
+평창동 the piano	c90	561652	297515	서울 종로구
+평창동 북악정	c90	561128	297775	서울 종로구
+평창동 원조 김치찜	f70	536725	310671	경기 성남
+평창동강 민물고기생태관	s72	529271	454211	강원 평창
+평창동강 민물고기생태관	s72	530230	453716	강원 평창
+평창동갤러리	s70	561298	297512	서울 종로구
+평창동의 봄	f80	561050	297056	서울 종로구
+평창동일번지 아트하우스	s70	561514	297865	서울 종로구
+평창동칼국수	f80	560461	296392	서울 종로구
+평창로하스밸리펜션	h60	559771	432098	강원 평창
+평창루지랜드	s80	558141	432763	강원 평창
+평창맛집	f60	537030	439300	강원 평창
+평창메밀	f70	318319	287044	광주 북구
+평창메밀집	f70	551850	303879	서울 강남구
+평창무이예술관	s90	561581	434895	강원 평창
+평창묵은지찜	f70	547713	298268	서울 서초구
+평창바위공원	s90	537647	441062	강원 평창
+평창바자 Flea & Farmers Market	m50	537030	439300	강원 평창
+평창버섯매운칼국수	f70	554717	293276	서울 마포구
+평창별이빛나는밤에	h60	555092	439466	평창
+평창보타닉가든	c70	533572	398841	강원 원주
+평창보타닉가든	c70	547780	425173	강원 평창
+평창봉평메밀식품	m60	556582	443337	강원 평창
+평창봉황마을	h60	549950	439274	강원 평창
+평창산양삼	s70	557928	439086	강원 평창
+평창손왕정막걸리	f60	586108	374234	강원 춘천
+평창송어	f50	550460	323051	경기 하남
+평창숯불갈비	f90	567103	471149	강원 평창
+평창시네마 pyeongchang cinema	s72	558867	441660	강원 평창
+평창시네마 pyeongchang cinema	s72	560124	442136	평창
+평창식당	f70	556644	301559	서울 중구
+평창약초	s60	512696	421401	충북 제천
+평창역 KTX	t70	556196	442997	강원 평창
+평창옛장터	f70	527620	304260	경기 수원
+평창올림픽기념관	s70	566700	470753	강원 평창
+평창올림픽플라자	s70	566647	470780	강원 평창
+평창왕갈비탕	f70	576299	490266	강원 강릉
+평창우리한우타운	f90	564292	456608	강원 평창
+평창우선생	f90	556432	296846	서울 중구
+평창육회	f80	548002	288276	서울 금천구
+평창읍	s70	536750	439584	강원 평창
+평창자생식물원	s80	543362	439790	강원 평창
+평창장국밥	f90	554538	332114	경기 양평
+평창진부막국수	f70	566014	266720	경기 김포
+평창차이나	f50	536889	439309	강원 평창
+평창한우마을	f70	550065	445315	강원 평창
+평창한우마을 대관령지사	f90	567982	470220	강원 평창
+평창한우마을 면온점	f90	556019	434632	강원 평창
+평창한우마을 속초점	f70	620504	451668	강원 속초
+평창한우마을 홍천대명점	f90	567230	369684	강원 홍천
+평창한우마을봉화산식당	f90	535050	392240	강원 원주
+평창할마이집	f80	550073	304126	서울 강남구
+평창현대빌리지	h50	555482	434095	강원 평창
+포가	f80	556289	292602	서울 마포구
+포가 백운호수점	f70	538757	299914	경기 의왕
+포가계산동교자	f70	467237	348616	충북 청주
+포가츠 인 제주	f82	124447	256237	제주 서귀포
+포가츠 인 제주	f92	124285	256344	제주 서귀포
+포메인 마곡발산점 Magok Balsan	f60	555930	283524	서울 강서구
+품 서울	f90	554897	298350	서울 용산구
+피자헛 평창2점	f80	560704	297185	서울 종로구
+하러댄파스타	f80	355368	531678	울산 중구
+한 시골의 셰프	f50	373345	511118	울산
+한남대 마실 MASiL	c80	435100	338500	대전 서구
+한데만데이	f80	411467	435296	경북 구미
+한상훈 셰프의 남산피자	f80	551483	301598	서울 강남구
+한상훈 셰프의 남산피자	f80	556332	302792	서울 성동구
+한옥카페 선운각	c70	565567	299980	서울 강북구
+한화리조트 평창	h70	557865	433170	강원 평창
+합 망포점	f60	524675	305792	경기 수원
+해품가	f72	516435	261797	경기 화성
+해품가	f72	516844	261863	경기 화성
+해품달	f70	387015	449085	대구 달서구
+해품달	f70	546540	310947	서울 강남구
+해품닭	f80	574175	304947	경기 의정부
+해품장 팔팔장어	f90	555985	320358	경기 하남
+해품장팔팔장어	f70	563743	307948	서울 노원구
+해품장팔팔장어	f72	559347	317317	경기 남양주
+해품장팔팔장어 미음나루점	f70	558821	316964	경기 남양주
+해품초	f80	550973	305837	서울 강남구
+호러메이즈 Horror Maze	s60	529020	320418	경기 용인
+호텔 야자	h70	405296	537533	경북 포항
+호텔 야자 남포 롯데	h80	309993	503455	부산 중구
+호텔 야자 서면	h40	315555	505610	부산 부산진구
+호텔 야자 청주터미널점	h80	462367	343285	충북 청주
+홈마리나속초 Homm Marina Sokcho	h90	618474	458143	강원 속초
+황당무계 팽성점	f80	496423	305708	경기 평택
+황태 산채요리전문 털보네	f50	621508	436054	강원 인제
+휘닉스 평창	h8x	537030	439300	강원 평창
+휘닉스 평창 스노우파크	h80	558468	431927	강원 평창
+휴빈커피	c70	575553	489605	강원 강릉

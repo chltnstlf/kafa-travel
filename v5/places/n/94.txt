@@ -1,0 +1,4084 @@
+10 Corso Como Cafe	c90	556391	298170	서울 중구
+103Lab Cafe	f70	555314	511739	강원 동해
+1404 Cafe and Dessert	c50	319197	407908	경남 진주
+1898 Myeongdong Cathedral Mall	m70	556408	298653	서울 중구
+191 Cafe	c80	150586	246889	제주 여수
+1999 Cafe	c70	556233	280828	서울 강서구
+221b cafe	c90	551636	303743	서울 강남구
+24H Caffeine Corner	c70	555760	293701	서울 마포구
+261Street Cafe	c62	323471	487540	경남 김해
+261Street Cafe	c72	323413	488142	경남 김해
+2F Cafe	c70	315849	517074	부산 해운대구
+3pop Pc Cafe	c60	555690	286403	서울 강서구
+4F Cafe	c90	556786	300133	서울 중구
+4rest Showroom & CAFE	c60	556890	297701	서울 중구
+502 Seconds Cafe	c80	563685	306639	서울 노원구
+502 Seconds Cafe	c90	551140	302810	서울 강남구
+604 AVE Bakery & Cafe	c60	565490	268238	경기 김포
+66th Cafe and Restaurant	c90	414892	430930	경북 구미
+713 Cafe	c70	308262	459457	경남 창원
+75 cafe	c50	576817	336541	경기 가평
+777star rider cafe	c70	359648	255701	전북 부안
+7P.M. CAFE	c70	386479	464054	대구 수성구
+8 Cogine Cafe	c90	548730	304679	서울 강남구
+947 cafe	c80	565912	312679	경기 남양주
+955 Cafe	c70	526329	303608	경기 수원
+A Drip Cafe	f60	556155	301048	서울 중구
+A Factory Cafe	c70	151721	252343	제주 서귀포
+A GREAT CAFE	c72	549833	302749	서울 서초구
+A Great Cafe	c50	555172	297298	서울 중구
+A Great Cafe	c72	550238	300286	서울 서초구
+A star Cafe	f60	554915	293776	서울 마포구
+A. Cafe Azit	c80	546746	313932	경기 성남
+A1 Canteen	f70	546917	314835	경기 성남
+A15 Gallery Cafe	c50	564166	267744	경기 김포
+A33 Cafe&Pub	f60	436111	334936	대전 유성구
+AB Cafe	c90	550292	302789	서울 강남구
+AD Cafe	c90	444828	345341	대전 서원구
+AID cafe	c50	556621	300975	서울 중구
+AID cafe	c90	551368	310341	서울 송파구
+ANA Live Cafe	c50	542866	353804	경기 양평
+AND.here CAFE	c50	558224	300414	서울 종로구
+ARKET CAFÉ	c9x	316886	513000	부산 해운대구
+ARKET Café	f92	552768	296491	서울 용산구
+AURORA Cafe	c70	425315	537299	경북 포항
+AVEC El Shop & Cafe	c92	554304	298910	서울 용산구
+AVEC El Shop & Cafe	c92	555063	297948	서울 중구
+Aa Cafe	c7x	153842	283670	제주
+Aa cafenbar	f70	557976	298221	서울 종로구
+Abocodo Café & Bar Cambodia	c70	526651	300227	경기 수원
+Acorn Caricature	s70	556144	292557	서울 마포구
+Acorn Caricature	s70	556236	298471	서울 중구
+Acoustic Castella	f80	386400	460769	대구 중구
+Acqua Di Parma Yellow Cafe	c70	551282	310168	서울 송파구
+Adte Cafe	c70	556517	292428	서울 마포구
+Adventure Story Cafe	c70	555267	291260	서울 마포구
+Aewol Cafe Street	c70	146211	231078	제주
+Agreat cafe	c60	566386	275491	경기 고양
+Ahn's Honey Cafe	c70	552526	290932	서울 영등포구
+Air Cafe	f70	544794	245029	인천 중구
+Air in the cafe	c50	549296	308584	서울 강남구
+Albedo Cafe & Bar 알베도 카페 & 바	c70	123550	236352	제주 서귀포
+Alice Bakery Cafe	f50	554244	288153	서울 양천구
+Alkimia Gelato Cafe	f70	553157	299731	서울 용산구
+All In Cafe 올인카페	c60	382600	462942	대구 수성구
+Alles Cafe	c80	555447	293790	서울 마포구
+Ally Cake	f80	557492	299066	서울 종로구
+Almong Cake	f50	567478	275392	경기 고양
+Almost Home Cafe	f80	552957	296415	서울 용산구
+American Brunch Cafe	f70	557679	298435	서울 종로구
+Amethyst Cavern Park	s80	362464	535618	울산 북구
+Amuse the Cafe	c70	579006	352577	강원 춘천
+Anabolic cafe	c50	559187	294192	서울 서대문구
+Analog Cafe	c90	549496	272321	인천 부평구
+And 유 Café	c90	140468	225409	제주
+Andante Cafe	c50	544985	407622	강원 횡성
+Anita Cafe	c70	284451	442875	경남 통영
+Anna'S Cafe	c80	553875	298805	서울 용산구
+Another Ground Cafe	c80	313571	510207	부산 남구
+Aqua Garden Cafe	c90	551369	310452	서울 송파구
+Archive Cafe	c90	498908	297710	경기 평택
+Ari Cafe	c70	540133	322253	경기 광주
+Arket Cafe	c70	552975	296670	서울 용산구
+Around Cafe	c70	566568	277238	경기 고양
+Art Cafe	f80	539367	262588	인천 연수구
+Art Cafe Ink	f90	332617	527567	부산
+Artisan Bakery & Cafe, Panibelli	c90	315015	294415	광주 동구
+AsiaMix cafe	f80	533046	279063	경기 안산
+Atelier CAFE ARORI	c60	578530	304600	경기 양주
+Atelier Pond Cafe	f70	552831	304037	서울 강남구
+AtoZ cafe	f70	556826	297797	서울 중구
+Atrium Cafe	f90	558872	293433	서울 서대문구
+Atti Cafe	c60	559917	314146	경기 구리
+Attisie Flower&cafe 아띠시에	m60	386916	460984	대구 중구
+Aura gallery & Cafe	c50	333860	503899	경남 양산
+Avant Garde Cafe	c90	309708	501000	부산 사하구
+B brunch cafe	c50	366757	251636	전북 부안
+B 로스터스 = Cafe 비	c50	555320	315496	서울 강동구
+B.Flat Cafe	c60	553015	284264	서울 강서구
+BAR CASE	f70	315571	505657	부산 부산진구
+BAR Catalyst	f80	556124	292517	서울 마포구
+BBQ Premium Cafe	f50	543664	287998	경기 광명
+BBQ Premium Cafe	f70	533714	329431	경기 광주
+BBQ Premium Cafe	f90	556813	298641	서울 종로구
+BBQ&Cafe 85LAB	f50	576110	277499	경기 파주
+BBanggo Bakery & Cafe	f70	549402	272704	인천 부평구
+BEAR CAVE 베어 케이브	f70	553413	299420	서울 용산구
+BENEFICIAR BAKERY CAFE	f70	555310	292430	서울 마포구
+BEOLS Floral Factory & Cafe	c70	547765	296264	서울 관악구
+BHA Cafeteria	f70	129052	228525	제주 서귀포
+BILLY ANGEL CAKE CO	f73	549200	301321	서울 서초구
+BILLY ANGEL CAKE CO	f74	557213	297617	서울 종로구
+BILLY ANGEL CAKE CO	f75	556151	298181	서울 중구
+BILLY ANGEL CAKE Co	f60	565794	312796	경기 남양주
+BILLY ANGEL CAKE Co	f74	556310	297385	서울 중구
+BRANCH CAFE 브랜치카페	c70	387038	464089	대구 수성구
+BRIDGE ON BOOK CAFE	c70	547704	298449	서울 서초구
+BS86 Cafe and Indoor Car Wash	c70	429148	356844	충북 옥천
+BTM French Bakery Cafe	f80	537729	311610	경기 성남
+Baekhyeon-dong Café Street	c70	538470	311123	경기 성남
+Bakery & Cafe	f7x	240015	232839	전남 진도
+Bakery & Café	c7x	608799	466624	강원 양양
+Bakery Cafe Desso	f90	555674	299342	서울 중구
+Bakery Cafe Jolly	c50	565505	324706	경기 남양주
+Bakery Cafe Ohana	f80	549063	350955	경기 양평
+Bakery&Cafe	f7x	547133	516425	강원 삼척
+Balkaymak Cafe 발카이막카페	c70	555395	291655	서울 마포구
+Ballroom Cafe & Dining	f80	550120	293353	서울 동작구
+Bantarr Dessert Cafe	f70	309880	503132	부산 중구
+Baobab Bakery Cafe	c90	524450	294849	경기 화성
+Baobab Kids Cafe	c50	548813	295885	서울 관악구
+Bar & Cafe LOCO	f50	553900	298854	서울 용산구
+Bar Cambrè	f70	549492	303439	서울 강남구
+Base Camp	f60	566541	274214	경기 고양
+Base Note Cafe	c90	148765	249999	제주 청주
+Basement B1 Cafe	c70	558185	308540	서울 중랑구
+Basic Cafe	c60	499914	311504	경기 평택
+Bau Roastery Cafe	c70	535397	391788	강원 원주
+Bavaria Cafe in Itaewon	c60	553367	299212	서울 용산구
+Bbq Premium Cafe 서울대 글로벌공학관점	c70	545473	295033	서울 관악구
+Be Around Cafe	c70	151162	289040	제주
+Be My D: Depound shop & cafe	c70	553484	300068	서울 용산구
+Beach Cafe	f70	139683	224406	제주
+Beacheers Cafe	f80	602236	472302	강원 양양
+Bean tie cafe	c72	381895	314249	전북 전주
+Beans Cafe	f60	550740	311645	서울 송파구
+Beantie Cafe 평화점	c60	379409	313431	전북 전주
+Beer Cabin	f70	556258	297782	서울 중구
+Beetle Bug Candy	f90	555585	292549	서울 마포구
+Behind Dining Cafe	c50	528120	344076	경기 이천
+Beigel Caff'e	f70	555752	291699	서울 마포구
+Bien Bean Lounge Cafe	c80	557889	289222	서울 마포구
+Bigssum Cafe	c80	128785	275014	제주 서귀포
+Billy Angel Cake Co	f53	551735	304103	서울 강남구
+Billy Angel Cake Co	f62	553484	299743	서울 용산구
+Billy Angel Cake Co	f70	537874	311510	경기 성남
+Billy Angel Cake Co	f73	550144	302674	서울 강남구
+Billy Angel Cake Co	f90	553362	290132	서울 영등포구
+Billy Angel Cake Company	f50	558388	298062	서울 종로구
+Bingsu & Dessert Cafe	c70	556117	298319	서울 중구
+Bird The Cafe	c80	555911	298455	서울 중구
+Blackwine Cafe-R	c70	570788	277293	경기 고양
+Blanc Dessert Cafe	c80	555196	314380	서울 강동구
+Blind Melon Cafe	f50	389452	461138	대구 북구
+Bliss Burger & Cafe	c70	556009	299597	서울 중구
+Block & Mason Gallery Cafe	c60	552775	290842	서울 영등포구
+Blue Cafe in	c50	383223	457108	대구 남구
+Blue Mountain Cafe	c80	285440	443301	경남 통영
+Blue Ocean Cafe, Jeju	f70	151854	252319	제주 서귀포
+Blueberry cafe	f70	554507	296506	서울 용산구
+Bmw Motorad Cafe	f60	524142	339985	경기 이천
+BnS cafe	c60	587470	373399	강원 춘천
+Board Game Cafe	c50	313627	509904	부산 남구
+Bodega Cat	f70	556273	299097	서울 중구
+Bohm Art Gallery & Cafe	s60	435100	338500	대전 서구
+Bombom Café	c80	554696	304059	서울 성동구
+Bon Cafe	c50	552568	304319	서울 강남구
+Bon Cafe	c90	146833	233176	제주
+Book Cafe	c7x	545717	244702	인천 중구
+Book Cafe Pao	c70	555841	294605	서울 마포구
+Book Cafe The Book	c70	555713	294393	서울 서대문구
+Book and Rest Cafe	c80	551091	305654	서울 강남구
+Book cafe 'The Story'	c70	556390	292449	서울 마포구
+Boonker Café	c70	315873	506443	부산 부산진구
+Boozy Cat Pub & Taphouse	f60	551960	302374	서울 강남구
+Bottler La Cave	f70	532123	311069	경기 용인
+Box Cafe&Space	c70	555774	292650	서울 마포구
+Bread Cafe M	c70	533301	392999	강원 원주
+Bread Cast	f70	550612	306515	서울 강남구
+Breanny Pie Canteen	f90	553168	296995	서울 용산구
+Breitling Cafe	c50	553068	299103	서울 용산구
+Bright & Breezy: Roastery Cafe	c70	524819	305708	경기 수원
+Brot ART MCM M CAFE	f70	552725	304201	서울 강남구
+Brown Hands Baekje Cafe	c90	311634	503915	부산 동구
+Brown Hands Cafe	c90	548393	304596	서울 강남구
+Brunch Cafe 37.5 Express	f70	554983	295234	서울 마포구
+Brunch Cafe MEIKA	c60	549384	272461	인천 부평구
+Brunch cafe EAN	f80	314836	511216	부산 수영구
+Brunch café '카페보라동'	c70	527817	315704	경기 용인
+Bt21 Cafe	c60	553500	299344	서울 용산구
+Bukchon Café 357	c70	558258	298322	서울 종로구
+Bukchon Story Cafe	c80	558120	298530	서울 종로구
+Burnch cafe	c50	459290	329201	세종 청주
+C Cafe	f80	548521	289614	서울 구로구
+C Flat European Cafeteria	c60	382160	310410	전북 전주
+C Four Cafe	c70	505575	277797	경기 화성
+C' CAFE	f70	437609	339295	대전 유성구
+C,apt,ure	c80	463845	348717	충북 청주
+CACAOBEAN	f80	552124	302360	서울 강남구
+CACHI	c70	550325	302673	서울 강남구
+CACHI Flower Cafe Jongro	c90	557058	298370	서울 종로구
+CAFE	c60	404120	537400	경북 포항
+CAFE	f70	148556	249083	제주 청주
+CAFE 018	c50	314646	292886	광주 동구
+CAFE 235	c70	568881	321294	경기 남양주
+CAFE 37.5	f70	566584	275465	경기 고양
+CAFE 8MM	c80	589593	375032	강원 춘천
+CAFE A.I	c60	547022	263410	인천 서구
+CAFE A.I	c80	552220	262646	인천 서구
+CAFE ABOVE	c90	477145	244778	충남 서산
+CAFE ADD	c70	550325	309107	서울 송파구
+CAFE ARCO	f50	573426	304812	경기 의정부
+CAFE BILIB	c70	530866	282876	경기 안산
+CAFE BLANK	c50	555648	293571	서울 서대문구
+CAFE BLISS 카페 블리스	c70	547820	295302	서울 관악구
+CAFE Basil12	f80	556910	319350	경기 하남
+CAFE BoLC	c80	549439	302848	서울 강남구
+CAFE CHOY	c70	316619	465838	경남 창원
+CAFE COFF	c80	538995	308926	경기 성남
+CAFE COMF	c72	578818	269859	경기 파주
+CAFE CONCRETE	c70	554233	300247	서울 용산구
+CAFE CREAM	c80	313545	509952	부산 남구
+CAFE CÚN	c60	557169	301788	서울 종로구
+CAFE D 55	c80	558239	298140	서울 종로구
+CAFE DE MATINEE	c70	538489	312355	경기 성남
+CAFE DELFINI	c70	555100	297940	서울 용산구
+CAFE De BONA	c50	322103	469683	경남 창원
+CAFE De Young	c50	523303	306710	경기 용인
+CAFE Docking	f60	556890	297701	서울 중구
+CAFE ENNE	c50	545541	260185	인천 중구
+CAFE ETHAN	c80	315211	506634	부산 부산진구
+CAFE GABAEDO	c70	556103	297717	서울 중구
+CAFE GATE	c70	550984	302318	서울 강남구
+CAFE GATE	c90	554859	292052	서울 마포구
+CAFE GREENUS	c70	525931	305939	경기 수원
+CAFE H132	c70	563352	302275	서울 강북구
+CAFE HOOT	c60	385255	467216	대구 수성구
+CAFE J	c70	535085	278220	경기 시흥
+CAFE KUNS	c70	555694	307275	서울 광진구
+CAFE LA	c72	555781	300773	서울 중구
+CAFE LIGHT	c70	366435	251314	전북 부안
+CAFE LIVI	c80	552752	300011	서울 용산구
+CAFE LOGAN	c60	387030	459100	대구 중구
+CAFE LUDIC	c80	400054	459898	경북 칠곡
+CAFE LUNA	f90	535201	272070	경기 시흥
+CAFE MARE	c60	400768	546737	경북 포항
+CAFE MAROS	c80	554816	291891	서울 마포구
+CAFE MIDNIGHT	c70	550954	302633	서울 강남구
+CAFE MINI	c50	315998	516029	부산 해운대구
+CAFE N:Tee	c70	556598	298891	서울 중구
+CAFE NICHE	c90	436163	335433	대전 유성구
+CAFE OBO	c70	554608	297781	서울 용산구
+CAFE OLE	c80	549397	301803	서울 서초구
+CAFE ON	c8x	552739	301769	서울 강남구
+CAFE ORIRI	c50	550302	310990	서울 송파구
+CAFE POSTER	c70	556118	292174	서울 마포구
+CAFE Peanut	c50	549514	273507	인천 부평구
+CAFE Picnic	c90	315077	511363	부산 수영구
+CAFE PÂTISSERIE HANS	f70	550973	305894	서울 강남구
+CAFE ROPLA	c70	551665	301952	서울 강남구
+CAFE SATÜRDAYS	c70	556482	296426	서울 서대문구
+CAFE Sum	c80	555865	284328	서울 강서구
+CAFE TOMO	c60	313126	509808	부산 남구
+CAFE UNI	c50	435122	342557	대전 동구
+CAFE URBAN 13-1 roastery cafe	c60	356990	285599	전북 정읍
+CAFE WEED	c80	463511	349023	충북 청주
+CAFE WHITNEY	c70	551065	308106	서울 송파구
+CAFE YOGI	f80	548998	298071	서울 동작구
+CAFE de FELICITY	f70	554072	299590	서울 용산구
+CAFE i.o	c70	555102	299068	서울 용산구
+CAFE the HUE	h80	567387	337614	경기 남양주
+CAFE you	c70	561468	265298	인천 서구
+CAFE 공감	f90	544263	516773	강원 삼척
+CAFE 다락다락방	c60	525607	320477	경기 용인
+CAFE 드레	c50	519550	302273	경기 화성
+CAFE 선선혜화	c80	558243	300032	서울 종로구
+CAFE 세미	c50	557237	297956	서울 종로구
+CAFE 아우림	c50	330201	396941	경남 산청
+CAFE 오가.다	c73	554324	295261	서울 마포구
+CAFE 오가.다	c75	556721	296816	서울 중구
+CAFE 옥상	c60	522674	481826	강원 정선
+CAFE 잔디의숲	c50	553757	298895	서울 용산구
+CAFE 커피공방	c60	579053	352532	강원 춘천
+CAFE 테라스	c70	543989	405480	강원 원주
+CAFE 황룡원	c90	383663	529040	경북 경주
+CAFE'IN24	c70	551608	303076	서울 강남구
+CAFE, cleaning day	c70	556834	296402	서울 서대문구
+CAFE.NoN	f80	400487	520364	경북 경주
+CAFE.neuru	c60	555343	303536	서울 성동구
+CAFE.neuru	c70	556890	297701	서울 중구
+CAFE7	f8x	556191	298536	서울 중구
+CAFEBRU	c80	435414	336975	대전 서구
+CAFECREAMA	c40	316032	516134	부산 해운대구
+CAFEHO	c6x	550282	302452	서울 서초구
+CAFEKAHVE	c60	528582	301535	경기 수원
+CAFEL	c88	550590	302585	서울 강남구
+CAFEMULE	c90	559022	301851	서울 성북구
+CAFEforêt	c80	434591	341590	대전 대덕구
+CAFEtheBlues	c80	554983	292394	서울 마포구
+CAFE올훼의땅	m70	588206	373002	강원 춘천
+CAFFE BENE	c70	476151	329897	충남 천안
+CAFFE BOSCO	c70	551721	301897	서울 서초구
+CAFFE PASCUCCI	c70	338312	534536	울산 토지구
+CAFFE PASCUCCI	c70	355383	531818	울산 중구
+CAFFE PASCUCCI	c70	437678	339395	대전 유성구
+CAFFE PASCUCCI	c70	481376	310686	충남 천안
+CAFFE PASCUCCI	c70	484428	313786	충남 천안
+CAFFE PASCUCCI	c70	506152	393935	충북 충주
+CAFFE PASCUCCI	c70	522566	307319	경기 화성
+CAFFE PASCUCCI	c70	557224	297691	서울 종로구
+CAFFE Riccardo	c70	551483	301598	서울 강남구
+CAFFE e-NAMOU	c50	529438	285647	경기 안산
+CAFFE e-NAMOU	c60	532360	282201	경기 안산
+CAFFE' Molinari	c70	555820	298302	서울 중구
+CAFFÈ NOI	c70	552471	286444	서울 양천구
+CAFFÈ PASCUCCI	c70	434777	337612	대전 서구
+CAFFÈ del COTONE	c70	554540	304865	서울 성동구
+CAFFÉ	c75	552465	287008	서울 양천구
+CAFFÉ PASCUCCI	c70	311518	504282	부산 동구
+CAFFÉ PASCUCCI	c70	317017	494840	부산 강서구
+CAFFÉ PASCUCCI	c70	322032	284639	광주 광산구
+CAFFÉ PASCUCCI	c70	385912	456162	대구 달서구
+CAFFÉ PASCUCCI	c70	386711	459385	대구 중구
+CAFFÉ PASCUCCI	c70	526084	303503	경기 수원
+CAFFÉ PASCUCCI	c70	534052	311262	경기 성남
+CAFFÉ PASCUCCI	c70	536011	293037	경기 군포
+CAFFÉ PASCUCCI	c70	536021	311449	경기 성남
+CAFFÉ PASCUCCI	c70	539016	309335	경기 성남
+CAFFÉ PASCUCCI	c70	544897	245329	인천 중구
+CAFFÉ PASCUCCI	c70	548260	300438	서울 서초구
+CAFFÉ PASCUCCI	c70	548266	301776	서울 서초구
+CAFFÉ PASCUCCI	c70	548552	303370	서울 강남구
+CAFFÉ PASCUCCI	c70	548887	303097	서울 서초구
+CAFFÉ PASCUCCI	c70	549347	291019	서울 영등포구
+CAFFÉ PASCUCCI	c70	549925	311151	서울 송파구
+CAFFÉ PASCUCCI	c70	550422	275758	경기 부천
+CAFFÉ PASCUCCI	c70	550427	304797	서울 강남구
+CAFFÉ PASCUCCI	c70	551069	306340	서울 강남구
+CAFFÉ PASCUCCI	c70	551412	304194	서울 강남구
+CAFFÉ PASCUCCI	c70	551772	304010	서울 강남구
+CAFFÉ PASCUCCI	c70	553610	297195	서울 용산구
+CAFFÉ PASCUCCI	c70	554100	306818	서울 광진구
+CAFFÉ PASCUCCI	c70	556420	300598	서울 중구
+CAFFÉ PASCUCCI	c70	556983	298953	서울 종로구
+CAFFÉ PASCUCCI	c70	558372	300150	서울 종로구
+CAFFÉ PASCUCCI	c70	570873	268636	경기 파주
+CAFÉ Cubano	c90	555490	292834	서울 마포구
+CAFÉ DE LYON	c70	550458	304475	서울 강남구
+CAFÉ EURO	c60	383812	475216	경북 경산
+CAFÉ LIMÓN	c80	556647	302032	서울 중구
+CAFÉ LN	c70	558109	298186	서울 종로구
+CAFÉ PÂTISSERIE HANS	f70	537837	311529	경기 성남
+CAFÉ PÂTISSERIE HANS	f70	549334	302136	서울 서초구
+CAFÉ PÂTISSERIE HANS	f70	555173	315587	서울 강동구
+CAFÉ YEON	c50	550743	300919	서울 서초구
+CAGED	f70	554678	304488	서울 성동구
+CALI CLUB	s72	551483	301598	서울 강남구
+CALI CLUB	s72	552629	304035	서울 강남구
+CALIF HOUSE	c70	552495	303649	서울 강남구
+CAMANO COFFEE	c70	532056	311544	경기 용인
+CAMP by 커피명가	c90	386809	458721	대구 중구
+CAN's Coffee 캔스커피	c80	534205	281673	경기 안산
+CANDY DE SHOT COFFEE	c70	552290	302497	서울 강남구
+CANO	f7x	548490	311623	서울 송파구
+CARIBOU COFFEE	c70	548548	303394	서울 강남구
+CAROCIA cafe 동백점	c50	526939	315309	경기 용인
+CASA BUSANO	c70	310299	503200	부산 중구
+CASA BUSANO	c70	550680	310924	서울 송파구
+CASA DE SUNJOO	f70	557474	292651	서울 서대문구
+CASA de INJE	f60	596050	407258	강원 인제
+CASS TOWN	f50	547694	296375	서울 관악구
+CATS SAVE HUMAN BEING	c70	557095	301421	서울 종로구
+CAVE -Bar&Fusion Izakaya	f60	556087	292271	서울 마포구
+CHARLIE‘S CAFE	c70	550918	305663	서울 강남구
+CHA’S CAFE	c80	460403	329143	세종 청주
+CLINK cafe&diner	c60	555500	292825	서울 마포구
+CNN Cafe	c70	556030	293574	서울 서대문구
+CNN Café	c50	558911	303436	서울 성북구
+CONG CAPHE	c70	549687	305342	서울 강남구
+COZY dining cafe	c50	485485	344969	충북 진천
+CROW CANYON	m70	555486	289960	서울 마포구
+CUBE CAFE	c90	554543	305330	서울 성동구
+Ca Phe Saigon	f70	551508	305230	서울 강남구
+Ca' Del Lupo	f90	558179	297145	서울 종로구
+CaFe JaMEi	c70	538994	292628	경기 안양
+Cabal Italian Gastro	f70	550255	305064	서울 강남구
+Cabare 1972	f60	553383	300580	서울 용산구
+Cabinet Bagel 캐비넷베이글	f70	528349	301466	경기 수원
+Cabinet Coffee	c50	555864	298556	서울 중구
+Cabinet De Poisson	c70	320139	522958	부산
+Cabinetclub Lounge	m70	549851	303897	서울 강남구
+Cabin캐빈	c70	537139	293426	경기 군포
+CabronSeoul	f80	553366	300558	서울 용산구
+Cache	c70	559094	301951	서울 성북구
+Cachito	c70	147403	248367	제주 서귀포
+Cactus	f50	553944	296944	서울 용산구
+Cactus Garden	s90	500043	311395	경기 평택
+Cactus Museum	c70	124463	254384	제주 서귀포
+Cactus Sewing Club	s80	309383	506765	부산 영도구
+Cadelhas Resort	h70	147585	236706	제주
+Cadette	f90	553611	297467	서울 용산구
+Cafe	c50	296704	348661	전남 순천
+Cafe	c50	310173	481234	경남 창원
+Cafe	c50	310592	502000	부산 서구
+Cafe	c50	333860	503899	경남 양산
+Cafe	c50	341515	339268	전북 남원
+Cafe	c50	456564	472913	경북 안동
+Cafe	c50	496677	349037	충북 음성
+Cafe	c50	539129	295063	경기 안양
+Cafe	c50	548057	287894	서울 금천구
+Cafe	c50	550561	305502	서울 강남구
+Cafe	c50	551710	273492	인천 부평구
+Cafe	c50	552714	304682	서울 강남구
+Cafe	c50	555012	307711	서울 광진구
+Cafe	c50	556945	297913	서울 중구
+Cafe	c50	570563	319174	경기 남양주
+Cafe	c60	384600	521005	경북 경주
+Cafe	c60	406520	538479	경북 포항
+Cafe	c60	429892	337823	대전 서구
+Cafe	c60	430918	345554	대전 동구
+Cafe	c60	463706	348868	충북 청주
+Cafe	c60	498968	311552	경기 평택
+Cafe	c60	540186	327505	경기 광주
+Cafe	c60	541160	325600	경기 광주
+Cafe	c60	543219	279059	경기 시흥
+Cafe	c60	545739	263202	인천 중구
+Cafe	c60	551483	301598	서울 강남구
+Cafe	c60	556149	319061	경기 하남
+Cafe	c60	560908	305257	서울 동대문구
+Cafe	c60	564739	278485	경기 고양
+Cafe	c70	125410	256001	제주 서귀포
+Cafe	c70	295842	376203	전남 광양
+Cafe	c70	349612	292780	전북 정읍
+Cafe	c70	538254	315162	경기 성남
+Cafe	c70	548994	271311	인천 부평구
+Cafe	c70	554699	304105	서울 성동구
+Cafe	c80	148244	250922	제주 청주
+Cafe	c80	272802	372172	전남 여수
+Cafe	c80	316509	411196	경남 진주
+Cafe	c80	386968	458506	대구 중구
+Cafe	c80	397828	271633	전북 군산
+Cafe	c80	445630	312460	충남 공주
+Cafe	c80	463419	346471	충북 청주
+Cafe	c80	499763	317157	경기 안성
+Cafe	c80	504082	308779	경기 평택
+Cafe	c80	516377	422167	충북 제천
+Cafe	c80	534139	268638	경기 시흥
+Cafe	c80	536826	393722	강원 원주
+Cafe	c80	538260	309302	경기 성남
+Cafe	c80	552506	289774	서울 영등포구
+Cafe	c80	555863	292094	서울 마포구
+Cafe	c80	559649	333875	경기 남양주
+Cafe	c80	565507	324721	경기 남양주
+Cafe	c90	291250	471571	경남 거제
+Cafe	c90	293826	369276	전남 광양
+Cafe	c90	434567	339378	대전 서구
+Cafe	c90	521254	327859	경기 용인
+Cafe	c90	548586	298287	서울 서초구
+Cafe	c90	550874	308666	서울 송파구
+Cafe	f50	463967	348878	충북 청주
+Cafe	f70	274420	374873	전남 여수
+Cafe	f70	307597	507134	부산 영도구
+Cafe	f70	550486	304142	서울 강남구
+Cafe	f70	556515	296678	서울 서대문구
+Cafe	f80	385953	464219	대구 수성구
+Cafe	f80	544485	316826	경기 성남
+Cafe	f90	528931	304981	경기 수원
+Cafe & Lounge	f70	565334	505285	강원 강릉
+Cafe & Pub	c6x	533293	286391	경기 안산
+Cafe & Vino	c50	552103	301984	서울 강남구
+Cafe 0.8g	c60	561520	271600	경기 김포
+Cafe 051	c60	315246	505981	부산 부산진구
+Cafe 051	c70	315502	513065	부산 수영구
+Cafe 051	c70	324046	465270	경남 창원
+Cafe 051 Yeouido station	c90	552136	292498	서울 영등포구
+Cafe 064Knot	c60	141124	225996	제주
+Cafe 0732	c90	335947	535929	울산
+Cafe 1 Liter	c70	555276	283431	서울 강서구
+Cafe 101	c8x	559394	318527	경기 남양주
+Cafe 101102	c80	317516	503005	부산 부산진구
+Cafe 101102	c80	320573	507888	부산 동래구
+Cafe 103	c90	396434	540048	경북 포항
+Cafe 1042	c70	539195	295356	경기 안양
+Cafe 1052	c70	390715	376122	전북 무주
+Cafe 106	c80	434296	334072	대전 유성구
+Cafe 111	f90	566303	276769	경기 고양
+Cafe 1126	c80	588592	482529	강원 강릉
+Cafe 123	c50	550633	313055	서울 송파구
+Cafe 1330	c80	563742	278696	경기 고양
+Cafe 13oz	c80	355147	525219	울산 남구
+Cafe 141	c90	129939	276630	제주 서귀포
+Cafe 1503	c80	303879	481435	부산 강서구
+Cafe 178-12	c90	539561	353710	경기 여주
+Cafe 181	f70	485711	343425	충북 진천
+Cafe 181.3	c70	529727	304259	경기 수원
+Cafe 1896	c70	436867	338047	대전 서구
+Cafe 192	c90	349834	506588	경남 양산
+Cafe 1944	c60	404209	536446	경북 포항
+Cafe 1950	c80	125025	241417	제주 서귀포
+Cafe 1976	c90	560928	302940	서울 성북구
+Cafe 1993	c90	557417	298949	서울 종로구
+Cafe 1999	c50	556415	282003	서울 강서구
+Cafe 20 Boon	c70	553197	313860	서울 강동구
+Cafe 202	c80	520399	313999	경기 화성
+Cafe 2020	c70	557245	298740	서울 종로구
+Cafe 224	c70	124114	242438	제주 서귀포
+Cafe 22ne	c70	524156	302962	경기 수원
+Cafe 23 On	c70	463296	345301	충북 청주
+Cafe 23G	c50	380668	454432	대구 달서구
+Cafe 2742	c80	125583	241650	제주 서귀포
+Cafe 282	f80	551672	302548	서울 강남구
+Cafe 2892	c60	552311	293290	서울 영등포구
+Cafe 298	c90	549412	315550	서울 송파구
+Cafe 2brix	c72	437533	332049	대전 유성구
+Cafe 2brix	c72	438988	330856	대전 유성구
+Cafe 3 Stripes Seoul	m70	554132	305512	서울 성동구
+Cafe 312	c50	295140	349794	전남 순천
+Cafe 316	c50	479085	312828	충남 천안
+Cafe 329	c70	331656	297878	전남 담양
+Cafe 33-3	c90	546786	313907	경기 성남
+Cafe 37.5	c60	564259	288355	경기 고양
+Cafe 37.5	c70	545336	304844	서울 서초구
+Cafe 37.5	c70	563930	278874	경기 고양
+Cafe 37.5 운정점	c70	573583	275294	경기 파주
+Cafe 3Place	c60	559211	301334	서울 성북구
+Cafe 402	f60	548487	288633	서울 금천구
+Cafe 413 Project	f90	550235	303447	서울 강남구
+Cafe 45	c70	449204	326223	세종 연기
+Cafe 4M	c70	557931	298388	서울 종로구
+Cafe 4M	c90	552220	302100	서울 강남구
+Cafe 505	c80	442883	338995	대전 유성구
+Cafe 529	c70	529139	314360	경기 용인
+Cafe 587	c50	520699	450681	강원 영월
+Cafe 5km	f50	548349	277901	경기 부천
+Cafe 6	c80	289004	469521	경남 거제
+Cafe 60 Mansion	c60	387742	460732	대구 중구
+Cafe 700	c70	577886	488017	강원 강릉
+Cafe 704 Ho	c80	553864	307740	서울 광진구
+Cafe 707	c70	550393	304645	서울 강남구
+Cafe 712	f60	561650	303185	서울 강북구
+Cafe 737	c50	383759	521860	경북 경주
+Cafe 799	c50	320901	286607	광주 북구
+Cafe 7gram	c50	310362	497388	부산 사하구
+Cafe 7gram	c60	323783	458312	경남 창원
+Cafe 7gram	c70	531696	283682	경기 안산
+Cafe 8	c70	552189	302976	서울 강남구
+Cafe 8	c90	148488	248138	제주 서귀포
+Cafe 808	c70	331265	526139	부산
+Cafe 8794	c90	588071	277384	경기 파주
+Cafe 88st	f80	558083	298129	서울 종로구
+Cafe 8MM	c70	582225	370366	강원 춘천
+Cafe 901	c80	146422	248281	제주 서귀포
+Cafe A	c60	552920	284512	서울 양천구
+Cafe A	c70	579199	490749	강원 강릉
+Cafe A	c80	544894	237201	인천 중구
+Cafe ACME	c80	555841	284713	서울 강서구
+Cafe AD	c72	384059	475996	경북 경산
+Cafe AGAMii	c60	323125	508729	부산 금정구
+Cafe AGAMii	c80	313864	510342	부산 남구
+Cafe AINOS	f90	571194	269209	경기 파주
+Cafe AMOJE	c70	545013	245090	인천 중구
+Cafe ARBY	c70	554750	303991	서울 성동구
+Cafe Aalto	c90	552873	296865	서울 용산구
+Cafe Aaron	c50	550042	289005	서울 구로구
+Cafe Abny	c70	531887	305808	경기 용인
+Cafe About	c60	560454	304275	서울 성북구
+Cafe Acai	f40	554877	292003	서울 마포구
+Cafe Aden Bomun Lake	c90	384316	528364	경북 경주
+Cafe Aeok	c80	136928	286854	제주 서귀포
+Cafe Again 74	c80	385863	453249	대구 달서구
+Cafe Agapao	c80	357221	519706	울산
+Cafe Agoong	c70	557095	298345	서울 종로구
+Cafe Ahead	c90	313606	290737	광주 남구
+Cafe Alartz	c80	550260	303376	서울 강남구
+Cafe Albero	c70	442649	338898	대전 유성구
+Cafe Aldo	c80	582197	298673	경기 양주
+Cafe Alive	c80	317960	507600	부산 부산진구
+Cafe Alive	c80	322844	509080	부산 금정구
+Cafe All	c60	440060	339619	대전 유성구
+Cafe Allee	c80	555788	291945	서울 마포구
+Cafe Aloha	c60	548089	303957	서울 강남구
+Cafe Alt	c70	407946	533213	경북 포항
+Cafe Am7 30	f50	547374	290214	서울 구로구
+Cafe Amabile	c60	280906	238896	전남 목포
+Cafe Amigo	c50	557201	308005	서울 중랑구
+Cafe Amor	c60	341821	387103	경남 산청
+Cafe Amote	c80	458132	477698	경북 안동
+Cafe Amping	c90	551721	288954	서울 영등포구
+Cafe Amsterdam	c70	551549	303178	서울 강남구
+Cafe Amuse	c60	550633	308980	서울 송파구
+Cafe Amy Table	c70	557534	320543	경기 하남
+Cafe Anak	c70	324767	509129	부산 금정구
+Cafe Anark	c50	415207	431569	경북 구미
+Cafe And	c8x	550669	281077	경기 부천
+Cafe Andante	c70	442627	339184	대전 유성구
+Cafe Andromeda	c70	575579	488001	강원 강릉
+Cafe Aneuk	c50	555834	294332	서울 마포구
+Cafe Aneuk	c90	574974	268895	경기 파주
+Cafe Anoblio	c70	399212	463754	대구 동구
+Cafe Anywhere	c70	384743	528083	경북 경주
+Cafe Aol	c90	555511	292593	서울 마포구
+Cafe Apartment	c80	383518	458012	대구 남구
+Cafe Ara	c70	525006	307900	경기 수원
+Cafe Arancia	c60	547184	262762	인천 중구
+Cafe Archivist	c70	558221	297275	서울 종로구
+Cafe Arco	s70	547499	304686	서울 서초구
+Cafe Area Brewers	c80	557934	298233	서울 종로구
+Cafe Aresko	c80	552222	275555	인천 부평구
+Cafe Aria	c60	322850	488899	경남 김해
+Cafe Ariana	c70	383267	462319	대구 수성구
+Cafe Arivo	c60	547836	298127	서울 서초구
+Cafe Ark Station	c60	554885	292166	서울 마포구
+Cafe Arles	c50	574860	303899	경기 의정부
+Cafe Arles	c70	570714	305866	경기 의정부
+Cafe Aronium	c80	568787	236367	인천
+Cafe Artisee Tower Palace	c40	548790	305242	서울 강남구
+Cafe Asa	c60	558963	291354	서울 서대문구
+Cafe Ashed	f90	432783	341796	대전 중구
+Cafe Aslan	c50	316824	513294	부산 해운대구
+Cafe Assembly	c70	553182	291488	서울 영등포구
+Cafe At	c80	559601	301618	서울 성북구
+Cafe At 176	f70	534148	310101	경기 용인
+Cafe Atoll	c90	540683	296948	경기 안양
+Cafe Atti375	c70	581850	305321	경기 양주
+Cafe Atti375	c90	588677	299610	경기 양주
+Cafe Augone	f50	292279	355022	전남 순천
+Cafe Aurora	f60	559263	318849	경기 남양주
+Cafe Autumn	c90	542740	269856	인천 연수구
+Cafe Aux Petit Verres	f70	558023	297097	서울 종로구
+Cafe Avenue	f80	533954	279506	경기 안산
+Cafe Awake	c90	544395	312743	경기 성남
+Cafe Awesome	c50	517125	270743	경기 화성
+Cafe Azito	c50	548402	304604	서울 강남구
+Cafe B	c70	562054	291864	서울 은평구
+Cafe B	c86	559061	301955	서울 성북구
+Cafe B	f80	540633	326570	경기 광주
+Cafe BELLA.B	c70	317890	519796	부산 해운대구
+Cafe BIAS	c70	555639	292650	서울 마포구
+Cafe BLANC 131	c70	549054	303456	서울 강남구
+Cafe BOBU 카페보부	c70	557776	298077	서울 종로구
+Cafe BONAPARTE	c70	540055	310224	경기 성남
+Cafe Baba	c50	527546	307142	경기 수원
+Cafe Bach	f60	600202	463099	
+Cafe Bae	c70	549589	274305	경기 부천
+Cafe Baewoosesang	c50	556602	301547	서울 중구
+Cafe Baikal	f90	556508	300372	서울 중구
+Cafe Balance	c60	551170	308764	서울 송파구
+Cafe Bari E	c90	314611	291343	광주 동구
+Cafe Base	c90	321515	522395	부산
+Cafe Base	f50	435271	333173	대전 유성구
+Cafe Basicment	c50	551991	303171	서울 강남구
+Cafe Bau	c90	621367	451571	강원 속초
+Cafe Bauhaus	c70	293251	351442	전남 순천
+Cafe Baum	c80	577306	316005	경기 포천
+Cafe Bean Khan	c60	559038	306034	서울 동대문구
+Cafe Beantree	c70	555438	292271	서울 마포구
+Cafe Bee & Honey	c90	493521	295838	평택
+Cafe Beenus	c50	547704	303689	서울 서초구
+Cafe Beestar	f80	415937	434130	경북 구미
+Cafe Behind	f90	554925	291947	서울 마포구
+Cafe Bella's Homestay	f40	553790	298698	서울 용산구
+Cafe Bellon	c80	152834	287950	제주
+Cafe Belvedere	c70	325831	487305	경남 김해
+Cafe Ben	c70	558623	300159	서울 종로구
+Cafe Bene	c60	292704	369961	전남 광양
+Cafe Bene	c90	508100	305324	경기 평택
+Cafe Bene 무안점	c60	298848	247409	전남 무안
+Cafe Beoms	c80	432047	341286	대전 중구
+Cafe Between	c60	578897	269855	경기 파주
+Cafe BingBingBing	f70	315318	515309	부산 해운대구
+Cafe Bingsuya	f50	384010	462340	대구 수성구
+Cafe Bintang	c70	408358	541647	경북 포항
+Cafe Bitter Sweet Sound	c60	554938	291915	서울 마포구
+Cafe Bk	c80	558913	309789	서울 중랑구
+Cafe Bless Roll	c50	500924	309863	경기 평택
+Cafe Blessing	c70	547933	300533	서울 서초구
+Cafe Blest	c60	555059	302463	서울 중구
+Cafe Bloom	f80	569220	305553	서울 도봉구
+Cafe Blossom	c70	392116	460195	대구 북구
+Cafe Blossom	c90	124311	255456	제주 서귀포
+Cafe Blossom	f80	565350	268502	경기 김포
+Cafe Blue Fish	c50	315443	461069	경남 창원
+Cafe Blue Haus	c70	124978	256315	제주 서귀포
+Cafe Blue Ocean	c70	555381	511829	강원 동해
+Cafe Bocca	c70	552354	289739	서울 영등포구
+Cafe Bogner	c60	573476	308028	경기 의정부
+Cafe Boisson	c50	553875	294641	서울 마포구
+Cafe Bolka	c80	549426	302821	서울 강남구
+Cafe Bomnal	c80	555743	293085	서울 마포구
+Cafe Bonaparte	c90	551714	302296	서울 강남구
+Cafe Bonatii	c70	549842	304509	서울 강남구
+Cafe Bondn	c70	556367	297862	서울 중구
+Cafe Bongha	c80	331346	476936	경남 김해
+Cafe Bonjour	c50	552330	328941	경기 남양주
+Cafe Bonjour	f80	583074	306789	경기 양주
+Cafe Bonjur	c80	555927	292464	서울 마포구
+Cafe Bonnie	c80	554778	291698	서울 마포구
+Cafe Bonny	f60	547709	300082	서울 서초구
+Cafe Bonta	c60	430492	336237	대전 서구
+Cafe BooBoo	c80	536503	311523	경기 성남
+Cafe Boonsee	c80	558638	309462	서울 중랑구
+Cafe Boooc	c90	551811	295794	서울 용산구
+Cafe Bori	c50	314744	506066	부산 진구
+Cafe Born9	c80	538387	293420	경기 안양
+Cafe BornToBeClassic	c80	433952	334274	대전 유성구
+Cafe Bounty	c70	555583	285957	서울 강서구
+Cafe Brighter	c60	553754	294696	서울 마포구
+Cafe Bro	c70	577991	489262	강원 강릉
+Cafe Brown	c90	327720	251199	전남 영광
+Cafe Brown City	c80	555221	292381	서울 마포구
+Cafe Bunhwang 카페 분황	c70	384134	523231	경북 경주
+Cafe Buono	f50	548696	289363	서울 구로구
+Cafe Buster	c70	574732	320425	경기 남양주
+Cafe By Jun	c70	519013	297311	경기 화성
+Cafe By Why Pie	c60	522544	307294	경기 화성
+Cafe By You	c50	393890	296028	전북 익산
+Cafe Byoon	c90	322917	508720	부산 금정구
+Cafe Bytiticaca, 바이티티카카	c70	151523	252899	제주 서귀포
+Cafe C	c76	551483	301598	서울 강남구
+Cafe C.HILL	c90	145030	245319	제주
+Cafe C.f	c90	508099	305225	경기 평택
+Cafe CAZA	c50	525868	304150	경기 수원
+Cafe CCCP	c90	554455	293468	서울 마포구
+Cafe CLOP CLOP	c40	548873	276527	경기 부천
+Cafe COMF	c92	579174	269719	경기 파주
+Cafe COMMA	c70	555921	292478	서울 마포구
+Cafe Ca'deau 가듀	c80	386433	458836	대구 대구
+Cafe Caleb	c80	563267	291863	서울 은평구
+Cafe Calm	c70	333364	500500	경남 양산
+Cafe Camino	c80	315265	506583	부산 부산진구
+Cafe Cantata	c40	539937	292358	경기 안양
+Cafe Cantata	c60	557330	301593	서울 종로구
+Cafe Cantata 함안휴게소점	c70	329426	434530	경남 함안
+Cafe Canteen	c70	536745	296557	경기 의왕
+Cafe Carota	c62	152461	285297	제주
+Cafe Carota	c62	152645	285678	제주
+Cafe Carpe	c80	588489	368395	강원 춘천
+Cafe Carpediem	f80	499287	359463	충북 음성
+Cafe Central	c70	550027	303645	서울 강남구
+Cafe Ceo	c60	549130	279078	경기 부천
+Cafe Changee	c70	553914	306324	서울 광진구
+Cafe Cheobangjeon	f92	587256	371883	강원 춘천
+Cafe Cheobangjeon	f92	587743	372765	강원 춘천
+Cafe Cherbourge 백수해안도로	c80	334967	238753	전남 영광
+Cafe Chez Nous	c70	550777	306368	서울 강남구
+Cafe Chloe	c70	554062	309417	서울 광진구
+Cafe Cinaburo	c50	562273	291963	서울 은평구
+Cafe Citron	c90	548423	304647	서울 강남구
+Cafe Civet	f80	548179	294202	서울 관악구
+Cafe Clara	c80	548640	302646	서울 서초구
+Cafe Classico	c80	549244	302904	서울 강남구
+Cafe Cloud Bam	c80	309837	502667	부산 중구
+Cafe Cment	c80	555624	290437	서울 마포구
+Cafe Codot	c60	537805	265053	인천 연수구
+Cafe Coffee Tree Wood	c50	273251	371993	전남 여수
+Cafe Cogne	c90	518313	420467	충북 제천
+Cafe Coin	c92	556287	298413	서울 중구
+Cafe Coincedence	c70	554872	297064	서울 용산구
+Cafe Coiro	c50	554601	312302	서울 강동구
+Cafe Coji	c70	146829	292919	제주 서귀포
+Cafe Collection SEOUL	c70	552151	302214	서울 강남구
+Cafe Column	c80	568072	240015	인천
+Cafe Come and See Me	c90	315346	511507	부산 수영구
+Cafe Comfy	c80	551767	310323	서울 송파구
+Cafe Comma	c50	554163	297365	서울 용산구
+Cafe Comma	c70	551975	301943	서울 강남구
+Cafe Compass coffee Roasters	c80	545368	270553	인천 남동구
+Cafe Concept 01	c70	435847	330346	대전 유성구
+Cafe Concrete	c90	388635	460708	대구 북구
+Cafe Congbre	c80	546095	272878	인천 남동구
+Cafe Connection	c60	336991	514646	경남 양산
+Cafe Contigo	c90	547444	261836	인천 중구
+Cafe Cook	c40	554771	291743	서울 마포구
+Cafe Cordialement	c90	557807	298094	서울 종로구
+Cafe Corner 101	c70	588278	306718	경기 동두천
+Cafe Costa	c90	560161	295547	서울 종로구
+Cafe Cots	c70	553673	308273	서울 광진구
+Cafe Couch Bean	c70	383953	520731	경북 경주
+Cafe Creami	c70	443512	338712	대전 유성구
+Cafe Croquis	f80	574770	303030	경기 의정부
+Cafe Cupper	c60	557006	301576	서울 종로구
+Cafe Curious	c70	552347	304291	서울 강남구
+Cafe Curve Corner	c70	125396	255765	제주 서귀포
+Cafe Cyma	c60	551646	304041	서울 강남구
+Cafe C’est Parti	c90	477915	300420	충남 아산
+Cafe D	c8x	561144	297478	서울 종로구
+Cafe D'asti	c90	555933	298578	서울 중구
+Cafe DEE	c50	532350	395040	강원 원주
+Cafe DEL TREN	c70	551393	294302	서울 동작구
+Cafe DEL TREN	c70	556125	300723	서울 중구
+Cafe DEPI	c90	563376	263415	경기 김포
+Cafe DHMC	c70	550578	284582	서울 구로구
+Cafe DONO	c70	407247	540485	경북 포항
+Cafe DROPTOP	c60	501373	314471	경기 평택
+Cafe DROPTOP	c70	294521	350233	전남 순천
+Cafe DROPTOP	c70	526550	340487	경기 이천
+Cafe DROPTOP	c80	531267	260925	경기 안산
+Cafe DROPTOP	c90	151993	249643	제주 여수
+Cafe DS	c70	476113	331300	충남 천안
+Cafe Da	c7x	153748	261813	제주 서귀포
+Cafe Daban	c90	551025	310881	서울 송파구
+Cafe Daepeng	f50	488676	262427	충남 당진
+Cafe Daeso Old House	c70	504052	313377	경기 안성
+Cafe Daheeyeon In the Cave	c70	148709	270639	제주
+Cafe Daisy	c70	551262	301138	서울 서초구
+Cafe Daisy One	c70	528766	297655	경기 수원
+Cafe Dal'U	c50	438770	335013	대전 유성구
+Cafe Dam	s70	317440	409382	경남 진주
+Cafe Dangsan	c50	339151	514173	경남 양산
+Cafe Dansang	c80	556499	292253	서울 마포구
+Cafe Darak	c80	556451	297560	서울 중구
+Cafe Dark	c90	559405	291533	서울 은평구
+Cafe Davi	c50	547474	262010	인천 중구
+Cafe Dazzle	c70	554207	304641	서울 성동구
+Cafe Dazzling	f70	558683	303236	서울 성북구
+Cafe Ddiat	c70	556321	297160	서울 중구
+Cafe Ddouble	c50	550799	310725	서울 송파구
+Cafe De 220Volt	c70	586458	369138	강원 춘천
+Cafe De Aqua	c70	499509	314699	경기 평택
+Cafe De Aree	c80	514131	336369	경기 용인
+Cafe De Azit	c70	569770	296954	경기 양주
+Cafe De Craft	c70	315892	517190	부산 해운대구
+Cafe De Dessert	f70	549032	300578	서울 서초구
+Cafe De Financier	c70	550049	303664	서울 강남구
+Cafe De Konnect	c90	552444	303226	서울 강남구
+Cafe De L'Ambre	c90	556999	298621	서울 중구
+Cafe De La Press 카페델라프레스	c50	560029	281888	경기 고양
+Cafe De Lyon	c70	555759	294598	서울 마포구
+Cafe De Lyon	f72	552007	302369	서울 강남구
+Cafe De March	c40	524823	304335	경기 수원
+Cafe De Matinee	c70	526601	300037	경기 수원
+Cafe De Moim	c72	538275	264184	인천 연수구
+Cafe De Mon Chouchou	f70	550974	304288	서울 강남구
+Cafe De Nophie	c90	539722	313608	경기 성남
+Cafe De Nouveau	c70	548289	304400	서울 강남구
+Cafe De Novo	c60	554785	310938	서울 광진구
+Cafe De October	c60	551649	288809	서울 영등포구
+Cafe De Paris	c70	555474	292611	서울 마포구
+Cafe De Prairie	f70	548529	299593	서울 서초구
+Cafe De Quad	c90	590021	372659	강원 춘천
+Cafe De Stijl	c90	132072	216784	제주
+Cafe De Yun	c70	537159	311211	경기 성남
+Cafe Del Cielo	f90	575279	343373	경기 가평
+Cafe Del MAR	c50	450202	233627	충남 태안
+Cafe Del Tenedor	c90	549152	283099	서울 구로구
+Cafe Delmar	c70	551403	303591	서울 강남구
+Cafe Delmoondo	c90	154378	266884	제주 서귀포
+Cafe Delmundo	c70	145284	248934	제주 서귀포
+Cafe Delsol	f70	482756	312365	충남 천안
+Cafe Delta	c80	309412	489999	부산 강서구
+Cafe Dennis	f90	316597	506666	부산 부산진구
+Cafe Deok	f90	469887	266493	충남 예산
+Cafe Deunhae	c70	492367	304328	충남 아산
+Cafe Devant	c50	403900	536504	경북 포항
+Cafe Dexter	c50	313733	279473	광주 광산구
+Cafe Diamond	f80	519156	297785	경기 화성
+Cafe Dictionary	c70	465513	349764	충북 청주
+Cafe Dictionary	c80	533577	317273	경기 용인
+Cafe Did	c70	576534	490505	강원 강릉
+Cafe Dill 카페 딜	c60	323746	486192	경남 김해
+Cafe Dirty Lips	c70	436109	337903	대전 서구
+Cafe Disini 디시니	c50	581750	309580	경기 양주
+Cafe Doan	c90	526371	303619	경기 수원
+Cafe Dodo C	c70	312559	287929	광주 서구
+Cafe Dol	c70	550330	309113	서울 송파구
+Cafe Dolce	c90	551185	299503	서울 서초구
+Cafe Dongnae	c50	550886	286494	서울 구로구
+Cafe Door	c70	294493	433404	경남 고성
+Cafe Dorrell	c90	144994	291843	제주 서귀포
+Cafe Doux Reve	c90	546689	309847	서울 강남구
+Cafe Dramu	c50	556514	283998	서울 강서구
+Cafe Drolan	c80	464010	349471	충북 청주
+Cafe Droptop	c70	561587	506098	강원 강릉
+Cafe Droptop	c80	434518	429665	경북 의성
+Cafe DuDu	c50	398436	270827	전북 군산
+Cafe Dublin	f80	558317	300449	서울 종로구
+Cafe Dudart	c50	552654	510306	강원 동해
+Cafe Dudart	c70	549139	300782	서울 서초구
+Cafe E-El	c70	522541	306425	경기 화성
+Cafe E.Jenn	c90	575046	303971	경기 의정부
+Cafe E;U	c70	498637	394809	충북 충주
+Cafe EAT	c70	449497	330456	세종 연기
+Cafe EGO	c50	386136	460705	대구 중구
+Cafe ELMAR	f70	546263	314131	경기 성남
+Cafe EO	c60	461155	334923	충북 청주
+Cafe Easter 카페이스터	c60	545105	268975	인천 남동구
+Cafe Easter 카페이스터	c60	548754	273080	인천 부평구
+Cafe Eat	c50	550326	302580	서울 강남구
+Cafe Eclipse	c90	550628	309906	서울 송파구
+Cafe Edge 0123	c40	542459	275056	인천 남동구
+Cafe Edia	c60	542062	313080	경기 성남
+Cafe Eephus	c80	547776	303707	서울 서초구
+Cafe Eephus	c80	550595	304039	서울 강남구
+Cafe El Camino	c80	557452	299071	서울 종로구
+Cafe El Luce	c70	481182	258401	서울 송파구
+Cafe Elbean	f60	539438	273989	인천 남동구
+Cafe Eldyn	c70	513030	292278	경기 화성
+Cafe Elect	f80	563994	302454	서울 강북구
+Cafe Eleven	c70	310439	503600	부산 중구
+Cafe Elm	c50	314071	511059	부산 수영구
+Cafe En Grains	c70	517555	331387	경기 용인
+Cafe Entice	c80	555921	291473	서울 마포구
+Cafe Epari	c70	554639	304378	서울 성동구
+Cafe Expert Only	c60	522288	481495	강원 정선
+Cafe Factoreal	c80	556099	298962	서울 중구
+Cafe Familie	c80	299635	270520	전남 나주
+Cafe Fancy	c70	555534	285749	서울 강서구
+Cafe Far Ben	c70	554097	305557	서울 성동구
+Cafe Farm	c50	380788	313433	전북 전주
+Cafe Fiat 121	f90	555030	310982	서울 광진구
+Cafe Fine	c90	556132	297813	서울 중구
+Cafe Fiore	c50	565515	268433	경기 김포
+Cafe Fiorio	c80	529147	319976	경기 용인
+Cafe Five Bar	c90	552684	303906	서울 강남구
+Cafe Fleuri	c90	568867	459747	강원 평창
+Cafe Flora	c50	553981	295188	서울 용산구
+Cafe Flore	c40	578201	346686	경기 가평
+Cafe Florence	c90	448416	329386	세종 연기
+Cafe Florian	c60	552035	262579	인천 서구
+Cafe Flower	c70	555837	298508	서울 중구
+Cafe Flower	c80	563765	302666	서울 강북구
+Cafe Fly	c70	560387	304266	서울 성북구
+Cafe Foluite	c80	556962	298537	서울 중구
+Cafe Fond	c80	383155	474627	경북 경산
+Cafe Foret	c7x	550340	271877	인천 부평구
+Cafe Foyer	c70	553363	299431	서울 용산구
+Cafe Frame	c70	547784	295757	서울 관악구
+Cafe France	c90	576690	487655	강원 강릉
+Cafe Fred & Sally	c90	555664	291713	서울 마포구
+Cafe Fresh	c80	564540	279301	경기 고양
+Cafe Fridays	c70	559291	307806	서울 중랑구
+Cafe Friends	c50	435939	334402	대전 유성구
+Cafe Frihet	c70	565204	289715	경기 고양
+Cafe Frohe	f60	529404	297931	경기 수원
+Cafe Fwd	c70	554504	298511	서울 용산구
+Cafe G	c8x	537681	399329	강원 원주
+Cafe GD	c70	352405	489980	경남 밀양
+Cafe GENTLADY	c70	554623	297845	서울 용산구
+Cafe Gain	c80	546199	290823	서울 금천구
+Cafe Gallery 4978	c80	319193	407896	경남 진주
+Cafe Gaon77	c60	385964	451383	대구 달서구
+Cafe Garam	c90	553345	331592	경기 양평
+Cafe Gate	c70	556373	297523	서울 중구
+Cafe Gate	c70	563069	311716	경기 구리
+Cafe Gate 부천소사점	c70	548048	279188	경기 부천
+Cafe Gavi	c70	557955	297098	서울 종로구
+Cafe Gem	c50	556088	297815	서울 중구
+Cafe Geuni	c80	463554	333871	충북 청주
+Cafe Glen	c70	546424	271420	인천 남동구
+Cafe Glencoe	c90	143333	273345	제주
+Cafe Glowing	c80	550339	308576	서울 송파구
+Cafe Gnoo	c50	381274	309710	전북 전주
+Cafe Godot	f50	548388	301275	서울 서초구
+Cafe Gogh	c60	546095	316775	경기 성남
+Cafe Golden Wave	c60	520516	311256	경기 화성
+Cafe Gossypium	c90	557502	298316	서울 종로구
+Cafe Gost	c70	552114	302257	서울 강남구
+Cafe Gourmet	c90	483409	317282	충남 천안
+Cafe Grande	c50	317670	291346	광주 북구
+Cafe Grange	c80	555415	292149	서울 마포구
+Cafe Grano	c90	550010	305326	서울 강남구
+Cafe Grano	c90	557907	298068	서울 종로구
+Cafe Grasse	f90	551984	302449	서울 강남구
+Cafe Gravity	c50	500145	313398	경기 평택
+Cafe Gravity	c60	497778	287756	경기 평택
+Cafe Gravity	c60	501848	291790	경기 평택
+Cafe Gray Gristmill	c90	552070	301997	서울 강남구
+Cafe Green	c70	352933	523608	울산
+Cafe Green	c90	556547	302400	서울 성동구
+Cafe Greenery	c90	450511	323000	세종 연기
+Cafe Grette	c90	561212	300777	서울 성북구
+Cafe Grida	f50	313041	510037	부산 남구
+Cafe Grigo	c80	482969	314202	충남 천안
+Cafe Grimm by 여행그림	c70	549624	302045	서울 서초구
+Cafe Groovy	c70	529389	305548	경기 수원
+Cafe Grâce	c90	327469	440234	경남 함안
+Cafe Gumaguma	c50	557139	273621	인천 계양구
+Cafe GwangSoon	c90	463400	349011	충북 청주
+Cafe Gyeol	c90	557193	298347	서울 종로구
+Cafe H	c70	581989	334525	경기 가평
+Cafe H	c72	550820	306029	서울 강남구
+Cafe H	c80	435081	329698	대전 유성구
+Cafe H	c80	548887	292554	서울 관악구
+Cafe H Lounge	c70	552558	292879	서울 영등포구
+Cafe HASKKA	c70	551080	301907	서울 강남구
+Cafe HERE	c70	555267	312798	서울 강동구
+Cafe HO	c5x	559980	291928	서울 은평구
+Cafe HONG	f80	523534	320622	경기 용인
+Cafe Haeundae 1994	c90	316327	515853	부산 해운대구
+Cafe Halona	c50	544623	270041	인천 남동구
+Cafe Hamo	c70	122606	224767	제주 서귀포
+Cafe Hamwol	c70	357343	531536	울산 중구
+Cafe Han Dee	f70	314890	506687	부산 부산진구
+Cafe Hangsi	c90	548089	358197	경기 양평
+Cafe Hanol	c80	385109	312142	전북 전주
+Cafe Hanyang	c80	466608	337315	충북 청주
+Cafe Harang	c60	527739	302712	경기 수원
+Cafe Harmony	c70	555461	291061	서울 마포구
+Cafe Harrar	c80	520220	485134	강원 정선
+Cafe Harrar	c80	529417	285709	경기 안산
+Cafe Hassome Gangneung	c60	578482	491901	강원 강릉
+Cafe Haute	c70	315276	511761	부산 수영구
+Cafe Hays	c80	320983	289089	광주 북구
+Cafe Haze	c80	566189	288977	경기 고양
+Cafe Heaven Mall	c50	552653	303481	서울 강남구
+Cafe Hem	c70	548468	312394	서울 송파구
+Cafe Here	c70	575291	274284	경기 파주
+Cafe Here	c90	312728	509254	부산 남구
+Cafe Hetz	c60	403138	533703	경북 포항
+Cafe Hidden	c70	552534	287221	서울 양천구
+Cafe Highwaist	c90	556453	292509	서울 마포구
+Cafe Highwaist	c90	557312	299070	서울 종로구
+Cafe Hill	c80	551144	301834	서울 강남구
+Cafe Hirit	c80	554695	307437	서울 광진구
+Cafe Hito	c90	316369	515632	부산 해운대구
+Cafe HodooR	c60	556088	298720	서울 중구
+Cafe Hollywood	c80	557352	298409	서울 종로구
+Cafe Homie	c90	557798	297977	서울 종로구
+Cafe Hong	c60	413773	442474	경북 구미
+Cafe Horang Horang	c70	144943	292161	제주 서귀포
+Cafe Howdy	c70	286708	472639	경남 거제
+Cafe Hug	c90	151284	252110	제주 서귀포
+Cafe Humphreys	c7x	494958	300681	경기 평택
+Cafe Husbands	c70	558135	298073	서울 종로구
+Cafe Hygge	c50	293245	369881	전남 광양
+Cafe Hynn	c70	553558	306353	서울 광진구
+Cafe I'm Here	c80	553816	296488	서울 용산구
+Cafe IAN	c70	552121	305661	서울 강남구
+Cafe ICEBEAN	c50	564165	267896	경기 김포
+Cafe IL MARE	f40	381880	311596	전북 전주
+Cafe IMT GS그랑서울	f80	557088	298145	서울 종로구
+Cafe IMT Seoul Station	c80	555336	297429	서울 중구
+Cafe IN	c50	268197	290864	전남 장흥
+Cafe Idhra	f90	557678	298414	서울 종로구
+Cafe Il Mare Via	c70	123951	255857	제주 서귀포
+Cafe Iledi	f50	548718	304670	서울 강남구
+Cafe Ima	c90	556975	297763	서울 중구
+Cafe Imoya	c70	552374	302987	서울 강남구
+Cafe Imperia	c60	532360	282201	경기 안산
+Cafe Imt	c75	556232	299134	서울 중구
+Cafe In	c80	294994	369025	전남 광양
+Cafe In	c80	544142	316406	경기 성남
+Cafe In Our Time	c70	384593	521401	경북 경주
+Cafe In Pinacl Land	c60	487472	292748	충남 아산
+Cafe In Station	c70	553955	296967	서울 용산구
+Cafe In Station	c70	556890	297701	서울 중구
+Cafe Inizio	c70	557448	295908	서울 종로구
+Cafe Inside	c60	549194	303233	서울 강남구
+Cafe Insom	f80	398367	439878	경북 칠곡
+Cafe Inspiration D	c90	388323	464906	대구 동구
+Cafe Ipanema	c90	553901	289472	서울 영등포구
+Cafe Iron	c50	314336	291316	광주 남구
+Cafe Isabel	c60	539817	291796	경기 안양
+Cafe It’s Sand	f70	315354	505947	부산 부산진구
+Cafe Iyagi	c90	563965	278700	경기 고양
+Cafe Izzo	f50	312107	286595	광주 서구
+Cafe J	c50	556062	315799	서울 강동구
+Cafe J	c60	553412	263692	인천 서구
+Cafe JASS	c73	550065	303394	서울 강남구
+Cafe JASS	c74	549139	301017	서울 서초구
+Cafe JATI	c60	587397	373920	강원 춘천
+Cafe JB Blue	c60	381338	314848	전북 전주
+Cafe JINNN	c70	556056	293363	서울 서대문구
+Cafe JOOL	c50	555211	291965	서울 마포구
+Cafe JOY	c70	434362	338589	대전 서구
+Cafe Jacob	c60	578681	268993	경기 파주
+Cafe Jacob Arts	c90	385605	462289	대구 수성구
+Cafe Jak	c90	354066	525481	울산 남구
+Cafe Jam	c82	386775	460799	대구 중구
+Cafe Jamaejip	c60	387014	460583	대구 중구
+Cafe Jangssam	c70	555584	292687	서울 마포구
+Cafe Janjanhan	c70	153309	284058	제주
+Cafe Jarb	c50	539657	263432	인천 연수구
+Cafe Jardin	c60	381042	453323	대구 달서구
+Cafe Jass	c70	540132	311062	경기 성남
+Cafe Jass	c70	557260	297449	서울 종로구
+Cafe Jass	c83	549548	302517	서울 강남구
+Cafe Jigo	c70	556608	292206	서울 마포구
+Cafe Jiny	f70	551483	301598	서울 서초구
+Cafe Joyulso	c50	552507	286360	서울 양천구
+Cafe Jungle Camp	c80	529178	320426	경기 용인
+Cafe K	c8x	409805	442638	경북 구미
+Cafe KOHI	c80	548185	301153	서울 서초구
+Cafe KONA QUEENS	c60	548404	303554	서울 서초구
+Cafe KOO	c80	307481	456596	경남 창원
+Cafe Kairos	c70	448373	325919	세종 공주
+Cafe Kaka	c70	555676	290286	서울 마포구
+Cafe Kinoisu	c90	527036	300803	경기 수원
+Cafe Kioot Kioot	c70	560248	301268	서울 성북구
+Cafe Kkochipium	c80	557502	298316	서울 종로구
+Cafe Knotted	c72	551001	306414	서울 강남구
+Cafe Knotted	c90	555769	292011	서울 마포구
+Cafe Knotted	f70	553482	300082	서울 용산구
+Cafe Knotted	f72	551368	310482	서울 송파구
+Cafe Knotted Jamsil	c90	550899	311065	서울 송파구
+Cafe Knownow	c70	322302	468147	경남 창원
+Cafe Kona Queens	c80	591609	428742	강원 인제
+Cafe Konini	c60	556652	305669	서울 동대문구
+Cafe Koselig	c70	308189	491063	부산 강서구
+Cafe Kruyff 14	f80	556082	292370	서울 마포구
+Cafe Kudeta	c50	552661	303786	서울 강남구
+Cafe Kwaerung	c70	376241	531399	경북 경주
+Cafe Kyungja	c60	313025	470406	경남 창원
+Cafe LAB	c70	539424	296199	경기 안양
+Cafe LAB	c80	533115	283742	경기 안산
+Cafe LAPLAS	f60	552062	289212	서울 영등포구
+Cafe LATTEU	c70	354855	532543	울산 남구
+Cafe LCS	c60	317740	481332	경남 김해
+Cafe LEV	c80	567043	273486	경기 고양
+Cafe LUKA	c70	552303	302123	서울 강남구
+Cafe LUVITE Coffee	c80	384788	315562	전북 전주
+Cafe La Bueno	f70	552111	289106	서울 영등포구
+Cafe La Lee	f70	548396	301947	서울 서초구
+Cafe La Vida	c62	556057	292088	서울 마포구
+Cafe La Vista	c80	539162	305714	경기 성남
+Cafe Lac 카페 라끄	c70	606569	331454	경기 포천
+Cafe Lalas	f70	355262	529607	울산 중구
+Cafe Lalo	c90	539378	304754	경기 성남
+Cafe Lana	c70	558077	293633	서울 서대문구
+Cafe Lapine	f50	536015	311298	경기 성남
+Cafe Largo	c90	564098	239095	인천
+Cafe Lasomme	c60	551897	304172	서울 강남구
+Cafe Later	c90	333161	500442	경남 양산
+Cafe Lattice	c80	565076	301273	서울 도봉구
+Cafe Lavie	c70	548693	303155	서울 서초구
+Cafe Layer Studio	c70	550277	305495	서울 강남구
+Cafe Layered	c70	551883	302417	서울 강남구
+Cafe Layered Bukchon	c90	557771	298593	서울 종로구
+Cafe Layered Jeju Branch	c90	155360	271559	제주
+Cafe Layout	c70	556731	292741	서울 서대문구
+Cafe Le Blanc	c50	483151	313338	충남 천안
+Cafe Lea	c50	548994	308134	서울 강남구
+Cafe Leafful	f80	434432	339973	대전 서구
+Cafe Leafy	c60	555033	291361	서울 마포구
+Cafe Lebean	c60	532952	278689	경기 안산
+Cafe Lee	c50	560348	277226	경기 김포
+Cafe Leed	c60	555481	290698	서울 마포구
+Cafe Leemans	c70	380418	451952	대구 달서구
+Cafe Leez	c90	549561	277917	경기 부천
+Cafe Lennon	c70	571520	276184	경기 파주
+Cafe Lent	c70	551238	289695	서울 영등포구
+Cafe Les Tasses	c60	549623	304063	서울 강남구
+Cafe Leskopeu	c60	382184	317847	전북 전주
+Cafe Leto	c70	619436	460044	강원 속초
+Cafe Lewis	c70	556108	299302	서울 중구
+Cafe Liberty The Table	f50	535947	293210	경기 군포
+Cafe Lieblings	c82	149444	250901	제주 서귀포
+Cafe Lieblings	c82	149815	250697	제주 서귀포
+Cafe Lieshen	c80	386953	464152	대구 수성구
+Cafe Lily Blanc	c90	547778	303852	서울 서초구
+Cafe Lily's	c70	554780	296208	서울 마포구
+Cafe Lim	c80	561722	291836	서울 은평구
+Cafe Liripipe	c70	564368	278558	경기 고양
+Cafe Lisian 3호점	c60	370041	389771	경남 거창
+Cafe Littlelee	c60	439950	337474	대전 유성구
+Cafe Liz	f80	395577	270399	전북 군산
+Cafe Lloyd	c50	539598	265050	인천 연수구
+Cafe Lno	c70	572692	273716	경기 파주
+Cafe Lodge	c90	553323	295149	서울 용산구
+Cafe Log	c80	602395	471211	강원 양양
+Cafe Logik	c80	321267	508038	부산 동래구
+Cafe Looop 카페 루프	c90	551483	301598	서울 강남구
+Cafe Looop 카페 루프	c90	556682	300736	서울 중구
+Cafe Louis	c80	495889	304629	경기 평택
+Cafe Louverwall	c90	571929	270501	경기 파주
+Cafe Lucia	c70	513853	319983	경기 용인
+Cafe Lucian	c70	551652	301963	서울 서초구
+Cafe Lucky7	c50	317420	291399	광주 북구
+Cafe Lucycato	c50	538961	295027	경기 안양
+Cafe Lugo	c50	555977	284011	서울 강서구
+Cafe Lugo	c80	547754	312559	서울 송파구
+Cafe Lugo	c80	552487	293895	서울 영등포구
+Cafe Lukt	c70	552453	296349	서울 용산구
+Cafe Lumen	c72	521134	308018	경기 화성
+Cafe Lumen	f72	522492	306416	경기 화성
+Cafe Lumiere	c52	384955	460569	대구 수성구
+Cafe Lumiere	c52	386342	459702	대구 중구
+Cafe Luna 카페 루나	c70	320277	363431	경남 하동
+Cafe Luster	c90	550015	303938	서울 강남구
+Cafe Lynn	c70	551901	304642	서울 강남구
+Cafe M	c70	543068	307191	서울 수정구
+Cafe M	c73	540116	310122	경기 성남
+Cafe M	c75	537024	310558	경기 성남
+Cafe M by Haevichi	c70	566605	274818	경기 고양
+Cafe M2	c50	586779	372850	강원 춘천
+Cafe M365	c90	539712	297020	경기 안양
+Cafe MAHSIL	c70	556816	297566	서울 중구
+Cafe MHK	c60	149816	253216	제주 성남
+Cafe MIROO	c70	471914	342657	충북 청주
+Cafe MJ194	c80	548350	304636	서울 강남구
+Cafe MNT	c70	382313	452621	대구 달서구
+Cafe MONIE	c80	554841	287496	서울 양천구
+Cafe MONOB	c62	523082	318728	경기 용인
+Cafe MONOB	c62	523610	320100	경기 용인
+Cafe MULE	c70	565626	276997	경기 고양
+Cafe MUWON	c80	550350	304182	서울 강남구
+Cafe Madang	c90	552275	303532	서울 강남구
+Cafe Maggio	c72	555692	294508	서울 서대문구
+Cafe Maggio	c72	557422	297879	서울 종로구
+Cafe Magnolia	c80	569377	351994	경기 가평
+Cafe Maju	c60	384191	523273	경북 경주
+Cafe Mama Guns	f50	548824	278009	경기 부천
+Cafe Mamas	c50	293323	351429	전남 순천
+Cafe Mamas	c90	539420	311189	경기 성남
+Cafe Mamas	c90	557454	297900	서울 종로구
+Cafe Manderley	c80	563243	301884	서울 강북구
+Cafe Mandi	c80	310043	500477	부산 서구
+Cafe Mani	c90	153751	283759	제주
+Cafe Mano	f60	523937	305465	경기 수원
+Cafe Manwolgyung	c70	548656	290002	서울 영등포구
+Cafe Mapi	c70	558177	299951	서울 종로구
+Cafe Mare	c80	461405	336072	충북 청주
+Cafe Maren	c80	308115	504122	부산 중구
+Cafe Marie	c90	552506	303065	서울 강남구
+Cafe Marjorie	f92	323580	486739	경남 김해
+Cafe Marjorie	f92	323788	486758	경남 김해
+Cafe Marly	c60	619486	457986	강원 속초
+Cafe Maru	c70	556317	297515	서울 중구
+Cafe Maru	c70	567439	279086	경기 고양
+Cafe Maru	c80	406981	444753	경북 칠곡
+Cafe Masil	c70	311120	454310	경남 창원
+Cafe Masiro	c60	480161	313116	충남 천안
+Cafe Mass	c80	536467	312987	경기 성남
+Cafe Matri	c70	554737	304296	서울 성동구
+Cafe Maummaru 카페마음마루	c60	322841	488345	경남 김해
+Cafe Mauve	c90	557526	296976	서울 종로구
+Cafe Maven	c80	528454	302309	경기 수원
+Cafe May 6	c80	531539	292288	경기 군포
+Cafe May Day	c50	439010	331416	대전 유성구
+Cafe May-B	c90	124500	256431	제주 서귀포
+Cafe Melbourne	f50	435159	337556	대전 서구
+Cafe Mellious	c70	354153	533215	울산 남구
+Cafe Mellow	c80	552427	302326	서울 강남구
+Cafe Merci	c70	316178	511930	부산 수영구
+Cafe Merino Knitware x Coffee	c70	554788	304001	서울 성동구
+Cafe Mero	c70	555370	292374	서울 마포구
+Cafe Miei	c70	555560	290757	서울 마포구
+Cafe Migaloo	f80	546193	281870	경기 부천
+Cafe Mignon	c70	315472	512060	부산 수영구
+Cafe Mignon	c70	552924	296500	서울 용산구
+Cafe Mignon	c70	554985	291560	서울 마포구
+Cafe Mijas	c50	407375	540491	경북 포항
+Cafe Millee	c50	556883	298873	서울 중구
+Cafe Milliscent	c70	531550	307597	경기 용인
+Cafe Milno	c80	556290	292576	서울 마포구
+Cafe Milow	c70	552098	291862	서울 영등포구
+Cafe Min	c80	562346	307420	서울 노원구
+Cafe Mini	c50	550958	307652	서울 송파구
+Cafe Mini	c50	554901	291672	서울 마포구
+Cafe Mint	c70	435738	334431	대전 유성구
+Cafe Misty	c50	555465	308675	서울 광진구
+Cafe Mitte	c70	593724	294460	경기 파주
+Cafe Mo' Better Blues	c90	558308	300398	서울 종로구
+Cafe Moan	c90	514296	333810	경기 용인
+Cafe Moho	c90	547427	303606	서울 서초구
+Cafe Moim	c70	554089	296838	서울 용산구
+Cafe Moim	c70	557816	289352	서울 마포구
+Cafe Moire	c80	540138	311087	경기 성남
+Cafe Mollo	c70	313988	510952	부산 수영구
+Cafe Moly	f60	556724	296564	서울 중구
+Cafe Moment	c90	432403	342598	대전 중구
+Cafe Monday to Sunday	c70	552463	304425	서울 강남구
+Cafe Monet	c60	479990	301621	충남 아산
+Cafe Mongle	c80	555515	292718	서울 마포구
+Cafe Mono	c7x	296908	348307	전남 순천
+Cafe Monster	c50	559139	304833	서울 동대문구
+Cafe Monte	c80	553926	296947	서울 용산구
+Cafe Monte	c90	339159	534820	울산 토지구
+Cafe Moon Bear	c80	555895	294007	서울 마포구
+Cafe Moonee	c90	554715	298392	서울 용산구
+Cafe Mora	c70	538153	265749	인천 연수구
+Cafe Mora	c70	559786	278392	경기 김포
+Cafe More Heavily	c60	149452	243359	제주
+Cafe Mori	c70	579155	269524	경기 파주
+Cafe Moro	c80	454810	476434	경북 안동
+Cafe Mosp	f60	431273	341327	대전 중구
+Cafe Moss	c50	552026	297286	서울 용산구
+Cafe Mou Moon	c90	155567	279582	제주
+Cafe Mountain	c72	525701	305515	경기 수원
+Cafe Mountain	c80	532086	396482	강원 원주
+Cafe Mountain 영대점	c60	382999	475556	경북 경산
+Cafe Mourma	c80	354122	533576	울산 남구
+Cafe Mr. Lee	c70	556579	318864	경기 하남
+Cafe Mucca	f80	560354	335215	경기 양평
+Cafe Muhee	c70	548066	297990	서울 동작구
+Cafe Mummering	c70	563773	283592	경기 고양
+Cafe Mung	c70	556016	297704	서울 중구
+Cafe Munu	c80	560513	299853	서울 성북구
+Cafe Murmure	f50	550191	305367	서울 강남구
+Cafe Murren	f60	318608	408587	경남 진주
+Cafe Musique	c60	536940	311179	경기 성남
+Cafe N Story	f70	556506	299574	서울 중구
+Cafe Naega 카페 내가	c70	570943	241001	인천
+Cafe Nali	f60	557879	292419	서울 서대문구
+Cafe Nammundong	f50	575113	489190	강원 강릉
+Cafe Namoo	f60	562460	335383	경기 양평
+Cafe Namu	c70	561068	299708	서울 성북구
+Cafe Namu	c90	555716	293723	서울 마포구
+Cafe Namu	f80	506679	301543	경기 평택
+Cafe Nananguru	c50	388298	460068	대구 북구
+Cafe Narom Dunsan Branch	c90	435271	337988	대전 서구
+Cafe Ndoor	c70	550803	303357	서울 강남구
+Cafe Near Bridge	c80	510099	502157	강원 태백
+Cafe Neat-o	c80	550465	293663	서울 동작구
+Cafe Ness	c60	489362	262832	충남 당진
+Cafe Neung	c90	383653	521007	경북 경주
+Cafe New Deli	f70	526701	303275	경기 수원
+Cafe New EL	c70	430570	251708	충남 보령
+Cafe New Order	c60	352990	530576	울산 남구
+Cafe Next Chapter 넥스트챕터	c60	317960	507600	부산 부산진구
+Cafe NivelCrack	c70	555402	291763	서울 마포구
+Cafe Noah	c80	152865	258909	제주
+Cafe Nobile	c60	470319	254507	충남 서산
+Cafe Nocda	c90	546888	293713	서울 관악구
+Cafe Noel	f70	556524	319062	경기 하남
+Cafe Noi	c50	562267	283591	경기 고양
+Cafe Noir	c70	549472	303674	서울 강남구
+Cafe Nomads	c80	559598	306117	서울 동대문구
+Cafe Nostalgia	c70	554866	291764	서울 마포구
+Cafe Nous	c80	557368	307259	서울 동대문구
+Cafe Nouveau	c50	444953	280222	충남 청양
+Cafe Noy	c60	353564	529479	울산 남구
+Cafe Nunchi	f70	319668	284029	광주 광산구
+Cafe Nuovo	c80	436252	334754	대전 유성구
+Cafe Nuri	c50	563787	278851	경기 고양
+Cafe Nuts	c70	558546	441460	강원 평창
+Cafe Nutu	c70	549098	301925	서울 서초구
+Cafe Nyeok	c70	288970	447375	경남 통영
+Cafe OEE	c90	554330	298813	서울 용산구
+Cafe OMD	c70	324102	469067	경남 창원
+Cafe OOO	c90	137903	287995	제주 서귀포
+Cafe OR	c8x	554791	287189	서울 양천구
+Cafe Oblique	c50	553251	314706	서울 강동구
+Cafe Oceanview	c80	306151	502044	부산 서구
+Cafe Ohio	c90	387038	459968	대구 중구
+Cafe Old	c80	473143	410761	경북 문경
+Cafe OldCity	c70	378643	532716	경북 경주
+Cafe Olive Garden	f90	381782	310620	전북 전주
+Cafe On The Plan	c70	556114	299411	서울 중구
+Cafe Onda	c80	579314	316461	경기 포천
+Cafe Ondo	c60	553280	313599	서울 강동구
+Cafe One	c70	524795	307707	경기 용인
+Cafe Oneuldo	c80	546391	271395	인천 남동구
+Cafe Oneway	c80	555744	308598	서울 광진구
+Cafe Onion Seongsu	c80	554479	305796	서울 성동구
+Cafe Onni	c90	323264	486628	경남 김해
+Cafe Onya	c90	587470	373399	강원 춘천
+Cafe Ooak	c70	315503	466012	경남 창원
+Cafe Open the Door	c80	564937	303477	서울 도봉구
+Cafe Oritori	c60	314846	292466	광주 동구
+Cafe Orr	c70	356992	533852	울산 중구
+Cafe Otia	c80	539284	296101	경기 안양
+Cafe Oz	c60	576035	303265	경기 의정부
+Cafe P&P	f9x	531800	283774	경기 안산
+Cafe PAN	c50	551483	301946	서울 강남구
+Cafe PC	c50	537018	295711	경기 안양
+Cafe PER	c80	564723	267033	경기 김포
+Cafe PORTE	c80	557957	297193	서울 종로구
+Cafe POZE	c70	554282	305591	서울 성동구
+Cafe PSI	c60	549483	257872	인천 중구
+Cafe PaPabeans 법원점	c60	295110	348801	전남 순천
+Cafe Page	c50	543967	516781	강원 삼척
+Cafe Pagus 사북쉴만한물가점	c60	538080	466100	강원 정선
+Cafe Papio	c70	535828	293228	경기 군포
+Cafe Para	c70	540201	311008	경기 성남
+Cafe Parnell	c70	552533	303465	서울 강남구
+Cafe Pasadena	f90	548320	292887	서울 관악구
+Cafe Pascucci	c52	149876	250759	제주 서귀포
+Cafe Pascucci	c70	127864	227490	제주 서귀포
+Cafe Pascucci	c70	302338	480732	부산 강서구
+Cafe Pascucci	c70	316775	511578	부산 수영구
+Cafe Pascucci	c70	353892	532877	울산 남구
+Cafe Pascucci	c80	548671	301592	서울 서초구
+Cafe Pascucci	c90	142369	240841	제주
+Cafe Pascucci	c90	526572	299997	경기 수원
+Cafe Pascucci	c90	545918	295515	서울 관악구
+Cafe Pascucci	c92	148686	247900	제주 서귀포
+Cafe Pascucci 상무Dy	c60	315377	285198	광주 서구
+Cafe Passe Composee	c80	528121	248732	인천
+Cafe Patisserie Hans	c50	557132	296159	서울 종로구
+Cafe Paul	f90	547757	295665	서울 관악구
+Cafe Paw	c50	548989	303303	서울 서초구
+Cafe Paw	c52	553486	309177	서울 광진구
+Cafe Paw	c52	553953	309338	서울 광진구
+Cafe Peach	c80	462671	332162	충북 청주
+Cafe Peojeu	f80	499382	308868	경기 평택
+Cafe Pepper	c90	550961	311014	서울 송파구
+Cafe Pera	c90	547778	298261	서울 서초구
+Cafe Persimmon	c60	318818	408926	경남 진주
+Cafe Phase	c70	553424	299271	서울 용산구
+Cafe Philip	c70	538544	312065	경기 성남
+Cafe Philos	c70	523400	307323	경기 용인
+Cafe Pine	c50	558808	303564	서울 성북구
+Cafe Pine-Hill	c70	569962	306001	서울 도봉구
+Cafe Pit A Pat	c60	310280	504000	부산 중구
+Cafe Place	c80	555751	293706	서울 마포구
+Cafe Plaire	f70	396032	296011	전북 익산
+Cafe Plan B	c70	457420	467519	경북 안동
+Cafe Plan B	c80	456503	473415	경북 안동
+Cafe Plate	f60	617733	460905	강원 속초
+Cafe Plug	c60	480014	310745	충남 천안
+Cafe Plugin	c50	526668	304937	경기 수원
+Cafe Poin	c90	353436	533601	울산 남구
+Cafe Pokpo	c70	558158	293725	서울 서대문구
+Cafe Port 76	c70	550609	285847	서울 구로구
+Cafe Prince Poundcake	c70	309801	500903	부산 사하구
+Cafe Prizm	c90	535843	306863	경기 용인
+Cafe Quencher	c80	384056	313030	전북 전주
+Cafe RO	c50	555385	309377	서울 광진구
+Cafe ROI	c80	519874	307736	경기 화성
+Cafe Rabbit	c70	315856	517297	부산 해운대구
+Cafe Racer	c90	558173	298464	서울 종로구
+Cafe RainCouver	c80	497350	392435	충북 충주
+Cafe Raon	c70	445963	327631	세종
+Cafe ReCOVER 카페 리커버	f70	153616	262528	제주 서귀포
+Cafe Rebirth	c70	504533	305201	경기 평택
+Cafe Record	c70	549594	305150	서울 강남구
+Cafe Refuge	c90	525859	301598	경기 수원
+Cafe Remedy	c50	559508	337912	경기 양평
+Cafe Renew	c70	354156	533829	울산 남구
+Cafe RentedRoom 101	c60	314774	506814	부산 부산진구
+Cafe Reon	c70	566211	276688	경기 고양
+Cafe Replrise	c70	559586	314726	경기 구리
+Cafe Resom	c60	515781	404636	충북 제천
+Cafe Reverb	c90	552403	296433	서울 용산구
+Cafe Rhea 0306	f40	532222	309560	경기 용인
+Cafe Rico	c70	556844	293211	서울 마포구
+Cafe Rieto	c50	548486	309075	서울 강남구
+Cafe Rightbefore	c80	553979	299245	서울 용산구
+Cafe Rino	c90	554667	331722	경기 양평
+Cafe Rio	c50	541945	292471	경기 안양
+Cafe Ritzy	c50	564255	284901	경기 고양
+Cafe Ro	c70	540915	312256	경기 성남
+Cafe Ro	c73	556140	303722	서울 성동구
+Cafe Road 100	c90	384280	521200	경북 경주
+Cafe Road27	c70	326521	523657	부산
+Cafe Roadtrip	c80	548598	292509	서울 관악구
+Cafe Roca	c70	521708	305644	경기 화성
+Cafe Roche	c70	537479	284555	경기 시흥
+Cafe Roci	c80	531195	305445	경기 용인
+Cafe Rocket	c80	435836	342836	대전 동구
+Cafe Rodem	c50	400635	366187	전북 무주
+Cafe Rodem	c80	558194	302216	서울 성북구
+Cafe Rohi	c70	565213	325485	경기 남양주
+Cafe Roma	c80	552612	303769	서울 강남구
+Cafe Ronnie	c50	562542	302745	서울 강북구
+Cafe Roo	c80	552430	304203	서울 강남구
+Cafe Rooftop	f80	272817	387353	경남 남해
+Cafe Rose	c90	564744	364282	강원 홍천
+Cafe Rose Madder	c70	382206	314768	전북 전주
+Cafe Ruah 카페루아	c70	542681	307278	경기 성남
+Cafe Ruska	c90	557316	299020	서울 종로구
+Cafe Ryoon	c90	320378	508309	부산 동래구
+Cafe Récolte	c80	550914	304256	서울 강남구
+Cafe S.T	c8x	382190	314899	전북 전주
+Cafe SHOFAR	c60	554730	291744	서울 마포구
+Cafe SLO	c70	309739	503306	부산 중구
+Cafe SNUCOS 137	c70	546640	295341	서울 관악구
+Cafe SOE	c90	550701	281216	경기 부천
+Cafe Sable	c90	550912	310740	서울 송파구
+Cafe Saheul	c90	558701	300015	서울 종로구
+Cafe Saiae	f80	321628	414776	경남 진주
+Cafe Salida	c70	553971	299340	서울 용산구
+Cafe Salt	c90	551335	289415	서울 영등포구
+Cafe Sam	c60	564106	266865	경기 김포
+Cafe Samiru	c90	561308	297765	서울 종로구
+Cafe Sammie Myungdong	f80	556356	298446	서울 중구
+Cafe San	f80	546879	319381	경기 광주
+Cafe Sandit	c60	560055	317291	경기 남양주
+Cafe Sangguk	c70	557959	298888	서울 종로구
+Cafe Sann	c70	499453	439443	충북 단양
+Cafe Sante	c80	549170	299185	서울 서초구
+Cafe Sapoon Sapoon	c80	546303	243317	인천 중구
+Cafe Savory	c80	505175	305474	경기 평택
+Cafe Sayeobek	c70	315858	506727	부산 부산진구
+Cafe Scene	c50	557264	298941	서울 종로구
+Cafe Schon	f80	562446	307653	서울 노원구
+Cafe Scup	c80	556757	298860	서울 중구
+Cafe Sea Aat	c60	581294	489732	강원 강릉
+Cafe Second Home	f50	550324	294360	서울 동작구
+Cafe Second House	c80	555707	301337	서울 중구
+Cafe See Star	f70	610072	464730	강원 양양
+Cafe Seom	f60	503054	322846	경기 안성
+Cafe Seoul	c90	564459	255118	경기 김포
+Cafe Seoul Hour	c70	556685	297681	서울 중구
+Cafe Sep30	c60	536996	272860	경기 시흥
+Cafe Shade	c70	327962	507616	부산 금정구
+Cafe Shaded	c80	558323	299729	서울 종로구
+Cafe Shalom	c70	554578	307066	서울 광진구
+Cafe Sharon	f50	325276	490363	경남 김해
+Cafe Signature Kitchen Suite	f70	552635	304214	서울 강남구
+Cafe Singiru	f90	559376	313280	경기 구리
+Cafe Sinh Đôi Việt Nam 건대본점	c80	554327	307065	서울 광진구
+Cafe Sinola	c72	558099	298684	서울 종로구
+Cafe Sinola	c92	558622	297010	서울 종로구
+Cafe Sisters	f70	480017	310630	충남 천안
+Cafe Skylounge24	f70	556125	298708	서울 중구
+Cafe Slow	c90	550078	302541	서울 강남구
+Cafe Sming Studio	c70	554126	304630	서울 성동구
+Cafe Snoopy	c90	144394	277874	제주
+Cafe So You	c70	568844	310699	경기 남양주
+Cafe Sodam	f60	276464	308594	서울 서구
+Cafe Sogeum Dabang	c60	555149	286608	서울 강서구
+Cafe Sogo	f50	559960	309633	서울 중랑구
+Cafe Sojae	c70	555860	303999	서울 성동구
+Cafe Sojong	c90	561406	272748	경기 김포
+Cafe Sol	c90	329404	526058	부산
+Cafe Solibre	c70	151959	249368	제주 여수
+Cafe Som	c80	383759	475428	경북 경산
+Cafe Some 801	c70	547767	295848	서울 관악구
+Cafe Sonamo	c70	556401	268523	인천 서구
+Cafe Sonsu	f70	504360	314995	경기 안성
+Cafe Soom	c90	544913	322604	경기 광주
+Cafe Soon	c70	557371	297127	서울 종로구
+Cafe Sopoong	c50	436090	334865	대전 유성구
+Cafe Stamp	c70	549325	303594	서울 강남구
+Cafe Standard	c70	554418	305449	서울 성동구
+Cafe Star Bean	c50	556275	299138	서울 중구
+Cafe Starry	c90	315901	280037	광주 광산구
+Cafe Stay	f90	542621	306866	경기 성남
+Cafe Stay-G	f80	625650	456075	강원 고성
+Cafe Steavin	c70	517558	307032	경기 오산
+Cafe Stefan	c70	560715	313854	경기 구리
+Cafe Stop	c80	553031	299667	서울 용산구
+Cafe Story	c60	549173	294974	서울 관악구
+Cafe Story	c90	555482	324133	경기 남양주
+Cafe Storyway	c70	387846	462925	대구 동구
+Cafe Storyway	c70	553001	296510	서울 용산구
+Cafe Storyway	c80	526625	300036	경기 수원
+Cafe Street	c60	315536	506269	부산 부산진구
+Cafe Street 54	c90	525865	305771	경기 수원
+Cafe Strukt	c90	314992	292481	광주 동구
+Cafe Studio	c50	552500	303719	서울 강남구
+Cafe Studiocat	c80	555256	282624	서울 강서구
+Cafe Stunning View	c60	281325	470881	경남 거제
+Cafe Sue	c80	548979	301088	서울 서초구
+Cafe Sujak	c90	460941	329086	세종 청주
+Cafe Sum	c70	355611	532177	울산 중구
+Cafe Sum	c80	316293	498458	부산 사상구
+Cafe Sumokumto	c50	551449	302546	서울 강남구
+Cafe Sun	c70	569188	503156	강원 강릉
+Cafe Surely	c90	384521	446520	대구 달서구
+Cafe Sweet Flour	c80	555594	292941	서울 마포구
+Cafe SwimmingPool	c60	555730	294360	서울 마포구
+Cafe Switch	c70	540066	294678	경기 안양
+Cafe Symbol	c70	554081	296835	서울 용산구
+Cafe TATE	f90	571831	312797	경기 남양주
+Cafe TAble-티에이블	c52	294825	348386	전남 순천
+Cafe TAble-티에이블	c52	295110	348801	전남 순천
+Cafe TO	c7x	528363	301192	경기 수원
+Cafe TO:TEN	f70	532195	310957	경기 용인
+Cafe TONN	c90	531382	326225	경기 용인
+Cafe TRI	c70	550948	313295	서울 송파구
+Cafe Take.R	c50	563284	302444	서울 강북구
+Cafe Tan	f50	569342	277434	경기 고양
+Cafe Tangent	f70	554022	313689	서울 강동구
+Cafe Tangerine Pyeon	c70	128620	259231	제주 서귀포
+Cafe Tank6	c90	557131	289336	서울 마포구
+Cafe Tape	c90	553346	299077	서울 용산구
+Cafe Tebah	c70	556008	296236	서울 서대문구
+Cafe Terra Lab	c80	529572	299387	경기 수원
+Cafe Terrace	c50	554199	307097	서울 광진구
+Cafe Terrace	c60	349330	474900	경남 밀양
+Cafe Terrace	c70	558449	298213	서울 종로구
+Cafe Terrace	c90	541882	382322	강원 원주
+Cafe Terrace	f40	579910	491460	강원 강릉
+Cafe That	c70	317953	455939	경남 창원
+Cafe The 3.4	c80	309475	472808	경남 창원
+Cafe The Beaner	c90	550688	302145	서울 강남구
+Cafe The Bottle	c70	382559	317284	전북 전주
+Cafe The Boy	c90	550717	306556	서울 강남구
+Cafe The Brave	c90	553340	298891	서울 용산구
+Cafe The Bridge	f50	558138	300367	서울 종로구
+Cafe The Cruise	c80	435941	324643	충남 공주
+Cafe The Farm	f50	474527	230081	충남 태안
+Cafe The Grand	c50	556028	292339	서울 마포구
+Cafe The Haehoo	c50	568009	337687	경기 가평
+Cafe The Hill	c70	553546	300740	서울 용산구
+Cafe The Islet, Jeju Shinwha World	c70	130711	231731	제주 서귀포
+Cafe The Jum	c60	540726	297253	경기 안양
+Cafe The Klamp	c80	383523	521192	경북 경주
+Cafe The Light	c70	146567	293604	제주 서귀포
+Cafe The Other Side	c90	138859	222666	제주
+Cafe The Park	c60	557561	295750	서울 종로구
+Cafe The Snow	f80	550738	302676	서울 강남구
+Cafe The Yuri	c70	553143	307588	서울 광진구
+Cafe The 공감	c70	525366	301217	경기 수원
+Cafe The 공감	c70	528420	301901	경기 수원
+Cafe Themselves	f60	552351	305421	서울 강남구
+Cafe Ti-amo	c72	555906	301304	서울 중구
+Cafe Tiamo	c82	555667	304575	서울 성동구
+Cafe Tiamo	f90	533237	392252	강원 원주
+Cafe Time	c70	550013	306445	서울 강남구
+Cafe Timeless	c50	494594	305321	경기 평택
+Cafe Toad	c50	308979	497623	부산 사하구
+Cafe Todah	c80	546749	302261	서울 서초구
+Cafe Tokiwa	c50	315485	512092	부산 수영구
+Cafe Tora-b	c90	555546	292557	서울 마포구
+Cafe Touch Wood	c70	153051	265871	제주 서귀포
+Cafe Touche	c70	554316	298781	서울 용산구
+Cafe Travel	c90	557997	300647	서울 종로구
+Cafe Tree In Blue	c80	351250	485830	경남 밀양
+Cafe Tree Plus	c60	555123	312742	서울 강동구
+Cafe Triniti Black 카페 트리니티 블랙	c80	547773	288093	서울 금천구
+Cafe Trip Or Treat	c70	555618	292774	서울 마포구
+Cafe Ttogettoyou	c80	315795	506577	부산 부산진구
+Cafe Tucan	c50	555330	293469	서울 마포구
+Cafe Twig	c70	556388	305826	서울 동대문구
+Cafe Two	c70	366064	520110	울산
+Cafe Two Stroke	c80	550819	339283	경기 양평
+Cafe Two by Two	c60	529430	297981	경기 수원
+Cafe U	c50	310260	503677	부산 중구
+Cafe U'Dally	c70	564317	467855	강원 평창
+Cafe ULT	c90	549144	258259	인천 중구
+Cafe Ulla	c90	553349	685796	경북 울릉
+Cafe Um Plate	c70	556022	281929	서울 강서구
+Cafe Under Cu	c80	549820	303897	서울 강남구
+Cafe Underwood	c60	555903	293603	서울 마포구
+Cafe Uner	c70	431461	340572	대전 중구
+Cafe Unplugged	c70	555390	292228	서울 마포구
+Cafe Ur Present	c70	574745	309685	경기 의정부
+Cafe Urban Brewing	c90	151287	252115	제주 서귀포
+Cafe Valley	c50	540197	296792	경기 안양
+Cafe Valuto Pibi	c70	553276	299065	서울 용산구
+Cafe Vave	c80	555757	292122	서울 마포구
+Cafe Veines	f70	518530	265144	경기 화성
+Cafe Velomano 스페셜라이즈드코리아 익스피리언스점	c50	553737	300520	서울 용산구
+Cafe Veranda	f60	310178	503107	부산 중구
+Cafe Vert	c90	564267	278912	경기 고양
+Cafe Viaggio	c70	320849	490913	부산 강서구
+Cafe View	c70	565399	327824	경기 남양주
+Cafe View by WALKERHILL	c70	544940	245253	인천 중구
+Cafe Vincennes	c90	556828	292920	서울 마포구
+Cafe Vine	c50	555796	292958	서울 마포구
+Cafe Vint	c80	434791	339737	대전 서구
+Cafe Vista	c70	329415	287985	전남 담양
+Cafe Vivant	c90	559278	305296	서울 동대문구
+Cafe Void	c70	556327	291454	서울 마포구
+Cafe VollMoon	f70	528420	301901	경기 수원
+Cafe Vonie	c70	555692	300230	서울 중구
+Cafe Wado	c70	435750	334682	대전 유성구
+Cafe We	c50	288969	469080	경남 거제
+Cafe West Roasters	c80	523974	305482	경기 수원
+Cafe Wildwall	c60	554330	305279	서울 성동구
+Cafe Wingcle	c80	557033	297203	서울 종로구
+Cafe Wings	c50	559028	251968	인천
+Cafe Wish Note	c70	539334	322972	경기 광주
+Cafe With	c80	313610	510151	부산 남구
+Cafe Withniture	c50	561848	246217	인천
+Cafe Wonder	c80	383736	522001	경북 경주
+Cafe Wondumark	c80	559211	290686	서울 은평구
+Cafe Wood	c7x	331963	499009	경남 양산
+Cafe Woody	c82	556295	299122	서울 중구
+Cafe Woogos	c50	556890	297701	서울 중구
+Cafe Woogos	c80	550621	305254	서울 강남구
+Cafe Xiongdi	c50	559095	302023	서울 성북구
+Cafe Y1902	f80	450024	323595	세종 연기
+Cafe YEON	c70	558299	298198	서울 종로구
+Cafe YND 239-20	c50	556388	292409	서울 마포구
+Cafe Yawn	c80	556091	292471	서울 마포구
+Cafe Yeonuil	c50	558375	305308	서울 동대문구
+Cafe Yeonyeon 카페연연	c70	149077	249154	제주 가시버
+Cafe Yeorm	c70	557666	292396	서울 서대문구
+Cafe Yield	c70	544640	269456	인천 남동구
+Cafe Yoajung	f70	553864	305679	서울 성동구
+Cafe Yongseong-gil 27	c70	500507	295863	경기 평택
+Cafe Yoon	c70	463377	334339	충북 청주
+Cafe Yoon	c70	532984	307072	경기 용인
+Cafe Youme	f50	551190	302841	서울 강남구
+Cafe Yowa	c60	548045	294882	서울 관악구
+Cafe Yukari	c80	357594	530848	울산 중구
+Cafe ZONE	c70	497621	396766	충북 충주
+Cafe Zion	c60	310572	498960	부산 사하구
+Cafe Zizz	c90	312994	294924	광주 동구
+Cafe aA	c70	558104	298061	서울 종로구
+Cafe amug	c80	563754	302252	서울 강북구
+Cafe and Arthur	c50	558076	312917	경기 구리
+Cafe and Bakery Meliora	c90	545305	263647	인천 미추홀구
+Cafe and Book	c60	317869	409606	경남 진주
+Cafe and Garden	c70	313585	510366	부산 남구
+Cafe blaŋk	c80	527998	344584	경기 이천
+Cafe blossom	c50	564417	302811	서울 도봉구
+Cafe blume	c70	577963	268595	경기 파주
+Cafe bonheur	f70	316205	291835	광주 북구
+Cafe bonjour Madame	f70	549876	282935	서울 구로구
+Cafe brief	c90	145828	241563	제주
+Cafe brix x benegio pizza	c80	508080	305125	경기 평택
+Cafe brunner	f70	554049	289047	서울 마포구
+Cafe by Miminko	c80	542369	288480	경기 광명
+Cafe by Miminko	c80	547850	286401	서울 금천구
+Cafe chois	c70	538323	295200	경기 안양
+Cafe coofee	c80	331225	473000	경남 김해
+Cafe day1	c90	529004	363609	경기 여주
+Cafe ddo	c60	393817	253106	전북 군산
+Cafe de 220volt	c90	585697	378385	강원 춘천
+Cafe de Antecoin	c60	550416	305209	서울 강남구
+Cafe de Ardin	c90	540976	313763	경기 성남
+Cafe de Areci	c90	544961	288888	서울 금천구
+Cafe de Bodyfriend	c90	552471	305360	서울 강남구
+Cafe de Fazenda	c90	552331	299110	서울 용산구
+Cafe de Fessonia	c70	556773	300980	서울 중구
+Cafe de Fleur	f50	316200	291827	광주 동구
+Cafe de Iconic	c70	551693	302869	서울 강남구
+Cafe de Jura	c60	534002	312206	경기 성남
+Cafe de Library	c70	556029	283854	서울 강서구
+Cafe de Lyon	c92	549897	299777	서울 서초구
+Cafe de Michelle	f90	561801	307643	서울 중랑구
+Cafe de Moim	c72	539255	264800	인천 연수구
+Cafe de Mood	f50	352683	532681	울산 남구
+Cafe de Natalie	c60	549856	303429	서울 강남구
+Cafe de Nunchi	c50	386633	459594	대구 중구
+Cafe de Rich	c70	537719	311308	경기 성남
+Cafe de Wooyoungmi	c90	553566	299423	서울 용산구
+Cafe de bom	c60	307157	505761	부산 영도구
+Cafe de craft 대전 관저점	c70	429495	332381	대전 서구
+Cafe de paris	c70	556250	298378	서울 중구
+Cafe de paris garosugil カロスキル	f70	552006	302279	서울 강남구
+Cafe declaude	f50	553305	264580	인천 서구
+Cafe della Vita	c70	559706	269916	인천 서구
+Cafe des Arts	c70	553652	298745	서울 용산구
+Cafe des Verts	c80	550376	304573	서울 강남구
+Cafe droptop	c50	307292	501668	부산 서구
+Cafe du Centre	c80	555886	299989	서울 중구
+Cafe eNEUL	c90	541935	327788	경기 광주
+Cafe easteregg	f92	432030	342242	대전 중구
+Cafe easteregg	f92	434640	340099	대전 중구
+Cafe en rosa	c80	564505	338299	경기 남양주
+Cafe etc	c60	437631	333765	대전 유성구
+Cafe farmus	c50	322102	468176	경남 창원
+Cafe ffeise	c80	529644	363401	경기 여주
+Cafe fifi	c80	387242	459774	대구 중구
+Cafe folk	c60	551483	301598	서울 강남구
+Cafe folk	c70	561097	291605	서울 은평구
+Cafe forest,971	c80	314940	291106	광주 남구
+Cafe gram 16	c70	532943	307015	경기 용인
+Cafe grebian	f80	562032	366869	강원 홍천
+Cafe green bean	c60	565000	279999	경기 고양
+Cafe greenroof	c70	492438	303597	충남 아산
+Cafe hasard	f80	319619	506115	부산 동래구
+Cafe i:n	c80	531936	311511	경기 용인
+Cafe imt	c65	556162	296273	서울 중구
+Cafe in	c50	537909	297369	경기 안양
+Cafe in Danyang	c50	498643	437116	충북 단양
+Cafe in 수다	c50	382013	314490	전북 전주
+Cafe island	c90	587874	369544	강원 춘천
+Cafe jade	c60	576022	279066	경기 파주
+Cafe jojomomo	c60	540274	295837	경기 안양
+Cafe kapka	c70	548901	299538	서울 서초구
+Cafe kossette	c70	553536	300050	서울 용산구
+Cafe kurz	c90	527805	304484	경기 수원
+Cafe learntiful	c50	462478	342878	충북 청주
+Cafe liebeliebe	f90	335863	535667	울산
+Cafe loby	c80	548852	301274	서울 서초구
+Cafe loge	c80	539733	311248	경기 성남
+Cafe lui	c70	575037	306592	경기 의정부
+Cafe mêler du	c60	550326	277132	경기 부천
+Cafe note	c70	538416	307570	경기 성남
+Cafe odi	c60	525509	307355	경기 수원
+Cafe ohori, 카페오호리	c70	564707	267967	경기 김포
+Cafe onna	c80	406374	538773	경북 포항
+Cafe pantry	c80	490371	353104	충북 진천
+Cafe pate	c60	315343	506168	부산 부산진구
+Cafe pausa	c60	124090	243113	제주 서귀포
+Cafe ppippi	c82	575791	489420	강원 강릉
+Cafe ppippi	c82	576557	490476	강원 강릉
+Cafe rapha	c50	527200	343501	경기 이천
+Cafe rbnp	f60	545137	269766	인천 남동구
+Cafe salt	c70	551483	301598	서울 강남구
+Cafe san-ae, 산애카페	c90	315354	506667	부산 부산진구
+Cafe slur	c70	410982	433492	경북 구미
+Cafe smalltalk	c70	387179	459145	대구 대구
+Cafe sonamu 2024	c80	566640	275614	경기 고양
+Cafe stay	c80	385762	460540	대구 중구
+Cafe street	c60	323547	468588	경남 창원
+Cafe sunbike 카페 썬바이크	c40	150970	252200	제주 서귀포
+Cafe sup	c70	532670	395873	강원 원주
+Cafe syum 카페슘	c50	383814	462513	대구 수성구
+Cafe take	c70	293643	370952	전남 광양
+Cafe taste	c70	380249	290418	전북 김제
+Cafe tcampn	s70	556291	298596	서울 중구
+Cafe tee	c80	125177	243776	제주 서귀포
+Cafe the Bridge	c50	555544	292500	서울 마포구
+Cafe the GL	c70	555334	292089	서울 마포구
+Cafe the Great	c60	553670	299960	서울 용산구
+Cafe the Puzzle	c90	555576	294597	서울 마포구
+Cafe the Shelter	c70	487023	322550	충남 천안
+Cafe the bridge	c60	316484	410615	경남 진주
+Cafe the venezia	c70	548169	314275	서울 송파구
+Cafe treez	c60	383700	475169	경북 경산
+Cafe unt	c90	545412	299149	경기 과천
+Cafe usus	c70	541293	326047	경기 광주
+Cafe view	f50	319461	285572	광주 북구
+Cafe vu	c80	545804	321647	경기 광주
+Cafe wepla	c60	545029	266435	인천 미추홀구
+Cafe winche	c70	556923	298697	서울 중구
+Cafe yyy	c70	556784	293079	서울 서대문구
+Cafe 淸安	c60	481080	379501	충북 괴산
+Cafe 간석동	c80	546687	270950	인천 남동구
+Cafe 경우	c90	381978	314320	전북 전주
+Cafe 굿밤	c70	446616	312270	충남 공주
+Cafe 그런날	c90	537675	311148	경기 성남
+Cafe 그리네.#	c80	555403	307452	서울 광진구
+Cafe 기억해 오늘	c60	275899	366000	전남 여수
+Cafe 김메주와 고양이들	c72	553413	300538	서울 용산구
+Cafe 김메주와 고양이들	c72	553654	300043	서울 용산구
+Cafe 나무옆기린	c50	492661	303794	충남 아산
+Cafe 낭뜰	c70	135652	229851	제주
+Cafe 너를담다 bar 인미유	c80	315468	513221	부산 수영구
+Cafe 노냥 by 루이스	c70	556475	296616	서울 서대문구
+Cafe 노을 코지	c70	151299	248440	제주 여수
+Cafe 느리게걷기	c80	494681	396485	충북 충주
+Cafe 다시봄	c70	432207	337075	대전 서구
+Cafe 달그락	c70	562343	330288	경기 남양주
+Cafe 달콤스타	c80	555465	296885	서울 중구
+Cafe 닻별	c80	525395	391045	원주
+Cafe 도란	c70	398686	270752	전북 군산
+Cafe 두드림	c70	553143	285777	서울 강서구
+Cafe 뚜기	s80	547515	263042	인천 중구
+Cafe 뜨락	c70	246577	230464	전남 진도
+Cafe 라쿤 미어캣 닥터피쉬	c80	402487	537650	경북 포항
+Cafe 리라블랑	f80	545360	273199	인천 남동구
+Cafe 마리티	c70	535517	316581	경기 광주
+Cafe 미뇽	f60	555615	293637	서울 마포구
+Cafe 미리내	c60	500780	327599	경기 안성
+Cafe 밀키브라운	c70	531275	282781	경기 안산
+Cafe 바라보다	c50	535676	310525	경기 성남
+Cafe 반월	c80	547824	318393	경기 광주
+Cafe 방앗간	c60	548508	292451	서울 관악구
+Cafe 베하	c70	537699	295422	경기 안양
+Cafe 봄봄	c50	411782	418285	경북 김천
+Cafe 봄봄	c70	398865	439928	경북 칠곡
+Cafe 사계	f70	318277	476080	경남 김해
+Cafe 사인암	c60	489463	434344	경북 문경
+Cafe 살랑이는	c60	562213	263142	경기 김포
+Cafe 소중한 시간	c70	464136	230212	충남 태안
+Cafe 소확행	c60	554275	301653	서울 성동구
+Cafe 수지Mano	c50	303629	273167	전남 나주
+Cafe 쉴, 바위길	c70	560189	437418	강원 평창
+Cafe 시그럽	c70	381226	451125	대구 달서구
+Cafe 아래	c70	555548	292295	서울 마포구
+Cafe 야옹이네 돈가스	c60	318039	455872	경남 창원
+Cafe 약수터	c70	555483	301286	서울 중구
+Cafe 어달	c70	556259	512009	강원 동해
+Cafe 여인송	c70	287019	198329	전남 신안
+Cafe 예체르	c60	540874	326809	경기 광주
+Cafe 오가.다	c54	558451	298212	서울 종로구
+Cafe 오가.다	c55	557230	298028	서울 종로구
+Cafe 오가.다	c84	557530	298354	서울 종로구
+Cafe 오기	c70	519306	309967	경기 화성
+Cafe 오늘	c70	566806	304728	서울 도봉구
+Cafe 오로지	c70	492884	502860	
+Cafe 오월에	c90	598203	364357	강원 춘천
+Cafe 움	c70	319782	290018	광주 북구
+Cafe 이룸 & 이루매#	c70	558353	305619	서울 동대문구
+Cafe 이수살롱	c90	548872	297924	서울 서초구
+Cafe 이팝	c80	343644	384549	경남 산청
+Cafe 인산죽염	c70	549143	305489	서울 강남구
+Cafe 장난	c50	558065	296777	서울 종로구
+Cafe 적당	c40	556652	298095	서울 중구
+Cafe 종로시장	f90	556958	298373	서울 중구
+Cafe 준타라	c60	431449	331405	대전 서구
+Cafe 지그시	c70	530154	300766	경기 수원
+Cafe 지수	c70	325115	505381	부산 금정구
+Cafe 큰나무	c50	565445	244395	인천
+Cafe 태권V	c80	332261	300183	전남 담양
+Cafe 하늘숲	c70	350160	540630	울산 동구
+Cafe 호수정감	f70	513442	325904	경기 안성
+Cafe 홍대 더 브릿지-제주	c50	150007	252895	제주 서귀포
+Cafe 홍시궁 본점	c80	382038	313827	전북 전주
+Cafe 휘	c70	137636	221429	제주
+Cafe'	c60	529302	299830	경기 수원
+Cafe' Bean & stitch	c70	463743	348903	충북 청주
+Cafe' Glen, Incheon South Korea	c60	549413	248964	인천 중구
+Cafe' La vida	c52	555415	291751	서울 마포구
+Cafe'nadoo	c50	620830	459100	강원 속초
+Cafe, INOUF	f90	315989	506426	부산 진구
+Cafe, Rest.Art	c60	551907	284364	서울 양천구
+Cafe, Workroom	c70	551201	308712	서울 송파구
+Cafe, 쉬어가는	c60	500214	308207	경기 평택
+Cafe,Bounty	c70	561614	253478	인천
+Cafe,GROVY-그로비	c70	532360	282201	경기 안산
+Cafe,compagnon	c60	568135	275304	경기 고양
+Cafe,happy tree	c70	433682	337865	대전 서구
+Cafe,oja	c50	463795	349274	충북 청주
+Cafe-T	c77	552439	304200	서울 강남구
+Cafe-in	c50	551766	276326	경기 부천
+Cafe-四柱命理學	c80	316932	481118	경남 김해
+Cafe. Dinos	c80	587099	297815	경기 양주
+Cafe. Metime	c60	537990	280299	경기 시흥
+Cafe. W	c9x	314720	468449	경남 창원
+Cafe. 우리집	c70	309945	503594	부산 중구
+Cafe.141-1	c70	434884	344122	대전 동구
+Cafe.1800mood	c90	147289	256523	제주 청주
+Cafe.AVLLIM-어블림	c80	310280	504000	부산 부산진구
+Cafe.Adaline	f90	381968	476922	경북 경산
+Cafe.L	c52	310299	503278	부산 중구
+Cafe.Route66	c50	366882	390987	경남 거창
+Cafe.Song	c70	548019	261951	인천 중구
+Cafe.all	c60	318186	456074	경남 창원
+Cafe.aprilgarden	f60	539442	263236	인천 연수구
+Cafe.bot	c90	554464	305825	서울 성동구
+Cafe.chorok	c80	546317	266084	인천 미추홀구
+Cafe.kamauji	c90	151787	253120	제주 서귀포
+Cafe.mean	c70	282939	334412	전남 고흥
+Cafe.ssunshine	c60	435294	336065	대전 서구
+Cafe.we	c70	501170	310051	경기 평택
+Cafe.냥토피아	c80	554401	307230	서울 광진구
+Cafe.달곰 검암점	c60	556559	267651	인천 서구
+Cafe0100	c80	551956	270441	인천 부평구
+Cafe0101	f80	323704	508474	부산 금정구
+Cafe03	f70	387973	458958	대구 북구
+Cafe04293	c70	558053	298684	서울 종로구
+Cafe051 Jung-gu Jeodong Branch	c90	556389	299033	서울 중구
+Cafe0521	f70	540958	269466	인천 남동구
+Cafe06	c70	522933	306480	경기 화성
+Cafe1025	c50	548322	690756	경북 울릉
+Cafe105	f90	556214	292127	서울 마포구
+Cafe1064do.c	f80	566069	329109	경기 남양주
+Cafe107kitchen	c50	563619	281319	경기 고양
+Cafe110	c70	312893	289600	광주 남구
+Cafe115	c60	301304	278889	전남 나주
+Cafe1221	s72	381815	311150	전북 전주
+Cafe1221	s72	382497	310204	전북 전주
+Cafe124	f80	580840	363636	강원 춘천
+Cafe124 & Sewing	c80	590600	306454	경기 동두천
+Cafe131	c70	380821	453576	대구 달서구
+Cafe1315	c70	317136	281024	광주 광산구
+Cafe148	c80	137272	285386	제주 서귀포
+Cafe153	c60	613275	422627	강원 인제
+Cafe153	c70	406570	440057	경북 칠곡
+Cafe155	c70	551072	308630	서울 송파구
+Cafe168	f70	532042	311537	경기 용인
+Cafe17	c70	565947	283376	경기 고양
+Cafe1723	c90	381276	315176	전북 전주
+Cafe178semo	c70	564732	269772	경기 김포
+Cafe17th	c70	524408	306210	경기 수원
+Cafe1988	f80	545336	312738	경기 성남
+Cafe1Roha	c60	557108	304050	서울 동대문구
+Cafe1liter	c70	564327	278075	경기 고양
+Cafe2426	c80	407146	435284	경북 구미
+Cafe255	c80	605413	468551	강원 양양
+Cafe256	c70	559482	299416	서울 종로구
+Cafe26	c70	552590	278338	경기 부천
+Cafe302	c70	446530	312319	충남 공주
+Cafe304 익산	c50	394398	295402	전북 익산
+Cafe316	c70	434400	430113	경북 의성
+Cafe331	c60	412351	402134	경북 김천
+Cafe3way	c80	433088	346107	대전 동구
+Cafe42	c70	279774	243391	전남 목포
+Cafe4293	c70	555764	294594	서울 서대문구
+Cafe512	c90	546737	320651	경기 광주
+Cafe523	f70	547034	268358	인천 미추홀구
+Cafe57Ave	c70	541072	309493	경기 성남
+Cafe618	f50	550525	310605	서울 송파구
+Cafe6269	c70	555992	300575	서울 중구
+Cafe687	c70	462472	332734	충북 청주
+Cafe7	c9x	526819	293844	경기 수원
+Cafe701	c70	563669	321408	경기 남양주
+Cafe712	c70	551483	301598	서울 강남구
+Cafe744	f90	304361	271461	전남 나주
+Cafe858	c60	475640	229800	충남 태안
+Cafe90	c80	555378	309020	서울 광진구
+Cafe964	c70	539194	307776	경기 성남
+Cafe:so	c80	558904	302019	서울 성북구
+CafeB&B	c60	485560	295300	충남 아산
+CafeBenjamin	c70	530497	381538	강원 원주
+CafeBlanc	m50	544763	354179	경기 양평
+CafeCanada	c60	386566	459681	대구 중구
+CafeCite Hannam	c70	553601	300001	서울 용산구
+CafeCube	c90	556972	297228	서울 종로구
+CafeIn	c80	274070	373583	전남 여수
+CafeKnotted	c92	552411	303831	서울 강남구
+CafeOne	c70	559159	291499	서울 은평구
+CafeTed	c80	556273	292256	서울 마포구
+CafeTowb	c90	429960	334483	대전 서구
+Cafeahn	f80	407229	540591	경북 포항
+Cafebbmg	s80	464952	443813	서울 중구
+Cafebelive	c70	565336	311298	경기 남양주
+Cafeberries	c70	386892	521967	경북 경주
+Cafebrewbeck	c62	317850	507099	부산 연제구
+Cafebrewbeck	c62	318024	507688	부산 연제구
+Cafeclass	c60	358960	536503	울산 북구
+Cafedotdot-카페닷닷	c60	315760	512740	부산 수영구
+Cafeeden	f70	566290	301842	서울 도봉구
+Cafegogobeach	f50	630976	454266	강원 고성
+Cafeguum	c80	536830	273126	경기 시흥
+Cafeho2	c60	554497	306907	서울 광진구
+Cafeimi316	f70	275378	370335	전남 여수
+Cafeims	f50	573810	303400	경기 의정부
+Cafein	c50	386624	459412	대구 중구
+Cafein카페인	c60	306519	252284	전남 함평
+Cafeisland	c70	566978	169512	인천
+Cafeloge	c70	550456	306346	서울 강남구
+Cafelunabrew	c50	573967	304926	경기 의정부
+Cafemaeul	c70	523610	320100	경기 용인
+Cafemercy	c80	147494	243186	제주
+Cafemonstera	c70	323690	442100	경남 함안
+Cafemoonhill	f90	386968	307068	전북 전주
+Cafemorrow	c90	549262	300944	서울 서초구
+Cafenu	c70	535834	295033	경기 군포
+Cafeouting -카페아웃팅	c80	577343	330683	경기 가평
+Cafepiu	c80	551502	301649	서울 강남구
+Cafepiu	c80	557824	297146	서울 종로구
+Cafepoc	c60	549860	303342	서울 강남구
+Cafeseo	c5x	552580	286102	서울 양천구
+Cafesia	c80	552497	296966	서울 용산구
+Cafesoheul	f70	577288	316039	경기 포천
+Cafesori	c80	142223	239145	제주
+Cafestarfit	f60	576263	487606	강원 강릉
+Cafesweetblack	f70	555741	308238	서울 광진구
+Cafetainer	c90	530418	312497	경기 용인
+Cafeteria	f72	551040	301416	서울 서초구
+Cafeteria	f7x	537742	309789	경기 성남
+Cafeteria Pomelo 카페테리아 포멜로	f90	532149	311050	경기 용인
+Cafeteria de Kokohaa	c70	152284	285768	제주
+Cafeteria 예	f70	547990	301416	서울 서초구
+Cafetero	c70	298977	247104	전남 무안
+Cafethejoeun	f80	536835	439289	강원 평창
+Cafetowb	c80	536170	293501	경기 군포
+Cafetwo	c50	362913	521938	울산
+Cafevietha	c70	317541	280832	광주 광산구
+Cafewoodyt	c70	535129	394503	강원 원주
+Cafeyuil-카페유일	c90	535815	282222	경기 안산
+Cafe꾸나	c60	356267	532293	울산 중구
+Cafe남산422	c70	496582	395248	충북 충주
+Cafe달홀	c70	625233	456625	강원 고성
+Cafe동동	c70	273064	364380	전남 여수
+Cafe무가당	c70	554776	294147	서울 마포구
+Cafe복만네	c90	406438	454661	경북 칠곡
+Cafe새오개길39	c90	543842	322980	경기 광주
+Cafe소리	c90	619874	453515	강원 속초
+Cafe쉼표	c80	313359	289706	광주 남구
+Cafe예그리나	c90	151560	251311	제주 서귀포
+Cafe오르막'-오르막카페	c70	127943	270742	제주 서귀포
+Cafe오에이오	c50	294452	349220	전남 순천
+Cafe윤,뜰	c70	302058	271468	전남 나주
+Cafe장흥리	c50	563434	249822	인천
+Cafe짙은	f80	476178	296348	충남 아산
+Cafe코끼리	c80	306093	406719	경남 사천
+Cafe코코피트	c80	313851	279250	광주 광산구
+Cafe코히야	c50	305891	299076	전남 화순
+Caffe	c72	148998	248584	제주 서귀포
+Caffe	c96	552333	303625	서울 강남구
+Caffe	f90	505877	308136	경기 평택
+Caffe Andromeda	c90	576476	488026	강원 강릉
+Caffe Angelo	c70	563371	291561	서울 은평구
+Caffe Arte	f50	527797	315176	경기 용인
+Caffe B4	c90	310385	503489	부산 중구
+Caffe BOBOS	c50	554000	320599	경기 하남
+Caffe BONITO	c50	552564	290246	서울 영등포구
+Caffe Beeon Hoo	c70	550725	296644	서울 동작구
+Caffe Bene	c50	385447	520615	경북 경주
+Caffe Bene	c50	554342	272620	인천 계양구
+Caffe Bene	c60	561965	271786	경기 김포
+Caffe Bene	c70	349213	543163	울산 동구
+Caffe Bene	c70	407174	534200	경북 포항
+Caffe Bene	c70	417315	378175	충북 영동
+Caffe Bene	c70	529011	308443	경기 수원
+Caffe Bene	c70	533487	385761	강원 원주
+Caffe Bene	c70	535919	293236	경기 군포
+Caffe Bene	c70	612104	463070	강원 양양
+Caffe Bene	c80	316089	287862	광주 서구
+Caffe Bene	c80	547419	263013	인천 중구
+Caffe Bene	c90	524625	305970	경기 수원
+Caffe Bene 오창점	c60	471574	342309	충북 청주
+Caffe Bene 진영점	c50	330824	473536	경남 김해
+Caffe Bonito	c72	543061	307150	서울 수정구
+Caffe Bonito	c82	544439	305803	서울 서초구
+Caffe CONGA	c70	551079	308415	서울 송파구
+Caffe Classico	c70	552791	292905	서울 영등포구
+Caffe D'oro	c50	320406	470940	경남 창원
+Caffe Di Cielo	c80	390412	461021	대구 북구
+Caffe Etz	c60	318216	507897	부산 연제구
+Caffe Farmacia	c80	550737	302222	서울 강남구
+Caffe Foresta	c40	559073	305504	서울 동대문구
+Caffe Gather	c92	321249	507523	부산 동래구
+Caffe Glem	c80	545499	273070	인천 남동구
+Caffe Il Lago	c50	537691	284319	경기 시흥
+Caffe In	c9x	564499	300513	서울 강북구
+Caffe Kampleks	c70	550513	306305	서울 강남구
+Caffe Lebean	c70	549542	303856	서울 강남구
+Caffe Lebean	c70	554591	304343	서울 성동구
+Caffe Mongi	c70	539257	311215	경기 성남
+Caffe Mongi	c70	552734	302747	서울 강남구
+Caffe Moon	c90	555786	294617	서울 서대문구
+Caffe Motta	c60	407711	441550	경북 칠곡
+Caffe OL	c50	555956	308730	서울 광진구
+Caffe Ognam	c70	307713	502204	부산 서구
+Caffe On The Plan	c80	559124	301847	서울 성북구
+Caffe One+One	c70	355040	529031	울산 중구
+Caffe One+one	c70	316340	516171	부산 해운대구
+Caffe Orga	c80	314719	285362	광주 서구
+Caffe PAGUS	c60	541221	312556	경기 성남
+Caffe Pagus	c60	534468	281873	경기 안산
+Caffe Pascucci	c50	314563	284931	광주 서구
+Caffe Pascucci	c50	353240	532014	울산 남구
+Caffe Pascucci	c50	462677	343229	충북 청주
+Caffe Pascucci	c60	311080	503916	부산 동구
+Caffe Pascucci	c60	315299	465856	경남 창원
+Caffe Pascucci	c60	411684	418246	경북 김천
+Caffe Pascucci	c70	316013	287914	광주 서구
+Caffe Pascucci	c70	325459	508465	부산 금정구
+Caffe Pascucci	c70	333817	502737	경남 양산
+Caffe Pascucci	c70	349996	542884	울산 동구
+Caffe Pascucci	c70	353519	531976	울산 남구
+Caffe Pascucci	c70	367620	252849	전북 부안
+Caffe Pascucci	c70	387074	459377	대구 중구
+Caffe Pascucci	c70	428429	324824	충남 계룡
+Caffe Pascucci	c70	434429	338427	대전 서구
+Caffe Pascucci	c70	436223	338492	대전 서구
+Caffe Pascucci	c70	442506	338399	대전 유성구
+Caffe Pascucci	c70	482921	314047	충남 천안
+Caffe Pascucci	c70	492359	305749	충남 아산
+Caffe Pascucci	c70	492412	291730	경기 평택
+Caffe Pascucci	c70	501347	314513	경기 평택
+Caffe Pascucci	c70	539852	372350	경기 양평
+Caffe Pascucci	c70	547226	314239	경기 성남
+Caffe Pascucci	c70	556717	280200	서울 강서구
+Caffe Pascucci	c70	557546	300199	서울 종로구
+Caffe Pascucci	c70	564420	262602	경기 김포
+Caffe Pascucci	c70	565965	276942	경기 고양
+Caffe Pascucci	c70	570169	354654	경기 가평
+Caffe Pascucci	c70	570183	354364	경기 가평
+Caffe Pascucci	c80	148157	250519	제주 청주
+Caffe Pascucci	c80	354841	532415	울산 남구
+Caffe Pascucci	c80	480895	314790	충남 천안
+Caffe Pascucci	c80	541737	267718	인천 연수구
+Caffe Pascucci	c80	545775	316441	경기 성남
+Caffe Pascucci	c90	409569	442908	경북 구미
+Caffe Pascucci	c90	412129	432403	경북 구미
+Caffe Pascucci	c90	525899	304511	경기 수원
+Caffe Pascucci	c90	548439	303732	서울 서초구
+Caffe Pascucci	c90	622225	458430	강원 속초
+Caffe Pascucci	f80	434114	338944	대전 서구
+Caffe Pascucci	f90	323182	508451	부산 금정구
+Caffe Pascucci 부산남천점	c90	315528	506072	부산 부산진구
+Caffe Paséo	c70	434464	330458	대전 유성구
+Caffe Pause	c70	530296	285345	경기 안산
+Caffe Piccolo	c80	384751	528088	경북 경주
+Caffe Primo	c80	315288	511748	부산 수영구
+Caffe Ritche 카페릿체	c60	566229	307228	서울 노원구
+Caffe Strega	c80	539667	311071	경기 성남
+Caffe T	c90	436830	338048	대전 서구
+Caffe Themselves	c70	552304	305506	서울 강남구
+Caffe Ti Amo	c60	554420	295408	서울 마포구
+Caffe Ti-amo	c70	565908	283900	경기 고양
+Caffe Tramonto	c90	563436	237498	인천
+Caffe Urban Trees	c90	544325	270379	인천 남동구
+Caffe Vergnano	c60	539315	311209	경기 성남
+Caffe Vergnano 1882	c70	552636	292806	서울 영등포구
+Caffe Vericato	c60	311997	504270	부산 동구
+Caffe Wootory	c60	539028	264338	인천 연수구
+Caffe and stuff	c70	388125	465285	대구 동구
+Caffe bene	c70	336250	535920	울산
+Caffe bene	c70	590502	305379	경기 동두천
+Caffe gather	f92	319658	508353	부산 연제구
+Caffe pascucci	c50	461723	344817	충북 청주
+Caffe pascucci	c80	148958	252360	제주 성남
+Caffe snow white	c70	546392	268233	인천 남구
+Caffe 그곳	c70	385022	312373	전북 전주
+Caffe 두촌리	c60	490442	353597	충북 진천
+Caffe 디딤	c50	500627	327462	경기 안성
+Caffe 전람회의 그림	c50	323293	508569	부산 금정구
+Caffe' Legato	c90	554633	306763	서울 광진구
+Caffe' One + One Diner	c60	315463	505801	부산 부산진구
+CaffeBacio	c50	533775	319405	경기 용인
+CaffeBene 법원점	c50	435285	338914	대전 서구
+CaffeTain	f90	560837	300345	서울 성북구
+Caffebookmark	c80	552983	313762	서울 강동구
+Caffeinated	c90	310110	503452	부산 중구
+Caffeinss	c70	541095	298462	경기 과천
+Caffeizzo 서구청점	c40	315129	288942	광주 서구
+CaffÉ Pascucci	c50	317120	406164	경남 진주
+CaffÉ Pascucci	c50	545140	312823	경기 성남
+CaffÉ Pascucci	c50	548537	278047	경기 부천
+CaffÉ Pascucci	c50	551123	305017	서울 강남구
+CaffÉ Pascucci	c50	556117	298264	서울 중구
+CaffÉ Pascucci	c50	557231	297382	서울 종로구
+CaffÉ Pascucci	c50	558064	304821	서울 동대문구
+CaffÉ Pascucci	c50	561865	291922	서울 은평구
+CaffÉ Pascucci	c60	391023	481504	경북 경산
+CaffÉ Pascucci	c60	544563	270161	인천 남동구
+CaffÉ Pascucci	c60	545209	270974	인천 남동구
+CaffÉ Pascucci	c70	477519	244835	충남 서산
+CaffÉ Pascucci	c70	530190	286466	경기 안산
+CaffÉ Pascucci	c70	552629	291763	서울 영등포구
+CaffÉ Pascucci	c70	553702	288017	서울 양천구
+CaffÉ Pascucci	c80	490189	263039	충남 당진
+CaffÉ Pascucci	c80	515739	306487	경기 오산
+CaffÉ Pascucci	c80	520497	306907	경기 화성
+CaffÉ Pascucci	c80	531965	306141	경기 용인
+CaffÉ Pascucci	c80	534760	392838	강원 원주
+CaffÉ Pascucci	c80	538747	264417	인천 연수구
+CaffÉ Pascucci	c80	550370	276082	경기 부천
+CaffÉ Pascucci	c80	550544	305561	서울 강남구
+CaffÉ Pascucci	c80	550603	302400	서울 강남구
+CaffÉ Pascucci	c80	551512	310014	서울 송파구
+CaffÉ Pascucci	c80	553573	309521	서울 광진구
+CaffÉ Pascucci	c80	555937	280199	서울 강서구
+CaffÉ Pascucci	c80	556747	300850	서울 중구
+CaffÉ Pascucci	c80	573828	304291	경기 의정부
+CaffÉ Pascucci	c90	496194	304771	경기 평택
+CaffÉ Pascucci	c90	541936	292319	경기 안양
+CaffÉ Pascucci	c90	549934	303635	서울 강남구
+Caffè Bene	c70	324141	468818	경남 창원
+Caffè Buono	c90	559195	303715	서울 성북구
+Caffè Mongi	c70	550847	305972	서울 강남구
+Caffè Nove Lafesta	c40	566167	276868	경기 고양
+Caffè Pascucci	c60	463393	346030	충북 청주
+Caffè Pascucci	c70	302340	279855	전남 나주
+Caffè Pascucci	c70	315977	516879	부산 해운대구
+Caffè Pascucci	c70	363187	246997	전북 부안
+Caffè Pascucci	c70	380140	309654	전북 전주
+Caffè Pascucci	c70	484631	313573	충남 천안
+Caffè Pascucci	c70	498262	391775	충북 충주
+Caffè Pascucci	c70	538024	342532	경기 광주
+Caffè Pascucci	c70	572946	310973	경기 의정부
+Caffè Pascucci	c90	315480	512025	부산 수영구
+Caffè Pascucci	c90	316223	516035	부산 해운대구
+Caffè bene	c60	542582	269852	인천 연수구
+Caffè 가로수길	c60	540176	271001	인천 남동구
+Caffè 종	c70	437350	332044	대전 유성구
+Caffé Bene	c40	565787	277054	경기 고양
+Caffé Bene	c50	527946	344642	경기 이천
+Caffé Bene	c70	474273	256531	충남 서산
+Caffé Pascucci	c50	525425	307399	경기 수원
+Caffé Pascucci	c50	552441	304884	서울 강남구
+Caffé Pascucci	c60	544109	314669	경기 성남
+Caffé Pascucci	c70	320939	498284	부산 강서구
+Caffé Pascucci	c70	358420	285961	전북 정읍
+Caffé Pascucci	c70	449856	323611	세종 장수
+Caffé Pascucci	c70	460637	348688	충북 청주
+Caffé Pascucci	c70	545725	244740	인천 중구
+Caffé Pascucci	c70	555070	297243	서울 용산구
+Caffé Pascucci	c70	557890	299902	서울 종로구
+Caffé Pascucci	c70	620116	458730	강원 속초
+Caffé Pascucci	c80	499323	308857	경기 평택
+Caffé Pascucci	c90	554115	294771	서울 마포구
+Caffé Pascucci Geumjeong station	c90	537144	294295	경기 안양
+Caffé Pino	f60	545531	308048	서울 서초구
+Caffé Tony	c70	547279	259674	인천 중구
+Caffé bene	c50	311067	289762	광주 남구
+Caffé bene	c50	544114	279170	경기 시흥
+Caffé bene	c50	549072	272262	인천 부평구
+Caffé bene	c50	550661	303402	서울 강남구
+Caffé bene	c50	553851	312699	서울 강동구
+Caffé bene	c50	554715	310769	서울 광진구
+Caffé bene	c50	555361	308843	서울 광진구
+Caffé bene	c50	556492	299016	서울 중구
+Caffé bene	c60	527147	315227	경기 용인
+Caffé bene	c70	151339	252535	제주 서귀포
+Caffé bene	c70	307378	501655	부산 서구
+Caffé bene	c70	329426	434608	경남 함안
+Caffé bene	c70	368604	547358	경북 경주
+Caffé bene	c70	526494	340363	경기 이천
+Caffé bene	c70	527793	315111	경기 용인
+Caffé bene	c70	534078	281476	경기 안산
+Caffé bene	c70	543307	301720	경기 과천
+Caffé bene	c70	544419	270324	인천 남동구
+Caffé bene	c70	545320	270915	인천 남동구
+Caffé bene	c70	552483	305252	서울 강남구
+Caffé bene	c70	554938	307492	서울 광진구
+Caffé bene	c70	556119	299311	서울 중구
+Caffé bene	c70	558234	299806	서울 종로구
+Caffé bene	c70	558975	306078	서울 동대문구
+Caffé bene	c70	563187	302396	서울 강북구
+Caffé bene	c70	564651	303359	서울 도봉구
+Caffé bene	c70	577101	494978	강원 강릉
+Caffé bene	c70	587652	373574	강원 춘천
+Caffé bene	c80	544040	312949	경기 성남
+Caffé bene	c80	544237	315116	경기 성남
+Caffé bene	c80	556251	308255	서울 광진구
+CaffĒ Mokambo 모캄보	c50	382506	472819	경북 경산
+CaffĒ Mokambo 카페모캄보	c40	386366	460516	대구 중구
+CaffĒ Mokambo 카페모캄보	c52	385754	455814	대구 달서구
+CaffĒ Mokambo 카페모캄보	c52	386211	455581	대구 달서구
+Cafore	f80	550521	343647	경기 양평
+Cafuné 카푸네	c70	268131	357535	여수
+CafÉ De Lyon	c80	554384	305686	서울 성동구
+CafÉ PÂTisserie Hans	c80	549330	306074	서울 강남구
+CafÉ Yeon 延	c50	533623	309106	경기 용인
+Cafè 새빌	f90	136418	236324	제주 서귀포
+Café	f75	309672	490508	부산 강서구
+Café	f79	315997	515876	부산 해운대구
+Café	f79	548931	303038	서울 서초구
+Café	f79	553109	286327	서울 양천구
+Café '妟愛-享有'	c89	559735	289117	서울 덕양구
+Café 153	c70	558350	299827	서울 종로구
+Café 397	c70	550730	287886	서울 구로구
+Café 57	c82	549962	289689	서울 구로구
+Café 57	c82	550260	289623	서울 구로구
+Café 8ight	c90	148661	248817	제주 청주
+Café Abiachae	c90	555698	292834	서울 마포구
+Café Atmosphère	c70	531553	291641	경기 군포
+Café Be+	c70	552086	289128	서울 영등포구
+Café Cattle & Bee	c72	547882	304228	서울 서초구
+Café Cattle & Bee	c72	549740	302492	서울 서초구
+Café Cecco Beppe	c80	548953	300806	서울 서초구
+Café Cité	c70	554172	305585	서울 성동구
+Café Cove	c90	315522	291997	광주 동구
+Café DROPTOP	c60	520470	310779	경기 화성
+Café DROPTOP	c70	124473	257341	제주 서귀포
+Café DROPTOP	c70	314013	281057	광주 광산구
+Café DROPTOP	c70	533585	281107	경기 안산
+Café DROPTOP	c70	565762	277047	경기 고양
+Café DROPTOP	c90	482691	314135	충남 천안
+Café DROPTOP	c90	499024	308800	경기 평택
+Café DeŁambre	c70	557017	298623	서울 종로구
+Café Drawing	c80	528991	305106	경기 수원
+Café Droptop	c70	339281	280724	전남 장성
+Café Forêt	c90	307836	374022	경남 하동
+Café Franz	c70	517836	323545	경기 용인
+Café Gelateria	c90	315518	513084	부산 수영구
+Café Gratitude	c70	316577	404353	경남 진주
+Café H	c72	554116	306705	서울 광진구
+Café Hesse	c60	570901	268749	경기 파주
+Café Hiddenhaus	c60	318933	480070	경남 김해
+Café Hue and ark 카페 휴앤아크	c60	606560	417300	강원 인제
+Café Hyvää	c70	571639	298064	경기 양주
+Café Ich liebe Dich	c60	555457	309431	서울 광진구
+Café Island	c70	556081	296816	서울 중구
+Café Isolé 카페 이졸레	c50	549504	289384	서울 구로구
+Café JASS	c70	557517	298213	서울 종로구
+Café Kitsuné	c7x	552738	287502	서울 양천구
+Café Kitsuné Centum City	c80	317960	507600	부산 부산진구
+Café Kitsuné Garosu-Gil	c80	551502	301649	서울 강남구
+Café Kitsuné Pangyo	c50	541105	311800	경기 성남
+Café Kitsuné Seoul	c90	551958	302275	서울 강남구
+Café Knotted	c70	552840	303982	서울 강남구
+Café LENTO	c70	523720	307742	경기 용인
+Café Lecce	c80	464521	349494	충북 청주
+Café Lian	c70	554129	299706	서울 용산구
+Café Luca	c70	555389	287357	서울 강서구
+Café MAMAS	c70	556722	297920	서울 중구
+Café MAMAS	c70	558160	288797	서울 마포구
+Café MAMAS	c72	549600	302548	서울 서초구
+Café MAMAS	c72	550430	300398	서울 서초구
+Café MAMAS	c72	552829	304011	서울 강남구
+Café MAMAS	c73	551810	290360	서울 영등포구
+Café MAMAS	c73	552479	292572	서울 영등포구
+Café MAMAS	c73	552967	291896	서울 영등포구
+Café MAMAS	c80	553039	296430	서울 용산구
+Café MAMAS	c90	551414	310062	서울 송파구
+Café MAMAS	f82	551369	305965	서울 강남구
+Café Mellow	f70	555184	292000	서울 마포구
+Café Memoria	c70	501896	386415	충북 충주
+Café Moarro	m90	572759	247394	인천
+Café Monplissé	c50	547932	305089	서울 강남구
+Café Moon	c90	553538	306326	서울 광진구
+Café NESCAFÉ	c52	553449	299360	서울 용산구
+Café NESCAFÉ	c62	551935	302319	서울 강남구
+Café NESCAFÉ	c70	544756	245063	인천 중구
+Café Neuf	c60	274453	375038	전남 여수
+Café OHIO	c70	534674	311044	경기 성남
+Café PASCUCCI	c70	559349	267386	인천 서구
+Café Pascucci	c50	556572	280080	서울 강서구
+Café Pascucci	c70	322662	488335	경남 김해
+Café Pascucci	c70	535111	281844	경기 안산
+Café Piu	c70	557874	297060	서울 종로구
+Café SeeSea Sokcho 카페씨씨	c80	621435	459861	강원 속초
+Café Spring‘s	c70	436545	338000	대전 서구
+Café Todac Todac	c80	387445	464989	대구 동구
+Café VINO	c80	554845	332168	경기 양평
+Café de Flore	c80	501293	326098	경기 안성
+Café de Riz	f40	411391	433883	경북 구미
+Café madal	c62	550603	309146	서울 송파구
+Café on the Block	c70	351019	284166	전북 정읍
+Café 그린비	c40	307401	407267	경남 사천
+Café 봉쥬르	f70	577035	490722	강원 강릉
+Café 지베르니	c70	486173	268041	충남 당진
+Café 크크 coffee	c70	320602	499625	부산 북구
+Café 홍시궁 창덕궁점	c90	557915	298925	서울 종로구
+Caisson24	f70	537148	263026	인천 연수구
+Cake Artisee	f90	551581	309894	서울 송파구
+Cake Bar	c70	554696	304291	서울 성동구
+Cake Cafe Ryu Story	c50	335780	535415	울산
+Cake Mood	c70	550247	293407	서울 동작구
+Cake Nayeon	f70	553679	298878	서울 용산구
+Cake 정성듬뿍	f70	477309	313921	충남 천안
+Cake7st	f70	625384	456294	강원 고성
+Caker Lee	c70	380134	449139	대구 대구
+Cakery Chou	c50	550985	301865	서울 강남구
+Cakeya	f70	519840	309041	경기 화성
+Calamari Cafe	c70	582366	488390	강원 강릉
+Calendar Coffee Stand	c90	558647	302352	서울 성북구
+Calf on Couch	f80	553759	300311	서울 용산구
+Calfoni Chicken&beer	f70	520961	306625	경기 화성
+Cali Grill	f60	546809	243896	인천 중구
+Cali Soft Serve	f70	146271	293517	제주 서귀포
+Cali in the Bowl	f90	556160	292726	서울 마포구
+Cali.softserve	f70	554641	304359	서울 성동구
+California	f50	553923	312762	서울 강동구
+California Bakery & Cafe	f72	437384	335947	대전 유성구
+California Beach 캘리포니아비치	s70	383474	528307	경북 경주
+California Hotel	h70	523483	320659	경기 용인
+California Pizza Kitchen	f70	556244	298502	서울 중구
+California Pizza Kitchen	f72	550043	303643	서울 강남구
+California Pizza Kitchen	f92	551075	305993	서울 강남구
+Caligari brewing	f60	545166	270430	인천 남동구
+Caliphash	m60	556392	293055	서울 마포구
+Calistar Hotel	h90	556470	298365	서울 중구
+Call it a Day	c60	320783	470602	경남 창원
+Calle de Gomis	f70	557954	296935	서울 종로구
+Calligraphy and Painting	s70	552402	298126	서울 용산구
+Calling Books	m50	552467	303842	서울 강남구
+Calling Books	m70	548460	305801	서울 강남구
+Callo	m70	384426	312306	전북 전주
+Calm	c5x	545211	269790	인천 남동구
+Calm Down Party	c60	320797	346760	전남 구례
+Calma	f70	554095	298708	서울 용산구
+Calma 까르마	f70	398642	524683	서울 강남구
+Calmild	f80	554959	293766	서울 마포구
+Calvados Garden	f90	552252	304372	서울 강남구
+Calypot sujebi Insadong-10-gil	f60	557405	298592	서울 종로구
+Cambag 캠백	s80	554372	305084	서울 성동구
+Cambridge International Bookstore	m70	126008	227048	제주 서귀포
+Camel	c73	552341	303583	서울 강남구
+Camel	c7x	557878	297372	서울 종로구
+Camel Cafe	c70	556609	292068	서울 마포구
+Camel Coffee	c70	550832	305967	서울 강남구
+Camel Coffee	c70	552568	292801	서울 영등포구
+Camel Coffee	c70	553804	299882	서울 용산구
+Camel Coffee	c70	554838	304267	서울 성동구
+Camel Espresso	c90	508056	305114	경기 평택
+Camel coffee	c70	552951	296439	서울 용산구
+Camelandoasis	m70	313769	510084	부산 수영구
+Camellia Hill	s70	125410	256001	제주 서귀포
+Camellia Hill	s80	289320	468833	경남 거제
+Camellia 테쉬폰	s60	128838	236968	제주 서귀포
+Camello	f80	356648	269431	서울 마포구
+Camillo Hannam	f70	553511	301047	서울 용산구
+Camillo Lasagneria	f90	555253	291295	서울 마포구
+Camino	c9x	145786	234792	제주
+Camino De Namyoung	f70	554164	297368	서울 용산구
+Camino Del Cantus	f90	552840	296790	서울 용산구
+Camon	f70	539795	311396	경기 성남
+Camouflage	c70	554901	304573	서울 성동구
+Camouflage	f70	553355	299346	서울 용산구
+Camp Carroll Commissary	m72	399931	440910	경북 칠곡
+Camp Carroll Commissary	m72	400282	441622	경북 칠곡
+Camp Casey Commissary	m90	591967	305988	경기 동두천
+Camp Casey Crack Chicken	f70	591647	305814	경기 동두천
+Camp Casey Pool	s60	592076	306207	경기 동두천
+Camp Greaves	s70	589850	273132	경기 파주
+Camp Henry Movie Theatre	s60	384945	460104	대구 수성구
+Camp Humphrey's Dog Park	s50	494684	302027	경기 평택
+Camp Humphrey's PX Food court	f80	495216	303765	경기 평택
+Camp Humphreys	m76	496504	299982	경기 평택
+Camp Humphreys Animal Theme Park	s70	494947	300643	경기 평택
+Camp Humphreys Commissary	m80	496418	300236	경기 평택
+Camp Humphreys Lodging	h80	494787	302736	경기 평택
+Camp Walker Aquatics Center	s60	383777	458901	대구 남구
+Camp Walker Katusa Snack Bar	f60	383820	459179	대구 남구
+Camperosan	f70	514668	307516	경기 오산
+Camping&Cafe hola	h80	618765	376999	
+Campingplanet	h80	588580	328500	경기 포천
+Campingplanet	h80	589490	320001	경기 포천
+Camposeoul	m80	553331	300321	서울 용산구
+Campus Town Station	t70	538775	266164	인천 연수구
+Canaan Bbq	f70	541691	288800	경기 안양
+Canadian Lobster	f90	548012	301138	서울 서초구
+Canal&walk	s50	539806	263737	인천 연수구
+Canalway	s70	553292	263733	인천 서구
+Canaria	c70	554498	296837	서울 용산구
+Canarias	h60	287338	447333	경남 통영
+Cancunhotel	h50	556890	297701	서울 중구
+Candle	m60	354305	532348	울산 남구
+Candle Patissier 캔들 파티시에	c50	480463	310671	충남 천안
+Candy de Shot	c42	552154	302518	서울 강남구
+Cannelle	f7x	554678	297826	서울 용산구
+Canons Village	s60	129496	228966	제주 서귀포
+Canopus Resort Pension	h80	127613	260674	제주 서귀포
+Cantique	f70	552512	304054	서울 강남구
+Canton	f70	565330	268576	경기 김포
+Canvas Hostel	h90	315937	515298	부산 해운대구
+Cap Coffee	c70	554512	294696	서울 마포구
+Capace	h90	550146	304115	서울 강남구
+Cape Young	s70	310028	512417	부산 남구
+Caphe Cozy	c70	555949	294392	서울 마포구
+Capital Tourist	h80	507754	305004	경기 평택
+Capitolium	s82	496180	304764	경기 평택
+Capitolium-Humphries Shared-House	h70	496188	304784	경기 평택
+Capo	f70	437042	333761	대전 유성구
+Capoeira Muzenza Korea	s80	555557	290929	서울 마포구
+Cappadocia	f70	310280	504000	부산 중구
+Cappadocia	f90	326010	509222	부산 금정구
+Cappy	c72	555630	294792	서울 마포구
+Capsule Hotel Darakhyu	h92	546909	243438	인천 중구
+Capsule Hotel Darakhyu T1	h90	544760	245238	인천 중구
+Caption Seoul	s80	553934	296720	서울 용산구
+Capulus Vita	c80	388082	461585	대구 동구
+Caramelier O	f70	552503	292619	서울 영등포구
+Caramelier O	f70	553527	300097	서울 용산구
+Carasol Coffee	f80	609639	307391	경기 연천
+Carbon Storage	m50	435740	335316	대전 유성구
+Card hobby	m70	550594	305804	서울 강남구
+Carefood	m50	569871	291344	경기 고양
+Carib	f50	549341	272346	인천 부평구
+Carib Hotel	h80	317641	519662	부산 해운대구
+Caribbean Bay	s50	529747	320062	경기 용인
+Caribe Restaurant	f50	335986	536043	울산
+Caribou Coffee	c70	545305	245132	인천 중구
+Carlito Motel	h70	563404	321017	경기 남양주
+Carmel	c90	385003	444698	대구 대구
+Carne Brasil Grill	f70	548211	299658	서울 서초구
+Carnivore Seongsu	f90	554719	304320	서울 성동구
+Carocia Cafe	c50	555426	309251	서울 광진구
+Carocia Cafe	c80	361424	289269	전북 정읍
+Carocia cafe	c60	492265	305820	충남 아산
+Carong.c 카롱씨	c70	549609	303029	서울 강남구
+Carpe Diem	c60	552982	296976	서울 용산구
+Carpediem	c70	441557	416055	경북 상주
+Carpenters Lp Bar	f80	552520	304855	서울 강남구
+Carre	c80	408763	539132	경북 포항
+Carre Pan	c60	388733	463926	대구 동구
+Carrotte	c80	555499	290240	서울 마포구
+Carute	c50	525859	301598	경기 수원
+Carute	c90	526402	294349	경기 수원
+Carve	f70	552449	287403	서울 양천구
+Carve Coffee	c70	555015	297378	서울 중구
+Carvin	c70	586456	369251	강원 춘천
+Casa	f80	539162	295431	경기 안양
+Casa 126 Pension	h50	297719	394907	
+Casa Antonio	f70	551092	303101	서울 강남구
+Casa Blanco	f50	555014	291045	서울 마포구
+Casa Brasil Grill	f90	496789	305814	경기 평택
+Casa Burrito	f80	508051	305036	경기 평택
+Casa Busano	c72	315055	511605	부산 수영구
+Casa Busano Haeundae	c70	316248	516018	부산 해운대구
+Casa Busano Terrace	c70	315512	512116	부산 수영구
+Casa Churro	f70	554586	298317	서울 용산구
+Casa Corona Seoul	f70	553401	299451	서울 용산구
+Casa De Tacos	f70	550881	310503	서울 송파구
+Casa Deli	c60	557448	299082	서울 종로구
+Casa Di Chacha	c70	527923	344289	경기 이천
+Casa Di Chef	f90	557920	297049	서울 종로구
+Casa Di Noa	f70	123691	236303	제주 서귀포
+Casa Freddo	c50	527679	306046	경기 수원
+Casa Gusto	f70	525841	305807	경기 수원
+Casa Habano Busan	f90	316054	517080	부산 해운대구
+Casa Italy	f70	557879	297242	서울 종로구
+Casa Latina	f90	555423	292867	서울 마포구
+Casa Linda Guesthouse-까사 린다 펜션	h70	138372	226913	제주
+Casa Mini Hotel & Guesthouse	h70	384098	520391	경북 경주
+Casa Moro Pension	h50	569711	370962	강원 홍천
+Casa Myeongdong	h50	556192	298769	서울 중구
+Casa Verde	c90	286207	442738	경남 통영
+Casa de Vivaldi	h82	123054	230011	제주 서귀포
+Casa de Vivaldi	h82	123425	229061	제주 서귀포
+Casa de bali	h70	274478	394530	경남 남해
+Casa de pino	h50	553743	362156	경기 양평
+Casa del Cafe	c50	314992	291535	광주 동구
+Casa del Sol	s80	386281	464317	대구 수성구
+Casa del Vino	f90	552632	304404	서울 강남구
+Casablanca Sandwicherie	f90	554160	298712	서울 용산구
+Casameal	f70	552222	301999	서울 강남구
+Casanello	c70	550846	303474	서울 강남구
+Casaoro	c80	309940	502963	부산 중구
+Casapavo	f70	550432	300396	서울 서초구
+Casapavo	f90	556088	298100	서울 중구
+Casaville shinchon family hotel	h80	555468	293578	서울 마포구
+Cascade coffee	c70	324429	486770	경남 김해
+Cascadia Suites & Villas	h60	572321	374661	강원 홍천
+Casey Lodge	h70	591779	305856	경기 동두천
+Casey Main DFAC	f70	592155	306386	경기 동두천
+Cashmere Coffee	c80	556284	299229	서울 중구
+Cass Global	f50	551032	306102	서울 강남구
+Cassia	c70	518441	310345	경기 화성
+Cassia Coffee House	c80	556571	284141	서울 강서구
+Cassia Sokcho	h90	617645	461001	강원 속초
+Castanea	f70	554661	305626	서울 성동구
+Castle 1477	c70	410568	348886	충남 금산
+Castle Cafe	c70	547582	262033	인천 중구
+Castle Terrace	f90	554732	281880	서울 강서구
+Casual House Sono	h90	386064	459376	대구 중구
+Cat Allergy Gift Shop	m70	554459	298528	서울 용산구
+Cat Cafe Cat's Sarangchae	c80	556300	298559	서울 중구
+Catcafelalaland	c70	309898	502882	부산 중구
+Cathay Ho	f90	544916	244830	인천 중구
+Cathay Pacific Lounge	f60	545601	244484	인천 중구
+Catherine Diner	f60	554859	315413	서울 강동구
+Catnap	c90	386096	460484	대구 중구
+Cattle & Bee Cafe	c80	385297	526910	경북 경주
+Cattle&bee	f7x	322933	508852	부산 금정구
+Cattlehouse	m60	523610	320100	경기 용인
+Cavallo Bianco	f90	551095	305542	서울 강남구
+Cave	f85	556284	292669	서울 마포구
+Cavehane	c70	552806	303226	서울 강남구
+Cavistry	f90	552244	303114	서울 강남구
+Ceragem Well Cafe	c70	551879	304877	서울 강남구
+Chaeum Cakeshop	f70	550725	288468	서울 구로구
+Chak Han Pig Self Cafe	c80	315502	506158	부산 부산진구
+Chak Han Pig Self Cafe	f80	555844	293877	서울 마포구
+Cheongok Cave	s80	551741	510983	강원 동해
+Chicken Camp	f80	555928	297974	서울 중구
+Chou Cake House	f50	555241	292141	서울 마포구
+Chouchou Bonbon kids cafe	c70	289588	462600	경남 거제
+Chyap Chyap Cake Shop	f70	549150	301393	서울 서초구
+Ciao Cafe lavita	c70	542665	265761	인천 연수구
+Cinamoroll Sweet Cafe	c70	555800	292603	서울 마포구
+Citti Caffe	c90	549550	303284	서울 강남구
+Cité De Café	c70	556111	299187	서울 중구
+Cloud Nine Cafe	c80	149905	252930	제주 성남
+Club Castle	h50	549013	422717	강원 횡성
+Club FSN Cafe	c50	551323	303522	서울 강남구
+CoWa Restaurant & Cafe	f90	579410	481866	강릉
+Cocoon Cakes	f50	555743	294267	서울 마포구
+Coffee & Cat 커피앤캣	c70	314766	291760	광주 동구
+Coffee Cafe 190	c60	521343	273692	경기 화성
+Coffee Can	c70	549412	303643	서울 강남구
+Coffee Cat	c70	553796	311699	서울 송파구
+Coffeenie Cafe	c70	525820	305563	경기 수원
+Comic Cafe Manava	c90	275246	370342	전남 여수
+Comm.on casualpub	f60	555465	296885	서울 마포구
+Coner Cafe	c70	559354	313282	경기 구리
+Cong Caphe	c72	435517	337746	대전 서구
+Cong Caphe	c72	435950	334415	대전 유성구
+Cong Caphe	c80	556533	292371	서울 마포구
+Constant bakery cafe	f90	477620	298016	충남 아산
+Copain Cake	f70	556011	303236	서울 성동구
+Corner81 Cafe	c60	463555	348638	충북 청주
+Cosmo The Cave	f90	555992	292584	서울 마포구
+Cottage cafe	c50	550450	271201	인천 부평구
+Cozi Cafe	c50	538651	312416	경기 성남
+D1 cafe	c50	434985	333553	대전 유성구
+DAUM Cafeteria	f50	553704	300545	서울 용산구
+DMA cafe	c70	404921	447880	경북 칠곡
+DND earth family cafe	c90	559155	322266	경기 남양주
+DOD CAFE by Fruiterie Forest	f70	318952	520396	부산 해운대구
+DORAN DORAN cafe	f80	553800	313586	서울 강동구
+Da Capo	f70	552529	304061	서울 강남구
+Daegu Casino Poker Room	h90	387429	465977	대구 동구
+Daily Cafe	c60	317681	291405	광주 북구
+Dalbitse Bakery&Cafe	f70	569420	316349	경기 남양주
+Dalnuna Cafe	c90	554740	273186	인천 계양구
+Dancing Caffeine	c70	315443	505756	부산 부산진구
+Dancing Caffeine	c90	587378	370201	강원 춘천
+Daniel Campanella Seoul	h70	563744	302582	서울 강북구
+Dari Gallery Cafe	c50	150116	252943	제주 서귀포
+Dark Knight Cafe	c50	482976	314127	충남 천안
+Daylong Cafe	c70	538423	296221	경기 안양
+Ddong Cafe	c70	557429	298480	서울 종로구
+Ddoongdlet Cafe	c70	500254	311014	경기 평택
+De FLORA Cake Studio	f60	550792	303258	서울 강남구
+Deep Cafe	c70	435310	337035	대전 서구
+Defac Honor Cafe Yongsan	c50	553976	298135	서울 용산구
+Delice party & catering	f50	549652	301427	서울 서초구
+Deoksugung Lotte Castle	s50	556363	297029	서울 중구
+Design Hotel Daniel Campanella	h70	563743	302577	서울 강북구
+Designerly Cafe	c90	548501	292413	서울 관악구
+Dessert Merlion Singapore Cafe	f90	555551	292460	서울 마포구
+Deureu Cafe	c80	460592	241587	충남 서산
+Dice and Comics Cafe	f90	556617	306674	서울 동대문구
+Dionysos Cafe&Bar	f80	314765	283839	광주 서구
+Do cafe강원대점	c60	587397	374460	강원 춘천
+Dog Cafe Dingo	c90	523504	305518	경기 수원
+Don Café	c60	560859	300733	서울 성북구
+Dongtan Lotte Castle Albatross	s90	519585	311331	경기 화성
+Double Bay Cafe	c60	291212	471121	경남 거제
+Dr. Althea x Cafe	c60	555459	292726	서울 마포구
+Dream Maid Cafe	s90	315441	506184	부산 부산진구
+Dubhe Cafe	c90	390327	324340	전북 완주
+Dyllis Cafe	c60	562376	307862	서울 노원구
+E.D.C Cafe	c50	562475	291627	서울 은평구
+EK Cafe	c70	547148	302947	서울 서초구
+EL Cafe	c7x	547352	304586	서울 서초구
+Early Boutique Cafe	c50	385744	464722	대구 수성구
+Ease Cafe	c70	551867	304459	서울 강남구
+Eat as you can Korean BBQ	f80	549993	302822	서울 강남구
+Edith Cafe	c50	532977	278689	경기 안산
+Ediya Cafe	c70	426413	537454	경북 포항
+Egattoc Cabin	h60	130471	237857	제주 서귀포
+El Cafe Coffee Roasters	c90	555191	297700	서울 중구
+El Cafecito Bar	c70	555275	300831	서울 중구
+El Carnitas	f70	557322	298950	서울 종로구
+El Carnitas	f90	315305	511778	부산 수영구
+Element Lab Cafe	c70	434634	338800	대전 서구
+Elephant Castle	f70	528368	301336	경기 수원
+Elephant Castle	f90	525359	307675	경기 수원
+Elle est a la Catherine	f90	552323	297276	서울 용산구
+Engineering 2 Cafetaria	f70	529468	297736	경기 수원
+English Cafe	c60	459290	329201	세종 청주
+English Cafe in Chongshin	c60	594810	305627	서울 동작구
+Eric's BBQ & Camping	f70	619813	312221	경기 연천
+Eridu Cafe and Beds	h90	124193	243465	제주 서귀포
+Espresso Cafe Le	c70	520008	311556	경기 화성
+Essse Caffè Korea	c50	542802	325576	경기 광주
+Etoile Flower & Dessert Cafe	f80	315619	511556	부산 수영구
+Everland Carribean Bay Theme Park	s70	556226	306164	서울 동대문구
+Exchange Cafe	c70	503410	306991	경기 평택
+FAIR TRADE CAFE	c70	556510	298451	서울 중구
+FLAVOR Cafe	f80	504608	315402	경기 안성
+FLOUR Artisan Bakery Cafe	f90	551888	302109	서울 강남구
+FOOD CAFE	f80	315445	505560	부산 부산진구
+Factory M Carbon Works	s70	573663	304364	경기 의정부
+Familia Cafe&Restaurant	f90	475141	408445	경북 문경
+Familiar Cafe	c50	399140	444262	경북 칠곡
+Family Cafe BLISS	c50	524648	305556	경기 수원
+Fan Cafe	c40	556911	289886	서울 마포구
+Farmer's Cafe	c90	554597	304606	서울 성동구
+Fast Cafe	c70	521164	310300	경기 화성
+Fast Cafe 패스트카페	f80	555743	293758	서울 서대문구
+Fat Cat	c90	554095	298708	서울 용산구
+Favorite CAFE	c70	384222	458306	대구 대구
+Feel So Good Calli	m70	557489	298367	서울 종로구
+Feliz casa Guest house	h80	556215	300085	서울 중구
+Figaro Kitchen Cafe	f90	317706	291277	광주 북구
+Fiorato Flower&Cafe	c60	435053	333675	대전 유성구
+First Cabin Seoul Myeongdong	h60	556330	298289	서울 중구
+First Cafe	c80	555754	292860	서울 마포구
+First Penguin Cafe	c70	555213	291845	서울 마포구
+Fish cafe	c60	150478	246532	제주 여수
+Fiveway Cafe	c60	403787	536626	경북 포항
+Flapjack's Diner & Cafe	f70	128077	227891	제주 서귀포
+Flapjack's Juice Café	f80	128416	227634	제주 서귀포
+Flomint cafe	c70	547022	263410	인천 부평구
+Floret Flower Cafe	c90	548240	304604	서울 강남구
+Florous & Cafe	c80	554705	292289	서울 마포구
+Flower Cafe 담쟁이	c50	541802	299464	경기 과천
+Flower Cafe 화	c80	456753	345123	충북 청주
+Flower Man Cafe	c90	548074	279235	경기 부천
+Flower cafe raina	c60	289085	463605	경남 거제
+Flower cafe 뿌리	m80	552688	304128	서울 강남구
+Food Cafe	f60	546138	287958	서울 금천구
+Food Cafe	f70	535931	311951	경기 성남
+Food Cafe 김밥천국	f73	551817	302137	서울 강남구
+Food Cafe 김밥천국	f74	549832	303455	서울 강남구
+Food Cafe 김밥천국	f74	552511	305042	서울 강남구
+Food Cafe 김밥천국	f93	552278	305675	서울 강남구
+Food Café Kimbap Cheonguk	f70	556978	298738	서울 중구
+Food cafe	f80	311642	504067	부산 동구
+For Rest Cafe	c90	631856	452560	강원 고성
+Forest Cabin	h70	520865	312907	경기 화성
+Forest Dessert Cafe	f70	554762	304222	서울 성동구
+Forest Of Morning Calm	h60	563999	449148	강원 평창
+Four Nerd Cafe	c70	497366	303844	경기 평택
+Free Cafe	f50	460132	267093	충남 홍성
+French Cafe Papillon	c50	348206	393494	경남 산청
+Funfunny Cake	m60	466721	348837	충북 청주
+Funnel Cake & Coffee	f62	556890	297701	서울 종로구
+Funnel Cake & Coffee	f62	557650	300208	서울 종로구
+Furniture cafe interlaken	c80	532248	325708	경기 용인
+G Dragon cafe	c70	146278	230933	제주
+GOGO Cabaret pub 고고카바레	f60	383582	455526	대구 달서구
+GOLD CLASS Cafe & Lounge	c70	534070	310673	경기 성남
+GOODNEWS CAFE & MORE	c70	554100	296878	서울 용산구
+GS Caltex Corp	s80	550179	303680	서울 강남구
+GUNPO Rainbow CAFE 다문화 카페 레인보우 군포	c60	536170	293501	경기 군포
+Gala Terrace Cafe	c90	322095	286513	광주 북구
+Galilee Cafe	c90	559380	245239	인천
+Gallery Book Cafe	c80	579018	352614	강원 춘천
+Gallery Cafe ADAMAS253	c80	578823	269849	경기 파주
+Gallery Cafe Avium	c60	510531	318663	경기 용인
+Gallery Cafe En	c80	561321	297096	서울 종로구
+Gallery Cafe Gahoe Hankyunghun	c90	558316	298672	서울 종로구
+Gallery Cafe Old TV 커피	c70	567404	385626	강원 홍천
+Gallery Cafe 봄	c70	541602	298281	경기 과천
+Gallery cafe 'monet'	c40	401575	532258	경북 포항
+Galo Cafe	c50	539551	265218	인천 연수구
+Gamnae Cafe	c70	309535	501072	부산 사하구
+Ganyang-gil Cafe	c90	472513	287405	충남 예산
+Garden Café	c80	543803	245614	인천 중구
+Garden Farm Café	f90	546640	238873	인천 중구
+Gelatiani Cafe	f70	557207	297792	서울 종로구
+General Store Cafe	c70	316106	518218	부산 해운대구
+Genoa Cafe	c70	310047	502686	부산 중구
+German Cafe der Stuhl	c90	556953	293183	서울 마포구
+Ghgm cafe	c90	533920	307291	경기 용인
+Giveon Caffeine bar	c90	555982	299662	서울 중구
+Glasmic Gallery&Cafe	s60	148363	241227	제주
+Gogoss Cafe	c70	477371	293271	충남 아산
+Golden Tree Cafe	c70	575511	353910	경기 가평
+Golden Tulip Cafe	c80	549186	249239	인천 중구
+Goo:D Cafe	c70	533411	393121	강원 원주
+Goraesa Fish Cake	f80	550532	300401	서울 서초구
+Goseong Casa del Aya Pension	h90	626841	455590	강원 고성
+Gosu Cave	s50	498851	438152	충북 단양
+Goutte de cafe	c90	548911	279006	경기 부천
+Goyangi Captain Restaurant	f70	149460	294660	제주
+Grand Café	c60	551196	289350	서울 영등포구
+Grandpa Factory Cafe	c70	554113	305502	서울 성동구
+Grano Cafe	c60	386876	473399	대구 동구
+Green Cafe	c70	535952	310494	경기 성남
+Green Carpet Tea Garden	c80	594073	330709	경기 포천
+Greenish Flower Cafe	c70	319086	521310	부산 해운대구
+Guru café	f80	386646	459867	대구 중구
+Guylian Cafe	c60	556584	298209	서울 중구
+HELLO KITTY APPLE CAFE	f70	316984	512821	부산 해운대구
+HGV Cafe	c70	557540	300262	서울 종로구
+HOLY MOLY Cafe & Pet Salon	c60	384414	459563	대구 남구
+HOME Bistro and Cafe	f90	316418	516372	부산 해운대구
+HUIS ten carmine	c90	550917	304388	서울 강남구
+Hachi Cafe ハチカフェ	f90	435202	337183	대전 서구
+Haeilri Cafe	c80	146887	293546	제주 서귀포
+Halal Turkistan Cafe	f80	542709	264288	인천 연수구
+Han Cafe	c60	556031	299210	서울 중구
+Handle with Care	m72	551483	301598	서울 강남구
+Handle with Care	m72	553365	300291	서울 용산구
+Hands Cafe	c60	497003	306606	경기 평택
+Haneulmaru Cafe	c70	544762	245249	인천 영종구
+Hans Cake	f70	525588	307410	경기 수원
+Hans Cake	f80	539290	296307	경기 안양
+Hanyang bookstore & cafe	m70	556345	298267	서울 중구
+Hapjeong-dong Café Street	c60	554881	291777	서울 마포구
+Happy June Café	c60	473837	213354	충남 태안
+Hard Carry Coffee	c70	450754	326263	세종 연기
+Hario Cafe	c50	507350	305550	경기 평택
+Hart Cafe	c60	558626	303034	서울 성북구
+Hart Cafe	c70	549704	303968	서울 강남구
+Haruilgi Cafe	c90	381992	314406	전북 전주
+Havie cafe	f80	553848	307469	서울 광진구
+Heimish Cafe and Pub	c80	556171	292555	서울 마포구
+Hell Cafe Bottega	c70	554074	296716	서울 용산구
+Hell Cafe Spiritus	c90	551921	297530	서울 용산구
+Hello Kitty Apple Cafe	c70	556274	298441	서울 중구
+Hello Kitty Cafe	c70	558307	299973	서울 종로구
+Hello Kitty Cafe	c80	545258	245152	인천 중구
+Hello Kitty Café	c52	556254	298394	서울 중구
+Hello Kitty Café	c80	128997	235205	제주 서귀포
+Heritance Cafe	c70	552566	302546	서울 강남구
+Herry’s Cafe	c70	324620	509411	부산 금정구
+Hey Traveler Cafe	c80	540157	263999	인천 연수구
+Hidden Cafe & Bar	c70	554983	292407	서울 마포구
+Higheast Cafe & Pub	f70	573492	303708	경기 의정부
+Highness Cafe Bar	f90	554565	291486	서울 마포구
+Hill Side Camping	h70	507853	329710	경기 안성
+Historic Park of Geoje POW Camp	s50	287582	462429	경남 거제
+Hoankiem Cafe	f70	556178	292664	서울 마포구
+Home Star Cafe	f70	556431	298404	서울 중구
+Hongsu.net , cafedaumnet	s60	359010	509133	울산 금천구
+Honors Cafe Dining Facility	c70	557491	298118	서울 종로구
+Horangi Jella Tteok Rice Cake	f70	315856	517083	부산 해운대구
+Horizon Cafe	c70	550498	300427	서울 서초구
+Hotel California	h70	564196	278928	경기 고양
+Hotel Cappuccino	h90	550680	303154	서울 강남구
+Hotel Carlton	h80	550779	303722	서울 강남구
+Hotel Charlot Castle	h90	497642	284292	경기 평택
+Hotel La Casa	h72	552208	301968	서울 강남구
+Hotel La Casa Seoul	h80	552114	303513	서울 강남구
+Hotel New Castle	h70	549387	272892	인천 부평구
+Hotel Sunbee Cafeteria	c90	557301	298473	서울 종로구
+Hotel Sweet Castle	h70	154414	265700	제주 서귀포
+Hour’s cafe	c70	383815	468290	대구 수성구
+Hue Cafe	c70	419686	309273	충남 논산
+Humming Cafe	f80	519441	297741	경기 화성
+Hwanseon Cave	s70	532778	502500	강원 삼척
+Hyangnam Auto Camping Site	h70	513845	292812	경기 화성
+I-style Cafe	c90	570927	268739	경기 파주
+IAM Cafe	c80	555724	301342	서울 중구
+IAM pension&cafe	h70	527354	245112	인천
+IL CAFFÈ	c70	539299	311223	경기 성남
+ILND cafe	c90	554799	304027	서울 성동구
+IUFC Cafe	c70	547089	262472	인천 중구
+Illy Cafe	c90	538823	264127	인천 연수구
+Illy Cafe	c90	544901	305474	서울 서초구
+Incheon Hotel Cacao	h90	540069	273638	인천 남동구
+Index Caramel	c90	557107	297893	서울 종로구
+Inglass cafe	f70	572457	271842	경기 파주
+Initial Study Cafe	c70	549745	305570	서울 강남구
+Inje Speedium Classic Car Museum	s70	600182	428976	서울 서초구
+Innisfree Cafe Myeongdong	c80	556379	298301	서울 중구
+Innisfree Green Cafe	c60	130642	229070	제주 서귀포
+IntroWe Bakery Cafe	c60	318708	291522	광주 북구
+Island Castle 아일랜드 캐슬	h90	570687	305325	경기 의정부
+It's a cafe	c50	481866	315588	충남 천안
+J's Cake	f70	582541	336465	경기 가평
+J's cake seoul 제이스케익	f90	559453	298876	서울 종로구
+J. Flower cafe	c90	532659	310866	경기 용인
+JOE's SANDWICH café	f70	549760	298569	서울 서초구
+Jack&cafe	f70	550357	276142	경기 부천
+Jangu Handmade Busan Fish Cake	f80	555943	297684	서울 중구
+Jeffrey Cafe Tasty Avenue	c80	532653	310840	경기 용인
+Jeju Bom Cafe	c90	124981	258787	제주 서귀포
+Jeju Castle	h60	124121	253131	제주 서귀포
+Jeju Glass Castle	s70	131457	227366	제주 서귀포
+Jejuice Cafe	c70	551829	289600	서울 영등포구
+Jenny's Cafe	c90	556699	292894	서울 마포구
+Jeongdong Cafe	c90	556781	296908	서울 중구
+Jimi Stay Boutique Hotel & Cafe	h80	151288	289811	제주
+Jofree CAKE	c80	553856	304849	서울 성동구
+Johnny Kim Cafe	c70	536377	292484	경기 군포
+Joopasoo cafe&store	c90	319217	411356	경남 진주
+Josua cafe	c50	549496	277233	경기 부천
+Joy Board Cafe	c60	552649	303873	서울 강남구
+Js Cafe	c80	359276	536991	울산 북구
+Juj Pc Cafe	c70	534474	273730	경기 시흥
+Jukjeon Cafe Street	c80	532158	311006	경기 용인
+Jung Hang Koo Cake	c80	309795	502844	부산 중구
+Jung’s Café	c70	332265	300176	전남 담양
+K Cafe	c6x	464224	265875	충남 홍성
+K-Spot Cafe	c80	555594	297328	서울 중구
+K. Hemingway Bakery Cafe Dining	c90	534863	310249	경기 성남
+K.S CAFE	c70	556562	300649	서울 중구
+K.one Cafe	c90	545179	300034	서울 서초구
+KAARE KLINT The Cafe	c70	555566	292783	서울 마포구
+KANTO CAFE	f90	554359	305162	서울 성동구
+KBS Cooking Studio Cafe	f50	552618	291681	서울 영등포구
+Kaare Klint the Cafe	c60	532466	311660	경기 용인
+Kairos Organic Cafe	c70	144918	240016	제주
+Kamograph Cafe	c72	550606	303007	서울 서초구
+Kamograph Cafe	c72	550696	302177	서울 서초구
+Kangol Cafe	f80	554915	291935	서울 마포구
+Kate N Cake	f60	555475	291807	서울 마포구
+Kevin's Cabin	h50	384564	314696	전북 전주
+Kingsgroom shisha Cafe	f70	315359	506094	부산 부산진구
+Korean Cuisine Food Capital	f50	545475	244298	인천 중구
+Korean Desert Cafe Sulmaehwa	f50	555801	297766	서울 중구
+Korean Dessert Cafe SULBING	f70	151392	252545	제주 서귀포
+Korean Dessert Café Sulbing	f90	316215	515983	부산 해운대구
+Korean Healthy Tea Cafe	f70	557506	298317	서울 종로구
+Kou Cake	f70	484140	312822	충남 천안
+Kwanhoon Cafe	c70	557386	298441	서울 종로구
+L Cafe	c53	554780	304615	서울 성동구
+LBC Cafe	c70	549941	303072	서울 강남구
+LE CAFE	c70	438612	348406	대전 동구
+LE CAFE	c72	551917	302263	서울 강남구
+LEEN PARK Camping	h60	425547	385976	충북 영동
+LINE Cafe	c80	538502	312316	경기 성남
+La Callas	f90	548146	301301	서울 서초구
+La Calle	f90	556759	301975	서울 중구
+La Cantina	f90	556630	297990	서울 중구
+La Casa del Mexicano	f90	508077	305143	경기 평택
+La Casa del Sol	h70	310800	501690	부산 중구
+La Casita	f60	442452	339189	대전 유성구
+La Cave de Vinessen	m90	551483	301598	서울 강남구
+La Crème bakery café	f50	548632	303149	서울 서초구
+La Mia Casa	h60	581519	489445	강원 강릉
+La lipp'ee Cafe	c70	380480	341226	진안
+Lakeside Cafe	f70	384005	528545	경북 경주
+Las Board Cafe	c60	552712	303669	서울 강남구
+Lavion Cafe	c80	554892	304398	서울 성동구
+Lazy Caiman	c70	492399	404792	충북 충주
+Lazy Cat	f70	553492	299367	서울 용산구
+Le Cabaret Cite	f70	556463	297810	서울 중구
+Le Cabaret DOSAN	f80	552067	303007	서울 강남구
+Le Cafe	c80	539204	295657	경기 안양
+Le Cafe	c93	554149	298710	서울 용산구
+Le Cafe	f40	334373	503683	경남 양산
+Le Cafe Bas	f50	386949	469244	대구 동구
+Le Jardin de Cafe	c60	563667	321400	경기 남양주
+Le cafe paul cezanne	c80	316915	516947	부산 해운대구
+Le café minimalist	c60	547813	304977	서울 서초구
+Lee's Cafe	c90	538609	311214	경기 성남
+Lego Handson Campus	s70	553261	295873	서울 용산구
+Liam's Cakery	f70	553684	299752	서울 용산구
+Liam’s Cakery	f70	552417	303857	서울 강남구
+Library CAFE 777.7 Space	f80	549367	298686	서울 서초구
+Lilly Cat Cafe	c50	556171	298274	서울 중구
+Limon Meal Cafe	f70	546699	313918	경기 성남
+Little Cave	f70	554767	291691	서울 마포구
+Litway Cafe	c70	555226	282651	서울 강서구
+Lok Lok Cafe	c70	152720	288925	제주
+Lotte Castle Apt	s80	505964	306066	경기 평택
+Lotte Castle Gold	s60	551433	310068	서울 송파구
+Lotte Castle 몰운대	s50	305517	496177	부산 사하구
+Lounge CAFE Eurasiamix	c70	323369	488241	경남 김해
+Lovin' Her Flower Cafe & Bar	c80	555639	292979	서울 마포구
+Loving Hut Cafe	c90	547689	304941	서울 서초구
+Lucy's Lemonade Cafe	c70	144370	277836	제주
+M Cafe	f6x	501219	320418	경기 안성
+M kitchen & cafe	f70	556229	323200	경기 남양주
+M543 Cafe. Gallery	c70	321680	504227	부산 북구
+MAITO CAFE	c60	540082	263865	인천 연수구
+MAM Bakery Café	f80	532079	283309	경기 안산
+MAON ; cafe & more	c60	558290	301867	서울 성북구
+MC The Cafe	f80	478147	245401	충남 서산
+MEAL CAFE OEUF	f70	554700	304227	서울 성동구
+MGM Casino & Magic Pub	f60	310280	504000	부산 중구
+MGM Casino & Magic Pub	f60	315231	505798	부산 부산진구
+MIETTE CAFE	c70	547404	303568	서울 서초구
+MILCREAM cafe 밀크림	c80	550653	312891	서울 송파구
+MONGEEK CAFE	c70	548775	291462	서울 관악구
+MTL Cafe & Bakery Hannam	c90	553724	299918	서울 용산구
+MTT cafe	c80	396233	273571	전북 군산
+Ma Cantine	f70	558308	298128	서울 종로구
+Madang Flower Cafe	f90	557369	299013	서울 종로구
+Magazzino Cafe	c90	553953	305508	서울 성동구
+Magna Carta M Coffee	c80	547299	314188	경기 성남
+Maison De Cake	f60	532360	282201	경기 안산
+Maje Cake Boutique	f90	385687	462135	대구 수성구
+Make A Cake	f90	539737	311342	경기 성남
+Malona Cafe	f80	144581	229507	제주
+Mamonde Cafe	c80	547714	303947	서울 서초구
+Mango Ray Philippines Dessert Cafe	c70	143659	292072	제주 서귀포
+Mangosix Cafe	c80	381256	309029	전북 전주
+Manmade Cafe	c90	552471	303652	서울 강남구
+Marcel Cafe&bar	c80	552115	291849	서울 영등포구
+Mari's Cake	f80	560716	292406	서울 은평구
+Marina bay cafe	f50	578530	304600	경기 양주
+Market Cafe	c70	543958	245568	인천 중구
+Matt Cafe	c90	551393	304060	서울 강남구
+May Cafe	c60	579076	352516	강원 춘천
+Mc Queen’s Cafe	c70	562354	347854	경기 가평
+Mega Cafe	c70	548332	297476	서울 관악구
+Mei the Caravan	h80	155217	270657	제주
+Mercato Cafe	f70	550937	306111	서울 강남구
+Meridione Bakery Cafe	f70	270375	402520	경남 남해
+Mesee Du Cafe Am3	f70	561138	297498	서울 종로구
+Mike's Cabin	f72	555887	293507	서울 서대문구
+Mike's Cabin Hongdae	f90	555312	292244	서울 마포구
+Million Dessert Cafe	c70	499387	308903	경기 평택
+Mils Bakery Cafe Seongsu	f90	553893	305085	서울 성동구
+Mini's Cafe	c70	551400	309986	서울 송파구
+Minimax Furniture Cafe	c70	551797	310468	서울 송파구
+Mio Bre Bakery & Cafe	c70	556104	298550	서울 중구
+Mizzle Cafe	c90	564355	300382	서울 강북구
+Mkyu Campus	m70	555345	292474	서울 마포구
+Mocci Cafe	c70	552286	297304	서울 용산구
+Mon Cafe Gregory	f80	554838	291880	서울 마포구
+Montauk Café & Highball Bar	c50	552658	303584	서울 강남구
+Moonlit Caffe	c60	414279	442207	경북 구미
+Morebi Cafe	c90	155558	279624	제주
+Moritzplatz Cafe and shop	c70	554919	292149	서울 마포구
+Morningside Cafe	c70	553062	297174	서울 용산구
+Morococo Cafe	f90	554151	298726	서울 용산구
+Motorcycle Rider Cafe Slow	c80	321183	504758	부산 북구
+Munei Cafe	c80	556370	299393	서울 중구
+Museum Cafe Masil	c70	552630	296542	서울 용산구
+Museum Shop And Cafe Gogung Ddurak	c70	557631	297524	서울 종로구
+Museum cafe Alladin	c90	329723	525857	부산
+Mustang Cafe	c52	507979	304923	경기 평택
+Mustang Cafe	c82	508145	302777	경기 평택
+My Allee Cafe	c90	550850	305984	서울 강남구
+My Brunch Cafe	f80	585610	375789	강원 춘천
+Mystery Can.dle	m60	554613	291614	서울 마포구
+N237 Cafe and Bakery	f70	550898	303644	서울 강남구
+NAJOST Campground	h70	511005	460436	강원 영월
+NOV;노브초콜릿 Handmade 100% Cacao	f50	476824	245433	충남 서산
+NUHOOD Cafe+Bar	c60	555360	291520	서울 마포구
+Naeri Camping Grounds	h70	497533	303284	경기 평택
+Naive Cat	f70	361494	328550	전북 임실
+Nakhasan Cafe	c90	553097	297156	서울 용산구
+Nami Book Cafe	c70	579030	352586	강원 춘천
+Nami Island Snow Cafe	c90	580405	352567	경기 가평
+Nami Wharf Cafe	c70	579615	352580	강원 춘천
+Namsan Lotte Castle Iris	s70	555820	298199	서울 중구
+Nana Cafe-นานา คาเฟ่	c70	312208	277718	광주 광산구
+Nangnang Cafe 낭낭카페	c70	126317	231144	제주 서귀포
+Nanji Camp Ground	h90	557014	287256	서울 강서구
+Napoleon Bakery Cafe	f80	552426	302916	서울 강남구
+Nashville cafe 내쉬빌카페	c70	618270	455640	강원 속초
+Natural Cafe Auvert	c70	384837	516987	경북 경주
+Nature Campnic 네이처캠프닉	m50	380681	454613	대구 달서구
+Nau Cafe Jeju	c70	126891	241716	제주 서귀포
+Navi Craft Cafe	c70	348949	493104	경남 밀양
+Neoui Goyo Cafe	c80	381131	315411	전북 전주
+Nerdy’s Cafe	c60	555310	292235	서울 마포구
+Nhk Car Care	s70	466363	346846	충북 청주
+Nice Caffein Club	c72	552962	292166	서울 영등포구
+Nice Caffein Club	c72	553015	292521	서울 영등포구
+Nissi CAFE	c60	551589	266893	인천 서구
+No Named Cafe	c90	532159	310956	경기 용인
+Noel Cafe	c80	370767	443682	대구
+Noop Cafe	c80	554511	298387	서울 용산구
+Norki Cafe	c70	556608	318906	경기 하남
+Nowhere Cafe	c70	315487	506608	부산 부산진구
+Numaru Café	c60	549549	329929	경기 광주
+O's Cafe	c70	283173	399989	경남 남해
+OASIS cafe & restaurant	f90	553168	298174	서울 용산구
+OLD·CAP	f70	149377	243548	제주
+ONE Bukchon House Cafe	c90	558151	298441	서울 종로구
+OPS Bread & Cake	f70	317451	518020	부산 해운대구
+OZ Caffe	c70	554572	279863	서울 강서구
+Object Cafe	c60	555324	292549	서울 마포구
+Oeuf Meal Cafe	f60	554692	304253	서울 성동구
+Off Course Bakery Cafe	c50	315461	506355	부산 부산진구
+Offline Company Cafe and Pub	c70	559166	294093	서울 서대문구
+Ohoo Cafe	c90	557948	296927	서울 종로구
+Okba cafe&bar	c70	557295	295996	서울 종로구
+Olaaa Cafe	c52	505890	308107	경기 평택
+Olaaa Cafe	c52	506311	308209	경기 평택
+Old Cask	m70	555761	290922	서울 마포구
+Old Castle	c50	388412	458379	대구 북구
+Olive Cafe	c70	130546	238717	제주 서귀포
+Olive Cook Cafe	c70	549436	249036	인천 중구
+Oliver Brown Cafe	c90	550489	302532	서울 강남구
+Om Indian Restaurant and Cafe	f90	557046	297610	서울 종로구
+On The Road By Caffe Themselves	c80	564403	276160	경기 고양
+One with Jirisan Cafe	c60	331205	344986	전남 구례
+Onion Cafe	c80	556978	300150	서울 중구
+Oozy Cafe	c70	552528	290569	서울 영등포구
+Opening casual plate	f40	386406	460331	대구 중구
+Opin Cafe	c70	551569	289938	서울 영등포구
+Orange Tree Hotel & Cafe	h90	151246	252434	제주 서귀포
+Orbit Cafe and Guest House	c80	555955	292400	서울 마포구
+Organic Cafe Fruu 프루	c70	385701	463351	대구 수성구
+Oriole Cake	c90	554554	298514	서울 용산구
+Oui Cafe	c70	529352	338318	경기 이천
+Owa Cake	f70	549528	298567	서울 서초구
+Owa Cake	f70	550012	305146	서울 강남구
+Owa cake	c70	546822	304125	서울 서초구
+Oz Cafe	c60	554386	304318	서울 성동구
+PARIS BAGUETTE Cafe	f70	311322	496409	부산 사하구
+PARIS BAGUETTE Cafe	f70	526871	300508	경기 수원
+PARIS BAGUETTE Café	c70	540237	291074	경기 안양
+PARIS BAGUETTE Café	f70	383816	460181	대구 수성구
+PARIS BAGUETTE Café	f70	537171	310586	경기 성남
+PARIS BAGUETTE Café	f70	549422	306351	서울 강남구
+PARIS BAGUETTE Café	f70	558355	300089	서울 종로구
+PARIS BAGUETTE Café	f72	552565	290301	서울 영등포구
+PARIS BAGUETTE Café	f72	555541	301013	서울 중구
+PARIS BAGUETTE Café	f73	548052	295269	서울 관악구
+PARIS BAGUETTE Café	f73	549166	301379	서울 서초구
+PARIS BAGUETTE Café	f73	549543	295506	서울 동작구
+PARIS BAGUETTE Café	f73	555289	293354	서울 마포구
+PARIS BAGUETTE Café	f73	555702	293695	서울 서대문구
+PARIS BAGUETTE Café	f74	549927	299840	서울 서초구
+PARIS BAGUETTE Café	f74	550059	294058	서울 동작구
+PARIS BAGUETTE Café	f74	552207	302826	서울 강남구
+PARIS BAGUETTE Café	f74	552499	292563	서울 영등포구
+PARIS BAGUETTE Café	f74	553388	300861	서울 용산구
+PARIS BAGUETTE Café	f74	554728	295294	서울 마포구
+PARIS BAGUETTE Café	f75	551491	301959	서울 서초구
+PARIS CROISSANT Café	c93	545144	245200	인천 중구
+PARIS CROISSANT Café	f60	556074	293762	서울 서대문구
+PARIS CROISSANT Café	f70	553012	292132	서울 영등포구
+PARIS CROISSANT Café	f82	550087	302601	서울 강남구
+PARIS CROISSANT Café	f90	536852	310593	경기 성남
+PARIS CROISSANT Café	f92	549785	299823	서울 서초구
+PKM Garden Restaurant and Cafe	f90	558402	298013	서울 종로구
+PLA Kimbap & Cafe	f80	556443	300834	서울 중구
+PNB Cafe	f70	381814	315193	전북 전주
+POLY CAFE & SHOP	c70	554937	290938	서울 마포구
+POSH CAFE	f80	293646	369598	전남 광양
+PS Cafe	c50	552381	303705	서울 강남구
+Palm Springs Cafe	f80	551005	291740	서울 영등포구
+Papa Coffee & Cake	c90	555643	293545	서울 마포구
+Paris Baguette Cafe	f70	148787	249007	제주 청주
+Paris Croissant Cafe	c82	546905	243366	인천 중구
+Paris Croissant Cafe	c92	546687	244067	인천 중구
+Park Cafe	f90	552133	291827	서울 영등포구
+Pat A Cake	c70	550929	311023	서울 송파구
+Patisserie Mignon Cakery Cafe	f70	539397	295977	경기 안양
+Pausee Cafe	c80	557176	298323	서울 종로구
+Peers Cafe & Workshop	c70	558810	299685	서울 종로구
+Pen Cafe	m70	555840	298645	서울 중구
+Peoples Cafe	c70	556121	299618	서울 중구
+Philippines Dessert Cafe	c50	558255	298694	서울 종로구
+Pho cafe	f70	539347	322729	경기 광주
+Picniq Seoul Han-ok Café	c60	553790	289443	서울 영등포구
+Pilgrim Cafe	c70	551302	290562	서울 영등포구
+Pink Butter Bakery & Cafe	f70	559396	294566	서울 서대문구
+Pink Pool Cafe	f80	556193	298527	서울 중구
+Pium Cafe	c50	532893	395065	강원 원주
+Plad Cafe	c70	554719	303984	서울 성동구
+Plan P Cafe	f70	521128	306535	경기 화성
+Plant Bakery Cafe	f90	554125	298628	서울 용산구
+Plant Cafe Seoul	f90	553313	299423	서울 용산구
+Plant Cafe Seoul	f90	555971	292315	서울 마포구
+Plate D Cake House	f72	552629	296555	서울 용산구
+Plate D Cake House	f72	554507	294720	서울 마포구
+Playce Camp Jeju	h90	145005	291846	제주 서귀포
+Playground Rooftop Cafe & Bar	f80	555246	292313	서울 마포구
+Pohang Creativity Cafe	c60	404201	536750	경북 포항
+Pont Cafe	c90	552574	296285	서울 용산구
+Poop Cafe	c50	557378	298373	서울 종로구
+Port Can Coffee	c70	555224	511398	강원 동해
+Post Cafe	c70	309765	500829	부산 사하구
+Premium Dessert Cafe Blossom	c50	551360	305984	서울 강남구
+Premium Library Cafe	c70	546811	314420	경기 성남
+Pretty Carrot	c70	513490	269610	경기 화성
+Princess Diary Cafe	c50	555804	294605	서울 마포구
+Prunus Garden Cafe	c90	554604	304367	서울 성동구
+Puxxy Berry Cafe Bar	c50	554619	292010	서울 마포구
+Queen Cafe	c90	557986	298192	서울 종로구
+Queens Crown Bakery Cafe	f80	386851	455553	대구 서구
+Quex cafe	c72	544833	267493	인천 미추홀구
+Quex cafe	c72	545170	269983	인천 남동구
+RMW Carne	f70	553485	300088	서울 용산구
+ROUTE6 Cafe	c60	552795	381602	강원 횡성
+RYAN CAFE	c80	550095	302609	서울 강남구
+Rable candle	m60	534706	268879	경기 시흥
+Raemian Caelitus	s90	551702	297995	서울 용산구
+Raw & Sweet Bakery Cafe	c70	316421	515768	부산 해운대구
+Real Cake	f80	442619	338975	대전 유성구
+Red Brick Cafe	f70	571403	332447	경기 남양주
+Redbox Cafe	c90	475465	307562	충남 아산
+Remicone Cafe	f50	552267	302319	서울 강남구
+Resom Ocean Castle Resort	h80	448830	233672	충남 태안
+Retro Cafe Trader	c70	548563	301886	서울 서초구
+Richga Flower Cafe	f70	409926	448930	경북 칠곡
+Rizik Restaurant & Cafe	f52	527309	304430	경기 수원
+Rizik Restaurant & Cafe	f52	528240	301801	경기 수원
+Road 1950 Cafe	c90	491735	281251	당진
+Road to Windmill Bakery and Cafe	c80	134222	217464	제주
+Roastery Cafe 담담	c70	133897	226256	제주
+Roastery cafe MOANI	c90	536434	308915	경기 성남
+Roche Cafe	c70	547473	461102	강원 정선
+Roll Cake House	f70	551806	310165	서울 송파구
+Rolling Pin Bakery and Cafe	f80	538115	265672	인천 연수구
+Rolls Cafe & Flagship Store	c70	555863	292094	서울 마포구
+Roof Cat Me Cat Cafe Myeongdong	c70	556191	298653	서울 중구
+Roopretelcham Cafe	c70	481729	315475	충남 천안
+Rosa Cafe	c70	512419	402027	서울 양천구
+Ruach Caffee	c70	520322	307250	경기 화성
+Ruby's Cafe	c70	554599	304772	서울 성동구
+Rue de Cafe	c60	562827	307413	서울 노원구
+Rue de cafe 뤼드카페	c80	524324	257571	경기 안산
+Running Boot Camp	m70	551362	310455	서울 송파구
+Russian Cakes	f80	556582	300584	서울 중구
+Ryan Cafe	c90	555624	292392	서울 마포구
+S Cafe	c74	551715	290556	서울 영등포구
+S The Cafe	c50	428277	291445	충남 부여
+S2 Cafe	c70	532943	322122	경기 용인
+S9 cafe	c70	324771	468777	경남 창원
+SAMBAZON AÇAÍ CAFE DDP	f70	556649	300830	서울 중구
+SINBI Cafe	c70	556166	299486	서울 중구
+SNACKBEAN FOOD&CAFE	f70	462040	332868	충북 청주
+SOHO CAFE with cozy	c60	508190	306486	경기 평택
+SONO Calm 여수	h50	274229	375442	전남 여수
+SS Billiards Cafe	c50	543330	300000	경기 과천
+SUNNY CAFE	c70	555020	304775	서울 성동구
+SUSU Garden Cafe	c90	538148	265737	인천 연수구
+Saigon1975 caphe	c60	322149	467632	경남 창원
+Sambazon AÇAÍ Cafe Hangangjin	c80	553656	300150	서울 용산구
+Samjin Fish Cake	f70	311588	504163	부산 동구
+Samul Bakery Cafe	f70	557532	298357	서울 종로구
+San 1-20 caso cafe	c70	555513	298134	서울 중구
+San Alberto Cafe	c60	552481	303481	서울 강남구
+Sant'Eustachio Il Caffe	c90	319729	522860	부산
+Sarang Art Shop & Cafe	c70	557845	297602	서울 종로구
+School Store Cafe	f70	556334	298344	서울 중구
+SeMA CAFE+	c70	556408	297377	서울 중구
+Sea Wind Pension & Cafe	h80	359629	248899	전북 부안
+Season green Cafe	c70	574129	362411	강원 춘천
+See's CANDIES	f70	550413	300524	서울 서초구
+Seokyo Cafe	c70	555428	292722	서울 마포구
+Seolmac Casual Pub	f50	557219	298902	서울 종로구
+Seongnyugul Cave	s60	495597	537943	경북 울진
+Seoul Sky Cafe	f70	551261	310239	서울 송파구
+Seven Luck Casino Hilton Hotel	h90	555568	297568	서울 중구
+Shalom Cafe	c40	549239	284438	서울 구로구
+Sharp PC Cafe	c60	337431	314318	전북 순창
+Shelley Cake	f70	540817	297373	경기 안양
+Sihaon cafe	c90	356436	509786	울산
+Silver star Kids cafe	c80	365749	441876	대구
+Sinchon Cat Cafe Cat's Loft	c50	555796	293672	서울 마포구
+Sky Castle Condominiums	s60	508589	304546	경기 평택
+Sky Friends Cafe	f50	551025	310336	서울 송파구
+Sleepy cat coffee	c70	552231	303950	서울 강남구
+Slop Cafe	f80	557256	434267	강원 평창
+Slow Cail	f70	550806	305592	서울 강남구
+Slow Cali	f72	555839	292780	서울 마포구
+Slow, Cali	f70	540188	310819	경기 성남
+Slow, Cali	f70	547650	304436	서울 서초구
+Slow, Cali	f73	556686	296538	서울 서대문구
+Slow, Cali	f73	556739	298511	서울 중구
+Slow, Cali	f74	554791	295433	서울 마포구
+Smile Cafe	f90	435408	343368	대전 동구
+Smtown Cafe	c80	551802	305087	서울 강남구
+Snow White Castle	s50	550952	310025	서울 송파구
+So Cafe	c70	478396	257165	충남 서산
+Society Cafe	c90	540005	292162	경기 안양
+Sodam Cafe	c70	123118	250730	제주 서귀포
+Soho Gallery Cafe	c80	504567	315409	경기 안성
+Sol Cafenpub	c90	538484	264269	인천 연수구
+Some To Some Cafe	c60	311998	503982	부산 동구
+Son cafe	c50	550404	276116	경기 부천
+Sonata Cafe & Nami Shop	c70	578953	352537	강원 춘천
+Songkang Canoe School Seoul	s80	552700	307982	서울 광진구
+Sono Calm Geoje	h90	284346	470281	경남 거제
+Sono Calm Goyang	h50	566184	275070	경기 고양
+Sono Calm Gyeongju	h70	384670	528165	경북 경주
+Soso Cafe 소소카페	c50	315628	512159	부산 수영구
+Soul bing cafe	c70	408884	435528	경북 구미
+SsangHwa Gallery Cafe	c80	494508	305291	경기 평택
+Ssanta Burger&cafe 싼타버거&카페싼타	c70	537030	439300	강원 평창
+Star Cafe	c8x	414543	339068	충남 금산
+Star Lounge Cafe	c70	556493	298202	서울 중구
+Starbucks Camp Casey	c90	592027	305967	경기 동두천
+Stay Birthday Cafe	c70	554024	306009	서울 성동구
+Stay Calm Cafe	c70	280540	469433	경남 거제
+Stay-G lobby Pool Villa cafe	c70	625656	456063	강원 고성
+Steiff Cafe	c70	556374	300075	서울 중구
+Story Cafe	c80	549060	292583	서울 관악구
+Story cafe	c80	556652	318570	경기 하남
+Storytown English Cafe	c50	537214	279757	경기 시흥
+Street Pancake Cafe	c70	549130	308039	서울 강남구
+Street760 cafe	c60	312508	275764	광주 광산구
+Student Hall Cafeteria	f80	529440	297379	경기 수원
+Studio M cafe	c70	567604	305606	서울 노원구
+Study Cafe Sinchon	c90	555718	293668	서울 서대문구
+Su Garden & Cafe	c50	336799	527004	부산
+Suda Cafe	c80	551756	267421	인천 서구
+Suda Room Cafe	c50	382190	314899	전북 전주
+Sulbing Korean Dessert Cafe	c70	499223	308945	경기 평택
+Sun, So café	c70	149786	252296	제주 서귀포
+Sunny Cafe	f60	550368	302110	서울 강남구
+Sushi Cafe Gono	f80	444525	317871	충남 공주
+Sushi California	f80	553251	263034	인천 서구
+Sweet Cafe	c60	532858	291689	경기 군포
+Sweet Hong Kong Cafe	c70	550857	306073	서울 강남구
+SweetSalt Cafe	f90	554545	315411	서울 강동구
+Swing Cafe	c90	579468	352698	강원 춘천
+Symphony Cafe	c50	547867	301201	서울 서초구
+T&T Cafe&Pub 경주시	c70	385317	522208	경북 경주
+TASCHEN Book Cafe & Bakery	c50	558254	300376	서울 종로구
+TERRES DE CAFÉ	c70	552524	303720	서울 강남구
+THE CAFE SheenBang	c70	556239	303542	서울 성동구
+THE CAFFE	c70	538826	312431	경기 성남
+TOP Castle HOTEL	h80	314622	291444	광주 동구
+TOUR de CAFÉ	c80	555775	292501	서울 마포구
+TOUR de Cafe	c50	555922	297958	서울 중구
+TOUS Les JOURS Cafe	f70	549233	304684	서울 강남구
+TOUS les JOURS Café	f70	538218	295039	경기 안양
+TOUS les JOURS Café	f70	554045	307188	서울 광진구
+Taco Canasta	f70	554806	301898	서울 성동구
+Talon de cafe	f70	552572	305049	서울 강남구
+Tanco Cafe	f70	353820	534750	울산 남구
+Tangled Cassette	f70	553124	297189	서울 용산구
+Tap Cafe	c60	544466	313944	경기 성남
+Tarot & Gallery, Cafe	f60	553454	298824	서울 용산구
+Tayo Kids Cafe	c50	316807	517907	부산 해운대구
+Tera Cafe	c90	548807	312026	서울 송파구
+Terminal Bakery and Cafe	f60	531712	284792	경기 안산
+Teum Cafe	c90	551247	270506	인천 부평구
+Teumari Cafe	c70	557497	299161	서울 종로구
+Texas Roadhouse camp Humphreys	f92	496373	300520	경기 평택
+Texas Roadhouse camp Humphreys	f92	496534	300180	경기 평택
+The Aether Cafe	c80	307728	504646	부산 영도구
+The Baresso Café	c70	526781	300035	경기 수원
+The Bear Cake	c80	323903	466569	경남 창원
+The Biscuit Studio & Cafe	c80	541182	291153	경기 안양
+The Blue Café	c70	462480	537373	경북 영덕
+The Cafe	c6x	499203	393451	충북 충주
+The Cafe	c83	550297	303153	서울 강남구
+The Cafe 14St	c70	551779	290005	서울 영등포구
+The Cafe 886	c70	545170	286331	경기 광명
+The Cafe Heimz	c70	559115	304234	서울 동대문구
+The Cafe Maroon F	c50	552391	304292	서울 강남구
+The Cafe Sheenbang	c90	548450	303213	서울 서초구
+The Caffe	c50	527838	304480	경기 수원
+The Caffe	c70	549345	301670	서울 서초구
+The Caffe	c73	547608	288343	서울 금천구
+The Caffe	c73	548430	289508	서울 구로구
+The Caffe	c73	548505	289903	서울 구로구
+The Caffe	c80	564852	306265	서울 노원구
+The Caffe Soul	c60	547429	259722	인천 중구
+The Caffe 웨스턴돔점	c50	565737	277147	경기 고양
+The Café	c7x	349664	543014	울산 동구
+The Canvas	f50	127819	227906	제주 서귀포
+The Capsule Myeongdong	h80	556353	299884	서울 중구
+The Daily Cafe in Euljiro	c70	556410	299237	서울 중구
+The Edge Cafe and Bar	f90	556589	299108	서울 중구
+The Gray Cafe	c50	589621	305846	경기 동두천
+The Kangaroo Cafe	c60	463729	348981	충북 청주
+The Lazy Cat	c50	307824	504566	부산 영도구
+The Moving Caravan & Camping	h70	332257	527016	부산
+The North Face Cafe	c90	556104	298604	서울 중구
+The One Classic Car & Cafe	c70	516173	337856	경기 용인
+The PAGE Café	c90	499150	309188	경기 평택
+The Secret Cafe	c60	551483	301598	서울 강남구
+The Simple Cafe	f50	124957	251502	제주 서귀포
+The Sweet Castle	h80	550578	302987	서울 강남구
+The Watering Can Flower & Cafe	c60	462051	342700	충북 청주
+The cacao	f70	546894	304141	서울 서초구
+The caffe	c70	520007	307398	경기 화성
+The cake 더케이크	f60	295437	348128	전남 순천
+The premium study cafe whitepencil	c80	315756	505611	부산 부산진구
+The prince cafe	c80	544948	237150	인천 중구
+The samee cafe	c60	552186	302109	서울 강남구
+The 쉼 Camping	h70	500703	405164	충북 충주
+Thea Bakery Cafe	f70	564871	257972	경기 김포
+Theater Yong Cafe	c70	552440	297927	서울 용산구
+Tierra Flower and Cafe	c80	548424	304633	서울 강남구
+Tina cake	f80	124802	255667	제주 서귀포
+Today At Roastery Cafe	c80	430849	335456	대전 서구
+Tom Dixon Cafe	c90	552775	302737	서울 강남구
+Top Castle Hotel	h52	315316	285121	광주 동구
+Top Castle Hotel	h82	315950	285101	광주 동구
+Touch Cafe	c80	549924	302548	서울 강남구
+Tous Tous Deli + Cafe	c70	555843	285433	서울 강서구
+Traders Cafe	c70	519388	309724	경기 화성
+Traders Cafe	f70	556097	282511	서울 강서구
+Trampoline Cafe- hellobangbang	c50	352334	543151	울산 동구
+Travel cafe & pub	c90	575729	487067	강원 강릉
+Trey Lorenz. cafe G12	c50	550497	300108	서울 서초구
+Trvr Cafe Sinsa	c80	552267	302548	서울 강남구
+Twosome Place Roastery Cafe	c90	550480	302470	서울 강남구
+UMMA Cafe	c50	551313	301804	서울 강남구
+Ugly Cafe Brioche & Coffee	c50	539527	310819	경기 성남
+Ugnis cafe	c90	549711	272935	인천 부평구
+Uhill Camping Park	s50	403220	536500	경북 포항
+Ulsan Castle	s70	355440	533900	울산 남구
+Uncle Brew Cafe & Bakery	c70	550812	305353	서울 강남구
+Uncommon cafe	f90	395820	295684	전북 익산
+Unnamed Café	c70	547267	262196	인천 중구
+VENZAMAS cafe & brunch	c90	384398	523733	경북 경주
+VEVERKA Café	c80	553627	299919	서울 용산구
+VRIZ PC Cafe	c60	555491	292160	서울 마포구
+Vacancy, Cafe & Pub	f90	506241	305750	경기 평택
+Vaunce Cafe	c70	537516	301073	경기 의왕
+Vava View Cafe	c70	146245	230994	제주
+View Cafe	c70	557207	299365	서울 종로구
+Villa De Chalottle Cafe	c70	150627	249271	제주 여수
+Voila Cafe	c70	437593	339538	대전 유성구
+Voila Cafe	c70	618939	460319	강원 속초
+W CAFE	c90	555791	292157	서울 마포구
+W Cafe	c63	550182	304001	서울 강남구
+W Cafe	c63	550908	306529	서울 강남구
+W728 Cafe and House	c80	155910	279233	제주
+WM Cafe	c80	554236	304665	서울 성동구
+Watermans Cafe By Noah	c70	552724	303553	서울 강남구
+We Crepe & Cafe	c60	547016	314207	경기 성남
+Welstory Cafe	c70	525728	305290	경기 수원
+Where Cafe	c50	498419	297191	경기 평택
+White Birch Store Cafe	c90	557871	298180	서울 종로구
+White Block Art Center & Cafe	c90	578892	269943	경기 파주
+White Castle	s70	495097	305151	경기 평택
+Whosfan Cafe	c70	551615	290681	서울 영등포구
+WiMi Candle	m50	127304	265226	제주 서귀포
+Wildduck & Canteen	f90	554147	298705	서울 용산구
+Woodstock Cafe	c90	155532	279665	제주
+Woodwick Candle Cafe	c60	548524	312102	서울 송파구
+Woollim cafe	c60	541043	313715	경기 성남
+Woo’z Premium Bakery Cafe	f70	554204	323571	경기 하남
+Woo’z cafe	c90	476892	297914	충남 아산
+XYZ cafe	f80	557330	281832	서울 강서구
+YANKEE CANDLE	m70	557046	298495	서울 종로구
+YE Cafe	c80	543846	316014	경기 성남
+YGIIS CAFE	c50	552805	287595	서울 양천구
+YGIIS CAFE	c60	556890	297701	서울 중구
+YISS Cafeteria	f70	554047	300083	서울 용산구
+YISSpresso Cafe	c70	554030	300060	서울 용산구
+YJ Gallery Cafe	c70	556532	292203	서울 마포구
+YOUJI CAFE	c70	560574	321393	경기 남양주
+YYY CAFE	f70	316599	410992	경남 진주
+Yammy Cake	c70	551963	302486	서울 강남구
+Yankee Candle	m70	520147	307136	경기 화성
+Yedlen Cafe	c70	551907	292886	서울 영등포구
+Yega807 BAKE CAFE	c60	459290	329518	세종 청주
+Yellow 75 Cafe	c70	552860	317224	경기 하남
+Yellow Cafe	f50	556849	300775	서울 중구
+Yeonnamdong Cats Cafe	f60	555902	292472	서울 마포구
+Yeosu cafe	c70	274716	365507	전남 여수
+Yido Cafe	c60	556564	298222	서울 중구
+Yogo cafe	c80	463885	348647	충북 청주
+You Are Here Cafe	c50	555112	291393	서울 마포구
+You Call It Love 유콜잇러브	f70	149294	247611	제주 경산
+Youngchūn Cafe&bar 영춘커피바 at 헤이그라운드	c60	554433	304771	서울 성동구
+Youngsan Camp	h60	577684	283540	경기 파주
+Youth Cafe	f50	424325	325563	충남 계룡
+Yum Cafe & Snack	c70	550413	286977	서울 구로구
+ZEN HIDEAWAY Cafe & Resort	c90	122931	230858	제주 서귀포
+ZIZEL Bakery Cafe & Lounge	f50	548612	301343	서울 서초구
+Za Caffe	c70	556376	298286	서울 중구
+Zion Casual Dining	f70	555139	286610	서울 강서구
+a Cafe Front On the Salvation Army	c70	557083	299766	서울 중구
+abeto cafe lounge	c60	558260	432658	강원 평창
+ark cafe	f50	566435	302743	서울 도봉구
+boot cafe seoul	c90	558013	297153	서울 종로구
+boot cafe yeonnam	c90	556213	292659	서울 마포구
+c.a.m	f60	315925	410603	경남 진주
+cacaodada	f90	555307	290479	서울 마포구
+cafe	c50	146380	245603	제주
+cafe	c50	150452	254024	제주 서귀포
+cafe	c50	308023	490366	부산 강서구
+cafe	c50	445093	315982	충남 공주
+cafe	c50	456792	472181	경북 안동
+cafe	c50	465271	349314	충북 청주
+cafe	c50	496162	305257	경기 평택
+cafe	c50	547409	284064	서울 구로구
+cafe	c50	555854	294601	서울 마포구
+cafe	c50	556661	284309	서울 강서구
+cafe	c60	293193	349622	전남 순천
+cafe	c60	314844	293266	광주 동구
+cafe	c60	347290	369180	서울 중구
+cafe	c60	383991	461153	대구 수성구
+cafe	c60	398870	271817	전북 군산
+cafe	c60	399617	365424	전북 무주
+cafe	c60	487769	275236	충남 당진
+cafe	c60	488057	275433	충남 당진
+cafe	c60	585941	371970	강원 춘천
+cafe	c70	132126	224137	제주
+cafe	c70	310220	492033	부산 강서구
+cafe	c70	315778	502377	부산 부산진구
+cafe	c70	317862	508361	부산 부산진구
+cafe	c70	433140	337698	대전 서구
+cafe	c70	500220	311059	경기 평택
+cafe	c70	501648	320058	경기 안성
+cafe	c70	519950	283099	경기 화성
+cafe	c70	554967	292280	서울 마포구
+cafe	c70	557010	282272	서울 강서구
+cafe	c70	558659	301038	서울 성북구
+cafe	c70	566027	331525	경기 남양주
+cafe	c70	567179	331773	경기 남양주
+cafe	c70	601108	336912	경기 포천
+cafe	c80	125900	253364	제주 서귀포
+cafe	c80	135070	218469	제주
+cafe	c80	315621	512276	부산 수영구
+cafe	c80	322707	489397	경남 김해
+cafe	c80	330127	278400	전남 장성
+cafe	c80	357825	533721	울산 중구
+cafe	c80	366488	441094	대구
+cafe	c80	405431	537609	경북 포항
+cafe	c80	408679	538276	경북 포항
+cafe	c80	477293	309640	충남 아산
+cafe	c80	492549	305426	충남 아산
+cafe	c80	519888	309694	경기 화성
+cafe	c80	541650	311050	경기 성남
+cafe	c80	548020	298342	서울 서초구
+cafe	c80	553343	265591	인천 서구
+cafe	c80	554589	291393	서울 마포구
+cafe	c80	558213	299777	서울 종로구
+cafe	c80	563717	283401	경기 고양
+cafe	c80	614198	456574	강원 양양
+cafe	c90	125439	243010	제주 서귀포
+cafe	c90	146673	233645	제주
+cafe	c90	386960	459737	대구 중구
+cafe	c90	508257	305479	경기 평택
+cafe	c90	552158	302672	서울 강남구
+cafe	c90	555699	290385	서울 마포구
+cafe	f50	356363	454221	경남 밀양
+cafe	f50	480761	315881	충남 천안
+cafe	f60	143874	286327	제주 서귀포
+cafe	f60	385223	522272	경북 경주
+cafe	f70	315950	285099	광주 서구
+cafe	f70	378220	311948	전북 전주
+cafe	f70	532024	283211	경기 안산
+cafe	f80	550901	315302	서울 송파구
+cafe	f80	559102	304586	서울 동대문구
+cafe	f80	614631	459017	강원 양양
+cafe	f80	616341	457854	강원 양양
+cafe	f90	545103	266269	인천 미추홀구
+cafe	f90	592574	372117	강원 춘천
+cafe	m70	528644	312202	경기 용인
+cafe	s70	504874	315894	경기 안성
+cafe	s70	528441	344318	경기 이천
+cafe	s90	318834	292748	광주 북구
+cafe 00:00	c70	552683	303645	서울 강남구
+cafe 15.2	c50	478802	300364	충남 아산
+cafe 205℃	c70	558453	299774	서울 종로구
+cafe 371	c50	571184	274611	경기 파주
+cafe 38℃ pets cafe	c70	548496	299554	서울 서초구
+cafe 7gram	c70	550865	306496	서울 강남구
+cafe 88.1	c80	555612	293286	서울 마포구
+cafe AAM	c90	320024	410622	경남 진주
+cafe AVVIO	c90	556067	291691	서울 마포구
+cafe Arte	c70	524886	305592	경기 수원
+cafe B 307308	c70	439676	340270	대전 유성구
+cafe B.D	c82	562231	306110	서울 노원구
+cafe BOKA	c60	548059	298211	서울 서초구
+cafe Backyard Builder	c90	551483	301598	서울 강남구
+cafe Bless Roll	f80	556942	318288	경기 하남
+cafe Bonheur	c70	522320	306514	경기 화성
+cafe CAMPER	c70	546136	312669	경기 성남
+cafe CCC	c70	323188	508570	부산 금정구
+cafe CREIF	f70	558212	292228	서울 서대문구
+cafe Cloud Bread	c40	589331	369209	강원 춘천
+cafe Clover	c80	449549	326547	세종 연기
+cafe DIO	c50	311479	503188	부산 동구
+cafe DROPTOP	c70	267379	290232	전남 장흥
+cafe DROPTOP	c70	457111	311234	충남 공주
+cafe E.Ne	c70	544290	516425	강원 삼척
+cafe FASCINO	c50	554952	291132	서울 마포구
+cafe GIWA	c50	558415	299726	서울 종로구
+cafe HOME BREAD	c70	571978	320023	경기 남양주
+cafe Hugin	c50	554048	283829	서울 강서구
+cafe Imt	c75	557509	298207	서울 종로구
+cafe JASS	c70	555889	292271	서울 마포구
+cafe Jacob	c70	529579	300694	경기 수원
+cafe Kiso	c70	559610	303700	서울 성북구
+cafe M	c56	548438	303387	서울 서초구
+cafe MARIS	c70	483434	317298	충남 천안
+cafe Min	c70	534454	268743	경기 시흥
+cafe Muu.ll	f70	558617	302174	서울 성북구
+cafe Nutty	c70	562459	302731	서울 강북구
+cafe OKLM	c70	558629	302174	서울 성북구
+cafe OZ	c90	549996	311535	서울 송파구
+cafe PLENO	c90	551927	304071	서울 강남구
+cafe Pie	c50	323778	468735	경남 창원
+cafe Roy69	c60	314740	291461	광주 동구
+cafe SWIM, 스윔	f90	526116	318925	경기 용인
+cafe TALKn	c70	555005	303107	서울 성동구
+cafe TIAMO 야탑 차병원점	c50	541069	312666	경기 성남
+cafe TOSPIA	c50	348526	475910	경남 밀양
+cafe TUMBLER 카페텀블러 설악산점	c60	615750	460951	강원 양양
+cafe b1	c80	558743	302902	서울 성북구
+cafe bene	c70	383681	528368	경북 경주
+cafe bowly	c70	556386	290839	서울 마포구
+cafe btobc	c80	552099	302688	서울 강남구
+cafe bucketlist	c70	551604	288854	서울 영등포구
+cafe bula	c70	557026	298717	서울 종로구
+cafe bush 부쉬	c70	384235	521203	경북 경주
+cafe christmas	c70	551876	293898	서울 영등포구
+cafe cinnamong	c70	555464	290746	서울 마포구
+cafe co	c75	557881	298468	서울 종로구
+cafe cozy	c50	310458	497268	부산 사하구
+cafe de nata	f80	558603	303052	서울 성북구
+cafe de specialtea's	c70	556573	280160	서울 강서구
+cafe doll	c50	462698	342916	충북 청주
+cafe drop top	c70	311684	504842	부산 동구
+cafe e-um	c50	499214	359775	충북 음성
+cafe echo	c60	318171	456216	경남 창원
+cafe eldia	f70	553937	289527	서울 영등포구
+cafe for	c7x	273891	374007	전남 여수
+cafe heulg	c70	553296	297013	서울 용산구
+cafe imt	c70	552235	292049	서울 영등포구
+cafe imt	c75	556686	298845	서울 중구
+cafe in the park	c80	355099	530030	울산 중구
+cafe infra	c80	553278	300562	서울 용산구
+cafe jass	c82	546554	302225	서울 서초구
+cafe kond	c92	555042	291096	서울 마포구
+cafe lark	c50	515801	307888	경기 오산
+cafe le muse	c90	558189	297167	서울 종로구
+cafe mate	c50	574219	305062	경기 의정부
+cafe meme	c50	430592	337382	대전 서구
+cafe milonga	c70	559533	296415	서울 종로구
+cafe mimi&juju 미미앤쥬쥬	c50	550612	302263	서울 강남구
+cafe miz	c50	398649	271236	전북 군산
+cafe modern B	c90	550036	309869	서울 송파구
+cafe moi	c50	314708	470286	경남 창원
+cafe momento	c70	564430	265144	경기 김포
+cafe momo	c70	559371	335030	경기 양평
+cafe mountain	c72	523482	307679	경기 용인
+cafe musto	c50	548046	299355	서울 서초구
+cafe naha	f70	555454	290377	서울 마포구
+cafe namoo	c70	546866	293870	서울 관악구
+cafe oct	c60	481009	310201	충남 천안
+cafe on	c7x	559247	301882	서울 성북구
+cafe page	c70	552279	280557	경기 부천
+cafe roca	f70	621103	449397	강원 고성
+cafe sobok	c70	467970	285036	충남 예산
+cafe stakke	c80	554052	306062	서울 성동구
+cafe stay	c70	551870	301298	서울 서초구
+cafe two shot	c60	555893	296394	서울 중구
+cafe uro	c90	549456	272513	인천 부평구
+cafe woody	c72	556278	296808	서울 서대문구
+cafe yoger presso	c50	564305	278936	경기 고양
+cafe 곁에	c80	155356	271314	제주
+cafe 고미	c60	307811	504589	부산 영도구
+cafe 골목길 다락방	c70	548279	294053	서울 관악구
+cafe 그리다	c70	549411	301821	서울 서초구
+cafe 길우	c60	432913	342382	대전 중구
+cafe 동인	c80	434152	338792	대전 서구
+cafe 드림	f50	620202	458472	강원 속초
+cafe 뜨을	c90	534740	311167	경기 성남
+cafe 루시아	c70	123503	236362	제주 서귀포
+cafe 마음&마음	c70	397065	295316	전북 익산
+cafe 미당	c70	546199	687821	경북 울릉
+cafe 바다가보인다	c50	140113	290395	제주 서귀포
+cafe 불레부	c70	558610	296938	서울 종로구
+cafe 아띠	c70	552663	272269	인천 계양구
+cafe 오가.다 이대역점	c60	555681	294669	서울 마포구
+cafe 퇴촌목수	c80	545793	333237	경기 광주
+cafe 해밀	c40	335407	534434	울산
+cafe 흄	c50	321720	467095	경남 창원
+cafe, yeou	c50	539628	291685	경기 안양
+cafe. 12pm	c50	565689	278668	경기 고양
+cafe. 동네	c70	550138	275262	경기 부천
+cafe.728	c70	552325	267072	인천 서구
+cafe.bejust	c80	552124	289037	서울 영등포구
+cafe.gosick	c50	540992	320341	경기 광주
+cafe.ground	c90	555955	283202	서울 강서구
+cafe.hyuil	c80	493036	369431	충북 음성
+cafe.hyun	c80	544842	269505	인천 남동구
+cafe.hyun	c80	547022	263410	인천 남동구
+cafe.inflow	f90	329269	288230	전남 담양
+cafe.iruna	c60	567040	273397	경기 고양
+cafe.jungdam	c60	533439	325407	경기 용인
+cafe.kkongnyang	c80	527998	344584	경기 이천
+cafe.kond	c82	555072	291342	서울 마포구
+cafe.midori	c80	313101	508677	부산 남구
+cafe.mienne	c60	540095	320267	경기 광주
+cafe.modeny	c80	586474	372952	강원 춘천
+cafe.o.o.d	f80	550129	275520	경기 부천
+cafe.p	c5x	385846	309259	전북 전주
+cafe.salem	c82	556284	319556	경기 하남
+cafe.salem	c82	556536	319111	경기 하남
+cafe.sokuri	c60	556114	280856	서울 강서구
+cafe.yebbn.haru	c70	320673	503228	부산 북구
+cafe.yeon	c90	565104	254148	경기 김포
+cafe.yohan	c60	315413	468500	경남 창원
+cafe3002	c70	315569	506466	부산 부산진구
+cafe42	c70	541295	309437	경기 성남
+cafe58.4	c80	559368	300114	서울 성북구
+cafeViA	c70	554234	312058	서울 강동구
+cafebtobc	c90	547816	304533	서울 서초구
+cafecapricho	c70	322272	502100	부산 북구
+cafedaily83	c70	528644	312202	경기 용인
+cafedrowsy	f80	552643	303675	서울 강남구
+cafeflowerdome	c80	363145	460473	서울 중구
+cafeglac	c50	554337	306409	서울 광진구
+cafeisthename	c80	315546	506609	부산 부산진구
+cafeok22	c50	463887	342220	충북 청주
+caferoad	c90	397867	439880	경북 칠곡
+cafesunil	f90	473538	410946	경북 문경
+cafeyatra	f80	551932	276701	경기 부천
+cafe아이누리	c80	553319	285944	서울 양천구
+cafe온기	c60	383602	462910	대구 수성구
+caffe La Vita	c50	539592	265183	인천 연수구
+caffe Pascucci	c70	559950	349410	경기 가평
+caffe Pascucci	c80	532103	283392	경기 안산
+caffe TIAMO	c50	292687	369933	전남 광양
+caffe bene	c50	293594	370045	전남 광양
+caffe bene	c50	340196	338914	전북 남원
+caffe bene	c50	385479	450988	대구 달서구
+caffe bene	c70	556295	294221	서울 서대문구
+caffe bene	c70	566969	274444	경기 고양
+caffe cammello	c70	556432	296385	서울 서대문구
+caffe noi	c50	309963	481623	경남 창원
+caffe pascucci	c50	395193	293954	전북 익산
+caffe pascucci	c60	350377	538227	울산 남구
+caffe pascucci	c70	556137	303893	서울 성동구
+caffe via	c70	308023	487931	부산 강서구
+caffe 띠아모	c60	538434	395218	강원 원주
+caffeol	c70	547626	304747	서울 강남구
+caffeponte	c80	523125	257120	경기 옹진
+caffeponte	c80	523572	253177	인천
+caffè Tiamo	c70	556427	296349	서울 서대문구
+caffé Da Oh	c70	558416	300255	서울 종로구
+caffé TIAMO	c50	151268	252213	제주 서귀포
+caffé TIAMO	c70	553124	284711	서울 강서구
+caffé Ti-amo	c70	556362	281025	서울 강서구
+caffé bene	c70	432739	342873	대전 중구
+caffé pascucci 양산서창점	c70	341263	516556	경남 양산
+café	c89	548796	300860	서울 서초구
+café DROPTOP	c70	554924	292076	서울 마포구
+café DROPTOP 주안	c50	546185	267906	인천 미추홀구
+café de AMAPOLA deli	f70	550834	303729	서울 강남구
+café de Comics	m70	555361	292218	서울 마포구
+café imt	c70	549602	302493	서울 서초구
+café madal	c72	550991	310873	서울 송파구
+cake drop 케이크드롭	c70	144787	230109	제주
+calf	f72	554207	301625	서울 성동구
+calf	f7x	553806	296529	서울 용산구
+california bakery & cafe	f62	436115	334410	대전 유성구
+call	c5x	462859	343291	충북 청주
+callmykitchen	f90	528500	301106	경기 수원
+calltomind	f80	545224	273441	인천 남동구
+camellia	h70	303834	367439	전남 광양
+cameo	f90	149876	252742	제주 성남
+caminar	f60	480761	315881	충남 천안
+cane	f60	541013	262565	인천 연수구
+canopy	f60	552704	303741	서울 강남구
+capella owner`s club	h80	551988	303011	서울 강남구
+caramello	c80	557449	312016	경기 구리
+carbo MAMA's	f70	547225	304108	서울 서초구
+carina	f70	545174	265616	인천 미추홀구
+casa	f80	355481	531841	울산 중구
+casa	f90	552229	291008	서울 영등포구
+casoen the cafe	c70	555490	281693	서울 강서구
+cave	f6x	527923	344173	경기 이천
+caviste	s70	550916	303410	서울 강남구
+coy café	c50	554792	303979	서울 성동구
+dasique cafe	c80	554361	305243	서울 성동구
+ddd cafe	c80	554136	305794	서울 성동구
+dear.moon cafe	c80	525175	340265	경기 이천
+decent study cafe & book 디센트 스터디카페	c50	386105	459943	대구 중구
+dipper caffetteria	f70	557902	297035	서울 종로구
+duda Cafe & Shop	c70	353873	531060	울산 남구
+eea cafe	f70	549435	295773	서울 동작구
+hillside cafe	c70	484499	316193	충남 천안
+illy CAFFÈ	c70	552019	292619	서울 영등포구
+illy CAFFÉ	c60	555994	280330	서울 강서구
+iyo cafe	c80	550256	266815	인천 서구
+jeffrey Cauendish st. london	c50	558033	300339	서울 종로구
+korean dessert cafe sulbing	f70	313450	509174	부산 남구
+le café dix	c40	554291	294831	서울 마포구
+lope cafe	c80	406970	538314	경북 포항
+lys cafe	c70	520230	305353	경기 화성
+magnolia design cafe	c70	553261	299061	서울 용산구
+manchenje 만천재 cafe	c80	554582	296870	서울 용산구
+million cat	h60	543080	310104	경기 성남
+ming cafe	c50	550044	270546	인천 부평구
+mtp cafe	c60	549519	345838	경기 양평
+omc cafe	c70	524436	296019	경기 수원
+ooffee cafe	c60	565363	307044	서울 노원구
+piccolo caffe	c70	555639	293858	서울 서대문구
+river side cafe	c70	553189	308604	서울 광진구
+slow cafe	c60	315487	506394	부산 부산진구
+slow cali	f70	550432	308881	서울 송파구
+slowind cafe	c80	318358	520536	부산 해운대구
+the caffe	c50	356695	534115	울산 중구
+the caffe	c70	540050	272514	인천 남동구
+the caffe	c80	323453	464205	경남 창원
+the caffè	c7x	553219	273429	인천 계양구
+u can do eat	c70	560545	296612	서울 종로구
+ufotable Cafe & マチ アソビ CAFE	c90	555346	292435	서울 마포구
+yido cafe	c80	547790	288726	서울 금천구
+สร้อย Cafe	c70	441218	442080	
+ᄉᄆᄋ Cafe	c80	557022	298531	서울 종로구
+南山纜車 Namsan Cable Car	s70	555700	298364	서울 중구
+가원 The cafe	c70	546722	243520	인천 중구
+개편한세상 Cafe	c70	150450	252666	제주 서귀포
+게스후 카페181 Guess Who Cafe181	c80	315074	511591	부산 수영구
+계원 pc cafe	c50	534470	296800	경기 의왕
+고래강정 CAFE 24시 영업	c70	262359	427244	경남 통영
+공유 Cafe	c70	557800	297044	서울 종로구
+광명동굴 Gwangmyeong Cave	s70	542680	286499	경기 광명
+구름나무콩 cafe	c70	552445	288453	서울 영등포구
+그라브 cafe grab	c80	555886	299989	서울 강남구
+그랜마캐비넷 Grandma Cabinet	c72	556325	299136	서울 중구
+그랜마캐비넷 Grandma Cabinet	c92	556585	299004	서울 중구
+그리너리케이브 Greenery Cave	m60	556722	292870	서울 서대문구
+그린나래 Coffee & Cafe	c70	259356	380063	전남 여수
+극장앞 Cafe	c90	547213	262977	인천 중구
+금동카스테라 KEUMDONG castella	c90	560141	340668	경기 양평
+기버 cafe Giver	c70	537227	294913	경기 안양
+기브앤케이크 give and cake	c60	381943	309821	전북 전주
+김밥천국 cafe	f70	551262	305148	서울 강남구
+김포 구래동 Cafe Tabi 일본식카페 & 키친	c80	564410	262544	경기 김포
+김포 구래동 Cafe Tabi 일본식카페 & 키친	c80	564411	267142	경기 김포
+까예169 Calle169	f60	557143	297633	서울 종로구
+깨 볶는 오후 본점	m90	587856	372137	강원 춘천
+꽃바람휴게소&cafe	c70	498267	297225	경기 평택
+꾸움 cafe gguum	c80	313876	291526	광주 남구
+꾼낚시카페 광명철산점	c70	547850	286401	서울 금천구
+꿈꾸는사진기-Dreamy Camera Cafe	c80	549120	348801	경기 양평
+낮달 Cafe & Pub	c60	322391	457301	경남 창원
+네스카페 CAFE NESCAFE 타임스퀘어교보점	f70	551721	290372	서울 영등포구
+노란비행기 Café	c70	322906	508938	부산 금정구
+노치 성수 CAFE noci	c80	554970	305423	서울 성동구
+다님길 Cafe&Craft Beer	f80	535129	394503	강원 원주
+다락 Pc Cafe -송탄	c80	506687	306052	경기 평택
+다릿거리,cafe	c70	293465	374671	전남 광양
+다시오다 cafe & stay	c90	528153	408501	강원 원주
+달자 cafe&pension	c90	148379	237980	제주
+담돈 삼겹김밥 & Cafe	f80	316108	516131	부산 해운대구
+대전대학교 The Cafe	c50	433518	346173	대전 동구
+더숲 Cafe	c70	582776	388370	강원 홍천
+데스티니 Pc Cafe	c70	331106	500901	경남 양산
+데이르카페 Dayre Cafe	c70	553041	290440	서울 영등포구
+도로시 Cafe Dorothy	c60	585668	278555	경기 파주
+동화마을 Cafe	f70	547841	262022	인천 중구
+떡안 Cake Studio	f50	317806	288683	광주 북구
+또 다른 여행 Book Cafe & Yoga Studio	c80	551483	301598	서울 강남구
+라 카시타 La Casita	f50	435141	338806	대전 서구
+라네이즈pc&cafe	c80	551196	284013	서울 양천구
+라비오캄 la vie au calme	m50	551483	301598	서울 강남구
+라이크잇 캔들 Like It Candle	m50	478203	245223	충남 서산
+런던다락 Cafe & Shop	c92	138776	222684	제주
+런던다락 Cafe & Shop	m72	139370	224023	제주
+로빈훗 Archery Cafe Robin Hood	s70	555886	299989	서울 중구
+로얄케익 Royal Cake	f70	552575	303779	서울 강남구
+로웰 PC Cafe 망우점	c80	559821	309676	서울 중랑구
+롤린우드 Rollinwood Bakeshop & Cafe	c90	552180	304284	서울 강남구
+롯데 시티호텔 제주C' Cafe	c60	149047	248659	제주 경산
+롯데호텔월드 도림 The Canton Table	f80	551153	310024	서울 송파구
+르배 베이커리 Cafe	f70	385328	462644	대구 수성구
+르카페 Le Cafe	f80	551494	301610	서울 강남구
+리코리카 Cafe RicoRica	c50	315075	511613	부산 수영구
+마노아 Cafe	c70	378989	310490	전북 전주
+마마스 김밥 CAFE	f70	620310	459072	강원 속초
+만월도 Guesthouse & Cafe	c90	596958	476035	강원 양양
+모티프제주 카페앤바 Motif Jeju Cafe & Bar	c90	128033	228511	제주 서귀포
+무무101 Moomoo101 Cafe & Bar	f80	543216	313463	경기 성남
+문카페 cafe Moon	c50	548053	298489	서울 서초구
+문화공간 W Caffe	c70	534833	311095	경기 성남
+뮤레르 Cafe	c70	557046	283437	서울 강서구
+미나토카페 Minato café	c80	556867	297203	서울 중구
+미시령 휴게소 Cafe Avenue	c50	620823	449538	강원 고성
+바람의언덕 live cafe	c70	537030	439300	강원 평창
+박선재골프아카데미 Park Cademy	s70	477790	301199	충남 아산
+백운호수 Cafe 모퉁이	c70	537746	299990	경기 의왕
+백팩커스 펍&카페 Backpackers Pub&Cafe	m90	274515	374313	전남 여수
+베네시안카페 Benesian Cafe	c70	541721	312650	경기 성남
+베이프캔디 Vape candy	m60	547544	314273	경기 성남
+보드카페클루 board game cafe clue	c80	558685	291651	서울 서대문구
+본죽 & 비빔밥 Cafe	f70	386356	469398	대구 동구
+본죽 & 비빔밥 Cafe	f70	519740	309802	경기 화성
+본죽 & 비빔밥 Cafe	f70	520080	311374	경기 화성
+본죽 & 비빔밥 Cafe	f70	556948	302640	서울 성동구
+본죽 & 비빔밥 Cafe 일산주엽점	f60	566898	276289	경기 고양
+본죽 & 비빔밥 cafe	f70	435238	337495	대전 서구
+본죽 비빔밥 Cafe	f70	555955	283691	서울 강서구
+본죽 비빔밥 Cafe	f70	556077	282920	서울 강서구
+본죽 비빔밥 Cafe	f70	563380	291824	서울 은평구
+본죽 비빔밥 cafe	f70	537679	311216	경기 성남
+본죽 비빔밥 cafe	f70	547647	304372	서울 서초구
+본죽 비빔밥 cafe	f70	547786	296275	서울 관악구
+본죽&비빔밥 Cafe	f60	556873	297876	서울 중구
+본죽&비빔밥 Cafe	f70	541224	312863	경기 성남
+본죽&비빔밥 Cafe	f70	549208	290852	서울 영등포구
+본죽&비빔밥 Cafe	f70	552999	292110	서울 영등포구
+본죽&비빔밥 Cafe	f70	555751	293711	서울 서대문구
+본죽&비빔밥 Cafe	m70	560453	314182	경기 구리
+본죽&비빔밥 cafe	f70	438581	337640	대전 유성구
+본죽&비빔밥 cafe	f70	530402	312426	경기 용인
+본죽&비빔밥 cafe	f70	555172	286568	서울 강서구
+본죽&비빔밥 cafe	f70	556332	297672	서울 중구
+봉담 Cafe DS	c60	519558	282136	경기 화성
+봉브라더스 cafe Bong Brothers	f80	550712	302644	서울 강남구
+부산수제어묵공장 Fish Cake Bakery	f60	309298	504281	부산 중구
+북동꽃길 Cafe	c50	325442	462669	경남 창원
+북카페 산책 Living Books Cafe	c80	555517	291966	서울 마포구
+브릿지 파노라마 Bridge Panorama Cafe&Pub	c80	556891	299097	서울 종로구
+비비아나 Cake	f70	315648	286316	광주 서구
+뽀프 Cafe POFF	c50	559258	305583	서울 동대문구
+사랑해 Kona Pub and Cafe	c50	555403	291432	서울 마포구
+사우다드 Cafe Saudade	c60	122579	225353	제주 서귀포
+사천 라온PC Cafe	c50	303765	404495	경남 사천
+삼덕동 Haneul cafe	c80	386090	460146	대구 대구
+상하 Cafe & Pub	c70	552925	291814	서울 영등포구
+서로히 Seorohi Roastery Cafe	f90	435081	338721	대전 서구
+서프홀릭 울산 & cafe파티웨이브	c80	338664	534687	울산 토지구
+서향가배 Book & Cafe	c90	556203	298154	서울 중구
+선물 Workroom&Cafe	c50	544490	313901	경기 성남
+설렘 cafe	c70	607481	328535	경기 포천
+설빙 Korean Desert Cafe	f50	498726	393591	충북 충주
+소올소올 Flower and Cafe	c70	550476	286371	서울 구로구
+송당나무 flower café	c40	147143	278424	제주
+송도스터디카페 위스터디카페 we study cafe	c60	530028	265039	인천 연수구
+송우 아이비스pc Cafe	c50	589490	320001	경기 포천
+수 cafe	c70	550773	305441	서울 강남구
+숲 Cafe	c70	567394	281918	경기 고양
+쉘브르카페 Cherbourg Cafe	c70	284992	437214	경남 통영
+시골라이프 Caddis	h50	607390	462099	강원 양양
+신탄진 Cafe.모드니	c80	444801	342880	대전 대덕구
+싼타게스트하우스&cafe싼타알베르게	c50	556722	434797	강원 평창
+안녕소호 Cafe & Pub	c50	556230	298270	서울 중구
+안산 꾼낚시카페	c60	531731	283537	경기 안산
+압구정 볶는 커피	c73	553401	300945	서울 용산구
+압구정 볶는커피	c84	551800	303639	서울 강남구
+앙금플라워 I cake U 아이케이크유 서울숲점	m80	554668	304708	서울 성동구
+애나의숲 브런치카페 AnnasSoup Brunch Cafe	f90	125005	256679	제주 서귀포
+앨리스케이커리 CAKERY & CAFE ALICE'S	f70	567040	278561	경기 고양
+양산 Lotte Castle	s50	339484	515687	경남 양산
+양키캔들 Yankee Candle	m50	549141	303053	서울 강남구
+에끌레브 ecleve flower cake	f80	433672	344820	대전 동구
+에쿵 egg kung bakery cafe	c50	548897	301356	서울 서초구
+엘리시아 Brunch cafe	c80	408970	443027	경북 구미
+여행카페 보야져스 Travel Cafe	c70	315224	286483	광주 서구
+연남동 23920 Cafe	c90	556374	292397	서울 마포구
+연리지 Cafe	c70	570923	251455	인천
+연신내 카페앤 & cafe ANNE	c90	561774	291893	서울 은평구
+영락교회 Cafe With	c50	556276	298898	서울 중구
+오로지, cafe oroge	c50	315470	291599	광주 북구
+오르페오 Cafe Orfeo	c70	437003	333927	대전 유성구
+오른손 푸드카페 Right hand Food Cafe	f90	547798	295850	서울 관악구
+오우너 Cafe Owner	c82	529879	304779	경기 수원
+오우너 Cafe Owner	c92	529669	304160	경기 수원
+왕십리역사 cafero	c50	556114	303670	서울 성동구
+우도 Cafe 노닐다	c90	149412	295107	제주 서귀포
+우리보리찰보리빵 & cafe	f90	402282	534063	경북 포항
+웅's cafe	c70	503099	331215	경기 안성
+월령 Cave	h70	137276	221930	제주
+위례성 Wirye Castle	s80	430981	290498	충남 부여
+유니정원 │ Cafe Yunigarden	c70	378417	532671	경북 경주
+윤영호 Bakery Cafe	c50	537963	466296	강원 정선
+이리카페 Yri Cafe	c80	554585	292158	서울 마포구
+이수보드게임카페 Isu Board Game Cafe	c40	556890	297701	서울 중구
+이스틀리 Easterly garden cafe	c90	145618	290816	제주 서귀포
+이프카페 If Cafe	c70	550004	303651	서울 강남구
+인도 코끼리 Cafe	c50	318970	362332	경남 하동
+인마치 cafe In March	c90	306939	375076	경남 광양
+인천공항 Food Capital	f70	545134	245203	인천 중구
+인트로아 Inteu Roa Gallery Cafe	c70	526278	308727	경기 수원
+일주일 Cafe	c60	314641	511465	부산 수영구
+잔잔잔 Cafe	c80	314985	290424	광주 동구
+정담 Cafe	c60	556584	297276	서울 중구
+정짓간	f70	311608	503905	부산 동구
+제2롯데월드 Guylian Cafe	c70	551312	310318	서울 송파구
+제주도 Cafe Burano	c70	150840	247071	제주 여수
+제주동백공방 Jeju camellia	m50	150452	254024	제주 서귀포
+주사위 보드카페 Board Cafe	c70	552610	303825	서울 강남구
+즐거운 협동조합 Cafe J	c50	534977	394976	강원 원주
+지금이순간 Cafe&Villa	c90	146048	231101	제주
+청년샐러드 Cafe&Pub	c70	363145	460473	서울 중구
+청주 리비에라메종 & Rm Cafe	c80	463383	343464	충북 청주
+카노푸스 Canopus Hanok GuestHouse	h90	124274	241947	제주 서귀포
+카리스 카페 Caris Cafe	c50	500390	293134	경기 평택
+카미나르 Caminar332	f60	460016	344131	충북 청주
+카페 게더 Caffe Gather	c90	557061	297240	서울 종로구
+카페 남문동 Caffe Nammundong	c80	574465	488078	강원 강릉
+카페 누 대구 cafe noo in daegu	c90	386918	458677	대구 중구
+카페 누 서촌 cafe noo in seochon	f70	558114	297039	서울 종로구
+카페 더웜스 Cafe The Warmth	c80	564477	287563	경기 고양
+카페 데님우드 Cafe Denim Wood	c60	566269	337047	경기 남양주
+카페 데이원 Ausrtalian Style Cafe	f70	538817	312324	경기 성남
+카페 드 나탈리 Cafe De Natalie	c70	564213	279194	경기 고양
+카페 레쉬 Cafe Leshy	c70	440691	415058	경북 상주
+카페 메이드 Café MADE	c80	556904	300765	서울 종로구
+카페 모로뷰 cafe more of You	c80	262786	276160	서울 중구
+카페 모요 cafe moyo	c80	587050	372295	강원 춘천
+카페 바움 cafe baum	c50	589490	320001	경기 포천
+카페 밸리, Cafe Valley	c50	546059	271816	인천 남동구
+카페 벨에포크 café Belle Époque	c70	125410	256001	제주 서귀포
+카페 빈둥 cafe.bd	c70	562234	306115	서울 노원구
+카페 사근 Cafe Sageun	f40	556080	304668	서울 성동구
+카페 스탠포드 Cafe Stanford	f70	558270	288688	서울 마포구
+카페 아비앙또 도림점 cafe a bientot2	c70	542497	272875	인천 남동구
+카페 에쇼페, Cafe Echauffé	c70	551483	301598	서울 강남구
+카페 에쇼페, Cafe Echauffé	c70	556227	299777	서울 중구
+카페 오디너리 cafe Ohdinary	c80	550807	273061	인천 부평구
+카페 오쿠앙 cafe au coin	c90	525969	296417	경기 수원
+카페 온당, Cafe Ondang	c90	401703	497454	경북 영천
+카페 요호 cafe yoho	c90	555507	291569	서울 마포구
+카페 울티모 Cafe Ultimo	c80	556674	317708	경기 하남
+카페 제주미작 Cafe jejumijak	c90	478204	312533	충남 천안
+카페 카사-cafe casa	c70	547056	262549	인천 중구
+카페 톨칸이 CafeTolcani	c80	149424	295523	제주 서귀포
+카페 파스쿠치 Caffe Pascucci	c50	476115	296671	충남 아산
+카페 프롬나드 Cafe Promenade	c70	564671	292769	서울 은평구
+카페 화요일, CAFE Hwayoil	c70	557626	300398	서울 종로구
+카페, 담 cafe dam	f80	541916	268111	인천 연수구
+카페21앤비어 Cafe21&beer	c70	124958	233364	제주 서귀포
+카페공캠 ㅣ Cafe GongCam	c80	555677	291402	서울 마포구
+카페나무 cafenamoo;	c90	536015	311421	경기 성남
+카페나예 CafeNaye	c80	316682	503910	부산 부산진구
+카페는 Cafeis	c50	519848	311102	경기 화성
+카페다원 Cafe Dawon	c80	514618	358473	경기 이천
+카페도화 연무대점 Cafe Dohwa Yeonmudae	c90	528782	302367	경기 수원
+카페드레브 Cafedereve	c60	526292	303524	경기 수원
+카페드롭탑 Café Droptop	c50	309934	502796	부산 중구
+카페드셀린, cafe De Celine	c60	549222	256828	인천 중구
+카페라녹 Cafe Ranok	c50	150454	254028	제주 서귀포
+카페라라 Café RaRa	c80	387030	459100	대구 수성구
+카페라라 Café RaRa	c80	391147	464011	대구 동구
+카페라파즈 Cafe Lapaz	c90	529407	305576	경기 수원
+카페루크마리 Cafe Lukemari	f60	149744	252741	제주 성남
+카페뤽상부르 cafe Luxembourg	c80	561754	291860	서울 은평구
+카페머그 Cafe mug	c50	387009	459937	대구 중구
+카페메리골드 cafe marigold	c80	554774	267213	인천 서구
+카페모녹 Café Monok	f70	310346	502579	부산 중구
+카페모모, café MoMo	c50	332220	426200	경남 의령
+카페문,여수카페문,cafemoon,소호동카페	m70	273487	373495	전남 여수
+카페뮤지엄 Cafe Museum	c90	572131	269320	경기 파주
+카페밀루이 Cafe Miluji	c90	541745	327531	경기 광주
+카페빵조각 Cafe un pezzo di pane	f80	539349	263260	인천 연수구
+카페성수 Cafe Seong Su	c90	554754	304239	서울 성동구
+카페센트로 cafe centro	c70	587703	374757	강원 춘천
+카페스테이연희 Cafestay Yeonhui	c60	557427	292596	서울 서대문구
+카페아모렘 Cafe Amorem	c90	554272	306505	서울 성동구
+카페앙그랑 Cafe En Grains	c90	528891	304547	경기 수원
+카페엘리 café alley	c80	480640	315199	충남 천안
+카페엘몬드 CAFE Elmond	c60	353934	532473	울산 남구
+카페요 cafeyo	c50	550555	308672	서울 송파구
+카페요 cafeyo	c50	551483	301598	서울 강남구
+카페원모어 cafe one more	c70	528542	301021	경기 수원
+카페자우 Cafezal	c70	315172	505952	부산 부산진구
+카페자인 Cafe Zain 경산	c60	381524	482657	경북 경산
+카페커먼 Cafe Common	c80	410824	442323	경북 구미
+카페쿠모 Cafe KUMO	c50	549442	249832	인천 중구
+카페포모사 Cafe Formosa	c70	357800	524136	울산 중구
+카페프릭스 Cafe Prix	c70	506016	307181	경기 평택
+카펫 용산 Capet Yongsan	c90	552396	296422	서울 용산구
+카푸치노 CAPPUCCINO Cafe	c70	313486	510053	부산 남구
+캐롤스 Carol's	f90	551317	310389	서울 송파구
+캐피 CAPPY	c80	554648	294296	서울 마포구
+캔틴 모란 Canteen Moran	f50	543118	313025	경기 성남
+캠든파크 Camden Park	f70	554194	305600	서울 성동구
+캠프마켓 Camp Market	s70	547022	263410	인천 중구
+커피 볶는집 시다모	c73	554439	293572	서울 마포구
+커피린 Roastery Cafe	c90	559914	291756	서울 은평구
+커피볶는 집 Juni Cafe	c70	549029	301965	서울 서초구
+컴온캐주얼펍 comm. on casualpub	f60	548882	296081	서울 관악구
+켈리드 Callide	c60	320668	286480	광주 북구
+클린컵 cafe	c80	553143	308478	서울 광진구
+태도 Cafe&wine	s70	148235	249474	제주 청주
+토끼문 Cafe	c50	155594	279559	제주
+트래블카페 샬레 Travel Cafe Chalet	c80	555681	292423	서울 마포구
+파도림 전포점 Padolim Casual Restaurant	f80	315608	506617	부산 부산진구
+파스쿠치 Caffe Pascucci	c70	531105	260599	경기 안산
+팔당옥상 cafe&루프탑 포장마차	f50	555231	323927	경기 남양주
+팝콘PC cafe 원주점	c80	534501	392973	강원 원주
+풍경 Cafe	c90	538466	283420	경기 시흥
+프리파라 Kids Cafe	c60	533299	309370	경기 용인
+플럼피 Plumpy Cafe and Bar	f70	317793	507848	부산 해운대구
+플레이버스 Flavours Cafe	f90	565777	466941	강원 평창
+피쉬방 실내낚시카페 Fish bang Fishing Cafe	c60	519745	282999	경기 화성
+하늘정원 Cafe	c80	561178	467205	강원 평창
+한국의료재단 Cafeteria	f50	552505	292438	서울 영등포구
+한주하의 커피 볶는 집	c80	549127	292416	서울 동작구
+행궁동 사르르 Cafe Sarr	c90	528501	301102	경기 수원
+행복마루 Cafe	c70	556301	283567	서울 강서구
+행원 펜션 & Cafe	c60	341560	387299	경남 산청
+향기가득 Cafe Chon	c70	532191	309719	경기 용인
+호미카페 Cafehomi	c70	513168	331092	경기 용인
+호세 cafe	c70	285440	443301	경남 통영
+홍대 보노보카페 bonobo cafe	c70	303145	306908	서울 중구
+횡성군 캠핑장 Campick	h70	549180	398499	강원 횡성
+훈혁 Casual Restaurant	f80	315615	505993	부산 부산진구
+흔치않은 cafe community	c70	564033	329542	경기 남양주
+희동이네 커피집 cafe	c50	562034	307758	서울 노원구

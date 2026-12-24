@@ -1,0 +1,441 @@
+129 Ramen House	f70	555546	301071	서울 중구
+566 Ramen	f90	556059	292088	서울 마포구
+Agu Ramen Bistro	f70	555628	292648	서울 마포구
+Airport Express Railroad	t70	555656	262466	인천 서구
+Akari Ramen 아카리라멘	f70	554004	289543	서울 마포구
+Aori Ramen	f60	130491	231622	제주 서귀포
+Aori Ramen	f80	499251	308795	경기 평택
+Aori Ramen Gwanghwamun	f70	556990	298745	서울 중구
+Asan Rail Bike Course	s90	476082	286739	충남 아산
+BRONZE RAIN	c70	556568	296587	서울 서대문구
+Bart Rice Racing Stables	f50	315669	487595	부산 강서구
+Baskin Rabbins	f70	309691	490691	부산 강서구
+Black Ranch	f50	124284	245541	제주 서귀포
+Bukhangang Railway Bridge	s70	555087	331677	경기 양평
+Bun Cha Ra Boom	f42	549201	303181	서울 강남구
+Bun Cha Ra Boom	f72	539258	311208	경기 성남
+Bun Cha Ra Boom	f72	550036	302490	서울 서초구
+Bun Cha Ra Boom	f82	536738	310781	경기 성남
+Cafe Rabbit	c70	315856	517297	부산 해운대구
+Cafe Racer	c90	558173	298464	서울 종로구
+Cafe RainCouver	c80	497350	392435	충북 충주
+Cafe Raon	c70	445963	327631	세종
+Cafe rapha	c50	527200	343501	경기 이천
+Cafe 홍시궁 본점	c80	382038	313827	전북 전주
+Café 홍시궁 창덕궁점	c90	557915	298925	서울 종로구
+Dabok Red Crab Ramen	f70	620495	459026	강원 속초
+Daddy Ray 아빠레이	f70	550264	272216	인천 부평구
+Daegu Shooting Range	s80	391192	452319	대구 북구
+Dangsan Railway Bridge	s90	554112	290805	서울 마포구
+Dirty Rabbit 더티래빗 광교점	f70	528672	306267	경기 수원
+Dokyo Ramen	f60	565458	277267	경기 고양
+Flower cafe raina	c60	289085	463605	경남 거제
+GUNPO Rainbow CAFE 다문화 카페 레인보우 군포	c60	536170	293501	경기 군포
+Gallery RAHAN	s50	555468	293356	서울 마포구
+Gangchon Rail Bike Park	s70	556188	292351	서울 마포구
+Gangchon Rail Park	s80	582276	366214	강원 춘천
+Gangchon Railpark	s70	563040	304926	서울 강북구
+Gentle Rain	c60	565181	269460	경기 김포
+Gordon Ramsay Burger	f90	551317	310159	서울 송파구
+Gun Range	s60	315315	505778	부산 부산진구
+HALAL RAMADA	f70	541675	265062	인천 연수구
+Hakoya Ramen	f90	539015	264723	인천 연수구
+Hatanaka Ramen	f60	148540	240810	제주
+Hiyori Ramen	f70	554964	297591	서울 용산구
+Honda Ramen	f60	548168	295251	서울 관악구
+Hongdae Ramen Salt Noodle Lab	f70	555018	292192	서울 마포구
+Hotel Rang	h80	579999	491305	강원 강릉
+Hotel Raum	h70	294145	350821	전남 순천
+Hujin Raw Fish Center	f70	613318	462214	강원 양양
+In the Rain	f90	432756	342605	대전 중구
+JK Ramada encore jeju	h90	149213	249052	제주 가시버
+Jaeseong raw fish restaurant	f70	299067	391258	경남 하동
+Japanese Ramen Kwanghoon	f90	508035	305318	경기 평택
+Jinsei Ramen	f70	556309	292602	서울 마포구
+Jon Ramen	f90	556294	299904	서울 중구
+KSB Rodriguez Range	f70	602290	321295	경기 포천
+Kbk 특허법률사무소	m80	551152	307972	서울 송파구
+Koi Ramen	f70	521055	309057	경기 화성
+LF RAUM	m70	551483	301598	서울 강남구
+Le Rayon Vert	c80	556188	299231	서울 중구
+Machi Rabbit Salad	f70	549684	303001	서울 강남구
+Magok Railway Bridge	s60	558095	283986	서울 강서구
+Mango Ray Philippines Dessert Cafe	c70	143659	292072	제주 서귀포
+Matsue Ramen & Izakaya	f50	555239	291194	서울 마포구
+Menchuru Ramen	f50	556343	299166	서울 중구
+Menu by Gordon Ramsay Busan	f70	316879	513001	부산 해운대구
+Menu by Gordon Ramsay Incheon	f70	544251	270171	인천 남동구
+Menyago Ramen	f70	496387	306443	경기 평택
+Mouse Rabbit Coffee	c70	554194	307098	서울 광진구
+New Rasung Tourist Hotel	h90	530212	286369	경기 안산
+Nin-nin Ramen House	f70	555515	292329	서울 마포구
+OVER THE RAINBOW	c70	309891	503355	부산 중구
+R'Avenue	c9x	552618	303954	서울 강남구
+RA Hotel	h7x	148199	250512	제주 청주
+RAAT	s60	554170	297008	서울 용산구
+RACHA	f50	280061	242220	전남 목포
+RADIO BAY	f90	539757	311069	경기 성남
+RADORI MARATANG	f70	520719	306576	경기 화성
+RAFFINE	h50	554738	291401	서울 마포구
+RAIM	s70	565540	304981	서울 도봉구
+RAKU	f70	552597	303903	서울 강남구
+RAMADA PyengTaek	h70	497677	284274	경기 평택
+RAMBLER	c70	537446	314555	경기 성남
+RAMKID	c70	432644	341872	대전 중구
+RAMURAMU	f50	575937	492022	강원 강릉
+RANDY'S DONUTS	f70	551929	302404	서울 강남구
+RAON	c60	549784	291725	서울 동작구
+RAON	f80	556174	298714	서울 중구
+RAPL	f72	550524	300408	서울 서초구
+RAUM EAST	m80	552824	303406	서울 강남구
+RAWR	f60	528186	344543	경기 이천
+Ra	c50	567603	281393	경기 고양
+Raah	f70	556855	293076	서울 서대문구
+Rabanne Makeup	m50	551483	301598	서울 강남구
+Rabbit Hall	f70	555663	290467	서울 마포구
+Rabbit Hole Burger Company	f90	554612	307652	서울 광진구
+Rabbit Table	f60	324237	468774	경남 창원
+Rabbithole Arcade Pub	f90	554177	298717	서울 용산구
+Rabia	h80	124904	250288	제주 서귀포
+Rable candle	m60	534706	268879	경기 시흥
+Racement	m60	316114	515954	부산 해운대구
+Rachel's Kitchen	f70	547726	295425	서울 관악구
+Racinée	f80	551806	304344	서울 강남구
+Racoco	c70	313911	289443	광주 남구
+Radar	c8x	554361	305402	서울 성동구
+Radiant	c70	555705	308211	서울 광진구
+Radical Brewing Club	c80	558803	303497	서울 성북구
+Radical Storage	s80	549825	302666	서울 강남구
+Radical Storage	s80	555742	298473	서울 중구
+Radio Bay	f60	543731	245782	인천 중구
+Radio Kitchen	f80	555283	292188	서울 마포구
+Radio M	c90	557995	298117	서울 종로구
+Raemian Caelitus	s90	551702	297995	서울 용산구
+Raemian Firstige Apartments	s70	550279	300294	서울 서초구
+Raffine Flower	m50	556813	297929	서울 중구
+Rafre Fruit	f70	558080	296795	서울 종로구
+Raga Indian Restaurant and Bar	f90	383848	470963	대구 수성구
+Ragen Coffee	c70	551039	303588	서울 강남구
+Ragu	f90	554214	298749	서울 용산구
+Ragu	f90	588236	305308	경기 동두천
+Raguragu	f60	555987	320056	경기 하남
+Rail Park	s82	581668	371272	강원 춘천
+Rain Drop	c80	559080	301915	서울 성북구
+Rain Report	c70	557347	299018	서울 종로구
+Raina Fleur	m70	548262	300720	서울 서초구
+Rainbow Cube	s60	554475	291307	서울 마포구
+Rainbow Fish	c60	572082	304771	경기 의정부
+Rainbow Hotel	h82	554140	297212	서울 용산구
+Rainbow Hotel Myeongdong	h90	556247	299212	서울 중구
+Rainbow Pocha	f70	556674	300659	서울 중구
+Raindrop	c80	318869	411590	경남 진주
+Rainy Day	c60	554443	314041	서울 강동구
+Rainy Monday	c70	539088	308079	경기 성남
+Raise Up Coffee Lab	c50	149421	244652	제주
+RaiseYourFinger	f70	551345	289497	서울 영등포구
+Raison D'etre	m70	550424	300436	서울 서초구
+Raison D’etre	f70	557049	297895	서울 종로구
+Raison D’être	f70	558038	296877	서울 종로구
+Raison d’Etre	f70	553730	300130	서울 용산구
+Raj Indian Restaurant	f80	543914	246267	인천 중구
+Raj Indian Restaurant 전남대점	f70	317498	291322	광주 북구
+Raj indian resturent라즈인도요리	f80	549251	249221	인천 중구
+Rajim Coffee Area	f60	322777	489587	경남 김해
+Rajmahal Indian Restaurant	f90	148823	249023	제주 청주
+Rak'n Wok	f80	552780	287165	서울 양천구
+Rak'n Wok	f90	531432	307938	경기 용인
+Rak'n Wok	f90	540119	310862	경기 성남
+Rak'n Wok 락앤웍 서초점	f70	548594	303037	서울 서초구
+Rakkojae Seoul Main Hanok	h90	558026	298598	서울 종로구
+Raks Thai	f90	532966	279211	경기 안산
+Raku	f90	543736	245628	인천 중구
+Raku Ramen	f60	499210	311301	경기 평택
+Raku211	f60	547022	263410	인천 연수구
+Rakungpu	f70	388543	460990	대구 북구
+Ralph Lauren Holiday Experience	m70	554424	305813	서울 성동구
+Ralph's Coffee	c70	551987	302309	서울 강남구
+Ralph’s Coffee	c70	552618	292781	서울 영등포구
+Ram Page	s70	319687	521491	부산 해운대구
+Rama & Bavana	f80	315977	516129	부산 해운대구
+Rama And Babana	f70	382592	461926	대구 수성구
+Ramada Deli	h70	151903	251829	제주 서귀포
+Ramada Encore Seoul Dongdaemun	h70	557645	302597	서울 동대문구
+Ramada Hotel & Suites	h70	556045	297195	서울 중구
+Ramada Hotel Gangwon Sokcho	h70	617414	461030	강원 속초
+Ramada Hotel&Suites Pyeongchang	h90	565997	471812	강원 평창
+Ramada Incheon Hotel	h80	540022	273527	인천 남동구
+Ramada Jejucity	h90	149357	253437	제주 성남
+Ramada Plaza Gwangju	h90	315200	285053	광주 서구
+Ramada Plaza by Wyndham Suwon	h90	527752	303248	경기 수원
+Ramada Seoul Dongdaemun	h90	556595	300269	서울 중구
+Ramada Seoul Jong-no	h60	557183	299810	서울 종로구
+Ramada by Wyndham Daejeon	h50	435306	334464	대전 유성구
+Ramada by Wyndham Dongtan	h90	520583	307468	경기 화성
+Ramada by Wyndham Seoul Sindorim	h90	550644	288533	서울 구로구
+Ramada by Wyndham Yongin	h90	528654	321668	경기 용인
+Ramen Truck	f70	556505	307047	서울 동대문구
+Ramen Truck Lab	f80	554748	292261	서울 마포구
+Ramen at the End of the Universe	f70	555152	291523	서울 마포구
+Ramen is Life	f50	552830	312307	서울 강동구
+Ramenya	f80	315689	506116	부산 부산진구
+Rami Brewing	f80	316849	459664	경남 창원
+Ramos Burger	f90	587180	370800	강원 춘천
+Ramsey	f70	315709	512112	부산 수영구
+Ramu Poolvilla Resort	h80	595467	347846	경기 가평
+Ran Chanthaburi ร้านจันทบุรี	f80	553090	312446	서울 송파구
+Randolph Beer	f40	556811	282655	서울 강서구
+Randy's Donuts	f90	146120	231166	제주
+Randy's Donuts	f90	556203	292420	서울 마포구
+Randy’s Donuts	f70	557722	298583	서울 종로구
+Rang Bagel	f70	553925	304815	서울 성동구
+Rang.ddd	c80	573499	275236	경기 파주
+Rani House	h90	545379	310128	서울 수정구
+Ranjuku	f90	551114	305563	서울 강남구
+Ranka House Pub and Bar	f80	556960	298679	서울 중구
+Raon Coffee	c80	556125	304070	서울 성동구
+Raon Coffee and Dessert	c80	544498	270389	인천 남동구
+Raon Stay in Perla Hotel Classic	h80	317808	413957	경남 진주
+Rapport	f90	320632	508044	부산 동래구
+Rapsody In Blue	c80	384005	528950	경북 경주
+Rara Cost	f50	579462	307928	경기 양주
+Rara Cost	f60	125353	256167	제주 서귀포
+Rara Cost	f60	386425	312763	전북 전주
+Rara Cost	f70	572811	273528	경기 파주
+Rara Cost	f80	356744	285138	전북 정읍
+Rara Cost	f80	564592	267033	경기 김포
+Rara Cost	f90	539760	272752	인천 남동구
+Rara Cost	f90	554070	283758	서울 강서구
+Raracost	f70	399035	439963	경북 칠곡
+Raracost	f80	383969	470770	대구 수성구
+Raracost	f80	411213	433738	경북 구미
+Raracost	f80	547552	286758	서울 금천구
+Raracost Dongtan	f60	519306	307323	경기 화성
+Raracost Pasta & Pizza	f70	315457	506211	부산 부산진구
+Raracost Songtan	f70	506720	306368	경기 평택
+Rare 333	f80	314818	511416	부산 수영구
+Rare Groove	c90	551512	291730	서울 영등포구
+Rarenote Coffee Store	c70	439387	340579	대전 유성구
+Rareté	c50	548103	303981	서울 서초구
+Rarocoffee	c70	315428	506576	부산 부산진구
+Rasung Tourist Hotel	h50	532696	280128	경기 안산
+Rat A Tat, 렛어텟	f60	315363	506414	부산 부산진구
+Ratatouille	f50	554365	297096	서울 용산구
+Ratrom 북창동 몰타르	f90	556266	297892	서울 중구
+Rau Rau	f80	552200	304140	서울 강남구
+Raum	f72	387226	460877	대구 중구
+Raum 169 Hotel	h70	555799	297516	서울 중구
+Raumkunst	f70	386807	459679	대구 중구
+Rave Espresso Bar	c90	556066	290647	서울 마포구
+Ravello	f70	547291	314222	경기 성남
+Ravik	c70	564943	265990	경기 김포
+Raw	f72	387306	462840	대구 동구
+Raw & Sweet Bakery Cafe	c70	316421	515768	부산 해운대구
+Raw Coffee Stand	c70	556635	298871	서울 중구
+Raw Coffee Stand	c73	555087	305026	서울 성동구
+Raw Coffee Stand	c93	554104	305953	서울 성동구
+Raw Coffee Stand	c93	554714	304663	서울 성동구
+Raw and Sweet Coffee	c80	316423	515766	부산 해운대구
+Rawers	f90	544375	270412	인천 남동구
+Rawstone Coffee	c70	481677	310854	충남 천안
+Rawstone Coffee Club	c70	475745	315743	충남 천안
+Rawstuff Coffee	c90	385979	463429	대구 수성구
+Ray Kitchen	f70	555293	290621	서울 마포구
+Rayc	f80	556922	292992	서울 마포구
+Roastery Ragon	c70	556019	283028	서울 강서구
+Roji Ramen Stand	f80	310194	503143	부산 중구
+Saga Ramen	f90	549858	302618	서울 강남구
+Seoul Airport Railroad	t70	544756	245069	인천 중구
+Seoul Racecourse	s72	544632	301348	경기 과천
+Seoul Racecourse Park Station	t70	544397	300790	경기 과천
+Simya Ramen	f70	384212	520771	경북 경주
+Sky Rabbit Coffee and Desert	c90	555477	292236	서울 마포구
+Slow&Raw	f70	550073	304041	서울 강남구
+Space Rad	f60	552143	304828	서울 강남구
+Space Rasa	c70	554878	302644	서울 성동구
+Srt지제역 수도권고속철도 Express Rail Way	t80	501863	306988	경기 평택
+Steak Rave	f80	574176	305005	경기 의정부
+Taeduk Radio Astronomy Observatory	s70	439758	337509	대전 유성구
+The Ramen War	f70	550834	306005	서울 강남구
+The Ramen War	f70	552560	292820	서울 영등포구
+The Ranch Brewing	f90	431163	335831	대전 서구
+The Ranch Brewing Euljiro	f70	556569	299123	서울 중구
+The Ranch Pub	f90	436268	335230	대전 유성구
+The Raw By Twins	f60	555174	290794	서울 마포구
+The Raw Coffee Atelier	c70	555375	290437	서울 마포구
+Twin Rabbit Guesthouse	h90	556061	292256	서울 마포구
+Ultra Ramen	f80	550784	302436	서울 강남구
+Umeshin Ramen	f80	556347	298280	서울 중구
+Urban Rabbit	c80	550244	302728	서울 강남구
+Vịt Quay Xiem Rau	f50	550064	266980	인천 서구
+West Raven Hotel Oido	h60	534782	269292	경기 시흥
+White Rabbit	m40	320796	457981	경남 창원
+White Rabbit Tap House	f90	553914	298734	서울 용산구
+Zetta Ramen Seomyeon	f70	315543	506013	부산 부산진구
+r. about	c70	551977	302375	서울 강남구
+rAW rAW studio store	m70	549453	306660	서울 강남구
+rac	c50	301883	278612	전남 나주
+rachelskitchen	f70	621941	459325	강원 속초
+rachelskitchen	f90	524461	305823	경기 수원
+rainbow	c72	554051	294855	서울 마포구
+ramenyasan	f60	386906	459997	대구 중구
+rangz	f80	350876	523693	울산
+raonsoom	c50	561613	334390	경기 양평
+rara cost	f50	513963	421165	충북 제천
+rara cost	f80	589273	305393	경기 동두천
+raracost	f70	563180	283034	경기 고양
+raracost	f72	519315	307297	경기 화성
+raracost	f80	394521	268639	전북 군산
+raracost pasta & pizza	f50	351904	524101	울산
+raum	m7x	130664	231715	제주 서귀포
+the Rad.coffee	c80	520831	309385	경기 화성
+金裕貞站 Railpark	s82	581870	370704	강원 춘천
+가섭산 봉수대	s70	496671	370560	충주
+가평레일바이크 Gapyeong Rail Bike	s70	582890	351594	경기 가평
+가평역 Rail Park	s90	582890	351582	경기 가평
+간비오산 봉수대	s60	316619	515095	부산 해운대구
+강원도 봉수대 해수욕장	s72	633880	451649	강원 고성
+강원도 봉수대 해수욕장	s82	632461	452674	강원 고성
+경강역 Rail Park	s70	584285	355072	강원 춘천
+경복궁 녹번점	f60	560199	292750	서울 은평구
+고성 봉수대오토캠핑장 해변	s70	632063	452799	강원 고성
+광선집	f70	528480	306375	경기 수원
+광선집	f70	556290	283910	서울 강서구
+구봉산 봉수대	s70	312568	502428	부산 서구
+녹번동꼼장어	f70	560160	292960	서울 은평구
+녹번서근린공원	s90	560400	292862	서울 은평구
+녹번역	t92	560101	293524	서울 은평구
+녹번역e편한세상캐슬	s80	559928	293205	서울 은평구
+누룽지통닭 뚝섬유원지점	f80	553228	306678	서울 광진구
+다섯번째 '식구' ; #Pastagram	f50	433898	344958	대전 동구
+담꾹 녹번점	f70	560132	293217	서울 은평구
+당마루 물꽃 승마마을 오토캠핑장	h60	497407	251990	당진
+대소산 봉수대	s60	451661	543159	경북 영덕
+덕다이브	f80	556198	292543	서울 마포구
+덕실대봉농원	m60	329452	424992	
+돌깨마을 맷돌순두부 뚝섬점	f80	553266	306780	서울 광진구
+드림파크 승마장	s80	557848	264941	인천 서구
+딩호양육관	f50	556193	297784	서울 중구
+뚜레쥬르 뚝섬역점	f50	554736	304873	서울 성동구
+뚝섬	f60	317124	281094	광주 광산구
+뚝섬 4대강 인증센타	s60	553115	306484	서울 광진구
+뚝섬 유원지 한강공원	s60	556686	299307	서울 중구
+뚝섬 유원지 한강공원	s60	560345	301681	서울 성북구
+뚝섬 한강 공원	s90	552936	306995	서울 강남구
+뚝섬냉삼	f70	518445	310368	경기 화성
+뚝섬로462	c70	553689	306177	서울 성동구
+뚝섬미술관	s90	554714	304851	서울 성동구
+뚝섬역	t96	554722	304749	서울 성동구
+뚝섬오징어	f70	565281	305036	서울 노원구
+뚝섬유수지체육공원	s60	554980	303966	서울 성동구
+뚝섬유원지	s86	552806	307057	서울 광진구
+뚝섬유원지 아리랑호	s52	552960	306570	서울 강남구
+뚝섬유원지 아리랑호	s52	553649	306770	서울 광진구
+뚝섬유원지 잔디밭	s60	553100	306381	서울 광진구
+뚝섬유원지 청담대교 북단 아래 쉼터	s50	552938	306611	서울 강남구
+뚝섬유원지 축구장	s50	552837	307667	서울 광진구
+뚝섬전망대	s80	553780	304166	서울 성동구
+뚝섬정지	f50	554422	304923	서울 성동구
+라우베제 Rauw Beige	m50	555483	291404	서울 마포구
+라움 -RAUM	m90	552784	303358	서울 강남구
+랑잠	f80	383283	461050	대구 수성구
+레일사이드 Bar Railside	f90	318001	519901	부산 해운대구
+로앤쿡드 Raw and Cooked	f80	556217	291857	서울 마포구
+로우엄버 rawumber	c60	555457	290610	서울 마포구
+로우파이테이블 Rawpie table	f62	556890	297701	서울 중구
+로우파이테이블 Rawpie table	f72	559488	294177	서울 서대문구
+로우파이테이블 Rawpie table	f73	558053	296762	서울 종로구
+맨윗집	f70	559695	328013	경기 남양주
+몽테뉴	c90	341630	387703	경남 산청
+몽테드	c90	528488	301318	경기 수원
+무지개길 Rainbow Path, 국립극장	s50	555302	300279	서울 중구
+미륵산 봉수대	s80	281058	441621	경남 통영
+봉수골식당	f70	282470	441560	경남 통영
+봉수낙지	f80	383663	458192	대구 남구
+봉수니언니 펜션	h70	547261	515673	강원 삼척
+봉수대공원	s72	560302	309137	서울 중랑구
+봉수대공원	s92	560695	309132	서울 중랑구
+봉수대오토캠핑장	h62	632335	452665	강원 고성
+봉수대해변	s80	632317	452712	강원 고성
+봉수비어 방학점	f60	566905	303406	서울 도봉구
+봉수산	f70	309306	490820	부산 강서구
+봉수산	s53	459638	277029	
+봉수산자연휴양림	h70	459973	278210	충남 예산
+봉수산휴양림	h90	459742	278246	충남 예산
+봉수아피자	f70	122547	225229	제주 서귀포
+봉수육	f70	522094	294577	경기 화성
+봉수육	m70	525400	310892	경기 용인
+봉제산 봉수대	s80	554500	285934	서울 강서구
+부산 경치의 일번지 황령산 봉수대	s60	317669	508556	부산 부산진구
+뷰 제주하늘 승마장 Atv	s70	141316	283298	제주 서귀포
+블루홀스 승마센터	s60	428182	363093	충북 옥천
+사이공센스 뚝섬점	f70	554607	304696	서울 성동구
+삼성래미안아파트 Samsung Raemian APT	s90	540178	292535	경기 안양
+상원꽃농원	m60	538091	310169	경기 성남
+상원미술관	s8x	561159	297658	서울 종로구
+상원사	s80	585508	366889	강원 춘천
+상원사	s90	578645	456417	
+상원산장	f50	528070	408567	강원 원주
+상원손짜장	f70	538848	299728	경기 의왕
+상원이네	f50	616336	460891	강원 속초
+상원이네	f90	553360	299357	서울 용산구
+상원참치	f50	548747	281107	경기 부천
+상원회관	f90	529754	304256	경기 수원
+생활맥주 뚝섬점	f80	554914	304819	서울 성동구
+서울래빗 Seoul Rabbit	c70	557780	297167	서울 종로구
+섬 맛의공방 제주이야기	f70	539502	310888	경기 성남
+섬맛의 공방	f72	548201	312354	서울 송파구
+섬맛의공방 이자카야	f70	541265	312999	경기 성남
+섬맛의공방 제주이야기	f70	548185	312397	서울 송파구
+스타벅스 뚝섬역점	c90	554657	304913	서울 성동구
+승마의리더 다다홀스	s60	528240	301801	경기 수원
+승마체험	s50	526029	312090	경기 용인
+식구	f70	148119	248285	제주 서귀포
+식구	f70	387128	459901	대구 중구
+식구	f70	536313	309706	경기 성남
+식구	f80	537987	297481	경기 의왕
+십일시장	m50	241086	219218	진도
+안동 풍산김씨 영감댁	s70	459758	452181	경북 안동
+안뜰 생선구이동태대구탕 뚝섬역점	f70	554637	304579	서울 성동구
+애견동반레스토랑 홍시	c60	563568	364868	강원 홍천
+약손명가 뚝섬역점	f80	554611	304906	서울 성동구
+영감영감	c60	355242	532853	울산 남구
+영점일퍼센트	f70	319745	506029	부산 동래구
+오대산 상원탐방지원센터	s70	578721	456681	
+오와리 뚝섬점	f50	554663	304652	서울 성동구
+올떡볶이 뚝섬점	f70	553680	306676	서울 광진구
+운주사 석재군 나	s50	292343	287936	전남 화순
+이천 Raracost	f70	528116	344714	경기 이천
+이흥부족발 뚝섬점	f40	554872	304829	서울 성동구
+장충당 녹번점	f50	560107	293016	서울 은평구
+전국5대짬뽕 홍시 부평점	f70	547410	269589	인천 남동구
+전주한옥마을 홍시한옥	h70	381527	315306	전북 전주
+제로100pc 녹번점	c70	560841	292635	서울 은평구
+제주 아리온 승마장	s80	131053	233478	제주 서귀포
+쵸우라맨 Chow Ramen	f60	544685	288317	경기 광명
+카페 홍시궁	c80	383586	315598	전북 전주
+카페라녹 Cafe Ranok	c50	150454	254028	제주 서귀포
+카페라라 Café RaRa	c80	387030	459100	대구 수성구
+카페라라 Café RaRa	c80	391147	464011	대구 동구
+클럽 레이스 서울 -club race	s80	551493	301900	서울 서초구
+탑고향	f80	151604	252684	제주 서귀포
+특허 5형제 손짜장마을	f70	573587	307243	경기 의정부
+특허손짜장마을	f80	557631	267555	인천 서구
+파파존스 녹번점	f80	560340	292523	서울 은평구
+픽미픽미 아이스 뚝섬점	f80	554882	304765	서울 성동구
+하카타식당 삼성로점 Hakata Ramen	f70	526111	305962	경기 수원
+한강 뚝섬역	s62	553098	306380	서울 광진구
+한강 뚝섬역	s62	554105	307173	서울 광진구
+한강시민공원 뚝섬지구	s70	552855	307240	서울 강남구
+함안 파산 봉수대	s70	317972	444167	
+홍시	f90	384533	520260	경북 경주
+홍시돈가스	f70	578546	302546	경기 양주
+홍시루	f70	564292	292236	서울 은평구
+홍시베이크샵	c70	528720	301611	경기 수원
+홍시언니-coffee	s80	566289	278687	경기 고양
+홍시원	f80	548131	294756	서울 관악구
+홍시카페	c80	563559	364863	강원 홍천
+홍천 홍시	s80	563562	364862	강원 홍천
+황령산 봉수대	s83	315806	508263	부산 부산진구
+황령산 봉수대	s83	315872	509145	부산 수영구
+황인상브레드 공덕점	f80	554330	295315	서울 마포구
+황인진대구탕대구찜	f60	436786	331884	대전 유성구

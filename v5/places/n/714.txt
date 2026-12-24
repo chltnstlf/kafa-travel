@@ -1,0 +1,291 @@
+11 chesterfield way	f90	384746	520499	경북 경주
+1974 Way Home	c70	481761	315737	충남 천안
+Adding Warmth	m70	556940	293187	서울 서대문구
+Amnam Park Cliff Walk	s70	306350	502103	부산 서구
+Ansan Wa Stadium	s90	531967	281580	경기 안산
+Ascending Coffee Waves	c70	558669	303708	서울 동대문구
+BS86 Cafe and Indoor Car Wash	c70	429148	356844	충북 옥천
+Billy Warehouse	f80	462347	350968	충북 청주
+Bistro Wait	f80	561307	303303	서울 강북구
+Black Water Roasters	c70	549581	302493	서울 서초구
+Blue One Waterpark Hot Spring	s50	382662	528823	경북 경주
+Blue Wave Park	s70	525841	304971	경기 수원
+Borom Warehouse	c90	149785	291090	제주
+Bread&Walk	f70	548328	304749	서울 강남구
+CONGBUIN waterworks	f60	550471	300439	서울 서초구
+Cafe Golden Wave	c60	520516	311256	경기 화성
+Cafe View by WALKERHILL	c70	544940	245253	인천 중구
+Cafe Wado	c70	435750	334682	대전 유성구
+Camp Walker Aquatics Center	s60	383777	458901	대구 남구
+Camp Walker Katusa Snack Bar	f60	383820	459179	대구 남구
+Canal&walk	s50	539806	263737	인천 연수구
+Cheese Wave	f50	556358	297820	서울 중구
+Cheonjiyeon Waterfall	s80	124705	255459	제주 서귀포
+Coffee & Waffle	c60	558394	298193	서울 종로구
+Cp Walker Army Lodging	h80	383959	458610	대구 남구
+Dabudong War Memorial Museum	s80	404668	451762	경북 칠곡
+Donnaeko Waterfalls	s80	130043	257971	제주 서귀포
+Flour Wave	f70	125866	240452	제주 서귀포
+Gimhae Lotte Water Park	s80	318037	482876	경남 김해
+Grand Walkerhill Seoul	h90	555521	311089	서울 광진구
+Gwanali Beach Walk	s80	314376	511756	부산 수영구
+Haeundae Wave	h60	315983	515664	부산 해운대구
+Handam Coastal Walk	s70	135230	235887	제주 서귀포
+High1 Water World	s70	521226	481654	강원 정선
+Historical Site of Dr. Wangin	s50	275656	263042	전남 영암
+Hotel Brown Dot Waterpark	h80	319333	479907	경남 김해
+I Wanna Chicken	f50	555712	292806	서울 마포구
+JADE & WATER	c70	554504	322271	경기 하남
+Jade & Water Seoul Station	f70	555825	297312	서울 중구
+Jade and Water	f90	554324	301536	서울 성동구
+Jeongbang Waterfall	s70	124486	257170	제주 서귀포
+Kafé Wave	c80	435436	336528	대전 서구
+Kim yongil Wake School	s80	570959	350663	경기 가평
+Korean War Memorial	s60	385959	521810	경북 경주
+Korean War Museum	s70	553652	297655	서울 용산구
+Le Collective Siheung Wavepark	h70	532098	268147	경기 시흥
+Le Vegi Wang	f90	554451	305114	서울 성동구
+Lee Seobang Wang Jokbal Bossam	f70	520935	306609	경기 화성
+Liese Waffle The View	f80	556478	297656	서울 중구
+Madangsoi Wangsogeumjaengi	f70	315534	505729	부산 부산진구
+Matchandeul Wang Sogeum Gui	f80	310280	504000	부산 중구
+Matchandeul Wang Sogeum Gui	f80	315535	505566	부산 부산진구
+Millak Waterside Park	s90	315457	513303	부산 수영구
+Museum Wave	s50	560086	298968	서울 성북구
+NC Wave Chungjang Branch	m90	314864	291331	광주 동구
+New Wave Coffee	c72	552094	287678	서울 양천구
+North Port Waterfront Park	s70	311350	504697	부산 동구
+Old Wave	c50	618655	460235	강원 속초
+On days when I want to eat sashimi	f70	520637	309831	경기 화성
+Panorama Walk Residence	h60	543903	246018	인천 중구
+Patricks Waffle	f60	551990	292456	서울 영등포구
+Phoenix Water Park	s80	558116	432728	강원 평창
+Pink’s Waffle Crepe	f70	555613	292525	서울 마포구
+Please Wait	c60	596857	476191	강원 양양
+Public Walkway	s70	550902	299880	서울 서초구
+RSG Wave Riders	c90	554259	305999	서울 성동구
+River City Water Sports	s80	552832	302103	서울 강남구
+Seorak Waterpia	s90	620815	452729	강원 속초
+Seoul City Wall Museum	s80	557271	300859	서울 종로구
+Seven Ways	f80	541166	267872	인천 연수구
+Sheraton Grande Walkerhill	h80	555534	311079	서울 광진구
+Shinhwa Water Park	s90	130556	231569	제주 서귀포
+Sokcho Water Park	s90	618075	461243	강원 속초
+Srt지제역 수도권고속철도 Express Rail Way	t80	501863	306988	경기 평택
+Stay Warm	f80	386563	461190	대구 중구
+Sushi Wa	f70	557498	298122	서울 종로구
+THE WAIN-ING COFFEE	c70	318033	409084	경남 진주
+THE WAL'Z & JOYPIA	c70	549433	303431	서울 강남구
+Take Wave	c80	528718	306038	경기 수원
+The Ramen War	f70	550834	306005	서울 강남구
+The Ramen War	f70	552560	292820	서울 영등포구
+The VERY Waffle	f70	558742	302955	서울 성북구
+The Wall	f80	496052	304489	경기 평택
+The Warrior Zone	h60	497295	299406	서울 마포구
+The Watering Can Flower & Cafe	c60	462051	342700	충북 청주
+The Waven	f80	274444	375050	전남 여수
+The Way Hotel	h70	311625	503930	부산 동구
+The Way With You	c70	550934	289693	서울 구로구
+Tim Ho Wan	f70	551169	309813	서울 송파구
+Tom N Toms Wangsan Beach Branch	c80	545585	237065	인천 중구
+Vanilla Wave	f50	552471	303805	서울 강남구
+Vista Walkerhill Seoul	h90	555438	311121	서울 광진구
+WA BAR	f70	324017	465246	경남 창원
+WA Hotel	h90	309910	503495	부산 중구
+WABAR	f73	549331	302969	서울 강남구
+WABAR	f73	550818	305839	서울 강남구
+WABAR	f73	551037	305474	서울 강남구
+WAGLE WAGLE BAKE SHOP	f70	556741	300696	서울 중구
+WANTT	m60	403728	536390	경북 포항
+WAP Art Space	s40	552362	305623	서울 강남구
+WARAWARA	f50	561523	306378	서울 노원구
+WARAWARA	f70	539865	292392	경기 안양
+WARAWARA	f70	543225	313012	경기 성남
+WARAWARA	f70	548361	292912	서울 관악구
+WARAWARA	f70	550690	302510	서울 강남구
+WARAWARA	f70	551438	310959	서울 송파구
+WASH	m5x	557055	293293	서울 서대문구
+WATERMAN	m72	550463	302416	서울 서초구
+WAVE Bar	f70	554716	307275	서울 광진구
+WAVE M	s62	532308	268099	경기 시흥
+WAVY COFFEE	c70	534448	392995	강원 원주
+Wa	f80	557191	298631	서울 종로구
+Wa Bar	f70	565533	306299	서울 노원구
+Wa Bar	f80	413771	441976	경북 구미
+Wa Bar	f90	525226	307570	경기 수원
+Waaah	c90	552364	313094	서울 강동구
+Wae Ga 외가	f70	383707	520924	경북 경주
+Waegwan Station	t70	399210	439991	경북 칠곡
+Waemok-chae	s70	375778	318278	완주
+Waffle	f7x	538509	311098	경기 성남
+Waffle Alley	f70	558527	303127	서울 성북구
+Waffle Bant	f70	551320	294412	서울 동작구
+Waffle Bant	f70	555713	292501	서울 마포구
+Waffle House 숙대입구	f90	554450	296854	서울 용산구
+Waffle Shop	f70	549539	302881	서울 강남구
+Waffle Story	f90	558338	305491	서울 동대문구
+Waffle University	f90	553383	299317	서울 용산구
+Waffle it up	f70	555829	294327	서울 서대문구
+Waffun Coffee	c50	539462	296290	경기 안양
+Wafille	f70	550353	300507	서울 서초구
+Wag Village 웨그빌리지	c70	564496	467911	강원 평창
+Wagamama	f70	555514	292929	서울 마포구
+Wagen Coffee	c80	562647	302677	서울 강북구
+Wagen Coffee	c90	566708	304504	서울 도봉구
+Wagok-san	s50	428667	399250	상주
+Wahyeon Beach	s90	281344	470670	경남 거제
+Waia	c70	556471	297513	서울 중구
+Waikiki	f72	553442	298826	서울 용산구
+Waikiki	f72	553490	299349	서울 용산구
+Wak Burger	f70	536311	310621	경기 성남
+Wak Burger	f70	551064	308547	서울 송파구
+Wak Burger	f70	555735	292670	서울 마포구
+Wak Burger	f70	559668	308730	서울 중랑구
+Wak Burger	f73	548506	301454	서울 서초구
+Wak Burger	f73	548822	298262	서울 서초구
+Wak Burger	f73	549332	301478	서울 서초구
+Wake & Bake	f70	554670	304166	서울 성동구
+Wake Up	c70	550021	303110	서울 강남구
+Walk Thru	c70	315197	511384	부산 수영구
+Walk coffee	c80	387233	462049	대구 동구
+Walkcoffee	c80	383872	520469	경북 경주
+Walker Hill	f6x	550140	303148	서울 강남구
+Walker coffee 워커커피	c60	550336	273416	인천 부평구
+Walkerhill Hotels and Resorts	h90	555444	311057	서울 광진구
+Walki Donki Coffee	f70	315244	511620	부산 수영구
+Walking House New York	s80	553260	300889	서울 용산구
+Walking Street	m60	148822	249007	제주 청주
+Walking on the Cloud	f90	551953	293993	서울 영등포구
+Walkwayclub	f80	538056	295963	경기 안양
+Wall Paper	f80	557443	299058	서울 종로구
+Wall Seoul	c72	554103	305566	서울 성동구
+Wall Seoul	c82	554398	304378	서울 성동구
+Wall Street Financier	f70	554001	305617	서울 성동구
+WallStreet	f50	554512	298511	서울 용산구
+Wallu Coffee House	c50	480674	462394	경북 영주
+Walungjaya	f80	309947	503065	부산 중구
+Walyong Market	s60	385427	449825	대구 달서구
+Wan & Song	f90	622122	458961	강원 속초
+Wan-ttuk Sundubu	f70	316728	513366	부산 해운대구
+Wanaka CURRY HOUSE	f50	554321	307193	서울 광진구
+Wanda Mansion	f90	576382	488392	강원 강릉
+Wanday	f70	544824	300678	경기 과천
+Wando Tower	s60	231074	276661	전남 완도
+Wang BI Jib	f70	556764	297901	서울 중구
+Wang Thai	f80	553435	299068	서울 용산구
+Wang-san	s60	423528	389055	충북 영동
+Wang-san	s60	566973	483500	강원 강릉
+Wang-san	s70	485833	265333	충남 당진
+Wangbak-san	s60	511695	411500	제천
+Wangbang-san	s62	589555	315530	경기 동두천
+Wangbangsangogae	s60	589723	315027	경기 동두천
+Wangbizip	f80	556105	298238	서울 중구
+Wangbokchae Mountain	s70	517388	399806	충북 제천
+Wangbong-san	s60	271417	229527	
+Wangch'i-san	s60	548644	479444	
+Wangdusan	s60	498334	491666	
+Wanggolsan	s60	502139	322443	경기 안성
+Wangimae	s50	134166	237667	서귀포
+Wangja-san	s70	453296	252627	충남 홍성
+Wangjae-san	s70	548028	474583	강원 정선
+Wangjaesan	s50	533139	462945	
+Wangji-san	s60	491000	263166	충남 당진
+Wangsimni Station	t70	556131	303863	서울 성동구
+Wani Kitchen	f50	547767	261977	인천 중구
+Wanjanggogae	s70	516111	370444	충주
+Waoak	f90	558137	298164	서울 종로구
+Wappen House	m70	554629	304364	서울 성동구
+Wappen House	m70	557274	298659	서울 종로구
+War Memorial of Korea	s82	553659	297712	서울 용산구
+Warabitaro	f70	551427	309167	서울 송파구
+Warawara	f60	549372	306102	서울 강남구
+Warehouse	f80	314630	291412	광주 동구
+Warehouse 43 Gangnam Branch	f90	549525	302926	서울 강남구
+Warm Braun	c70	554369	305125	서울 성동구
+Warm Kitchen	c60	558006	298122	서울 종로구
+Warmsite 온양	c80	476178	296707	충남 아산
+Warteg Bahari Indonesia	f60	322063	281976	광주 광산구
+Warteg Gembul	f50	323513	488143	경남 김해
+Warung Ajosi Ngapak	f60	434893	259614	충남 보령
+Warung Garuda Ansan	f82	532360	282201	경기 안산
+Warung Garuda Ansan	f82	532900	278922	경기 안산
+Warung Indonesia	f50	312495	276727	광주 광산구
+Warung Indonesia	f50	341159	516866	경남 양산
+Warung Indonesia	f70	513420	291019	경기 화성
+Warung Indonesia In Sacheon Korea	s60	300380	406400	경남 사천
+Warung Indonesia Kartini	f70	532858	278956	경기 안산
+Warung Lea Indonesia	f90	532850	278955	경기 안산
+Warung Mbok Mumun	f70	323576	488247	경남 김해
+Warung Nuna	f70	312441	276697	광주 광산구
+Warung Purwokerto	f50	533098	279044	경기 안산
+Warung kita ansan	f80	532360	282201	경기 안산
+Waryong Park	s70	385657	449962	대구 달서구
+Waryong-san	s70	298695	410638	사천
+Waryong-san	s70	449750	493459	
+Waryongmyo Shrine	s70	555524	298646	서울 중구
+Waryongsan	s60	386769	451592	대구 달서구
+Wash N Factory	s82	548722	398815	강원 횡성
+Wash N Factory	s82	549180	398499	강원 횡성
+Wasseobbi	f60	566559	275002	경기 고양
+Waste Store	m80	552320	303576	서울 강남구
+Wasteupso: The Zero Waste Shop	m62	549055	299218	서울 서초구
+Wasteupso: The Zero Waste Shop	m62	551483	301598	서울 강남구
+Wata Plus	m70	316315	515945	부산 해운대구
+Watabean Coffee	c70	437192	333935	대전 유성구
+Watastudio	c60	433051	342760	대전 중구
+Wate Hotel	h70	276077	366616	전남 여수
+Water House	s90	319765	522901	부산
+Water Planet	s70	549120	424812	강원 횡성
+Water School Coffee Academy	c80	534450	294936	경기 군포
+Water White	c50	540093	311236	경기 성남
+WateringGhost	f70	435148	337719	대전 서구
+Watermans Cafe By Noah	c70	552724	303553	서울 강남구
+Wattathai	f80	387910	459870	대구 중구
+Wau-san	s70	451111	544611	경북 영덕
+Wau-san	s70	547194	516361	강원 삼척
+Wave M west Hotel	h70	532016	267783	경기 시흥
+Wave River	s50	558044	433099	강원 평창
+Wave Zone	s70	532368	267947	경기 시흥
+Waveon Coffee	c90	332229	526971	부산
+Waves	f90	551483	289505	서울 영등포구
+Wavo Coffee	c70	433665	333317	대전 유성구
+Wavy Coffee 웨이비커피	c90	387138	463508	대구 동구
+Wawoojeong Temple	s70	496108	305499	경기 평택
+Way to India & Buffet	f80	288060	462099	경남 거제
+Way to India & Buffet	f80	289337	469115	경남 거제
+Wazo브런치카페	c70	377128	349513	서울 처인구
+Wonder Wall	c50	584014	371407	강원 춘천
+Yongma Waterfall Park	s60	557289	309114	서울 중랑구
+Yongpyong Water Park	s70	564571	468095	강원 평창
+beans&waffle	c60	550381	300337	서울 서초구
+mickey’s waffle	f70	552961	296469	서울 용산구
+new wave coffee roasters	c70	552425	287378	서울 양천구
+wakeboard7407	f50	549721	298549	서울 서초구
+wakyu holic	f80	544404	270332	인천 남동구
+walkindumo	h80	133889	219993	제주
+watermeal 워터밀	f70	557341	299021	서울 종로구
+waypoint	h80	281854	382682	경남 남해
+วัดภาวนาโซล Wat Bhavana Seoul	s90	573482	304926	경기 의정부
+衣巖湖 Sky walk	s5x	584681	368018	강원 춘천
+가야금 by Walkerhill	f70	545025	245134	인천 중구
+더웨이닝커피 The Wain-ing coffee	c70	316013	515974	부산 해운대구
+아쿠아몰 Musical Water Fountain	s60	309813	503602	부산 중구
+와구와구팩토리 waguwagu factory	f50	587470	373399	강원 춘천
+와룽발리 Warung Bali	f50	123539	251395	제주 서귀포
+와바 WABAR	f70	551432	311584	서울 송파구
+와사라 Wasara	f70	539060	295393	경기 안양
+와플칸 Waffle Khan	c70	309942	503103	부산 중구
+와흘을 그리다 Draw Waheul	c60	145603	266170	제주
+왈츠와닥터만 Waltz&Dr.Mahn	f90	559181	333839	경기 남양주
+왕궁 랍스타해신탕 Wang.gung	f60	579048	492083	강원 강릉
+워닉커피로스터스 Warnik Roasters	c70	285955	464405	경남 거제
+워크인커피바 Walk in coffee bar	c80	401948	557654	경북 포항
+윗댁	c70	432598	342277	대전 중구
+자연 by Walkerhill	f72	546872	243323	인천 중구
+자연 by Walkerhill	f82	545049	245465	인천 중구
+전쟁기념사업회 War Memorial of Korea	s70	552562	297328	서울 용산구
+천제연 제2폭포 Cheonjeyeon 2nd Waterfall	s80	125239	241708	제주 서귀포
+청주 산남동 Hongmade Waffle	c50	461402	350278	충북 청주
+카페 더웜스 Cafe The Warmth	c80	564477	287563	경기 고양
+컬처웨이-Culture Way	s70	555373	291401	서울 마포구
+피앤씨갤러리 풍국창고 PNC Gallery warehouse	s80	386095	460390	대구 중구

@@ -1,0 +1,443 @@
+4 Lines Coffee	c60	548356	292719	서울 관악구
+7월	c70	434628	329260	대전 유성구
+A Little Bit	c60	619746	452499	강원 속초
+A Little Kettle	f70	558038	296877	서울 종로구
+ANA Live Cafe	c50	542866	353804	경기 양평
+Art for Life	f80	559495	296947	서울 종로구
+As Like	f90	557823	297312	서울 종로구
+Asian Live	f90	551271	305749	서울 강남구
+BB Hongdae Line	h90	556149	292493	서울 마포구
+Baek Li Hyang	f80	551990	294041	서울 영등포구
+Big Lights	f90	553544	301013	서울 용산구
+Books Libro	m60	559771	309242	서울 중랑구
+Books Libro	m70	537979	273653	경기 시흥
+Books Libro Suwon	m70	526598	300013	경기 수원
+Bread Lilly	f50	401920	532452	경북 포항
+Buncha Lime	f60	555006	291835	서울 마포구
+Burger lit	f70	312570	504406	부산 동구
+CAFE LIGHT	c70	366435	251314	전북 부안
+CAFE LIVI	c80	552752	300011	서울 용산구
+CAFÉ LIMÓN	c80	556647	302032	서울 중구
+Cafe 1 Liter	c70	555276	283431	서울 강서구
+Cafe Dirty Lips	c70	436109	337903	대전 서구
+Cafe Liberty The Table	f50	535947	293210	경기 군포
+Cafe Lieblings	c82	149444	250901	제주 서귀포
+Cafe Lieblings	c82	149815	250697	제주 서귀포
+Cafe Lieshen	c80	386953	464152	대구 수성구
+Cafe Lily Blanc	c90	547778	303852	서울 서초구
+Cafe Lily's	c70	554780	296208	서울 마포구
+Cafe Lim	c80	561722	291836	서울 은평구
+Cafe Liripipe	c70	564368	278558	경기 고양
+Cafe Lisian 3호점	c60	370041	389771	경남 거창
+Cafe Littlelee	c60	439950	337474	대전 유성구
+Cafe Liz	f80	395577	270399	전북 군산
+Cafe The Light	c70	146567	293604	제주 서귀포
+Cafe de Library	c70	556029	283854	서울 강서구
+Cafe liebeliebe	f90	335863	535667	울산
+Café Ich liebe Dich	c60	555457	309431	서울 광진구
+Café Lian	c70	554129	299706	서울 용산구
+Casa Linda Guesthouse-까사 린다 펜션	h70	138372	226913	제주
+Chimac Life	f90	554307	298779	서울 용산구
+Ciaobar Light	f80	540069	310699	경기 성남
+Coffee LIKUS	m60	555886	299989	서울 중구
+Coffee Likus	c70	553622	289735	서울 영등포구
+Coffee List	c80	557448	302082	서울 종로구
+Core Livingtel	h60	554700	307245	서울 광진구
+Days Like This Espresso Bar	c90	548113	290166	서울 구로구
+Dessert Line-Up	f60	559499	299200	서울 성북구
+Dining Ce Lieu	f90	387245	459820	대구 중구
+Do You Like Eat	f70	556520	292184	서울 마포구
+EAT&LIFE MeMeMi	f70	552943	296719	서울 용산구
+EMMA & LIA	c80	549880	302841	서울 강남구
+Eastern Hotel Lions Park	h70	383973	468818	대구 수성구
+Ellie's Little Italy	f90	550863	310468	서울 송파구
+Friends Live Music Gwangju	f70	314544	291876	광주 동구
+Friends mongolian live pub	f70	546135	270898	인천 남동구
+Gallery Life	s60	548128	301316	서울 서초구
+Gallery Lim	s70	558142	298930	서울 종로구
+Game & Life	m70	553161	295563	서울 용산구
+Gcf Liaison Office In Seoul	s70	557445	297892	서울 종로구
+Golden Lizzy	f70	318863	521519	부산 해운대구
+Gyeongchun Line Forest Park	s70	562397	309070	서울 노원구
+Hangang Live Paradise	f60	552295	294168	서울 영등포구
+Hannam Liquor	m80	551483	301598	서울 강남구
+Hanwha Life Eagles Park	s80	431715	342888	대전 중구
+Hawaii kona Lion Coffee	c90	387953	462896	대구 동구
+Hotel Libero	h50	148942	249239	제주 청주
+Hotel Lie	h60	289050	469251	경남 거제
+I Like Mountain	c80	553300	299892	서울 용산구
+JK Lighting	m70	513599	321337	경기 용인
+K&L Library	m70	545412	300202	서울 서초구
+Kiki little italy	c70	555512	314020	서울 강동구
+Kings Liquor Store	m70	309900	482107	경남 창원
+Korean Museum of Straw and Life	s70	558487	299982	서울 종로구
+L'INCONNU	f72	552349	303803	서울 강남구
+L.I.D Bar	f80	551390	289267	서울 영등포구
+LIAN TEA	c50	556649	291961	서울 마포구
+LIBERTÉ	m80	461735	344878	충북 청주
+LIDI and PAUL	c90	324365	508382	부산 금정구
+LIEU COFFEE	c70	565819	334775	경기 남양주
+LIF Coffee LAB	m70	381819	310551	전북 전주
+LIFLA	s60	570767	304533	경기 의정부
+LIG 아트스페이스	f60	553472	300188	서울 용산구
+LIK COFFEE CLUB	c70	555107	313064	서울 강동구
+LIME STREET	c70	555490	284985	서울 강서구
+LINA'S	c70	545256	245147	인천 중구
+LINA'S	f60	551312	310281	서울 송파구
+LINA'S	f70	552905	296503	서울 용산구
+LINA'S	f74	555997	297454	서울 중구
+LINA'S	f75	549652	302528	서울 서초구
+LINA’S	f72	552872	291964	서울 영등포구
+LINA’S	f74	556727	298551	서울 중구
+LINA’S	f75	548999	305492	서울 강남구
+LINA’S	f75	550584	305218	서울 강남구
+LINE Cafe	c80	538502	312316	경기 성남
+LINE FRIENDS	m74	556136	298447	서울 중구
+LINE FRIENDS	m74	556375	298206	서울 중구
+LINSY HOME	s60	547355	304861	서울 서초구
+LIPST Coffee	c80	561396	307790	서울 중랑구
+LIT Coffee	f90	274828	368027	전남 여수
+LITTLAND	s50	550441	300376	서울 서초구
+LITTLE & MUCH gita	f70	555152	307616	서울 광진구
+LITTLE BUTLER	c70	532496	310816	경기 용인
+LITTLE LOAF	f80	550075	305289	서울 강남구
+La lipp'ee Cafe	c70	380480	341226	진안
+Liaf가든센터	s90	475066	285938	충남 아산
+Liam's Cakery	f70	553684	299752	서울 용산구
+Liam’s Cakery	f70	552417	303857	서울 강남구
+Lian Guesthouse	h80	555618	292580	서울 마포구
+Libero Hotel	h90	316270	516134	부산 해운대구
+Liberta	c80	316089	519349	부산 해운대구
+Liberte	c70	566644	275517	경기 고양
+Liberty	c80	549331	272391	인천 부평구
+Liberty Mangwon	c80	556021	290401	서울 마포구
+Libert’E 리베르떼	f60	561391	333994	경기 양평
+Liboire	c70	148449	239249	제주
+Librairie	c70	552424	289845	서울 영등포구
+Library CAFE 777.7 Space	f80	549367	298686	서울 서초구
+Libreak	c90	553914	306169	서울 성동구
+Librería de oldfine	m70	556529	299528	서울 중구
+Lic coffee villa	c80	315281	506638	부산 부산진구
+Lidart	c80	557603	299935	서울 종로구
+Liebe	c70	478222	300462	충남 아산
+Liebevoll	f90	379443	415864	대구
+Liebhaber	c90	554594	294495	서울 마포구
+Lieblings	f8x	555623	296828	서울 중구
+Lienjang Plastic Surgery	s80	550349	302212	서울 서초구
+Liese Waffle The View	f80	556478	297656	서울 중구
+Lieto Fine	f90	357329	530575	울산 중구
+Lieto Firenze	f70	437645	339074	대전 유성구
+Life	f75	554199	298738	서울 용산구
+Life	f7x	148400	248099	제주 서귀포
+Life Above All	c70	554734	293874	서울 마포구
+Life Aid Coffee 라이프에이드	f90	544526	270518	인천 남동구
+Life Bread	f80	548857	299828	서울 서초구
+Life Coffee	c70	315675	517911	부산 해운대구
+Life Goes On	f70	449030	325915	세종 연기
+Life Town	s70	535165	393070	강원 원주
+Life on Mars Coffee Factory	c80	553342	306866	서울 광진구
+Lifeartist 라이프아티스트 스튜디오	s70	556058	290961	서울 마포구
+Lifeartist 라이프아티스트 스튜디오	s70	556890	297701	서울 중구
+Lifework	c70	566938	338213	경기 가평
+Light Coffee	c70	315296	506751	부산 부산진구
+Light House	c7x	621855	459374	강원 속초
+Lighten Studio 라이튼 스튜디오	s80	556512	306545	서울 동대문구
+Lighthouse Guesthouse	h70	279022	238486	전남 목포
+Lightness Insol	c70	556444	292331	서울 마포구
+Lightupcoffee	c60	548497	302909	서울 서초구
+Lig넥스원희망누리아파트	h70	412331	435981	경북 구미
+Liike Coffee	c70	559251	302016	서울 성북구
+Lik burger	s80	383383	520937	경북 경주
+Lik burger	s80	384002	528886	경북 경주
+Like Coffee	c70	551911	302387	서울 강남구
+Like Like	f92	566095	276678	경기 고양
+Like No Other	c70	527024	300791	경기 수원
+Like a habit	c70	538901	297666	경기 의왕
+Like for likes l4l	f80	554317	284218	서울 강서구
+Likeand	f80	315187	288364	광주 서구
+Likemono	m50	549739	292448	서울 동작구
+Likethiz1601	c80	556282	297419	서울 중구
+Likotta	c70	555009	296879	서울 중구
+Lil Burger	f70	556688	298476	서울 종로구
+Lil Bürger	f70	552564	292814	서울 영등포구
+Lil Bürger	f80	553275	306370	서울 광진구
+Lilhaus	f90	544487	270565	인천 남동구
+Lilion	f80	553735	300290	서울 용산구
+Lilis cocktail bar	f80	150970	252201	제주 서귀포
+Lilium Coffee	f50	551013	310564	서울 송파구
+Lilli	c90	556505	300657	서울 중구
+Lilliput	c90	553916	312479	서울 강동구
+Lilly Cat Cafe	c50	556171	298274	서울 중구
+Lilly Wood	c70	555374	293259	서울 마포구
+Lily Brown	f70	537300	304697	경기 성남
+Lim Chun	f70	439380	340550	대전 유성구
+Lim.supul	f60	541100	311800	경기 성남
+Lima	c7x	577552	270276	경기 파주
+Limchef Kitchen	f80	543990	314602	경기 성남
+Limeated Burger	f70	557809	289584	서울 마포구
+Limil Coffee	c90	555458	291872	서울 마포구
+Limit	m70	317960	507600	부산 해운대구
+Limon Meal Cafe	f70	546699	313918	경기 성남
+Limone	c80	541017	313607	경기 성남
+Lina's	f82	552405	292286	서울 영등포구
+Lina's	f94	557059	297778	서울 종로구
+Lina’s	f74	556688	297898	서울 중구
+Lina’s	f75	550690	302290	서울 강남구
+Lina’s Papa	f70	551708	302351	서울 강남구
+Linchpin	c90	538248	266061	인천 연수구
+Line Friends	c65	551923	302312	서울 강남구
+Line Friends	m90	555572	292165	서울 마포구
+Line Friends Flagship Store	m70	550136	302555	서울 서초구
+Line Friends Gangnam St	m80	550097	302573	서울 강남구
+Line Friends Square	m70	552036	302212	서울 강남구
+Line Friends Square	m70	554214	305622	서울 성동구
+Line Friends Square	m70	556379	298458	서울 중구
+Line Friends Store	m50	529409	320267	경기 용인
+Line Hotel Myeongdong	h90	556533	298366	서울 중구
+Line and Segment Studio	s50	554812	304332	서울 성동구
+Line de hannam	f90	553820	300091	서울 용산구
+Linea	m70	548313	304591	서울 강남구
+Linger in mood Showroom	m70	550934	312826	서울 송파구
+Linh Ðan	h60	476115	288810	충남 아산
+Link Flower	m70	538020	265891	인천 연수구
+Link Salad&Bar	f50	323326	508240	부산 금정구
+Linko Station 링코스테이션	f70	386809	459774	대구 중구
+Lino	f6x	295621	348195	전남 순천
+Linton 린튼	c70	295299	352904	전남 순천
+Linus BBQ	f92	553378	298968	서울 용산구
+Linus' BBQ and Chicken	f60	554216	298726	서울 용산구
+Lion Baker No Bread No Life	c70	565341	290088	경기 고양
+Lion Coffee	c50	552900	296514	서울 용산구
+Lion Heart	f90	551084	310735	서울 송파구
+Lion Hotel	h90	315519	505619	부산 부산진구
+Lion Pride	c50	553362	299354	서울 용산구
+LionBaker	f40	559048	291084	서울 은평구
+Lione Coffee	c70	556682	299544	서울 중구
+Lionheart Coffee Brew Bar	c70	432805	342354	대전 중구
+Lioseu	f90	554095	298708	서울 용산구
+Lip's	c50	492760	368800	충북 음성
+Lip's Wich	f70	554568	305746	서울 성동구
+Liquid Loop	m50	553538	299267	서울 용산구
+Liquor Burger	f90	541249	267712	인천 연수구
+Lissone	c70	555795	292049	서울 마포구
+Listen	f92	554754	291840	서울 마포구
+Listening Room by ODE	m70	552676	292866	서울 영등포구
+Liszt Institute	s60	556342	298372	서울 중구
+Lit Coffee Bar	c70	562105	307821	서울 노원구
+Lit Haus	f70	555468	297671	서울 용산구
+Lit It Tommy	f90	547832	298383	서울 서초구
+Lit Lounge Itaewon 릿라운지 이태원	f80	478812	273917	서울
+Lit Pie Shop	f80	150844	254274	제주 서귀포
+Lite Lane	c80	554116	306601	서울 광진구
+Litt Coffee	c70	549031	292641	서울 관악구
+Little Bite More	f70	554748	304098	서울 성동구
+Little Bitter	c80	548743	312704	서울 송파구
+Little Butler	c90	557756	298595	서울 종로구
+Little By Cozy	m70	556986	292881	서울 서대문구
+Little Cave	f70	554767	291691	서울 마포구
+Little Cottage	c80	266342	374680	여수
+Little Cuba	f70	555890	293649	서울 마포구
+Little Detroit	f70	533383	392923	강원 원주
+Little Elephant	f70	400375	441493	경북 칠곡
+Little Greece	f50	483335	315204	충남 천안
+Little Greece	f90	496334	305177	경기 평택
+Little Hanoi	f50	556311	298525	서울 중구
+Little India	f92	552080	302229	서울 강남구
+Little India Halal Restaurant	f80	557305	298605	서울 종로구
+Little India Seoul	f90	553324	299670	서울 용산구
+Little John Bookstore	m80	525220	307392	경기 수원
+Little Manly	f70	409911	466538	대구
+Little Melbourne	f70	381628	453652	대구 달서구
+Little PAPA Pho	f82	556693	298325	서울 중구
+Little Papa Pho	f90	556107	292030	서울 마포구
+Little Papa Pho	f92	557272	297096	서울 종로구
+Little Paulo	c70	562279	261462	경기 김포
+Little Riddle	m70	555669	292850	서울 마포구
+Little Saigon	f60	552794	303586	서울 강남구
+Little Saigon	f70	540130	310880	경기 성남
+Little Saigon	f80	531282	308124	경기 용인
+Little Sparrow	c70	558088	298177	서울 종로구
+Little Stand Lemon	f90	555790	289863	서울 마포구
+Little Tap	f90	437283	331855	대전 유성구
+Little Victory	f90	556074	292570	서울 마포구
+Little and Much	f70	551402	304346	서울 강남구
+LittleStar Guesthouse	h70	556457	292499	서울 마포구
+Littlecozy.seoul	f50	551483	301598	서울 강남구
+Littlecozy.seoul	f50	554975	292053	서울 마포구
+Litway Cafe	c70	555226	282651	서울 강서구
+Liv Life Hotel	h60	534308	273618	경기 시흥
+Live In 365	f90	380761	462145	대구 수성구
+Live Jazz Bar Groove	f70	551266	301837	서울 강남구
+Live Music Bar Bartican	f90	551377	310913	서울 송파구
+Live Your Life	f70	555571	290796	서울 마포구
+Lively	f60	449452	326746	세종 연기
+Livfarm	f70	552428	302439	서울 강남구
+Living Coffee House	c70	556331	301761	서울 중구
+Living Room	c80	551895	302361	서울 강남구
+Living Room	f70	315637	514198	부산 해운대구
+Living Stereo 리빙 스테레오	f70	554660	291933	서울 마포구
+Liège	f50	552262	304195	서울 강남구
+Liên Tuyến Hàn-Việt	f60	532633	278768	경기 안산
+Liên Tuyến Hàn-Việt	f70	532360	282201	경기 안산
+Low classic life	m50	555304	297362	서울 중구
+Lại chén	f90	386794	458979	대구 중구
+L’INCONNU	f62	552207	302618	서울 강남구
+MK Liberty House	h90	555456	296859	서울 용산구
+Madonna Lily	f80	555502	292867	서울 마포구
+Marshall & Lily	f60	560582	282900	경기 고양
+Mild Life	c90	552146	302486	서울 강남구
+Millakhoe Town Live Fish Market	m60	315559	512380	부산 수영구
+Mukho Lighthouse	s70	555452	511880	강원 동해
+My Little Guesthouse	h80	556167	291987	서울 마포구
+My Little Veggie Pub	f70	146107	293356	제주 서귀포
+New Little India	f80	309897	502892	부산 중구
+New Little India & Nepal	f80	323498	488117	경남 김해
+No Beer No Life	f62	561536	291882	서울 은평구
+No Beer No Life	f73	564001	291979	서울 은평구
+No Beer No Life Samsong	f70	565332	290022	경기 고양
+Nomad Live	h70	317206	517472	부산 해운대구
+Oh Linzi	c90	550702	310816	서울 송파구
+Only Lifting 온리프성형외과	s80	549846	302763	서울 서초구
+Our Livingroom	c70	556063	308281	서울 광진구
+PLAY Line Friends Isadong	m70	557440	298355	서울 종로구
+Park Tae-hwan Literature Pool	s90	543443	269582	인천 남동구
+Pasta Lio	f50	565534	324544	경기 남양주
+Peaches. LIFT	f50	554256	305209	서울 성동구
+Pho Little Viet Nam	f90	556423	303526	서울 성동구
+Pizza Lit	f80	508151	305159	경기 평택
+Plan Libre	c70	546665	313817	경기 성남
+Premium Library Cafe	c70	546811	314420	경기 성남
+Ramen is Life	f50	552830	312307	서울 강동구
+Robata Libra Room	f90	552276	304261	서울 강남구
+Roller Line	s70	317830	507923	부산 부산진구
+Rough Life Coffee	f70	150068	253029	제주 서귀포
+SEA LIFE Busan Aquarium	s90	315934	516100	부산 해운대구
+SLOW LIFE + 치유농원	c70	382372	470527	대구 수성구
+Seoul Light DMC Tower	s70	557458	288841	서울 마포구
+Sinchon Roasting Library	f90	555708	293642	서울 마포구
+Slow Life	c92	386450	462452	대구 수성구
+Slow Life Barber Shop	s90	548367	291604	서울 관악구
+Stone Like Yellow	c70	548223	303902	서울 강남구
+Studio Epic Live Post	s70	551483	301598	서울 강남구
+Studio Epic Live Post	s70	554708	291449	서울 마포구
+Studio litelim	s60	572171	268916	경기 파주
+Suyanggae Light Tunnel	s80	496034	433236	충북 단양
+Swallow Liquor Shop	m70	557874	297076	서울 종로구
+Sweet Lily	m70	547871	295747	서울 관악구
+THE LION'S DEN	f72	552564	304073	서울 강남구
+THE LITER	c60	322457	467786	경남 창원
+THE LITHER 24	c70	274086	373620	전남 여수
+Take A Little Time	f50	531337	283289	경기 안산
+Take the Lift	f90	481189	310739	충남 천안
+TapHouse LINGO 2&3	f90	547948	295557	서울 관악구
+TapHouse Lingo.1	f90	547038	294002	서울 관악구
+The Dandy Lion	f80	539146	308993	경기 성남
+The Jet Lagged Lizard	f90	543888	246077	인천 중구
+The LITER	c50	325717	509101	부산 금정구
+The Library	f72	553915	298937	서울 용산구
+The Library 송파점	c90	551483	301598	서울 강남구
+The Light House	f70	354390	533595	울산 남구
+The Lighthouse	f60	347944	541471	울산 동구
+The Lion’s Den	f72	553418	300864	서울 용산구
+The Liquid	f70	555844	293550	서울 마포구
+The Travel Light	m70	320351	346362	전남 구례
+The Vinyl Underground Live Club	f50	313636	510194	부산 남구
+Toh Lim	f70	556540	298106	서울 중구
+Traditional Liqour Gallery 전통주갤러리	s70	557843	298593	서울 종로구
+Uiwang bird life science museum	s80	531074	295026	경기 의왕
+Ulgi Lighthouse	s50	349269	544299	울산 동구
+WEK Life Coffee	c70	552032	304001	서울 강남구
+Yeongdo Lighthouse	s70	305222	509214	부산 영도구
+Yido Mansion Live	f50	552347	292374	서울 영등포구
+coffee nearme library점	c70	401275	532581	경북 포항
+lieto	c70	558133	432751	강원 평창
+like a meal	f90	315214	506753	부산 부산진구
+lil minimalium	m50	550350	302455	서울 강남구
+lil 공식서비스센터	m70	548482	304562	서울 강남구
+lilliput 릴리펏	s50	315707	505633	부산 부산진구
+lilliput 릴리펏 키즈카페	c50	550477	296571	서울 동작구
+limuso	c90	481041	310353	충남 천안
+liquortation	f70	552267	302212	서울 강남구
+little by little	c50	548140	301460	서울 서초구
+little lounge	c90	542146	299165	경기 과천
+little.kase	f90	555529	293243	서울 마포구
+littlenap	c60	381068	475912	경북 경산
+the whale living on the moon	c80	150700	251974	제주 서귀포
+Đào Tạo Lái Xe Sài Gòn	c60	544490	313901	경기 성남
+นั่งเล่น Live Music	f60	589552	320190	경기 포천
+ลีเอนจางฮงแด-LienjangHongdae	f90	555702	292441	서울 마포구
+ลีเอนจางเมียงดง-LienjangMyeongdong	f90	556369	298292	서울 중구
+韓國明洞Lili半永久中心	s60	555174	287724	서울 강서구
+갯돌사랑	h40	214163	256271	
+규동곱창	f70	555990	303318	서울 성동구
+규동야	f70	316591	505091	부산 부산진구
+놀자 Nolja live pub	f60	549890	278301	경기 부천
+담짱점빵	c70	392146	463647	대구 동구
+댓기리소곱창	f50	572759	273657	경기 파주
+댓기리한우곱창마곡	f70	556865	282571	서울 강서구
+동경에서 먹었던 규동	f70	554936	312746	서울 강동구
+동방의 빛 Light of East	f62	317960	507600	부산 부산진구
+동방의 빛 Light of East	f72	315937	505849	부산 부산진구
+라녹	c70	146732	231744	제주
+라이크잇 캔들 Like It Candle	m50	478203	245223	충남 서산
+레종데트르	c82	558038	296875	서울 종로구
+레종데트르	f90	553716	300146	서울 용산구
+레종데트르	m82	557030	297859	서울 종로구
+로빙화	c90	127507	270929	제주 서귀포
+로빙화	c90	152486	285812	제주
+로스팅하우스 허깅	c70	526795	295274	경기 수원
+로스팅하우스 허깅	c70	565924	312635	경기 남양주
+로스팅하우스 허깅 인천	c70	546317	266084	인천 중구
+리나스파파 Lina's papa	f90	548364	304152	서울 강남구
+리우컴퍼니 Lieu company	c70	564989	330235	경기 남양주
+리우컴퍼니 Lieu company	c70	566015	324705	경기 남양주
+리은공방 lieuncraft	m70	555886	299989	서울 종로구
+리틀오스 Little Aus	f70	315075	511379	부산 수영구
+리피앤코 Lippy	f70	553522	299193	서울 용산구
+림프비스킷 Limpbiscuit	f90	314989	511163	부산 수영구
+링크스튜디오- linkstudio.co.kr	s70	556313	308585	서울 광진구
+마루이 Live Pub	f70	558741	294579	서울 서대문구
+맛미정	f70	315125	288858	광주 서구
+멸공반점	f70	520306	307162	경기 화성
+바람의언덕 live cafe	c70	537030	439300	강원 평창
+베트남쌀국수 Linda Quan	f70	445685	312459	충남 공주
+북카페 산책 Living Books Cafe	c80	555517	291966	서울 마포구
+성립 Seong lib	f70	555660	291058	서울 마포구
+소행성	f70	555914	294246	서울 마포구
+소행성 B612	c80	567534	275264	경기 고양
+소행성 소항성	f70	540984	313423	경기 성남
+소행성b612	c70	569251	247723	인천
+슈팅맨	f90	568224	280326	경기 고양
+슈팅스타어린이응원단-창원센터	s80	321930	457301	경남 창원
+슈팅스타펜션	h50	609866	344559	강원 화천
+스테이 리틀롱거 STAY a Little longer	h50	150452	254024	제주 서귀포
+신세계본점신관9층 Digital Living	m70	556049	298083	서울 중구
+실내야구 사격	s50	547850	286401	서울 금천구
+쎄콩데 LIVE	c90	554656	304228	서울 성동구
+애식주	f72	586352	373323	강원 춘천
+애식주	f92	587700	373540	강원 춘천
+엔탑피시방 쌍문점	c60	564758	303504	서울 도봉구
+예명관	f80	547370	284730	서울 구로구
+오팡	f70	536941	312385	경기 성남
+와일드그라스 도상	c60	477960	495039	서울 마포구
+워닉커피로스터스 Warnik Roasters	c70	285955	464405	경남 거제
+은경이네물곰탕	f50	617543	460816	강원 속초
+이스트라이트 East Light	c90	389408	459068	대구 북구
+인하대 라이바리 Li.Bar.i	c80	545210	265528	인천 미추홀구
+인하대 라이바리 Li.Bar.i	c80	547270	259660	인천 중구
+일산 Likelike	c60	562940	286262	경기 고양
+일산 Likelike	c60	566707	278301	경기 고양
+잠석레스토랑	f80	387030	459100	대구 대구
+조폭구이	f70	407878	440928	경북 칠곡
+주당	f80	413963	441699	경북 구미
+주당	f80	435034	337635	대전 서구
+주당 김술찌	f60	315465	506121	부산 부산진구
+주당고양이	f80	549485	277992	경기 부천
+주당도가	f70	554836	302026	서울 성동구
+주당호프	f70	308006	490339	부산 강서구
+주당회포차	f62	548672	510706	강원 동해
+주당회포차	f62	548694	510281	강원 동해
+청수당 신록	c80	434085	338929	대전 서구
+텐류-Tien Liu	f80	547022	263410	인천 중구
+해족	f80	555919	292245	서울 마포구
+해족단	f70	554739	273937	인천 계양구

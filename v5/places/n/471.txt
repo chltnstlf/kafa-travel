@@ -1,0 +1,316 @@
+3.5cm 왕소금구이	f50	525353	310891	경기 용인
+5 왕소금구이	f80	554852	295744	서울 마포구
+692 왕소금구이	f70	386511	461922	대구 수성구
+Amorepacific Museum of Art	s80	552889	296883	서울 용산구
+Anne of green gable 빨간머리 앤	c70	520686	306185	경기 화성
+Art Archives Seoul Museum Of Art	s70	560771	297186	서울 종로구
+Art Of Lamb	f70	435200	338101	대전 서구
+Avant Garde Official	c80	552874	296448	서울 용산구
+Avant Garde Official	c80	555256	303619	서울 성동구
+Bake off	f70	429551	333980	대전 서구
+Bank of Korea Fountain	s70	556141	298101	서울 중구
+Bar Out Of Time	f70	556578	299265	서울 중구
+Black of DARAJA	c70	573900	487943	강원 강릉
+Bluewings Official Store	m70	528645	303600	경기 수원
+Bowl of Cream	f40	395558	298448	전북 익산
+Bringble Corncheese Official	f90	528509	301261	경기 수원
+Bunk off	f90	542941	309502	경기 성남
+Busan Museum of Art Station	s70	316890	513889	부산 해운대구
+Busan Museum of Movies	s80	310153	503382	부산 중구
+Busan National Geopark of Korea	s70	305156	509013	부산 영도구
+Busan National Geopark of Korea	s70	310738	503692	부산 중구
+Chunk of Cheese	m50	554816	291476	서울 마포구
+Chunk of Cheese	m70	553952	299030	서울 용산구
+City of Nonsan	s60	419250	309428	충남 논산
+Coffee Of Dream	c60	315544	505944	부산 진구
+Coffee Office	c60	433237	343262	대전 동구
+Coffee of Coffees	c80	529368	305254	경기 수원
+Color Of Coffee	c70	556471	302903	서울 성동구
+Coreana Museum of Art	s90	552402	303282	서울 강남구
+Cup Of Coffee	c60	547558	261887	인천 중구
+Cup Of Coffee	c70	536757	265368	인천 연수구
+Cup of Coffee	c50	462581	332592	충북 청주
+Daejeon Museum of Art	s60	436680	338574	대전 서구
+Day Of Butler	c70	307650	501693	부산 서구
+Day Off Day	c80	315573	506591	부산 부산진구
+Dic Seoul Office	s70	552026	303304	서울 강남구
+Door of Happiness	s70	142969	292860	제주 서귀포
+Earl of Sandwich	f80	527496	306207	경기 수원
+Earl of Sandwich	f80	540540	268098	인천 연수구
+Earl of Sandwich	f80	544186	270229	인천 남동구
+Earl of Sandwich	f80	551251	309753	서울 송파구
+Earl of Sandwich	f80	566239	274532	경기 고양
+Essence Of Coffee	c70	556244	297603	서울 중구
+Forest Of Morning Calm	h60	563999	449148	강원 평창
+Full of pound	c70	557569	297116	서울 종로구
+Garage of Dominick	f80	530805	363608	경기 여주
+Garden Of Gratitude	s70	557353	297663	서울 종로구
+Gcf Liaison Office In Seoul	s70	557445	297892	서울 종로구
+God eat Official	f60	555886	299989	서울 강남구
+Ha Jung-woong Museum of Art	s70	315490	288850	광주 서구
+Historic Park of Geoje POW Camp	s50	287582	462429	경남 거제
+Historical Site of Dr. Wangin	s50	275656	263042	전남 영암
+Home of The	c80	564303	278823	경기 고양
+House Of Choi	c70	383039	521703	경북 경주
+House Of Red Rock	f70	555100	292041	서울 마포구
+House Of Vinyl	c70	554786	305519	서울 성동구
+House Of Wild	c70	553489	299688	서울 용산구
+House of Jabez	h50	139313	224320	제주
+House of Korea	h90	555367	292539	서울 마포구
+House of Shinsegae	m80	550408	300313	서울 서초구
+House of Shinsegae Dessert Salon	f70	556082	298044	서울 중구
+House of Vinyl	c70	555461	290329	서울 마포구
+House of Yi Sanghwa	s70	386723	458782	대구 중구
+Ilmin Museum of Art	s90	556983	297765	서울 중구
+Independence Hall of Korea	s72	478357	322325	충남 천안
+Jeju Museum of Art	s80	145265	248906	제주 서귀포
+Jeju Museum of Contemporary Art	s60	150127	253435	제주 서귀포
+Jeju Museum of Contemporary Art	s80	133967	226567	제주
+Jeju Museum of art	s70	151455	252067	제주 서귀포
+Kim Tschang-Yeul Museum of Art	s90	133879	226893	제주
+Kitchen of India	f90	551536	310745	서울 송파구
+Korean Museum of Straw and Life	s70	558487	299982	서울 종로구
+LAB OF PARIS BAGUETTE	f70	539586	311179	경기 성남
+Lazy Off	f70	555515	290768	서울 마포구
+Leeum Museum of Art	s90	553812	299930	서울 용산구
+Lotte Museum of Art	s90	551268	310254	서울 송파구
+Lundi de off	c52	279200	238518	전남 목포
+Lundi de off	c52	279935	237097	전남 목포
+Mapo-gu Office Station	t70	556389	290306	서울 마포구
+Mazarine Office	c90	315025	292379	광주 동구
+Midst Of Flow	c70	554597	297421	서울 용산구
+Mom's Touch Giheung Office	f90	528048	311146	경기 용인
+Monument of Wongaksa Temple	s70	557107	298862	서울 종로구
+Mother Offline	f80	553660	299912	서울 용산구
+Museum of Korean Culture	s70	544977	245046	인천 중구
+Museum of Medical Missionary works	s70	386730	458553	대구 중구
+Museum of Modern History of Korea	s60	579034	269563	경기 파주
+My Throne of Glory	s70	554133	298790	서울 용산구
+Namaste Taste Of India	f60	557179	299755	서울 종로구
+National Palace Museum of Korea	s70	557656	297483	서울 종로구
+O'fete	c60	545381	300193	서울 서초구
+OFFICE OF	c70	556317	292216	서울 마포구
+OFOR Coffee	c60	383744	475098	경북 경산
+OFT.daegu	f70	379684	454793	대구 달서구
+Of more 오브모어	c80	386844	461007	대구 대구
+Ofco House	c60	554779	304373	서울 성동구
+Ofd	c60	537268	313799	경기 성남
+Ofete	f80	539221	307731	경기 성남
+Off Course Bakery Cafe	c50	315461	506355	부산 부산진구
+Off Hookah Lounge	f70	558451	299576	서울 종로구
+Off rir	c80	319223	510081	부산 동래구
+Off the Record Vinyl Music Bar	f90	553486	299456	서울 용산구
+Off to	m70	558227	296759	서울 종로구
+Offduty	c70	546382	273771	인천 남동구
+Offer Coffee	c60	500315	311117	경기 평택
+Offical NANTA	s62	556130	297726	서울 중구
+Offical NANTA	s62	556341	298377	서울 중구
+Officelayout	c60	317151	506905	부산 부산진구
+Offline Company Cafe and Pub	c70	559166	294093	서울 서대문구
+Offroad Coffee	c50	554040	307055	서울 광진구
+Offshore	c70	556822	511773	강원 동해
+Offt	f5x	323889	468024	경남 창원
+Ofika Roastery	c70	548606	289172	서울 구로구
+On Off Coffee	c72	554141	296256	서울 용산구
+On Off Coffee	c72	554518	297336	서울 용산구
+Once Time Off	c70	296911	352602	전남 순천
+One Of C	c90	555832	292884	서울 마포구
+One of	c8x	362762	446740	경남 창녕
+Out Of All	m50	561740	319132	경기 남양주
+O’ften	c60	555552	296792	서울 중구
+Papa John's Korea Office	f70	552797	303006	서울 강남구
+Part of London	f80	314965	292458	광주 동구
+Phone off	f70	315196	285059	광주 서구
+Piece Of Flower	m60	551808	302158	서울 강남구
+Pinch of love	f50	550496	303630	서울 강남구
+Plinths of Yeongeunmun Gate	s60	557231	295961	서울 종로구
+Point Of View	m70	552616	292847	서울 영등포구
+Port Of Mocha	c80	528021	310899	경기 용인
+Port of Busan	s72	310389	507890	부산 중구
+Port of Busan	s72	311241	505131	부산 중구
+Port of Incheon	s50	546547	245055	인천 중구
+Port of Incheon	s70	546010	262489	인천 중구
+Port of Janghang	s70	400690	268671	충남 서천
+Port of Kamcheon	s70	307579	499395	부산 사하구
+Port of Pyongtaek	h70	495970	284299	경기 평택
+Port of Pyongtaek	h80	498985	283102	경기 평택
+Ramen at the End of the Universe	f70	555152	291523	서울 마포구
+Republic of Blue	c90	548474	299651	서울 서초구
+Republic of coffee	c90	556061	283830	서울 강서구
+Round Off	c60	557230	298476	서울 종로구
+Royal Tomb of King Sejong	s82	530487	361167	경기 여주
+Royal Tomb of King Sejong	s82	530789	360351	경기 여주
+Royal Tomb of King Suro	s80	323414	487858	경남 김해
+Royal Tomb of Queen Jeonghyeon	s70	550954	304718	서울 강남구
+Royal Tombs of the Joseon Dynasty	s70	519508	445504	강원 영월
+SAVINA Museum of Contemporary Art	s80	563029	292935	서울 은평구
+Sale Off 2024	f50	553944	298988	서울 용산구
+Sehwa Museum Of Art 세화미술관	s80	556981	297226	서울 중구
+Seonbawi Museum of Art	s60	545175	299923	경기 과천
+Seongnam FC Official Store	m70	541069	312031	경기 성남
+Seoul Museum of Art	s90	556408	297385	서울 중구
+Shape of Time Seoul	m80	547431	303607	서울 서초구
+Sindosegi Jongno-gu Office	f90	557197	298189	서울 종로구
+Some Kind of Bar	f70	553649	313438	서울 강동구
+Song Of Songs Roasters	c70	552420	302670	서울 강남구
+Sori Arts Center of Jeollabuk-do	s60	385602	313834	전북 전주
+Space of BTS	m70	556029	298077	서울 중구
+Start of Myeondong Shopping Street	m70	556418	298611	서울 중구
+Statue of Admiral Yi Sun-sin	s80	557101	297694	서울 종로구
+Statue of Brothers	s50	553508	297617	서울 용산구
+Statue of Gangnam Style	s60	551222	306068	서울 강남구
+Statue of King Sejong the Great	s90	557284	297688	서울 종로구
+Stele of State Preceptor Jingak	s70	528680	301874	경기 수원
+Stereotype Of Busan	f70	315487	506466	부산 부산진구
+Suji-gu Office Station	t70	532283	309541	경기 용인
+Suspension Bridge of Gamaksan Mt	s70	593731	294710	경기 파주
+T'way GMP Office	s80	555325	281189	서울 강서구
+Taejongdae Resort Park Office	s70	305964	507998	부산 영도구
+Tales of Bartensta	c80	528254	305852	경기 수원
+Taste Of Korea	s70	557828	298553	서울 종로구
+Taste Of Thailand	f90	495939	304340	경기 평택
+Temple of Tempo	c80	315362	506817	부산 부산진구
+The Best Of All	f70	551766	302161	서울 강남구
+The Cinema of Aki	s50	554780	292326	서울 마포구
+The Garden Of Tolstoy	s70	555862	298934	서울 중구
+The House of Changwon	s80	324446	468165	경남 창원
+The Independence Hall of Korea	s90	478521	323067	충남 천안
+The Story of Alice	c90	547510	287054	서울 금천구
+The Story of Alice	s90	463887	342220	충북 청주
+The Top of Bukhansan Mt	s60	565842	297816	경기 고양
+Three of Cups	c80	549366	302806	서울 강남구
+Tomb of King Ilseong	s50	381371	522160	경북 경주
+Tomb of Queen Jindeok, Gyeongju	s60	388683	520171	경북 경주
+Turn Off	c70	538252	266120	인천 연수구
+Two IFC Office Tower	s80	552517	292523	서울 영등포구
+TÄSk Officina	m50	552927	296828	서울 용산구
+Urban Food Office	f80	550593	275716	경기 부천
+War Memorial of Korea	s82	553659	297712	서울 용산구
+Whittard of Chelsea KR	m70	552469	303781	서울 강남구
+Willys Office	f90	386653	459548	대구 중구
+Yeon Art Of Gallery	s70	465094	444706	서울 중구
+earl of sandwich	f70	549913	304408	서울 강남구
+gut office coffee	c60	387141	458906	대구 대구
+oFFoN	c90	316527	515835	부산 해운대구
+off.o	c70	323190	524383	부산
+one of d	c60	555678	293419	서울 서대문구
+out of office	f60	522506	312161	경기 용인
+금정산 북문	s70	327546	505756	부산 금정구
+금정산성 북문	s70	326441	505778	부산 금정구
+김해읍성 북문	s70	323746	488300	경남 김해
+깁미타코	f70	382004	313963	전북 전주
+깁미타코 동명점	f80	314856	292413	광주 동구
+달꽃담	f70	555588	294648	서울 마포구
+달꽃블룸	m80	560057	292115	서울 은평구
+달꽃언덕	f70	283089	246172	전남 무안
+달꽃크레페 안양점	f70	540022	292252	경기 안양
+대정 제주 통도야지 왕소금 생구이	f70	318653	290497	광주 북구
+대한민국 Republic of Korea	s50	556066	302505	서울 성동구
+도넛드로잉	f80	535261	310091	경기 성남
+도넛상회	f70	528284	311253	경기 용인
+도넛인사이드도넛	f70	547651	289767	서울 금천구
+도넛클랜	f70	540223	263989	인천 연수구
+도넛킬러	f60	563669	321408	경기 남양주
+도넛킬러	f70	547964	314822	경기 하남
+도넛킬러 현대백화점신촌점	f70	555645	293655	서울 서대문구
+도넛플랜트 뉴욕시티 분당야탑점	f50	541313	312726	경기 성남
+도넛플랜트 뉴욕시티 일산홈플러스점	f80	565904	276884	경기 고양
+도넛플랜트 동부이촌점	c70	552646	297016	서울 용산구
+독주	f70	520661	307438	경기 화성
+동방의 빛 Light of East	f62	317960	507600	부산 부산진구
+동방의 빛 Light of East	f72	315937	505849	부산 부산진구
+돼지만 왕소금 구이	f72	381311	452477	대구 달서구
+돼지만 왕소금구이	f70	320341	506869	부산 동래구
+듀크 로스터리 앤 도넛	c70	477559	312893	충남 천안
+떡의 미학	f70	556952	293221	서울 서대문구
+떡의나라	f70	559234	301651	서울 성북구
+마당쇠 왕소금구이	m70	316834	517072	부산 해운대구
+맛찬들 3.5 왕소금구이	f60	386295	522190	경북 경주
+맛찬들 3.5 왕소금구이	f70	536492	310727	경기 성남
+맛찬들 3.5 왕소금구이	f70	548761	298120	서울 서초구
+맛찬들 왕소금구이	f50	531713	283582	경기 안산
+맛찬들 왕소금구이	f70	434034	338781	대전 서구
+맛찬들 왕소금구이	f70	442549	339149	대전 유성구
+맛찬들 왕소금구이	f72	551138	305696	서울 강남구
+맛찬들 왕소금구이	f80	483145	313388	충남 천안
+맛찬들 왕소금구이	f80	538223	296183	경기 안양
+맛찬들 왕소금구이	f80	550337	276095	경기 부천
+맛찬들 왕소금구이 대구 본점	f80	387030	459100	대구 북구
+맛찬들 왕소금구이 대구 본점	f90	392283	454653	대구 북구
+맛찬들 왕소금구이 울산 삼산점	f70	354154	533770	울산 남구
+맛찬들 왕소금구이 울산 일산점	f60	353720	531699	울산 남구
+맛찬들3.5 왕소금구이	f90	405621	537731	경북 포항
+맹산반딧불이자연학교	s80	541211	313017	경기 성남
+맹산식당	f80	556116	300500	서울 중구
+모스트오브 Most Of	m60	279003	238393	전남 목포
+바 빅라이츠	f70	553546	301025	서울 용산구
+밥한끼차한잔	f70	394351	456002	대구 북구
+밥한상	f60	559271	322786	경기 남양주
+밥한상	f70	586917	317714	경기 포천
+밥한톨	f70	435234	337311	대전 서구
+백만불 왕소금 숮불구이	f80	528202	301741	경기 수원
+범어 맛찬들 왕소금구이	f80	385884	462273	대구 수성구
+봄빛부엌	f70	590941	373872	강원 춘천
+봉지공방	m60	549690	293510	서울 동작구
+북문	s90	565785	296725	경기 고양
+북문감자탕	f80	529225	301240	경기 수원
+북문닭발	f80	529057	301653	경기 수원
+북문당 대전은행점	f50	451921	367140	대전 중구
+북문당 세종새롬점	f70	450748	324328	세종 연기
+북문돼지네	f90	528892	301316	경기 수원
+북문로떡볶이	f70	442455	338937	대전 유성구
+북문로떡볶이	f70	470891	341698	충북 청주
+북문로떡볶이	f70	529715	306957	경기 용인
+북문로떡볶이 죽전점	f70	533180	312574	경기 용인
+북문아구찜	f80	557261	293729	서울 서대문구
+북문아구탕	f80	529041	301459	경기 수원
+북문유치회관	f90	529027	301109	경기 수원
+성종대왕릉 Royal Tomb of King Seongjong	s80	550873	304641	서울 강남구
+속초면옥 달꽃식당	f80	556454	302975	서울 성동구
+숑마오짬뽕명가	f50	438588	337945	대전 유성구
+수원 북문	h83	529113	301367	경기 수원
+숲속의 책놀이터 정음	c70	459290	329201	세종 청주
+스타벅스 올림픽공원 북문점	c80	552540	312585	서울 강동구
+알리바바커피&도넛	c70	549291	289664	서울 영등포구
+어린이대공원 북문	s50	555226	308213	서울 광진구
+엠티 도넛	c70	550086	309507	서울 송파구
+영화 창의도시 부산 Busan City of Film	s70	317132	512708	부산 해운대구
+오버도즈 도넛앤커피	f90	554662	304665	서울 성동구
+오펜 OFFEN	c90	463319	345599	충북 청주
+올웨더 도넛	f62	556923	292996	서울 마포구
+올웨더 도넛	f62	557287	292958	서울 서대문구
+왕소곱창	f53	529682	299685	경기 수원
+왕소금구이	f45	352384	531866	울산 남구
+왕소금구이	f50	556473	299539	서울 중구
+왕소금구이	f72	552036	303667	서울 강남구
+왕소금구이	f83	315543	505563	부산 부산진구
+왕소나무막국수	f50	574508	379629	춘천
+용띠네	f70	308550	409850	경남 사천
+을지로 of	s80	556681	299307	서울 중구
+장태산 자연휴양림	h80	421826	333935	대전 서구
+장태산 황토가마펜션	h70	422873	334470	대전 서구
+쟝블랑제리	f70	548420	298089	서울 동작구
+전남대학교 봉지 Bong-ji pond	s50	317710	290664	광주 북구
+전쟁기념사업회 War Memorial of Korea	s70	552562	297328	서울 용산구
+진해맛집 사재감 참숯 왕소금구이 진해점	f60	314011	470763	경남 창원
+천가네 왕소금구이	f70	410881	441796	경북 구미
+카페 그날의 분위기, mood of the day	c50	463729	348981	충북 청주
+카페 모로뷰 cafe more of You	c80	262786	276160	서울 중구
+캘리포니아 도넛클럽 화정	f70	563370	283285	경기 고양
+커핀 그루나루 올림픽공원 북문점	c40	552502	312672	서울 강동구
+크리스피 크림 도넛	f50	381860	310645	전북 전주
+크리스피 크림 도넛	f70	442594	338972	대전 유성구
+크리스피 크림 도넛	f80	554120	297167	서울 용산구
+크리스피 크림 도넛 구미역사점	f90	412820	433121	경북 구미
+크리스피 크림 도넛 대구 동성로 점	f70	387135	459455	대구 중구
+크리스피 크림 도넛 롯데 평촌점	f50	539019	295085	경기 안양
+텀브커피 북문로점	c60	463801	348850	충북 청주
+팔당 M키친&카페	c90	556234	323209	경기 남양주
+포은 정몽주선생 묘역 Tomb of Jeong Mong Ju	s80	533939	317786	경기 용인
+풀빗	h70	133655	226676	제주
+핑너겟쇼룸	m60	549514	272356	인천 부평구
+현대오피스 Hyundai Office	m60	434640	340099	대전 대덕구
+흥천사	s50	481307	403576	충북 괴산
+흥천사	s80	399066	270502	전북 군산
+흥천사	s90	559853	300808	서울 성북구
+흥천체육공원	s50	533127	354761	여주

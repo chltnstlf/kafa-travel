@@ -1,0 +1,112 @@
+10 Square Oslohoehyeon	c70	555816	298009	서울 중구
+3 1운동 계단	s80	386753	458651	대구 중구
+3.1 독립 기념탑	s70	527753	301172	경기 수원
+3.14파이	c50	480696	310568	충남 천안
+31 Dried Seafood	f70	579489	491550	강원 강릉
+3133 셀러	m80	553739	289378	서울 영등포구
+313팩토리 시흥점	m70	538025	285416	경기 시흥
+316양카롱과 커피	c90	537606	302657	경기 광명
+31page	h60	558241	304872	서울 동대문구
+31갤러리	s42	557408	298535	서울 종로구
+31건어물	f70	575496	489845	강원 강릉
+79founyard Dongtan North Square	c70	520487	307355	경기 화성
+Amore Square	m70	552874	296898	서울 용산구
+Baskin Robbins 31	f70	322959	508808	부산 금정구
+Baskin Robbins 31	f70	499478	314720	경기 평택
+Baskin Robbins 31	f70	537732	313291	경기 성남
+Baskin Robbins 31	f70	551246	305203	서울 강남구
+Baskin Robbins 31	f70	556717	281917	서울 강서구
+Baskin Robbins 31	f70	561035	273205	경기 김포
+Baskin Robbins 31	f70	564962	307692	서울 노원구
+Baskin Robbins 31	f70	578678	299187	경기 양주
+Baskin Robbins 31	f70	579462	307931	경기 양주
+Baskin Robbins 31	f72	381416	452375	대구 달서구
+Baskin Robbins 31	f72	386716	469656	대구 동구
+Baskin Robbins 31	f72	531968	308352	경기 용인
+Baskin Robbins 31	f72	532605	310982	경기 용인
+Baskin Robbins 31	f72	537382	295744	경기 안양
+Baskin Robbins 31	f72	542024	290919	경기 안양
+Baskin Robbins 31	f72	553836	312704	서울 강동구
+Baskin Robbins 31	f72	553952	294750	서울 마포구
+Baskin Robbins 31	f72	555732	316874	서울 강동구
+Baskin Robbins 31	f72	556435	297671	서울 중구
+Baskin Robbins 31	f73	555313	315494	서울 강동구
+Baskin Robbins 31	f83	539532	293092	경기 안양
+Baskin Robbins 31 배스킨라빈스	f70	381843	453988	대구 달서구
+Baskin Robbins 31 배스킨라빈스	f70	391314	454790	대구 북구
+Baskin Robbins 31 배스킨라빈스	f72	387045	463654	대구 수성구
+Baskin Robbins 31 배스킨라빈스	f72	388120	466595	대구 동구
+Beduri Square 배두리광장	f92	147278	250508	제주 청주
+Beduri Square 배두리광장	f92	148966	249300	제주 청주
+Better Squere	f70	537821	275356	경기 시흥
+Bliss Beer 312	f70	556469	296728	서울 서대문구
+Brew 3.14	f90	557441	298990	서울 종로구
+Bukhansan Manam's Square	s60	564380	300339	서울 강북구
+CGV Square	m70	534084	310669	경기 성남
+COFFEE 1OZ	c80	521565	332163	경기 용인
+Cafe 312	c50	295140	349794	전남 순천
+Cafe 316	c50	479085	312828	충남 천안
+Clarimento Square	c70	556015	283606	서울 강서구
+Coffee Square	c70	548074	289309	서울 구로구
+Coffee Square	c70	558496	302646	서울 성북구
+Food Square	f60	545203	245172	인천 중구
+Food Square	f70	564048	313384	경기 남양주
+GOOD SQUISH	m70	557945	296988	서울 종로구
+Gallery The Square	f80	558301	298682	서울 종로구
+Gangnam Sq	s82	549864	302757	서울 강남구
+Gangnam Square	s60	549314	303043	서울 강남구
+Gourmet Square	f70	555917	283556	서울 강서구
+Gwangbok-ro Fountain Square	m70	309868	503567	부산 중구
+Gwanghwamun Square	s73	556584	300309	서울 중구
+Gwanghwamun Square	s73	556641	299998	서울 중구
+Gwanghwamun Square	s73	557202	297684	서울 종로구
+K Square City Building	s70	556858	298017	서울 중구
+K-Pop Square	m70	555546	292158	서울 마포구
+Line Friends Square	m70	552036	302212	서울 강남구
+Line Friends Square	m70	554214	305622	서울 성동구
+Line Friends Square	m70	556379	298458	서울 중구
+Mic Impact M Square	f72	554314	295335	서울 마포구
+Mic Impact M Square	f72	556931	298403	서울 중구
+OWEN CLUB Squash	s70	555886	299989	서울 강남구
+Ocean Square	m60	548158	304321	서울 강남구
+Robin's Square	f90	555063	292301	서울 마포구
+Room #31301	h70	565644	467022	강원 평창
+Round Coffee Square	c70	388491	461001	대구 북구
+Royal Square Hotel	h80	556076	281033	서울 강서구
+SKY 31 Food Avenue	f70	551267	310262	서울 송파구
+Seobu Square Soup	f60	540591	268361	인천 연수구
+Seven Square	f90	556524	297796	서울 중구
+Sinsarang 318	f40	551587	301847	서울 서초구
+Sky 31 Food Avenue	f70	557149	298341	서울 종로구
+Square	c7x	432715	340565	대전 중구
+Square 81	c90	566665	276605	경기 고양
+Square Coffee	c70	437433	331861	대전 유성구
+Square Garden	f70	559354	333793	경기 남양주
+Square and Triangle	m70	559044	306207	서울 동대문구
+Square카페	c90	459742	346642	충북 청주
+Squeeze Brewery	f60	587001	372720	강원 춘천
+Squirrel	c70	554534	301697	서울 성동구
+The Square	f72	550565	302876	서울 강남구
+The Y Square	m70	523578	318855	경기 용인
+Time Square Cgv Sphere X	s70	551701	290317	서울 영등포구
+UH Suite Seoul Square	h70	556307	297721	서울 중구
+UP SQUARE	m90	354128	533895	울산 남구
+Urban Square	c90	554729	291816	서울 마포구
+baskin robbins 31	f70	308186	408637	경남 사천
+baskin robbins 31 김해 이마트	f70	322958	487205	경남 김해
+keller squatter seoul 케일러	f50	552674	304162	서울 강남구
+square21212121	f80	553969	289467	서울 영등포구
+기찻길 315	c90	280969	240062	전남 목포
+대구 서구 서대구로 318 1층 Sktelecom 북부직영점	s80	388609	455752	대구 대구
+더스퀘어즈 갤러리 THE SQUARES gallery	s60	555953	294456	서울 마포구
+베스킨라빈스 31	f80	555823	293878	서울 마포구
+브루 3.14	f70	557449	298988	서울 종로구
+스퀴즈브루어리 Squeeze Brewery	f90	538797	370915	경기 양평
+안성 3.1운동 기념관	s60	506173	317476	경기 안성
+에스프레소 스퀘어, Espresso Square	f80	576212	490130	강원 강릉
+제암리 3.1 운동 순국유적지	s80	512618	289182	경기 화성
+짱 숯불갈비	f60	148790	249262	제주 청주
+카페 봉갑리 318	c70	451246	290228	충남 공주
+폴 310	f80	554816	292214	서울 마포구
+해운대 31cm 해물칼국수	f70	406355	538793	경북 포항
+해운대 31cm 해물칼국수	f92	317290	517483	부산 해운대구

@@ -1,0 +1,79 @@
+2도맥주	f50	523610	320100	경기 용인
+2도비어	f60	555957	292370	서울 마포구
+2도비어	f70	551105	291038	서울 영등포구
+2도비어	f80	532396	309563	경기 용인
+2도비어	f80	545221	290231	서울 금천구
+2도비어 금천시흥점	f80	555886	299989	서울 중구
+2도에이징	f70	550166	293426	서울 동작구
+Bar Oasis	f70	315459	511977	부산 수영구
+Daily Oasis	c60	322308	468421	경남 창원
+Daily Oasis	f70	540991	313004	경기 성남
+Dal Oasis	f50	317155	406644	경남 진주
+Dalpub Oak Grill + Pub	f90	551759	310337	서울 송파구
+Geoje Oasis Hotel	h80	288574	460386	경남 거제
+Guro Hotel Oasis	h70	548333	290082	서울 구로구
+Haute Oat	c50	554122	295578	서울 마포구
+Hidden Oasis	s70	527929	315363	경기 용인
+Lab Oasis	f80	559119	294363	서울 서대문구
+Lab Oasis	f90	561912	291803	서울 은평구
+O Art	f7x	529704	304575	경기 수원
+OAFU	c90	553843	305559	서울 성동구
+OAKLEY	m70	555696	292345	서울 마포구
+OAO SEOUL	s80	553750	307488	서울 광진구
+OAR COFFEE	c90	384060	520765	경북 경주
+OASIS cafe & restaurant	f90	553168	298174	서울 용산구
+OATT	c70	554197	306062	서울 성동구
+Oaas	c70	536015	303806	경기 용인
+Oak Berry	c7x	547666	242644	인천 중구
+Oak Restaurant & Bar	f60	551101	305832	서울 강남구
+Oak Valley Resort	h90	543429	381930	강원 원주
+Oak Valley奧麗山莊滑雪場渡假村	h62	543451	381873	강원 원주
+Oakberry Açai	f70	552653	287485	서울 양천구
+Oakberry Açaí	c70	550395	300578	서울 서초구
+Oakberry Açaí	c70	552593	292851	서울 영등포구
+Oakberry Açaí	f70	556464	298157	서울 중구
+Oakberry Pangyo Station	c70	539427	311221	경기 성남
+Oakberry Seoul	f70	550239	302461	서울 강남구
+Oakloud	f50	533185	392626	강원 원주
+Oakview Restaurant	f60	543392	381881	강원 원주
+Oakwood Premier Coex Center Seoul	h90	551114	305834	서울 강남구
+Oakwood Premier Incheon	h90	538926	264419	인천 연수구
+Oakwood Yeouido Park Seoul	h70	552824	292007	서울 영등포구
+Oars	s90	575841	489156	강원 강릉
+Oas	m76	315747	511515	부산 수영구
+Oase	f9x	315886	517062	부산 해운대구
+Oase Seafood Buffet-자갈치 시장	f50	309635	503001	부산 중구
+Oasi	f72	562107	291640	서울 은평구
+Oasis	f93	552476	304060	서울 강남구
+Oasis	h82	558880	301244	서울 종로구
+Oasis	h94	556890	297701	서울 중구
+Oasis	m74	550425	301114	서울 서초구
+Oasis Coffee	c80	492206	305776	충남 아산
+Oasis Guesthouse	h90	555444	292865	서울 마포구
+Oasis Jiu Jitsu	s60	276331	366740	전남 여수
+Oasissisao	f80	532906	307124	경기 용인
+Oasisu	c70	555809	301177	서울 중구
+Oasita Hostel	h70	315470	291599	광주 동구
+Oat House	f70	149628	290756	제주
+Oatnuts	f70	386122	459827	대구 중구
+Oats	c70	557198	297778	서울 종로구
+Oats Coffee	c90	554038	296777	서울 용산구
+Oats Coffee	c90	556524	292152	서울 마포구
+Oaza-오아자	c80	385998	463354	대구 수성구
+Oazo	c70	355584	532063	울산 중구
+Sauvage Oasis	m60	386366	460548	대구 중구
+Sweet Oak	f90	533116	392920	강원 원주
+Thanks, Oat	c70	553318	298996	서울 용산구
+Thanks, Oat	f80	557875	298459	서울 종로구
+The Oasis	s70	555053	300259	서울 중구
+Woo Lae Oak	f90	556819	299873	서울 중구
+oakwoodpremierseoul	h60	551163	305772	서울 강남구
+땡스오트 Thanks, Oat	m90	556618	291982	서울 마포구
+부산 자갈치시장 Oase Seafood Buffet	f90	309659	503024	부산 중구
+오아시스랩 Oasis Lab	c80	555086	291913	서울 마포구
+오아시스코리아 Oasis Korea Co., Ltd	m80	556994	298746	서울 중구
+오트 성수 Oatt Seongsu	c80	477960	495039	서울 마포구
+오트 연희 Oatt Yeonhui	f90	556952	293227	서울 마포구
+우리생협 OASIS	m70	549234	302699	서울 서초구
+우리생협 Oasis	m70	552880	303278	서울 강남구
+타파스옥 Tapas Oak	f70	557570	297127	서울 종로구

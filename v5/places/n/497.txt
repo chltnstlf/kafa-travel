@@ -1,0 +1,2183 @@
+117 Park	f90	557161	297066	서울 종로구
+2046 PAN-STEAK	f72	556957	298405	서울 종로구
+2046 Pan Steak	f50	387571	459551	대구 중구
+2046 PanSteak	f82	558054	298663	서울 종로구
+245 서랍	f90	541871	293227	경기 안양
+32 Parfait	f90	555274	292159	서울 마포구
+5.18 Memorial Park	s80	315575	285717	광주 서구
+626 Pasta	f90	437987	332501	대전 유성구
+63 Buffet Pavilion	f70	551984	294009	서울 영등포구
+6월의 강 PASTA & STEAK	f70	532538	312488	경기 용인
+88 Pancakes	f60	566794	304698	서울 도봉구
+9.81 PARK	s90	138995	236633	제주
+9o le pain	f70	540888	297277	경기 안양
+A Cote du Parc	f60	554660	304155	서울 성동구
+A Garden Path	c80	309477	491872	부산 강서구
+Acqua Di Parma Yellow Cafe	c70	551282	310168	서울 송파구
+Agnes Park	s90	287081	447498	경남 통영
+Aju Park Hotel	h60	289384	469292	경남 거제
+Aldera Royal Palace, 얼데란 Alderaan	s70	544968	313357	경기 성남
+Aller à Paris	f70	549694	313415	서울 송파구
+Alley Pansteak	f50	147747	252365	제주
+Alley Pansteak	f50	150970	252200	제주 서귀포
+Amazing Park,pocheon	s60	592677	314159	경기 포천
+Amethyst Cavern Park	s80	362464	535618	울산 북구
+Amnam Park Cliff Walk	s70	306350	502103	부산 서구
+Ani Park	c70	548685	302855	서울 서초구
+Anitta Pasta	f60	135890	229636	제주
+Ankara Palace	f70	553472	299558	서울 용산구
+Annise Pastry	f40	554259	301113	서울 용산구
+Anniv Patisserie	f70	556811	292900	서울 서대문구
+Ansan Lake Park	s80	531883	282571	경기 안산
+Ansan Urban Nature Park	s80	557939	293771	서울 서대문구
+Anyangcheon Ecological Park	s70	552509	288228	서울 양천구
+Aori Park	m50	553431	306837	서울 광진구
+Apsan Park	s60	382000	457900	대구 남구
+Apsan Park	s70	388443	456075	대구 서구
+Ara Central Park	s70	558816	271045	인천 서구
+Art Paradiso	h90	543714	245751	인천 중구
+Art Works Paris Seoul Gallery	s70	557913	298599	서울 종로구
+Art gallery hidden palace	s60	555850	294609	서울 마포구
+Artisan Bakery & Cafe, Panibelli	c90	315015	294415	광주 동구
+Asian Park	s70	551011	307606	서울 송파구
+Atelier Park	s50	553668	299143	서울 용산구
+Atelier Park Dong-Soo	s60	467195	258836	충남 서산
+Atomy park	s80	445541	311071	충남 공주
+Auto parts store	c70	560667	305875	서울 성북구
+Baci & Pane	f70	551577	313121	서울 송파구
+Balance Patisserie	f60	554244	305402	서울 성동구
+Bandal Park	s80	525064	307832	경기 수원
+Banpo Hangang Park	s72	550427	299191	서울 서초구
+Banpo Hangang Park	s82	551031	299556	서울 서초구
+Banpo Park	s62	549838	299137	서울 서초구
+Bar Paris	f80	148767	249103	제주 청주
+Bar 열정의선창 Passion's Dock	f80	555821	291707	서울 마포구
+Barn and Papa	f60	501306	311137	경기 평택
+Basta Pasta	f50	317475	406898	경남 진주
+Bawi Pasta Bar	f70	550435	300407	서울 서초구
+Beache Palace	h50	423929	253145	충남 보령
+Beacon Hill Park	s60	495486	305662	경기 평택
+Bear Paw Sports Pub and Grill	f90	495858	304374	경기 평택
+Beard Papa	c70	555347	297096	서울 중구
+Beard Papa's	f70	524125	338993	경기 이천
+Bears Park	s50	546318	266087	인천 미추홀구
+Bidulgi Park	s60	548333	308585	서울 강남구
+Billunch Pancake	f90	558237	299989	서울 종로구
+Bistro Papo	f70	408852	539100	경북 포항
+Blu shaak Paledecz 블루샥 팔레드시즈점	c80	316020	516645	부산 해운대구
+Blue Park City	s60	150599	246394	제주 여수
+Blue Wave Park	s70	525841	304971	경기 수원
+Bongcheon Pal-dong	s60	548045	294086	서울 관악구
+Bongmu Leports Park	s72	391667	465000	대구 동구
+Bongmu Leports Park	s72	392050	464838	대구 동구
+Bonte the palace 131	s60	557510	298843	서울 종로구
+Book Cafe Pao	c70	555841	294605	서울 마포구
+Book Park	s82	553900	300200	서울 용산구
+Booraksan Culture Park	s70	507385	307261	경기 평택
+Boramae Park	s50	434819	338467	대전 서구
+Boramae Park	s80	549333	291950	서울 동작구
+Borissou Paris	f70	552551	304900	서울 강남구
+Botongnaleui Pasta	f60	545384	270187	인천 남동구
+Buffet Park	f90	565827	277328	경기 고양
+Bukchon Dol Hareubang Park	s70	153908	268930	제주
+Bukhansan National Park	s40	561902	299696	서울 성북구
+Bukhansan National Park	s70	567500	298199	서울
+Bun Patty Bun	f70	529786	360390	경기 여주
+Bun Patty Bun	f90	552619	292806	서울 영등포구
+Bun Patty Bun 번패티번	f90	539316	311215	경기 성남
+Bundang Central Park	s80	537708	312380	경기 성남
+Busan Children's Grand Park	s60	318463	504353	부산 부산진구
+Busan Citizen Park, 송상현광장	s70	319076	507951	부산 연제구
+Butter Finger Pancake	f80	537217	310593	경기 성남
+Butterfinger Pancakes	f70	549905	302559	서울 강남구
+Butterfinger Pancakes	f90	551179	309904	서울 송파구
+Byeonsan-bando National Park	s70	364400	258601	전북 부안
+C'est Parti	f70	555904	292013	서울 마포구
+CAFFE PASCUCCI	c70	338312	534536	울산 토지구
+CAFFE PASCUCCI	c70	355383	531818	울산 중구
+CAFFE PASCUCCI	c70	437678	339395	대전 유성구
+CAFFE PASCUCCI	c70	481376	310686	충남 천안
+CAFFE PASCUCCI	c70	484428	313786	충남 천안
+CAFFE PASCUCCI	c70	506152	393935	충북 충주
+CAFFE PASCUCCI	c70	522566	307319	경기 화성
+CAFFE PASCUCCI	c70	557224	297691	서울 종로구
+CAFFÈ PASCUCCI	c70	434777	337612	대전 서구
+CAFFÉ PASCUCCI	c70	311518	504282	부산 동구
+CAFFÉ PASCUCCI	c70	317017	494840	부산 강서구
+CAFFÉ PASCUCCI	c70	322032	284639	광주 광산구
+CAFFÉ PASCUCCI	c70	385912	456162	대구 달서구
+CAFFÉ PASCUCCI	c70	386711	459385	대구 중구
+CAFFÉ PASCUCCI	c70	526084	303503	경기 수원
+CAFFÉ PASCUCCI	c70	534052	311262	경기 성남
+CAFFÉ PASCUCCI	c70	536011	293037	경기 군포
+CAFFÉ PASCUCCI	c70	536021	311449	경기 성남
+CAFFÉ PASCUCCI	c70	539016	309335	경기 성남
+CAFFÉ PASCUCCI	c70	544897	245329	인천 중구
+CAFFÉ PASCUCCI	c70	548260	300438	서울 서초구
+CAFFÉ PASCUCCI	c70	548266	301776	서울 서초구
+CAFFÉ PASCUCCI	c70	548552	303370	서울 강남구
+CAFFÉ PASCUCCI	c70	548887	303097	서울 서초구
+CAFFÉ PASCUCCI	c70	549347	291019	서울 영등포구
+CAFFÉ PASCUCCI	c70	549925	311151	서울 송파구
+CAFFÉ PASCUCCI	c70	550422	275758	경기 부천
+CAFFÉ PASCUCCI	c70	550427	304797	서울 강남구
+CAFFÉ PASCUCCI	c70	551069	306340	서울 강남구
+CAFFÉ PASCUCCI	c70	551412	304194	서울 강남구
+CAFFÉ PASCUCCI	c70	551772	304010	서울 강남구
+CAFFÉ PASCUCCI	c70	553610	297195	서울 용산구
+CAFFÉ PASCUCCI	c70	554100	306818	서울 광진구
+CAFFÉ PASCUCCI	c70	556420	300598	서울 중구
+CAFFÉ PASCUCCI	c70	556983	298953	서울 종로구
+CAFFÉ PASCUCCI	c70	558372	300150	서울 종로구
+CAFFÉ PASCUCCI	c70	570873	268636	경기 파주
+CIA PAPA	f70	552098	296744	서울 용산구
+CITY PARK	s90	554541	307908	서울 광진구
+CLAIR PATISSIER	c70	564689	278939	경기 고양
+CM Park Hotel	h90	457571	449519	경북 예천
+Cafe Artisee Tower Palace	c40	548790	305242	서울 강남구
+Cafe C’est Parti	c90	477915	300420	충남 아산
+Cafe De Paris	c70	555474	292611	서울 마포구
+Cafe PAN	c50	551483	301946	서울 강남구
+Cafe PaPabeans 법원점	c60	295110	348801	전남 순천
+Cafe Page	c50	543967	516781	강원 삼척
+Cafe Pagus 사북쉴만한물가점	c60	538080	466100	강원 정선
+Cafe Papio	c70	535828	293228	경기 군포
+Cafe Para	c70	540201	311008	경기 성남
+Cafe Parnell	c70	552533	303465	서울 강남구
+Cafe Pasadena	f90	548320	292887	서울 관악구
+Cafe Pascucci	c52	149876	250759	제주 서귀포
+Cafe Pascucci	c70	127864	227490	제주 서귀포
+Cafe Pascucci	c70	302338	480732	부산 강서구
+Cafe Pascucci	c70	316775	511578	부산 수영구
+Cafe Pascucci	c70	353892	532877	울산 남구
+Cafe Pascucci	c80	548671	301592	서울 서초구
+Cafe Pascucci	c90	142369	240841	제주
+Cafe Pascucci	c90	526572	299997	경기 수원
+Cafe Pascucci	c90	545918	295515	서울 관악구
+Cafe Pascucci	c92	148686	247900	제주 서귀포
+Cafe Pascucci 상무Dy	c60	315377	285198	광주 서구
+Cafe Passe Composee	c80	528121	248732	인천
+Cafe Patisserie Hans	c50	557132	296159	서울 종로구
+Cafe Paul	f90	547757	295665	서울 관악구
+Cafe Paw	c50	548989	303303	서울 서초구
+Cafe Paw	c52	553486	309177	서울 광진구
+Cafe Paw	c52	553953	309338	서울 광진구
+Cafe Pit A Pat	c60	310280	504000	부산 중구
+Cafe The Park	c60	557561	295750	서울 종로구
+Cafe de paris	c70	556250	298378	서울 중구
+Cafe de paris garosugil カロスキル	f70	552006	302279	서울 강남구
+Cafe pantry	c80	490371	353104	충북 진천
+Cafe pate	c60	315343	506168	부산 부산진구
+Cafe pausa	c60	124090	243113	제주 서귀포
+Caffe PAGUS	c60	541221	312556	경기 성남
+Caffe Pagus	c60	534468	281873	경기 안산
+Caffe Pascucci	c50	314563	284931	광주 서구
+Caffe Pascucci	c50	353240	532014	울산 남구
+Caffe Pascucci	c50	462677	343229	충북 청주
+Caffe Pascucci	c60	311080	503916	부산 동구
+Caffe Pascucci	c60	315299	465856	경남 창원
+Caffe Pascucci	c60	411684	418246	경북 김천
+Caffe Pascucci	c70	316013	287914	광주 서구
+Caffe Pascucci	c70	325459	508465	부산 금정구
+Caffe Pascucci	c70	333817	502737	경남 양산
+Caffe Pascucci	c70	349996	542884	울산 동구
+Caffe Pascucci	c70	353519	531976	울산 남구
+Caffe Pascucci	c70	367620	252849	전북 부안
+Caffe Pascucci	c70	387074	459377	대구 중구
+Caffe Pascucci	c70	428429	324824	충남 계룡
+Caffe Pascucci	c70	434429	338427	대전 서구
+Caffe Pascucci	c70	436223	338492	대전 서구
+Caffe Pascucci	c70	442506	338399	대전 유성구
+Caffe Pascucci	c70	482921	314047	충남 천안
+Caffe Pascucci	c70	492359	305749	충남 아산
+Caffe Pascucci	c70	492412	291730	경기 평택
+Caffe Pascucci	c70	501347	314513	경기 평택
+Caffe Pascucci	c70	539852	372350	경기 양평
+Caffe Pascucci	c70	547226	314239	경기 성남
+Caffe Pascucci	c70	556717	280200	서울 강서구
+Caffe Pascucci	c70	557546	300199	서울 종로구
+Caffe Pascucci	c70	564420	262602	경기 김포
+Caffe Pascucci	c70	565965	276942	경기 고양
+Caffe Pascucci	c70	570169	354654	경기 가평
+Caffe Pascucci	c70	570183	354364	경기 가평
+Caffe Pascucci	c80	148157	250519	제주 청주
+Caffe Pascucci	c80	354841	532415	울산 남구
+Caffe Pascucci	c80	480895	314790	충남 천안
+Caffe Pascucci	c80	541737	267718	인천 연수구
+Caffe Pascucci	c80	545775	316441	경기 성남
+Caffe Pascucci	c90	409569	442908	경북 구미
+Caffe Pascucci	c90	412129	432403	경북 구미
+Caffe Pascucci	c90	525899	304511	경기 수원
+Caffe Pascucci	c90	548439	303732	서울 서초구
+Caffe Pascucci	c90	622225	458430	강원 속초
+Caffe Pascucci	f80	434114	338944	대전 서구
+Caffe Pascucci	f90	323182	508451	부산 금정구
+Caffe Pascucci 부산남천점	c90	315528	506072	부산 부산진구
+Caffe Paséo	c70	434464	330458	대전 유성구
+Caffe Pause	c70	530296	285345	경기 안산
+Caffe pascucci	c50	461723	344817	충북 청주
+Caffe pascucci	c80	148958	252360	제주 성남
+CaffÉ Pascucci	c50	317120	406164	경남 진주
+CaffÉ Pascucci	c50	545140	312823	경기 성남
+CaffÉ Pascucci	c50	548537	278047	경기 부천
+CaffÉ Pascucci	c50	551123	305017	서울 강남구
+CaffÉ Pascucci	c50	556117	298264	서울 중구
+CaffÉ Pascucci	c50	557231	297382	서울 종로구
+CaffÉ Pascucci	c50	558064	304821	서울 동대문구
+CaffÉ Pascucci	c50	561865	291922	서울 은평구
+CaffÉ Pascucci	c60	391023	481504	경북 경산
+CaffÉ Pascucci	c60	544563	270161	인천 남동구
+CaffÉ Pascucci	c60	545209	270974	인천 남동구
+CaffÉ Pascucci	c70	477519	244835	충남 서산
+CaffÉ Pascucci	c70	530190	286466	경기 안산
+CaffÉ Pascucci	c70	552629	291763	서울 영등포구
+CaffÉ Pascucci	c70	553702	288017	서울 양천구
+CaffÉ Pascucci	c80	490189	263039	충남 당진
+CaffÉ Pascucci	c80	515739	306487	경기 오산
+CaffÉ Pascucci	c80	520497	306907	경기 화성
+CaffÉ Pascucci	c80	531965	306141	경기 용인
+CaffÉ Pascucci	c80	534760	392838	강원 원주
+CaffÉ Pascucci	c80	538747	264417	인천 연수구
+CaffÉ Pascucci	c80	550370	276082	경기 부천
+CaffÉ Pascucci	c80	550544	305561	서울 강남구
+CaffÉ Pascucci	c80	550603	302400	서울 강남구
+CaffÉ Pascucci	c80	551512	310014	서울 송파구
+CaffÉ Pascucci	c80	553573	309521	서울 광진구
+CaffÉ Pascucci	c80	555937	280199	서울 강서구
+CaffÉ Pascucci	c80	556747	300850	서울 중구
+CaffÉ Pascucci	c80	573828	304291	경기 의정부
+CaffÉ Pascucci	c90	496194	304771	경기 평택
+CaffÉ Pascucci	c90	541936	292319	경기 안양
+CaffÉ Pascucci	c90	549934	303635	서울 강남구
+Caffè Pascucci	c60	463393	346030	충북 청주
+Caffè Pascucci	c70	302340	279855	전남 나주
+Caffè Pascucci	c70	315977	516879	부산 해운대구
+Caffè Pascucci	c70	363187	246997	전북 부안
+Caffè Pascucci	c70	380140	309654	전북 전주
+Caffè Pascucci	c70	484631	313573	충남 천안
+Caffè Pascucci	c70	498262	391775	충북 충주
+Caffè Pascucci	c70	538024	342532	경기 광주
+Caffè Pascucci	c70	572946	310973	경기 의정부
+Caffè Pascucci	c90	315480	512025	부산 수영구
+Caffè Pascucci	c90	316223	516035	부산 해운대구
+Caffé Pascucci	c50	525425	307399	경기 수원
+Caffé Pascucci	c50	552441	304884	서울 강남구
+Caffé Pascucci	c60	544109	314669	경기 성남
+Caffé Pascucci	c70	320939	498284	부산 강서구
+Caffé Pascucci	c70	358420	285961	전북 정읍
+Caffé Pascucci	c70	449856	323611	세종 장수
+Caffé Pascucci	c70	460637	348688	충북 청주
+Caffé Pascucci	c70	545725	244740	인천 중구
+Caffé Pascucci	c70	555070	297243	서울 용산구
+Caffé Pascucci	c70	557890	299902	서울 종로구
+Caffé Pascucci	c70	620116	458730	강원 속초
+Caffé Pascucci	c80	499323	308857	경기 평택
+Caffé Pascucci	c90	554115	294771	서울 마포구
+Caffé Pascucci Geumjeong station	c90	537144	294295	경기 안양
+Café Kitsuné Pangyo	c50	541105	311800	경기 성남
+Café PASCUCCI	c70	559349	267386	인천 서구
+Café Pascucci	c50	556572	280080	서울 강서구
+Café Pascucci	c70	322662	488335	경남 김해
+Café Pascucci	c70	535111	281844	경기 안산
+Calligraphy and Painting	s70	552402	298126	서울 용산구
+Calm Down Party	c60	320797	346760	전남 구례
+Camp Humphrey's Dog Park	s50	494684	302027	경기 평택
+Camp Humphreys Animal Theme Park	s70	494947	300643	경기 평택
+Candle Patissier 캔들 파티시에	c50	480463	310671	충남 천안
+Carre Pan	c60	388733	463926	대구 동구
+Cathay Pacific Lounge	f60	545601	244484	인천 중구
+Ceci Cela Dosan Park	c90	552313	303616	서울 강남구
+Central Park Boat House	s80	539031	264344	인천 연수구
+Central Park Hotel	h90	310042	503593	부산 중구
+Central Park Station	t80	539343	263467	인천 연수구
+Central Parkss	s50	310280	504000	부산 중구
+Changgyeonggung Palace	s80	557880	299499	서울 종로구
+Changwon Marine Park	s90	309018	472056	경남 창원
+Chef's Palette	f50	550506	302732	서울 강남구
+Cheongganjeong Pavilion	s50	626441	455833	강원 고성
+Cheongju Jungang Park	s80	463266	348739	충북 청주
+Cheonmasan Sculpture Park	s70	308807	501603	부산 서구
+Chiaksan National Park	s60	541286	313615	경기 성남
+Children's Grand Park	s82	318154	504934	부산 부산진구
+Children's Grand Park Station	t82	554799	307446	서울 광진구
+Children's Grand Park Station	t82	554821	308109	서울 광진구
+Children's Grand Park, Seoul	s70	554600	307999	서울 광진구
+Children's Park	s60	540027	295833	경기 안양
+Chokseoknu Pavilion	s60	318943	408187	경남 진주
+Chungju Jungangtap Park	s70	501669	386650	충북 충주
+City Park	s60	552494	296962	서울 용산구
+Codd Pasta Bar	f70	555489	290540	서울 마포구
+Coffee Factory Paju	c70	575224	276759	경기 파주
+Coffee PAUL	f60	590641	305415	경기 동두천
+Coffee Page	f70	532407	294615	경기 의왕
+Coffee Pauly	c90	555211	291672	서울 마포구
+Coffee Paves	c70	552000	302457	서울 강남구
+Coin de Paris	f90	550932	312852	서울 송파구
+Coupe de Pain	f70	536873	311306	경기 성남
+Crystal Jade Shanghai Palace	f80	550999	300974	서울 서초구
+DEUTSCHLAND PARK	m70	560877	300691	서울 성북구
+DMZ Pavilion	s80	591651	269859	경기 파주
+Da Paolo	f70	557276	293693	서울 서대문구
+Dae Jang Geum Theme Park	s70	556641	299998	서울 중구
+Daecheon Park	s90	318115	516749	부산 해운대구
+Daecheong Park	s50	549255	308255	서울 강남구
+Daejeon Expo Science Park	s50	437624	338805	대전 유성구
+Daeju Park Ville	s50	564570	323624	경기 남양주
+Daemyung Resort Baveldi Park	h50	565231	368728	강원 홍천
+Daewangam Park	s72	349079	543610	울산 동구
+Daewangam Park	s72	349224	544355	울산 동구
+Dalseong Park	s60	387399	457787	대구 중구
+Dalteo Neighborhood Park	s40	548560	306071	서울 강남구
+Dekad Park	c70	554882	308571	서울 광진구
+Delice party & catering	f50	549652	301427	서울 서초구
+Democracy Park	s80	311097	502769	부산 동구
+Deogyusan National Park	s50	272201	374920	전남 여수
+Deogyusan National Park	s70	386548	374352	
+Deoksugung Palace	s70	137328	246948	서울 중원구
+Dining Paul	f50	394310	456002	대구 북구
+Dodang Park	s50	551541	279144	경기 부천
+Dogok Kkachi Park	s40	548301	304517	서울 강남구
+Dogok Mongnyeon Park	s80	548484	304430	서울 강남구
+DongNimMun Culture Park	s60	557156	296040	서울 종로구
+DongYang-dong Park	s60	556152	275781	인천 계양구
+Dongchon Amusement Park	s70	388417	464976	대구 동구
+Dongchon Amusement Park	s70	388870	454636	대구 서구
+Donggung Palace and Wolji Pond	s70	383476	522649	경북 경주
+Dongrak Park Gumi	s70	410489	440214	경북 구미
+Dongtan Yeoul Park	s70	519850	308656	경기 화성
+DoubleTree by Hilton Seoul Pangyo	h90	538047	310422	경기 성남
+Dr. Robbin Pizza and Pasta	f80	557081	297893	서울 종로구
+Dream Village Park	s70	538494	297115	경기 안양
+Dudaemi Park	s40	549009	313228	서울 송파구
+Duryu Park Stadium	s70	384997	456384	대구 남구
+ENZO Pasta	f70	547877	295226	서울 관악구
+Eastern Hotel Lions Park	h70	383973	468818	대구 수성구
+Eat Paradise	c50	557935	298218	서울 종로구
+Eataly Pangyo	f90	539300	311225	경기 성남
+Eunpa Lake Park	s60	395134	269517	전북 군산
+Everland Carribean Bay Theme Park	s70	556226	306164	서울 동대문구
+FC SEOUL FAN PARK	m70	556943	289918	서울 마포구
+Felt Coffee Pangyo	c90	539554	311050	경기 성남
+Fendi Seoul Hyundai Parc 1	s80	552590	292842	서울 영등포구
+Fine Pair	f80	556246	318997	경기 하남
+Flapjack Pantry	f50	353367	531728	울산 남구
+Flapjack Pantry	f70	540904	297259	경기 안양
+Flapjack Pantry	f70	556216	291908	서울 마포구
+Flapjack Pantry	f80	556887	318281	경기 하남
+Flapjack Pantry	f90	539075	309834	경기 성남
+Forest Park	h70	555759	310952	서울 광진구
+Freedom Park	s70	547521	262210	인천 중구
+French Cafe Papillon	c50	348206	393494	경남 산청
+Full pan	f90	554010	312453	서울 강동구
+GOLD PAPA	f90	310831	511179	부산 남구
+GS Champions Park	s80	556640	311774	서울 강동구
+Galleria Palace	s62	551111	309392	서울 송파구
+Galleria Palace 3	h60	551129	309350	서울 송파구
+Gangchon Rail Bike Park	s70	556188	292351	서울 마포구
+Gangchon Rail Park	s80	582276	366214	강원 춘천
+Gangneung Unification Park	s80	571796	500501	강원 강릉
+Gapyeong The Stay Healing Park	h80	566186	352412	경기 가평
+Gayasan National Park	s70	381667	411666	대구
+Geongbukgong Palace	f60	551502	301647	서울 강남구
+Geumgang Park	s80	322386	506348	부산 금정구
+Geumjangdae Pavilion	s60	386057	520078	경북 경주
+Geumosan Park	s80	412138	432501	경북 구미
+Gia ĐÌNh Kim Park	m50	539908	273148	인천 남동구
+Gimhae Gaya Theme Park	s70	322816	488932	경남 김해
+Gimhae Lotte Water Park	s80	318037	482876	경남 김해
+Glacier Park	f70	554743	303974	서울 성동구
+God Eat Olympic Park	f90	552506	312957	서울 강동구
+Gongjicheon Sculpture Park	s70	578947	352483	강원 춘천
+Gosangol Dinosaur Park	s70	387030	459100	대구 중구
+Grand Palace Hotel	h90	540179	270937	인천 남동구
+Guesthouse Mago page	h50	555638	299496	서울 중구
+Gungsan Neighborhood Park	s50	557416	283946	서울 강서구
+Gunsan Susong Park	s60	396575	272089	전북 군산
+Gwanggyo Lake Park	s62	528307	306593	경기 수원
+Gwanggyo Lake Park	s82	528652	306287	경기 수원
+Gwangnaru Bike Park	s60	554114	311740	서울 강동구
+Gwangyo Lake Park	s60	527974	306307	경기 수원
+Gyeongbok Palace, Seoul	s50	551740	290421	서울 영등포구
+Gyeongchun Line Forest Park	s70	562397	309070	서울 노원구
+Gyeonghuigung Palace	s70	557123	296817	서울 종로구
+Gyeongju National Park	s60	386750	522250	경북 경주
+Gyeongju Park Tourist Hotel	h90	383900	520441	경북 경주
+Gyeongju Park-ga Gukbap	f60	315588	505851	부산 부산진구
+Gyeongju World Amusement Park	s80	383664	528217	경북 경주
+Gyeongpo Provincial Park	s50	578725	489387	강원 강릉
+Gyeongsang-gamyeong Park	s80	387220	459222	대구 중구
+Gyoungju Bird Park	s60	384049	521529	경북 경주
+H.Y Palace Hotel	h60	124708	255836	제주 서귀포
+Hae sin dang park	s60	544990	516500	강원 삼척
+Haedoji Park	s60	538773	265453	인천 연수구
+Haedong Yonggungsa Zodiac Park	s80	318908	522225	부산 해운대구
+Haeinsa Janggyeong Panjeon	s72	380000	410000	경남 합천
+Haeinsa Janggyeong Panjeon	s72	380172	409840	경남 합천
+Haemaru Park	s60	414286	443076	경북 구미
+Haeundae I Park Marina	h70	315631	514181	부산 해운대구
+Halim Park, Jeju, South Korea	s70	141561	226302	제주
+Hallasan National Park	s70	136667	253334	제주 서귀포
+Hallyeohaesang National Park	s50	276944	471270	
+Hampyeong Expo Park	s80	305559	252234	전남 함평
+Haneul Park	s74	556760	288557	서울 마포구
+Haneul Park Entrance	s80	556574	289132	서울 마포구
+Hangang Live Paradise	f60	552295	294168	서울 영등포구
+Hangang Park	s65	552684	302013	서울 강남구
+Hangang Park	s75	551031	299556	서울 서초구
+Hanggang Yeoido Park, Seoul	s60	553038	292819	서울 영등포구
+Hansol Central Park	s40	539066	295552	경기 안양
+Hanson Packed Meals	f70	311403	504095	부산 동구
+Hanwha Life Eagles Park	s80	431715	342888	대전 중구
+Hanwha Resort Phoenix Park	h90	557885	433169	강원 평창
+Hawaiian Paradise Coffee	c70	311527	504256	부산 동구
+Herge Dosan park	c90	552690	303619	서울 강남구
+Heritage Pangyo	m70	538945	309287	경기 성남
+Hero Play Park Cheonan	s80	479966	310118	충남 천안
+Hero Sports Park	s60	332652	501165	경남 양산
+Historic Park of Geoje POW Camp	s50	287582	462429	경남 거제
+Hollys Coffee Bongmu Park Branch	c90	392161	464562	대구 동구
+Holy Papa	s60	387030	459101	대구 중구
+Homyeong Lake Park	s80	575079	347680	서울 강동구
+Honest Pancakes	f90	556326	292567	서울 마포구
+Hong Pan	f60	546538	238947	인천 중구
+Horse Park Jeju	s70	135454	224322	제주
+Hostel du Temps Passe	h50	556175	298991	서울 중구
+Hotel Eunpa Palace	h50	395371	269006	전북 군산
+Hotel Gaon Golden Park	h70	557081	301457	서울 종로구
+Hotel Golden Park Myeongdong	h70	556191	299400	서울 중구
+Hotel Park Habio	h90	548180	312349	서울 송파구
+Hotel Parkwood Incheon Airport	h90	542622	242183	인천 중구
+Hotel Pasta 양산호텔파스타	h70	334918	503973	경남 양산
+Hotel River Park	h60	554870	287833	서울 양천구
+Hotel Skypark Central Seoul Pangyo	h70	538631	312132	경기 성남
+Hour Passion Outlet Namyangju	s80	561590	315267	경기 남양주
+Hour Passion Outlet Siheung	s90	537927	273659	경기 시흥
+Huendae Park	s70	316149	515733	부산 해운대구
+Huimangdae Park	s50	544749	315033	경기 성남
+Hullyeonwon Park	s80	556736	300378	서울 중구
+Hwamyeong Riverside Park	s70	323019	500327	부산 북구
+Hwanho Park	s70	406573	539326	경북 포항
+Hwaseo Park	s50	528592	300935	경기 수원
+Hyangwonjeong Pavilion	s70	557911	297611	서울 종로구
+Hyatt Place Seoul Pangyo	h72	539704	310716	경기 성남
+Hyatt Place Seoul Pangyo	h82	539660	311250	경기 성남
+Hyde Park	s80	526992	310983	경기 용인
+Hyochang Park	s62	554503	296033	서울 마포구
+Hyochang Park Station	t90	553917	296139	서울 용산구
+Hôtel Paris Chill	m70	557668	297128	서울 종로구
+I Park Condominium	s80	620985	450469	강원 속초
+IEUM Partners	f50	565600	306419	서울 노원구
+INSPIRE Pavilon	f60	546511	238557	인천 중구
+Ichon Hangang Park	s60	552890	300876	서울 용산구
+Iksan Grand Palace Hotel	h90	393026	294466	전북 익산
+Ilsan Cultural Park	s80	565845	277071	경기 고양
+Ilsan Lake Park	s70	566171	275069	경기 고양
+Imperial Palace Hotel	h80	551392	303567	서울 강남구
+In the Pastry	f70	549627	302040	서울 서초구
+Incheon Grand Park, 인천대공원	s80	545903	275599	인천 남동구
+Inje Auto Theme Park	s70	600289	429478	서울 서초구
+Inspire Discovery Park	s90	546477	238715	인천 중구
+Irwon Sprout Park	s50	548470	308920	서울 강남구
+J Pablo Coffee	f70	526635	256966	경기 안산
+JD Auto Parts	f70	553961	300305	서울 용산구
+JD Auto Parts.Store	f80	554420	304411	서울 성동구
+Jangboksan Sculpture Park	s70	317202	465884	경남 창원
+Jazzy Patty	f90	555496	293117	서울 마포구
+Jehwangsan Park	s60	315185	466007	경남 창원
+Jeju Island Park Southernland	s40	150599	253020	제주 서귀포
+Jeju Pacific Hotel	h90	151053	251933	제주 서귀포
+Jeju Pado Sori Pension	h60	151503	290042	제주
+Jeju Palace Hotel	h80	151685	252376	제주 서귀포
+Jeju Stone Park	s60	144857	265865	제주
+Jeju Tropical Hallim Park	s60	124879	256058	제주 서귀포
+Jin's Paradise	h70	555312	292198	서울 마포구
+Jirisan National Park	s60	352110	373251	경남 함양
+Jirisan National Park	s70	329000	363200	경남 하동
+Jisan Forest Parks	s90	555990	283671	서울 강서구
+Jungang Park	s60	471490	341873	충북 청주
+Jungang Park	s70	545481	270094	인천 남동구
+Juwangsan National Park	s62	436710	515139	경북 청송
+Juwangsan National Park	s62	438833	516666	
+K.N.U Central Park	s70	388662	461425	대구 동구
+KEBAB PARK	s60	499270	308701	경기 평택
+Kids Park	s50	315777	514347	부산 해운대구
+Kimbros pizza&pasta osan	f50	514630	307801	경기 오산
+Kokkiri Pasta	f80	497468	392287	충북 충주
+Korea Flower Park	s90	450111	233699	충남 태안
+Kungfu Panda Chinese Restaurant	f50	556178	298920	서울 중구
+Kyungdong Park Tower Building	s60	316048	505717	부산 부산진구
+LA PATISSERIE KIM	f70	548449	304520	서울 강남구
+LAB OF PARIS BAGUETTE	f70	539586	311179	경기 성남
+LE PAIN 르팡	f90	549732	298813	서울 서초구
+LE PARC salon de fleur	m50	557625	297922	서울 종로구
+LEEN PARK Camping	h60	425547	385976	충북 영동
+LG Champion's Park	s90	522971	350652	경기 이천
+LG Science Park #E14	s70	556333	283572	서울 강서구
+LIDI and PAUL	c90	324365	508382	부산 금정구
+LM Futsal Park	s60	412820	433144	경북 구미
+La Lune De Paris	f70	520764	306089	경기 화성
+La PASTO	f90	466308	347595	충북 청주
+La Palette Paris	f70	556167	298266	서울 중구
+La Pamas	f80	547206	263261	인천 중구
+La Patisserie Kim	c92	547656	300136	서울 서초구
+La Patisserie Kim	f72	548255	299510	서울 서초구
+La Patisserie YURAK	f50	549844	277777	경기 부천
+La Patte	f90	552179	302388	서울 강남구
+La Terrasse De Paris	c72	565455	277249	경기 고양
+La Terrasse De Paris	c72	566837	275125	경기 고양
+La Via Pizza & Pasta	f90	527813	301566	경기 수원
+La pause	f70	587232	373059	강원 춘천
+Lake Park	s82	566126	276231	경기 고양
+Lazio Pasta	f70	551197	308704	서울 송파구
+Lazmoo patio	f70	553454	298956	서울 용산구
+Le Collective Haeundae Paragraf	h70	316028	515717	부산 해운대구
+Le Pain	f70	318109	482485	경남 김해
+Le Pain	f70	499135	308567	경기 평택
+Le Pain	f70	544990	237109	인천 중구
+Le Pain	f90	556412	298663	서울 중구
+Le Pain Asser	f70	549663	299811	서울 서초구
+Le Pain de Paris & brunch haus	c70	528659	301412	경기 수원
+Le Paradis by Juice	f80	543872	278776	경기 시흥
+Le Parc	s70	554514	294668	서울 마포구
+Le Parterre	m80	548751	298988	서울 서초구
+Le Passage	f70	555491	311056	서울 광진구
+Le cafe paul cezanne	c80	316915	516947	부산 해운대구
+Le grand palais de Gova&son	c60	382532	462080	대구 수성구
+Le nid Patisserie	f70	555957	292425	서울 마포구
+Le pain	f80	496614	304792	경기 평택
+LetsRun Park Busan–Gyeongnam	s70	315501	487553	부산 강서구
+LetsRun Park Seoul	s80	544649	301319	경기 과천
+Lina’s Papa	f70	551708	302351	서울 강남구
+Little PAPA Pho	f82	556693	298325	서울 중구
+Little Papa Pho	f90	556107	292030	서울 마포구
+Little Papa Pho	f92	557272	297096	서울 종로구
+Little Paulo	c70	562279	261462	경기 김포
+LoL Park	s90	557107	298158	서울 종로구
+Lounge Paradise	f70	543607	245592	인천 중구
+MBC Star Park	s70	557971	289015	서울 마포구
+Machon Park	s50	550156	314574	서울 송파구
+Maetan Park	s60	526822	304540	경기 수원
+Maisan Provincial Park	s70	376234	341100	전북 진안
+Maison De Paris	f70	557227	298984	서울 종로구
+Maison De Paris Express	f70	552585	292783	서울 영등포구
+Mamas Papas	h80	554944	292060	서울 마포구
+Mangpo Sports Park	s70	523678	304983	경기 수원
+Manseok Park	s70	530000	300000	경기 수원
+Maple Top Pancake Club	f90	554150	305695	서울 성동구
+Marine Park	s80	124093	233475	제주 서귀포
+Masan Dotseom Marine Park	s50	317713	456342	경남 창원
+Matthew Park	c80	557796	296877	서울 종로구
+Maxim’s De Paris	c80	309453	503905	부산 영도구
+Maze Park at Jeju	s80	148939	280074	제주
+Miansan Park	s40	321166	509000	부산 동래구
+Midnight in Paris	f80	536254	310652	경기 성남
+Mijin Lamer Palace	s50	288789	469344	경남 거제
+Millak Waterside Park	s90	315457	513303	부산 수영구
+Mireuksa Temple Site Pagoda	s40	401122	303073	전북 익산
+Mo pasta pizza	f60	563166	283070	경기 고양
+Mo pasta pizza	f60	568118	280868	경기 고양
+Mongnyeon Park	s50	549136	308555	서울 강남구
+Mongnyon Park	s40	549889	313923	서울 송파구
+Montmartre Park	s50	549613	300403	서울 서초구
+Mooping Gwa Pad Thai	f80	550596	305544	서울 강남구
+Mount Sorak National Park Korea	s70	616390	448682	강원 속초
+Mt. Sorak National Park	s60	564614	468052	강원 평창
+Mudeungsan National Park	s70	314411	298904	광주 북구
+Mushroom paper farm	m50	555262	292358	서울 마포구
+Musée de parfum 뮤제드파팡	s70	549517	298953	서울 서초구
+Myeongdeok Lake Park	s80	351763	543053	울산 동구
+Myeongdong Culture Park	s60	556446	298667	서울 중구
+Myeongjidong Neighborhood Park	s70	308760	490514	부산 강서구
+Mónge Patisserie	f70	556597	302597	서울 성동구
+Naejangsan National Park	s70	343200	289600	전남 장성
+Naeri Culture Park	s70	497483	303057	경기 평택
+Nai pad thai	f90	383907	520855	경북 경주
+Naksan Park	s90	558067	300768	서울 종로구
+Nakseongdae Park	s60	547111	296000	서울 관악구
+Nam June Paik Art Center	s90	526917	311039	경기 용인
+Namsan Yejang Park	s70	556058	298876	서울 중구
+Namson Park	s50	434540	339825	대전 서구
+Nansam Park Tower	s80	555178	298791	서울 중구
+Narayanee Palace	f90	526582	300205	경기 수원
+National Palace Museum of Korea	s70	557656	297483	서울 종로구
+Natural 8 spy party room	f70	553186	296256	서울 용산구
+New Steel Paper Coffee	c70	552241	302447	서울 강남구
+NiceTime2 Pasta and Wine	f90	556693	298195	서울 중구
+Nilli Pasta & Pizza	f70	542690	299228	경기 과천
+Nine Tree By Parnas Seoul Insadong	h70	557455	298312	서울 종로구
+Nine Tree by Parnas Seoul Pangyo	h70	541304	309812	경기 성남
+Nojak Park	s70	520662	307381	경기 화성
+Nom Stone Hwadeok Pizza And Pasta	f80	620824	321947	강원 철원
+North Port Waterfront Park	s70	311350	504697	부산 동구
+Oakberry Pangyo Station	c70	539427	311221	경기 성남
+Oakwood Yeouido Park Seoul	h70	552824	292007	서울 영등포구
+Ocean Palace Hotel	h70	124586	256213	제주 서귀포
+Ocean Park	s90	475724	322388	충남 천안
+Ochang Lake Park	s50	471488	342545	충북 청주
+Odaesan National Park	s72	579528	454305	
+Odaesan National Park	s72	579806	454305	
+Oil Tank Culture Park	s82	556778	289703	서울 마포구
+Oil Tank Culture Park	s82	557134	289350	서울 마포구
+Olimpik Park	s70	551560	312076	서울 송파구
+Olympic Park Station	t60	551615	313087	서울 송파구
+Olympic Park, Seoul	s62	551754	312650	서울 송파구
+Olympic Park, Suwon	s72	526285	303111	경기 수원
+Olympic Park, Suwon	s72	528240	301829	경기 수원
+Ora Pizza & Pasta	f70	539351	263284	인천 연수구
+Orakai Songdo Park Hotel	h90	538813	264085	인천 연수구
+Osan Passenger Terminal	t70	508729	303659	경기 평택
+Osso Pasta	f90	558054	300573	서울 종로구
+Over Pass	c70	449499	313689	충남 공주
+P'albong-san	s60	458222	341945	충북 청주
+P'albong-san	s70	256388	323194	전남 고흥
+P'albong-san	s70	448250	299583	공주
+P'algak-san	s60	434500	525832	
+P'arŭm-san	s70	436000	389362	
+PA 보호구역	c80	505931	305625	경기 평택
+PAB	s90	549299	291489	서울 동작구
+PABLO	f70	556539	298108	서울 중구
+PACO BAR	f90	555047	291167	서울 마포구
+PAENGSEOONG TUNA	f70	496314	305658	경기 평택
+PAIK'S COFFEE	c70	432862	339867	대전 중구
+PAIK'S COFFEE	c70	534949	394772	강원 원주
+PAIK'S COFFEE	c70	539936	272522	인천 남동구
+PAIK'S COFFEE	c70	540043	292321	경기 안양
+PAIK'S COFFEE	c70	542816	299277	경기 과천
+PAIK'S COFFEE	c70	549136	300828	서울 서초구
+PAIK'S COFFEE	c70	551423	293883	서울 동작구
+PAIK'S COFFEE	c70	553567	287939	서울 양천구
+PAIK’S COFFEE	c70	557078	297942	서울 종로구
+PAIK’S COFFEE	c70	557348	297241	서울 종로구
+PAL	f85	528426	301306	경기 수원
+PALATIUM HAEUNDAE by SONO FELICE	h70	316112	516001	부산 해운대구
+PALAZZO DEL FREDDO	f72	556748	296873	서울 중구
+PALMI JOGAE KALGUKSU	f70	551669	288931	서울 영등포구
+PAN BREAD	f80	546843	313789	경기 성남
+PAN n Pho	f70	557848	289314	서울 마포구
+PANET	f93	554872	295316	서울 마포구
+PANET BAKERY	f70	556250	292429	서울 마포구
+PANN.ceramic studio	m50	527200	343501	경기 이천
+PAORI	c70	555248	301235	서울 중구
+PAPA JOHN'S PIZZA	f70	555321	303568	서울 성동구
+PAPA JOHN’S Pizza	f70	567083	471148	강원 평창
+PAPA1215	f50	460667	344666	충북 청주
+PARANMANJAN	c70	535039	310738	경기 성남
+PARCO MUSUMAK	f70	555057	302632	서울 성동구
+PARIS BAGUETTE	c70	527786	307383	경기 수원
+PARIS BAGUETTE	c70	549161	285597	서울 구로구
+PARIS BAGUETTE	f70	150469	249199	제주 여수
+PARIS BAGUETTE	f70	307892	409611	경남 사천
+PARIS BAGUETTE	f70	310211	502512	부산 중구
+PARIS BAGUETTE	f70	312526	287824	광주 서구
+PARIS BAGUETTE	f70	315166	284753	광주 서구
+PARIS BAGUETTE	f70	315601	284787	광주 서구
+PARIS BAGUETTE	f70	317592	287608	광주 북구
+PARIS BAGUETTE	f70	322641	509206	부산 금정구
+PARIS BAGUETTE	f70	351258	542645	울산 동구
+PARIS BAGUETTE	f70	354326	526205	울산 남구
+PARIS BAGUETTE	f70	385861	464071	대구 수성구
+PARIS BAGUETTE	f70	386718	462287	대구 수성구
+PARIS BAGUETTE	f70	412864	433170	경북 구미
+PARIS BAGUETTE	f70	478550	311321	충남 천안
+PARIS BAGUETTE	f70	479407	310451	충남 천안
+PARIS BAGUETTE	f70	481337	310536	충남 천안
+PARIS BAGUETTE	f70	520144	307098	경기 화성
+PARIS BAGUETTE	f70	520607	304033	경기 화성
+PARIS BAGUETTE	f70	521501	304442	경기 화성
+PARIS BAGUETTE	f70	522203	305101	경기 화성
+PARIS BAGUETTE	f70	526735	300114	경기 수원
+PARIS BAGUETTE	f70	527328	310987	경기 용인
+PARIS BAGUETTE	f70	527514	297404	경기 수원
+PARIS BAGUETTE	f70	528944	311171	경기 용인
+PARIS BAGUETTE	f70	529207	286665	경기 안산
+PARIS BAGUETTE	f70	529558	315227	경기 용인
+PARIS BAGUETTE	f70	530267	299432	경기 수원
+PARIS BAGUETTE	f70	530507	304720	경기 수원
+PARIS BAGUETTE	f70	531317	308841	경기 용인
+PARIS BAGUETTE	f70	531762	306870	경기 용인
+PARIS BAGUETTE	f70	531995	294974	경기 군포
+PARIS BAGUETTE	f70	532409	307755	경기 용인
+PARIS BAGUETTE	f70	532690	291795	경기 군포
+PARIS BAGUETTE	f70	532755	278956	경기 안산
+PARIS BAGUETTE	f70	534973	310931	경기 성남
+PARIS BAGUETTE	f70	535841	293279	경기 군포
+PARIS BAGUETTE	f70	536003	310683	경기 성남
+PARIS BAGUETTE	f70	536319	312080	경기 성남
+PARIS BAGUETTE	f70	537944	264732	인천 연수구
+PARIS BAGUETTE	f70	538216	292999	경기 안양
+PARIS BAGUETTE	f70	539237	264915	인천 연수구
+PARIS BAGUETTE	f70	539611	298524	경기 의왕
+PARIS BAGUETTE	f70	540379	293296	경기 안양
+PARIS BAGUETTE	f70	542698	299636	경기 과천
+PARIS BAGUETTE	f70	546979	268378	인천 미추홀구
+PARIS BAGUETTE	f70	547101	286578	서울 금천구
+PARIS BAGUETTE	f70	547548	310547	서울 강남구
+PARIS BAGUETTE	f70	547614	296652	서울 관악구
+PARIS BAGUETTE	f70	547947	276547	경기 부천
+PARIS BAGUETTE	f70	548021	295311	서울 관악구
+PARIS BAGUETTE	f70	548120	279289	경기 부천
+PARIS BAGUETTE	f70	548132	299689	서울 서초구
+PARIS BAGUETTE	f70	548220	297323	서울 동작구
+PARIS BAGUETTE	f70	548362	303498	서울 서초구
+PARIS BAGUETTE	f70	548469	285812	서울 구로구
+PARIS BAGUETTE	f70	548520	303728	서울 강남구
+PARIS BAGUETTE	f70	548617	298249	서울 서초구
+PARIS BAGUETTE	f70	549007	303135	서울 강남구
+PARIS BAGUETTE	f70	549295	312861	서울 송파구
+PARIS BAGUETTE	f70	549679	302490	서울 강남구
+PARIS BAGUETTE	f70	549726	273873	경기 부천
+PARIS BAGUETTE	f70	550437	300405	서울 서초구
+PARIS BAGUETTE	f70	550465	293783	서울 동작구
+PARIS BAGUETTE	f70	550584	305290	서울 강남구
+PARIS BAGUETTE	f70	550630	302430	서울 강남구
+PARIS BAGUETTE	f70	550710	301351	서울 서초구
+PARIS BAGUETTE	f70	550715	271440	인천 부평구
+PARIS BAGUETTE	f70	550719	275349	경기 부천
+PARIS BAGUETTE	f70	550735	303400	서울 강남구
+PARIS BAGUETTE	f70	550838	273582	인천 부평구
+PARIS BAGUETTE	f70	550894	289452	서울 영등포구
+PARIS BAGUETTE	f70	550904	288953	서울 구로구
+PARIS BAGUETTE	f70	551006	313099	서울 송파구
+PARIS BAGUETTE	f70	551035	306263	서울 강남구
+PARIS BAGUETTE	f70	551070	308589	서울 송파구
+PARIS BAGUETTE	f70	551196	311328	서울 송파구
+PARIS BAGUETTE	f70	551204	292241	서울 영등포구
+PARIS BAGUETTE	f70	551280	301174	서울 서초구
+PARIS BAGUETTE	f70	551283	303142	서울 강남구
+PARIS BAGUETTE	f70	551357	294378	서울 동작구
+PARIS BAGUETTE	f70	551395	291846	서울 영등포구
+PARIS BAGUETTE	f70	551462	310931	서울 송파구
+PARIS BAGUETTE	f70	551787	290611	서울 영등포구
+PARIS BAGUETTE	f70	552109	286900	서울 양천구
+PARIS BAGUETTE	f70	552228	284298	서울 양천구
+PARIS BAGUETTE	f70	552326	291037	서울 영등포구
+PARIS BAGUETTE	f70	552752	303359	서울 강남구
+PARIS BAGUETTE	f70	553110	285296	서울 강서구
+PARIS BAGUETTE	f70	553193	312576	서울 강동구
+PARIS BAGUETTE	f70	553278	290381	서울 영등포구
+PARIS BAGUETTE	f70	553373	295029	서울 용산구
+PARIS BAGUETTE	f70	553538	309411	서울 광진구
+PARIS BAGUETTE	f70	553751	289412	서울 영등포구
+PARIS BAGUETTE	f70	553814	320449	경기 하남
+PARIS BAGUETTE	f70	554014	282750	서울 양천구
+PARIS BAGUETTE	f70	554030	294630	서울 마포구
+PARIS BAGUETTE	f70	554252	309968	서울 광진구
+PARIS BAGUETTE	f70	554312	288123	서울 양천구
+PARIS BAGUETTE	f70	554678	287139	서울 양천구
+PARIS BAGUETTE	f70	554919	291368	서울 마포구
+PARIS BAGUETTE	f70	554940	307497	서울 광진구
+PARIS BAGUETTE	f70	554955	301044	서울 중구
+PARIS BAGUETTE	f70	555168	315395	서울 강동구
+PARIS BAGUETTE	f70	555349	317290	서울 강동구
+PARIS BAGUETTE	f70	555574	302486	서울 성동구
+PARIS BAGUETTE	f70	555786	303534	서울 성동구
+PARIS BAGUETTE	f70	555882	275676	인천 계양구
+PARIS BAGUETTE	f70	555928	298301	서울 중구
+PARIS BAGUETTE	f70	555959	280336	서울 강서구
+PARIS BAGUETTE	f70	556155	299871	서울 중구
+PARIS BAGUETTE	f70	556175	299598	서울 중구
+PARIS BAGUETTE	f70	556382	292208	서울 마포구
+PARIS BAGUETTE	f70	556403	303023	서울 성동구
+PARIS BAGUETTE	f70	556432	296803	서울 중구
+PARIS BAGUETTE	f70	556495	308341	서울 광진구
+PARIS BAGUETTE	f70	556574	280174	서울 강서구
+PARIS BAGUETTE	f70	556673	296720	서울 종로구
+PARIS BAGUETTE	f70	556762	302660	서울 성동구
+PARIS BAGUETTE	f70	556963	297637	서울 종로구
+PARIS BAGUETTE	f70	557017	307455	서울 동대문구
+PARIS BAGUETTE	f70	557022	298520	서울 종로구
+PARIS BAGUETTE	f70	557047	298110	서울 종로구
+PARIS BAGUETTE	f70	557202	297269	서울 종로구
+PARIS BAGUETTE	f70	557364	301550	서울 종로구
+PARIS BAGUETTE	f70	557604	291314	서울 서대문구
+PARIS BAGUETTE	f70	557929	306806	서울 동대문구
+PARIS BAGUETTE	f70	558237	306857	서울 동대문구
+PARIS BAGUETTE	f70	559110	306567	서울 동대문구
+PARIS BAGUETTE	f70	559848	305765	서울 동대문구
+PARIS BAGUETTE	f70	559897	301900	서울 성북구
+PARIS BAGUETTE	f70	560111	314098	경기 구리
+PARIS BAGUETTE	f70	561124	303491	서울 성북구
+PARIS BAGUETTE	f70	561158	316379	경기 남양주
+PARIS BAGUETTE	f70	561279	303094	서울 강북구
+PARIS BAGUETTE	f70	561440	303439	서울 강북구
+PARIS BAGUETTE	f70	561808	284783	경기 고양
+PARIS BAGUETTE	f70	561928	292135	서울 은평구
+PARIS BAGUETTE	f70	562752	307976	서울 노원구
+PARIS BAGUETTE	f70	563645	306535	서울 노원구
+PARIS BAGUETTE	f70	563907	293489	서울 은평구
+PARIS BAGUETTE	f70	564975	278617	경기 고양
+PARIS BAGUETTE	f70	565008	279312	경기 고양
+PARIS BAGUETTE	f70	565568	324396	경기 남양주
+PARIS BAGUETTE	f70	566258	303295	서울 도봉구
+PARIS BAGUETTE	f70	566526	304309	서울 도봉구
+PARIS BAGUETTE	f70	567524	274732	경기 고양
+PARIS BAGUETTE	f70	567878	305509	서울 노원구
+PARIS BAGUETTE	f70	571466	304726	경기 의정부
+PARIS BAGUETTE	f70	572734	304318	경기 의정부
+PARIS BAGUETTE Cafe	f70	311322	496409	부산 사하구
+PARIS BAGUETTE Cafe	f70	526871	300508	경기 수원
+PARIS BAGUETTE Café	c70	540237	291074	경기 안양
+PARIS BAGUETTE Café	f70	383816	460181	대구 수성구
+PARIS BAGUETTE Café	f70	537171	310586	경기 성남
+PARIS BAGUETTE Café	f70	549422	306351	서울 강남구
+PARIS BAGUETTE Café	f70	558355	300089	서울 종로구
+PARIS BAGUETTE Café	f72	552565	290301	서울 영등포구
+PARIS BAGUETTE Café	f72	555541	301013	서울 중구
+PARIS BAGUETTE Café	f73	548052	295269	서울 관악구
+PARIS BAGUETTE Café	f73	549166	301379	서울 서초구
+PARIS BAGUETTE Café	f73	549543	295506	서울 동작구
+PARIS BAGUETTE Café	f73	555289	293354	서울 마포구
+PARIS BAGUETTE Café	f73	555702	293695	서울 서대문구
+PARIS BAGUETTE Café	f74	549927	299840	서울 서초구
+PARIS BAGUETTE Café	f74	550059	294058	서울 동작구
+PARIS BAGUETTE Café	f74	552207	302826	서울 강남구
+PARIS BAGUETTE Café	f74	552499	292563	서울 영등포구
+PARIS BAGUETTE Café	f74	553388	300861	서울 용산구
+PARIS BAGUETTE Café	f74	554728	295294	서울 마포구
+PARIS BAGUETTE Café	f75	551491	301959	서울 서초구
+PARIS BAGUTTE	f70	472252	349560	충북 청주
+PARIS CROISSANT	f70	555766	283593	서울 강서구
+PARIS CROISSANT	f72	552586	292834	서울 영등포구
+PARIS CROISSANT Café	c93	545144	245200	인천 중구
+PARIS CROISSANT Café	f60	556074	293762	서울 서대문구
+PARIS CROISSANT Café	f70	553012	292132	서울 영등포구
+PARIS CROISSANT Café	f82	550087	302601	서울 강남구
+PARIS CROISSANT Café	f90	536852	310593	경기 성남
+PARIS CROISSANT Café	f92	549785	299823	서울 서초구
+PARIS CROISSANT Kitchen	f70	544898	245119	인천 중구
+PARK ROCHE Resort & Wellness	h90	530902	453181	강원 평창
+PARK ROCHE Resort & Wellness	h90	547474	461123	강원 정선
+PARKING IN PLATE	f70	556280	298498	서울 중구
+PARRK	m60	552542	303571	서울 강남구
+PARS	f70	551525	303233	서울 강남구
+PAS A PAS	f50	550983	310960	서울 송파구
+PASCUCCI	c70	424233	430129	경북 구미
+PASCUCCI	c70	537462	315056	경기 성남
+PASCUCCI	c70	553531	511448	강원 동해
+PASCUCCI	c73	546852	243803	인천 중구
+PASCUCCI 경상대병원점	c70	317531	409541	경남 진주
+PASSE PUB	f70	355866	534367	울산 중구
+PASSPORT	c70	553660	297472	서울 용산구
+PASTRY BOUTIQUE	f70	124852	240819	제주 서귀포
+PASUCCI 파스쿠찌 창원시티세븐점	c70	324024	465374	경남 창원
+PAT 수원북문	m60	529031	301284	경기 수원
+PATAGONIA	m50	550696	306259	서울 강남구
+PATAYA 파타야	f70	555252	315508	서울 강동구
+PATGODANG 明洞本店	c70	556415	298589	서울 중구
+PATIO	c83	555678	293393	서울 마포구
+PATIO	f74	553903	299725	서울 용산구
+PAUL	f70	549479	249331	인천 중구
+PAUL coffee roasters	c50	563143	283122	경기 고양
+PAV360	c70	550248	302258	서울 서초구
+PAVOX	f90	315971	515963	부산 해운대구
+PAX	c80	431862	339313	대전 중구
+PUB The PARK	f50	550369	276093	경기 부천
+PaPa No Ai	f70	524705	304269	경기 수원
+Paar	c70	482759	312354	충남 천안
+Pabst Blue Ribbon Korea	f70	550809	303284	서울 강남구
+Pacco	f60	555646	290055	서울 마포구
+Pace Gallery	s72	551754	301922	서울 강남구
+Pace Gallery	s92	553841	300142	서울 용산구
+Pacento	f60	355065	529781	울산 중구
+Pachamama	f70	556943	298685	서울 종로구
+Pachamama Bakery	f90	553334	297411	서울 용산구
+Pacific Hotel	h90	555980	298543	서울 중구
+Pacific Standard Seoul	m80	552163	302088	서울 강남구
+Pacino Espresso Bar Ver.2	c90	552074	302143	서울 강남구
+Pad Thai Restaurant	f80	532908	278825	경기 안산
+Pad Thai Siam Jeju	f80	150985	250827	제주 서귀포
+Pad ka paw 팟카파우	f90	554512	298497	서울 용산구
+Padaria Do Paulo	f70	481553	310614	충남 천안
+Padella	f90	556063	292239	서울 마포구
+Padi dive resort & 샤뜰레펜션	h90	125410	256001	제주 서귀포
+Pado	f6x	480944	310471	충남 천안
+Pado Katsu	f70	316028	516647	부산 해운대구
+Padova	c70	557296	293700	서울 서대문구
+Pae-jae	s60	517917	393278	
+Pae-jae	s70	371528	307055	김제
+Pae-san	s60	318001	509638	부산 연제구
+Pae-san	s70	560694	469750	
+Paebawi-san	s70	497639	507362	
+Paega-san	s50	317139	316167	
+Paegak-san	s50	461389	385860	상주
+Paegam-san	s70	346111	286917	부산
+Paegam-san	s70	354910	373023	경남 함양
+Paegam-san	s70	471666	529861	
+Paegamchisan	s60	491055	256167	당진
+Paegi-san	s70	323472	434972	
+Paegi-san	s70	360083	322388	
+Paegi-san	s70	530111	471027	강원 정선
+Paegun-San	s70	402473	450556	경북 칠곡
+Paegun-bong	s70	432810	326630	대전 유성구
+Paegun-san	s70	232472	297971	전남 완도
+Paegun-san	s70	302080	420029	
+Paegun-san	s70	303528	427862	
+Paegun-san	s70	341666	366222	전북 남원
+Paegun-san	s70	361833	363528	
+Paegun-san	s70	396389	372277	
+Paegun-san	s70	398750	376611	
+Paegun-san	s70	424389	413862	서울
+Paegun-san	s70	438695	302638	공주
+Paegun-san	s70	517528	482890	영월
+Paegun-san	s70	519389	392417	원주
+Paegun-san	s70	525000	396278	
+Paegun-san	s70	528000	459583	
+Paegun-san	s70	529611	395862	강원 원주
+Paegun-san	s70	535306	301749	경기 용인
+Paegun-san	s70	549389	251694	인천 중구
+Paegwŏl-san	s70	439472	271473	
+Paegwŏl-san	s70	460778	262221	충남
+Paegyak-orum	s60	143667	278888	제주
+Paegyang-san	s70	317556	501333	부산 부산진구
+Paek-kogae	s70	446660	478581	
+Paek-san	s50	367833	420611	
+Paek-san	s70	335500	432778	
+Paekcha-san	s50	378666	474805	경북 경산
+Paekchŏk-san	s70	559111	449139	
+Paekhak-san	s60	434659	403182	상주
+Paekhwa-san	s60	476749	230255	충남 태안
+Paekhwa-san	s70	470944	407084	
+Paekhwa-san	s72	430222	390472	상주
+Paekhwa-sanmaek	s70	430001	391666	상주
+Paekkum-man	s50	249000	382194	여수
+Paekpang-san	s60	245750	286166	
+Paekpyŏng-san	s60	515834	506834	
+Paeksŏk-san	s60	553945	451501	
+Paektongsoksan	s60	456028	274250	충남 홍성
+Paektu-san	s60	493167	258862	충남 당진
+Paektu-san	s70	325445	496778	경남 김해
+Paem-gol	s70	403334	373167	전북 무주
+Paem-san	s70	336667	433862	
+Paem-san	s70	345889	439722	
+Paembakkol Mountain	s60	494945	540945	경북 울진
+Paemi-san	s70	369555	329055	전북 진안
+Paemi-san	s70	407306	523583	경북 포항
+Paemi-san	s70	538028	358389	경기 여주
+Paemori Gogae	s40	612723	372917	
+Paemsae-chae	s60	254112	295472	
+Paenamu-gol	s60	595972	472527	
+Paenamu-gol	s70	433861	357001	옥천
+Paenamu-gol	s70	442278	362083	
+Paenamu-gol	s72	425583	357666	
+Paenamu-gol	s72	426583	373195	
+Paenamu-gol	s72	426806	371805	
+Paenamu-gol	s72	429361	357444	충북 옥천
+Paenamu-gol	s73	426917	359862	충북 옥천
+Paengma-san	s60	311389	283750	광주 서구
+Paengma-san	s70	361832	421293	
+Paengma-san	s70	404250	419500	
+Paengma-san	s70	419188	383515	
+Paengma-san	s70	421694	430778	경북 구미
+Paengma-san	s70	430083	271139	충남 부여
+Paengnip'o-haesuyokchang	s70	481278	215416	충남 태안
+Paengnok-pong	s40	298945	312000	
+Paengnyong-san	s70	285440	272581	전남 영암
+Paengnyŏn-san	s70	356750	316830	대전 서구
+Paet'i-gogae	s70	306861	428916	
+Paet-chae	s70	517111	424473	충북 제천
+Paet-chae	s70	518611	467083	
+Paet-chae	s70	542028	442028	평창
+Paganini	f90	555904	294491	서울 마포구
+Page-one	m50	553135	282808	서울 강서구
+Page.27	c70	545095	314793	경기 성남
+Page38	f90	418437	538888	경북 포항
+Pagemail 페이지메일	m80	556600	298991	서울 중구
+Pagseulaeb	f60	554279	286970	서울 양천구
+Pagumi-san	s50	439638	528445	
+Pagunisan	s50	486056	228195	충남 태안
+Pagwol-san	s50	357473	453056	경남 밀양
+Paik Hae Young Gallery	s80	554531	307897	서울 광진구
+Paik Hae Young Gallery	s80	556890	297701	서울 중구
+Paik coffee	c70	149461	253433	제주 성남
+Paik'S Coffee	c80	554225	297253	서울 용산구
+Paik's Beer	f60	309958	502665	부산 중구
+Paik's Coffee	c40	514648	307546	경기 오산
+Paik's Coffee	c50	320759	500378	부산 북구
+Paik's Coffee	c50	384312	312865	전북 전주
+Paik's Coffee	c50	435412	337997	대전 서구
+Paik's Coffee	c50	435563	333719	대전 유성구
+Paik's Coffee	c50	461132	346708	충북 청주
+Paik's Coffee	c50	544384	315561	경기 성남
+Paik's Coffee	c50	548798	310178	서울 강남구
+Paik's Coffee	c60	314747	291512	광주 동구
+Paik's Coffee	c60	322448	458546	경남 창원
+Paik's Coffee	c60	352112	372752	경남 함양
+Paik's Coffee	c60	403588	536524	경북 포항
+Paik's Coffee	c60	445673	312426	충남 공주
+Paik's Coffee	c60	550290	303712	서울 강남구
+Paik's Coffee	c60	552181	286905	서울 양천구
+Paik's Coffee	c60	552912	291972	서울 영등포구
+Paik's Coffee	c70	322099	468365	경남 창원
+Paik's Coffee	c70	386801	459527	대구 중구
+Paik's Coffee	c70	496403	306287	경기 평택
+Paik's Coffee	c70	520158	307288	경기 화성
+Paik's Coffee	c70	520703	303436	경기 화성
+Paik's Coffee	c70	522331	306194	경기 화성
+Paik's Coffee	c70	533448	393041	강원 원주
+Paik's Coffee	c70	539604	293127	경기 안양
+Paik's Coffee	c70	541215	312987	경기 성남
+Paik's Coffee	c70	553775	289439	서울 영등포구
+Paik's Coffee	c70	554049	306770	서울 광진구
+Paik's Coffee	c70	554525	305705	서울 성동구
+Paik's Coffee	c70	555174	292149	서울 마포구
+Paik's Coffee	c70	555857	297632	서울 중구
+Paik's Coffee	c70	563235	283184	경기 고양
+Paik's Coffee	c70	585101	374481	강원 춘천
+Paik's Coffee	c80	478184	245978	충남 서산
+Paik's Coffee	c80	530311	300805	경기 수원
+Paik's Coffee	c80	534490	273756	경기 시흥
+Paik's Coffee	c80	539099	295330	경기 안양
+Paik's Coffee	c80	561876	291957	서울 은평구
+Paik's Coffee	c90	150926	247673	제주 여수
+Paik's Coffee	c90	311335	496572	부산 사하구
+Paik's Coffee	c90	553876	294650	서울 마포구
+Paik's coffee	c70	565725	277460	경기 고양
+Paik’s Coffee	c70	318629	512562	부산 해운대구
+Paik’s Coffee	c70	496104	304636	경기 평택
+Paik’s Coffee	c70	521157	310304	경기 화성
+Paik’s Coffee	c70	547748	296254	서울 관악구
+Paik’s Coffee	c70	553952	298934	서울 용산구
+Paik’s Coffee	c70	556883	298446	서울 종로구
+Paik’s Coffee	c70	620246	458971	강원 속초
+Paik’s coffee	c70	396582	271706	전북 군산
+Pain De Echo	f70	554229	304905	서울 성동구
+Pain De Mie	f70	556121	304093	서울 성동구
+Pain De Sucre	f60	476914	292585	충남 아산
+Pain De Écho	f80	554269	305415	서울 성동구
+Pain au Levain	f70	528148	316006	경기 용인
+Pain au Levain	f70	529501	305661	경기 수원
+Pain au Levain	f90	532992	306947	경기 용인
+Pain d'amour	f90	316947	517454	부산 해운대구
+Pain in Dining	f70	449181	330344	세종 연기
+Painstock	f72	554407	295366	서울 마포구
+Painstock	f72	554478	294921	서울 마포구
+Paint Coffee & Bar	c90	556607	303335	서울 성동구
+Paint Coffee and Bar	c90	556460	299938	서울 중구
+Paired bar	f70	554617	304729	서울 성동구
+Pairing Room	f90	552535	304781	서울 강남구
+Pairings	f80	550975	304205	서울 강남구
+Pajama Deli	c70	554366	296267	서울 용산구
+Paju English Village	s80	555884	298462	서울 중구
+Paju Imjingak peace Gondola	s80	589124	274079	경기 파주
+Paju National Football Center	s90	577560	268529	경기 파주
+Paju Station	t60	581512	279288	경기 파주
+Pajuappletree	c80	595658	287401	경기 파주
+Pak India Restaurant	f90	553275	299830	서울 용산구
+Pakchi-san	s50	558389	460084	
+Pake Pake	c90	554230	305378	서울 성동구
+Pakito	f80	556174	291833	서울 마포구
+Pako	f80	526718	302940	경기 수원
+Paks Mall	m70	495832	304462	경기 평택
+Paktal-san	s50	483667	392305	서울 중랑구
+Paktal-san	s70	424028	380167	
+Paktalgodaengi	s40	543166	498501	
+Pakttol-orŭm	s60	146028	275944	제주
+Pala Pizza	f90	547457	303586	서울 서초구
+Palace Cooking Seoul	f50	554904	291991	서울 마포구
+Paladar by Chevalier Academy	f80	548685	278142	경기 부천
+Palais de Chine	f90	555995	297961	서울 중구
+Palazzo	f74	554293	295351	서울 마포구
+Palazzo	f7x	563736	368997	강원 홍천
+Palazzo Del Freddo	f70	395627	456429	대구 북구
+Palazzo Del Freddo	f72	554041	297342	서울 용산구
+Palazzo del Freddo	f70	551168	305847	서울 강남구
+Palazzo del Freddo	f84	556064	298112	서울 중구
+Palazzo del Freddo	f92	556895	300995	서울 중구
+Palazzo del freddo	f60	314910	511492	부산 수영구
+Palazzo 신세계 죽전점 지하1층	f60	525325	320602	경기 용인
+Palbaek-san	s60	380222	495362	
+Palco	c70	555890	308044	서울 광진구
+Paldal Mountain	s70	527643	301139	경기 수원
+Paldal Park	s60	527758	301067	경기 수원
+Paldal-san	s60	527915	300965	경기 수원
+Paldo Rice Soup Yuksudang	f70	555648	294569	서울 마포구
+Pale De CZ	h92	316020	516656	부산 해운대구
+Palette Hannam	f70	553610	300136	서울 용산구
+Palgil 팔길	c80	123385	238356	제주 서귀포
+Palgong Makchang	f70	386843	459791	대구 중구
+Palgong Mountain	s70	399391	461463	대구 동구
+Palgong Tea	c50	550834	306233	서울 강남구
+Palgong Tea	c50	557962	288905	서울 마포구
+Palgong Tea	c70	555307	293736	서울 마포구
+Palgongsan	s60	401694	469500	대구 동구
+Palgongsan	s60	507555	345612	경기 안성
+Palilbong	s50	578686	293903	경기 양주
+Palleti	c80	381990	313806	전북 전주
+Pallyong-san	s70	291972	302250	
+Palm Space	c70	317168	406051	경남 진주
+Palm Springs Cafe	f80	551005	291740	서울 영등포구
+Palm Tree	c90	564136	267963	경기 김포
+Paloverde	c70	556629	292054	서울 마포구
+Palpal Haemul Agujjim	f70	562096	315913	경기 남양주
+Palsa	f90	432981	342667	대전 중구
+Palsaengi Orum	s60	146528	260165	제주
+Palseongsan	s50	504828	356892	충북 이천
+Palyeongsan	s60	261820	343412	
+Pam-gol	s70	406195	372445	
+Pam-gol	s70	439444	367806	
+Pam-jae	s60	270194	267693	
+Pam-jae	s70	356639	353278	전북 장수
+Pam-jae	s70	366166	319222	
+Pamgae-gogae	s50	568195	234528	인천
+Pamir Coffee	c62	322850	488899	경남 김해
+Pamir Coffee	c62	322884	487728	경남 김해
+Pamnamu-gol	s70	434972	359390	충북 옥천
+Pamnamu-gol	s70	435750	352916	
+Pamnamu-gol	s70	437805	367667	
+Pamt'i-jae	s70	369250	306889	
+Pamt'i-jae	s70	386805	329999	
+Pan	f64	355675	532256	울산 중구
+Pan Guesthouse	h80	387180	458950	대구 중구
+Pan Steak Kitchen	f90	558089	304831	서울 동대문구
+Panaroma	f70	551294	302496	서울 강남구
+Panasia	f50	556927	298582	서울 종로구
+Panattier	f70	549287	304191	서울 강남구
+Panbreadsinsa	f80	551612	301915	서울 강남구
+Pancake Epidemic Seoul 해운대점	c50	315953	515954	부산 해운대구
+Pancake Meister	f70	553473	299654	서울 용산구
+Pancakes Original Story	f90	553382	300813	서울 용산구
+Pancakeshop	f90	553499	298843	서울 용산구
+Pancóne	f70	553042	297129	서울 용산구
+Panda 2nd house	s70	529513	320391	경기 용인
+Panda Express	f60	551066	309550	서울 송파구
+Panda Express	f70	494810	302538	경기 평택
+Panda Express	f90	552546	292559	서울 영등포구
+Panda Express in Korea	f60	556464	298120	서울 중구
+Panda Pam 판다팜	m70	447310	313649	충남 공주
+Pandamart	m50	496480	305373	경기 평택
+Pandastick	f60	548118	312425	서울 송파구
+Pande Batang	f50	495874	301142	경기 평택
+Pando	f80	516699	310393	경기 화성
+Pandora Hotel	h80	353890	534968	울산 남구
+Pandora Roasters	c90	620182	456799	강원 속초
+Pandora-Lab	s60	552801	312427	서울 송파구
+Pane Cucina 빠네쿠치나	f80	564576	368169	강원 홍천
+Pane Dolce	f70	553565	294426	서울 마포구
+Pane E Vino	f60	525943	303447	경기 수원
+Pane Lento	f70	555235	315579	서울 강동구
+Panello	f80	554938	291894	서울 마포구
+Panet Croissant Factory	f80	557419	297138	서울 종로구
+Panga-jae	s70	436509	352741	
+Panggwangsan	s50	444621	506284	경북 청송
+Pangha-jae	s40	409250	402334	
+Panghwa-bong	s50	418612	353861	
+Panghwa-san	s70	481389	303305	충남 아산
+Pangjang-san	s50	345555	275472	장성
+Pangjang-san	s70	279806	318944	전남 보성
+Pangp'o-haesuyokchang	s70	450917	233138	충남 태안
+Pangulchae-san	s60	528500	305639	경기 수원
+Panier de M.mooni	c80	552676	303970	서울 강남구
+Paniscor	f70	332927	501418	경남 양산
+Panorama	c7x	378782	532171	경북 경주
+Panorama	f7x	125443	240297	제주 서귀포
+Panorama Lounge	f9x	315596	515398	부산 해운대구
+Panorama Lounge & Bar	f82	556138	297643	서울 중구
+Panorama Lounge&Bar Central	f90	556259	296984	서울 중구
+Panorama Walk Residence	h60	543903	246018	인천 중구
+Pantai Haeundae	s80	316092	516396	부산 해운대구
+Pantone Classic	f80	553943	305622	서울 성동구
+Pantry	f90	582124	309717	경기 양주
+Panul Orum	s60	145388	265333	제주
+Paolo De Maria	f70	557269	293692	서울 서대문구
+Paon	c80	554339	295270	서울 마포구
+Paon	c90	553645	299864	서울 용산구
+Papa Beans	c50	298425	348232	전남 순천
+Papa Coffee & Cake	c90	555643	293545	서울 마포구
+Papa John's	f60	588139	374913	강원 춘천
+Papa John's	f70	384995	462515	대구 수성구
+Papa John's	f80	323165	508507	부산 금정구
+Papa John's	f80	532445	395950	강원 원주
+Papa John's	f80	539565	265091	인천 연수구
+Papa John's	f80	551885	293190	서울 영등포구
+Papa John's	f80	557645	295602	서울 종로구
+Papa John's	f90	552090	302840	서울 강남구
+Papa John's	f90	563987	279166	경기 고양
+Papa John's Dogok Branch	f70	548708	304655	서울 강남구
+Papa John's Korea Office	f70	552797	303006	서울 강남구
+Papa John's Pizza	f50	435325	336920	대전 서구
+Papa John's Pizza	f50	464235	342672	충북 청주
+Papa John's Pizza	f50	534613	393329	강원 원주
+Papa John's Pizza	f50	548550	301915	서울 서초구
+Papa John's Pizza	f50	549136	299173	서울 서초구
+Papa John's Pizza	f50	551337	304237	서울 강남구
+Papa John's Pizza	f50	555428	292085	서울 마포구
+Papa John's Pizza	f50	556545	298967	서울 중구
+Papa John's Pizza	f50	565470	305756	서울 노원구
+Papa John's Pizza	f60	526731	308136	경기 수원
+Papa John's Pizza	f60	541196	313359	경기 성남
+Papa John's Pizza	f60	549639	303863	서울 강남구
+Papa John's Pizza	f60	549895	288699	서울 구로구
+Papa John's Pizza	f60	555489	285621	서울 강서구
+Papa John's Pizza	f60	555524	286543	서울 강서구
+Papa John's Pizza	f70	314650	291640	광주 동구
+Papa John's Pizza	f70	315318	511222	부산 수영구
+Papa John's Pizza	f70	315575	505941	부산 부산진구
+Papa John's Pizza	f70	317672	507455	부산 부산진구
+Papa John's Pizza	f70	529696	299537	경기 수원
+Papa John's Pizza	f70	539976	309517	경기 성남
+Papa John's Pizza	f70	552701	312945	서울 강동구
+Papa John's Pizza	f70	559973	295785	서울 종로구
+Papa John's Pizza	f80	315854	515067	부산 해운대구
+Papa John's Pizza	f80	520922	306043	경기 화성
+Papa John's Pizza	f80	533669	308764	경기 용인
+Papa John's Pizza	f80	537021	311453	경기 성남
+Papa John's Pizza	f80	548241	312295	서울 송파구
+Papa John's Pizza	f80	548553	295652	서울 관악구
+Papa John's Pizza	f80	555389	301174	서울 중구
+Papa John's Pizza	f80	558979	300990	서울 성북구
+Papa John's Pizza	f90	317150	513142	부산 해운대구
+Papa John's Pizza	f90	527671	315193	경기 용인
+Papa John's Pizza	f90	531538	308064	경기 용인
+Papa John's Pizza	f90	538365	296063	경기 안양
+Papa John's Pizza	f90	538493	312882	경기 성남
+Papa John's Pizza	f90	550405	305771	서울 강남구
+Papa John's Pizza	f90	555715	294916	서울 서대문구
+Papa John's Pizza	f90	562724	292009	서울 은평구
+Papa Johns	f60	549754	285530	서울 구로구
+Papa Johns	f60	554902	315452	서울 강동구
+Papa Johns	f60	562605	302595	서울 강북구
+Papa Johns	f70	310804	502003	부산 서구
+Papa Johns	f70	540002	273376	인천 남동구
+Papa Johns	f70	547258	286855	서울 금천구
+Papa Johns	f70	550502	308472	서울 송파구
+Papa Johns	f70	551155	310818	서울 송파구
+Papa Johns	f70	552184	286128	서울 양천구
+Papa Johns	f70	552803	287063	서울 양천구
+Papa Johns	f70	557779	300204	서울 종로구
+Papa Johns	f80	315135	286986	광주 서구
+Papa Johns	f80	384155	313060	전북 전주
+Papa Johns	f80	536085	292257	경기 군포
+Papa Johns	f80	560339	292522	서울 은평구
+Papa Johns	f90	553881	307528	서울 광진구
+Papa Johns	f90	567420	277661	경기 고양
+Papa Johns pizza	f50	554713	294411	서울 마포구
+Papa Olleh 돈까스하우스	f60	538369	314093	경기 성남
+Papaho	f90	552209	305546	서울 강남구
+Papaya Guesthouse	h70	147168	291700	제주 서귀포
+Papaya Leaf	f90	550285	302763	서울 강남구
+Paper & Pencil Coffee	c60	554219	304682	서울 성동구
+Paper Bird Coffee House	c80	553761	314590	서울 강동구
+Paper Garden	f70	554723	304335	서울 성동구
+Paper Plate	f70	554173	305672	서울 성동구
+Paper Seoul	s90	553485	299309	서울 용산구
+Paper To Concrete	c90	315628	506025	부산 부산진구
+Paper garden	m70	317960	507600	부산 해운대구
+Paperboy Studio	s70	386361	459753	대구 중구
+Papero	f90	148488	248272	제주 서귀포
+Paperuler	m72	566825	277381	경기 고양
+Paperuler	m72	567266	277445	경기 고양
+Papillon Pizza	f80	479680	306233	충남 아산
+PappaRoti	c70	398703	271189	전북 군산
+Para Todos	c90	138926	223241	제주
+Parabebe	s60	525294	307697	경기 수원
+Parachute	f70	314918	292260	광주 동구
+Paradais City Hotell	h70	543714	245777	인천 중구
+Paradise Boutique	f70	543754	245585	인천 중구
+Paradise City	h94	543719	245585	인천 중구
+Paradise City Art Space	s90	543688	245873	인천 중구
+Paradise City Plaza	m90	543734	245871	인천 중구
+Paradise Hotel Busan	h80	315854	515467	부산 해운대구
+Paradise Hotel Lounge	f60	316002	516514	부산 해운대구
+Paradisebusan. 百乐达斯釜山. パラダイス釜山	h90	316001	516450	부산 해운대구
+Paradiso Craft Beer	f70	150450	252132	제주 서귀포
+Paraeso Falls	s70	400360	440812	경북 칠곡
+Paragon 4th Floor Sky Garden	s70	536746	310719	경기 성남
+Param-jae	s70	262500	287221	
+Param-jae	s70	410111	396473	김천
+Parang-san	s70	311500	294167	광주 동구
+Parang-san	s70	353416	390389	
+Parang-san	s70	414583	327667	논산
+Paranmanjan	c70	556176	282416	서울 강서구
+Paranmanjan	c72	556382	299005	서울 중구
+Paranmanjan	c72	556912	297623	서울 중구
+Paranoid	c70	551234	309742	서울 송파구
+Paranoid Coffee	c70	562605	307933	서울 노원구
+Parc	f75	552874	296867	서울 용산구
+Parc 1	s63	552540	292869	서울 영등포구
+Parc De Mignon 파크드미뇽	m70	547569	314125	경기 성남
+Parc Prive	f90	570617	306071	경기 의정부
+Parc Seoul	f90	553746	299971	서울 용산구
+Parc d'attractions de Ttukseom	s70	553167	306667	서울 광진구
+Parc1 Tower	s80	552662	292801	서울 영등포구
+Parc15	c90	552875	297012	서울 용산구
+Parched Seoul	c90	553516	298854	서울 용산구
+Parco	f93	554627	304341	서울 성동구
+Parco Olimpico di Gangneung	s70	577676	489896	강원 강릉
+Parent Lounge	f70	537770	309815	경기 성남
+Parer Garden	m70	554335	305373	서울 성동구
+Pari-san	s50	264138	272750	
+Pari-san	s70	534722	328612	경기 용인
+Paris Atelier 파리공방카페	c70	547367	314256	경기 성남
+Paris Baguette	f40	379950	288721	전북 김제
+Paris Baguette	f50	146194	293471	제주 서귀포
+Paris Baguette	f50	317275	518185	부산 해운대구
+Paris Baguette	f50	436244	334999	대전 유성구
+Paris Baguette	f50	550270	283164	서울 구로구
+Paris Baguette	f50	558293	303010	서울 동대문구
+Paris Baguette	f60	315357	465581	경남 창원
+Paris Baguette	f60	549183	278417	경기 부천
+Paris Baguette	f60	555914	291263	서울 마포구
+Paris Baguette	f70	284251	442190	경남 통영
+Paris Baguette	f70	313838	506385	부산 동구
+Paris Baguette	f70	316739	513355	부산 해운대구
+Paris Baguette	f70	317005	517721	부산 해운대구
+Paris Baguette	f70	317816	517431	부산 해운대구
+Paris Baguette	f70	383694	475414	경북 경산
+Paris Baguette	f70	383865	520383	경북 경주
+Paris Baguette	f70	384287	469292	대구 수성구
+Paris Baguette	f70	384292	476505	경북 경산
+Paris Baguette	f70	385906	462897	대구 수성구
+Paris Baguette	f70	387037	463644	대구 수성구
+Paris Baguette	f70	387886	462847	대구 동구
+Paris Baguette	f70	432047	334441	대전 서구
+Paris Baguette	f70	460354	329251	세종 청주
+Paris Baguette	f70	477141	244791	충남 서산
+Paris Baguette	f70	499273	308714	경기 평택
+Paris Baguette	f70	544878	288347	경기 광명
+Paris Baguette	f70	547535	314217	경기 성남
+Paris Baguette	f70	549121	272913	인천 부평구
+Paris Baguette	f70	549265	302962	서울 서초구
+Paris Baguette	f70	549466	292767	서울 동작구
+Paris Baguette	f70	550104	303675	서울 강남구
+Paris Baguette	f70	553339	306817	서울 광진구
+Paris Baguette	f70	553435	297771	서울 용산구
+Paris Baguette	f70	555286	287015	서울 강서구
+Paris Baguette	f70	555504	297171	서울 중구
+Paris Baguette	f70	556904	267413	인천 서구
+Paris Baguette	f70	557117	302312	서울 중구
+Paris Baguette	f70	557214	297772	서울 종로구
+Paris Baguette	f70	557658	297224	서울 종로구
+Paris Baguette	f70	561894	269105	인천 서구
+Paris Baguette	f70	562468	302708	서울 강북구
+Paris Baguette	f70	565012	323868	경기 남양주
+Paris Baguette	f70	572855	305963	경기 의정부
+Paris Baguette	f70	581782	304600	경기 양주
+Paris Baguette	f70	590567	305380	경기 동두천
+Paris Baguette	f80	150729	249543	제주 여수
+Paris Baguette	f80	313953	505967	부산 동구
+Paris Baguette	f80	317646	291260	광주 북구
+Paris Baguette	f80	323386	485430	경남 김해
+Paris Baguette	f80	328476	509545	부산 금정구
+Paris Baguette	f80	407573	440595	경북 칠곡
+Paris Baguette	f80	502085	350002	충북 음성
+Paris Baguette	f80	546636	289556	서울 금천구
+Paris Baguette	f80	546864	243364	인천 중구
+Paris Baguette	f80	550231	303123	서울 강남구
+Paris Baguette	f80	550349	304702	서울 강남구
+Paris Baguette	f80	553464	299378	서울 용산구
+Paris Baguette	f80	556864	318475	경기 하남
+Paris Baguette	f80	562947	270375	경기 김포
+Paris Baguette	f90	149599	252708	제주 성남
+Paris Baguette	f90	279754	243044	전남 목포
+Paris Baguette	f90	306236	406716	경남 사천
+Paris Baguette	f90	309841	503120	부산 중구
+Paris Baguette	f90	311519	504139	부산 동구
+Paris Baguette	f90	313664	510011	부산 남구
+Paris Baguette	f90	315672	514694	부산 해운대구
+Paris Baguette	f90	323237	488193	경남 김해
+Paris Baguette	f90	447576	325153	세종 연기
+Paris Baguette	f90	526894	300459	경기 수원
+Paris Baguette	f90	534519	268841	경기 시흥
+Paris Baguette	f90	541637	288488	경기 광명
+Paris Baguette	f90	542960	325900	경기 광주
+Paris Baguette	f90	545606	244501	인천 중구
+Paris Baguette	f90	545999	312650	경기 성남
+Paris Baguette	f90	549435	307967	서울 강남구
+Paris Baguette	f90	549440	312281	서울 송파구
+Paris Baguette	f90	549504	302869	서울 강남구
+Paris Baguette	f90	549610	284355	서울 구로구
+Paris Baguette	f90	551550	301936	서울 서초구
+Paris Baguette	f90	552486	312901	서울 강동구
+Paris Baguette	f90	554792	292319	서울 마포구
+Paris Baguette	f90	555713	294595	서울 서대문구
+Paris Baguette	f90	555750	291910	서울 마포구
+Paris Baguette	f90	555948	283887	서울 강서구
+Paris Baguette	f90	556051	298486	서울 중구
+Paris Baguette	f90	556377	297520	서울 중구
+Paris Baguette	f90	564237	278790	경기 고양
+Paris Baguette	f90	566296	276779	경기 고양
+Paris Baguette	f90	570342	290176	경기 고양
+Paris Baguette	f90	620643	321892	강원 철원
+Paris Baguette Cafe	f70	148787	249007	제주 청주
+Paris Baguette Cheonan Terminal	f70	481858	315626	충남 천안
+Paris Baguette 거여우성어반	f70	548446	314845	서울 송파구
+Paris Baguette 파리바게트	f70	385450	450555	대구 달서구
+Paris Croissant	f73	557904	299887	서울 종로구
+Paris Croissant	f90	551628	312995	서울 송파구
+Paris Croissant	f90	553397	300923	서울 용산구
+Paris Croissant	f93	549504	301659	서울 서초구
+Paris Croissant	f94	555468	297022	서울 중구
+Paris Croissant Cafe	c82	546905	243366	인천 중구
+Paris Croissant Cafe	c92	546687	244067	인천 중구
+Paris Croissant Gwanghwamun	f90	557067	297772	서울 종로구
+Paris Croissant Kitchen	f90	550834	306228	서울 강남구
+Paris Grill	f80	553924	299757	서울 용산구
+Paris Salon	f90	554541	291235	서울 마포구
+Paris Taco	f70	552570	303829	서울 강남구
+Paris37	c80	548521	303250	서울 서초구
+Parisienne 파리지엔느	f60	317382	406942	경남 진주
+Park	c93	567764	279700	경기 고양
+Park	s59	554366	298827	서울 용산구
+Park 689	c70	566334	300846	서울 강북구
+Park Avenue Guest House	h80	556245	292293	서울 마포구
+Park Cafe	f90	552133	291827	서울 영등포구
+Park Chung-Hee's House	s70	556146	301988	서울 중구
+Park Coffee	c70	566831	275111	경기 고양
+Park Dream City Summit	s80	411540	417908	경북 김천
+Park Habio Prugio	s60	547953	312508	서울 송파구
+Park Hyatt Busan	h90	315654	514188	부산 해운대구
+Park Hyatt Seoul	h90	550858	306416	서울 강남구
+Park Ji-hoo Sushi	f70	556294	299219	서울 중구
+Park Record	h60	550806	306413	서울 강남구
+Park Sunshine Jeju	h90	124350	255344	제주 서귀포
+Park Tae-hwan Literature Pool	s90	543443	269582	인천 남동구
+Park Tower Playground	s80	552384	297169	서울 용산구
+Park's Climbing Center	s82	549890	278301	경기 부천
+Park's Climbing Center	s82	551658	280430	경기 부천
+Park1538 포스코홍보관	s70	399814	538610	경북 포항
+Park913 루프탑 청담	f90	552423	304181	서울 강남구
+Parklet	c80	385988	457754	대구 중구
+Parkside	c70	554632	294379	서울 마포구
+Park’s BBQ	f60	556453	298379	서울 중구
+Parlinberis	c70	555388	309377	서울 광진구
+Parnas Hotel Jeju	h90	124162	255005	제주 서귀포
+Parnas Mall 파르나스몰	m70	550929	306183	서울 강남구
+Part 3	c60	556825	293420	서울 마포구
+Part of London	f80	314965	292458	광주 동구
+Part1 Nice	f80	554766	312470	서울 강동구
+Particulier	c70	552536	302771	서울 강남구
+Party Station	f70	553437	300971	서울 용산구
+Paryongsan	s50	505112	312001	경기 평택
+Pas À Pas	m50	551483	301598	서울 강남구
+Pasadero	c70	432441	334483	대전 서구
+Pasccucci	c72	551035	302349	서울 강남구
+Pasccucci	c72	551632	301883	서울 서초구
+Pascucci	c60	585652	375856	강원 춘천
+Pascucci	c70	318692	291938	광주 북구
+Pascucci	c70	401608	533988	경북 포항
+Pascucci	c70	524548	324222	경기 용인
+Pascucci	c70	575641	487132	강원 강릉
+Pascucci	c70	606073	467960	강원 양양
+Pascucci	c70	611708	463229	강원 양양
+Pascucci	c72	450019	325845	세종 연기
+Pascucci	c72	619056	458857	강원 속초
+Pascucci	c73	314057	506023	부산 동구
+Pascucci	c74	554037	312808	서울 강동구
+Pascucci	c75	551718	311803	서울 송파구
+Pascucci	c75	552974	296507	서울 용산구
+Pascucci	c77	556365	296564	서울 서대문구
+Pascucci	c93	546388	268272	인천 미추홀구
+Pascucci	c95	148751	249054	제주 청주
+Pascucci	c95	436242	337767	대전 서구
+Pascucci	c98	555577	297343	서울 중구
+Pascucci	f57	557294	297441	서울 종로구
+Pascucci Ulsan Seongnam Branch	c50	355372	531812	울산 중구
+Pasha Kebab	f70	555806	293500	서울 마포구
+Pasqueflower 파스퀴플라워	f80	315970	506475	부산 부산진구
+Pass The Salt	f72	131492	224931	제주
+Pass the Salt	f82	131941	224762	제주
+Passero Espresso	c70	549830	292136	서울 동작구
+Passi 0914	c90	552321	303505	서울 강남구
+Passion5 Itaewon	f40	553244	297982	서울 용산구
+Passionné	f70	552535	303682	서울 강남구
+Pasta Buono	f50	353246	530892	울산 남구
+Pasta Buono	f50	386906	459495	대구 중구
+Pasta Buono	f50	436257	334982	대전 유성구
+Pasta Buono	f60	480570	462400	경북 영주
+Pasta Club	f70	316527	515807	부산 해운대구
+Pasta For 4	f70	549784	299447	서울 서초구
+Pasta Fresca	f60	553654	299913	서울 용산구
+Pasta Groove	f70	554565	322568	경기 하남
+Pasta H	f50	439657	340183	대전 유성구
+Pasta Lio	f50	565534	324544	경기 남양주
+Pasta Ta Ta	f70	556691	298195	서울 중구
+Pasta Vanita	f70	315962	469689	경남 창원
+Pasta Village	f70	556340	297257	서울 중구
+Pasta and Pub	f40	545141	265705	인천 미추홀구
+Pasta&Dough Italian cuisine 파스타&도우	f50	549744	305393	서울 강남구
+Pasta, Don	f70	521086	309053	경기 화성
+Pastel Brasil	f90	527766	301892	경기 수원
+Pastel City	m90	547765	298232	서울 서초구
+Pastel Coffee Works	c90	554626	291264	서울 마포구
+Pastel Records	m70	556061	298180	서울 중구
+Pastello	f60	439393	331293	대전 유성구
+Pasteur Milk Bar	f70	522531	312182	경기 용인
+Pastoboy	f50	550126	303495	서울 강남구
+Pastology 파스톨로지	s70	382044	314803	전북 전주
+Pastry Boutique	f70	555618	300525	서울 중구
+Pat A Cake	c70	550929	311023	서울 송파구
+Patagonia Chilgok store	m70	392952	454758	대구 북구
+Patata Gelato	f70	566572	275650	경기 고양
+Pate	f70	551527	301707	서울 서초구
+Paterson Coffee	c90	528509	301156	경기 수원
+Path Roasters	c90	555326	297662	서울 중구
+Patilab	c50	382334	455265	대구 달서구
+Patina	f70	557784	298851	서울 종로구
+Patio	f70	387431	465995	대구 수성구
+Patio 25	f70	575911	321899	서울 용산구
+Patio 42	f80	552317	302729	서울 강남구
+Patio Restaurant & Coffee Shop	f70	543869	245921	인천 중구
+Patio59 Guesthouse	h50	555500	291601	서울 마포구
+Patio59 Hongdae's Head	h50	556240	291998	서울 마포구
+Patio6747	c70	322366	487986	경남 김해
+Patio7	h90	551783	302925	서울 강남구
+Patisseri Heewon	f80	558025	298645	서울 종로구
+Patisserie	f7x	315665	514210	부산 해운대구
+Patisserie Anton	f70	554735	304294	서울 성동구
+Patisserie Chat-Blanc	f80	544600	269571	인천 남동구
+Patisserie Cremiel	f90	547580	303916	서울 서초구
+Patisserie JAEIN	f70	553635	300124	서울 용산구
+Patisserie Lesgens	f70	547729	295446	서울 관악구
+Patisserie Mignon Cakery Cafe	f70	539397	295977	경기 안양
+Patisserie SONA	f90	552456	285558	서울 양천구
+Patisserie VANILLÉ	f70	552763	303165	서울 강남구
+Patisserie by Garuharu	f90	550331	303816	서울 강남구
+Patissier Feel	f90	561156	316490	경기 남양주
+Patissier Sale & Sucre	f70	557420	297240	서울 종로구
+Patrick Kaffe Hus	c70	387356	459101	대구 대구
+Patricks Waffle	f60	551990	292456	서울 영등포구
+Patty By Bun	f70	553672	308850	서울 광진구
+Patty House	f70	548334	306149	서울 강남구
+Patty&Veggies	f70	552196	302023	서울 강남구
+Pau Hana	c70	548774	301231	서울 서초구
+Paul	c52	480650	315221	충남 천안
+Paul	f72	539303	296098	경기 안양
+Paul & Paulina	f7x	557386	297340	서울 종로구
+Paul & Paulina	f82	555322	292453	서울 마포구
+Paul & Paulina Yeonhui	f80	556884	292901	서울 마포구
+Paul And Paulina	f90	552144	292413	서울 영등포구
+Paul Basett	c50	565416	277576	경기 고양
+Paul Bassett	c50	555821	294576	서울 마포구
+Paul Bassett	c70	150707	249269	제주 여수
+Paul Bassett	c70	313031	510177	부산 남구
+Paul Bassett	c70	315700	505622	부산 부산진구
+Paul Bassett	c70	315878	506562	부산 부산진구
+Paul Bassett	c70	316085	515951	부산 해운대구
+Paul Bassett	c70	316897	512994	부산 해운대구
+Paul Bassett	c70	318957	281925	광주 광산구
+Paul Bassett	c70	338949	515733	경남 양산
+Paul Bassett	c70	349751	258137	전북 고창
+Paul Bassett	c70	381546	472515	경북 경산
+Paul Bassett	c70	383449	312181	전북 전주
+Paul Bassett	c70	387686	466285	대구 동구
+Paul Bassett	c70	406346	538204	경북 포항
+Paul Bassett	c70	413922	431284	경북 구미
+Paul Bassett	c70	464509	342651	충북 청주
+Paul Bassett	c70	479756	316464	충남 천안
+Paul Bassett	c70	499434	314816	경기 평택
+Paul Bassett	c70	516460	306632	경기 오산
+Paul Bassett	c70	520027	309718	경기 화성
+Paul Bassett	c70	522489	306980	경기 화성
+Paul Bassett	c70	522504	312106	경기 용인
+Paul Bassett	c70	527633	312106	경기 용인
+Paul Bassett	c70	528521	305737	경기 수원
+Paul Bassett	c70	528837	305251	경기 수원
+Paul Bassett	c70	528969	303493	경기 수원
+Paul Bassett	c70	531117	299014	경기 수원
+Paul Bassett	c70	531319	308128	경기 용인
+Paul Bassett	c70	537983	266075	인천 연수구
+Paul Bassett	c70	538474	312341	경기 성남
+Paul Bassett	c70	538605	264497	인천 연수구
+Paul Bassett	c70	539013	295049	경기 안양
+Paul Bassett	c70	539295	264259	인천 연수구
+Paul Bassett	c70	544844	245091	인천 영종구
+Paul Bassett	c70	545497	270215	인천 남동구
+Paul Bassett	c70	546582	238670	인천 영종구
+Paul Bassett	c70	546804	243232	인천 영종구
+Paul Bassett	c70	547582	286419	서울 금천구
+Paul Bassett	c70	547792	298212	서울 서초구
+Paul Bassett	c70	548046	289549	서울 구로구
+Paul Bassett	c70	548562	289644	서울 구로구
+Paul Bassett	c70	549017	300623	서울 서초구
+Paul Bassett	c70	549244	288432	서울 구로구
+Paul Bassett	c70	549441	302920	서울 서초구
+Paul Bassett	c70	550247	301126	서울 서초구
+Paul Bassett	c70	550450	276132	경기 부천
+Paul Bassett	c70	550925	306065	서울 강남구
+Paul Bassett	c70	550956	300750	서울 서초구
+Paul Bassett	c70	551275	309834	서울 송파구
+Paul Bassett	c70	551347	310353	서울 송파구
+Paul Bassett	c70	551362	305963	서울 강남구
+Paul Bassett	c70	551738	304153	서울 강남구
+Paul Bassett	c70	551805	290445	서울 영등포구
+Paul Bassett	c70	551938	304968	서울 강남구
+Paul Bassett	c70	552154	303436	서울 강남구
+Paul Bassett	c70	552184	292812	서울 영등포구
+Paul Bassett	c70	552560	304569	서울 강남구
+Paul Bassett	c70	552608	289168	서울 영등포구
+Paul Bassett	c70	552981	296441	서울 용산구
+Paul Bassett	c70	554529	322520	경기 하남
+Paul Bassett	c70	555683	285088	서울 강서구
+Paul Bassett	c70	555686	286219	서울 강서구
+Paul Bassett	c70	556016	296714	서울 중구
+Paul Bassett	c70	556058	298128	서울 중구
+Paul Bassett	c70	556299	280312	서울 강서구
+Paul Bassett	c70	556336	296887	서울 중구
+Paul Bassett	c70	556444	298150	서울 중구
+Paul Bassett	c70	556802	297669	서울 중구
+Paul Bassett	c70	556862	298088	서울 중구
+Paul Bassett	c70	558074	304839	서울 동대문구
+Paul Bassett	c70	558318	300227	서울 종로구
+Paul Bassett	c70	559853	278571	경기 김포
+Paul Bassett	c70	560836	302875	서울 성북구
+Paul Bassett	c70	561621	315126	경기 남양주
+Paul Bassett	c70	563738	291791	서울 은평구
+Paul Bassett	c70	564640	289314	경기 고양
+Paul Bassett	c70	565031	264166	경기 김포
+Paul Bassett	c70	573760	304635	경기 의정부
+Paul Bassett	c80	309808	503608	부산 중구
+Paul Bassett	c80	317023	512849	부산 해운대구
+Paul Bassett	c80	554973	291239	서울 마포구
+Paul Bassett	c80	555766	292677	서울 마포구
+Paul Bassett	c80	556966	297189	서울 중구
+Paul Bassett	c80	557084	298255	서울 종로구
+Paul Bassett	c80	576915	269663	경기 파주
+Paul Bassett	c90	353990	533611	울산 남구
+Paul Bassett	c90	434067	338924	대전 서구
+Paul Bassett	c90	548378	308406	서울 강남구
+Paul Bassett	c90	549369	301300	서울 서초구
+Paul Bassett	c90	549587	302742	서울 강남구
+Paul Bassett	c90	550006	303666	서울 강남구
+Paul Bassett	c90	550405	302409	서울 강남구
+Paul Bassett	c90	550514	300408	서울 서초구
+Paul Bassett	c90	552794	303136	서울 강남구
+Paul Bassett	c90	552873	292011	서울 영등포구
+Paul Bassett	c90	556583	298810	서울 중구
+Paul Bassett	c90	556694	298422	서울 중구
+Paul Bassett	c90	557465	297891	서울 종로구
+Paul Bassett	c90	558064	289074	서울 마포구
+Paul Bassett	f80	316049	288227	광주 서구
+Paul Bassett	f80	526629	300066	경기 수원
+Paul Bassett	f90	315703	514219	부산 해운대구
+Paul Bassett	f90	319203	521253	부산 해운대구
+Paul Bassett	f90	532529	310815	경기 용인
+Paul Bassett NC Tower Samseong	c90	550771	305825	서울 강남구
+Paul Bassett Paradise City	c90	543695	245793	인천 중구
+Paul Bassett Points	c80	554965	317456	서울 강동구
+Paul Bassett Yeouido	c90	552449	292371	서울 영등포구
+Paul Bassett 청주방서Dt점	c70	460313	350305	충북 청주
+Paul Bassett 폴바셋	c90	387900	463177	대구 동구
+Paul Roasters	c80	431403	335145	대전 서구
+Paul&Lucy Coffee	c70	541534	314967	경기 성남
+Paul's	f70	550663	308964	서울 송파구
+Paul's Diner	f90	553925	298759	서울 용산구
+Paulie's	f50	543733	245757	인천 중구
+Paulie's	f70	551007	309648	서울 송파구
+Paulie's	f90	550939	306109	서울 강남구
+Paulie's Brick Oven Pizzeria	f90	557144	297907	서울 종로구
+Paulin Pancake	c60	558497	298216	서울 종로구
+Pauline COFFEE BAR	c70	554484	305164	서울 성동구
+Pause	c9x	317104	511155	부산 수영구
+Pause Namyeong	f80	554304	297221	서울 용산구
+Pause X Melt Bakery	f70	389940	462508	대구 북구
+Pausee Cafe	c80	557176	298323	서울 종로구
+Pav	c80	562554	307751	서울 노원구
+Pave Espresso Bar	c70	439085	335188	대전 유성구
+Pavia	f72	552632	298756	서울 용산구
+Pavia	f72	553204	297219	서울 용산구
+Pavone-파보내	s70	552110	304620	서울 강남구
+Pavox	f90	549991	302766	서울 강남구
+Pavox Bar	f90	315332	506084	부산 부산진구
+Pay Attention	c80	567065	278542	경기 고양
+Pazac	f70	550524	300417	서울 서초구
+Pazac	f70	551977	293977	서울 영등포구
+Pazak	f70	556883	298422	서울 중구
+Pazzo Cucina	f70	564023	301189	서울 강북구
+Perrotin Dosan Park	s70	552294	303579	서울 강남구
+Pers pet park	s70	383035	516741	경북 경주
+Persian Palace Restaurant	f90	558487	299739	서울 종로구
+Peter Pan 1978	f70	556735	293006	서울 서대문구
+Peter, Paul and Mary	f90	552496	302676	서울 강남구
+Phantom PAN PIG Anyang1st	f60	540049	292111	경기 안양
+Phoenix Park	h93	558116	432738	강원 평창
+Phoenix Park Ski Resort,Korea	h80	558229	432700	강원 평창
+Phoenix Water Park	s80	558116	432728	강원 평창
+Picky Papa	c50	552067	302110	서울 강남구
+Pierre Herme Paris	f70	551310	310344	서울 송파구
+Pierre Herme Paris	f70	552814	292982	서울 영등포구
+Poet's Park	s70	498810	392941	충북 충주
+Polys Pancake	f80	556154	292554	서울 마포구
+Pororo Park	s80	550839	288973	서울 구로구
+Poseokjeong Pavilion	s60	380697	521307	경북 경주
+Ppuri Park	s60	428532	338808	대전 서구
+Priority Pass Lounge	f80	545054	245400	인천 중구
+Pu;Ul Party	f50	553990	305619	서울 성동구
+Pyeongchon Central Park	s60	538978	295930	경기 안양
+Pyeonggtaek-Argo Ecological Park	s70	500862	298629	경기 평택
+Pyeonghwa Park	s70	556539	288938	서울 마포구
+Pyeonghwa Park	s80	539005	294820	경기 안양
+Pyeongtaek Park	s50	508489	305145	경기 평택
+Que de Pain	f70	438668	330873	대전 유성구
+Queens Park	f80	552581	304161	서울 강남구
+R401 Discovery Park나를 찾는 정원	s50	546524	346536	경기 양평
+RIMOWA Hyundai Pangyo	m90	539279	311196	경기 성남
+ROI de PASTRY	f70	548228	301620	서울 서초구
+Rail Park	s82	581668	371272	강원 춘천
+Ram Page	s70	319687	521491	부산 해운대구
+Raracost Pasta & Pizza	f70	315457	506211	부산 부산진구
+Red panda hotel	h80	556191	297831	서울 중구
+Rice & Pasta	f70	526440	299757	경기 수원
+Rice & Pasta	f70	551319	310178	서울 송파구
+Riglet Park in JISAN	s50	527200	343501	경기 이천
+Rika By Paprika	f70	553973	300295	서울 용산구
+Rimini Pasta & Pizza	f90	541015	312779	경기 성남
+Risen Ocean Park Hotel	h80	618922	460296	강원 속초
+Ristorante PASTO	f90	552219	304306	서울 강남구
+Rolling Pasta	f70	313692	510041	부산 남구
+Rolling Pasta	f70	547183	262627	인천 중구
+Rolling Pasta	f82	555734	293757	서울 마포구
+Rolling Pasta	f90	548542	278189	경기 부천
+Rolling Pasta	f90	549257	272381	인천 부평구
+Rolling Pasta	f92	558158	300354	서울 종로구
+Rolling Pasta Jongno	f90	556952	298802	서울 중구
+Romance Papa	c90	387018	458466	대구 중구
+Rose Park	s50	385778	451475	대구 달서구
+Rosso Pasta	f70	563438	292052	서울 은평구
+Rouen Patisserie & Entremet	f70	564270	279221	경기 고양
+Rue De Paris Bake House	f70	551884	290644	서울 영등포구
+Ruelle De Paris	f70	550616	303232	서울 강남구
+SAINT PAUL	c70	554851	304370	서울 성동구
+SEFC Leoul Park	s50	551269	295210	서울 용산구
+SEFC Leoul Park	s50	556890	297701	서울 중구
+SEOUL PASTRY	f70	556287	292414	서울 마포구
+SEPHORA PARNAS MALL 세포라 파르나스 몰	m90	550913	306084	서울 강남구
+SON&PARK	s70	552165	305514	서울 강남구
+ST.ABLE Coffee Pangyo	c70	538571	311105	경기 성남
+STONE PARK	f60	583776	373182	강원 춘천
+Saejeokgul Park	s40	466128	349626	충북 청주
+Safari Park	s50	543754	245554	인천 중구
+Saigon Park	f80	550902	296156	서울 동작구
+Salon Paradis	f60	553382	299253	서울 용산구
+Salon du Parc	c70	552393	313419	서울 강동구
+Samcheong Park	s70	558838	298397	서울 종로구
+Samdeok Park	s50	539823	291708	경기 안양
+Samgak Park	s60	556516	298466	서울 중구
+Samho Park Hotel	h70	556614	305411	서울 동대문구
+Samjung The Park Zoo	s70	318416	504250	부산 부산진구
+Samnak Ecology Park 삼락생태공원	s60	316303	498505	부산 사상구
+Samsung Tower Palace 3	s72	548716	305325	서울 강남구
+Samsung Tower Palace 3	s72	548907	305473	서울 강남구
+Sangdong Lake Park	s80	550408	274515	인천 원미구
+Sangsodong Forest park	s70	433824	345231	대전 동구
+Sangsu Park	s70	554583	292697	서울 마포구
+Sapgyoho Ocean Park	s80	489154	282299	충남 당진
+Se7en Patty Burger	f70	552492	303986	서울 강남구
+Seaside Park	s70	548211	256596	인천 중구
+Second pantry	f90	528644	312202	경기 용인
+Second paper	m60	315950	285101	광주 동구
+Seoho Park	s60	528037	299049	경기 수원
+Seonam Lake Park	s80	351685	532629	울산 남구
+Seonunsan Provincial Park	s70	350119	258423	전북 고창
+Seorak Sunrise Park	s50	616334	460850	강원 속초
+Seoraksan National Park	s90	617272	449381	강원 속초
+Seoripul Park	s52	549729	300773	서울 서초구
+Seoripul Park	s82	549061	299972	서울 서초구
+Seosomun Park	s90	556068	296941	서울 중구
+Seoul Botanic Park	s90	556951	283501	서울 강서구
+Seoul Childrens Park	s70	555011	291820	서울 마포구
+Seoul Forest Park	s70	556890	297701	서울 중구
+Seoul Grand Park	s85	542158	302196	경기 과천
+Seoul Grand Park Meeting Plaza	s70	543409	301054	경기 과천
+Seoul Grand Park Station	t72	543409	301044	경기 과천
+Seoul Grand Park Station	t72	543639	301412	경기 과천
+Seoul Grand Park Zoo	s50	542859	301590	경기 과천
+Seoul Grand Park Zoo	s80	545820	301865	서울 서초구
+Seoul Nakshan park 駱山公園	s80	556368	297675	서울 중구
+Seoul National Park	s60	552657	297669	서울 용산구
+Seoul Olympic Park	s62	551792	311449	서울 송파구
+Seoul Olympic Parktel	h60	551286	311855	서울 송파구
+Seoul Pastry	f70	539284	311198	경기 성남
+Seoul Racecourse Park Station	t70	544397	300790	경기 과천
+Seungil Park	s50	618625	330220	강원 철원
+Shin Yang Park Hotel	h60	315393	294323	광주 동구
+Shingaemul Park	s70	134275	217448	제주
+Shinhwa Water Park	s90	130556	231569	제주 서귀포
+Shoto Patisserie	f70	551763	290502	서울 영등포구
+Sinbanpo Park	s50	550184	299852	서울 서초구
+Slow Park	f70	558784	298148	서울 종로구
+Sobaeksan National Park	s72	495749	448489	영주
+Sobaeksan National Park	s72	496500	450700	
+Sokcho Water Park	s90	618075	461243	강원 속초
+Songdo Central Park	s92	539238	263954	인천 연수구
+Songdo Central Park Hotel	h90	539082	263708	인천 연수구
+Songdo Ocean Park	s70	307256	501748	부산 서구
+Songdo Sky Park	s80	306151	502047	부산 서구
+Songdo The Sharp Central Park I	s50	539677	263774	인천 연수구
+Songjeong Park Station	t90	314324	279913	광주 광산구
+Songpa Ferry Park	s80	550725	309819	서울 송파구
+Songpa Naru Park	s60	551131	310515	서울 송파구
+Sop Pizza & Pasta	f70	308560	409634	경남 사천
+Sorae Ecological Park	s80	513375	284077	경기 화성
+Soraksan National Park	s60	617594	448499	강원 속초
+Sorella Pasta	f80	536621	310571	경기 성남
+Southside Parlor	f90	553710	298703	서울 용산구
+Ssarigogae Park	s50	548949	303561	서울 서초구
+Starbucks, Olympic Park, Seoul	c80	552230	311637	서울 송파구
+Street Pancake Cafe	c70	549130	308039	서울 강남구
+Sumokwon Theme Park	s70	149359	244703	제주
+Suncheon Jorye Lake Park	s90	296672	352289	전남 순천
+Sunrise Park	s40	441378	537545	경북 영덕
+Suseong Family Park 수성패밀리파크	s80	391372	454607	대구 대구
+Suyeong Historical Park	s70	317268	494657	부산 강서구
+TEXAS PAPA crepe	f70	559063	301972	서울 성북구
+THE PAN Italian Bistro 남포동	f70	310010	503104	부산 중구
+THE PARK DINING	f70	556384	298081	서울 중구
+Taean Coast National Marine Park	s50	475816	229069	충남 태안
+Taeanhaean National Park	s70	478720	214401	충남 태안
+Taebaeksan Provincial Park	s50	511641	493024	강원 태백
+Taehwa River Grand Park	s80	341460	515290	경남 양산
+Taehwa River Park	s70	354976	530823	울산 남구
+Taehwagang Grand Park	s80	355016	529830	울산 중구
+Taehwaru Pavilion	s70	355337	530778	울산 중구
+Taejongdae Resort Park	s63	305308	508721	부산 영도구
+Taejongdae Resort Park	s63	305964	507998	부산 영도구
+Taejongdae Resort Park Office	s70	305964	507998	부산 영도구
+Taj Palace Indian Restaurant	f90	553370	299543	서울 용산구
+The Bread Pantry	f70	557658	289610	서울 마포구
+The Coffee Park	c70	553192	265108	인천 서구
+The Flying Pan Blue	f70	553491	299455	서울 용산구
+The Flying Pan Red	f90	549758	302634	서울 강남구
+The Original Pancake House	f70	495143	303010	경기 평택
+The Original Pancake House	f70	557188	297625	서울 종로구
+The Original Pancake House	f90	553463	299342	서울 용산구
+The Original Pancake House Dogok	f70	548742	304705	서울 강남구
+The PAGE Café	c90	499150	309188	경기 평택
+The PALACE	h82	555894	298010	서울 중구
+The Page Gallery	s90	554547	304282	서울 성동구
+The Paris Bar	f60	553918	299702	서울 용산구
+The Park Aseong	f50	499840	315788	경기 안성
+The Park Guest House	h80	315474	511787	부산 수영구
+The Park Hotel	h90	564800	368353	강원 홍천
+The Parkview	f80	555548	300559	서울 중구
+The Party	f50	322162	508584	부산 금정구
+The Party	f60	316049	516654	부산 해운대구
+The Party	f82	317826	507577	부산 부산진구
+The Party Seomyeon	f70	316419	505070	부산 부산진구
+The Paul	f60	386390	313088	전북 전주
+The Pause	f80	554460	304942	서울 성동구
+The Stay Healing Park	h82	566310	352232	경기 가평
+The Westin Seoul Parnas	h80	551285	305726	서울 강남구
+The pan pasta	f70	288060	462099	경남 거제
+The pan pasta	f80	289401	469445	경남 거제
+Thello Pasta Bar	f70	447726	328661	세종 연기
+Theme Park Hotel	h50	550605	274981	인천 원미구
+Thursday Party	f50	386772	459833	대구 중구
+Thursday Party	f70	315159	511689	부산 수영구
+Thursday Party	f70	553498	299535	서울 용산구
+Thursday Party	f72	315655	506057	부산 부산진구
+Thursday Party	f80	555202	292269	서울 마포구
+Thursday Party	f90	353729	533350	울산 남구
+Thursday Party Haeundae	f90	316198	515998	부산 해운대구
+Thursday Party, Seomyeon	f80	315417	506073	부산 부산진구
+Time and Pasta	c50	437304	332010	대전 유성구
+Titi Painpain	f90	552265	303265	서울 강남구
+Tj Burger & Pasta	f70	549972	311129	서울 송파구
+Tongiljeon Palace	s70	379820	524184	경북 경주
+Tower Palace One	s70	548800	305482	서울 강남구
+Traditional Park	s70	520529	305318	경기 화성
+Tukseom Park	s60	552361	305474	서울 강남구
+Twin Palace	f60	552794	292923	서울 영등포구
+Twin Panda Guesthouse	h80	555486	292651	서울 마포구
+U-World Luge Theme Park	s90	274780	364121	전남 여수
+UR Culture Park	s80	535814	379984	강원 원주
+Uam Historical Park	s70	437103	335561	대전 유성구
+Uhill Camping Park	s50	403220	536500	경북 포항
+Ulmigi Park	s40	444260	340930	대전 대덕구
+Ulsan Grand Park	s80	353018	529364	울산 남구
+Ulsan Yeongnak Park	s50	354081	532944	울산 남구
+Uncle Sam's Pancake	f72	553980	299178	서울 용산구
+Uncle Sam’s Pancake	f72	553323	298917	서울 용산구
+Unjeong Lake Park	s82	571912	275742	경기 파주
+Unjeong Lake Park 운정호수공원	s80	572023	274983	경기 파주
+Unseo Park	s70	549451	248915	인천 중구
+Uovo Pasta Bar	f70	554967	305449	서울 성동구
+Vaunce Trampoline Park	f90	550243	301131	서울 서초구
+Vera Pizza&Pasta Napoli	f90	553874	300194	서울 용산구
+Vincero Olympic Park	f80	551468	311968	서울 송파구
+Vivaldi Park	s60	555519	297427	서울 중구
+Vivaldi Park Ski World	h70	564525	368188	강원 홍천
+Wall Paper	f80	557443	299058	서울 종로구
+Waryong Park	s70	385657	449962	대구 달서구
+WelliHilli GoodFellas ParK	h90	549053	425050	강원 횡성
+West Pangyo	s70	538965	308657	경기 성남
+West Seoul Lake Park	s80	552767	282985	서울 양천구
+Westside Pasta bar	f80	575924	277205	경기 파주
+Wicker Park	c92	551168	310812	서울 송파구
+Wicker Park West	c90	550735	310216	서울 송파구
+Wolchulsan National Park	s70	274400	267499	전남 영암
+Wolf Pack Lodge	h70	392094	261864	전북 군산
+Wolmi Park	s52	547499	260471	인천 중구
+Wolmi Park Observation Tower	s70	546980	260530	인천 중구
+Wolmi Traditional Park	s70	547214	261960	인천 중구
+Wolpyong Park	s40	433253	336121	대전 서구
+Wonder Park	s70	543404	301096	경기 과천
+Woodstock Party	f80	549284	272615	인천 부평구
+Woraksan National Park	s60	488151	408050	충북 제천
+Woraksan National Park	s70	483500	419801	
+Worldcup Park MTB Academy	s70	548297	303577	서울 서초구
+Y'Z Park 홍대	m90	555717	292498	서울 마포구
+Yakitori Pano	f60	552563	303865	서울 강남구
+Yang Pang Chicken	f80	555792	294441	서울 마포구
+Yangcheong Park	s40	471220	342300	충북 청주
+Yangjaecheon Neighborhood Park	s60	547662	304151	서울 서초구
+Ye's Park	s90	529305	338618	경기 이천
+Yedang Park	s70	521037	308199	경기 화성
+Yeji Park	s50	549191	307296	서울 강남구
+Yeoksam Park	s50	550251	302958	서울 강남구
+Yeonji Park Station	t70	324970	486900	경남 김해
+Yeouido Hangang Park	s70	552923	292937	서울 영등포구
+Yeouido Park Centre	h90	552127	291833	서울 영등포구
+Yeouido Park 여의도 공원	s70	555848	298550	서울 중구
+Yonggi Park	s50	275705	366087	전남 여수
+Yongji Lake Park	s80	323226	468058	경남 창원
+Yongma Waterfall Park	s60	557289	309114	서울 중랑구
+Yongpyong Water Park	s70	564571	468095	강원 평창
+Yongsan Dog Park, Seoul S. Korea	s50	552200	297608	서울 용산구
+Yongsan Family Park	s92	552142	298396	서울 용산구
+Yongsan Family Park 용산가족공원	s70	554094	299906	서울 용산구
+Yongsan Park Xi Apartments	s60	553642	297273	서울 용산구
+Yongyeon Park	s70	150614	249265	제주 여수
+Yooldong Park	s70	537434	314833	경기 성남
+Yurim Park	s72	435100	338500	대전 서구
+Yurim Park	s72	436359	335227	대전 유성구
+Zenzero al Parco	f70	552371	303574	서울 강남구
+Zoo Park	s50	577774	316525	경기 포천
+Zooraji Park	s80	316893	512927	부산 해운대구
+at panini	c90	553702	297207	서울 용산구
+bawi pasta bar	f70	553719	300255	서울 용산구
+bouquet de pain	f70	552398	303735	서울 강남구
+cafe in the park	c80	355099	530030	울산 중구
+cafe page	c70	552279	280557	경기 부천
+caffe Pascucci	c70	559950	349410	경기 가평
+caffe Pascucci	c80	532103	283392	경기 안산
+caffe pascucci	c50	395193	293954	전북 익산
+caffe pascucci	c60	350377	538227	울산 남구
+caffe pascucci	c70	556137	303893	서울 성동구
+caffé pascucci 양산서창점	c70	341263	516556	경남 양산
+dorasan peace park	s70	589930	270946	경기 파주
+euro pass	c50	540173	263942	인천 연수구
+mezzo di pasta	f70	558283	298189	서울 종로구
+nilli Pasta & Pizza	f70	539295	296343	경기 안양
+nilli pasta & pizza	f70	536105	293218	경기 군포
+pageroom8	s80	558406	298261	서울 종로구
+pages.grocery.bar	f90	554116	305597	서울 성동구
+paik's coffee	c70	556666	300700	서울 중구
+pain frais	f70	547427	303127	서울 서초구
+paired.81	f60	552611	303861	서울 강남구
+palate	f80	315668	517851	부산 해운대구
+panton	s70	536069	293172	경기 군포
+papereria	m80	555358	291823	서울 마포구
+parallell	c60	528644	312202	경기 용인
+party-u	f40	561888	291869	서울 은평구
+pascucci	c82	532340	310094	경기 용인
+pasta	f5x	480761	315881	충남 천안
+patisserie	f83	547556	296419	서울 관악구
+pause	c7x	271478	376246	전남 여수
+pax	c80	387713	462949	대구 동구
+paz coffee	c92	383708	471085	대구 수성구
+paz coffee	c92	383874	470654	대구 수성구
+raracost pasta & pizza	f50	351904	524101	울산
+salon de the papillon 파피용 살롱 드 떼	c60	132594	283664	제주 서귀포
+subong park	s50	556245	298504	서울 중구
+twig pastry	f70	562184	307512	서울 노원구
+À la Papa	f90	147846	249096	제주 서귀포
+北漢山bukhansan Park	s60	565547	294758	서울 은평구
+가스트로 PAĆE	f70	385965	463772	대구 수성구
+가평역 Rail Park	s90	582890	351582	경기 가평
+감각	c70	565677	306433	서울 노원구
+감각의제국	f90	556574	299147	서울 중구
+경강역 Rail Park	s70	584285	355072	강원 춘천
+경복궁- Gyeongbokgung Palace	s80	555664	297224	서울 중구
+국수전문점 감각	f70	124751	250359	제주 서귀포
+그러므로 Part.2	c90	146842	248601	제주 서귀포
+금당고등학교 기숙사	h50	295051	352364	전남 순천
+금당공원	s70	295008	352399	전남 순천
+금당롯지	h80	555005	439451	평창
+금당사	s90	375794	339751	전북 진안
+금당실마을	s62	468689	441668	경북 예천
+금당실마을 사괴당	s60	469360	440787	경북 예천
+금당아트밸리	h50	553945	438433	평창
+금당전통음식연구원 안양	f60	539250	292699	경기 안양
+금당토박이	f80	294825	352554	전남 순천
+김녕미로공원 Jeju Kimnyoung Maze Park	s90	153658	277234	제주
+김백정고깃집	f70	537137	264991	인천 연수구
+김쉐프 pasta & pizza	f80	547372	286481	서울 금천구
+까몽	c80	433520	343803	대전 동구
+남해 돌창고프로젝트	s80	281727	386369	경남 남해
+눈사람호떡 Snowman Pancake	f60	578964	352548	강원 춘천
+늘행복식당	f60	288292	441779	경남 통영
+다섯번째 '식구' ; #Pastagram	f50	433898	344958	대전 동구
+단동면옥	f80	385833	452322	대구 달서구
+대곱창	f82	554059	306986	서울 광진구
+더 park churros	c90	559434	299286	서울 종로구
+돈킹	f70	477483	293289	충남 아산
+돌창고	c90	280956	398180	
+돌창고	s52	281404	385727	
+뒷돈 제주뒷고기	f70	433563	333836	대전 유성구
+디파스타 de pasta	f70	543011	312952	경기 성남
+라피듀뺑 La Fee Du Pain	f70	317263	482499	경남 김해
+레샹델	c80	553485	300881	서울 용산구
+롤러팡 Roller Pang	s60	521479	304378	경기 화성
+롤팽드파리 Rollpain De Paris	f70	325431	486630	경남 김해
+르빠레뜨 Le Palette	s70	549512	298964	서울 서초구
+리나스파파 Lina's papa	f90	548364	304152	서울 강남구
+매덕스피자 신사점	f90	551901	302383	서울 강남구
+무지개길 Rainbow Path, 국립극장	s50	555302	300279	서울 중구
+미노파스타 mino pasta	f90	553955	286929	서울 양천구
+미스틱 3도	c90	144994	248776	제주 서귀포
+박권용 park kwonyong	c70	383139	474024	경북 경산
+박선재골프아카데미 Park Cademy	s70	477790	301199	충남 아산
+베스트웨스턴 프리미어 국도호텔 Patio 레스토랑	h60	556637	299625	서울 중구
+북한산 국립공원 Bukhansan National Park	s60	568878	302694	서울 도봉구
+불량식품 은성상회	f70	549631	298453	서울 서초구
+브릿지 파노라마 Bridge Panorama Cafe&Pub	c80	556891	299097	서울 종로구
+빠네파스타 서촌 Pane Pasta Seochon	f90	557836	297095	서울 종로구
+빠오 Pao	f70	527130	315198	경기 용인
+빠흐 PAR	c70	316353	518488	부산 해운대구
+빽다방 PAIK'S COFFEE	c70	553393	299166	서울 용산구
+빽다방 PAIK'S COFFEE 수원인계중앙점	c70	526468	303332	경기 수원
+빽다방 Paik's Coffee	c70	315416	285445	광주 서구
+빽다방 Paik's Coffee	c70	541125	312749	경기 성남
+빽다방 Paik’s Coffee	c70	279146	238479	전남 목포
+사가정 센트럴 I Park	s80	558187	308032	서울 중랑구
+사석해장국	f80	482488	340974	충북 진천
+서랍	c70	561195	292178	서울 은평구
+서랍	f70	316531	515859	부산 해운대구
+세방유통	m70	534130	322364	경기 용인
+송계옥 판교점 Song.Gye.ok Pangyo	f80	539810	311210	경기 성남
+송쉐프의 3도씨 초밥	f90	575424	488169	강원 강릉
+수도권 최고 은성수산ㆍ삼면이바다ㆍ조개통통	m50	555007	318842	경기 하남
+수봉공원	s93	545979	266328	인천 미추홀구
+수봉공원 인공폭포	s50	546272	266592	인천 미추홀구
+수봉공원 현충탑	s50	546163	266505	인천 미추홀구
+수봉근린공원	s50	545871	266003	인천 미추홀구
+수봉냉면	f60	561375	302974	서울 강북구
+수봉로	s70	124093	251976	제주 서귀포
+수봉문화회관소극장	s70	546169	266225	인천 미추홀구
+수봉반점	f90	387827	460636	대구 중구
+수봉봉 키즈카페	c50	556721	274830	인천 계양구
+수봉야영장	h60	607815	451131	
+수봉화실	s70	548638	278714	경기 부천
+순풍샤브샤브	f70	549220	289748	서울 구로구
+순풍해장국	f92	147537	248041	제주 서귀포
+순풍해장국	f9x	152141	258305	제주
+순풍해장국 이도	f80	148917	254001	제주 성남
+순풍해장국함덕점	f70	153987	267396	제주 서귀포
+순풍훠궈	f50	548879	290601	서울 구로구
+슈퍼윙스 Sports Park	s70	551188	309623	서울 송파구
+스노우 팔레트 Snow Palette	f80	560793	292351	서울 은평구
+아니다파르크 anidar parque	f90	551289	304253	서울 강남구
+안산도시자연공원 Park)	s70	557931	294209	서울 서대문구
+애버랜드 Palacethe	s70	529385	320449	경기 용인
+양주시 남면 신산리 토랑마차	f70	589631	297397	경기 양주
+업타운팬케이크하우스 UPTOWN PANCAKE HOUSE	c70	529572	299516	경기 수원
+에이치파스타 H pasta	f50	484038	310266	충남 천안
+여의도 공원 Yoido Park	s80	553409	292532	서울 영등포구
+예당	f60	548890	303301	서울 서초구
+예당	f70	148309	248605	제주 서귀포
+예당	f80	576574	494123	강원 강릉
+예당	s70	557541	298391	서울 종로구
+예당 마리나	s60	463721	280055	충남 예산
+예당골 돼지촌	f80	537418	314125	경기 성남
+예당관광지 국민여가캠핑장	h80	463650	279802	충남 예산
+예당국민관광지	s90	463627	279887	충남 예산
+예당마트	m60	534292	275444	경기 시흥
+예당민물나라	f70	434339	331580	대전 유성구
+예당민물나라	f70	477508	306763	충남 아산
+예당민물매운탕	f80	527205	305294	경기 수원
+예당반점	f50	460815	279221	충남 예산
+예당비빔국수	f80	489178	264001	충남 당진
+예당소쿠리밥상	f90	461494	278885	충남 예산
+예당순두부	f50	311130	503031	부산 동구
+예당어죽	f60	550039	303263	서울 강남구
+예당어죽닭발	f60	547036	281261	경기 부천
+예당역	t90	277862	320223	보성
+예당장어	f60	460782	279127	충남 예산
+예당저수지	s70	462900	280218	충남 예산
+예당큰집	f62	449968	274419	
+예당큰집	f72	449404	274276	
+예당펜션	h50	273655	367879	전남 여수
+예당호 모노레일	s50	463741	279971	충남 예산
+예당호 조각공원	s70	463581	279943	충남 예산
+예당호 출렁다리	s80	463976	280210	충남 예산
+예당호수카페	c70	463774	279987	충남 예산
+예당호전망대	s70	462425	276621	충남 예산
+예당호휴게소	m62	463307	279700	충남 예산
+옛사천성	f60	383055	311696	전북 전주
+오류역 Station Park	s50	549419	284403	서울 구로구
+오션월드 Summer park	f70	564885	368542	강원 홍천
+옥천 로컬푸드 직매장 카페 뜰팡	c70	430289	356869	충북 옥천
+용지공원 YongJi Park	s70	323146	468491	경남 창원
+유광 회관 1호점	f60	574292	490395	강원 강릉
+유중아트센터	s90	548964	299281	서울 서초구
+은성	f80	554447	297326	서울 용산구
+은성 생고기간 숯불갈비	f70	545722	289569	서울 금천구
+은성가든	f70	132714	283089	제주 서귀포
+은성가든	f80	565630	337085	경기 남양주
+은성각	f90	338502	515232	경남 양산
+은성감자탕	f80	552678	289738	서울 영등포구
+은성게장	f50	319717	408341	경남 진주
+은성글로벌	m80	547814	288171	서울 금천구
+은성김밥	f70	314695	291721	광주 동구
+은성뚝배기	f70	435613	430280	경북 의성
+은성면옥광양중마동본점	f80	293099	369857	전남 광양
+은성보쌈	f70	553944	308935	서울 광진구
+은성보쌈	f90	554841	302230	서울 성동구
+은성부대찌개	f60	556107	296384	서울 중구
+은성불고기	f70	448109	315220	충남 공주
+은성비빔국수	f50	563444	330325	경기 남양주
+은성손두부	f70	522769	352657	경기 여주
+은성손만두	f70	529518	363271	경기 여주
+은성수산	f70	503783	274862	경기 화성
+은성순대국	f60	555675	295316	서울 마포구
+은성숯불갈비	f50	548319	294057	서울 관악구
+은성식당	f60	317954	363124	경남 광양
+은성식당	f70	550802	305541	서울 강남구
+은성식당	f80	152562	285754	제주
+은성쌈밥	f70	280820	403449	경남 남해
+은성옥	f80	485571	295329	충남 아산
+은성장	f80	556526	299239	서울 중구
+은성주점	f50	545983	267847	인천 미추홀구
+은성한우곱창 서현본점	f70	538647	312202	경기 성남
+은성회관	f90	551963	292991	서울 영등포구
+은성회집	f90	557015	300011	서울 종로구
+은성횟집	f50	570251	237206	인천
+은성횟집	f60	151637	251515	제주 서귀포
+이기대공원, Igidae Park	s70	310543	512304	부산 남구
+인천국제공항 Paris Croissant	t70	545670	244626	인천 중구
+잇나인	f80	548467	298163	서울 서초구
+장곶돈대	s60	563489	236839	인천
+장곶횟집	f90	562874	237752	인천
+좋은아침 Pastry	c80	442251	339816	대전 유성구
+좋은아침 Pastry	f70	448276	329309	세종 연기
+좋은아침 Pastry	f80	530840	285267	경기 안산
+충장체육공원 Choongjang Sports Park	s70	561389	283021	경기 고양
+카페 파스쿠치 Caffe Pascucci	c50	476115	296671	충남 아산
+카페빵조각 Cafe un pezzo di pane	f80	539349	263260	인천 연수구
+캠든파크 Camden Park	f70	554194	305600	서울 성동구
+파도림 전포점 Padolim Casual Restaurant	f80	315608	506617	부산 부산진구
+파사주 Passage	f90	554590	294378	서울 마포구
+파스쿠치 Caffe Pascucci	c70	531105	260599	경기 안산
+파스티아르 PASTEAOIR	f70	556197	292472	서울 마포구
+파킨 pakin	f80	553588	300046	서울 용산구
+파티,하라 제주본점 all about party	m70	150451	253127	제주 서귀포
+파티세리우프 Patisserie OEUF	f80	314952	292378	광주 동구
+파티세리우프 Patisserie OEUF	f90	315950	285101	광주 동구
+팔공티 Palgongtea	c80	557600	319351	경기 하남
+팔라초 펜디 서울 Palazzo Fendi Seoul	s80	552644	304533	서울 강남구
+팔레트 Palate	f90	313179	511968	부산 남구
+팩파, pac par	c60	151009	252148	제주 서귀포
+퍼즈앤스틸 pause and still	m70	553032	297134	서울 용산구
+페이퍼보트 본점 paper boat	f50	550763	273361	인천 부평구
+포록	f70	132659	283334	제주 서귀포
+포포파이하우스 pawpawpiehouse	f50	150452	254024	제주 서귀포
+폴 앤 루이스 Paul & Louis 교방점	c70	321467	456408	경남 창원
+폴바셋 Paul Bassett	c80	555619	297514	서울 중구
+풍암동 금당산	s70	311798	288848	광주 남구
+플레이즈 파크 Playz Park	s70	525055	351997	경기 이천
+하는공원 Haneul Park	s72	556652	289180	서울 마포구
+하는공원 Haneul Park	s72	556847	288611	서울 마포구
+호텔현대 경주 Palace Hall	h50	385008	527805	경북 경주
+홍차가게 Tea Party	f70	563793	269334	경기 김포
+휴암 문화공원 Hyuam Cultural Park	s70	558246	288001	서울 마포구
+희미한 옛사랑의 그림자	f70	487710	314957	충남 천안

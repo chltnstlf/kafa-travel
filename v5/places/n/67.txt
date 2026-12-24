@@ -1,0 +1,1352 @@
+2 Beginner	f70	353390	533102	울산 남구
+267km Pizza Salad & Craft Beer	f70	547732	296034	서울 관악구
+2층버스스탑 신용산점	f70	553120	296864	서울 용산구
+2층사무실	c70	548364	293941	서울 관악구
+30Km BEER	c50	149229	253989	제주 서귀포
+60 Beans	c90	124155	253670	제주 서귀포
+700 Beer	f70	317203	406519	경남 진주
+700 Beer	f80	470848	341627	충북 청주
+83 Beef	f90	320566	507928	부산 동래구
+987 Pizza and Beer	f90	383688	521143	경북 경주
+A Belle	c50	536854	310568	경기 성남
+A better place sindang	h70	556791	302085	서울 중구
+AJE BEANS	c40	317123	507052	부산 부산진구
+ARA Beer Pub	f70	553955	296590	서울 용산구
+AZIT from corner be	c70	557158	297986	서울 종로구
+Acegik Craft Beer Taphouse	f70	310306	502500	부산 중구
+Aiden by Best Western Cheongdam	h90	552004	303045	서울 강남구
+All Better	c80	315054	511446	부산 수영구
+All That Beat	f90	552660	303560	서울 강남구
+Andersson Bell	m80	552835	303986	서울 강남구
+Anmok Beach	s60	577314	494727	강원 강릉
+Anmok Beach, Gangneung	s70	575181	489495	강원 강릉
+Another Beans Coffee Roasters	c60	557771	292546	서울 서대문구
+Anyway Beef	f72	556228	298164	서울 중구
+Anyway Beef	f72	557484	297049	서울 종로구
+Apgujeong Bonggu Beer	f50	555861	293865	서울 마포구
+Artium Bennett	m60	548279	300346	서울 서초구
+At Songjeong Beach	s70	317986	520100	부산 해운대구
+Au Bon Beurre	f90	529392	305514	경기 수원
+BAKE THINGS BETTER	f70	148817	250130	제주 청주
+BBQ Chichen & Beer	f70	551887	302263	서울 강남구
+BBQ Chicken & Beer	f70	550352	302165	서울 서초구
+BBQ Chicken & Beer	f72	556217	298235	서울 중구
+BBQ Chicken & Beer	f80	553795	307252	서울 광진구
+BBQ Chicken & Beer	f92	556586	300655	서울 중구
+BBQ Chicken and Beer	f90	310759	503683	부산 중구
+BBQ Chicken and Beer	f90	555618	292448	서울 마포구
+BBQ Chiken&Beer	f80	552567	291984	서울 영등포구
+BBQ and Beer	f50	608714	466558	강원 양양
+BE, AGLE	f72	556112	296356	서울 서대문구
+BE:BRIDGE	c70	559135	301913	서울 성북구
+BEAN POLE	m70	524306	361315	경기 여주
+BEANS BINS	c7x	560828	302876	서울 성북구
+BEANSBINS COFFEE	c70	539015	308191	경기 성남
+BEANSBINS COFFEE	c70	547989	314929	경기 하남
+BEANSBINS COFFEE	c70	551747	301914	서울 강남구
+BEANZ Social House	c80	524160	310150	경기 용인
+BEAR BITE BREAD	f70	554778	310936	서울 광진구
+BEAR CAVE 베어 케이브	f70	553413	299420	서울 용산구
+BEBOP BAR	f80	574059	304858	경기 의정부
+BEE BEE	f60	386560	459847	대구 중구
+BEEF&FISH	f60	317960	507600	부산 부산진구
+BEER Season	f80	516876	310744	경기 화성
+BEFS Gymnastics	s80	320603	506954	부산 동래구
+BELFOR Ltd	s90	551655	278161	경기 부천
+BELFOR Ltd	s90	552144	288569	서울 양천구
+BELLA 45 Country Club	s60	547145	378870	경기
+BELT 25	c50	313460	289817	광주 남구
+BENEFICIAR BAKERY CAFE	f70	555310	292430	서울 마포구
+BEOLS Floral Factory & Cafe	c70	547765	296264	서울 관악구
+BEP	f90	554202	305399	서울 성동구
+BEP 한남점	f70	553670	300147	서울 용산구
+BERCI	c70	555383	296551	서울 용산구
+BERN SHOP	c70	553559	312925	서울 강동구
+BEST WESTERN Plus Jeonju Hotel	h90	382218	314716	전북 전주
+BEST burger	f70	385402	461034	대구 대구
+BETON	f70	554294	305521	서울 성동구
+BETTER THAN COFFEE	c70	551699	301936	서울 강남구
+BHC Beer Zone	f70	556956	298701	서울 종로구
+BHC Chicken Beer Plate	f60	564636	368224	강원 홍천
+BHC Chicken Beer Plate	f70	556206	297473	서울 중구
+BHC beer zone	f60	530998	283038	경기 안산
+BI Bean	c70	528284	297374	경기 수원
+BUTTER & BEAN	c70	556485	301595	서울 중구
+Baemikkumi Garden Beach Art	s80	552883	240627	인천
+Bake Bean	c52	555884	293973	서울 마포구
+Bake Bean	c52	555890	294308	서울 마포구
+Bakso Bejo	f90	555921	298595	서울 중구
+Bakso Bejo Korea	f70	385077	451412	대구 달서구
+Bakso Bejo Korea	f80	532834	278940	경기 안산
+Bakso Bejo Korea	f90	309903	502940	부산 중구
+Bakso Bejo Korea	m90	582961	314777	경기 포천
+Bakso Bejo Korea Gyeongju	f70	384191	521528	경북 경주
+Bar Beyond The Kitchen	f80	556729	292886	서울 마포구
+Baringo Beans	c90	520751	298895	경기 화성
+Bay Club Beer	f70	379420	461805	대구 달서구
+Be Around Cafe	c70	151162	289040	제주
+Be Bop 라이브클럽	f70	555716	292403	서울 마포구
+Be Butter	f70	431103	335186	대전 서구
+Be Kind Rewind	f60	556406	295385	서울 서대문구
+Be Lazy B&B	h80	127049	265167	제주 서귀포
+Be MY Gateau	f50	280809	236587	전남 목포
+Be Meal	c90	319687	499427	부산 북구
+Be Meal	f70	559103	301878	서울 성북구
+Be My D: Depound shop & cafe	c70	553484	300068	서울 용산구
+Be My Guest	f70	139798	224544	제주
+Be My Guest	f70	550878	306580	서울 강남구
+Be my flower	m80	551054	305572	서울 강남구
+Be my flower	m80	555465	296885	서울 중구
+Be my piece	f70	549591	287255	서울 구로구
+Be olle jeju	f70	140426	225338	제주
+Be on a roll	f80	581739	309706	경기 양주
+Be there, 비데어	c62	564928	278522	경기 고양
+Be there, 비데어	c62	565000	279999	경기 고양
+Be, Agle	f72	556271	297162	서울 중구
+Be.Meal Bakery	f70	565148	304654	서울 도봉구
+Be.blés	f80	550951	305678	서울 강남구
+Be:Bridge	c70	551240	305187	서울 강남구
+Be:ganz 비건즈 베이커리&카페	s70	553968	297826	서울 용산구
+BeOkay	c52	426025	346576	대전 동구
+BeOkay	c52	427962	347536	대전 동구
+BeWater	s70	432659	343127	대전 중구
+Beach Boys	h70	144771	230048	제주
+Beach Cafe	f70	139683	224406	제주
+Beache Palace	h50	423929	253145	충남 보령
+Beacheers Cafe	f80	602236	472302	강원 양양
+Beacon	c90	552075	262519	인천 서구
+Beacon Hill Park	s60	495486	305662	경기 평택
+Beam Suntory Korea	m70	549992	303655	서울 강남구
+Bean Brothers	c9x	554628	322332	경기 하남
+Bean Brothers Coffee House Seoul	c70	554529	292447	서울 마포구
+Bean Brothers Hapjeong	c90	554569	291500	서울 마포구
+Bean Brothers Roastery	c90	548814	267391	인천 서구
+Bean Chouette	c80	564348	262424	경기 김포
+Bean Der	c70	528675	306258	경기 수원
+Bean Drugs	c52	314695	294396	광주 동구
+Bean Drugs	c62	314800	292596	광주 동구
+Bean Plateau	c70	554279	301689	서울 성동구
+Bean Soop	c60	562687	320245	경기 남양주
+Bean Story	c70	550661	310571	서울 송파구
+Bean Tea G 204	c70	560205	292943	서울 은평구
+Bean Tree 20025	f50	558707	302988	서울 성북구
+Bean Village	c50	532043	309451	경기 용인
+Bean and Bean	c60	396299	295770	전북 익산
+Bean tie cafe	c72	381895	314249	전북 전주
+Bean to Bar	c90	528095	320771	경기 용인
+Bean to Z	c80	151867	252853	제주 서귀포
+Bean's Coffee	c50	560361	304289	서울 성북구
+Bean-Eos	f50	576655	316682	경기 포천
+BeanPilot	c50	150970	252200	제주 서귀포
+BeanSquare	f50	544490	313901	경기 성남
+Beanbins Coffee	c70	538367	311182	경기 성남
+Beaneer	c80	433454	343748	대전 서구
+Beans & Berries	c70	274641	374902	전남 여수
+Beans & Berries	c70	552818	304044	서울 강남구
+Beans & Berries	c70	555388	297055	서울 용산구
+Beans & Berries	c70	557986	304784	서울 동대문구
+Beans 601	c80	529301	306886	경기 수원
+Beans A Lot	c60	566917	278487	경기 고양
+Beans Bins Coffee	c82	553651	297366	서울 용산구
+Beans Bins Coffee	c90	550128	277721	경기 부천
+Beans Brown	c70	555368	308997	서울 광진구
+Beans Cafe	f60	550740	311645	서울 송파구
+Beans Mile	c70	559460	299137	서울 종로구
+Beans Table	c70	535233	310579	경기 성남
+Beans Table	c70	540008	309490	경기 성남
+Beans To Coffee	c70	317695	290263	광주 북구
+Beans 에스프레소	c90	322994	508579	부산 금정구
+BeansBins	c73	556002	297275	서울 중구
+Beansbins Coffee	c80	477145	245197	충남 서산
+Beansbins Coffee	c90	314868	511457	부산 수영구
+Beansbins Coffee	c92	556173	298423	서울 중구
+Beanscloud	f70	477275	304645	충남 아산
+Beansmith Roasters	c70	553903	296938	서울 용산구
+Beanstock	c90	307100	501617	부산 서구
+Beanstory	c70	556084	284538	서울 강서구
+Beantie Cafe 평화점	c60	379409	313431	전북 전주
+Bear Creek Golf Club	s80	590400	328047	경기 포천
+Bear Paw Sports Pub and Grill	f90	495858	304374	경기 평택
+Beard Papa	c70	555347	297096	서울 중구
+Beard Papa's	f70	524125	338993	경기 이천
+Beargels	f70	556286	297667	서울 중구
+Bearpine coffee	c82	147462	238702	제주
+Bearpine coffee	c82	147904	239130	제주
+Bears Den Brunch	f80	556179	292780	서울 마포구
+Bears Park	s50	546318	266087	인천 미추홀구
+Bears Taco	f70	558736	301085	서울 종로구
+Bears Taco	f72	550270	303767	서울 강남구
+Bears Taco	f72	550491	304309	서울 강남구
+Beartopia	f70	532044	313062	경기 용인
+Beatles	f80	557379	301929	서울 종로구
+Beatles	f90	555791	293503	서울 마포구
+Beauty Grocery	f80	552367	303670	서울 강남구
+BeautyPole 뷰티폴	s70	555690	286214	서울 강서구
+Bebab Bibimbap Korean Restaurant	f70	555297	292382	서울 마포구
+Bebelon	f60	553806	296762	서울 용산구
+Bebeom	f72	529080	304957	경기 수원
+Bebeom	f72	531238	308151	경기 용인
+Becca Premium Deli	f70	550377	306027	서울 강남구
+Beck	f9x	547623	296165	서울 관악구
+Beckett	c70	319884	522225	부산 해운대구
+Becky Guesthouse	h50	381685	314961	전북 전주
+Become Roastery	c70	549448	314284	서울 송파구
+Bedradio Dongmoon	h90	151625	252934	제주 서귀포
+Bedrock	f60	554150	298717	서울 용산구
+Beduri Square 배두리광장	f92	147278	250508	제주 청주
+Beduri Square 배두리광장	f92	148966	249300	제주 청주
+Bee Cheng Hiang	m70	556486	298116	서울 중구
+Bee Coffee	c90	316477	515757	부산 해운대구
+Bee Dining Lounge	f40	553495	299223	서울 용산구
+Beebee	f70	450396	327183	세종 연기
+Beef Maeul	f70	556606	303429	서울 성동구
+Beef Soup restaurant	f60	151030	252317	제주 서귀포
+Beefbar	f50	552229	302373	서울 강남구
+Beefholic	f60	552562	304550	서울 강남구
+Beekend 비캔드	f80	555318	290556	서울 마포구
+Been Tree	c70	557330	297372	서울 종로구
+Beer 101	f70	323482	508903	부산 금정구
+Beer Bang	f70	558959	305719	서울 동대문구
+Beer Bat	f70	316017	516633	부산 해운대구
+Beer Cabin	f70	556258	297782	서울 중구
+Beer Cellar	f90	562734	307859	서울 노원구
+Beer Factory	f70	548416	303552	서울 강남구
+Beer Hug Club	f70	550478	274975	인천 원미구
+Beer King	f70	551976	285342	서울 양천구
+Beer Mall	f50	560319	276952	경기 김포
+Beer O'clock	f90	555801	293608	서울 마포구
+Beer Phobe	f70	318779	521258	부산 해운대구
+Beer Plaza	f70	556215	297748	서울 중구
+Beer Rock	f70	476865	386307	충북 괴산
+Beer Shop	f90	315522	506687	부산 부산진구
+Beer Storage	f60	556961	298441	서울 중구
+Beer Tap 7 텐즈힐	f70	557053	302350	서울 성동구
+Beer Terrace	f80	550051	302713	서울 강남구
+Beer Up	m90	556064	283202	서울 강서구
+Beer Whale	f70	317653	480733	경남 김해
+Beer Works	f80	536478	310686	경기 성남
+Beer for Geeks	f50	553926	298762	서울 용산구
+Beer king	f80	555671	292626	서울 마포구
+BeerDoor	f50	534779	392731	강원 원주
+Beerking	f70	545161	316019	경기 성남
+Beerroom	f90	550088	302848	서울 강남구
+Beethoven	c80	298047	464613	경남 거제
+Beetle Bug Candy	f90	555585	292549	서울 마포구
+Beetz Home Meal Market	f60	537016	310591	경기 성남
+Beewon Guesthouse	h90	557608	298997	서울 종로구
+Beezza x brew one	f80	550451	302559	서울 강남구
+Beflique	f90	552455	304227	서울 강남구
+Before Coffee Roasters	c70	548640	289207	서울 구로구
+Befound	f80	569702	273951	경기 고양
+Beginners Apartmentstore	c70	465267	348570	충북 청주
+Behind Dining Cafe	c50	528120	344076	경기 이천
+Behind Me Coffee Bar	c70	557629	299747	서울 종로구
+Beige	f9x	549464	272472	인천 부평구
+Beige tone	c60	571639	276455	경기 파주
+Beigel Caff'e	f70	555752	291699	서울 마포구
+Beisik	f80	386491	459821	대구 중구
+Bel Ami	f90	547723	298045	서울 서초구
+Bel Lá Beans	c80	548628	301440	서울 서초구
+Bel.G	f80	553888	298873	서울 용산구
+Bel.sarto	s80	544226	270850	인천 남동구
+Belair Cheongdam 벨레어 청담	f80	552420	304197	서울 강남구
+Belema	c50	497060	393201	충북 충주
+Beleuteu	c70	557927	298401	서울 종로구
+Belgaufra	f70	549401	298935	서울 서초구
+Belieben Studio	c70	534607	297763	경기 의왕
+Belief Coffee Roasters	c90	555231	291400	서울 마포구
+Belko Bird	s50	504646	328037	경기 안성
+Bell a Bell	c70	150555	249361	제주 여수
+Bella Cookie	f70	555029	292010	서울 마포구
+Bella Cookie 벨라쿠키	f70	557688	298596	서울 종로구
+Bella Dabon	f60	552064	292594	서울 영등포구
+Bella Praha	c92	555893	294475	서울 마포구
+Bella Praha	f72	556214	297446	서울 중구
+Bella Scena	f60	401476	533492	경북 포항
+Bella Tunisia	f90	529721	297137	경기 수원
+Bella Uomo	s70	315866	512485	부산 수영구
+Bella Vita	f70	556480	295143	서울 서대문구
+Bella's	c60	570779	304967	경기 의정부
+Bellagio Hotel	h90	275645	365842	전남 여수
+Bellaluna	c70	317558	519595	부산 해운대구
+Bellarus	f60	323528	488972	경남 김해
+Belle Maison	f70	537755	311074	경기 성남
+Belle Mer	h90	274313	367225	전남 여수
+Belleange Pension	s80	574935	336243	경기 가평
+Bellecour	f50	551356	289333	서울 영등포구
+Bellecour	f80	521142	305554	경기 화성
+Belleforet Resort	h72	478003	357156	서울 성북구
+Belleforet Resort	h82	478470	358199	충북 증평
+Bellevue	f90	552429	304265	서울 강남구
+Bellibeun	m70	553910	298957	서울 용산구
+Bellissimo	c70	518757	420707	충북 제천
+Bellota-Bellota	f40	558763	300209	서울 종로구
+Bellota-Bellota	f80	549795	299629	서울 서초구
+Belly Fat Thief	f70	555131	291678	서울 마포구
+BellyWatch	f80	530060	302014	경기 수원
+Belmiocoffee	c50	550538	314450	서울 송파구
+Below	c9x	555564	290529	서울 마포구
+Below D-Cube City	c60	550922	288950	서울 구로구
+Below Daegu City Hall	c80	387172	460078	대구 중구
+Below Espresso Bar	s80	552571	303525	서울 강남구
+Below Gimpo	f90	559843	278599	경기 김포
+Beluga Music	m70	555715	292844	서울 마포구
+Belém	m50	549889	278305	경기 부천
+Ben Hur Hotel Seoul	h40	553038	292039	서울 영등포구
+Ben's Cookies	f72	553473	299657	서울 용산구
+Ben's Cookies	f90	550910	306077	서울 강남구
+Ben's Cookies	f90	555757	292348	서울 마포구
+Ben's Cookies	f90	557107	297894	서울 종로구
+Ben's Cookies	f92	551968	302229	서울 강남구
+Benares	f80	558492	302947	서울 성북구
+Bene	f7x	538991	264518	인천 연수구
+Benebene	f90	552284	304378	서울 강남구
+Benecibo Mexicanfood	f50	317960	507600	부산 해운대구
+Beneshe Coffee	c70	558465	291180	서울 은평구
+Benessere	f80	526601	300030	경기 수원
+Benettonkids korea	m40	556890	297701	서울 중구
+Benikea Ariul Hotel	h70	394607	256171	전북 군산
+Benikea Asia Hotel	h90	507881	305095	경기 평택
+Benikea Central Hotel	h60	295569	441306	통영
+Benikea Home The M Hotel	h70	556395	291003	서울 마포구
+Benikea Hotel Bears	h80	587103	369904	강원 춘천
+Benikea Hotel KP	h90	558957	305683	서울 동대문구
+Benikea Hotel Pohang	h90	402457	536858	경북 포항
+Benikea Hotel Yeosu	h90	275656	365913	전남 여수
+Benikea Jazz Around Hotel	h60	383157	317342	전북 전주
+Benikea Laperouse Resort	h60	546535	686907	경북 울릉
+Benikea Premier Hotel Haeundae	h90	316225	516483	부산 해운대구
+Benikea Rest Hotel	h70	564029	268488	경기 김포
+Benikea Seowon Tourist Hotel	h90	530211	285001	경기 안산
+Benikea Top Hotel	h60	497636	284222	경기 평택
+Benjamin	f60	567043	274921	경기 고양
+Benjamin Moore	m70	551280	302940	서울 강남구
+Bennigan's 베니건스 인천구월점	f50	545408	270196	인천 남동구
+Benny Jin	f80	519545	309650	경기 화성
+Bennys	f70	436134	337753	대전 서구
+Benson	f70	528776	299275	경기 수원
+Benson	f70	550167	302662	서울 강남구
+Benson	f70	556279	319215	경기 하남
+Benson	f72	552010	293939	서울 영등포구
+Benson	f72	552569	292815	서울 영등포구
+Benson	f72	557102	298106	서울 종로구
+Benson Creamery	f70	556749	298650	서울 중구
+Benthanh Villa	f70	536774	310572	경기 성남
+Benthanh Villa baegot	f50	536894	272778	경기 시흥
+Bentsby	f80	552486	304559	서울 강남구
+Benvenuto	f90	559267	301858	서울 성북구
+Beobryunsa	s60	516959	329855	경기 용인
+Beobwon-eup	s60	586475	289201	경기 파주
+Beodeulchi-gogae	s70	531861	305362	경기 용인
+Beogeoneos	f90	554097	295097	서울 마포구
+Beokkogae	s70	573224	307729	경기 의정부
+Beolgyo	s70	284495	334293	전남 보성
+Beom	f53	529304	307004	경기 수원
+Beom	f8x	551964	285557	서울 양천구
+Beombak-dong	s70	546384	281448	경기 부천
+Beomcheon-dong	s70	314768	504690	부산 부산진구
+Beomeo Sky Dental Clinic	f80	385873	463061	대구 수성구
+Beomeo-dong	s70	385084	462644	대구 수성구
+Beomil-dong	s73	312368	505648	부산 동구
+Beomil-dong	s73	313298	506115	부산 동구
+Beomil-dong	s73	313874	504569	부산 동구
+Beonam-myeon	s70	355778	354436	
+Beonty	f70	554994	300777	서울 용산구
+Beop-dong	s72	436756	342496	대전 대덕구
+Beop-dong	s72	437200	343720	대전 대덕구
+Beopgwangsa	s60	414646	524291	포항
+Beopjusa Temple	s90	454156	383318	충북 보은
+Beopsu-myeon	s70	332172	436393	경남 함안
+Bepviet	f70	556490	298956	서울 중구
+Berce Coffee	c70	550945	305920	서울 강남구
+Berg Seoul Forest	c70	554698	304370	서울 성동구
+Berkshire-K	f70	311702	504156	부산 동구
+Berlin Espresso Bar	c90	380764	454449	대구 달서구
+Berlin House	f70	554682	306039	서울 성동구
+Bermuda Triangle	f70	553496	299270	서울 용산구
+Bern Shop Seoul	m50	553874	305307	서울 성동구
+Berriberri Island	s70	519611	264722	경기 안산
+Berry Berry Very Much	f70	554035	299318	서울 용산구
+Berry Blossom	f80	552275	304145	서울 강남구
+Beside Ground	c90	576114	490302	강원 강릉
+Bespoke	c90	436840	338004	대전 서구
+Bespoke420	f70	552301	303647	서울 강남구
+Best Bean	c70	559688	308872	서울 중랑구
+Best Gamjatang Restaurant	f70	555468	296885	서울 중구
+Best Louis Hamilton Hotel Changwon	h90	321955	468072	경남 창원
+Best Western Asan Hotel	h70	480937	306857	충남 아산
+Best Western Gunsan Hotel	h90	394893	258410	전북 군산
+Best Western Haeundae Hotel	h90	316037	516129	부산 해운대구
+Best Western Hotels & Resorts	h90	148782	248186	제주 서귀포
+Best Western Incheon	h72	538856	264111	인천 연수구
+Best Western Incheon Airport Hotel	h70	541406	265484	인천 연수구
+Best Western Insadong Hotel	h90	557245	298953	서울 종로구
+Best Western Legend Hotel Daejeon	h60	435261	334465	대전 유성구
+Best Western Niagara Hotel	h70	554898	287849	서울 강서구
+Best Western Plus Hotel	h70	450025	325834	세종 연기
+Best Western Plus Hotel Sejong	h70	459245	329224	세종 청주
+Best Western Plus Jeonju	h52	382700	314439	전북 전주
+Best Western Premier Gangnam	h70	550638	302976	서울 강남구
+Bestlouishamilton	h70	321412	522271	부산
+Bethel African Restaurant	f90	553372	299435	서울 용산구
+Beton Brut	f90	553397	299532	서울 용산구
+Better	f5x	389302	460807	대구 북구
+Better Coffee	c8x	559244	291747	서울 은평구
+Better Flat	c90	151833	252352	제주 서귀포
+Better Go	f60	555518	282931	서울 강서구
+Better Person	f70	539140	309823	경기 성남
+Better Squere	f70	537821	275356	경기 시흥
+Better Than	f80	558840	305702	서울 동대문구
+Better Than Alcohol	c70	555477	290474	서울 마포구
+Better Than Alcohol	c70	555886	299989	서울 중구
+Better than Bottle Shop & Bar	m70	315873	512344	부산 수영구
+Better things	f80	526835	295672	경기 수원
+Betterday	c70	555666	292615	서울 마포구
+Betterdays	f70	549625	257912	인천 중구
+Betters Coffee	c60	530267	297160	경기 수원
+Betty Boop	m70	553374	299562	서울 용산구
+Betty's Bake Shop	f70	147504	254641	제주
+Beulleseu	c50	536915	316866	경기 광주
+Beullum	c80	500924	325600	경기 안성
+Beunusual	f80	550994	304606	서울 강남구
+Beurre	c70	520262	312555	경기 화성
+Beurre	f70	386653	459052	대구 중구
+Beurre	f72	552693	292731	서울 영등포구
+Beurre Beurre	c70	551387	304188	서울 강남구
+Beurre Beurre	f70	554324	305466	서울 성동구
+Beurre Noisette	f70	555649	299545	서울 중구
+Beurre et	m70	554021	306024	서울 성동구
+Bevino	f80	551625	303919	서울 강남구
+Bevitore	f80	549050	301257	서울 서초구
+Bewoof	c80	382529	452610	대구 달서구
+Bexco Hostel B&B	h70	315402	512559	부산 수영구
+Beyngjeom-dong	s60	520051	303461	경기 화성
+Beyond Hotel	h70	554443	267499	인천 서구
+Beyond Vietnam	f70	552649	291811	서울 영등포구
+BeyondStay	h70	557317	299047	서울 종로구
+Bien Bean Lounge Cafe	c80	557889	289222	서울 마포구
+Black Honey Beans Market	c70	539865	313193	경기 성남
+Black Sand Beach	s50	124369	240484	제주 서귀포
+Blackstone Belle Foret	h80	484523	358347	충북 증평
+Bliss Beer 312	f70	556469	296728	서울 서대문구
+Bombay Brau Beach Experiment	f80	316141	516039	부산 해운대구
+Bonggu Beer	f80	556347	298348	서울 중구
+Bongpo Beach	s70	624122	456797	강원 고성
+Book&bean 북앤빈	m50	546505	302323	서울 서초구
+Booker’s beach motel	h60	602237	472344	강원 양양
+BoomBox Beer and Music	f80	556095	299195	서울 중구
+Born To Be	f50	551106	305576	서울 강남구
+Born to Be Blue	c90	556598	300262	서울 중구
+Born to be blue	f80	549567	311721	서울 송파구
+Bread Bean	c60	549868	311784	서울 송파구
+Bros Beer	f60	552076	297510	서울 용산구
+Brown-Dot Hotel Beomcheon	h90	314849	506031	부산 부산진구
+Brown-Dot Songdo Beach	h80	307667	501713	부산 서구
+Brunch Bean	c70	273913	367719	전남 여수
+Brunch Bean	f70	433943	334895	대전 유성구
+Buddha's Belly	f90	553437	298835	서울 용산구
+Buddha's Belly Famille Station	f90	550401	300661	서울 서초구
+Burger beer	f50	557456	297907	서울 종로구
+Busan Songdo Beach	s72	307404	501731	부산 서구
+Busan, Haeundae Beach	s70	551686	303529	서울 강남구
+C Bell	c70	551633	303207	서울 강남구
+CAFFE BENE	c70	476151	329897	충남 천안
+CATS SAVE HUMAN BEING	c70	557095	301421	서울 종로구
+CCR BEER	f80	556890	297701	서울 중구
+CGV Beomgye	s90	538927	295114	경기 안양
+CHANEL FRAGRANCE & BEAUTY	m90	566036	277218	경기 고양
+CRAFT BEER	f92	556453	298389	서울 중구
+CRAZY BEER	f80	539128	295605	경기 안양
+Cafe BELLA.B	c70	317890	519796	부산 해운대구
+Cafe Bean Khan	c60	559038	306034	서울 동대문구
+Cafe Beantree	c70	555438	292271	서울 마포구
+Cafe Bee & Honey	c90	493521	295838	평택
+Cafe Beenus	c50	547704	303689	서울 서초구
+Cafe Beestar	f80	415937	434130	경북 구미
+Cafe Behind	f90	554925	291947	서울 마포구
+Cafe Bella's Homestay	f40	553790	298698	서울 용산구
+Cafe Bellon	c80	152834	287950	제주
+Cafe Belvedere	c70	325831	487305	경남 김해
+Cafe Ben	c70	558623	300159	서울 종로구
+Cafe Bene	c60	292704	369961	전남 광양
+Cafe Bene	c90	508100	305324	경기 평택
+Cafe Bene 무안점	c60	298848	247409	전남 무안
+Cafe Beoms	c80	432047	341286	대전 중구
+Cafe Between	c60	578897	269855	경기 파주
+Cafe Couch Bean	c70	383953	520731	경북 경주
+Cafe Far Ben	c70	554097	305557	서울 성동구
+Cafe Mo' Better Blues	c90	558308	300398	서울 종로구
+Cafe Moon Bear	c80	555895	294007	서울 마포구
+Cafe Star Bean	c50	556275	299138	서울 중구
+Cafe The Beaner	c90	550688	302145	서울 강남구
+Cafe brix x benegio pizza	c80	508080	305125	경기 평택
+Cafe green bean	c60	565000	279999	경기 고양
+Cafe' Bean & stitch	c70	463743	348903	충북 청주
+Caffe Beeon Hoo	c70	550725	296644	서울 동작구
+Caffe Bene	c50	385447	520615	경북 경주
+Caffe Bene	c50	554342	272620	인천 계양구
+Caffe Bene	c60	561965	271786	경기 김포
+Caffe Bene	c70	349213	543163	울산 동구
+Caffe Bene	c70	407174	534200	경북 포항
+Caffe Bene	c70	417315	378175	충북 영동
+Caffe Bene	c70	529011	308443	경기 수원
+Caffe Bene	c70	533487	385761	강원 원주
+Caffe Bene	c70	535919	293236	경기 군포
+Caffe Bene	c70	612104	463070	강원 양양
+Caffe Bene	c80	316089	287862	광주 서구
+Caffe Bene	c80	547419	263013	인천 중구
+Caffe Bene	c90	524625	305970	경기 수원
+Caffe Bene 오창점	c60	471574	342309	충북 청주
+Caffe Bene 진영점	c50	330824	473536	경남 김해
+Caffe bene	c70	336250	535920	울산
+Caffe bene	c70	590502	305379	경기 동두천
+Caffè Bene	c70	324141	468818	경남 창원
+Caffè bene	c60	542582	269852	인천 연수구
+Caffé Bene	c40	565787	277054	경기 고양
+Caffé Bene	c50	527946	344642	경기 이천
+Caffé Bene	c70	474273	256531	충남 서산
+Caffé bene	c50	311067	289762	광주 남구
+Caffé bene	c50	544114	279170	경기 시흥
+Caffé bene	c50	549072	272262	인천 부평구
+Caffé bene	c50	550661	303402	서울 강남구
+Caffé bene	c50	553851	312699	서울 강동구
+Caffé bene	c50	554715	310769	서울 광진구
+Caffé bene	c50	555361	308843	서울 광진구
+Caffé bene	c50	556492	299016	서울 중구
+Caffé bene	c60	527147	315227	경기 용인
+Caffé bene	c70	151339	252535	제주 서귀포
+Caffé bene	c70	307378	501655	부산 서구
+Caffé bene	c70	329426	434608	경남 함안
+Caffé bene	c70	368604	547358	경북 경주
+Caffé bene	c70	526494	340363	경기 이천
+Caffé bene	c70	527793	315111	경기 용인
+Caffé bene	c70	534078	281476	경기 안산
+Caffé bene	c70	543307	301720	경기 과천
+Caffé bene	c70	544419	270324	인천 남동구
+Caffé bene	c70	545320	270915	인천 남동구
+Caffé bene	c70	552483	305252	서울 강남구
+Caffé bene	c70	554938	307492	서울 광진구
+Caffé bene	c70	556119	299311	서울 중구
+Caffé bene	c70	558234	299806	서울 종로구
+Caffé bene	c70	558975	306078	서울 동대문구
+Caffé bene	c70	563187	302396	서울 강북구
+Caffé bene	c70	564651	303359	서울 도봉구
+Caffé bene	c70	577101	494978	강원 강릉
+Caffé bene	c70	587652	373574	강원 춘천
+Caffé bene	c80	544040	312949	경기 성남
+Caffé bene	c80	544237	315116	경기 성남
+Caffé bene	c80	556251	308255	서울 광진구
+Café Be+	c70	552086	289128	서울 영등포구
+Café Cattle & Bee	c72	547882	304228	서울 서초구
+Café Cattle & Bee	c72	549740	302492	서울 서초구
+Café Cecco Beppe	c80	548953	300806	서울 서초구
+Calfoni Chicken&beer	f70	520961	306625	경기 화성
+California Beach 캘리포니아비치	s70	383474	528307	경북 경주
+Cattle & Bee Cafe	c80	385297	526910	경북 경주
+Cattle&bee	f7x	322933	508852	부산 금정구
+Chef's Noodles and Beef Soup	f80	551275	305997	서울 강남구
+Chef’s Kitchen@Sol Beach	f70	239994	232843	전남 진도
+Chicken & Beer	f52	545308	245139	인천 중구
+Chicken & Beer	f82	546653	243428	인천 중구
+Chill Beer	f60	383727	475343	경북 경산
+City Beer	f72	550082	302776	서울 강남구
+City Beer	f72	550762	302409	서울 강남구
+Classy Bean	c80	552915	287479	서울 양천구
+Coco Beans	c80	552747	289732	서울 영등포구
+Coffe Baro Bean	c50	302830	271699	전남 나주
+Coffe Baro Bean	c80	302035	279212	전남 나주
+Coffee Bean & Tea Leaf	c76	551980	292821	서울 영등포구
+Coffee Bean The City 7 Mall	c60	323966	465443	경남 창원
+Coffee Beans	c70	502270	386369	충북 충주
+Coffee Belle	f70	553825	273637	인천 계양구
+Coffee Berry	c70	489154	282558	충남 당진
+Coffee Besco	c60	565505	306110	서울 노원구
+Coffee Green Bean	c70	522506	307553	경기 화성
+Coffee and Be	f60	456792	472181	경북 안동
+Come y Bebe	f80	556128	292623	서울 마포구
+Cool Headed Pork Belly	f70	549127	249669	인천 중구
+Couldn’t Be Better	f70	313554	509847	부산 남구
+Craft Beer Khan	f90	556700	293048	서울 마포구
+DUTCH & BEAN	c70	557244	299918	서울 종로구
+DUTCH & BEAN	c73	550824	305763	서울 강남구
+DUTCH & BEAN	c73	550845	306678	서울 강남구
+Dadepo Beach	s70	304804	496763	부산 사하구
+Daecheon Beach	s83	430537	251630	충남 보령
+Daecheon Beach	s83	430972	251389	충남 보령
+Daecheon Beach	s83	432036	250707	충남 보령
+Daechon Beach	s60	431541	251756	충남 보령
+Daily Beer	f70	550129	303499	서울 강남구
+Daily Beer	f72	556463	298383	서울 중구
+Daily Beer	f73	309920	503455	부산 중구
+Daily Beer	f73	309950	502660	부산 중구
+Daily Beer	f90	551726	290726	서울 영등포구
+Daily Beer	m72	556239	297765	서울 중구
+Daily beer	f73	307626	502367	부산 서구
+Dawn Beach Hotel	h60	315044	511507	부산 수영구
+De Beach Golf Club	s90	301573	467397	경남 거제
+Destiny Beer Lounge Konte	f90	554272	306953	서울 광진구
+DongMyung Bearing	s70	314859	497387	부산 사상구
+Dono Beato	f70	556953	297504	서울 종로구
+Dough's Pizza and Craft Beer	f80	555707	296819	서울 중구
+Drunken Bean	c70	550647	302177	서울 서초구
+Dutch & Bean	c50	148397	247781	제주 서귀포
+Dutch & Bean	c53	550501	303670	서울 강남구
+Dutch & Bean	c70	567106	275849	경기 고양
+Dutch & Bean Coffee	c80	539757	298692	경기 안양
+Eat Drink & Be Merry	f50	554839	292204	서울 마포구
+El Bean	c70	549928	303509	서울 강남구
+Endy beer lounge	f80	555886	299989	서울 종로구
+Eridu Cafe and Beds	h90	124193	243465	제주 서귀포
+Famous Benny	c70	323587	468601	경남 창원
+Far Beyond Gallery	s90	553181	297231	서울 용산구
+Fat Albert's Beer Hall	f70	553502	299271	서울 용산구
+Finger craft beer	f52	321642	508498	부산 동래구
+Finger craft beer	f52	322129	508505	부산 금정구
+Fire Bell	f50	539299	311214	경기 성남
+Flour Becomes Flowers	f70	525423	307488	경기 수원
+Fontana Beach Hotel	h90	279648	243245	전남 목포
+Foodies’ Pub Beer & Chips	f80	546754	243588	인천 중구
+From the Bean	c70	550259	312845	서울 송파구
+Fun Beerking	f70	547692	280762	경기 부천
+Fun Beerking	f70	561020	293073	서울 은평구
+Fun Beerking	f74	548166	299663	서울 서초구
+Gallery Goat Bean	c80	437526	339387	대전 유성구
+Gangneung Beach	s70	579908	491419	강원 강릉
+Gangwali Beach, Busan	s80	315300	511808	부산 수영구
+Geoje Belvedere 거제 한화 벨버디어	h90	300761	471212	경남 거제
+Geommelle Beach	s70	149721	296761	제주 서귀포
+Geumneung Beach	s70	124408	256029	제주 서귀포
+Ggeek Beer Company	f90	556693	299560	서울 중구
+Ginger Bear	f90	550905	310538	서울 송파구
+Gold Bean	c80	529094	314605	경기 용인
+Gold Star Beer	f70	537140	294250	경기 군포
+Golden Beach Golf Resort	s60	606124	464080	강원 양양
+Golden Beach Golf Resort	s70	608846	465414	강원 양양
+Golden Bell Beef	f70	528720	321649	경기 용인
+Good Beans Ballios Branch	c70	512193	286464	경기 화성
+Goose Island Beer Company	f50	553956	299034	서울 용산구
+Gordon Bennett	f60	555322	294604	서울 마포구
+Gorilla Beach	f70	315961	516903	부산 해운대구
+Gozip Gwangalli Beach	f80	315133	511550	부산 수영구
+Grain De Beaute Jeju	m90	148631	248739	제주 서귀포
+Gran Bebedora	f60	558052	296766	서울 종로구
+Grand Kensington Seorak Beach	h70	624509	456394	강원 고성
+Greek Berry	f70	547019	314156	경기 성남
+Green Bell	f70	551871	304054	서울 강남구
+Grilled beef intestines 구미곱창 신사본점	f80	551954	302199	서울 강남구
+Guest house Becky	h50	381708	314942	전북 전주
+Gujora Beach	s90	280880	469064	경남 거제
+Gwakji Beach	s60	145102	230581	제주
+Gwakji Gwamul Beach	s80	145342	230866	제주
+Gwanali Beach Walk	s80	314376	511756	부산 수영구
+Gwaneum Buddhist Bell	s70	596114	476846	강원 양양
+Gwangalli Beach	s72	315352	511855	부산 수영구
+Gwanghali Beach	s70	315071	511596	부산 수영구
+Gyeongju Teddy Bear Museum	s70	385184	527694	경북 경주
+Gyeongpo Beach	s72	580041	491276	강원 강릉
+Gyeongpo Lake, Gyeongpo Beach	s80	579231	489678	강원 강릉
+HAYEN Beer	f80	554404	267483	인천 서구
+HOF BEAN	f70	553020	292630	서울 영등포구
+Haeundae Beach	s85	315870	516038	부산 해운대구
+Haeundae Beach House Guesthouse	h80	316214	516717	부산 해운대구
+Haeundae Beach in Busan	s70	316022	516148	부산 해운대구
+Haeundae Beach, Busan, South Korea	s80	315575	514266	부산 해운대구
+Haeundai Beach Busan	s70	320835	506780	부산 동래구
+Hagosudong Beach In U-Do	s60	151360	295753	제주
+Hajodae Beach	s80	602331	472547	강원 양양
+Hallim Beach	s70	139460	224042	제주
+Hamdoek Beach, Jeju Island	s80	154314	266920	제주 서귀포
+Hanagae Beach	s70	538544	240876	인천 중구
+Hands Coffee Ilsan Beach	c50	349865	542936	울산 동구
+Hanlawon Premium Beef	f80	130569	231663	제주 서귀포
+Hannam Berg dosan	c70	552498	303696	서울 강남구
+Hasoro Coffee Bean SHOP	c60	131446	234476	제주 서귀포
+Hauendae Beach	s70	461181	329384	세종 청주
+Haz Ben	f70	522338	311446	경기 용인
+Haz Ben	f70	551701	290453	서울 영등포구
+Heal Beach Surf Resort	h80	597627	475326	강원 양양
+Heaundae Beach, Busan	s70	316034	516187	부산 해운대구
+Heundae beach	s70	315962	516401	부산 해운대구
+Hi-Fi Chicken & Beer	f90	546566	238724	인천 중구
+Holly Bear	c70	516865	262769	경기 화성
+Holy Bean Coffee	c50	551039	284313	서울 양천구
+Hostel Beige	h80	557255	301320	서울 종로구
+Hotel B&Beach	h70	275652	365958	전남 여수
+Hotel Bernoui	h90	549742	284610	서울 구로구
+Hoàng Sa Beer Lounge	c50	436163	335036	대전 유성구
+Hue Bean	c50	555793	297797	서울 중구
+Hueandae Beach Busan	s72	315896	515447	부산 해운대구
+Hueandae Beach Busan	s72	316876	513949	부산 해운대구
+Humming Bella	c90	555031	291996	서울 마포구
+Humming Bella BAKERY	f70	557407	300130	서울 종로구
+Hyeopjae Beach, Jeju City	s72	150970	252200	제주 서귀포
+Hyeopjae Beach, Jeju City	s72	151694	252464	제주 서귀포
+IHOP Craft Beer Workshop	m70	550299	309372	서울 송파구
+Ice berry	c70	315456	505991	부산 부산진구
+Ilsan Beach, Ulsan, South Korea	s80	347989	541166	울산 동구
+In Beige	c70	449099	332458	세종
+Incheon Airport Beach Hotel	h90	545104	237174	인천 중구
+Indie Beer Factory	f90	556723	297069	서울 중구
+JEJU BEER FOUNTAIN	f70	124900	256273	제주 서귀포
+Jangan Hotel Bellus 장안 호텔 벨루스	h70	557059	307137	서울 동대문구
+Janggyeongi Beach	s90	527270	244973	인천
+Jeju Be Brave	c80	125216	251170	제주 서귀포
+Jeondongjin Beach, South Korea	s72	569149	503251	강원 강릉
+Jeondongjin Beach, South Korea	s72	569380	503074	강원 강릉
+Jeongdongjin Beach	s80	568686	503980	강원 강릉
+Joanne Teddy Bear	m60	543677	245836	인천 중구
+Joanne teddy bear	s90	124008	243461	제주 서귀포
+Jukdo Surf Beach 죽도 서프 해변	s70	597536	475958	강원 양양
+Jungmun Beach	s80	124442	241438	제주 서귀포
+Jungmun Saekdal Beach	s70	124518	241124	제주 서귀포
+Just Be CrossFit	s70	382184	303229	전북 완주
+Just Bean	c70	323525	501034	부산 북구
+Just Beer	f70	556982	318124	경기 하남
+KOKORO BENTO	f70	532482	310721	경기 용인
+Kensington Resort Seorak Beach	h90	624320	457236	강원 고성
+Kirin Ichiban beer bar	f70	552952	293368	서울 영등포구
+Kokoro Bento	f60	551712	290434	서울 영등포구
+Kokoro Bento	f80	554247	295239	서울 마포구
+Kookmin Beer	f70	556302	297741	서울 중구
+Korea Grilled Beef Restaurant	f50	556400	305595	서울 동대문구
+L Bean	f5x	577169	494837	강원 강릉
+La Beaute	m50	384564	314696	전북 전주
+La Bella Citta	f70	315015	511526	부산 수영구
+La Bella Citta	f80	316154	518714	부산 해운대구
+La Bella Cucina	f90	383045	462528	대구 수성구
+La Bella Hotel	h60	282825	443241	경남 통영
+La Bellota	f70	557934	296864	서울 종로구
+La beaute	f70	384365	306441	전북 전주
+Lake Beans	c60	499599	332791	경기 안성
+Lao Beijing	f70	537991	266081	인천 연수구
+Lee Do Hee Korean Beef Ribs	f70	498781	393082	충북 충주
+Less,better	f80	320452	507703	부산 동래구
+Lg전자 Best Shop 장흥점	s70	267956	290548	전남 장흥
+Long Beach Surf School	h80	594851	477894	강원 양양
+Lord Beach Hotel Haeundae	h80	316091	515995	부산 해운대구
+Low Deep Being Still	c60	314363	292194	광주 동구
+Lucky Bean	c70	535069	310711	경기 성남
+Ma Bellie Prime Buffet	f90	539216	295959	경기 안양
+Made Bean	f50	549345	272465	인천 부평구
+Make Better Things	f60	555566	290803	서울 마포구
+Mangsang Beach	s63	559374	509092	강원 동해
+Mangsang Beach	s63	559459	508314	강원 동해
+Mangsang Beach	s63	559985	508083	강원 동해
+Marevo Beach Hotel	h90	144823	230393	제주
+Marine City, HaeUnDae Beach	s80	315623	514562	부산 해운대구
+Matiss Beach Spa Pension	h70	283498	439246	경남 통영
+Mill And Bean Toast	f70	549909	292802	서울 동작구
+Mr. Slow Bed and Breakfast	h90	621631	459560	강원 속초
+My Bean	c70	554398	306199	서울 성동구
+NOSS Begin Again	f50	316312	460773	경남 창원
+NaiPaw Beef Noodles	f60	554516	298484	서울 용산구
+Naksan Beach	s62	614996	460857	강원 양양
+Namsan Beacon Mound	s90	555200	298750	서울 중구
+Nana Berry	c70	383980	520290	경북 경주
+Nicolai Bergmann	m70	557041	297580	서울 종로구
+No Beer No Life	f62	561536	291882	서울 은평구
+No Beer No Life	f73	564001	291979	서울 은평구
+No Beer No Life Samsong	f70	565332	290022	경기 고양
+Nomadic Beer Garden	f90	381183	315270	전북 전주
+Nuts Beer	f70	556966	298584	서울 중구
+NōM BeEr Co	f70	496086	304620	경기 평택
+OLIVE BETTER	m70	557063	297899	서울 종로구
+OPERA BEAN	c62	544820	300687	경기 과천
+Oak Berry	c7x	547666	242644	인천 중구
+Olive Better Seongsu Branch	m70	554361	304923	서울 성동구
+On The Bean	c70	584612	307867	경기 양주
+One Better Coffee	c70	549357	311935	서울 송파구
+Opera Bean	c74	548673	302747	서울 서초구
+Opera Bean Espresso Bar	c70	549539	303728	서울 강남구
+Opera Bean Roasters	c70	547580	295916	서울 관악구
+Original Beer Company	f50	551137	304685	서울 강남구
+PIMAC Pizza & Beer	f60	556015	292397	서울 마포구
+Paik's Beer	f60	309958	502665	부산 중구
+Papa Beans	c50	298425	348232	전남 순천
+Paradiso Craft Beer	f70	150450	252132	제주 서귀포
+Pear Berry Banana	f70	555612	292485	서울 마포구
+Penguin Beach	s80	291169	471104	경남 거제
+Pine tree beach Guest house	h60	577446	493948	강원 강릉
+Pizzeria da beut	f80	550294	310046	서울 송파구
+Play Unknown Beer	f80	554651	291458	서울 마포구
+Pohang Hound Hotel Songdo Beach	h50	403672	537789	경북 포항
+Potalaka Naksan Beach Wellness	h70	612346	463081	강원 양양
+Puxxy Berry Cafe Bar	c50	554619	292010	서울 마포구
+Pyoseon Beach	s70	132551	284235	제주 서귀포
+R&T Craft Beer Burger	f70	566605	466460	강원 평창
+RED BEAN	c80	589844	305396	경기 동두천
+Randolph Beer	f40	556811	282655	서울 강서구
+Red Beatle	f70	550563	304674	서울 강남구
+Ritz Bean	c50	551548	304234	서울 강남구
+Rocky Beer Bar	f50	556913	298517	서울 중구
+Roland Berger Seoul	s90	557084	297787	서울 종로구
+Rooftop Urban Beach	f90	555008	292056	서울 마포구
+Rora Beat	s80	524516	306194	경기 수원
+Rosa Bella	f50	554831	292165	서울 마포구
+SKOLL Gastro Beer Pub	f90	315997	505619	부산 부산진구
+SMASH BURGER by burger beit	f70	435566	335903	대전 서구
+SONO Belle Cheonan	h70	475679	322404	충남 천안
+SUSHI & BENTO by HAZ BEN	f70	550338	300501	서울 서초구
+Sambong Beach	s70	457004	231538	충남 태안
+Sangju Eunmorae Beach	s50	272093	398791	경남 남해
+Sansok Beaver's BBQ	f90	590962	311277	경기 동두천
+Sarah Beth's	f90	539220	311173	경기 성남
+SeMA 창고	s70	560926	293424	서울 은평구
+Seattle's Best Coffee	c70	552721	298190	서울 용산구
+See U bean	c50	548423	299200	서울 서초구
+Seeds And Berry	c60	550426	304931	서울 강남구
+Sempre bene	f70	526375	303283	경기 수원
+Seopjikoji Beach	s70	143521	292446	제주 서귀포
+Seorak Beach	s5x	613028	462312	강원 양양
+Shin-myung Jeong-ja Beach	s50	361859	544509	울산 북구
+Silmi Beach	s70	540300	240295	인천 중구
+Sky Beach	f90	553206	296146	서울 용산구
+Soesokkak Beach	s70	125210	262315	제주 서귀포
+Soju & Beer	f50	527963	303189	경기 수원
+Soju & Beer Garden City	f60	483140	313460	충남 천안
+Sokcho Beach	s80	619059	460355	강원 속초
+Sol Beach Hotel & Resort	h90	608850	466599	강원 양양
+Sol Beach Hotel & Resort Jindo	h70	239997	232836	전남 진도
+Sol Beach Hotel and Resort	h80	240063	232786	전남 진도
+Sol Beach Hotel and Resort	h90	547133	516387	강원 삼척
+Sol Beach Namhae	h70	270249	402557	경남 남해
+Songdo Beach, Busan	s80	306139	502033	부산 서구
+Sooner Better	f80	150852	254361	제주 서귀포
+Space Beam community	s90	547216	263679	인천 중구
+Steam Bello	f70	552635	303753	서울 강남구
+Sunnyside Beachclub Jeju	f70	129207	276236	제주 서귀포
+Sunset Beach	s80	553478	299247	서울 용산구
+Suwolbong Peak and Chagwi Beach	s50	129818	216380	제주 서귀포
+Sweet Bean	c70	549881	299717	서울 서초구
+TENN coffee & beer	c80	550199	302684	서울 강남구
+THE BARN BERLIN	c72	552105	302408	서울 강남구
+THE BARN Coffee Roasters Berlin	c90	555886	299989	서울 중구
+TOV BEAN	c80	552711	279655	경기 부천
+Taco Bell	f70	538012	273871	인천 남동구
+Taco Bell	f70	553855	307402	서울 광진구
+Taco Bell	f70	555797	293710	서울 마포구
+Taco Bell	f72	544923	244802	인천 중구
+Taco Bell	f72	546659	243429	인천 중구
+Taco Bell	f73	549906	303652	서울 강남구
+Taco Bell	f73	549999	302664	서울 강남구
+Taco Bell	f80	383784	459290	대구 남구
+Taco Bell	f90	552423	292632	서울 영등포구
+Taco Bell Gangnam	f50	550146	302698	서울 강남구
+Taechon Beach Association	h60	430082	251824	충남 보령
+Tann Beach Club & Resort	s80	602524	472088	강원 양양
+Taphous Alecrew Craft Beer	f90	555594	293024	서울 마포구
+Teddy Beurre House	f70	551721	290395	서울 영등포구
+Temple on the Beach 템플온더비치	f80	597000	476142	강원 양양
+The Barn Berlin	c70	556707	292692	서울 서대문구
+The Barn Berlin Busan	c70	315679	517911	부산 해운대구
+The Barn Berlin Korea	c80	554207	305763	서울 성동구
+The Barn Coffee Roasters Berlin	c70	386642	459092	대구 중구
+The Barn Coffee Roasters Berlin	c70	554077	306023	서울 성동구
+The Bean Market	c80	548567	291797	서울 관악구
+The Beans By Ucc	c70	273036	374159	전남 여수
+The Beans Coffee	f70	309363	479501	경남 창원
+The Bear Cake	c80	323903	466569	경남 창원
+The Bear 낙성대점	f90	547679	295883	서울 관악구
+The Beatles	f70	550748	302658	서울 강남구
+The Beer Batter	f50	436294	334966	대전 유성구
+The Beer Store	f50	553941	298747	서울 용산구
+The Bell	f70	553760	305761	서울 성동구
+The Bermuda	f80	553323	298920	서울 용산구
+The Best Of All	f70	551766	302161	서울 강남구
+The Best Sushi	f70	551780	302146	서울 강남구
+The Beyond Community	f60	554786	301502	서울 성동구
+The Coffee Bean & Tea Leaf	c50	548361	312238	서울 송파구
+The Coffee Bean & Tea Leaf	c50	552541	287142	서울 양천구
+The Coffee Bean & Tea Leaf	c60	540597	268232	인천 연수구
+The Coffee Bean & Tea Leaf	c70	147830	236346	제주
+The Coffee Bean & Tea Leaf	c70	148432	253460	제주 성남
+The Coffee Bean & Tea Leaf	c70	151290	252763	제주 서귀포
+The Coffee Bean & Tea Leaf	c70	309889	503559	부산 중구
+The Coffee Bean & Tea Leaf	c70	309945	502897	부산 중구
+The Coffee Bean & Tea Leaf	c70	310661	503648	부산 중구
+The Coffee Bean & Tea Leaf	c70	322336	468050	경남 창원
+The Coffee Bean & Tea Leaf	c70	353582	531255	울산 남구
+The Coffee Bean & Tea Leaf	c70	500049	311136	경기 평택
+The Coffee Bean & Tea Leaf	c70	515674	283901	경기 화성
+The Coffee Bean & Tea Leaf	c70	515935	281918	경기 화성
+The Coffee Bean & Tea Leaf	c70	520437	306931	경기 화성
+The Coffee Bean & Tea Leaf	c70	520591	307484	경기 화성
+The Coffee Bean & Tea Leaf	c70	521106	305639	경기 화성
+The Coffee Bean & Tea Leaf	c70	522956	318819	경기 용인
+The Coffee Bean & Tea Leaf	c70	525032	348344	경기 이천
+The Coffee Bean & Tea Leaf	c70	526581	300001	경기 수원
+The Coffee Bean & Tea Leaf	c70	529027	305030	경기 수원
+The Coffee Bean & Tea Leaf	c70	529072	320025	경기 용인
+The Coffee Bean & Tea Leaf	c70	530532	300295	경기 수원
+The Coffee Bean & Tea Leaf	c70	532314	398132	강원 원주
+The Coffee Bean & Tea Leaf	c70	537070	310561	경기 성남
+The Coffee Bean & Tea Leaf	c70	537785	311247	경기 성남
+The Coffee Bean & Tea Leaf	c70	538529	312518	경기 성남
+The Coffee Bean & Tea Leaf	c70	544906	245308	인천 중구
+The Coffee Bean & Tea Leaf	c70	545806	244885	인천 중구
+The Coffee Bean & Tea Leaf	c70	546928	243462	인천 중구
+The Coffee Bean & Tea Leaf	c70	547846	312396	서울 송파구
+The Coffee Bean & Tea Leaf	c70	548138	312227	서울 송파구
+The Coffee Bean & Tea Leaf	c70	548671	278323	경기 부천
+The Coffee Bean & Tea Leaf	c70	548674	301038	서울 서초구
+The Coffee Bean & Tea Leaf	c70	548736	303235	서울 서초구
+The Coffee Bean & Tea Leaf	c70	548877	310420	서울 강남구
+The Coffee Bean & Tea Leaf	c70	549213	304163	서울 강남구
+The Coffee Bean & Tea Leaf	c70	549225	301398	서울 서초구
+The Coffee Bean & Tea Leaf	c70	549336	272581	인천 부평구
+The Coffee Bean & Tea Leaf	c70	549504	301696	서울 서초구
+The Coffee Bean & Tea Leaf	c70	549560	301354	서울 서초구
+The Coffee Bean & Tea Leaf	c70	549590	298556	서울 서초구
+The Coffee Bean & Tea Leaf	c70	549668	302650	서울 서초구
+The Coffee Bean & Tea Leaf	c70	549852	303643	서울 강남구
+The Coffee Bean & Tea Leaf	c70	549909	303423	서울 강남구
+The Coffee Bean & Tea Leaf	c70	550032	301186	서울 서초구
+The Coffee Bean & Tea Leaf	c70	550084	303497	서울 강남구
+The Coffee Bean & Tea Leaf	c70	550153	298740	서울 서초구
+The Coffee Bean & Tea Leaf	c70	550158	277752	경기 부천
+The Coffee Bean & Tea Leaf	c70	550210	302606	서울 강남구
+The Coffee Bean & Tea Leaf	c70	550375	304926	서울 강남구
+The Coffee Bean & Tea Leaf	c70	550552	304811	서울 강남구
+The Coffee Bean & Tea Leaf	c70	550587	305839	서울 강남구
+The Coffee Bean & Tea Leaf	c70	550623	305263	서울 강남구
+The Coffee Bean & Tea Leaf	c70	550673	305550	서울 강남구
+The Coffee Bean & Tea Leaf	c70	550712	310148	서울 송파구
+The Coffee Bean & Tea Leaf	c70	550715	306282	서울 강남구
+The Coffee Bean & Tea Leaf	c70	550931	312587	서울 송파구
+The Coffee Bean & Tea Leaf	c70	551004	303656	서울 강남구
+The Coffee Bean & Tea Leaf	c70	551090	305402	서울 강남구
+The Coffee Bean & Tea Leaf	c70	551095	301950	서울 서초구
+The Coffee Bean & Tea Leaf	c70	551168	308178	서울 송파구
+The Coffee Bean & Tea Leaf	c70	551456	305952	서울 강남구
+The Coffee Bean & Tea Leaf	c70	551494	306420	서울 강남구
+The Coffee Bean & Tea Leaf	c70	551597	302965	서울 강남구
+The Coffee Bean & Tea Leaf	c70	551682	310123	서울 송파구
+The Coffee Bean & Tea Leaf	c70	551715	311281	서울 송파구
+The Coffee Bean & Tea Leaf	c70	551734	302248	서울 강남구
+The Coffee Bean & Tea Leaf	c70	551763	290404	서울 영등포구
+The Coffee Bean & Tea Leaf	c70	551804	297966	서울 용산구
+The Coffee Bean & Tea Leaf	c70	551998	304983	서울 강남구
+The Coffee Bean & Tea Leaf	c70	552146	303954	서울 강남구
+The Coffee Bean & Tea Leaf	c70	552155	292989	서울 영등포구
+The Coffee Bean & Tea Leaf	c70	552268	292454	서울 영등포구
+The Coffee Bean & Tea Leaf	c70	552378	303719	서울 강남구
+The Coffee Bean & Tea Leaf	c70	552439	292931	서울 영등포구
+The Coffee Bean & Tea Leaf	c70	552455	304436	서울 강남구
+The Coffee Bean & Tea Leaf	c70	552817	287599	서울 양천구
+The Coffee Bean & Tea Leaf	c70	552865	299288	서울 용산구
+The Coffee Bean & Tea Leaf	c70	552880	296654	서울 용산구
+The Coffee Bean & Tea Leaf	c70	553544	313362	서울 강동구
+The Coffee Bean & Tea Leaf	c70	553572	309517	서울 광진구
+The Coffee Bean & Tea Leaf	c70	554413	310355	서울 광진구
+The Coffee Bean & Tea Leaf	c70	554591	322209	경기 하남
+The Coffee Bean & Tea Leaf	c70	554872	291486	서울 마포구
+The Coffee Bean & Tea Leaf	c70	555076	291274	서울 마포구
+The Coffee Bean & Tea Leaf	c70	555254	315593	서울 강동구
+The Coffee Bean & Tea Leaf	c70	555419	297401	서울 중구
+The Coffee Bean & Tea Leaf	c70	555628	293739	서울 서대문구
+The Coffee Bean & Tea Leaf	c70	555632	297353	서울 중구
+The Coffee Bean & Tea Leaf	c70	556047	297201	서울 중구
+The Coffee Bean & Tea Leaf	c70	556106	282642	서울 강서구
+The Coffee Bean & Tea Leaf	c70	556222	294113	서울 서대문구
+The Coffee Bean & Tea Leaf	c70	556297	294349	서울 서대문구
+The Coffee Bean & Tea Leaf	c70	556408	298107	서울 중구
+The Coffee Bean & Tea Leaf	c70	556530	298460	서울 중구
+The Coffee Bean & Tea Leaf	c70	556679	298293	서울 중구
+The Coffee Bean & Tea Leaf	c70	556692	297908	서울 중구
+The Coffee Bean & Tea Leaf	c70	557089	307052	서울 동대문구
+The Coffee Bean & Tea Leaf	c70	557153	298316	서울 종로구
+The Coffee Bean & Tea Leaf	c70	557253	297279	서울 종로구
+The Coffee Bean & Tea Leaf	c70	558230	288782	서울 마포구
+The Coffee Bean & Tea Leaf	c70	558665	302646	서울 성북구
+The Coffee Bean & Tea Leaf	c70	559244	305260	서울 동대문구
+The Coffee Bean & Tea Leaf	c70	559619	306019	서울 동대문구
+The Coffee Bean & Tea Leaf	c70	559729	278560	경기 김포
+The Coffee Bean & Tea Leaf	c70	563206	283267	경기 고양
+The Coffee Bean & Tea Leaf	c70	563662	267763	경기 김포
+The Coffee Bean & Tea Leaf	c70	565118	307652	서울 노원구
+The Coffee Bean & Tea Leaf	c70	565421	327402	경기 남양주
+The Coffee Bean & Tea Leaf	c70	566538	275461	경기 고양
+The Coffee Bean & Tea Leaf	c70	570630	268618	경기 파주
+The Coffee Bean & Tea Leaf	c70	572951	273676	경기 파주
+The Coffee Bean & Tea Leaf	c80	315631	505804	부산 부산진구
+The Coffee Bean & Tea Leaf	c80	534561	392746	강원 원주
+The Coffee Bean & Tea Leaf	c80	547838	288560	서울 금천구
+The Coffee Bean & Tea Leaf	c80	548539	289668	서울 구로구
+The Coffee Bean & Tea Leaf	c80	548578	312125	서울 송파구
+The Coffee Bean & Tea Leaf	c80	549674	305531	서울 강남구
+The Coffee Bean & Tea Leaf	c80	550451	302558	서울 강남구
+The Coffee Bean & Tea Leaf	c80	550915	288889	서울 구로구
+The Coffee Bean & Tea Leaf	c80	551959	288906	서울 영등포구
+The Coffee Bean & Tea Leaf	c80	552518	292487	서울 영등포구
+The Coffee Bean & Tea Leaf	c80	553067	292502	서울 영등포구
+The Coffee Bean & Tea Leaf	c80	554813	292346	서울 마포구
+The Coffee Bean & Tea Leaf	c80	555725	294580	서울 마포구
+The Coffee Bean & Tea Leaf	c80	556123	303987	서울 성동구
+The Coffee Bean & Tea Leaf	c80	556238	297545	서울 중구
+The Coffee Bean & Tea Leaf	c80	556971	298845	서울 종로구
+The Coffee Bean & Tea Leaf	c80	560031	292112	서울 은평구
+The Coffee Bean & Tea Leaf	c80	563909	302567	서울 강북구
+The Coffee Bean & Tea Leaf	c80	565379	306025	서울 노원구
+The Coffee Bean & Tea Leaf	c90	316779	513288	부산 해운대구
+The Coffee Bean & Tea Leaf	c90	464306	342711	충북 청주
+The Coffee Bean & Tea Leaf	c90	526890	302646	경기 수원
+The Coffee Bean & Tea Leaf	c90	537883	266180	인천 연수구
+The Coffee Bean & Tea Leaf	c90	539069	295302	경기 안양
+The Coffee Bean & Tea Leaf	c90	539362	295942	경기 안양
+The Coffee Bean & Tea Leaf	c90	541098	312635	경기 성남
+The Coffee Bean & Tea Leaf	c90	541671	288206	경기 광명
+The Coffee Bean & Tea Leaf	c90	544340	314096	경기 성남
+The Coffee Bean & Tea Leaf	c90	546894	304012	서울 서초구
+The Coffee Bean & Tea Leaf	c90	548289	303503	서울 서초구
+The Coffee Bean & Tea Leaf	c90	548552	304492	서울 강남구
+The Coffee Bean & Tea Leaf	c90	548554	301559	서울 서초구
+The Coffee Bean & Tea Leaf	c90	548736	305132	서울 강남구
+The Coffee Bean & Tea Leaf	c90	549355	249113	인천 중구
+The Coffee Bean & Tea Leaf	c90	549655	303025	서울 강남구
+The Coffee Bean & Tea Leaf	c90	550008	302731	서울 강남구
+The Coffee Bean & Tea Leaf	c90	550109	303994	서울 강남구
+The Coffee Bean & Tea Leaf	c90	550646	303455	서울 강남구
+The Coffee Bean & Tea Leaf	c90	550960	305939	서울 강남구
+The Coffee Bean & Tea Leaf	c90	551447	310781	서울 송파구
+The Coffee Bean & Tea Leaf	c90	552448	302878	서울 강남구
+The Coffee Bean & Tea Leaf	c90	552525	304720	서울 강남구
+The Coffee Bean & Tea Leaf	c90	552615	303862	서울 강남구
+The Coffee Bean & Tea Leaf	c90	553176	302706	서울 강남구
+The Coffee Bean & Tea Leaf	c90	553483	299847	서울 용산구
+The Coffee Bean & Tea Leaf	c90	553834	307064	서울 광진구
+The Coffee Bean & Tea Leaf	c90	553981	309491	서울 광진구
+The Coffee Bean & Tea Leaf	c90	555678	292502	서울 마포구
+The Coffee Bean & Tea Leaf	c90	556153	298573	서울 중구
+The Coffee Bean & Tea Leaf	c90	556264	296977	서울 중구
+The Coffee Bean & Tea Leaf	c90	556986	297898	서울 종로구
+The Coffee Bean & Tea Leaf	c90	557298	298736	서울 종로구
+The Coffee Bean & Tea Leaf	c90	557546	297328	서울 종로구
+The Coffee Bean & Tea Leaf	c90	557973	289286	서울 마포구
+The Coffee Bean & Tea Leaf	c90	558136	300372	서울 종로구
+The Coffee Bean & Tea Leaf	c90	558667	302944	서울 성북구
+The Coffee Bean & Tea Leaf	c90	565573	277196	경기 고양
+Their Bench	c70	383516	521270	경북 경주
+This Is Beer	f90	319749	522848	부산
+To Be Around You	c50	558190	302209	서울 성북구
+Tom N Toms Wangsan Beach Branch	c80	545585	237065	인천 중구
+Trekkers Bean	c60	518603	381736	
+Uniqstay Bed and Breakfast	h80	315535	505483	부산 부산진구
+Urban Belly 801	c90	526596	302828	경기 수원
+Urbanstay Busan Songdo Beach	h70	307714	501789	부산 서구
+VIPS Beer and Bite	f90	554960	291219	서울 마포구
+Very Best Steak	f50	556251	292691	서울 마포구
+Vibiqu Chicken and Beer	f80	558415	300096	서울 종로구
+W Beer Bar	f70	552764	296674	서울 용산구
+Wahyeon Beach	s90	281344	470670	경남 거제
+Weeny Beeny	f70	546626	239027	인천 중구
+Weeny Beeny	f70	551418	310241	서울 송파구
+Weeny Beeny	f70	556089	298113	서울 중구
+Weeny Beeny	f80	529097	320416	경기 용인
+White Beach, Boracay, philippnes	s70	551891	301648	서울 강남구
+Woljeongri Beach	s90	155598	279617	제주
+World Beer	m70	553938	298763	서울 용산구
+Y Bella	f80	130108	231994	제주 서귀포
+Yaho Beach House	h90	154394	267389	제주 서귀포
+Yellow Bean Coffee	c70	555761	292713	서울 마포구
+YeokJeon Halmeoni Beer Jonggak	f80	556945	298559	서울 중구
+Yeonpo Beach	s80	469455	221068	충남 태안
+Yolo Beer 욜로비어	f70	582181	309187	경기 양주
+You Bean coco	f62	475209	229523	충남 태안
+You Bean coco	f62	475640	229800	충남 태안
+Yves Saint Laurent Beauty	m70	550860	305974	서울 강남구
+Zenia Bean	f80	383580	449078	대구 달서구
+Zephyr Beans	c80	550182	303722	서울 강남구
+b;eat	c62	537772	313115	경기 성남
+b;eat	c62	538378	312174	경기 성남
+b;eat Coffee	c70	548582	310412	서울 강남구
+beak	s80	543065	310103	경기 성남
+beans&waffle	c60	550381	300337	서울 서초구
+beantoz	c70	377128	349513	서울 중구
+beanute	m70	316857	517731	부산 해운대구
+becoy	m60	298977	247104	전남 무안
+beerking 가산	f50	547758	289155	서울 금천구
+beerking 한대앞역	f40	530917	285432	경기 안산
+begin	m60	385029	465124	대구 수성구
+begin again	c50	391209	307075	전북 완주
+beikishop	f60	561299	303805	서울 성북구
+belief	c50	333631	516991	부산 해운대구
+bellatto	f70	384673	528155	경북 경주
+beluca's table	f70	551488	305250	서울 강남구
+benning	c90	310256	501844	부산 중구
+beonnyeong	f90	437858	539040	경북 영덕
+beopjangsa	s70	384008	521084	경북 경주
+bere	c80	529367	304652	경기 수원
+berry bing	f70	502869	291339	경기 평택
+best	m52	542092	267650	인천 연수구
+betterthan	c80	546764	313776	경기 성남
+black beans coffee	c70	555165	303554	서울 성동구
+brunch bean	f70	552801	287143	서울 양천구
+cafe bene	c70	383681	528368	경북 경주
+caffe bene	c50	293594	370045	전남 광양
+caffe bene	c50	340196	338914	전북 남원
+caffe bene	c50	385479	450988	대구 달서구
+caffe bene	c70	556295	294221	서울 서대문구
+caffe bene	c70	566969	274444	경기 고양
+caffé bene	c70	432739	342873	대전 중구
+coffee&beyond	c70	435312	336822	대전 서구
+fun BeerKing	f73	550450	302599	서울 강남구
+fun Beerking	f53	547548	298032	서울 서초구
+fun beer king	f74	548602	301367	서울 서초구
+fun beerking	f70	556629	300691	서울 중구
+kokoro bento	f50	316882	513027	부산 해운대구
+one better coffee	c70	552430	312916	서울 강동구
+opera bean roasters	c60	546623	303566	서울 서초구
+orzo le beau temps 오르조 르브텀	f70	555886	299989	서울 강남구
+space B-E	s90	551251	302962	서울 강남구
+spicy beef galbizzim	f50	555578	292396	서울 마포구
+thanQ Berry	c70	124110	256612	제주 서귀포
+人&BEAN	c75	310321	502665	부산 중구
+가자주류 백화점	m70	548484	301690	서울 서초구
+간사이등심 2층 퀸즈	f80	525943	304469	경기 수원
+강언덕펜션	h60	569214	368018	서울
+겐지 Sushi&bento	f70	322850	488899	경남 김해
+경애관	f80	148381	249468	제주 청주
+경애김밥	f70	387443	464028	대구 동구
+경애왕릉	s60	379621	520722	경북 경주
+고촌농협 로컬푸드 직매장	m70	560589	275291	경기 김포
+광무식당	f70	512048	343335	경기 안성
+광무체육관	s50	575463	491975	강원 강릉
+구 목포세관 본관 터 및 창고	s70	278323	238322	전남 목포
+구들짱 황소곱창 삼겹살	f80	526371	303474	경기 수원
+구서울갈비 Premium Korean Beef BBQ	f60	456452	473684	경북 안동
+구찌 신세계 백화점 본점	m80	556090	298103	서울 중구
+구찌 현대 백화점 무역센터점	c80	550854	305978	서울 강남구
+권선동 황소곱창 2호점	f70	523959	305692	경기 수원
+김PD의 통의동 스토리	f70	557881	297283	서울 종로구
+까페 동주	c90	312723	504079	부산 동구
+남포동 The Coffee Bean	c90	309931	502903	부산 중구
+노원역 Beerking	f70	556640	300675	서울 중구
+다님길 Cafe&Craft Beer	f80	535129	394503	강원 원주
+다동 황소막창	f70	556266	298213	서울 중구
+닭스 Chiken & Beer	f50	557725	302937	서울 동대문구
+대전 논산떡전문 백화점	f60	434318	341773	대전 동구
+돈벨롱-Don bellong	m90	314985	290424	광주 동구
+동주산성	f70	612661	329738	강원 포천
+동탄 황소곱창	f80	520620	307354	경기 화성
+땡Cho Beer	f70	556911	282667	서울 강서구
+라우베제 Rauw Beige	m50	555483	291404	서울 마포구
+롯데 백화점 광복점 Prada	m50	309957	503298	부산 중구
+롯데광복8층 행사장	m50	309867	503713	부산 중구
+르꼬끄 골프 Ak플라자 백화점 원주점	m90	534561	392746	강원 원주
+리얼카맥 beach	f70	585004	373309	강원 춘천
+맥주당 Beerdang	f60	316906	511221	부산 수영구
+명온한식	f70	569404	276998	경기 고양
+목만장	f70	553560	288136	서울 양천구
+백화네부엌	f82	548415	303996	서울 강남구
+백화네부엌 교대점	f70	549169	301246	서울 서초구
+백화몽글	c80	553591	300102	서울 용산구
+백화몽글	f70	549722	303407	서울 강남구
+백화사	s80	565029	294528	서울 은평구
+백화산	s62	476773	230109	충남 태안
+백화산 정상	s50	467426	351406	충북 청주
+백화산가든	f70	475367	232158	충남 태안
+백화산계곡	s60	429498	393922	상주
+백화산둥지민박	f50	481080	379501	충북 괴산
+백화새우양식장	f60	521885	259800	경기 안산
+백화암	s70	579480	302635	경기 양주
+백화요란	f70	556994	296079	서울 서대문구
+백화요란골동반	f90	549157	300834	서울 서초구
+백화원	f60	550695	309189	서울 송파구
+백화원	f90	519138	320668	경기 용인
+백화원리조트	h70	478012	228181	충남
+백화점 세이 6층 풀잎채 한상 한식당	f70	432100	340876	대전 중구
+백화점 의정부점	m50	573752	304628	경기 의정부
+백화점롯데백화점	m50	566069	277201	경기 고양
+백화점세이	m82	432066	340875	대전 중구
+백화정맛집	f70	456405	472712	경북 안동
+백화제방	c90	321519	522356	부산
+베네시안카페 Benesian Cafe	c70	541721	312650	경기 성남
+베러영홈스테이 Betteryoung Homestay	h50	316940	517330	부산 해운대구
+베스핀글로벌 Bespin Global	s90	549209	302984	서울 서초구
+베토벤하우제 Beethoven Hause	f50	550337	312500	서울 송파구
+벤또랑 Bentorang	f70	526377	303229	경기 수원
+벨라한 갤러리 Bella Han Gallery	s80	550304	304405	서울 강남구
+벨르아티 Bellea Tea	c70	556764	293034	서울 서대문구
+보령 옥마산 활공장	s70	431977	263416	충남 보령
+부산 국제금융센터 황소상	s70	314680	506531	부산 부산진구
+북앤빈 Book&Bean	c60	550429	304459	서울 강남구
+불타는 황소곱창	f80	556986	299191	서울 중구
+브라운도트 호텔 광무상무점	h70	315086	284940	광주 서구
+블럭앤베베 Block&Bebe	c80	544806	288256	경기 광명
+비브릿지 Bebridge	h90	512048	462849	강원 영월
+비비안 갤러리아 백화점 타임월드점	m80	435232	337856	대전 서구
+비어플라주 Beerflage	f90	551186	304867	서울 강남구
+비옥 Everything will BEOK	c90	555651	292794	서울 마포구
+비치스테이 Beach Stay	h70	316214	516303	부산 해운대구
+비치힐 풀빌라 Beachhill Poolvilla	h90	542090	519524	강원 삼척
+빵공원 Bellecour	f80	545222	300069	서울 서초구
+산더미 황소곱창	f70	535122	310755	경기 성남
+서울특별시 광진구 능동로 175 2층	f70	554621	307373	서울 광진구
+서현 황소곱창	f70	538826	312270	경기 성남
+선우네 황소곱창	f50	550633	308878	서울 송파구
+손욱정 힘불끈 황소곱창	f80	550301	302168	서울 강남구
+송가옥 황소곱창 양대창	f90	549090	301244	서울 서초구
+송파 꽃 백화점	m70	550928	313419	서울 송파구
+신림 come on bebe	c50	548446	292992	서울 관악구
+신세계 백화점 Vip라운지	m60	322113	458675	경남 창원
+신세계 백화점 강남	m74	548159	300083	서울 서초구
+신세계 백화점 멤버스 라운지	f70	556011	298077	서울 중구
+쌍둥이네 황소돌곱창	f70	558767	291478	서울 은평구
+아울렛 DC 백화점	m70	548818	298068	서울 동작구
+아워홈 세이 백화점 대전점	m60	432098	340896	대전 중구
+아이스빈 ice bean	f70	550545	300398	서울 서초구
+애슐리 Nc 백화점 부산대점	f90	323220	508361	부산 금정구
+어글리빈 Ugly Bean	f60	548660	295567	서울 관악구
+여의도 beer	f50	552979	292092	서울 영등포구
+영오만두칼국수	f80	549713	340956	경기 양평
+영오반딧불이캠핑장	h40	311533	424874	대전
+영오이칠	f60	550969	308379	서울 송파구
+옥천 로컬푸드 직매장 카페 뜰팡	c70	430289	356869	충북 옥천
+왕미쌈밥	f50	515571	415514	충북 제천
+용만두전골	f70	459070	346856	충북 청주
+용진농협 로컬푸드 직매장	m80	388209	315578	전북 전주
+우곳간 목동본점	f90	552407	286352	서울 양천구
+우곳간 보라매점	f70	549849	292413	서울 동작구
+우곳간 상암점	f70	557787	289377	서울 마포구
+우림 황소양곱창	f72	550398	305438	서울 강남구
+원조 황소집	f50	499326	309116	경기 평택
+이기자네 황소곱창구이	f80	552652	291819	서울 영등포구
+인문학 창고 정담	c50	399126	271077	전북 군산
+자유장터 창고매장	m70	551635	270615	인천 부평구
+전주 남부시장 2층 청년몰	m80	382700	314439	전북 전주
+정발산공원 평심루	s90	566166	277861	경기 고양
+조 말론 런던 부티크 갤러리아 백화점 명품관 West	m70	552833	303997	서울 강남구
+주문진해변 Jumunjin Beach	s72	588358	482546	강원 강릉
+주문진해변 Jumunjin Beach	s82	587968	483392	강원 강릉
+중동점 황소갈비	f90	549652	277675	경기 부천
+중휴림	h70	584819	282858	경기 파주
+창고	f80	549514	272375	인천 부평구
+창고1974	f50	312597	291281	광주 남구
+창고43	f70	539601	311162	경기 성남
+창고43	f74	550257	304385	서울 강남구
+창고43	f80	555858	283363	서울 강서구
+창고43	f90	557910	289342	서울 마포구
+창고43	f93	550822	306292	서울 강남구
+창고43	f93	551827	293124	서울 영등포구
+창고43	f93	552072	292709	서울 영등포구
+창고43	f93	556580	298906	서울 중구
+창고43 교대점	f90	549430	301441	서울 서초구
+창고43 무교점	f90	556794	297903	서울 중구
+창고43 시청점	f80	556307	297462	서울 중구
+창고43 일산점	f90	565696	277119	경기 고양
+창고43 잠실점	f70	550836	310387	서울 송파구
+창고43 청담점	f80	552372	304201	서울 강남구
+창고43여의강변점	f90	553078	292496	서울 영등포구
+창고안리	f70	315764	512083	부산 수영구
+카페 BE	c50	400640	533501	경북 포항
+카페 벨에포크 café Belle Époque	c70	125410	256001	제주 서귀포
+카페21앤비어 Cafe21&beer	c70	124958	233364	제주 서귀포
+캉카스 백화점	m92	551215	304924	서울 강남구
+커피 Besco	c80	548510	278222	경기 부천
+타코벨 Taco Bell	f70	557053	297624	서울 종로구
+테디베어팜 Teddy Bear Farm	s70	620527	451562	강원 속초
+통의동 국빈관	f90	557660	297380	서울 종로구
+통의동 백송 터	s70	557796	297276	서울 종로구
+통의동단팥	f90	557792	297224	서울 종로구
+통의동보안여관 artspaceboan	s90	557940	297347	서울 종로구
+티비에이 Try better again	c80	321723	457969	경남 창원
+평심루	s62	566178	277875	경기 고양
+프라이데이 비어하우스 Fryday Beerhouse	f80	316199	516338	부산 해운대구
+한븟	f80	480117	310733	충남 천안
+합정동 원조 황소곱창	f80	555689	290912	서울 마포구
+해비치호텔 HAE BEACH HOTEL	h70	275592	365713	전남 여수
+화성 봉담 로컬푸드 직매장	m50	517516	293662	경기 화성
+화성로컬푸드 직매장	m70	519904	311164	경기 화성
+황소 갈비	f60	529882	304827	경기 수원
+황소 소머리국밥	f70	558735	320988	경기 남양주
+황소 한우양곱창	f70	559178	313252	경기 구리
+황소가한우곱창	f70	529745	306871	경기 용인
+황소갈비	f50	457153	471247	경북 안동
+황소갈비	f52	539805	265140	인천 연수구
+황소갈비	f70	526522	302953	경기 수원
+황소갈비	f70	549321	249179	인천 중구
+황소갈비	f80	552136	292499	서울 영등포구
+황소갈비	f92	539494	264851	인천 연수구
+황소걸음	m50	480021	463157	경북 영주
+황소게장	f90	273410	372022	전남 여수
+황소고집	f50	560901	313786	경기 구리
+황소고집	f70	464133	342290	충북 청주
+황소고집	f80	472917	338944	충북 청주
+황소고집	f80	534645	309257	경기 용인
+황소고집	f90	556853	298608	서울 중구
+황소고집	f92	533295	317243	경기 용인
+황소고집	f92	534073	317376	경기 용인
+황소고집돌곱창	f80	552813	272621	인천 계양구
+황소고집본점	f90	481941	314256	충남 천안
+황소곱당	f80	546110	289687	서울 금천구
+황소곱집	f80	511593	291213	경기 화성
+황소곱창	f50	294455	368791	전남 광양
+황소곱창	f50	435059	338950	대전 서구
+황소곱창	f50	545910	267278	인천 미추홀구
+황소곱창	f52	539506	265144	인천 연수구
+황소곱창	f55	552564	287543	서울 양천구
+황소곱창	f56	554243	295193	서울 마포구
+황소곱창	f60	149049	249512	제주 가시버
+황소곱창	f63	555274	285111	서울 강서구
+황소곱창	f75	525075	302368	경기 수원
+황소곱창	f75	548031	295013	서울 관악구
+황소곱창	f75	554167	306860	서울 광진구
+황소곱창	f77	556626	300384	서울 종로구
+황소곱창	f80	479119	310753	충남 아산
+황소곱창	f82	532055	310953	경기 용인
+황소곱창	f85	524653	305765	경기 수원
+황소곱창	f86	554606	304617	서울 성동구
+황소곱창	f96	555987	304074	서울 성동구
+황소곱창 곱돌이네	f80	564568	312680	경기 남양주
+황소곱창 삼성역맛집	f80	551205	305514	서울 강남구
+황소곱창구이	f50	555836	293510	서울 마포구
+황소곱창구이	f60	553871	272408	인천 계양구
+황소곱창구이	f72	552243	285204	서울 양천구
+황소곱창구이	f73	552387	288567	서울 양천구
+황소곱창구이	f90	520584	307322	경기 화성
+황소곱창구이동백점	f50	527721	315297	경기 용인
+황소곱창막장	f70	302166	278693	전남 나주
+황소곱창전문점	f50	555660	293347	서울 마포구
+황소곳간	f70	310147	503609	부산 중구
+황소곳간	f90	457888	457085	경북 안동
+황소꼼장어숯불구이	f60	483518	313274	충남 천안
+황소닭갈비	f80	585816	371944	강원 춘천
+황소돌곱창구이	f60	556498	267316	인천 서구
+황소돌곱창구이	f60	586548	375092	강원 춘천
+황소돌곱창구이	f80	530648	281556	경기 안산
+황소돌곱창부천점	f60	548640	278026	경기 부천
+황소돌양곱창	f62	410803	433305	경북 구미
+황소돌양곱창 본점	f70	411681	434193	경북 구미
+황소마을	f70	553395	299313	서울 용산구
+황소마을	f80	382581	472744	경북 경산
+황소막창	f6x	412859	433688	경북 구미
+황소막창	f72	556829	298065	서울 중구
+황소명품곰탕	f50	479217	286685	충남 아산
+황소미가	f50	553762	305535	서울 성동구
+황소부대찌개	f80	574025	309041	경기 의정부
+황소부추소곱창	f60	529644	299462	경기 수원
+황소서서갈비	f50	557739	292883	서울 서대문구
+황소숯불꼼장어	f50	535876	296767	경기 의왕
+황소숯불꼼장어	f72	530691	286539	경기 안산
+황소숯불꼼장어구이	f50	529310	287213	경기 안산
+황소숯불꼼장어구이	f60	483512	313268	충남 천안
+황소숯불닭갈비	f70	586214	373181	강원 춘천
+황소식당	f50	450893	430113	경북 예천
+황소식당	f60	523421	322010	경기 용인
+황소식당	f80	387193	459463	대구 중구
+황소식당 의정부가능점	m50	575057	303422	경기 의정부
+황소실비	f50	517113	499384	강원 태백
+황소실비	f50	576861	487873	강원 강릉
+황소실비식육식당	f90	522713	481936	강원 정선
+황소알곱창	f50	381784	310840	전북 전주
+황소알곱창	f90	313810	290634	광주 남구
+황소양곱창	f64	549473	303944	서울 강남구
+황소양곱창	f73	548622	303139	서울 서초구
+황소양곱창구이	f60	548595	281218	경기 부천
+황소양평해장국	f50	551529	341610	경기 양평
+황소제일곱창	f80	547115	269995	인천 부평구
+황소집	f72	499178	308948	경기 평택
+황소집	f72	556246	299332	서울 중구
+황소집	f72	557347	301896	서울 종로구
+황소해장국	f60	549536	398660	강원 횡성
+흑해	c80	554578	298527	서울 용산구

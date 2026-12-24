@@ -1,0 +1,5 @@
+Odaesan	s64	579815	454304
+Odaesan National Park	s72	579528	454305
+Odaesan National Park	s72	579806	454305
+Piro-bong	s70	579333	454223
+오대산 비로봉	s80	579446	454357

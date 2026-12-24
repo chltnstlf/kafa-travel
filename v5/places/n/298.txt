@@ -1,0 +1,137 @@
+Alpensia isbanecenter	s70	565371	468139	강원 평창
+Arirang Island Busan	h70	316179	516216	부산 해운대구
+Baengnokdam Lake, Jeju Island	s60	151550	252354	제주 서귀포
+Bamboo Forest, GeoJe Island	s70	296781	465043	경남 거제
+Base is Nice	f80	553989	294910	서울 마포구
+Berriberri Island	s70	519611	264722	경기 안산
+Brown Island	c50	523039	318619	경기 용인
+Cafe Isabel	c60	539817	291796	경기 안양
+Cafe The Islet, Jeju Shinwha World	c70	130711	231731	제주 서귀포
+Cafe island	c90	587874	369544	강원 춘천
+Café Island	c70	556081	296816	서울 중구
+Café Isolé 카페 이졸레	c50	549504	289384	서울 구로구
+Coffee Island	f50	393710	252770	전북 군산
+Gabit Island	s80	551170	299490	서울 서초구
+Gamja Island	f70	586547	372453	강원 춘천
+Gapa Island	s70	117444	227094	제주 서귀포
+Geoje Island Hotel	h70	289116	469607	경남 거제
+Gimpo Airport ~ Jeju Island	t60	150666	249356	제주 여수
+Goose Island Beer Company	f50	553956	299034	서울 용산구
+Goose Island Brewhouse	f90	549337	303216	서울 강남구
+Goose Island Pub	f70	552084	302374	서울 강남구
+Hamdoek Beach, Jeju Island	s80	154314	266920	제주 서귀포
+Hana Isan Restaurant -เฮือน ฮานา	f70	275515	245245	전남 영암
+Heuksando Island	s80	268431	144236	전남 신안
+Hotel Sweetmay, Jeju Island	h60	125254	250759	제주 서귀포
+I-style Cafe	c90	570927	268739	경기 파주
+ISMcafe 이즘카페-'이즈음'의 준말	c60	559227	303612	서울 성북구
+ISMcafe 이즘카페-'이즈음'의 준말	c70	551483	301598	서울 강남구
+Inland Island in Hadong	s70	340161	484986	경남 밀양
+Is Place 720	f70	462394	336203	충북 청주
+Isaac Toast	f50	386974	459702	대구 중구
+Isaac Toast	f70	151345	252699	제주 서귀포
+Isaac Toast	f70	279029	238557	전남 목포
+Isaac Toast	f70	311996	503922	부산 동구
+Isaac Toast	f70	517019	306593	경기 오산
+Isaac Toast	f70	537913	297501	경기 의왕
+Isaac Toast	f70	539945	292408	경기 안양
+Isaac Toast	f70	549571	302721	서울 서초구
+Isaac Toast	f70	551330	270244	인천 부평구
+Isaac Toast	f74	555267	292426	서울 마포구
+Isaac Toast	f75	556511	301354	서울 중구
+Isaac Toast	f76	556022	297631	서울 중구
+Isaac Toast	f76	556118	299820	서울 중구
+Isaac Toast	f76	556377	296446	서울 서대문구
+Isaac Toast	f76	557180	297616	서울 종로구
+Isaac Toast	f96	555870	294469	서울 마포구
+Isaac Toast	f96	557709	297221	서울 종로구
+Isaac Toast & Coffee	c80	557480	302083	서울 종로구
+Isaac Toast & Coffee	c90	555634	293542	서울 마포구
+Isaac Toast & Coffee	f72	556290	298548	서울 중구
+Isaac Toast & Coffee	f92	555936	298575	서울 중구
+Isaac's Toast & Coffee	f70	588336	373851	강원 춘천
+Isaacburger	f80	551475	302014	서울 강남구
+Isabu Dokdo Memorial Center	s70	544228	518734	강원 삼척
+Isam Savoy Hotel	h50	322119	458599	경남 창원
+Isan 3599 Thai 3599	f80	543090	313190	경기 성남
+Isigny Sainte-Mère	f50	550855	306003	서울 강남구
+Island 173	f80	555513	306932	서울 광진구
+Island Bites	f90	508057	305233	경기 평택
+Island Breeze	f90	499270	308701	경기 평택
+Island Castle 아일랜드 캐슬	h90	570687	305325	경기 의정부
+Island Factory	f80	151460	256400	제주
+Island Guesthouse	h90	124911	227399	제주 서귀포
+Island Kitchen	f70	124307	253825	제주 서귀포
+Island Project	m70	150445	251624	제주 서귀포
+Island Resom	h90	448889	233686	충남 태안
+Island Santa	h50	140275	286537	제주 서귀포
+Island Stone	f90	149885	252969	제주 성남
+Island Tree	h50	124394	233602	제주 서귀포
+Island Vintage Coffee	f70	552015	293926	서울 영등포구
+Isle	f70	558935	301035	서울 성북구
+Isle Jeju 아일 제주	c80	149954	252895	제주 성남
+Isola	f90	551153	299503	서울 서초구
+Isong-san	s50	481056	359695	충북 증평
+Isquare Mall, Gimhae, South Korea	m70	323076	488271	경남 김해
+Issac	f70	316514	287867	광주 서구
+Issac Toast	f50	557905	292356	서울 서대문구
+Issac Toast	f60	558141	298086	서울 종로구
+Issac Toast	f70	539552	293066	경기 안양
+Issac Toast	f80	549375	249196	인천 중구
+Issac 토스트	c60	315753	505695	부산 부산진구
+Istanbul	f70	310159	502586	부산 중구
+Istanbul Kebab	f70	556279	319268	경기 하남
+Istanbul Kebab	f80	555592	292418	서울 마포구
+Istanbul Kebab Turkish Restaurant	f80	496039	304508	경기 평택
+Jebudo Island	h70	517965	262212	경기 화성
+Jeju Island Hotel Prices	h70	151011	252200	제주 서귀포
+Jeju Island Park Southernland	s40	150599	253020	제주 서귀포
+Jindo Island South Korea	s80	255199	226891	
+Latte Is Horse 라떼 이즈 홀스	c70	525853	305798	경기 수원
+Love Is Art Atelier	s80	555656	292944	서울 마포구
+Marado Island	s80	112203	226934	제주 서귀포
+Mt Hallasan, Jeju Island	s80	138477	261906	제주
+Mt. Songaksan, Jeju Island	s70	124464	240575	제주 서귀포
+Mt.Namsan Photo Island	s60	554526	299805	서울 용산구
+Nami Island Snow Cafe	c90	580405	352567	경기 가평
+Nami Island the Steel Bakery	f70	580584	352573	경기 가평
+Nami Island, South Korea	s70	556227	306155	서울 동대문구
+PLAY Line Friends Isadong	m70	557440	298355	서울 종로구
+Pub Island	f70	553860	308662	서울 광진구
+Ramen is Life	f50	552830	312307	서울 강동구
+R콜	f70	557094	298927	서울 종로구
+Sandwich Islands	f70	557731	296896	서울 종로구
+Saturday Island	c60	128131	271449	제주 서귀포
+Scenery isu 시너리	c90	548413	297781	서울 서초구
+Seafood Island	f50	315854	517191	부산 해운대구
+Seoul Isu Coffee	c70	548716	298104	서울 서초구
+Sky Island Guest House In Nampo	h80	309985	503538	부산 중구
+THE ISLANDER	m70	151438	252709	제주 서귀포
+That Is Coffee	c90	536099	311300	경기 성남
+The Island Blue	h70	124588	256587	제주 서귀포
+The Island Marina	h80	145213	291470	제주 서귀포
+This Is Beer	f90	319749	522848	부산
+This Is 평양	f70	450395	327207	세종 연기
+This is	f40	577262	274634	경기 파주
+This is	f92	587333	374423	강원 춘천
+This is	f92	587776	373930	강원 춘천
+This is Hot	h42	151014	289313	제주
+This is Hot	h42	151304	289765	제주
+Wolmido Island, South Korea	s70	548085	247456	인천 중구
+das ist PROBAT	c70	554719	291785	서울 마포구
+isang	f80	285652	442516	경남 통영
+isang	f80	289893	446325	경남 통영
+islandvamy	f80	150547	254170	제주 서귀포
+ism	c72	559254	303590	서울 성북구
+issue 이슈모리 스시 전문 이자까야	f90	315280	505820	부산 부산진구
+k55 송탄부대찌개	f70	552080	292672	서울 영등포구
+saturday island	f70	153254	284422	제주
+Ŭisang-bong	s60	376583	405056	
+ครัวน้องฮัน ISAN Restaurant	f80	299427	270615	전남 나주
+갓식빵부천역점	f70	548491	278353	경기 부천
+남산 포토아일랜드 Namsan Photo Island	s70	555435	298540	서울 중구
+문화공간 섬자리 cultural space islandbed	s60	522622	263306	경기 안산
+섟 황리단길	f70	383331	520902	경북 경주
+이삭 토스트 isaac toast	f70	553383	290266	서울 영등포구
+이삭토스트 Isaac	f70	549246	292691	서울 관악구
+이수보드게임카페 Isu Board Game Cafe	c40	556890	297701	서울 중구

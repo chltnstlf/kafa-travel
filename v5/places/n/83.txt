@@ -1,0 +1,1135 @@
+1289 Bunker	s70	553424	299322	서울 용산구
+1986 Burger	f70	559209	305153	서울 동대문구
+1989 Burger Stand	f60	556044	292569	서울 마포구
+63 Buffet Pavilion	f70	551984	294009	서울 영등포구
+88 Butcher shop	m90	316847	504284	부산 부산진구
+8nrm Burger	f80	556637	292011	서울 마포구
+96 BUN'Z Travelers Lodge	h80	556475	300976	서울 중구
+9ounce Burger	f80	547720	295833	서울 관악구
+A Bunker	s70	555392	291701	서울 마포구
+A Butcher’s Shop	m70	496308	305859	경기 평택
+AT Business Hotel	h90	322433	467851	경남 창원
+Ace Burger	f70	557766	303068	서울 동대문구
+Airport Hotel Busan	h80	316567	495438	부산 강서구
+Alibaba Burger	f80	499061	308498	경기 평택
+Alliance Française de Busan	s80	319956	509327	부산 동래구
+Amas Vin Bubble tea	f80	309889	502979	부산 중구
+Amasvin Bubble Tea	c70	549633	303030	서울 강남구
+Ananti Hilton Busan	h90	319829	522843	부산
+Ananti at Busan Cove	h92	319762	522811	부산
+Ananti at Busan Cove Da MOIM	f90	319775	522848	부산
+Ananti at Busan Village	h90	319882	522227	부산 해운대구
+Angel-in-us Busan Deokcheon Branch	c50	320976	500745	부산 북구
+Annie & Gilbert Burger	f80	551360	310434	서울 송파구
+Aria Seafood Buffet & Convention	f50	309697	503050	부산 중구
+Arirang Island Busan	h70	316179	516216	부산 해운대구
+Art Busan 아트부산	s50	317774	511668	부산 해운대구
+Ashley- American Grill Buffet	f50	553038	287460	서울 양천구
+Asti Hotel Busan	h90	311617	504177	부산 동구
+Avani Central Busan Hotel	h90	314874	506528	부산 부산진구
+Aventree Hotel Busan	h90	309975	502955	부산 중구
+Awesome Burger	f60	316228	517962	부산 해운대구
+Awesome Burger	f90	384009	459458	대구 남구
+BAS BURGER	f70	556051	293778	서울 서대문구
+BAS BURGER	f72	550861	306670	서울 강남구
+BD Burger	f60	554104	305640	서울 성동구
+BEST burger	f70	385402	461034	대구 대구
+BLUPIN BUFFET RESTAURANT	f70	323963	465516	경남 창원
+BTS Bus Stop	s90	591226	481707	강원 강릉
+BUBBO 2	f70	576110	277499	경기 파주
+BUBBO 2	f80	572741	273615	경기 파주
+BUDDY	f82	563334	283386	경기 고양
+BUDDY	f82	565000	279999	경기 고양
+BUFFET G	f50	550900	306486	서울 강남구
+BUGER307	f90	564605	268186	경기 김포
+BULLS	f70	538651	312459	경기 성남
+BULLS B.B.Q	f70	588404	305047	경기 동두천
+BUN418	c70	563766	302625	서울 강북구
+BUNKER COMPANY	c70	549800	323156	경기 하남
+BUOY Samsong	f80	554726	304185	서울 성동구
+BURGER HUNTER	f70	551794	290349	서울 영등포구
+BURGERRY	f72	556609	296529	서울 서대문구
+BURNT SEOUL	c70	556876	299517	서울 종로구
+BUSAN X the SKY	s70	316007	516982	부산 해운대구
+BUTLER COFFEE	c70	552596	292799	서울 영등포구
+BUTTER	m73	551380	310339	서울 송파구
+BUTTER	m73	552526	292543	서울 영등포구
+BUTTER	m75	559287	301698	서울 성북구
+BUTTER & BEAN	c70	556485	301595	서울 중구
+BUTTERCUP BAKERY	f70	556746	298425	서울 중구
+BUZZ BAR	f80	574050	304925	경기 의정부
+Backyard Builder	c92	555145	304707	서울 성동구
+Backyard Builder Origin	c90	556373	305710	서울 동대문구
+Bad, But Nice	f60	548485	312313	서울 송파구
+Bamgasi Burger	f70	564403	267368	경기 김포
+Bareumi Sushi Buffet Dusan Branch	f90	382915	461750	대구 수성구
+Bas Burger	f52	552484	292745	서울 영등포구
+Bas Burger	f70	540052	310673	경기 성남
+Bas Burger	f70	552880	297002	서울 용산구
+Bas Burger	f70	554545	304631	서울 성동구
+Bas Burger	f72	549478	301547	서울 서초구
+Bas Burger	f72	556210	297417	서울 중구
+Bas Burger	f92	552980	291930	서울 영등포구
+Bas Burger	f92	556806	297969	서울 중구
+Bas Burger	f93	549966	303578	서울 강남구
+Be Butter	f70	431103	335186	대전 서구
+Beetle Bug Candy	f90	555585	292549	서울 마포구
+Bigslow Burger	f60	552074	303646	서울 강남구
+Billion Box Burger	f70	548546	314844	서울 송파구
+Bison Burger	f60	549985	292586	서울 동작구
+Bliss Burger & Cafe	c70	556009	299597	서울 중구
+Block Bus	c50	551270	309718	서울 송파구
+Blue Buko	c70	432995	343948	대전 동구
+Blue Butterfly	f70	551765	290527	서울 영등포구
+Bocado Butter	c70	554294	305559	서울 성동구
+Bollywood Busan	f90	315307	511706	부산 수영구
+Boo Burger	f70	313481	509725	부산 남구
+Boon The Burger	f60	550043	305998	서울 강남구
+Boon The Burger	f90	553581	312885	서울 강동구
+Boston Burger	f70	511720	291562	경기 화성
+Boston Burger	f70	589107	274003	경기 파주
+Bottle Bunker	m70	555573	297049	서울 중구
+Boucheron Busan Shinsegae Centum	s80	316776	512963	부산 해운대구
+Breeze Burger	f70	548530	299417	서울 서초구
+Brick Lane Burger	f72	556592	301760	서울 중구
+Brooklyn Burger Joint Dongbu Ichon	f90	552162	296726	서울 용산구
+Brooklyn The Burger Joint	f50	537024	310557	경기 성남
+Brooklyn The Burger Joint	f72	556887	297877	서울 중구
+Brooklyn The Burger Joint	f72	557136	297853	서울 종로구
+Brooklyn The Burger Joint	f82	552641	304456	서울 강남구
+Brooklyn The Burger Joint	f90	549606	299974	서울 서초구
+Brooklyn the Burger Joint	f92	551259	305557	서울 강남구
+Brooklyn the Burger Joint Yeouido	f90	552414	292482	서울 영등포구
+Brooks Burger 브룩스버거	f92	463729	348981	충북 청주
+Brooks Burger 브룩스버거	f92	464426	346169	충북 청주
+Buam-dong	s72	316154	504858	부산 부산진구
+Buam-dong	s72	317200	503313	부산 부산진구
+Buan-gun	s70	370000	266666	전북 부안
+Buan-myeon	s70	352385	264153	전북 부안
+Buathong 부아텅	f60	548911	301856	서울 서초구
+Bubbas	c90	383000	462537	대구 수성구
+Bubbas	f60	388302	459112	대구 북구
+Bubbas	f70	384233	521183	경북 경주
+Bubble Break	c90	552129	296749	서울 용산구
+Bubble Chemistry	f60	562681	330151	경기 남양주
+Bubble glass room	m50	535129	394503	강원 원주
+Bubble:e 버블이 울산대점	c60	353720	531699	울산 남구
+Bubu	f60	315585	502238	부산 부산진구
+Bubu	f60	556710	296462	서울 중구
+Bubu's Kitchen	f70	144308	288801	제주 서귀포
+Bubuk-myeon	s70	351530	471557	경남 밀양
+Buchae Culture Centre	m70	381567	315183	전북 전주
+Buchang-dong	s72	418856	307629	충남 논산
+Buchang-dong	s72	419806	307771	충남 논산
+Bucheon Hanok Village	s60	558333	298329	서울 종로구
+Bucheon Hotel	h50	550604	275713	경기 부천
+Bucheon Technopark Ssangyong 3rd	s70	552305	276752	경기 부천
+Bucheon, Seoul	s70	550502	274950	인천 원미구
+Bucheon, Sopoong CGV	m70	550403	275682	경기 부천
+Buchon Yukhoe	f80	557036	299993	서울 종로구
+Bucket 114	c60	302252	278792	전남 나주
+Bucket Bites	f70	538647	311455	경기 성남
+Buckhon Observatory	s80	558309	298274	서울 종로구
+Buda Myeonoak 부다면옥	f70	316343	516140	부산 해운대구
+Budaenam	f70	557880	298465	서울 종로구
+Budapest Inn	h80	120153	228130	제주 서귀포
+Buddha's Belly	f90	553437	298835	서울 용산구
+Buddha's Belly Famille Station	f90	550401	300661	서울 서초구
+Buddhist Temple, Bokjeong	s50	545355	313693	경기 성남
+Buddhist goods store	m70	551412	305812	서울 강남구
+Budding	f70	548745	292745	서울 관악구
+Buddybuddy	f60	552511	289764	서울 영등포구
+Budnamu Brewery	f90	574820	488436	강원 강릉
+Budnamujip	f70	550522	304180	서울 강남구
+Buena	f72	556446	295929	서울 서대문구
+Bueno Booth	f70	466615	349886	충북 청주
+Buenos Aires Wine & Steak	f70	550701	304691	서울 강남구
+Bueokerbyg	f80	573868	304918	경기 의정부
+Bufala	f70	543010	299058	경기 과천
+Buff Coffee Roasters 벞커피 로스터스	c80	548744	298611	서울 서초구
+Buffet Park	f90	565827	277328	경기 고양
+Bugaksan Mountain	s70	559187	298098	서울 종로구
+Bugeogukjip	f70	556772	297987	서울 중구
+Bugerry	f70	533442	393082	강원 원주
+Bugi-myeon	s72	474331	354716	충북 청주
+Bugi-myeon	s72	474981	354753	충북 청주
+Bugil-myeon	s60	245726	267899	전남 해남
+Bugok	s70	354441	449218	경남 창녕
+Bugok-dong	s70	531703	295213	경기 의왕
+Bugok-dong	s72	322137	509554	부산 금정구
+Bugok-dong	s72	324354	511387	부산 금정구
+Bugok-myeon	s70	341453	461632	
+Bugudang in Dangsan-dong	s70	553357	290603	서울 영등포구
+Buheung-dong	s70	539117	294494	경기 안양
+Buheungsan	s70	280611	244278	전남 목포
+Bui Vien	f70	387731	473220	대구 동구
+Builders Guild	s70	588384	369510	강원 춘천
+Bujebi	f70	315572	506417	부산 부산진구
+Bujeon Station	t80	316460	506000	부산 부산진구
+Bujeon-dong	s70	315152	505659	부산 부산진구
+Buk-myeon	s70	332799	460574	경남 창원
+Buk-myeon	s70	526923	443221	
+Buk-myeon	s70	553173	686881	경북 울릉
+Buk-myeon	s70	594867	348846	
+Buk-myeon	s70	616383	431490	
+Bukak Mountain	s70	560199	298081	서울 종로구
+Bukbang-myeon	s70	572278	383491	강원 홍천
+Bukbu-dong	s70	383348	475213	경북 경산
+Bukchang Chicken	f70	556349	297770	서울 중구
+Bukcheonsa Temple	s70	308196	505041	부산 영도구
+Bukchon Arts and Culture Museum	s80	558035	298487	서울 종로구
+Bukchon Café 357	c70	558258	298322	서울 종로구
+Bukchon Dodam	f70	557733	298531	서울 종로구
+Bukchon Dol Hareubang Park	s70	153908	268930	제주
+Bukchon Gama-sot Sundubu	f70	557299	298589	서울 종로구
+Bukchon Garden	f80	558122	298696	서울 종로구
+Bukchon Guesthouse	h80	557857	298567	서울 종로구
+Bukchon Handmade tofu	f70	556146	297912	서울 중구
+Bukchon Hanok Village, Seoul	s60	555460	296916	서울 중구
+Bukchon Heritage Studio	c70	558200	298525	서울 종로구
+Bukchon Kimchijae	f60	557782	298617	서울 종로구
+Bukchon Story Cafe	c80	558120	298530	서울 종로구
+Bukchon Traditional Crafts Center	s90	558243	298596	서울 종로구
+Bukchonae	h90	558250	298709	서울 종로구
+Bukdeok-san	s70	535473	363361	여주
+Bukha-myeon	s70	340345	286800	서울 성동구
+Bukhan River	s72	552667	331056	경기 남양주
+Bukhan River	s72	553297	331588	경기 양평
+Bukhang-dong	s70	280255	236845	전남 목포
+Bukhangang Railway Bridge	s70	555087	331677	경기 양평
+Bukhansan Manam's Square	s60	564380	300339	서울 강북구
+Bukhansan Mountain	s80	550257	304237	서울 강남구
+Bukhansan National Park	s40	561902	299696	서울 성북구
+Bukhansan National Park	s70	567500	298199	서울
+Bukjeong-dong	s70	357738	530782	울산 중구
+Bukjeonhyeon	s70	503111	339888	경기 안성
+Bukpa 북파	c60	319327	406657	경남 진주
+Bukpyeong-dong	s70	546880	511665	강원 동해
+Buksan-myeon	s70	595891	391202	
+Buksin-dong	s60	285138	442355	경남 통영
+Buku 부쿠	c70	559459	299136	서울 성북구
+Bula	f80	532125	310988	경기 용인
+Bulbap	f80	555883	294640	서울 마포구
+Bulgap-myeon	s70	320585	251135	영광
+Bulgogi House	f60	508089	305350	경기 평택
+Bulgoksan	s60	534611	313528	경기 성남
+Bulguksa Temple	s70	388911	521104	경북 경주
+Bulguksan	s70	580171	302165	경기 양주
+Bulgwang-dong	s62	562150	292792	서울 은평구
+Bulgwang-dong	s72	561448	293855	서울 은평구
+Bulkgusa Temple Museum	s70	378860	533320	경북 경주
+Bulkugsa	s70	378801	532171	경북 경주
+Bulkuk Temple-불국사 청운교백운교	s80	378868	533210	경북 경주
+Bulla	c92	557040	298711	서울 종로구
+Bullansyeo Bakery	f70	556646	296652	서울 종로구
+Bulls Coffee	c60	315837	506399	부산 부산진구
+Bultina Kkomak Jjamppong	f70	520133	307330	경기 화성
+Bumba	f60	139225	224094	제주
+Bumi Reyog Korea	f60	532877	279112	경기 안산
+Bumin-dong	s70	310159	501720	부산 중구
+Bummga	f40	554707	310360	서울 광진구
+Bumosan	s60	463423	340990	충북 청주
+Bumpin	f70	575482	489484	강원 강릉
+Bumpy Burger	f60	562457	307896	서울 노원구
+Bumz	f90	481773	315279	충남 천안
+Bun Cha Ra Boom	f42	549201	303181	서울 강남구
+Bun Cha Ra Boom	f72	539258	311208	경기 성남
+Bun Cha Ra Boom	f72	550036	302490	서울 서초구
+Bun Cha Ra Boom	f82	536738	310781	경기 성남
+Bun D	f7x	508046	305043	경기 평택
+Bun Patty Bun	f70	529786	360390	경기 여주
+Bun Patty Bun	f90	552619	292806	서울 영등포구
+Bun Patty Bun 번패티번	f90	539316	311215	경기 성남
+Bun&Coffee Rottibun	c50	404827	310225	전북 익산
+Bun-D 헬시 푸드	f60	496300	300932	경기 평택
+Bun99	f90	559902	305865	서울 동대문구
+BunGee21	f50	555911	292510	서울 마포구
+Bunbun	f70	520970	310304	경기 화성
+Buncha Lime	f60	555006	291835	서울 마포구
+Bundang Central Park	s80	537708	312380	경기 성남
+Bundang Mate Tourist Hotel	h80	538610	312153	경기 성남
+Bundang Regency Hotel	h80	538672	312415	경기 성남
+Bundang-dong	s60	536568	314323	경기 성남
+Bundo	c60	315212	506829	부산 부산진구
+Bungee	f80	553729	308274	서울 광진구
+Buning	f70	520446	306960	경기 화성
+Buning	f80	387085	460288	대구 중구
+Bunjiro	f70	553381	300217	서울 용산구
+Bunk Backpackers	h70	555487	292780	서울 마포구
+Bunk Guest House	h90	555492	292709	서울 마포구
+Bunk off	f90	542941	309502	경기 성남
+Bunker	f7x	315167	511678	부산 수영구
+Bunker Company	c70	552638	303123	서울 강남구
+Bunker House	c60	124040	251921	제주 서귀포
+Bunker Project	f80	552408	303676	서울 강남구
+Bunker de Lumières Jeju	s70	143985	289913	제주 서귀포
+Bunker695	f70	552241	305434	서울 강남구
+Bunny Coffee and Donut	c50	545069	270621	인천 남동구
+Bunpatty Bun	f70	559597	306142	서울 동대문구
+Bunsik Pumda	f70	526432	302966	경기 수원
+Buona Seosan	f60	477327	244487	충남 서산
+Buono Bakery House	c70	546489	312692	경기 성남
+Buono Buono Coffee	c90	539672	310996	경기 성남
+Buoying Khangtong Night Market	f70	310126	502572	부산 중구
+Bupyeong Jokbal	f90	309955	502732	부산 중구
+Bupyeong Market Station	t72	549828	272221	인천 부평구
+Bupyeong Market Station	t72	551204	274385	인천 원미구
+Bupyeong, Incheon	c62	550700	272199	인천 부평구
+Bupyeong-dong	m80	549358	271948	인천 부평구
+Bupyeong-dong	s70	309810	502456	부산 중구
+Bupyeongsamgeori Station	t80	547758	271021	인천 부평구
+Buraksan	s70	506805	307805	경기 평택
+Buram-dong	s70	322437	492287	경남 김해
+Buramsan	s7x	556610	310300	서울 광진구
+Buramsan Mountain	s70	566371	309525	서울 노원구
+Buramsan Tunnel	s70	567259	309840	서울 노원구
+Buramun	f90	548175	301450	서울 서초구
+Burberry	m80	318510	482969	경남 김해
+Bureun-myeon	s70	568400	248209	인천
+Burger & Pub	f70	581213	489837	강원 강릉
+Burger 1984	f60	555874	296586	서울 중구
+Burger 4.5	f90	554561	291641	서울 마포구
+Burger 7686	f50	548672	311921	서울 송파구
+Burger Addict	f80	481034	310506	충남 천안
+Burger B	f40	549830	301308	서울 서초구
+Burger B	f70	481003	310464	충남 천안
+Burger Bay	f70	328565	525576	부산
+Burger Box	f50	552535	304966	서울 강남구
+Burger Code	f70	332282	517635	부산 해운대구
+Burger Dive	f70	554602	304716	서울 성동구
+Burger Gee	f70	315351	506126	부산 부산진구
+Burger House	f80	398825	270799	전북 군산
+Burger Hunter	f50	524233	339944	경기 이천
+Burger Hunter	f70	544919	244797	인천 중구
+Burger Hunter	f70	556386	294099	서울 서대문구
+Burger In Newyork 부산역점	f70	311316	504076	부산 동구
+Burger King	f70	153682	266725	제주 서귀포
+Burger King	f70	333507	502824	경남 양산
+Burger King	f70	383567	459159	대구 남구
+Burger King	f70	435053	337753	대전 서구
+Burger King	f70	508395	303191	경기 평택
+Burger King	f70	548427	289617	서울 구로구
+Burger King	f70	548654	278303	경기 부천
+Burger King	f70	550330	304951	서울 강남구
+Burger King	f70	550551	305218	서울 강남구
+Burger King	f70	550641	310640	서울 송파구
+Burger King	f70	551322	310384	서울 송파구
+Burger King	f70	551344	310778	서울 송파구
+Burger King	f70	551362	304256	서울 강남구
+Burger King	f70	552530	287099	서울 양천구
+Burger King	f70	552774	287524	서울 양천구
+Burger King	f70	555454	314395	서울 강동구
+Burger King	f70	556366	297601	서울 중구
+Burger King	f70	557343	305273	서울 동대문구
+Burger King	f70	564500	303233	서울 도봉구
+Burger King	f70	564618	289333	경기 고양
+Burger King	f70	565355	284160	경기 고양
+Burger King	f70	565663	278921	경기 고양
+Burger King	f90	148696	248160	제주 서귀포
+Burger King	f90	318847	480557	경남 김해
+Burger King	f90	434984	338986	대전 서구
+Burger King	f90	483405	313318	충남 천안
+Burger King	f90	526709	296192	경기 수원
+Burger King	f90	541009	325952	경기 광주
+Burger King	f90	541094	312962	경기 성남
+Burger King	f90	544787	245263	인천 중구
+Burger King	f90	548242	290063	서울 구로구
+Burger King	f90	549885	302751	서울 강남구
+Burger King	f90	551639	273183	인천 부평구
+Burger King	f90	552068	285210	서울 양천구
+Burger King	f90	555447	297051	서울 중구
+Burger King	f90	555619	293928	서울 서대문구
+Burger King	f90	557250	298053	서울 종로구
+Burger King	f90	576472	277440	경기 파주
+Burger King	f90	583913	306229	경기 양주
+Burger Lab By Lotteria	f70	546789	243468	인천 중구
+Burger O'clock버거 오클락	f80	129073	228338	제주 서귀포
+Burger Shop Haeundae	f90	316423	515768	부산 해운대구
+Burger Shop Jeonpo	f90	315852	506315	부산 부산진구
+Burger Ton	f60	563925	306486	서울 노원구
+Burger Town	f70	551185	308704	서울 송파구
+Burger beer	f50	557456	297907	서울 종로구
+Burger de Joseon	f90	557552	297049	서울 종로구
+Burger in	f90	554364	297002	서울 용산구
+Burger lit	f70	312570	504406	부산 동구
+Burger307삼송점	f50	566221	288816	경기 고양
+Burgeraenpasta	f80	315524	514686	부산 해운대구
+Burgerdeosimpeul	f50	550333	276278	경기 부천
+Burgerelle Brgl	f70	554906	304369	서울 성동구
+Burgerhere.official	f70	566590	311798	경기 남양주
+Burgerman	f60	552315	290546	서울 영등포구
+Burgeroom 181	f90	539278	264323	인천 연수구
+Burgerry	f70	519995	311501	경기 화성
+Burgerry	f70	550867	303863	서울 강남구
+Burgerry	f72	555584	293626	서울 서대문구
+Burgiz	f92	434616	338845	대전 서구
+Burgiz, Galma	f70	435096	337275	대전 서구
+Burgundy	f70	528647	301309	경기 수원
+Burn Cigar Bar & Lounge	f90	553863	298792	서울 용산구
+Burnch cafe	c50	459290	329201	세종 청주
+Burning Playground	s60	317793	507848	부산 부산진구
+Burning Rib	f60	435270	337691	대전 서구
+Burnt	c80	481733	315575	충남 천안
+Burnt Umber	c90	571143	269321	경기 파주
+Buron-myeon	s70	520934	379156	원주
+BurritoDo	f70	556890	297701	서울 중구
+Burvana	f70	556005	292268	서울 마포구
+Buryang-myeon	s70	373558	284341	서울 중구
+Buryeonggol	s70	618192	305611	
+Busan 5th pier	s50	312655	505424	부산 동구
+Busan Amway Plaza	m80	311904	504313	부산 동구
+Busan Aquarium	s72	315947	516073	부산 해운대구
+Busan Asiad Main Stadium	s90	319009	505830	부산 동래구
+Busan Bada Sand	f70	315530	506396	부산 부산진구
+Busan Bada Sand	f70	316428	515777	부산 해운대구
+Busan Central Hotel	h90	318810	508137	부산 연제구
+Busan Children's Grand Park	s60	318463	504353	부산 부산진구
+Busan Chinatown	f70	311383	503841	부산 동구
+Busan Cinema Center	s90	317116	512734	부산 해운대구
+Busan Citizen Park, 송상현광장	s70	319076	507951	부산 연제구
+Busan Dock Port, Korea	s60	308173	500105	부산 사하구
+Busan Duty Free	m52	310050	503289	부산 중구
+Busan Duty Free	m72	311818	504977	부산 동구
+Busan Gwangandaegyo Bridge 부산 광안대교	s70	315451	512415	부산 수영구
+Busan Harbor Bridge	s73	310539	506457	부산 남구
+Busan Harbor Bridge	s73	310948	509220	부산 남구
+Busan Harbor Bridge	s83	310293	506239	부산 동구
+Busan International Airport	t72	317293	494613	부산 강서구
+Busan International Airport	t72	317945	493833	부산 강서구
+Busan Jib	f90	556317	298483	서울 중구
+Busan Jjok Jjok Galbi	f80	315572	505562	부산 부산진구
+Busan L'ete guesthouse	h70	315003	511199	부산 수영구
+Busan Lotte Hotel	h60	311454	504052	부산 동구
+Busan Lotte Tower	s70	309755	503730	부산 중구
+Busan Museum	s50	316203	509336	부산 수영구
+Busan Museum of Art Station	s70	316890	513889	부산 해운대구
+Busan Museum of Movies	s80	310153	503382	부산 중구
+Busan National Geopark of Korea	s70	305156	509013	부산 영도구
+Busan National Geopark of Korea	s70	310738	503692	부산 중구
+Busan National Gugak Center	s90	317133	505431	부산 부산진구
+Busan New Port	s73	307963	483439	경남 창원
+Busan New Port	t73	306745	481890	부산 강서구
+Busan New Port	t73	307814	481593	경남 창원
+Busan Old Port	s70	310315	509428	부산 남구
+Busan Port Authority	s70	310040	503761	부산 중구
+Busan Premium Outlets	m50	332357	523594	부산
+Busan Science Center	s80	311984	504368	부산 동구
+Busan Sikdang	f70	557388	298411	서울 종로구
+Busan Songdo Beach	s72	307404	501731	부산 서구
+Busan Starlight Sand	f70	312039	504453	부산 동구
+Busan Station View Hotel	h70	311334	504054	부산 동구
+Busan Tourist Hotel	h90	311523	504224	부산 동구
+Busan Tower	s70	310120	503238	부산 중구
+Busan Tower	s80	440527	493075	서울 수영구
+Busan station City Hotel	h80	312277	504420	부산 동구
+Busan 부산	s70	315502	511805	부산 수영구
+Busan, Haeundae Beach	s70	551686	303529	서울 강남구
+Busan-myeon	s60	272961	290891	전남 장흥
+BusanGalbi	f80	553483	299430	서울 용산구
+Busandang	f70	316023	515905	부산 해운대구
+Busanhangdaegyo Bridge	s80	310827	507821	부산 남구
+Busanhangdaegyo Bridge	s82	309460	504170	부산 중구
+Busanhangdaegyo Bridge	s82	309902	503654	부산 중구
+Busanjin Station	t72	312720	504763	부산 동구
+Busanjin Station	t72	312918	505050	부산 동구
+Busanjinjiseong	s90	313610	506100	부산 동구
+Buseok-myeon	s60	468447	240028	서산
+Buseoksa	s50	499840	468704	경북 영주
+Bushan	f40	384105	521474	경북 경주
+Business Design Hotel Luv	h90	539932	273608	인천 남동구
+Business Hotel Busan Station	h80	311244	503993	부산 동구
+Business Hotel Jewelry	h70	527082	310708	경기 용인
+BustermInor	f90	317819	456113	경남 창원
+But Alive	f60	540281	310815	경기 성남
+But a Moment	c52	349965	474822	경남 밀양
+But a Moment	c52	350319	473998	경남 밀양
+Buta	f6x	382111	309634	전북 전주
+Butanchu	f72	555670	293546	서울 서대문구
+Butcheli House	f90	553683	301279	서울 강남구
+Butcher's Burger	f70	315143	511684	부산 수영구
+Butcher's Cut	f90	539774	311337	경기 성남
+Butcher's Pier	f70	550878	305872	서울 강남구
+Butchers Cut	f90	556834	297787	서울 중구
+Butchers Cut	m90	550867	305856	서울 강남구
+Butchers Cut	m90	554582	301399	서울 성동구
+Butchers Table	f60	564500	289557	경기 고양
+Butcher’s Grill	f70	542152	298861	경기 과천
+Butelier Hannam	s70	553377	300776	서울 용산구
+Butler 와인바 & 칵테일바	f80	551960	302480	서울 강남구
+Butler’s Table 버틀러스 테이블	f80	553936	296929	서울 용산구
+Butler’s Table 버틀러스 테이블	f80	556890	297701	서울 중구
+Buto	f90	553808	300254	서울 용산구
+Butt	f72	528795	301549	경기 수원
+Butter	m62	151649	252590	제주 서귀포
+Butter	m75	554106	306596	서울 광진구
+Butter	m75	556168	298531	서울 중구
+Butter & Bagel	f70	535144	310580	경기 성남
+Butter & Brew	c70	400397	459524	경북 칠곡
+Butter & Shelter	c70	550233	309592	서울 송파구
+Butter & Shelter	c72	556424	292464	서울 마포구
+Butter & Shelter	f72	536890	310574	경기 성남
+Butter & Shelter	f72	539278	311200	경기 성남
+Butter & Shelter	f72	551916	302092	서울 강남구
+Butter & Shelter	f72	551932	305286	서울 강남구
+Butter & Shelter	f72	555877	293880	서울 마포구
+Butter Bakery	f90	556001	292401	서울 마포구
+Butter Ball	c70	586451	372782	강원 춘천
+Butter Book	c70	382014	313989	전북 전주
+Butter Book	f70	314591	511318	부산 수영구
+Butter Book 행궁점	f80	528384	300985	경기 수원
+Butter Coffee House	c70	552584	291805	서울 영등포구
+Butter Finger Pancake	f80	537217	310593	경기 성남
+Butter Room ,버터룸	f60	557605	302257	서울 종로구
+Butter Scotch	f70	556889	300119	서울 중구
+Butter Shop	m70	546617	238882	인천 중구
+Butter to butter 버터투버터	f70	545284	269868	인천 남동구
+Butter 버터	m90	551067	305875	서울 강남구
+ButterPan	f70	551991	302464	서울 강남구
+Butterfinger Pancakes	f70	549905	302559	서울 강남구
+Butterfinger Pancakes	f90	551179	309904	서울 송파구
+Butterful & Creamorous	f70	437525	338148	대전 유성구
+Butterful & Creamorous	f70	549145	302905	서울 서초구
+Butterful and Glamorous	f90	552697	303861	서울 강남구
+Butterhead	f70	549423	303517	서울 강남구
+Butterluv, 버터럽	c80	320623	512806	부산 부산진구
+Butty Room 버티룸	f70	567090	278307	경기 고양
+Butty Sandwich House	f70	554074	306020	서울 성동구
+Buvette	f90	552519	302884	서울 강남구
+Buwangsan	s70	560000	276360	경기 김포
+Buwon Myeonok	f70	555857	297769	서울 중구
+Buxara Uzbek Halal Restaurant	f80	432857	343429	대전 중구
+Buyeo-gun	s70	426257	285802	충남 부여
+Buyeong-gol	s70	621000	403110	강원 양구
+Buyungyo	s50	495053	352341	충북 음성
+Byang Burger	f70	138856	223018	제주
+CASA BUSANO	c70	310299	503200	부산 중구
+CASA BUSANO	c70	550680	310924	서울 송파구
+CELINE BUSAN SHINSEGAE CENTUM	s80	323019	515414	부산 해운대구
+CGV Bucheon Station	s90	548583	278104	경기 부천
+COFFEE BAY, Simgokdong, Bucheon	c50	548405	277634	경기 부천
+Cafe Bunhwang 카페 분황	c70	384134	523231	경북 경주
+Cafe Buono	f50	548696	289363	서울 구로구
+Cafe Buster	c70	574732	320425	경기 남양주
+Cafe La Bueno	f70	552111	289106	서울 영등포구
+Cafe Layered Bukchon	c90	557771	298593	서울 종로구
+Caffè Buono	c90	559195	303715	서울 성북구
+Casa Burrito	f80	508051	305036	경기 평택
+Casa Busano	c72	315055	511605	부산 수영구
+Casa Busano Haeundae	c70	316248	516018	부산 해운대구
+Casa Busano Terrace	c70	315512	512116	부산 수영구
+Casa Habano Busan	f90	316054	517080	부산 해운대구
+Celebrity Burger	f90	549862	305365	서울 강남구
+Chabaekdo Busan Haeundae Branch	c70	316141	516120	부산 해운대구
+Charlie's Burger	f70	536866	311218	경기 성남
+Cheongsapo Bunsik	f70	316063	519259	부산 해운대구
+Chubby Fingers Burger Diner	f80	542157	289031	경기 광명
+Citadines Connect Hari Busan	h80	306801	508376	부산 영도구
+Coco Bubble Tea	c80	550459	302412	서울 강남구
+Coco's Taco & Burger 1983	s80	554304	307098	서울 광진구
+Coffee Burnett	c70	547647	296359	서울 관악구
+Coffee Myungga Busan Nampo	c70	309933	502965	부산 중구
+Coffeefactory bupyeong	c80	547022	263410	인천 부평구
+Coffeefactory bupyeong	c80	549299	272545	인천 부평구
+Connect Busan Hotel	h90	310055	503747	부산 중구
+Crown Harbor Hotel Busan	h90	310756	503664	부산 중구
+Cry Cheese Burger	f52	548812	277940	경기 부천
+Cry Cheese Burger	f9x	548725	303194	서울 서초구
+Cry Cheese Burger Yeokgok	f90	548539	280601	경기 부천
+D7푸드시네마	f80	552947	296462	서울 용산구
+DDA BU ROASTERS & BAKERY	c70	273674	371928	전남 여수
+DURUMI BUNSIK KOREAN DINER	f70	555103	298785	서울 중구
+Dada Busan	f70	316158	516232	부산 해운대구
+Day Of Butler	c70	307650	501693	부산 서구
+Deep Burger	f90	558479	432534	강원 평창
+Delhi Curry Bucheon Station Branch	f50	548381	278409	경기 부천
+Diamond Bridge @ Busan	h70	315017	511564	부산 수영구
+Disco Burger	f70	563709	504426	강원 강릉
+Dokkaebi Bulgogi	f90	556769	300764	서울 중구
+Dolmen In Jeomgol Bugeon-Ri	s70	576600	242506	인천
+Doronggol Butcher Restaurant	f70	520591	277374	경기 화성
+Dosan Butchers	f70	552548	303884	서울 강남구
+Downtowner Burger	f70	549727	305465	서울 강남구
+E Butimmeori Yangsan Branch	m70	333740	502732	경남 양산
+El Bulli	f80	500780	327599	경기 안성
+Elder Burger	f90	554628	304301	서울 성동구
+Energy Burger Grill	f90	296791	348494	전남 순천
+Everything But The Hero	c90	554004	299342	서울 용산구
+Ewha Buddhist Temple	s70	557346	298280	서울 종로구
+Express Bus Terminal Station	t70	550636	300465	서울 서초구
+Fairfield by Marriott Busan	h90	316165	516483	부산 해운대구
+Fantastic Burger	f90	130849	277908	제주 서귀포
+Fault Burger	f70	520466	306915	경기 화성
+Fault Burger	f70	539573	311231	경기 성남
+Fault Burger	f70	564749	289699	경기 고양
+Favorite Burger	f80	549586	310480	서울 송파구
+Favorite Burger	f90	552489	312833	서울 강동구
+Fish Bucket	f80	554818	291459	서울 마포구
+Fisherman's Burger	f70	575606	488978	강원 강릉
+Frank Burger	f70	525186	349075	경기 이천
+Frank Burger	f70	536000	293053	경기 군포
+Frank Burger	f70	548005	289568	서울 구로구
+Frank Burger	f70	557555	302151	서울 종로구
+Frank Burger	f80	556281	292496	서울 마포구
+Frank Burger 대치점	f70	549817	305851	서울 강남구
+Freckle Burger	f70	528848	301588	경기 수원
+Freddy Burger	f70	549964	272243	인천 부평구
+Freedom Burger	f80	317793	519791	부산 해운대구
+Fresh Burger	f70	549752	298563	서울 서초구
+GLAM SAND BUSAN	c70	316113	519204	부산 해운대구
+GRANHAND. Bukchon	f90	558191	298407	서울 종로구
+GTS BURGER	f70	536893	272948	경기 시흥
+GTS Burger	f70	529365	305273	경기 수원
+GTS Burger	f70	549975	302930	서울 강남구
+GTS Burger	f70	554734	304020	서울 성동구
+Gallery Bundo	s80	385879	460592	대구 중구
+Gangwali Beach, Busan	s80	315300	511808	부산 수영구
+George’s burger	f90	556116	301297	서울 중구
+Giga Burgers	f70	548701	293971	서울 관악구
+Gilbert's Burger & Fries	f70	553441	298898	서울 용산구
+Gimhae Airport Busan Korea	t70	317043	494881	부산 강서구
+Global Inn Busan Nampodong Hotel	h70	309799	503339	부산 중구
+Gm Korea, Bupyeong, Incheon 21334	f70	551408	271553	인천 부평구
+Go Boat Busan	f70	315626	506010	부산 부산진구
+Goldrush BUSAN	f70	310496	503106	부산 중구
+Gordon Ramsay Burger	f90	551317	310159	서울 송파구
+Grand Josun Busan	h90	316004	516306	부산 해운대구
+Grand Table Buffet	f90	521261	482174	강원 정선
+Gravy Burger shop	f70	556194	292516	서울 마포구
+Greedy Mon Burger	f80	552531	291891	서울 영등포구
+Green mile coffee bukchon	f90	558237	298518	서울 종로구
+Gts Burger	f70	540096	310912	경기 성남
+Gwaneum Buddhist Bell	s70	596114	476846	강원 양양
+Gwangan Bridge, Busan	s80	309685	502959	부산 중구
+Gwangyang Bulgogi	f90	550915	305499	서울 강남구
+HBAF Almond Store Busan	f70	309848	503315	부산 중구
+HIDE on BUSH	h90	582456	362367	강원 춘천
+Hacco Burger	f70	326454	487205	경남 김해
+Haeundae Beach in Busan	s70	316022	516148	부산 해운대구
+Haeundae Beach, Busan, South Korea	s80	315575	514266	부산 해운대구
+Haeundae Business Hotel S	h80	316165	515697	부산 해운대구
+Haeundae Eonyang Bulgogi	f80	316199	516059	부산 해운대구
+Haeundai Beach Busan	s70	320835	506780	부산 동래구
+Hakata Bunko	f90	554890	292378	서울 마포구
+Hamduck Burger307	f60	154263	266708	제주 서귀포
+Hang Loose Burger	f70	386322	460867	대구 중구
+Hangang Burger	f70	553460	297502	서울 용산구
+Heaundae Beach, Busan	s70	316034	516187	부산 해운대구
+Heaven G Burger	f92	568668	352193	경기 가평
+Heaven G Burger	f92	569091	352152	경기 가평
+Heungdae Grand Hotel Busan, Korea	h60	318785	507975	부산 연제구
+Himnanda Burger	f70	521120	309965	경기 화성
+Hollys Coffee, Busan Gwangbok-dong	f70	309874	503246	부산 중구
+Hotel Busan, South Korea	h72	309224	504084	부산 중구
+Hotel Busan, South Korea	h72	311437	504050	부산 동구
+Hotel Gogi Buffet	f50	557304	301672	서울 종로구
+Hotel GonggamGonggan Busan station	h90	311077	503930	부산 동구
+Hotel Inter Burgo Daegu	h90	387445	465971	대구 동구
+Hotel the Hound, Busan Korea	h70	315501	505588	부산 부산진구
+Hotpizza & Burger	f82	591697	305632	경기 동두천
+Hotpizza & Burger	f92	590340	306100	경기 동두천
+Hueandae Beach Busan	s72	315896	515447	부산 해운대구
+Hueandae Beach Busan	s72	316876	513949	부산 해운대구
+Hungry Butcher Steak & Bar	f80	558882	300412	서울 종로구
+Hustle Bustle	f50	556890	297701	서울 중구
+Hwamyeong-dong, Busan, South Korea	s70	323475	501110	부산 북구
+Hyatt Place Busan Yeonsan	h90	318771	508074	부산 연제구
+ITF 태권도 busan	s70	318348	507049	부산 연제구
+Iksan Business Tourist Hotel	h50	393038	294978	전북 익산
+Inn The City Business Hotel	h70	551058	302339	서울 강남구
+Inside Burger	f80	316021	516660	부산 해운대구
+Inside Busan Hostel	h90	311342	503620	부산 동구
+Inter Burgo Hotel Annex Daegu	h60	386989	464828	대구 수성구
+International Market Busan, Korea	m70	309901	502944	부산 중구
+Jacoby Burger	f90	554178	298740	서울 용산구
+Jagalchi Buffet	f90	309696	502972	부산 중구
+Jangu Handmade Busan Fish Cake	f80	555943	297684	서울 중구
+Jeremy's Burger	f80	548558	303725	서울 서초구
+Jeremy's Burgers	f70	553558	289555	서울 영등포구
+John's Burger	f70	384506	456512	대구 남구
+Johnny Rockets Handcrafted Burger	f60	130586	231690	제주 서귀포
+Juicy Burger and Fries	f60	495943	304353	경기 평택
+Jung-Un Bulgigi House	f60	508024	305145	경기 평택
+K Square City Building	s70	556858	298017	서울 중구
+K-GuestHouse Premium Busan station	h70	516032	467188	서울 북구
+K-Guesthouse Busan Seomyeon 1	h90	315270	505856	부산 부산진구
+KTX Busan-Seoul	t80	387944	462878	대구 동구
+Kimchee Busan Downtown Guesthouse	h70	309704	503101	부산 중구
+Kimchee Busan Station Guesthouse	h90	311561	503846	부산 동구
+Kingkong Budaejjigae	f80	309848	503028	부산 중구
+Koko Butt	f70	557942	298388	서울 종로구
+Kyungdong Park Tower Building	s60	316048	505717	부산 부산진구
+LITTLE BUTLER	c70	532496	310816	경기 용인
+La Buona Cucina	f70	289518	469219	경남 거제
+La Buona Cucina	f70	532120	311066	경기 용인
+La Buona Cucina	f70	538196	315165	경기 성남
+La Bussola 라부솔라	f70	546829	313882	경기 성남
+Lazy Burger Club	f90	559252	296529	서울 종로구
+Lazy Burger Club 원흥	f90	564139	286348	경기 고양
+Le Bunmie	f70	499446	314859	경기 평택
+Le Bunmie	f70	549000	305514	서울 강남구
+Le Bunmie	f90	561863	307629	서울 중랑구
+Le Bunmie Main	f90	552052	297517	서울 용산구
+Le IDEA Hotel Busan Station	h90	311211	504005	부산 동구
+LetsRun Park Busan–Gyeongnam	s70	315501	487553	부산 강서구
+Lik burger	s80	383383	520937	경북 경주
+Lik burger	s80	384002	528886	경북 경주
+Lil Burger	f70	556688	298476	서울 종로구
+Limeated Burger	f70	557809	289584	서울 마포구
+Liquor Burger	f90	541249	267712	인천 연수구
+Little Butler	c90	557756	298595	서울 종로구
+Lotte Cinema Busan Myeongji	s80	309259	491126	부산 강서구
+Lotte Hotel Seoul Business Center	h60	556597	298195	서울 중구
+Love in Busan Guesthouse	h50	323102	508633	부산 금정구
+MAMA Buffet	f80	316694	513155	부산 해운대구
+MIGUK BURGER	f50	393897	456002	대구 북구
+MOS BURGER	f72	549357	306191	서울 강남구
+MOS BURGER	f72	550392	300391	서울 서초구
+MOS BURGER	f80	544716	244814	인천 중구
+MOS BURGER express	f70	551705	304054	서울 강남구
+MTD Burger House	f80	602343	472308	강원 양양
+Ma Bellie Prime Buffet	f90	539216	295959	경기 안양
+Macizo Army Base Stew Budaejigae	f70	554354	305559	서울 성동구
+Magpie and Tiger Bukchon	c70	557707	298399	서울 종로구
+Manbu Budae Jjigae	f70	316261	515989	부산 해운대구
+Mangisa Buddhist Temple	s70	510765	310107	경기 평택
+Marina Buffet	f80	293885	353367	전남 순천
+Mars Burger Co	f70	496011	304554	경기 평택
+Marushabu Hot Pot Buffet	f80	556310	296502	서울 중구
+Mass Burger	f80	525009	307376	경기 수원
+Meat and Bun Burger Shop	f70	536164	310530	경기 성남
+Meat and Bun Burger Shop	f90	550272	304730	서울 강남구
+Menu by Gordon Ramsay Busan	f70	316879	513001	부산 해운대구
+Miffy in Busan	m70	315957	517020	부산 해운대구
+Mintparadise Guesthouse Busan	h80	311312	503725	부산 동구
+Miteulang-Gogihaemul Buffet	f80	533159	279615	경기 안산
+Moana Burger	f70	578980	491494	강원 강릉
+Mobaksa Budae-jjigae	f70	551376	305978	서울 강남구
+Moca Busan	s80	310912	494268	부산 사하구
+Monks Butcher	m90	553545	299923	서울 용산구
+Moon Burger	f70	315839	518273	부산 해운대구
+Mos Burger	f70	553840	289414	서울 영등포구
+Mos Burger	f82	548257	299702	서울 서초구
+Mos Burger	f90	551650	310304	서울 송파구
+N Burger	f9x	555103	298821	서울 중구
+NC Bulkwang Center 엔씨백화점문화센터	s80	560959	292939	서울 은평구
+Nakwon Buffet	f60	573831	304314	경기 의정부
+Needs Burger	f70	556477	298949	서울 중구
+Nerdy Blue Burrow	c80	555971	303595	서울 성동구
+New York Burger	f60	550644	289088	서울 구로구
+New York Burger	f70	547883	311899	서울 송파구
+New York Burger	f70	554855	292069	서울 마포구
+NewMixCoffee Bukchon 뉴믹스커피 북촌	c70	557942	298699	서울 종로구
+Newcore Outlet Bucheon	m80	550449	275713	경기 부천
+Newyork Burger	f70	435834	337756	대전 서구
+Nice Burger	f80	539523	263131	인천 연수구
+No Brand Burger	f53	548505	303456	서울 서초구
+No Brand Burger	f70	472188	349560	충북 청주
+No Brand Burger	f70	534445	393116	강원 원주
+No Brand Burger	f70	535912	311970	경기 성남
+No Brand Burger	f70	539755	264949	인천 연수구
+No Brand Burger	f70	543678	269235	인천 미추홀구
+No Brand Burger	f70	547679	296500	서울 관악구
+No Brand Burger	f70	550722	288463	서울 구로구
+No Brand Burger	f70	550728	309100	서울 송파구
+No Brand Burger	f70	554545	305009	서울 성동구
+No Brand Burger	f70	556019	283041	서울 강서구
+No Brand Burger	f72	384452	458833	대구 남구
+No Brand Burger	f72	556636	299706	서울 중구
+No Brand Burger	f73	547861	304582	서울 강남구
+No Brand Burger	f73	550112	303709	서울 강남구
+No Brand Burger	f80	555443	292209	서울 마포구
+No Brand Burger 부산 광복점	f80	309842	503455	부산 중구
+No Mercy Burger	f70	553399	299252	서울 용산구
+Nobrand Burger	f70	451148	324831	세종 연기
+Nobrand Burger	f72	557167	298040	서울 종로구
+Nolboo Bossam Nolboo Budaejjigae	f90	556761	300758	서울 중구
+Nolboo Budaejjigae & Chulpangui	f90	550232	302647	서울 강남구
+North Terrace Building	c80	557684	299090	서울 종로구
+Northside Pizza Busan	f80	322879	509353	부산 금정구
+Now In Busan	s70	316438	505155	부산 부산진구
+Nắng 96 busan	f70	260068	273386	부산 남구
+OKNP Busan	s70	316013	516318	부산 해운대구
+ONE Bukchon House Cafe	c90	558151	298441	서울 종로구
+Oase Seafood Buffet-자갈치 시장	f50	309635	503001	부산 중구
+Oia Hotel Dadaepo, Busan	h90	305739	497274	부산 사하구
+Oily Burger	f83	387156	459890	대구 중구
+Oldie But Goodie	c80	125284	247340	제주 서귀포
+Ordinary But, Sunny Cupcake	f70	539538	310923	경기 성남
+Oryukdo, Busan	s80	310136	512273	부산 남구
+Out Chicken Bucheon Hyundai Branch	f80	550328	276360	경기 부천
+PIPIT BURGER	f70	554147	305573	서울 성동구
+PLAY BURGER	f70	439672	340484	대전 유성구
+Paradise Hotel Busan	h80	315854	515467	부산 해운대구
+Park Hyatt Busan	h90	315654	514188	부산 해운대구
+Pasta Buono	f50	353246	530892	울산 남구
+Pasta Buono	f50	386906	459495	대구 중구
+Pasta Buono	f50	436257	334982	대전 유성구
+Pasta Buono	f60	480570	462400	경북 영주
+Patty By Bun	f70	553672	308850	서울 광진구
+Peanut Butter Banana	c80	554672	305451	서울 성동구
+Pearl Business Hotel	h70	413546	441936	경북 구미
+Pho and Bunjja	f80	536924	310605	경기 성남
+Pink Butter	c70	557991	298126	서울 종로구
+Pink Butter Bakery & Cafe	f70	559396	294566	서울 서대문구
+Pizza & Burger Halal	f70	553197	299615	서울 용산구
+Pono Buono	f80	552304	303641	서울 강남구
+Popcorn Hostel Busan Station	h80	311937	504127	부산 동구
+Port of Busan	s72	310389	507890	부산 중구
+Port of Busan	s72	311241	505131	부산 중구
+R&T Craft Beer Burger	f70	566605	466460	강원 평창
+Rabbit Hole Burger Company	f90	554612	307652	서울 광진구
+Ramos Burger	f90	587180	370800	강원 춘천
+Red Button	c70	555619	293712	서울 서대문구
+Red Button	s70	539060	295279	경기 안양
+Regrub burger bar	f70	498301	393984	충북 충주
+Rivertown Burger	f90	551571	288681	서울 영등포구
+Roaster Burger	f70	536196	310615	경기 성남
+Rocky's Burger	f90	508047	305057	경기 평택
+Roll & Bun	f70	554363	305108	서울 성동구
+Rotti Bun	c70	496827	327409	경기 안성
+SAGE & BUTTER	f70	552394	303247	서울 강남구
+SEA LIFE Busan Aquarium	s90	315934	516100	부산 해운대구
+SMASH BURGER 738	f70	435498	336056	대전 유성구
+SMASH BURGER by burger beit	f70	435566	335903	대전 서구
+Sagyejol Korean Buffet	f70	585757	278216	경기 파주
+Sambong Butchers Korean Bbq	f70	552663	304113	서울 강남구
+Same Same but Different	c50	480640	315199	충남 천안
+Sancheong Sisters Hot Pot Buffet	f80	555766	294428	서울 마포구
+Sariwon Bulgogi	f80	552508	292557	서울 영등포구
+Se7en Patty Burger	f70	552492	303986	서울 강남구
+Seo Chon Buk Chon	f70	557825	297132	서울 종로구
+Seokguramgrot en Bulguksatempel	s70	376667	533334	경북 경주
+Seongsan Art Buffet	f50	322932	468323	경남 창원
+Shake Shack Bundang	f90	538479	312283	경기 성남
+Shelter Burger	f70	554847	286526	서울 양천구
+Silla university Sasang Busan	h70	316907	499954	부산 사상구
+Sinchon Burger	f70	555821	293471	서울 마포구
+Sinchon Korea HomeStyle Buffet	f70	555627	293760	서울 마포구
+Sixteen Burger Road	f70	550603	288261	서울 구로구
+Sky Hill Business Hotel	h80	149949	252322	제주 서귀포
+Small But Great	c50	547047	293449	서울 관악구
+Smash Cheese Burger	f70	550099	303439	서울 강남구
+Solaria Nishitetsu Hotel Busan	h90	315233	505810	부산 부산진구
+Somdari Handmade Burger	f70	612919	462225	강원 양양
+Somerset Central Bundang	h70	538654	312155	경기 성남
+Songdo Beach, Busan	s80	306139	502033	부산 서구
+Songtan Budae-jjigae	f70	556290	298555	서울 중구
+Sooyoungro, Busan Korea Selatan	h70	316872	511726	부산 수영구
+South Korea Gimhae,busan	s70	322611	480129	경남 김해
+Ssanta Burger&cafe 싼타버거&카페싼타	c70	537030	439300	강원 평창
+Stacker BurgerShop	f70	554649	297469	서울 용산구
+Standard Bun	f72	552500	296317	서울 용산구
+Stanford Inn Busan	h70	309796	502979	부산 중구
+Stereotype Of Busan	f70	315487	506466	부산 부산진구
+Sum Guesthouse Busan Nampo	h60	309880	503403	부산 중구
+Sun the Bud	f90	552615	304170	서울 강남구
+Sunday Burger Club	f90	552660	303677	서울 강남구
+Super Duper Burgers	f70	550345	302454	서울 서초구
+Super Duper Burgers	f70	551126	305868	서울 강남구
+Supermarket White Burger Stand	f80	139619	226359	제주
+Supermarket busan	c90	315246	498640	부산 사상구
+Surreal But Nice	f70	559459	301859	서울 성북구
+Surryhills busan	f80	317960	507600	부산 부산진구
+Sweet Buns	c80	554359	294770	서울 마포구
+T1 Basecamp Busan	f70	316102	516137	부산 해운대구
+TTiD BURGER	f70	396219	273589	전북 군산
+Taco de Burro	f70	552615	299754	서울 용산구
+Taejongsa Temple, Busan	s90	305612	508860	부산 영도구
+Teisty Burger	f90	554825	292069	서울 마포구
+Teisty Burger 잠실점	f70	550625	309914	서울 송파구
+The Barn Berlin Busan	c70	315679	517911	부산 해운대구
+The Buffet	f90	387429	465989	대구 동구
+The Buffet	f90	555429	311111	서울 광진구
+The Butchers	f50	386059	460638	대구 중구
+The East Busan	f60	319783	522398	부산 해운대구
+The Star Busan Premium Buffet	f50	320729	506920	부산 동래구
+The Top of Bukhansan Mt	s60	565842	297816	경기 고양
+Tj Burger & Pasta	f70	549972	311129	서울 송파구
+Toyoko Inn Busan Haeundae No.1	h80	316121	516602	부산 해운대구
+Toyoko Inn Busan Jungang Station	h90	310908	503666	부산 중구
+Train Burger	f70	550658	306059	서울 강남구
+Ttalbujane Bulbaek	f90	549869	302647	서울 강남구
+Tuesday Burger & Wing	f70	549399	303542	서울 강남구
+Urbanstay Busan Songdo Beach	h70	307714	501789	부산 서구
+Value Hotel Busan	h90	309394	503732	부산 중구
+Venture Business Hotel	h50	315066	284949	광주 서구
+Vesta Busan Guesthouse	h70	316753	511846	부산 수영구
+Victor's Burger	f90	545978	289699	서울 금천구
+Volscafe & buttertopbread제주도	m70	125327	244253	제주 서귀포
+WEK Busan	c90	315679	517916	부산 해운대구
+Wak Burger	f70	536311	310621	경기 성남
+Wak Burger	f70	551064	308547	서울 송파구
+Wak Burger	f70	555735	292670	서울 마포구
+Wak Burger	f70	559668	308730	서울 중랑구
+Wak Burger	f73	548506	301454	서울 서초구
+Wak Burger	f73	548822	298262	서울 서초구
+Wak Burger	f73	549332	301478	서울 서초구
+Way to India & Buffet	f80	288060	462099	경남 거제
+Way to India & Buffet	f80	289337	469115	경남 거제
+Welcome Burger 웰컴버거	f70	151485	252812	제주 서귀포
+Welcome Busan Guesthouse 웰컴부산	h80	311954	504160	부산 동구
+What A Butter l 왓어버터	m50	556411	292464	서울 마포구
+What The Burger	f70	311397	503999	부산 동구
+What The Burger	f70	548453	301292	서울 서초구
+What The Burger	f70	551791	291034	서울 영등포구
+Wild Buffalo	f70	552731	303915	서울 강남구
+William's Burger	f90	538493	311211	경기 성남
+Woo Tender Bundang	f80	536836	310547	경기 성남
+Woosung Butcher Shop	f70	310216	502596	부산 중구
+Yellow Burger	f70	554120	306595	서울 광진구
+Yenmat Seoul Bulgogi	f90	556095	298335	서울 중구
+Yeongung Butcher Shop & Restaurant	f70	521175	310310	경기 화성
+Yeouido 63 Building	s50	551929	293964	서울 영등포구
+Yeouido 63 Building	s50	555879	298639	서울 중구
+bunches	f80	383530	462046	대구 수성구
+bungeephysio.gumi	c80	413857	441752	경북 구미
+buning	f80	559507	313425	경기 구리
+bunker	m8x	563579	302298	서울 강북구
+buonobuonopangyo	c60	541043	313715	경기 성남
+burgerburger	f50	552902	289907	서울 영등포구
+burgerjump	f70	554519	304282	서울 성동구
+burgundy	f60	562714	285718	경기 고양
+buriburi	f70	618666	459100	강원 속초
+burmi	c70	386471	459648	대구 대구
+burningcoffee	c70	373314	359521	전북 장수
+busan jang motel	h80	309367	502303	부산 중구
+busan seomyeon hotel artwork	h70	315476	505680	부산 부산진구
+butter	m75	556401	298548	서울 중구
+butterglobe	f70	561838	304443	서울 성북구
+cafe Backyard Builder	c90	551483	301598	서울 강남구
+cafe bucketlist	c70	551604	288854	서울 영등포구
+cafe bula	c70	557026	298717	서울 종로구
+cafe bush 부쉬	c70	384235	521203	경북 경주
+doni burger	f60	151318	252446	제주 서귀포
+flex burger	f70	562730	307755	서울 노원구
+ibis Ambassador Busan Haeundae	h70	315992	515785	부산 해운대구
+instant burger	f80	149995	245666	제주
+no butter fry	f70	555571	285226	서울 강서구
+no.25 hotel busan	h70	315906	505947	부산 부산진구
+the burger bar	f80	581176	489867	강원 강릉
+ปูซานไทยฟู๊ดส์-Busan Thaifood	f70	317225	498327	부산 사상구
+北漢山bukhansan Park	s60	565547	294758	서울 은평구
+豚人 Butanchu	f92	555651	292667	서울 마포구
+가락공판장 식자재마트	m70	515153	312373	경기 화성
+강마루	f90	559988	282066	경기 고양
+강마을 어린이공원	s70	553297	290681	서울 영등포구
+강마을다람쥐 덕소점	f90	556883	322698	경기 남양주
+강마을다람쥐 팔당본점	f90	549278	328297	경기 여주
+강마을하늘펜션	h50	584129	353496	강원 춘천
+경상남도 합천 해인사	s70	379192	409666	경남 합천
+계마신 오돌집 K-BBQ Buldak Odol	f70	148633	249121	제주 청주
+고기 KING -Buffet Lẩu Nướng	f80	520533	307358	경기 화성
+고우헌 by Butler.Lee	h70	558221	298241	서울 종로구
+굽기	f70	558192	300461	서울 종로구
+기장명품대게 Premium Crab Busan	f70	324436	521578	부산
+넙빌레하우스	h70	126901	264846	제주 서귀포
+노브래드 바가 no brand burger	f70	386783	459382	대구 중구
+놀이똥산- Poopoo Land Busan	s80	315299	505952	부산 부산진구
+당찬연구소	f70	149090	259307	제주
+돌수산 돌횟집	f70	404646	536887	경북 포항
+동북 식자재마트	m80	561987	301853	서울 강북구
+동영재 by Butler.Lee	h70	558321	298760	서울 종로구
+동인동 찜갈비 왕갈비탕	f90	337694	515459	경남 양산
+동촌	f60	536074	315585	경기 성남
+동촌	f70	553377	314333	서울 강동구
+동촌	f70	554256	306499	서울 광진구
+동촌	f70	556735	290930	서울 마포구
+동촌	f80	563388	307241	서울 노원구
+동촌	f90	549502	314549	서울 송파구
+동촌 비즈니스 호텔	h70	388151	464991	대구 동구
+동촌 화로구이	f90	552071	297507	서울 용산구
+동촌돼지국밥	f40	384850	523197	경북 경주
+동촌돼지국밥	f70	385169	510555	경북 경주
+동촌물회	f70	316740	516952	부산 해운대구
+동촌분식	f70	388064	465234	대구 동구
+동촌샤브칼국수	f60	381688	475832	경북 경산
+동촌샤브칼국수	f70	552846	314319	서울 강동구
+동촌소머리국밥	f50	569850	242763	인천
+동촌숯불가든	f80	388285	464851	대구 동구
+동촌아쿠아수영장	s70	388207	465913	대구 동구
+동촌오리	c80	388017	465394	대구 동구
+동촌유원지	s86	388255	465060	대구 동구
+동촌파크광장 놀이공원	s90	387915	465368	대구 동구
+동촌한우소머리국밥	f80	556053	292445	서울 마포구
+동촌해맞이다리	s70	388518	464890	대구 동구
+랩 시리즈 갤러리아백화점 본점	m50	552208	303725	서울 강남구
+랩 시리즈 롯데백화점 부산점	m60	313257	506747	부산 남구
+랩 시리즈 롯데백화점 창원점	m80	319556	467074	경남 창원
+랩 시리즈 롯데백화점 평촌점	m80	537777	294553	경기 안양
+랩 시리즈 신세계 센텀시티점	m60	314801	511381	부산 수영구
+랩 시리즈 신세계 영등포점	m50	554549	284792	서울 강서구
+랩 시리즈 신세계 인천점	m50	545060	269904	인천 남동구
+랩 시리즈 현대백화점 미아점	m60	557761	303606	서울 동대문구
+랩 시리즈 현대백화점 본점	m50	552099	302164	서울 강남구
+랩 시리즈 현대백화점 신촌점	m50	559665	288156	서울 마포구
+랩 시리즈 현대백화점 킨텍스점	m80	562961	279828	경기 고양
+룡천 왕갈비탕	f60	149766	251698	제주 서귀포
+마루막창 대구 동촌점	f70	388137	465209	대구 동구
+메밀왕국수&왕갈비	f70	559792	287590	서울 덕양구
+명호돗갈비	f90	123730	236238	제주 서귀포
+명호돗갈비 공항점	f80	150324	246352	제주 여수
+명호마농갈비	f90	124626	242930	제주 서귀포
+명호마농갈비 본점	f90	148859	249493	제주 청주
+명호야	f70	555868	292205	서울 마포구
+묵골무공해쌈밥	f80	548410	312556	서울 송파구
+버거플리 Burgerply	f60	525859	301598	경기 수원
+버들 플라워 Buddle Flowers	m80	428559	457626	서울 용산구
+버디맨즈헤어 Buddy men's hair	s70	555198	291465	서울 마포구
+버터넛 Butternut	c70	150090	253284	제주 서귀포
+버터모드,butter mode	f80	355565	531976	울산 중구
+버터앤베이글 butter&bagel	f70	539093	308273	경기 성남
+버터앤솔트 Butter and Salt	f80	565650	306448	서울 노원구
+버터팟 butterpot	c60	559532	271794	인천 서구
+버터플라이 butterfly	c50	532828	398841	강원 원주
+버튼플레이 Buttonplay	c80	565313	307089	서울 노원구
+범뮤다 Bummuda	f90	152449	286134	제주
+별벗	c50	524845	307439	경기 수원
+보틀벙커 Bottle Bunker	m90	551187	309602	서울 송파구
+본죽 합천점	f70	356701	416097	경남 합천
+봉래축산 Bongrae Butchery	f90	555538	296764	서울 중구
+부산 자갈치시장 Oase Seafood Buffet	f90	309659	503024	부산 중구
+부아로이 Bualoy	f50	318183	507446	부산 연제구
+부천 삼정동, Bucheon	m70	551853	276790	경기 부천
+북어국	f74	554941	291494	서울 마포구
+북어마당	f80	498761	391915	충북 충주
+북어마을	f60	318635	406478	경남 진주
+북어마을	f70	330085	397053	경남 산청
+북어만	f70	557068	297973	서울 종로구
+북어찜전문점	f60	446459	328121	세종 연기
+북어탕	f62	562165	281961	경기 고양
+북창동 북어국집	f80	556320	297730	서울 중구
+북한산 국립공원 Bukhansan National Park	s60	568878	302694	서울 도봉구
+북한산 제빵소 Bukhansan Atelier	c70	563928	294001	서울 은평구
+불불불불 bulbulbulbul	f70	315667	512243	부산 수영구
+비뵈르 buveur	f70	543123	313218	경기 성남
+빛의 벙커 Bunker des Lumières	s90	377735	319257	경기 고양
+산마르코 남포점 Sanmarco Nampo #busan	f50	309899	503204	부산 중구
+산속호수마을 동촌리	h50	612487	379047	
+상도 정마루	f60	550242	294798	서울 동작구
+샵모텔	h80	412388	434699	경북 구미
+서산버거 Seosan Burger	f60	477571	244370	충남 서산
+세계로 식자재 마트	m60	544361	265435	인천 미추홀구
+세계로 식자재마트	m60	565119	262410	경기 김포
+소문난 왕갈비	f70	555631	281387	서울 강서구
+송정 가연장 미역국정찬 부산본점 Busan GYJ	f90	318102	519947	부산 해운대구
+수원 왕갈비 통닭	f72	525960	304472	경기 수원
+숙성도 부산광안리점 suksungdo busan	f90	315639	512515	부산 수영구
+스탠포드호텔부산 Stanford Hotel Busan	h90	309792	502994	부산 중구
+식자재 유통센터	m72	559085	301401	서울 성북구
+식자재마트	m72	545355	263609	인천 미추홀구
+식자재왕 도매마트	m60	552630	283624	서울 양천구
+식자재왕도매마트	m70	527313	294235	경기 수원
+식자재왕도매마트	m70	554928	290895	서울 마포구
+식자재유통센터	m72	556573	302155	서울 중구
+애슐리 대구 동촌 홈플러스점	f80	388607	465566	대구 동구
+양도깨비	f50	563519	302837	서울 강북구
+양도령숯불민물장어	f80	554156	314113	서울 강동구
+양도마을	s50	560631	272585	경기 김포
+에이스 식자재 마트	m70	537836	278474	경기 시흥
+여수 Busam Room&soju	f60	275886	366645	전남 여수
+영화 창의도시 부산 Busan City of Film	s70	317132	512708	부산 해운대구
+오이뮤 북촌 OIMU bukchon	m80	557886	298308	서울 종로구
+와촌식육식당 동촌유원지점	f70	387957	465409	대구 동구
+왕갈	f40	358104	536239	울산 북구
+왕갈비. 앤 된장	f70	556096	303498	서울 성동구
+왕갈비식당	f50	547020	293858	서울 관악구
+왕갈비탕	f70	554827	308859	서울 광진구
+왕골남서문 장작불곰탕 왕갈비탕	f50	519641	298273	경기 화성
+왕도매 식자재마트	m50	521252	305386	경기 화성
+왕도매 식자재마트	m70	548884	275552	경기 부천
+용짜장	f70	533185	312003	경기 용인
+용짜장	f70	548268	303612	서울 서초구
+육더쿠	f70	554470	267487	인천 서구
+인싸 분식 Inssa Bunsik	f70	315406	506016	부산 부산진구
+자이온 Espresso & Burger	c90	555138	286598	서울 강서구
+장보고 식자재마트	m52	384714	453620	대구 달서구
+전남대후문 BURN	f70	316672	291256	광주 북구
+정가네 큰집 왕갈비탕	f70	539007	299197	경기 의왕
+정마담식당	f72	424727	430427	경북 구미
+정마루 호박꽃	f70	522998	330146	경기 용인
+정마루호박꽃	f70	590281	321559	경기 포천
+정마트	m50	361440	328430	전북 임실
+정이가 식자재마트	m70	565401	268285	경기 김포
+제주 넙빌레 게스트하우스	h50	127094	264790	제주 서귀포
+제주도 Cafe Burano	c70	150840	247071	제주 여수
+제트버거-Z burger	f50	539305	264555	인천 연수구
+족스바	f72	385379	462440	대구 수성구
+족스바	f72	387030	459100	대구 중구
+중앙 식자재 마트	m70	547042	293478	서울 관악구
+진로 식자재 마트	m70	539619	264619	인천 연수구
+진미막국수 왕갈비탕	f80	518562	446748	강원 영월
+참다랑어 막주는 집	f70	529739	310941	경기 용인
+참다랑어 막주는집 서판교점	m70	538927	309386	경기 성남
+촘촘 동촌유원지점	f50	388119	465128	대구 동구
+카페 분나 Bunna	c70	574942	488973	강원 강릉
+커피베이 합천점	c70	356405	415849	경남 합천
+커피스미스 동촌유원지점	c80	388012	465446	대구 동구
+클래식고택 북촌 Classic Gotaek Bukchon	h70	558037	298567	서울 종로구
+펍 홀릭	f60	550972	302315	서울 강남구
+하나로마트 식자재마트	f80	568335	274883	경기 고양
+합천 감암산	s60	350272	443447	경남 창녕
+합천 남산제일봉	s70	386667	457181	대구 서구
+합천 대부 건강원	m70	334090	397080	경남 합천
+합천 돼지국밥	f70	354362	534498	울산 남구
+합천 에취글램핑	h80	350855	401492	경남 합천
+합천 오도산 정상	s70	383256	473002	경북 경산
+합천 일류 돼지국밥	f80	319969	507761	부산 연제구
+합천 추모 공원 장례식장	f50	356588	414513	경남 합천
+합천가람관광농원	h70	358730	405732	경남 합천
+합천공설운동장	s60	356254	415217	경남 합천
+합천국밥집	f90	311170	511121	부산 남구
+합천군 봉산면	s70	362734	404459	경남 합천
+합천군민체육공원 운동장	s80	355894	415562	경남 합천
+합천대가보쌈	f60	353730	532391	울산 남구
+합천돼지국밥	f52	311441	509521	부산 남구
+합천돼지국밥	f52	312973	510168	부산 남구
+합천돼지국밥	f60	383931	455694	대구 달서구
+합천돼지국밥	f70	321813	510371	부산 금정구
+합천돼지국밥	f70	557199	298781	서울 종로구
+합천돼지국밥	f80	323419	521777	부산
+합천돼지국밥 해운대본점	f70	316204	515691	부산 해운대구
+합천막창&삼겹살	f70	387007	454878	대구 서구
+합천명품돼지	f50	356799	415765	경남 합천
+합천문화예술촌	s60	353764	410108	경남 합천
+합천박물관	s72	356570	428648	경남 합천
+합천박물관	s72	357593	428223	경남 합천
+합천삼가명품한우	f60	341257	411919	경남 합천
+합천삼가한우라예	f80	307112	408016	경남 사천
+합천삼가한우식육식당	f60	322476	469865	경남 창원
+합천소리길오토캠핑장	h60	377472	412760	경남 합천
+합천숯불식당	f50	382818	456033	대구 달서구
+합천시네마	s80	356758	415768	경남 합천
+합천시장	s80	356860	416067	경남 합천
+합천식당	f70	314781	499566	부산 사상구
+합천식당	f70	321144	503779	부산 북구
+합천신소양체육공원	s60	357935	416975	경남 합천
+합천영상테마파크	s90	354885	407093	경남 합천
+합천영양탕	f60	356549	416222	경남 합천
+합천워터월드	s60	352541	401833	경남 합천
+합천일류돼지국밥	f70	322044	468101	경남 창원
+합천일류돼지국밥	f90	316221	498011	부산 사상구
+합천일해공원	s70	356123	415530	경남 합천
+합천종합야영수련원	h50	372774	419418	
+합천집	f50	324418	505526	부산 금정구
+합천하남양떡메마을	m60	352838	424443	
+합천하남양떡메마을	m60	356660	416599	경남 합천
+합천한의학박물관	s60	356660	416599	경남 합천
+합천할매가마솥국밥	f70	324612	467071	경남 창원
+합천할매가마솥국밥 진동점	f80	312348	448719	경남 창원
+합천할매손칼국수	f60	386931	458012	대구 중구
+합천할매집밥	f70	325112	467098	경남 창원
+합천해피캠핑장	h60	353420	400039	경남 합천
+합천향교	f50	370569	416747	경남 합천
+합천호 레저파크 물놀이장	s60	353417	404466	
+합천호 스마일 펜션	h80	352442	401576	경남 합천
+합천호관광농원	h62	352623	402438	경남 합천
+합천호관광농원	h62	353415	403791	
+합천호무지개민박	h50	351410	401621	경남 합천
+합천호수	s70	361676	403266	경남 합천
+합천황토한우흑돼지	f70	318367	456316	경남 창원
+형돈	f90	148935	253296	제주 성남
+홍대수제버거 스페이스원 버거 Space One Burger	f70	555275	292298	서울 마포구
+황금 식자재마트	m70	153987	267075	제주 서귀포
+황금륭 BURGER	f70	132571	260094	제주 서귀포
+흥부골 숯불돼지 왕갈비	f70	552029	290466	서울 영등포구
+흥부골 숯불돼지 왕갈비	f72	558229	308843	서울 중랑구

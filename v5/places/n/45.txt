@@ -1,0 +1,909 @@
+12 Angelo	f80	534795	392719	강원 원주
+1404 Cafe and Dessert	c50	319197	407908	경남 진주
+5•18 민주화운동 기록관	s70	314917	291642	광주 동구
+66th Cafe and Restaurant	c90	414892	430930	경북 구미
+987 Pizza and Beer	f90	383688	521143	경북 경주
+A-NA Hotel	h60	550116	304053	서울 강남구
+A.N.Other	c72	551287	302165	서울 강남구
+A.N.other	c72	551624	303741	서울 강남구
+A.nook Bakers	c90	385634	462681	대구 수성구
+ANA Live Cafe	c50	542866	353804	경기 양평
+ANARKH	c70	572852	311378	경기 의정부
+ANB Coffee	c50	395985	271887	전북 군산
+AND	c79	553538	300096	서울 용산구
+AND HAVEN	f72	552742	302751	서울 강남구
+AND YOU	f70	563205	335930	경기 양평
+AND.here CAFE	c50	558224	300414	서울 종로구
+ANDWICH	f76	556479	301382	서울 중구
+ANDY N SAM	f80	556618	293175	서울 서대문구
+ANGELINUS	c70	541657	288502	경기 광명
+ANLE Coffee	c90	550968	305992	서울 강남구
+ANNA HOUSE Pension	h50	583150	351000	경기 가평
+ANNAC	c70	476371	297478	충남 아산
+ANNIE'S COFFEE	c70	539433	296471	경기 안양
+ANNIE’s	f90	571301	269351	경기 파주
+ANNÉE	f82	380400	312380	전북 전주
+ANNÉE	f82	382190	314899	전북 전주
+ANOV PIZZA	f90	553372	299241	서울 용산구
+ANSOR	f70	436182	334946	대전 유성구
+Accom Coffee and Tea Company	c90	519884	307737	경기 화성
+Al,thing and kitchen	f90	554643	291854	서울 마포구
+Amby's Filipino Restaurant and Pub	f90	311536	503913	부산 동구
+An'gamŏn-gol	s70	429351	362357	충북 옥천
+An's Bakery	f50	551630	290717	서울 영등포구
+An's Bakery	f90	539162	264494	인천 연수구
+An-san	s70	358130	364562	
+An-san	s70	365951	426920	
+An-san	s70	371858	473434	청도
+An-san	s70	433462	414309	경북 상주
+An-san	s70	445599	366836	
+An-san	s70	449622	375536	서울 강남구
+An-san	s70	510970	238580	인천
+An-san	s70	520167	319666	경기 용인
+An-san	s70	527917	321194	경기 용인
+An-san	s70	540472	366666	경기 여주
+AnA HAUS	f50	554942	291927	서울 마포구
+Anabacoffee	c80	386579	460819	대구 중구
+Anabolic cafe	c50	559187	294192	서울 서대문구
+Analog Cafe	c90	549496	272321	인천 부평구
+Ananti Cove Front Desk	h70	319777	522864	부산
+Ananti Hilton Busan	h90	319829	522843	부산
+Ananti Penthouse Seoul	h90	562491	348036	경기 가평
+Ananti Town	m70	319699	522833	부산
+Ananti at Busan Cove	h92	319762	522811	부산
+Ananti at Busan Cove Da MOIM	f90	319775	522848	부산
+Ananti at Busan Village	h90	319882	522227	부산 해운대구
+Ananti at Gangnam	h80	551748	302949	서울 강남구
+Anavrin	f70	310180	503002	부산 중구
+Ancalls Archive	m70	549267	304181	서울 강남구
+Ancheon-myeon	s70	391195	355399	
+Anchor Coffee	c80	621885	459312	강원 속초
+Anchorcoffee ToGo	c70	387126	460033	대구 중구
+Anchovy Hotel	h80	284286	443147	경남 통영
+Ancien Chocolaterie	f90	557752	298667	서울 종로구
+Ancient Tombs in Noseo-ri	s70	384061	520875	경북 경주
+Anc승무원학원 홍대본원	s50	555719	292374	서울 마포구
+And Coffee	c7x	316229	516509	부산 해운대구
+And Haven	f82	551855	305585	서울 강남구
+And 유 Café	c90	140468	225409	제주
+And-Ing	f72	556130	299611	서울 중구
+Andam Seoul Eunpyeong	h70	563598	291809	서울 은평구
+Andand	c70	555874	291530	서울 마포구
+Andante	c70	148003	247749	제주 서귀포
+Andante	f60	305405	497134	부산 사하구
+Andante Cafe	c50	544985	407622	강원 횡성
+Andaz Seoul Gangnam	h92	552547	302883	서울 강남구
+Andeok-myeon	s70	431812	496726	
+Andeok-myeon	s72	128885	234673	제주 서귀포
+Andeok-myeon	s72	129507	233202	제주 서귀포
+Anderson Bagels	f70	536086	310655	경기 성남
+Anderson C	c70	553605	299925	서울 용산구
+Andersson Bell	m80	552835	303986	서울 강남구
+Anderwon C Quad	c70	554454	305387	서울 성동구
+Andhour	c60	547885	263313	인천 중구
+Andish	f70	539340	311017	경기 성남
+Andong Dam	s70	458472	477389	경북 안동
+Andong Galbi	f70	552245	302631	서울 강남구
+Andong Punggyeong Guesthouse	h70	457843	468046	경북 안동
+Andong-si	s73	455917	472889	경북 안동
+Andong-si	s73	456246	470113	경북 안동
+Andong-si	s73	456667	471667	경북 안동
+Andongjang	f90	556649	299200	서울 중구
+Andrew	c90	550453	277722	경기 부천
+Andy's Bistro	f80	534399	392973	강원 원주
+Andys Coffee	c70	555642	292667	서울 마포구
+Angel In Us	c70	537562	300853	경기 의왕
+Angel In Us Coffee	c70	591626	428796	강원 인제
+Angel In Us Coffee Heukseok	c80	317894	280765	광주 광산구
+Angel in-us Coffee	c70	530228	286462	경기 안산
+Angel-In-Us Coffee	c70	313917	292567	광주 동구
+Angel-In-Us Coffee	c70	319171	521323	부산 해운대구
+Angel-In-Us Coffee	c70	550403	305241	서울 강남구
+Angel-in us Coffee	c70	309867	502723	부산 중구
+Angel-in-Us	c52	395905	297536	전북 익산
+Angel-in-Us	c82	395718	298045	전북 익산
+Angel-in-us	c50	368452	391030	경남 거창
+Angel-in-us	c52	394625	268547	전북 군산
+Angel-in-us	c52	539908	294170	경기 안양
+Angel-in-us	c52	563777	302506	서울 강북구
+Angel-in-us	c60	280665	242748	전남 목포
+Angel-in-us	c60	553870	273711	인천 계양구
+Angel-in-us	c70	434454	260252	충남 보령
+Angel-in-us	c70	478141	245943	충남 서산
+Angel-in-us	c77	556467	298192	서울 중구
+Angel-in-us	c80	355808	525936	울산 남구
+Angel-in-us	c80	565474	277082	경기 고양
+Angel-in-us	c82	295295	351847	전남 순천
+Angel-in-us	c82	561338	303093	서울 강북구
+Angel-in-us	c83	322342	468365	경남 창원
+Angel-in-us Busan Deokcheon Branch	c50	320976	500745	부산 북구
+Angel-in-us Coffee	c40	396707	271648	전북 군산
+Angel-in-us Coffee	c40	457075	311251	충남 공주
+Angel-in-us Coffee	c50	289401	469335	경남 거제
+Angel-in-us Coffee	c50	296050	352064	전남 순천
+Angel-in-us Coffee	c50	311523	504224	부산 동구
+Angel-in-us Coffee	c50	313040	285889	광주 서구
+Angel-in-us Coffee	c50	324549	490435	경남 김해
+Angel-in-us Coffee	c50	404846	310458	전북 익산
+Angel-in-us Coffee	c50	450443	327042	세종 연기
+Angel-in-us Coffee	c50	524320	340112	경기 이천
+Angel-in-us Coffee	c50	526627	300017	경기 수원
+Angel-in-us Coffee	c50	549009	290778	서울 구로구
+Angel-in-us Coffee	c50	557147	297638	서울 종로구
+Angel-in-us Coffee	c50	557365	297419	서울 종로구
+Angel-in-us Coffee	c60	321901	284221	광주 광산구
+Angel-in-us Coffee	c60	523688	275681	경기 화성
+Angel-in-us Coffee	c60	563394	283080	경기 고양
+Angel-in-us Coffee	c60	564546	468203	강원 평창
+Angel-in-us Coffee	c70	275707	366370	전남 여수
+Angel-in-us Coffee	c70	293118	369796	전남 광양
+Angel-in-us Coffee	c70	315460	506025	부산 진구
+Angel-in-us Coffee	c70	315541	284783	광주 서구
+Angel-in-us Coffee	c70	316992	494886	부산 강서구
+Angel-in-us Coffee	c70	317312	518179	부산 해운대구
+Angel-in-us Coffee	c70	319018	281965	광주 광산구
+Angel-in-us Coffee	c70	319560	506115	부산 동래구
+Angel-in-us Coffee	c70	322053	468247	경남 창원
+Angel-in-us Coffee	c70	322462	468185	경남 창원
+Angel-in-us Coffee	c70	323056	508915	부산 금정구
+Angel-in-us Coffee	c70	323188	508317	부산 금정구
+Angel-in-us Coffee	c70	337052	449645	경남 함안
+Angel-in-us Coffee	c70	355292	532153	울산 중구
+Angel-in-us Coffee	c70	360138	286219	전북 정읍
+Angel-in-us Coffee	c70	387706	460665	대구 북구
+Angel-in-us Coffee	c70	388541	458642	대구 북구
+Angel-in-us Coffee	c70	477048	306577	충남 아산
+Angel-in-us Coffee	c70	498457	393944	충북 충주
+Angel-in-us Coffee	c70	520090	309561	경기 화성
+Angel-in-us Coffee	c70	520468	483987	강원 정선
+Angel-in-us Coffee	c70	524429	297523	경기 수원
+Angel-in-us Coffee	c70	526443	299819	경기 수원
+Angel-in-us Coffee	c70	527513	308075	경기 용인
+Angel-in-us Coffee	c70	528724	305441	경기 수원
+Angel-in-us Coffee	c70	538599	312060	경기 성남
+Angel-in-us Coffee	c70	538963	295011	경기 안양
+Angel-in-us Coffee	c70	544608	244787	인천 중구
+Angel-in-us Coffee	c70	545062	245558	인천 중구
+Angel-in-us Coffee	c70	548358	287733	서울 금천구
+Angel-in-us Coffee	c70	548492	310448	서울 강남구
+Angel-in-us Coffee	c70	548614	278083	경기 부천
+Angel-in-us Coffee	c70	548647	298120	서울 동작구
+Angel-in-us Coffee	c70	549034	292482	서울 관악구
+Angel-in-us Coffee	c70	549880	303035	서울 강남구
+Angel-in-us Coffee	c70	551613	290699	서울 영등포구
+Angel-in-us Coffee	c70	552770	290405	서울 영등포구
+Angel-in-us Coffee	c70	553036	320644	경기 하남
+Angel-in-us Coffee	c70	553706	289318	서울 영등포구
+Angel-in-us Coffee	c70	554003	307079	서울 광진구
+Angel-in-us Coffee	c70	554435	295084	서울 마포구
+Angel-in-us Coffee	c70	555473	292142	서울 마포구
+Angel-in-us Coffee	c70	555498	297174	서울 용산구
+Angel-in-us Coffee	c70	555956	280338	서울 강서구
+Angel-in-us Coffee	c70	556408	280368	서울 강서구
+Angel-in-us Coffee	c70	556616	298175	서울 중구
+Angel-in-us Coffee	c70	556688	298769	서울 중구
+Angel-in-us Coffee	c70	556936	298750	서울 종로구
+Angel-in-us Coffee	c70	558081	304804	서울 동대문구
+Angel-in-us Coffee	c70	558175	308824	서울 중랑구
+Angel-in-us Coffee	c70	562487	283586	경기 고양
+Angel-in-us Coffee	c70	562734	282894	경기 고양
+Angel-in-us Coffee	c80	150664	249380	제주 여수
+Angel-in-us Coffee	c80	319010	282336	광주 광산구
+Angel-in-us Coffee	c80	387935	457201	대구 서구
+Angel-in-us Coffee	c80	401899	279735	전북 군산
+Angel-in-us Coffee	c80	427791	424830	경북 구미
+Angel-in-us Coffee	c80	483179	396010	충북 괴산
+Angel-in-us Coffee	c80	547210	259625	인천 중구
+Angel-in-us Coffee	c80	549139	272514	인천 부평구
+Angel-in-us Coffee	c80	551316	310139	서울 송파구
+Angel-in-us Coffee	c80	619028	459869	강원 속초
+Angel-in-us Coffee	c90	315675	505633	부산 부산진구
+Angel-in-us Coffee	c90	322610	487592	경남 김해
+Angel-in-us Coffee	c90	427897	367246	충북 옥천
+Angel-in-us Coffee	c90	473034	326369	충남 천안
+Angel-in-us Coffee	c90	548380	290255	서울 구로구
+Angel-in-us Coffee	c90	552384	511295	강원 동해
+Angel-in-us Coffee	c90	556409	298352	서울 중구
+Angel-in-us Coffee	f60	527788	303035	경기 수원
+Angel-in-us Coffee Jochiwon Branch	c80	460373	329240	세종 청주
+Angel-in-us Coffee 양산신기점	c70	335439	503832	경남 양산
+Angel-in-us Halla Arboretum	c60	147068	249221	제주 서귀포
+Angel-in-us coffee	c70	312323	291200	광주 남구
+Angel-in-us coffee	c70	320430	506747	부산 동래구
+Angel-in-us 롯데시네마 부산본점	c50	316438	505149	부산 진구
+Angel-in-us 롯데시네마 부산본점	c50	323298	509199	부산 금정구
+Angel-in-us 은평롯데몰	c60	563761	291756	서울 은평구
+Angelin-us Coffee 문경점촌점	c70	458560	418806	경북 문경
+Angelinus	c70	437309	336051	대전 유성구
+Angelus	s70	619056	460262	강원 속초
+Angie's coffee & antique gallery	c60	401623	469555	대구 동구
+Angle in-us Coffee	c70	449744	343054	충북 청주
+Angle340	c90	556880	299479	서울 중구
+AngleBerry	c70	551006	310823	서울 송파구
+Angry Crab	f70	495889	304427	경기 평택
+Angseong-myeon	s70	514246	376311	충주
+Angst Blute	c50	555027	291946	서울 마포구
+Anguk 153	f90	557648	298492	서울 종로구
+Anguk Station	t80	557671	298560	서울 종로구
+Anguksa	s70	409743	512696	포항
+Angye-myeon	s72	438394	443954	경북 의성
+Angye-myeon	s72	438701	442536	경북 의성
+Anheung-myeon	s70	542862	418127	
+Ani Park	c70	548685	302855	서울 서초구
+Anima	f80	353977	533251	울산 남구
+Animal Village 벌빚마을	s70	533891	286324	경기 안산
+Animate	m90	555805	292603	서울 마포구
+Anita Cafe	c70	284451	442875	경남 통영
+Anitta Pasta	f60	135890	229636	제주
+Anix	s70	548549	289258	서울 구로구
+Anjeong Rodeo Street	s70	495929	304305	경기 평택
+Anjeong-ri	s72	496000	304501	경기 평택
+Anjeong-ri	s72	497592	303960	경기 평택
+Anjigobchang	f80	383697	457452	대구 남구
+Anjwa-myeon	s60	272409	212772	전남 신안
+Ankara Palace	f70	553472	299558	서울 용산구
+Ankara Picnic	f90	553434	299422	서울 용산구
+Ankona	f80	574637	487785	강원 강릉
+Ankou	c60	308007	504379	부산 중구
+Anma-do	s70	457940	229311	충남 태안
+Anmin	f70	315156	470217	경남 창원
+Anmok Beach	s60	577314	494727	강원 강릉
+Anmok Beach, Gangneung	s70	575181	489495	강원 강릉
+Anmok-sŏm	s70	222111	322388	
+Ann	m60	412805	433595	경북 구미
+Ann Brunch Healing House	h70	150636	246405	제주 여수
+Ann Pizza Pub	f70	550704	295934	서울 동작구
+Anna & Bread	s60	538850	263399	인천 연수구
+Anna'S Cafe	c80	553875	298805	서울 용산구
+Anna's Kitchen	f60	536247	310628	경기 성남
+Anna,s Dessert	f70	520670	306072	경기 화성
+AnnaRosa 안나로싸	f90	543806	402286	
+Annam	f9x	548688	305196	서울 강남구
+Anne of green gable 빨간머리 앤	c70	520686	306185	경기 화성
+Annex	f50	554828	304905	서울 성동구
+Annie & Gilbert Burger	f80	551360	310434	서울 송파구
+Annie Coffee	c70	549280	303471	서울 강남구
+Annie Hall	c70	550700	305383	서울 강남구
+Annise Pastry	f40	554259	301113	서울 용산구
+Anniv	f70	552606	292774	서울 영등포구
+Anniv Patisserie	f70	556811	292900	서울 서대문구
+Anns	s70	519990	307353	경기 화성
+Annyungaga	c60	563717	278742	경기 고양
+Anoc flower	m60	566842	278275	경기 고양
+Anocoffee	c70	416018	426191	경북 김천
+Anodeu	f80	147241	254688	제주
+Anoldchum	f50	526968	300479	경기 수원
+Anook Edition Seoul Dongdaemun	h70	557014	300353	서울 종로구
+Another 33	c50	353909	533730	울산 남구
+Another Beans Coffee Roasters	c60	557771	292546	서울 서대문구
+Another Blue	c90	622661	458730	강원 속초
+Another Ground Cafe	c80	313571	510207	부산 남구
+Another H	c50	560628	304456	서울 성북구
+Another Jun신동백점	m70	528248	314165	경기 용인
+Another Kitchen	f60	315459	285397	광주 서구
+Another Kitchen	f72	314812	291807	광주 동구
+Another Level	f90	556566	299123	서울 중구
+Another Minés 어나더미네스	c70	315581	506458	부산 부산진구
+Another Planet	c60	433891	340363	대전 중구
+Another Room	c90	556542	292343	서울 마포구
+Another Table	c70	548016	314326	서울 송파구
+Another share	f80	556224	292486	서울 마포구
+AnotherDay	f80	322264	468487	경남 창원
+Ans Bakery	f90	566365	275365	경기 고양
+Ansan	s60	614001	433001	
+Ansan Bandi Hotel	h60	533257	280920	경기 안산
+Ansan Lake Park	s80	531883	282571	경기 안산
+Ansan Local Food Market	m70	531946	281976	경기 안산
+Ansan Lotte Cinema Terminal	s90	531758	284605	경기 안산
+Ansan Mtn	s80	557898	294468	서울 서대문구
+Ansan Solti Hotel	h70	532831	278963	경기 안산
+Ansan Station	t80	532814	278968	경기 안산
+Ansan Urban Nature Park	s80	557939	293771	서울 서대문구
+Ansan Wa Stadium	s90	531967	281580	경기 안산
+Ansan-si	s72	531733	283115	경기 안산
+Ansan-si	s72	532191	281626	경기 안산
+Ansem	f70	462127	343024	충북 청주
+Anseong-dong	s72	500035	328220	경기 안성
+Anseong-dong	s72	502425	326347	경기 안성
+Ansim-dong	s70	386255	469521	대구 동구
+Ansim-dong	s70	387996	473547	대구 동구
+Anslo 앤슬로	c50	553292	313390	서울 강동구
+Anspi Lasiong	f70	556280	301858	서울 중구
+Ansu-san	s70	395427	322650	충남 금산
+Answer Seoul	c70	551045	305685	서울 강남구
+Ansŏdang-gol	s60	436015	369260	충북 옥천
+Antalya Restaurant	f72	403220	536500	경북 포항
+Antalya Restaurant	f92	402239	533955	경북 포항
+AntepLee Atelier	f70	554706	304008	서울 성동구
+Anthewood	m80	548638	273319	인천 부평구
+Anthill	f70	129109	230127	제주 서귀포
+Anthology	c52	540411	310009	경기 성남
+Anthology Coffee Roasters	c70	540185	310900	경기 성남
+Anthony's Pizza	f50	383794	459258	대구 남구
+Anthony's Pizza Humpreys Px	f70	494779	302560	경기 평택
+Anthracite	c70	140784	225814	제주
+Anthracite	c70	549884	302713	서울 서초구
+Anthracite	c70	557924	298185	서울 종로구
+Anthracite Coffee	c93	556965	293284	서울 마포구
+Anthracite Coffee Hapjeong	c90	554583	291840	서울 마포구
+Anthracite Coffee Seogyo	c90	555541	291167	서울 마포구
+Antibes	f60	549680	304099	서울 강남구
+Antibes	f70	553740	300293	서울 용산구
+Antica Napoli	f60	355557	532179	울산 중구
+Antica Trattoria	f72	548184	300597	서울 서초구
+Antica trattoria 안티카 트라토리아	f80	548154	300590	서울 서초구
+Antidote	f90	554691	294208	서울 마포구
+Antiplan Bar	f80	554625	292000	서울 마포구
+Antique Coffee	c72	552866	289677	서울 영등포구
+Antique Coffee	c92	556120	292653	서울 마포구
+Antique Coffee	c93	554654	291441	서울 마포구
+Antique Coffee Songpa	c90	550760	310636	서울 송파구
+Antique Coffee 동탄	c80	516772	310644	경기 화성
+Anto	h8x	566328	300868	서울 강북구
+Antoinette	f90	151669	252612	제주 서귀포
+Any Balloon	m70	356648	269431	서울 마포구
+Any Occasion	f92	552405	303808	서울 강남구
+Anyang-dong	s73	537737	292924	경기 안양
+Anyang-dong	s73	538321	292435	경기 안양
+Anyang-dong	s73	539400	291788	경기 안양
+Anyang-san	s70	270250	359251	여수
+Anyang-yuwonji	s70	541863	293250	경기 안양
+Anyangcheon Ecological Park	s70	552509	288228	서울 양천구
+Anyway Beef	f72	556228	298164	서울 중구
+Anyway Beef	f72	557484	297049	서울 종로구
+An’s Bakery	f70	546988	266077	인천 미추홀구
+An’s Bakery	f70	554451	322394	경기 하남
+Arirang Garbitang Ansan아리랑갈비탕	f90	533155	279060	경기 안산
+Attirance Hotel and Pool Villa	h90	147757	290935	제주 서귀포
+Auntie Anne's	f70	280314	246494	전남 무안
+Auntie Anne's	f70	310683	496653	부산 사하구
+Auntie Anne's	f70	319186	521275	부산 해운대구
+Auntie Anne's	f70	392153	463760	대구 동구
+Auntie Anne's	f70	499499	314848	경기 평택
+Auntie Anne's	f70	522525	312167	경기 용인
+Auntie Anne's	f70	526640	299970	경기 수원
+Auntie Anne's	f70	528943	305925	경기 수원
+Auntie Anne's	f70	531925	308337	경기 용인
+Auntie Anne's	f70	537637	301024	경기 의왕
+Auntie Anne's	f70	548427	301233	서울 서초구
+Auntie Anne's	f70	550542	300459	서울 서초구
+Auntie Anne's	f70	551785	290350	서울 영등포구
+Auntie Anne's	f70	552576	311008	서울 송파구
+Auntie Anne's	f70	552985	296448	서울 용산구
+Auntie Anne's	f70	553540	308830	서울 광진구
+Auntie Anne's	f70	555366	297111	서울 용산구
+Auntie Anne's	f70	555924	294569	서울 서대문구
+Auntie Anne's	f70	556367	280305	서울 강서구
+Auntie Anne's	f70	556412	290794	서울 마포구
+Auntie Anne's	f70	556894	300903	서울 중구
+Auntie Anne's	f70	558041	304763	서울 동대문구
+Auntie Anne's	f70	571936	269344	경기 파주
+Auntie Anne’s	f70	319016	282017	광주 광산구
+Auntie Anne’s	f70	504489	294488	경기 평택
+Auntie Anne’s	f70	551295	305992	서울 강남구
+Auntie Anne’s	f70	557442	303861	서울 동대문구
+Auntie Anne’s	f70	619113	459531	강원 속초
+BBQ Ansan Bono Branch	f60	529763	286121	경기 안산
+BBQ Chicken and Beer	f90	310759	503683	부산 중구
+BBQ Chicken and Beer	f90	555618	292448	서울 마포구
+BBQ Chungju Angseong Branch	f50	510768	375339	충북 충주
+BBQ and Beer	f50	608714	466558	강원 양양
+BHC Chicken and Pizza	f60	564509	468223	강원 평창
+BILLY ANGEL	c75	550474	304163	서울 강남구
+BILLY ANGEL CAKE CO	f73	549200	301321	서울 서초구
+BILLY ANGEL CAKE CO	f74	557213	297617	서울 종로구
+BILLY ANGEL CAKE CO	f75	556151	298181	서울 중구
+BILLY ANGEL CAKE Co	f60	565794	312796	경기 남양주
+BILLY ANGEL CAKE Co	f74	556310	297385	서울 중구
+BOB Bar and Restaurant	f80	288060	462099	경남 거제
+BOWL Deli and Eatery	f92	556890	297701	서울 중구
+BOWL Deli and Eatery	f92	558822	300407	서울 성북구
+BS86 Cafe and Indoor Car Wash	c70	429148	356844	충북 옥천
+Baby angels SPA	s50	554543	322527	경기 하남
+Bamvoo Bakery and Brewing	c60	549315	299093	서울 서초구
+Bar Animal	f80	386438	461005	대구 중구
+Bar Antler 바 앤틀러	f90	555115	292244	서울 마포구
+Barn and Papa	f60	501306	311137	경기 평택
+Bayhill Pool and Villa	h90	123720	237247	제주 서귀포
+Bean and Bean	c60	396299	295770	전북 익산
+Bear Paw Sports Pub and Grill	f90	495858	304374	경기 평택
+Billy Angel	f52	552999	292172	서울 영등포구
+Billy Angel	f85	556451	298437	서울 중구
+Billy Angel	f94	551010	306042	서울 강남구
+Billy Angel	f95	557017	297463	서울 종로구
+Billy Angel Cake Co	f53	551735	304103	서울 강남구
+Billy Angel Cake Co	f62	553484	299743	서울 용산구
+Billy Angel Cake Co	f70	537874	311510	경기 성남
+Billy Angel Cake Co	f73	550144	302674	서울 강남구
+Billy Angel Cake Co	f90	553362	290132	서울 영등포구
+Billy Angel Cake Company	f50	558388	298062	서울 종로구
+Billy and Otis	f80	550129	305102	서울 강남구
+Billy and Otis빌리앤오티스	f70	546317	266084	인천 중구
+Biltong Box and Deli	f60	496137	304520	경기 평택
+Birch And Bread	f70	583970	376214	강원 춘천
+Bistro Anthro	f90	552306	302718	서울 강남구
+Bite and Sip	c70	556729	296404	서울 서대문구
+Bits and Bites	f70	554748	304238	서울 성동구
+Black Taco and Grill	f90	386665	459963	대구 중구
+Black and Cook	f80	555830	298098	서울 중구
+Bongbong Coffee and Dessert	f80	537041	311272	경기 성남
+Bonum 1957 Hanok and Boutique	h80	558174	298473	서울 종로구
+Book and Rest Cafe	c80	551091	305654	서울 강남구
+Books and Bitters	f90	554817	292142	서울 마포구
+BoomBox Beer and Music	f80	556095	299195	서울 중구
+Borie Bakery And Deli	f70	315681	515202	부산 해운대구
+Born And Bred	f70	316094	516514	부산 해운대구
+Born And Bred	f72	557037	304200	서울 성동구
+Born and Bred	f92	556672	304451	서울 성동구
+Bread and Co	f50	557518	298340	서울 종로구
+Bronsis Coffee and Pub	c80	556137	292637	서울 마포구
+Bukchon Arts and Culture Museum	s80	558035	298487	서울 종로구
+Bunny Coffee and Donut	c50	545069	270621	인천 남동구
+Butterful and Glamorous	f90	552697	303861	서울 강남구
+Bánh Mì Phúóng Hôi An	f70	556484	292254	서울 마포구
+CGV Anseong	s80	501219	325724	경기 안성
+Cafe Anak	c70	324767	509129	부산 금정구
+Cafe Anark	c50	415207	431569	경북 구미
+Cafe And	c8x	550669	281077	경기 부천
+Cafe Andante	c70	442627	339184	대전 유성구
+Cafe Andromeda	c70	575579	488001	강원 강릉
+Cafe Aneuk	c50	555834	294332	서울 마포구
+Cafe Aneuk	c90	574974	268895	경기 파주
+Cafe Anoblio	c70	399212	463754	대구 동구
+Cafe Anywhere	c70	384743	528083	경북 경주
+Cafe Come and See Me	c90	315346	511507	부산 수영구
+Cafe and Arthur	c50	558076	312917	경기 구리
+Cafe and Bakery Meliora	c90	545305	263647	인천 미추홀구
+Cafe and Book	c60	317869	409606	경남 진주
+Cafe and Garden	c70	313585	510366	부산 남구
+Cafe de Antecoin	c60	550416	305209	서울 강남구
+Caffe Andromeda	c90	576476	488026	강원 강릉
+Caffe Angelo	c70	563371	291561	서울 은평구
+Caffe and stuff	c70	388125	465285	대구 동구
+Café Hue and ark 카페 휴앤아크	c60	606560	417300	강원 인제
+Calligraphy and Painting	s70	552402	298126	서울 용산구
+Camp Humphreys Animal Theme Park	s70	494947	300643	경기 평택
+Casa Antonio	f70	551092	303101	서울 강남구
+Chef's Noodles and Beef Soup	f80	551275	305997	서울 강남구
+Chicago Bar and Pizza	f70	315185	466230	경남 창원
+Chinguya and Kiyo	f80	311377	504038	부산 동구
+Chocomint and Sun&Moon Resort	h70	587470	373399	강원 춘천
+Church and Dancehall	c90	432772	342658	대전 중구
+Cinvuu and kids	s70	552533	290913	서울 영등포구
+Coffee AN	c6x	396054	295858	전북 익산
+Coffee And Bar	c50	564825	468609	강원 평창
+Coffee and Be	f60	456792	472181	경북 안동
+Coffee and Cigarettes	c90	556288	297401	서울 중구
+Coffee and House	c50	324686	490408	경남 김해
+Coffee and Tea	c50	547555	304565	서울 서초구
+Concent Coffee and bar	c80	551839	302118	서울 강남구
+Cook and Book	f80	554626	291632	서울 마포구
+Cozy And Lazy	c70	572042	340218	경기 가평
+Cup Anne Ball	c70	555179	298086	서울 중구
+Da Antonio	f90	552494	345628	경기 양평
+Dice and Comics Cafe	f90	556617	306674	서울 동대문구
+Dolce di Anne	f70	555470	290766	서울 마포구
+Donggung Palace and Wolji Pond	s70	383476	522649	경북 경주
+Dore Dore Brunch and Coffee	c90	560709	242440	인천
+Dough's Pizza and Craft Beer	f80	555707	296819	서울 중구
+Downtowner Anguk	f90	557741	298621	서울 종로구
+Dr. Robbin Pizza and Pasta	f80	557081	297893	서울 종로구
+Drip and Touch	f60	561347	291739	서울 은평구
+Durga Indian Restaurant and Bar	f90	557072	297985	서울 종로구
+Earth and Sky Galbi House	f50	400030	441180	경북 칠곡
+Earth and Us 어스앤어스	m90	528644	312202	경기 용인
+Eat And Drink	c70	554576	305503	서울 성동구
+Ebony and Ivory	m90	482127	315717	충남 천안
+Egg And Olive	f50	532453	305442	경기 용인
+Eggdrop Andong	f60	456560	472500	경북 안동
+Eight Ball Bar and Grill	f80	495925	304451	경기 평택
+Ellui Pizza and Pub	f80	554161	307054	서울 광진구
+Eridu Cafe and Beds	h90	124193	243465	제주 서귀포
+Faye and Summer	f50	556890	297701	서울 중구
+Fell and Cole	f90	554815	292214	서울 마포구
+Forum And Space	s70	552341	303506	서울 강남구
+Four and Twenty	f90	386541	459833	대구 중구
+Fun and Pub	m70	550353	305109	서울 강남구
+G2 Pub and Bar	f90	508094	305177	경기 평택
+Gallery An	f50	271858	374574	전남 여수
+Gallery An'C	s50	549150	301562	서울 서초구
+Gallery Anna	c90	405272	451045	칠곡
+Gamsung Taco and Grill	f72	556952	297617	서울 중구
+Gamsung Taco and Grill	f92	557242	297252	서울 종로구
+Gather and Assemble	m50	556858	297902	서울 중구
+Ginger and Treacle	f90	567103	277716	경기 고양
+Goofy Foot Surf And Bar	f70	149893	252899	제주 성남
+Gwangju Culture and Arts Center	s80	317789	288127	광주 북구
+HOME Bistro and Cafe	f90	316418	516372	부산 해운대구
+HOMEO Cigar And Furniture	f70	551444	305223	서울 강남구
+Handpicked Hotel and Collections	h90	550120	293356	서울 동작구
+Hanhwa Resort Seorak Annex	h60	620394	453588	강원 속초
+Hanwha Resort Sanjeong Lake Annecy	h90	606562	331444	경기 포천
+Haystack Brewery and Taproom	f70	541043	313718	경기 성남
+Haystack Brewery and Taproom	f90	539122	308907	경기 성남
+Heave and set 히브앤셋	c70	544446	270293	인천 남동구
+Heimish Cafe and Pub	c80	556171	292555	서울 마포구
+Helen and Jae Gallery	s80	558287	298103	서울 종로구
+Hello Jeju Hotel and Guest House	h50	124085	256140	제주 서귀포
+Here and now 히얼 앤 나우	c70	394774	455340	대구 북구
+Hill And Heal	c70	581980	369682	강원 춘천
+Hills and Europa	c90	554160	298711	서울 용산구
+Hollys Coffee Ansan Jungang Branch	c70	531454	283860	경기 안산
+Homi-ro 170 Sandwich and Coffee	c80	462397	351800	충북 청주
+Hotel And	h7x	528111	297078	경기 수원
+Hotel Angel	h90	315401	506188	부산 부산진구
+Hotel Anteroom Seoul	h90	551883	302520	서울 강남구
+Hotel De And You	f70	552615	304086	서울 강남구
+Hotel Tong Andante Insadong	h70	557123	298523	서울 종로구
+Hotel the Ann	h60	322107	467689	경남 창원
+Hue & An Coffee	c50	550647	289994	서울 구로구
+IPlayer&and-0804-2	f60	574704	309529	경기 의정부
+Ice Rink and Snow Sled Field	s80	555077	300093	서울 중구
+In and out	m70	547197	262440	인천 중구
+Inter Burgo Hotel Annex Daegu	h60	386989	464828	대구 수성구
+It's Anmok	m70	577217	494663	강원 강릉
+Italy and Italy	f50	576056	277650	경기 파주
+Italy and Italy	f80	383961	459316	대구 남구
+Jade and Water	f90	554324	301536	서울 성동구
+Jeju GoldOne Hotel and Suites	h90	124421	252196	제주 서귀포
+Jeju Yangtte Farm and Pension	h70	141116	236531	제주
+Jeoji Antre	h70	134000	225040	제주
+Jj night and day	c50	383204	462081	대구 수성구
+Juicy Burger and Fries	f60	495943	304353	경기 평택
+Jungang Ansan City	t70	531424	283855	경기 안산
+Jungmun Log Pension and Resort	h90	126334	245104	제주 서귀포
+Kim and Kim King Crab	f70	555270	291866	서울 마포구
+Kimchi and Chips	s60	572855	269127	경기 파주
+Komfortabel Anguk	c90	557684	298422	서울 종로구
+Korean Museum of Straw and Life	s70	558487	299982	서울 종로구
+Korean Soup and Dumplings	f60	556305	298380	서울 중구
+LE PAIN 르팡	f90	549732	298813	서울 서초구
+LIDI and PAUL	c90	324365	508382	부산 금정구
+LOTTERIA at Gojan, Ansan	f70	531826	283620	경기 안산
+La Pluma and Bohemian	c50	558704	302991	서울 성북구
+Ladies and Gentlemen	f80	554092	299315	서울 용산구
+Ladies and Gentlemen	f80	556890	297701	서울 중구
+Lambsbury Blooms and Plants	m60	549263	312309	서울 송파구
+Lara Jjimdak and Lara Chicken	m70	315519	506309	부산 부산진구
+Lazy Ant	c60	550285	305916	서울 강남구
+Leader's Coffee and Wine	c70	555271	297413	서울 중구
+Lee and Hoy's Coffee	c70	510703	319358	경기 용인
+Line and Segment Studio	s50	554812	304332	서울 성동구
+Linh Ðan	h60	476115	288810	충남 아산
+Linus' BBQ and Chicken	f60	554216	298726	서울 용산구
+Little and Much	f70	551402	304346	서울 강남구
+Loro A.nook	c70	528700	299033	경기 수원
+Lounge And Brasserie	f70	551132	310017	서울 송파구
+Lounge and Bar	f92	556444	298000	서울 중구
+Love And Peace	c70	520333	312469	경기 화성
+Love One Another	c50	558293	290996	서울 은평구
+Love and Free	c60	552298	302268	서울 강남구
+Lovesome Flower Garden and Aroma	m50	553693	307828	서울 광진구
+Low and Slow	f70	553402	299421	서울 용산구
+MG Lounge and Club	f80	385505	449348	대구 달서구
+MICRO Telecom Ansan	s60	532855	278973	경기 안산
+MSK Antenna SHOP	m70	558057	297123	서울 종로구
+Magpie And Tiger	f70	554359	305672	서울 성동구
+Magpie and Tiger Bukchon	c70	557707	298399	서울 종로구
+Mama Ana's restaurant	f82	590340	306100	경기 동두천
+Mama Ana's restaurant	f82	592655	305328	경기 동두천
+Maro Hostel and Lounge	h80	150977	254230	제주 서귀포
+Matt And Mel	c50	372712	283614	서울 중구
+May And Sugar	c90	563741	278704	경기 고양
+Meat and Bun Burger Shop	f70	536164	310530	경기 성남
+Meat and Bun Burger Shop	f90	550272	304730	서울 강남구
+Meat and Malt	f60	551934	290530	서울 영등포구
+Megabox Starfield Anseong	s90	499436	314720	경기 평택
+Melly and house	m80	552728	304175	서울 강남구
+Mild And Moi	m70	556224	292592	서울 마포구
+Milk And Honey Bakery	f80	552902	296644	서울 용산구
+Milk and Honey	f70	532583	310995	경기 용인
+Mill And Bean Toast	f70	549909	292802	서울 동작구
+Milly and Co	c80	473121	230584	충남 태안
+Mirador Namhae and Marina	h60	285852	405695	
+Mitasuya Ryokan And Hotel	h70	436852	325491	충남 공주
+Moon D Ann	f70	558786	303441	서울 동대문구
+Moritzplatz Cafe and shop	c70	554919	292149	서울 마포구
+Mr. Chang Pub and Restaurant	f80	275475	245380	전남 영암
+Mr. Slow Bed and Breakfast	h90	621631	459560	강원 속초
+Museum Shop And Cafe Gogung Ddurak	c70	557631	297524	서울 종로구
+N237 Cafe and Bakery	f70	550898	303644	서울 강남구
+Naan Curry Restaurant and BBQ	f80	495947	304418	경기 평택
+Nabi Hostel and Tour	h90	555790	292474	서울 마포구
+Near and dear	c80	406405	538357	경북 포항
+New York Pizza And Social Joint	f70	554092	299303	서울 용산구
+Nextbar and Pizza	f90	322256	467637	경남 창원
+NiceTime2 Pasta and Wine	f90	556693	298195	서울 중구
+Nom Stone Hwadeok Pizza And Pasta	f80	620824	321947	강원 철원
+Npub Anpub	f90	396308	295793	전북 익산
+ONE AND J. Gallery	s92	557950	298394	서울 종로구
+ONE AND J. Gallery 공개한옥 쉼터	s70	558160	298496	서울 종로구
+Offline Company Cafe and Pub	c70	559166	294093	서울 서대문구
+Ohana anticafe	s80	542438	268249	인천 연수구
+Old Pine Gomok Nibble and Sip	f70	579213	352584	강원 춘천
+Old and Wise	f80	557804	297146	서울 종로구
+Om Indian Restaurant and Cafe	f90	557046	297610	서울 종로구
+One And Only Coffee	c72	555875	294399	서울 서대문구
+One Ann On	f70	553816	307488	서울 광진구
+One and Half	f60	554704	304283	서울 성동구
+Onmigwan Anguk	f70	557805	298607	서울 종로구
+Orbit Cafe and Guest House	c80	555955	292400	서울 마포구
+Osteria Anna	f82	555284	301456	서울 중구
+Osteria Anna	f92	553635	298740	서울 용산구
+PKM Garden Restaurant and Cafe	f90	558402	298013	서울 종로구
+POP Pub and Lounge	f70	551794	302133	서울 강남구
+Paint Coffee and Bar	c90	556460	299938	서울 중구
+Pasta and Pub	f40	545141	265705	인천 미추홀구
+Patisserie Anton	f70	554735	304294	서울 성동구
+Paul And Paulina	f90	552144	292413	서울 영등포구
+Peninsula Lounge and Bar	f90	556530	298099	서울 중구
+Peter, Paul and Mary	f90	552496	302676	서울 강남구
+Phantom PAN PIG Anyang1st	f60	540049	292111	경기 안양
+Pho and Bunjja	f80	536924	310605	경기 성남
+Pho&Anna	f70	555362	300917	서울 중구
+Phomein Ansan Central	f90	531789	283561	경기 안산
+Pine and Co	f90	552627	303704	서울 강남구
+Pinoy Bar and Grill	f60	496001	304318	경기 평택
+Pinoy Grill and Restaurant	f60	356990	285599	전북 정읍
+Pop and Pub	f80	539546	264871	인천 연수구
+Pub and Grill	f70	551358	310420	서울 송파구
+Pyeongchang Green and Blue Hotel	h70	567396	470290	강원 평창
+QQQQ Coffee and Bar	c70	550935	311323	서울 송파구
+Quan An Dao	f90	551845	302148	서울 강남구
+ROYAL ANSAN Restaurant	f90	532955	279211	경기 안산
+Raga Indian Restaurant and Bar	f90	383848	470963	대구 수성구
+Rama And Babana	f70	382592	461926	대구 수성구
+Ranka House Pub and Bar	f80	556960	298679	서울 중구
+Raon Coffee and Dessert	c80	544498	270389	인천 남동구
+Raw and Sweet Coffee	c80	316423	515766	부산 해운대구
+Residence and U	h70	565989	277090	경기 고양
+Respia Golf and Leisure Club	s70	535129	394503	강원 원주
+Respia Golf and Leisure Club	s70	540312	388024	원주
+Retro60 Coffee and Lab	c90	567004	278181	경기 고양
+Rhythm and Brews	c90	151379	251982	제주 서귀포
+Road to Windmill Bakery and Cafe	c80	134222	217464	제주
+Roll And Sushi 롤엔스시	f70	124392	221575	제주 서귀포
+Rolling Pin Bakery and Cafe	f80	538115	265672	인천 연수구
+Royal Steakhouse and Pizza	f90	556082	281024	서울 강서구
+SHOT Pub and Coffee	f90	559977	313787	경기 구리
+Salon de Anchovy	f70	550935	308482	서울 송파구
+Salt And Pepper	f70	551440	289523	서울 영등포구
+Sea and Hotel	h90	149368	244704	제주
+Seeds And Berry	c60	550426	304931	서울 강남구
+Seoga And Cook	f90	520405	307151	경기 화성
+Seoga and Cook	f60	538588	312251	경기 성남
+Seoga and Cook	f80	315975	469759	경남 창원
+Seoga and Cook	f80	544827	264909	인천 미추홀구
+Seoga and Cook	f90	565586	306229	서울 노원구
+Seolleung and Jeongneung	s70	550720	305200	서울 강남구
+Seoul Angmusae	f70	553245	297343	서울 용산구
+Sharp and Flat	c90	534787	268932	경기 시흥
+Shin Easy Ang	f70	551185	308126	서울 송파구
+Short And	c90	362848	247156	전북 부안
+Sit And Sip	c50	553415	298940	서울 용산구
+Sky Rabbit Coffee and Desert	c90	555477	292236	서울 마포구
+Sol Beach Hotel and Resort	h80	240063	232786	전남 진도
+Sol Beach Hotel and Resort	h90	547133	516387	강원 삼척
+Soul And Friends	f70	554431	297192	서울 용산구
+Spring and Fall Resort	h90	147417	291113	제주 서귀포
+Square and Triangle	m70	559044	306207	서울 동대문구
+Stamp and Study	m70	557336	299052	서울 종로구
+Starbucks Anguk	c80	557735	298567	서울 종로구
+Stay Coffee and Bar	c80	556112	283934	서울 강서구
+Steadfast coffee and works	c70	538933	309217	경기 성남
+Steak by Angus Restaurant	f80	553897	294428	서울 마포구
+Stereotype Lounge and Pub	f50	383180	462228	대구 수성구
+Stoked and Stoned	m90	553305	300593	서울 용산구
+Sudabucks Andong	c50	456560	472500	경북 안동
+Sushi And Izakaya	f50	548189	312330	서울 송파구
+Suwolbong Peak and Chagwi Beach	s50	129818	216380	제주 서귀포
+TAG Brunch and Bar	f80	555520	291581	서울 마포구
+TWG Tea at Andaz Seoul Gangnam	c90	552526	302883	서울 강남구
+Taco Maco Pub and Grill	f80	555873	298616	서울 중구
+Tae Pyung Yang Hotel Ansan	h50	530209	285109	경기 안산
+Tea and Proof	f82	547713	304104	서울 서초구
+Tea and Proof	f92	548240	304567	서울 강남구
+Terminal Bakery and Cafe	f60	531712	284792	경기 안산
+The Central Plaza Hotel ANESE	h70	539094	263708	인천 연수구
+The Chimac And Pub	f50	549770	302913	서울 강남구
+The Culture And Lounge	f80	556904	298182	서울 중구
+The Edge Cafe and Bar	f90	556589	299108	서울 중구
+The Flower School Anette	m72	552328	304731	서울 강남구
+The Flower School Anette Jamsil	m70	554335	319311	경기 하남
+The Flying Angel Seafarer's Centre	m90	311171	509576	부산 남구
+The Ocean Hotel and Resort	h70	273302	364362	전남 여수
+The Ocean Hotel and Resort	h70	275299	370937	전남 여수
+The Wine CoLLECTIV 더 와인 콜렉티브	m90	554418	305393	서울 성동구
+The andaman Restaurant	f60	549812	299792	서울 서초구
+The angéliser	f80	548013	298386	서울 서초구
+Thirsty Ant	c90	550641	310765	서울 송파구
+Thomson and Choi	s80	557471	297124	서울 종로구
+Tierra Flower and Cafe	c80	548424	304633	서울 강남구
+Time and Pasta	c50	437304	332010	대전 유성구
+Tteottta Andong steamed chicken	f50	555906	283699	서울 강서구
+Tịnh thất Viên An	s60	312748	501179	부산 서구
+Uniqstay Bed and Breakfast	h80	315535	505483	부산 부산진구
+Upper and Under	c90	550271	302769	서울 강남구
+VIPS Beer and Bite	f90	554960	291219	서울 마포구
+Venezia Hotel and Resort Yeosu	h90	274576	375198	전남 여수
+Vibiqu Chicken and Beer	f80	558415	300096	서울 종로구
+Vino Antonio	c50	558799	294295	서울 서대문구
+W728 Cafe and House	c80	155910	279233	제주
+WOOD and BRICK	f70	557201	298284	서울 종로구
+Walkerhill Hotels and Resorts	h90	555444	311057	서울 광진구
+Warung Garuda Ansan	f82	532360	282201	경기 안산
+Warung Garuda Ansan	f82	532900	278922	경기 안산
+Warung kita ansan	f80	532360	282201	경기 안산
+Week and Weekend	c80	550894	290170	서울 영등포구
+Wendy and B.red	c60	556255	292609	서울 마포구
+Windroad and Flower Sharehouse	h60	558419	299651	서울 종로구
+Wine and More Yeouido Branch	m50	552122	292893	서울 영등포구
+Yonggama Sundae and Eel	f70	553284	300602	서울 용산구
+Younghwa Flower and Coffee	c50	532134	294897	경기 의왕
+anc	c76	435912	337673	대전 서구
+andfle	c70	125429	252376	제주 서귀포
+androy	f50	271603	375241	전남 여수
+ang	m55	567582	277708	경기 고양
+angel station	c50	301919	279417	전남 나주
+angel-in-us coffee	c80	499049	308477	경기 평택
+angelas.store	m50	555657	283778	서울 강서구
+angelring	f80	574223	309988	경기 의정부
+anne안느	s70	572001	271001	경기 파주
+another	f90	548031	295699	서울 관악구
+another kitchen	f72	314249	292167	광주 동구
+antique	f73	555575	292666	서울 마포구
+bodre andamiro	c70	558135	298132	서울 종로구
+coffee ance	c70	547953	314954	경기 하남
+gedung KBIZ anseong south korea	f80	498638	334455	경기 안성
+moms and pops	c80	289028	469178	경남 거제
+newmix Anguk	c50	557944	298698	서울 종로구
+voco Seoul Gangnam, an IHG Hotel	h82	551843	304795	서울 강남구
+voco Seoul Gangnam, an IHG Hotel	h92	551790	302438	서울 강남구
+yiayia and friends	c70	552447	303803	서울 강남구
+계롱시 금암동	s60	427335	325719	충남 계룡
+계족돼지	f50	436789	344904	대전 대덕구
+계족산 산림욕장	s80	440573	344221	대전 대덕구
+계족산산골보리밥	f70	441396	343797	대전 대덕구
+계족산성	s70	435130	339689	대전 서구
+계족산칼국수	f80	437028	343477	대전 대덕구
+계족산황톳길가든	f70	441356	343691	대전 대덕구
+골정지	s50	481820	267204	충남 당진
+기록	c70	150268	253803	제주 서귀포
+기록	c80	477532	246072	충남 서산
+기록관	s70	552691	297398	서울 용산구
+기록문화관	s70	376654	413685	경남 합천
+기록상점	m70	556510	292232	서울 마포구
+기록의 밭	m70	283119	400195	경남 남해
+기브앤케이크 give and cake	c60	381943	309821	전북 전주
+꾸냥만두	f60	311219	501606	부산 중구
+끌당	c80	546682	263010	인천 중구
+다다 화덕 생선구이 Korean Fish and Grill	f70	480640	315199	충남 천안
+더 와인 콜렉티브	m70	549064	299335	서울 서초구
+도시어부 낭만포차 삼합	f70	273823	373811	전남 여수
+디아넥스 호텔 The Annex Hotel	h90	130353	239253	제주 서귀포
+떡뽀이비어 태릉입구역점	f50	561853	307621	서울 중랑구
+라방드데시네	c70	555545	290960	서울 마포구
+로앤쿡드 Raw and Cooked	f80	556217	291857	서울 마포구
+르번미 태릉점	f70	561867	307632	서울 중랑구
+르팡드윤	f70	324751	509104	부산 금정구
+마복림떡볶이	f90	556323	301511	서울 중구
+마복림할머니막내아들네	f90	556295	301508	서울 중구
+마복산	s52	253723	338772	전남 고흥
+마복산 목재문화체험장	s70	254968	337680	전남 고흥
+맛모아식당	f60	570367	232100	인천
+먼치스앤구디스 Munchies and Goodies	f80	554312	305334	서울 성동구
+무룡도원	c60	352716	531631	울산 남구
+무룡매운탕	f80	334379	525199	부산
+무룡산	s80	357520	536036	울산 북구
+무룡산	s80	359087	539761	울산 북구
+밀밭	f50	549160	301276	서울 서초구
+밀밭	f60	345353	269498	전북 고창
+밀밭	f70	549847	273196	인천 부평구
+밀밭	f70	572991	310424	경기 의정부
+밀밭국수	f80	323115	500881	부산 북구
+밀밭길	f80	554355	274321	인천 계양구
+밀밭베이커리	f70	386661	460850	대구 중구
+밀밭비빔국수	f60	590106	306508	경기 동두천
+밀밭사랑 칼국수	f70	577650	303147	경기 양주
+밀밭사이로	f60	551235	305261	서울 강남구
+밀밭식당	f70	550357	304445	서울 강남구
+밀밭식당	f70	585890	278648	경기 파주
+밀밭양조장	f70	464021	343175	충북 청주
+밀밭양조장 Wheat Field Brewing co	f80	313591	279156	광주 광산구
+밀밭정원	f90	555077	295712	서울 마포구
+밀밭제빵소	f70	539317	296298	경기 안양
+밀밭칼국수	f70	550546	292224	서울 영등포구
+밀밭칼국수	f70	555215	313699	서울 강동구
+밀밭칼국수	f73	584399	305448	경기 양주
+밀밭칼국수	f80	564497	285162	경기 고양
+밀밭칼국수	f83	582089	307057	경기 양주
+밀밭칼국수	f83	584189	306449	경기 양주
+밀밭타운	f80	554699	307433	서울 광진구
+밀밭해물칼국수	f50	294513	368791	전남 광양
+밀밭해물칼국수	f80	586769	372879	강원 춘천
+밀밭향기	f70	570526	290411	경기 고양
+밥 and	f70	387166	459779	대구 중구
+버터앤솔트 Butter and Salt	f80	565650	306448	서울 노원구
+법주사 팔상전	s70	449226	371265	충북 보은
+본옥	f70	552507	312657	서울 강동구
+블랑제리 르팡	f70	548257	298422	서울 서초구
+사랑해 Kona Pub and Cafe	c50	555403	291432	서울 마포구
+삼합가	f70	383364	461658	대구 수성구
+삼합당	f70	548463	292776	서울 관악구
+삼합불패	f60	320488	508366	부산 동래구
+삼합싸다구	f80	273760	373962	전남 여수
+삼합연	f50	555728	293574	서울 서대문구
+삼합일	f90	384806	462406	대구 수성구
+삼합촌	f70	565145	277908	경기 고양
+삼합회	f50	464028	348735	충북 청주
+서막	f70	556044	320199	경기 하남
+섬동네이야기	f70	565479	324469	경기 남양주
+소령원 장단콩 두부마을	f90	577427	290321	경기 파주
+소령원숲속	f90	578015	290283	경기 파주
+소올소올 Flower and Cafe	c70	550476	286371	서울 구로구
+스타필드 안성 Starfield Anseong	m80	499485	314844	경기 안성
+아네트 The Flower School Anette	m70	553060	303835	서울 강남구
+아녹. Anok stay	h60	144097	227807	제주
+아니다파르크 anidar parque	f90	551289	304253	서울 강남구
+아리아레스토랑 Aria Restaurant, Anseong	m82	500749	327024	경기 안성
+아리아레스토랑 Aria Restaurant, Anseong	m82	500780	327599	경기 안성
+안덕 Andok Mandu	f90	558144	296961	서울 종로구
+안트레밀 베이크하우스 Antremill Bakehouse	f70	143805	253833	제주
+애나의숲 브런치카페 AnnasSoup Brunch Cafe	f90	125005	256679	제주 서귀포
+앤드테라스 AND TERRACE	c70	556302	280310	서울 강서구
+앰배서더 박물관 의종관	s60	555947	300159	서울 중구
+앵무 angmoo	c90	289217	353076	전남 순천
+엔제리너스 Angelinus	c70	554131	297165	서울 용산구
+여수 서시장 삼합 26번포차	m60	276040	366200	전남 여수
+연신내 카페앤 & cafe ANNE	c90	561774	291893	서울 은평구
+옳밀	f70	519273	307302	경기 화성
+우리안치킨 Uri An Chicken	f70	556167	299738	서울 중구
+우생당	m70	151306	252374	제주 서귀포
+우생당	m80	125392	256132	제주 서귀포
+유가네닭갈비 태릉묵동점	f70	551483	301598	서울 강남구
+육연참연어참치 And 두툼한 사시미	f50	571963	320162	경기 남양주
+음악과사람들 Music and people	f80	556800	296939	서울 중구
+일방통행 국물즉석떡볶이 화덕피자	f50	548619	312067	서울 송파구
+일방통행 떡볶이	f80	552776	312479	서울 송파구
+제주애월맛집ㅡ고우니,제주를 담은 삼합전문점ㅡ말ㆍ전복ㆍ흑돼지	f60	150452	254024	제주 서귀포
+준섭이네닭갈비	f60	581609	371536	강원 춘천
+중앙시장 Anyang Central Market	m60	539832	292223	경기 안양
+줜막걸리아노	f90	556212	292452	서울 마포구
+지역문화창작공간 둠벙	s90	430008	356601	충북 옥천
+차덕분	c90	549214	258085	인천 중구
+쳌앤칠 Check and Chill	m80	620830	459100	강원 속초
+카페 기록	c70	311271	486910	부산 강서구
+카페제로원&콜렉터	c90	551966	301923	서울 강남구
+커피앤바이츠 coffee and bites	c70	514500	306899	경기 오산
+콜렉티보	c70	539537	311204	경기 성남
+콜렉티보	c75	555580	297399	서울 중구
+콜렉티보	c75	556593	298870	서울 중구
+콜렉티보	c75	557107	297891	서울 종로구
+콜렉티보	c90	551711	290389	서울 영등포구
+콜렉티보 그랜드센트럴점	c90	555788	297437	서울 중구
+콜렉티보 퍼시픽타워	c90	556147	297300	서울 중구
+태릉	s80	563079	309752	서울 노원구
+태릉CC	s90	563045	310918	경기 구리
+태릉고기촌	f60	550582	310435	서울 송파구
+태릉국제스케이트장	s90	563863	310291	경기 구리
+태릉대게하우스	f50	561421	307703	서울 중랑구
+태릉맥갈비	f70	567001	311815	경기 남양주
+태릉배밭갈비	f50	560525	307857	서울 중랑구
+태릉선수촌 챔피언하우스	s60	563551	310216	경기 구리
+태릉설렁탕전문점	f70	561647	307932	서울 중랑구
+태릉수산	f60	562177	307188	서울 노원구
+태릉숯불갈비	f5x	565961	317436	경기 남양주
+태릉숯불갈비	f82	563974	311474	경기 구리
+태릉스타벅스	c70	561541	307671	서울 중랑구
+태릉시장	m60	559933	307793	서울 중랑구
+태릉양꼬치양갈비	f70	562009	307807	서울 노원구
+태릉입구역	t82	562532	307286	서울 노원구
+태릉풍천장어	f90	561872	307804	서울 중랑구
+태릉허참갈비	f90	564688	310897	경기 구리
+태행산	s70	529362	298898	경기 수원
+파로 FARO Coffee and Tea	c60	337124	535186	울산 토지구
+퍼즈앤스틸 pause and still	m70	553032	297134	서울 용산구
+플럼피 Plumpy Cafe and Bar	f70	317793	507848	부산 해운대구
+학동수산시장 삼합시청점	f70	275822	366447	전남 여수
+화적연 캠핑장	h72	611719	326325	경기 포천
+화적연 캠핑장	h82	612225	326321	경기 포천

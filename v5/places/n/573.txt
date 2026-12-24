@@ -1,0 +1,1142 @@
+196 Road	f90	317354	291457	광주 북구
+1987 Rooftop Lounge	f60	435914	334713	대전 유성구
+2F Room & Hof	f50	483161	313549	충남 천안
+4ozday Coffee Roasters	c70	555886	299989	서울 중구
+5.1 Coffee Roasters	c50	559121	294709	서울 서대문구
+502 Coffee Roasters	c70	549978	303497	서울 강남구
+51 Coffee Roasters	c70	550820	311021	서울 송파구
+5ense Coffee Roaster	c60	483771	314064	충남 천안
+85 Roasters	c90	561520	271600	경기 김포
+88 Roasters	c90	152594	256368	제주
+9coffee roasters	c90	558471	297040	서울 종로구
+A room	c5x	151030	252355	제주 서귀포
+A round Moon	c50	316464	504661	부산 부산진구
+AGING ROOM	m70	549930	301296	서울 서초구
+AMA COFFEE ROASTERS	c70	550689	312793	서울 송파구
+AMSQUARE COFFEE ROASTERS	c70	534972	394325	강원 원주
+Abbey Road	c70	546749	313778	경기 성남
+Abbey Road	c80	545175	265505	인천 미추홀구
+Add Roasters	c60	316737	516978	부산 해운대구
+Ago Coffee Roasters	c80	555015	304791	서울 성동구
+Aldera Royal Palace, 얼데란 Alderaan	s70	544968	313357	경기 성남
+Alegria Coffee Roasters	c80	556850	298005	서울 중구
+Alegria Coffee Roasters	c92	540130	311097	경기 성남
+Alegria Coffee Roasters	c92	540284	309952	경기 성남
+All That Coffee Roastery	c70	567201	278249	경기 고양
+Allure Coffee Roastery	f90	529886	299159	경기 수원
+Always August Roasters	c70	555609	290346	서울 마포구
+Amper Sand Coffee Roasters	f70	507078	305861	경기 평택
+Anjeong Rodeo Street	s70	495929	304305	경기 평택
+Another Beans Coffee Roasters	c60	557771	292546	서울 서대문구
+Another Room	c90	556542	292343	서울 마포구
+Anthology Coffee Roasters	c70	540185	310900	경기 성남
+Arco Coffee Roasters	c70	547543	304723	서울 서초구
+Ari Coffee Roasters	f50	537910	465963	강원 정선
+Arouse Roastery	c70	310400	492996	부산 강서구
+Asor Coffee Roasters	c70	556412	300052	서울 중구
+Au Nom De La Rose	m70	553507	299699	서울 용산구
+Awesome Coffee Roasters	c60	548576	286578	서울 금천구
+BCBL Coffee Roasters	c80	314690	511391	부산 수영구
+BLA Coffee Roasters	c70	556596	302569	서울 성동구
+BOHEMIAN ROASTERS 박이추 커피공장	c70	584688	486707	강원 강릉
+Bake Make Roast	c70	124947	241135	제주 서귀포
+Balance Coffee Roaster	c80	481737	310860	충남 천안
+Baobab Coffee Roasters	c70	556562	303544	서울 성동구
+Bar Rough	f90	556542	292364	서울 마포구
+Baskin Robbins	c90	321784	414599	경남 진주
+Baskin Robbins	f60	496518	299940	경기 평택
+Baskin Robbins	f70	316664	516830	부산 해운대구
+Baskin Robbins	f70	317092	406141	경남 진주
+Baskin Robbins	f70	382065	463990	대구 수성구
+Baskin Robbins	f70	385876	463425	대구 수성구
+Baskin Robbins	f70	387873	462919	대구 동구
+Baskin Robbins	f70	390004	463847	대구 동구
+Baskin Robbins	f70	434685	338842	대전 서구
+Baskin Robbins	f70	448667	325053	세종 공주
+Baskin Robbins	f70	534443	393086	강원 원주
+Baskin Robbins	f70	544836	267757	인천 미추홀구
+Baskin Robbins	f70	545738	244746	인천 중구
+Baskin Robbins	f70	547550	314187	경기 성남
+Baskin Robbins	f70	549084	290853	서울 구로구
+Baskin Robbins	f70	549262	302975	서울 서초구
+Baskin Robbins	f70	551849	302332	서울 강남구
+Baskin Robbins	f70	552154	287400	서울 양천구
+Baskin Robbins	f70	553396	283838	서울 강서구
+Baskin Robbins	f70	555505	297173	서울 중구
+Baskin Robbins	f70	556312	298471	서울 중구
+Baskin Robbins	f70	557907	298213	서울 종로구
+Baskin Robbins	f70	561115	293033	서울 은평구
+Baskin Robbins	f70	562369	283576	경기 고양
+Baskin Robbins	f70	563291	270417	경기 김포
+Baskin Robbins	f80	499296	359246	충북 음성
+Baskin Robbins	f90	315436	506040	부산 부산진구
+Baskin Robbins	f90	436192	335001	대전 유성구
+Baskin Robbins	f90	548630	278119	경기 부천
+Baskin Robbins	f90	549285	272481	인천 부평구
+Baskin Robbins	f90	552163	285953	서울 양천구
+Baskin Robbins	f90	552609	287035	서울 양천구
+Baskin Robbins	f90	553406	273818	인천 계양구
+Baskin Robbins	f90	561898	292024	서울 은평구
+Baskin Robbins 31	f70	322959	508808	부산 금정구
+Baskin Robbins 31	f70	499478	314720	경기 평택
+Baskin Robbins 31	f70	537732	313291	경기 성남
+Baskin Robbins 31	f70	551246	305203	서울 강남구
+Baskin Robbins 31	f70	556717	281917	서울 강서구
+Baskin Robbins 31	f70	561035	273205	경기 김포
+Baskin Robbins 31	f70	564962	307692	서울 노원구
+Baskin Robbins 31	f70	578678	299187	경기 양주
+Baskin Robbins 31	f70	579462	307931	경기 양주
+Baskin Robbins 31	f72	381416	452375	대구 달서구
+Baskin Robbins 31	f72	386716	469656	대구 동구
+Baskin Robbins 31	f72	531968	308352	경기 용인
+Baskin Robbins 31	f72	532605	310982	경기 용인
+Baskin Robbins 31	f72	537382	295744	경기 안양
+Baskin Robbins 31	f72	542024	290919	경기 안양
+Baskin Robbins 31	f72	553836	312704	서울 강동구
+Baskin Robbins 31	f72	553952	294750	서울 마포구
+Baskin Robbins 31	f72	555732	316874	서울 강동구
+Baskin Robbins 31	f72	556435	297671	서울 중구
+Baskin Robbins 31	f73	555313	315494	서울 강동구
+Baskin Robbins 31	f83	539532	293092	경기 안양
+Baskin Robbins 31 배스킨라빈스	f70	381843	453988	대구 달서구
+Baskin Robbins 31 배스킨라빈스	f70	391314	454790	대구 북구
+Baskin Robbins 31 배스킨라빈스	f72	387045	463654	대구 수성구
+Baskin Robbins 31 배스킨라빈스	f72	388120	466595	대구 동구
+Baskin Robbins Sanbon Kims Branch	f60	535807	293308	경기 군포
+Baskin Robbins 양평용문점	f70	529777	381767	강원 원주
+Baskin Robbins 울산남목점	f70	353961	542573	울산 동구
+Bau Roastery Cafe	c70	535397	391788	강원 원주
+Be on a roll	f80	581739	309706	경기 양주
+Bean Brothers Roastery	c90	548814	267391	인천 서구
+Beansmith Roasters	c70	553903	296938	서울 용산구
+Become Roastery	c70	549448	314284	서울 송파구
+Beer Rock	f70	476865	386307	충북 괴산
+Before Coffee Roasters	c70	548640	289207	서울 구로구
+Belief Coffee Roasters	c90	555231	291400	서울 마포구
+Black Road Coffee	c70	554742	304116	서울 성동구
+Black Rolls	f50	565000	279999	경기 고양
+Black Water Roasters	c70	549581	302493	서울 서초구
+Blanc Rocher	c80	151570	295806	제주
+Blanc Rouge	f80	554881	291660	서울 마포구
+Bless Roll	c80	538775	263519	인천 연수구
+Bless Roll	f70	529388	305226	경기 수원
+Bless Roll	f80	546735	313852	경기 성남
+Blue Roof Lounge	f70	555555	292155	서울 마포구
+Bold Coffee Roasters	c70	274141	374152	전남 여수
+Bossa Nova Coffee Roasters	c90	551992	289202	서울 영등포구
+Bowl Room	f60	539422	311167	경기 성남
+Bowl Room	f90	552646	303444	서울 강남구
+Breathe Roasters	c50	540636	323772	경기 광주
+Bright & Breezy: Roastery Cafe	c70	524819	305708	경기 수원
+Brilliant Coffee Roasters	c90	551214	301708	서울 강남구
+Brique Rouge 브리끄 후즈	f60	319417	507443	부산 동래구
+Bubble glass room	m50	535129	394503	강원 원주
+Buff Coffee Roasters 벞커피 로스터스	c80	548744	298611	서울 서초구
+Bun&Coffee Rottibun	c50	404827	310225	전북 익산
+Butter Room ,버터룸	f60	557605	302257	서울 종로구
+Butty Room 버티룸	f70	567090	278307	경기 고양
+CAFE ROPLA	c70	551665	301952	서울 강남구
+CAFE URBAN 13-1 roastery cafe	c60	356990	285599	전북 정읍
+COFFEE LABS ROASTERY	c70	555011	294489	서울 마포구
+COFFEE ROSETTA	c70	336275	504896	경남 양산
+COMOFF COFFEE ROASTERS	c70	554596	304567	서울 성동구
+CRACKERS Coffee Roasters	c80	126327	227970	제주 서귀포
+CTC Coffee Roasters	c90	386347	458680	대구 중구
+Cafe Bless Roll	c50	500924	309863	경기 평택
+Cafe Compass coffee Roasters	c80	545368	270553	인천 남동구
+Cafe RO	c50	555385	309377	서울 광진구
+Cafe ROI	c80	519874	307736	경기 화성
+Cafe Ro	c70	540915	312256	경기 성남
+Cafe Ro	c73	556140	303722	서울 성동구
+Cafe Road 100	c90	384280	521200	경북 경주
+Cafe Road27	c70	326521	523657	부산
+Cafe Roadtrip	c80	548598	292509	서울 관악구
+Cafe Roca	c70	521708	305644	경기 화성
+Cafe Roche	c70	537479	284555	경기 시흥
+Cafe Roci	c80	531195	305445	경기 용인
+Cafe Rocket	c80	435836	342836	대전 동구
+Cafe Rodem	c50	400635	366187	전북 무주
+Cafe Rodem	c80	558194	302216	서울 성북구
+Cafe Rohi	c70	565213	325485	경기 남양주
+Cafe Roma	c80	552612	303769	서울 강남구
+Cafe Ronnie	c50	562542	302745	서울 강북구
+Cafe Roo	c80	552430	304203	서울 강남구
+Cafe Rooftop	f80	272817	387353	경남 남해
+Cafe Rose	c90	564744	364282	강원 홍천
+Cafe Rose Madder	c70	382206	314768	전북 전주
+Cafe West Roasters	c80	523974	305482	경기 수원
+Cafe en rosa	c80	564505	338299	경기 남양주
+Capsule Hotel Darakhyu T1	h90	544760	245238	인천 중구
+Central Site Coffee Roasters	c70	556153	292689	서울 마포구
+Cervus Coffee Roasters	c80	435022	338753	대전 서구
+Chamelo Coffee Roasters	f60	433548	334006	대전 유성구
+Chan Chan Coffee Roasters	c90	555977	290217	서울 마포구
+Charles Charcoal Fire Roll	f80	555717	292200	서울 마포구
+Cheese Room X Tasting Room	f90	551421	310478	서울 송파구
+Cipolla Rosso	f90	551524	306039	서울 강남구
+Cisne Tea Room	c80	464675	347475	충북 청주
+Clayton Coffee Roasters	c60	317084	507024	부산 부산진구
+Clover Coffee Roasters & Bakers	c70	528521	315157	경기 용인
+Club Rolling Stones	f60	400271	440937	경북 칠곡
+Coffee Amator Roasters	f70	556890	297701	서울 중구
+Coffee Bronze Roasters 커피브론즈 로스터스	c80	560651	302369	서울 성북구
+Coffee December Roasters & Lab	f80	543849	277676	경기 시흥
+Coffee Nap Roasters	c70	553654	300042	서울 용산구
+Coffee Nap Roasters	c70	554234	305294	서울 성동구
+Coffee Nap Roasters	c90	509883	309007	경기 평택
+Coffee Nap Roasters	c90	556643	292020	서울 마포구
+Coffee Roaster	c88	557759	298669	서울 종로구
+Coffee Roasters Bongneun Achim Co	c70	556936	298869	서울 중구
+Coffee Roasting House Ryu	c80	539902	312660	경기 성남
+Coffee Sachon Roasters	c70	567633	280943	경기 고양
+Coffee Tour Roasters	c90	557537	297025	서울 종로구
+Coffee1011 Roasting Company	s80	401001	358259	대전 유성구
+Coffeethoth Roasters	c90	428917	324168	충남 계룡
+Coogee Coffee Roasters	c72	548783	301507	서울 서초구
+Coogee Coffee Roasters	c72	549471	303226	서울 강남구
+Corner Room	f80	554193	304645	서울 성동구
+Crack Roasters	c70	556759	282611	서울 강서구
+Craft Roo	f90	557305	298946	서울 종로구
+Craft Root	f90	619718	453764	강원 속초
+Cream&Tea Coffee room	c90	293653	354671	전남 순천
+Crescendo Coffee Roasters	c80	540528	312688	경기 성남
+Cross Roller	s50	319199	480219	경남 김해
+DAVI Roasters Coffee	c52	353720	531699	울산 중구
+DAVI Roasters Coffee	c52	355089	529969	울산 중구
+DDA BU ROASTERS & BAKERY	c70	273674	371928	전남 여수
+DESERT:the black roastery ground	c60	555537	323618	경기 남양주
+DHAN coffee roasters	c60	478988	315482	충남 천안
+DK COFFEE & ROASTERY	c70	551534	304296	서울 강남구
+DOZO Roastery Coffee	c70	552589	292779	서울 영등포구
+DR. ROBBIN	f73	556076	294621	서울 서대문구
+DSD Coffee Roasters	c80	319194	408506	경남 진주
+Daegu Casino Poker Room	h90	387429	465977	대구 동구
+Daily Roast Coffee	c70	430687	335027	대전 서구
+Daily roast coffee 만년점	c50	436637	338200	대전 서구
+Dal Roll	f70	559324	300047	서울 성북구
+Dawis Roastery	m60	557266	296796	서울 종로구
+Dessert Roy	f80	552731	303490	서울 강남구
+Dis rough	f80	551483	301598	서울 강남구
+Dis rough	f80	559042	302079	서울 성북구
+Door Coffee Roasters	c70	528019	315411	경기 용인
+Dottie Roti	f70	555414	292241	서울 마포구
+Dr Robbin	f72	553134	297028	서울 용산구
+Dr. Robbin	f70	555572	285116	서울 강서구
+Dr. Robbin	f80	550368	301047	서울 서초구
+Dr. Robbin Pizza and Pasta	f80	557081	297893	서울 종로구
+Dripntrip roastery	c80	315886	506406	부산 부산진구
+D’Mine Coffee Roasters	c70	536106	299242	경기 의왕
+EGO by show room	m70	554432	305167	서울 성동구
+ENGLISH ROSE	m70	539689	263663	인천 연수구
+ER Coffee&roasted	c90	529459	311719	경기 용인
+ESPRESSO ROOM	c70	556244	296749	서울 서대문구
+Edison Coffee Roasters	c80	312472	410180	경남 진주
+El Cafe Coffee Roasters	c90	555191	297700	서울 중구
+Eternal Coffee Roasters	f90	588805	309060	경기 동두천
+Euporia COFFEE ROASTERS	c70	553621	300137	서울 용산구
+Euros Coffee Roasters	c72	550281	304068	서울 강남구
+Euros Coffee Roasters	c72	550561	305047	서울 강남구
+Fabrique Coffee Roasters	c90	540134	311064	경기 성남
+Fabrique Coffee Roasters	c90	548576	303085	서울 서초구
+Fasho Coffee Roasters	c60	317445	511710	부산 해운대구
+Fb Coffee Roasters	c80	553631	289946	서울 영등포구
+February Roastera Maseok	c80	563266	328990	경기 남양주
+February Roasters	c70	554618	304378	서울 성동구
+Field Roasters	c70	554080	283997	서울 강서구
+Five Guys Apgujeong Rodeo Street	s90	552597	303974	서울 강남구
+Fleurs sur la route 플르서라구뜨	f72	552471	303807	서울 강남구
+Fleurs sur la route 플르서라구뜨	f82	554705	304019	서울 성동구
+Flightline Tap Room	f80	495769	304294	경기 평택
+Forest ROZI 포레스트 로지	f50	554218	306997	서울 광진구
+Four Stones Coffee Roasters	c70	550986	306417	서울 강남구
+Foyer Roasters	c70	555971	283176	서울 강서구
+Franklin Coffee Roasters	c90	315294	506829	부산 부산진구
+GAPPO ROBA	f60	552374	304146	서울 강남구
+GEA ROCK	c60	575536	488189	강원 강릉
+GURU Coffee Roasters	c80	297054	357848	전남 광양
+Gaenso Coffee Roasters	c90	386194	459390	대구 중구
+Gallery Royal	c90	551523	302981	서울 강남구
+Garage Roster	c70	550060	295074	서울 동작구
+Gato Rothko PUB	f60	323511	508912	부산 금정구
+Geolleung Royal Tombs	s70	521327	298770	경기 화성
+Ginza Royko	f70	520650	311150	경기 화성
+Golden Coffee Roasters	c70	551204	312602	서울 송파구
+Golden Rooster Since 1981	f70	556137	298390	서울 중구
+Gongdeog Roastery	f60	554510	294968	서울 마포구
+Gongone Coffee Roastery	c70	524800	304209	경기 수원
+Gothers Coffee Roastery	c70	464250	406754	경북 문경
+Grande Prêmio Roulette-2	s70	529689	299951	경기 수원
+Gravity Coffee Roasters	c90	492078	305847	충남 아산
+Green Room	f70	315344	511478	부산 수영구
+Grey Honey Roastery	c50	553923	294800	서울 마포구
+Groov'in Roastery	c70	296324	470783	경남 거제
+H COFFEE ROASTERS	c70	557978	296806	서울 종로구
+H Coffee Roasters	c80	554527	305197	서울 성동구
+HAMMER Coffee Roasters	c70	558799	303463	서울 성북구
+HAMMERSMITH ROASTERY	c70	550241	303697	서울 강남구
+HANDIUM coffee roasters 광화문점	c70	556783	298106	서울 중구
+HIT COFFEE ROASTERS	c70	557142	298339	서울 종로구
+Habilis Coffee Roasters	c90	150459	251722	제주 서귀포
+Halo Roasters	c72	302103	279414	전남 나주
+Halo Roasters 2Nd	c70	302311	278778	전남 나주
+Hanam Misari Rowing Center	s50	555380	321338	경기 하남
+Handrix Coffee Roasters	c90	555713	292100	서울 마포구
+Hapsim Roastery	c70	556850	296484	서울 종로구
+Heavy Rotate	c70	550824	289964	서울 영등포구
+Hit Coffee Roasters	c73	553747	300131	서울 용산구
+HitCoffee Roasters	c93	552088	302412	서울 강남구
+Hoi Polloi Coffee Roasters	c90	562528	307654	서울 노원구
+Hong Si Coffee Roastery	c70	566108	278635	경기 고양
+Hotel Royal	h60	499115	291286	경기 평택
+House Of Red Rock	f70	555100	292041	서울 마포구
+Hoveround coffee roasters	c80	543673	287657	경기 광명
+HwaSeong Roastery Coffee	c60	528288	301626	경기 수원
+Hype Rooftop Hookah Lounge	f90	553399	298890	서울 용산구
+Hytte Roastery	c80	315577	506823	부산 부산진구
+Hyundai Department Store Rooftop	m70	352163	543136	울산 동구
+Ignito Coffee Roasters	c90	544757	270441	인천 남동구
+Imi Coffee Roasters	c90	548492	288765	서울 구로구
+Immute Roastery	c70	551634	302217	서울 강남구
+Itaewan ro	s60	553465	299059	서울 용산구
+JB Roastery	c70	314958	292226	광주 동구
+JM Coffee Roasters	c72	318286	521030	부산 해운대구
+JM Coffee Roasters 2호점	c50	317754	519709	부산 해운대구
+Jeju Olle Route 4	s60	127802	271973	제주 서귀포
+Jeju Rooftop Black BBQ	f80	552644	303642	서울 강남구
+Jm Coffee Roasters	c90	331498	517197	부산 남구
+Johnny Rockets	f60	566155	274460	경기 고양
+Johnny Rockets	f80	315965	288078	광주 서구
+Johnny Rockets	f80	387827	462899	대구 동구
+Johnny Rockets	f80	518763	308643	경기 화성
+Johnny Rockets	f80	524219	361327	경기 여주
+Johnny Rockets	f80	532916	312646	경기 용인
+Johnny Rockets	f80	547253	298170	서울 서초구
+Johnny Rockets	f80	550424	300320	서울 서초구
+Johnny Rockets Handcrafted Burger	f60	130586	231690	제주 서귀포
+Joseon Royal Residence	h60	606346	310111	
+Jstn Coffee Roastery	c80	577920	270728	경기 파주
+Just Romantic	c70	547163	293484	서울 관악구
+K.BROS Coffee&Roasters	c90	523610	320100	경기 용인
+K.BROS Coffee&Roasters	c90	528015	322604	경기 용인
+K.Bros Roasters	c70	536767	324579	경기 광주
+KGML Roastery	c80	428559	457626	서울 용산구
+KSB Rodriguez Range	f70	602290	321295	경기 포천
+Kamar Coffee Roasters	c50	555881	291202	서울 마포구
+Kauf Roasters	c90	555631	291581	서울 마포구
+Kudos Coffee Roasters	c90	554860	295505	서울 마포구
+LEE'S ROLL	f70	550429	300370	서울 서초구
+LEESAR COFFEE ROASTERS	c70	555230	301043	서울 중구
+LOHNT Roasters Club	c90	549482	272310	인천 부평구
+La Colombe Coffee Roasters	c80	558025	300392	서울 종로구
+La Valse Sky29 Rooftop	c70	309450	503915	부산 영도구
+La Vie En Rose	h80	553847	307133	서울 광진구
+Lac Rose 라코즈	f80	550740	310334	서울 송파구
+Land Rover Hanyoung motors	s70	314489	509806	부산 남구
+Lay Bricks Coffee Roasters	c90	552051	302440	서울 강남구
+Les Rois Sti Coffee Roasters	c80	567001	278178	경기 고양
+Listening Room by ODE	m70	552676	292866	서울 영등포구
+Living Room	c80	551895	302361	서울 강남구
+Living Room	f70	315637	514198	부산 해운대구
+Log Coffee Roasters	c90	548426	289311	서울 구로구
+Lolo Coffee Roasters	c70	553908	296561	서울 용산구
+Lotte Hotel Ruby Room	h50	550976	309735	서울 송파구
+Lotte World Mall Smoking Room	m70	551304	310432	서울 송파구
+Low Roof	c90	558085	298524	서울 종로구
+L’étang 레땅	f80	320409	505592	부산 동래구
+MAIL ROOM	c70	556615	301890	서울 중구
+MNML Roasters	c70	548915	277988	경기 부천
+Maison de Rouge	f72	559035	301347	서울 성북구
+Maison de Rouge	f72	559096	301922	서울 성북구
+Manhattan Roast & Co	c70	556047	283312	서울 강서구
+Manufact Coffee Roasters	c70	554537	322407	경기 하남
+Manufact Coffee Roasters Yeonhui	c90	556779	292962	서울 마포구
+Marah Coffee Rosters	f70	523924	313521	경기 용인
+MarcoWorks Roasting Lab	f80	554380	305790	서울 성동구
+Maroon Coffee Roasters	c80	529959	304578	경기 수원
+Maven Coffee Roasters	c90	557756	289658	서울 마포구
+Mazal Roasters	f60	313748	511257	부산 남구
+Meek Coffee Roasters	c70	557713	293075	서울 서대문구
+Megaptera Roasters	f70	551962	302495	서울 강남구
+Melt Coffee Roasters	c60	330086	473800	경남 김해
+Merry Go Round	f70	553451	299130	서울 용산구
+Micro Lot Coffee Bar & Roastery	c60	549120	348801	경기 양평
+Milestone Coffee Roasters	f52	552114	303513	서울 강남구
+Milestone Coffee Roasters	f82	552132	302393	서울 강남구
+Milestone Roasting Lab	c70	552192	302537	서울 강남구
+Milk Road	f50	532163	310911	경기 용인
+Millard Coffee Roasters	c80	439424	335283	대전 유성구
+Millo Coffee Roasters	c90	555704	292660	서울 마포구
+Mini & Mill. Roastery Coffee	c70	151494	252590	제주 서귀포
+Miniature Room	m70	558293	298682	서울 종로구
+Minormood brewing room	c60	325661	463557	경남 창원
+Mojo rooftop 모조 루프탑	f80	553506	299221	서울 용산구
+Monad Coffee Roasters	c80	545073	290872	서울 금천구
+Monster Roasters	c90	318033	456369	경남 창원
+Moonduck Coffee Roasters	c70	556515	299033	서울 중구
+Moontan Road	s70	315721	517617	부산 해운대구
+Mr.bean Coffee Roasters	c70	450548	323457	세종 연기
+Mustache Roasters	f90	550833	312762	서울 송파구
+My Routine	c70	554567	291533	서울 마포구
+Mysterious Road	s42	145113	248780	제주 서귀포
+Mysterious Road Point	s60	145039	248786	제주 서귀포
+NH ROYAL CHAMBER	f70	556562	296761	서울 중구
+NOOK Coffee Roasters	c80	533234	310066	경기 용인
+Natural 8 spy party room	f70	553186	296256	서울 용산구
+Noah's Roasting	c82	557142	293501	서울 서대문구
+Noah's Roasting	f92	556706	292871	서울 마포구
+Noahs Roasting	f90	551387	301920	서울 강남구
+Noah’s Roasting Coffee & Bakery	f70	551279	310243	서울 송파구
+Nobear Coffee Roasters	c72	549151	298917	서울 서초구
+Nodoubt Coffee Roasters	c70	385869	449161	대구 달서구
+Nu Roasting Haus	c90	555466	291886	서울 마포구
+O route	c50	555498	292347	서울 마포구
+OGO Coffee Roasters	s70	554852	292130	서울 마포구
+OPIN Roastery	c60	565144	293743	서울 은평구
+OYO Rooftop Hostel	h90	555821	298655	서울 중구
+Ofika Roastery	c70	548606	289172	서울 구로구
+Old Nutty Coffee Roasters	c70	554967	305449	서울 성동구
+On The Road By Caffe Themselves	c80	564403	276160	경기 고양
+On The Root	c50	552659	302936	서울 강남구
+Opera Bean Roasters	c70	547580	295916	서울 관악구
+Origin Haus Roasting Factory	m80	548301	292890	서울 관악구
+Original Romance	c70	140080	225052	제주
+Owl's Rooftop	f90	555013	292053	서울 마포구
+P.O COFFEE ROASTERS	c70	565760	277302	경기 고양
+PARK ROCHE Resort & Wellness	h90	530902	453181	강원 평창
+PARK ROCHE Resort & Wellness	h90	547474	461123	강원 정선
+PAUL coffee roasters	c50	563143	283122	경기 고양
+PORCO ROSSO	f70	558218	300415	서울 종로구
+Pairing Room	f90	552535	304781	서울 강남구
+Pandora Roasters	c90	620182	456799	강원 속초
+Path Roasters	c90	555326	297662	서울 중구
+Paul Roasters	c80	431403	335145	대전 서구
+Pho Roi	f50	554389	294750	서울 마포구
+Pikt Roastery Mangwon	c70	555587	290735	서울 마포구
+Pint Room	f90	556066	299436	서울 중구
+Playground Rooftop Cafe & Bar	f80	555246	292313	서울 마포구
+Poet Room	c70	551486	289260	서울 영등포구
+Pokora Coffee Roasters	f50	588362	374334	강원 춘천
+Porco Rosso	f70	306274	298463	전남 화순
+Proper Coffee Bar Roastery	c70	550696	316941	서울 송파구
+Protokoll Roasters	c92	554632	292012	서울 마포구
+Protokoll Roasters	c92	556776	293137	서울 마포구
+Pub Rookie	f60	531059	282921	경기 안산
+Puff Room	c70	552394	304614	서울 강남구
+Puff Room & Melting Shop	f70	557107	297887	서울 종로구
+QnA room	s70	555315	290342	서울 마포구
+Qooqoo Sushi&roll&salad Bar	f70	574235	305035	경기 의정부
+RIDE n ROLL	m70	547899	311854	서울 송파구
+ROAD VIEW	c70	383914	305808	전북 완주
+ROASTELA	c70	533421	304771	경기 용인
+ROCK	f5x	313888	505886	부산 동구
+ROCK	f76	557151	298938	서울 종로구
+ROCK&ROLL	f90	552588	303722	서울 강남구
+ROI de PASTRY	f70	548228	301620	서울 서초구
+ROKSAN	c90	311129	488889	부산 강서구
+ROLLING PIN	f70	550138	300457	서울 서초구
+ROMA	f72	315021	292336	광주 동구
+RON BLANC	c80	536018	292041	경기 군포
+ROOT	f72	553729	300001	서울 용산구
+ROOTS 루츠	f80	386763	459878	대구 중구
+ROOTS 루츠미술	s90	313586	470969	경남 창원
+RORO11	f70	554968	291838	서울 마포구
+ROTE	c92	555471	290364	서울 마포구
+ROTTI FOR:REST	f70	322091	507969	부산 금정구
+ROTTIBUN	c70	434580	429575	경북 의성
+ROUTE6 Cafe	c60	552795	381602	강원 횡성
+ROUTINE	c70	552213	302594	서울 강남구
+ROUX BAKE	f70	554477	298609	서울 용산구
+ROV로브	m73	317960	507600	부산 부산진구
+ROV로브	m83	315524	506039	부산 부산진구
+ROV로브	m83	315557	506516	부산 부산진구
+ROYAL ANSAN Restaurant	f90	532955	279211	경기 안산
+ROinhome	h80	555472	291369	서울 마포구
+Record Coffee Roasters	c70	551121	304377	서울 강남구
+Red Dining Room	f70	550891	292117	서울 영등포구
+Reflect Coffee Roasting Lab	c70	548678	303091	서울 서초구
+Rethink Roasters	c80	540908	297230	경기 안양
+Ro Seoul	f70	553900	298830	서울 용산구
+RoMori	c80	556542	292194	서울 마포구
+Road 1950 Cafe	c90	491735	281251	당진
+Road to Hana	f50	542703	299604	경기 과천
+Road to Windmill Bakery and Cafe	c80	134222	217464	제주
+Road64	m70	550484	308079	서울 송파구
+Roadhouse	h7x	555666	293343	서울 마포구
+Roadking	f40	463362	345953	충북 청주
+Roadmill	f70	530072	304555	경기 수원
+Roadstar Coffee&Bakery	c70	313252	510938	부산 남구
+RoadstarCoffee Stand	c80	315711	506400	부산 진구
+Roadville	f70	549313	303578	서울 강남구
+Roaster Burger	f70	536196	310615	경기 성남
+Roasteria	c70	149267	247524	제주 경산
+Roastery COO	c70	553846	308828	서울 광진구
+Roastery Cafe 담담	c70	133897	226256	제주
+Roastery N5RM	c70	554050	306602	서울 광진구
+Roastery Ragon	c70	556019	283028	서울 강서구
+Roastery U	c70	605550	468243	강원 양양
+Roastery cafe MOANI	c90	536434	308915	경기 성남
+Roasting Day	c70	544762	288414	경기 광명
+Roasting Dragon	c70	553895	313622	서울 강동구
+Roasting Factory	c70	385200	448353	대구 달서구
+Roasting Factory	c70	549743	304441	서울 강남구
+Roasting House COFFEE TREE	c70	553206	302712	서울 강남구
+Roasting House Ryu 로스팅 하우스 류	c80	386877	459936	대구 중구
+Roasting Sigo	c70	386726	459300	대구 중구
+Roasto	c70	557804	302196	서울 종로구
+Roastory	c50	438150	332571	대전 유성구
+Robata Libra Room	f90	552276	304261	서울 강남구
+Robata Mija	f70	556360	318954	경기 하남
+Robataya Seoul	f70	552703	304571	서울 강남구
+Robb Hall Theatre	s70	556947	293726	서울 서대문구
+Robbie Dhu	m60	554588	292100	서울 마포구
+Robero Hotel Jeju	h70	151309	252201	제주 서귀포
+Robert Bosch Korea in Daejeon	s70	444151	340173	대전 대덕구
+Robert Harris	c80	546611	302277	서울 서초구
+Robin's Square	f90	555063	292301	서울 마포구
+RoboCook	f60	481795	315537	충남 천안
+Robocook	f50	435259	337667	대전 서구
+Robot Gimbap	f70	545264	245149	인천 중구
+Roche Cafe	c70	547473	461102	강원 정선
+Rock Hotpot	f70	546648	238972	인천 중구
+Rock The Who	f80	556912	298507	서울 중구
+Rock'N Roll Wook's	c60	550949	308197	서울 송파구
+Rocka Doodle	f70	553496	298811	서울 용산구
+Rocka Doodle	f72	550641	305625	서울 강남구
+Rocka Doodle	f72	554225	305210	서울 성동구
+Rocka Doodle	f73	552560	303646	서울 강남구
+Rockers	f90	556943	298796	서울 중구
+Rockport Timesquare점	m60	551807	290321	서울 영등포구
+Rocks	f50	555489	293033	서울 마포구
+Rocks	f50	556890	297701	서울 중구
+Rocky Beer Bar	f50	556913	298517	서울 중구
+Rocky Mountain Chocolate Factory	f40	550306	303928	서울 강남구
+Rocky NO.1	f70	556907	298509	서울 종로구
+Rocky's Burger	f90	508047	305057	경기 평택
+Rocohaus	c70	550885	306581	서울 강남구
+Rocu coffee room	c90	555379	307368	서울 광진구
+Rodem Tree	c70	529796	296874	경기 수원
+Rodem house	h70	550763	302658	서울 강남구
+Rodemtree	h50	537030	439300	강원 평창
+Rodeo Town	m60	434823	338809	대전 서구
+Rodolphe Le Meunier	m70	549647	299827	서울 서초구
+Roffi Coffee	c60	384780	521424	경북 경주
+Rofos Korea	f50	550326	312909	서울 송파구
+Roger Vivier	s90	550473	300441	서울 서초구
+Rohae 로해 서울	c72	552683	304488	서울 강남구
+Rohae 로해 서울	s72	551855	305566	서울 강남구
+Rohan Coffee	c40	315222	505712	부산 부산진구
+Rohan Coffee	c70	311773	504002	부산 동구
+Rohi Merci	c80	566425	329195	경기 남양주
+Roi	c76	550546	305235	서울 강남구
+Roi Guest House	h70	556306	292399	서울 마포구
+Roi Spoon	f60	527098	315306	경기 용인
+Roji	f42	552373	303772	서울 강남구
+Roji Coffee	c90	553926	296938	서울 용산구
+Roji Ramen Stand	f80	310194	503143	부산 중구
+Roji monster ice cream	f80	550850	306092	서울 강남구
+Rokntv 한국뉴스티브이	f80	549199	292705	서울 관악구
+Roks Ulsan	s70	350191	538244	울산 남구
+Rokstar Chicken	f70	550355	302349	서울 강남구
+Roland Berger Seoul	s90	557084	297787	서울 종로구
+Roland DG Korea	f70	551940	289881	서울 영등포구
+Roll & Bun	f70	554363	305108	서울 성동구
+Roll And Sushi 롤엔스시	f70	124392	221575	제주 서귀포
+Roll Cake House	f70	551806	310165	서울 송파구
+Roll In Jamsil	f70	551752	310089	서울 송파구
+Roll in Ikseon	f60	557430	298976	서울 종로구
+Roll&Bake	f70	278642	238326	전남 목포
+Roller City	s70	550641	300092	서울 서초구
+Roller Line	s70	317830	507923	부산 부산진구
+Rolling	c9x	386851	459817	대구 중구
+Rolling Brewing	c70	151306	252905	제주 서귀포
+Rolling Hills	h94	519022	283874	경기 화성
+Rolling Hills Bar	f70	519033	283843	경기 화성
+Rolling Hills Kids Zone	s50	519111	284080	경기 화성
+Rolling Hills Swimming Pool	s70	519005	283873	경기 화성
+Rolling Pasta	f70	313692	510041	부산 남구
+Rolling Pasta	f70	547183	262627	인천 중구
+Rolling Pasta	f82	555734	293757	서울 마포구
+Rolling Pasta	f90	548542	278189	경기 부천
+Rolling Pasta	f90	549257	272381	인천 부평구
+Rolling Pasta	f92	558158	300354	서울 종로구
+Rolling Pasta Jongno	f90	556952	298802	서울 중구
+Rolling Pin	c62	556396	298250	서울 중구
+Rolling Pin	c90	382483	462293	대구 수성구
+Rolling Pin	f60	442539	339020	대전 유성구
+Rolling Pin	f60	479822	310127	충남 천안
+Rolling Pin	f70	317902	414573	경남 진주
+Rolling Pin	f70	319366	408370	경남 진주
+Rolling Pin	f72	556716	300880	서울 중구
+Rolling Pin	f80	520246	307334	경기 화성
+Rolling Pin Bakery and Cafe	f80	538115	265672	인천 연수구
+Rolling Pin 롤링핀	f70	385407	463467	대구 수성구
+Rolling Pin 롤링핀 대구 상인점	f50	382235	453143	대구 달서구
+Rolling Tribe	c70	528861	309920	경기 용인
+Rolling pin 롤링핀 명일캐슬점	f70	555391	314417	서울 강동구
+Rollingpasta	f70	309900	503194	부산 중구
+Rollingpasta	f70	317960	507600	부산 부산진구
+Rollin’ Balloon	m70	555646	293256	서울 마포구
+Rollky	f50	135052	218354	제주
+Rolls Cafe & Flagship Store	c70	555863	292094	서울 마포구
+Rolypoly cotto	f90	551145	304227	서울 강남구
+Romance Papa	c90	387018	458466	대구 중구
+Romanchic korea	m90	550982	305148	서울 강남구
+Romantic Standard	f70	530822	282737	경기 안산
+Romanticus	f80	551559	310786	서울 송파구
+Romantium	f70	383511	312560	전북 전주
+Romanée-Conti	f90	558441	298240	서울 종로구
+Rombo Coffee	c70	555468	293286	서울 마포구
+Rome Coffee	c70	551614	304008	서울 강남구
+Romgok	c80	554846	307260	서울 광진구
+Romis Bakery	f70	553459	298803	서울 용산구
+Ronnefeldt	c72	556988	297323	서울 종로구
+Ronnefeldt	f82	550668	305217	서울 강남구
+Ronnefeldt Tea House	f90	556535	296574	서울 중구
+Ronnefeldt Teehaus 1823	f70	549700	302973	서울 강남구
+Ronnenfeldt Tea Bar	c90	550937	306000	서울 강남구
+Ronnie's Dough	f90	387121	459878	대구 중구
+Ronnie's Garage	f90	386942	458971	대구 중구
+Roof & Cloud	s60	522387	311560	경기 용인
+Roof Cat Me Cat Cafe Myeongdong	c70	556191	298653	서울 중구
+Roof Forest	f50	530112	311785	경기 용인
+Roof11 PUB	f90	539781	311113	경기 성남
+Roof5	c90	466566	349527	충북 청주
+Roof808	f70	550435	302489	서울 강남구
+Rooftop	f7x	316120	519381	부산 해운대구
+Rooftop Bar Diamante	f70	552705	304675	서울 강남구
+Rooftop Bar Floating	f70	556129	298685	서울 중구
+Rooftop Bar Floating	f90	555576	292168	서울 마포구
+Rooftop G	f80	555256	292142	서울 마포구
+Rooftop Jini	f80	555700	292138	서울 마포구
+Rooftop Pool	s50	556639	300433	서울 중구
+Rooftop Urban Beach	f90	555008	292056	서울 마포구
+Rooftop22st	s50	552666	303978	서울 강남구
+Rooftop9	f80	618000	461179	강원 속초
+Room #31301	h70	565644	467022	강원 평창
+Room+plus民宿	h80	555551	291138	서울 마포구
+Room2243	m50	553119	299372	서울 용산구
+Room557	s60	551924	269096	인천 부평구
+Room606	f80	316978	406232	경남 진주
+Room606	f80	319080	463500	경남 창원
+Room606	f80	323586	468543	경남 창원
+Room99 Club	f70	583036	314866	경기 포천
+RoomLescape 방탈출카페	c70	548294	293021	서울 관악구
+RoomMate in DMC	h60	555871	294587	서울 마포구
+Roomine Pension	h70	148427	290151	제주 서귀포
+Rooming	m70	548587	300368	서울 서초구
+Roong	f80	315475	511729	부산 수영구
+Roooom	c70	528281	297495	경기 수원
+Roopretelcham Cafe	c70	481729	315475	충남 천안
+Roost Place	f90	555813	285512	서울 강서구
+Roost place	f70	151495	252544	제주 서귀포
+Root Everyday	f50	552474	303837	서울 강남구
+Root17	c60	548047	296325	서울 관악구
+Rootb Coffee	c70	539490	310889	경기 성남
+Rootb Coffee	c70	554382	306254	서울 성동구
+Rooter Coffee	c80	556971	296092	서울 서대문구
+Rootplant	c90	534491	315176	경기 광주
+Rootplant 루트플랜트	c80	321405	280808	광주 광산구
+Rootroute 루트루트	c72	125559	257281	제주 서귀포
+Rootroute 루트루트	c72	125806	256921	제주 서귀포
+Rootsquare	f90	494277	343176	충북 진천
+Rope Bakery	f80	546734	313921	경기 성남
+Rora	c80	558281	292654	서울 서대문구
+Rora Beat	s80	524516	306194	경기 수원
+Roro space 로로스페이스	s82	549773	299115	서울 서초구
+Roro space 로로스페이스	s82	551483	301598	서울 강남구
+Roro417	f80	124505	256480	제주 서귀포
+Rosa Bella	f50	554831	292165	서울 마포구
+Rosa Cafe	c70	512419	402027	서울 양천구
+Rosa Pension	h52	545491	339477	경기 용인
+Rosabell Hotel	h80	533380	279150	경기 안산
+Rosana Boutique Hotel	h90	550596	309756	서울 송파구
+Rosarium 묵주반지	m90	550912	313063	서울 송파구
+Rose	c52	529800	363699	경기 여주
+Rose	c52	531205	363932	경기 여주
+Rose	c72	555568	292818	서울 마포구
+Rose Hill	f90	560807	302840	서울 성북구
+Rose Park	s50	385778	451475	대구 달서구
+Rosehill Grill	f90	549996	303651	서울 강남구
+Rosemela	m80	551023	315130	서울 송파구
+Roseum Flower	m50	552524	303651	서울 강남구
+Rosiéne	c80	557068	293710	서울 서대문구
+Rosmarino	f80	489699	302917	충남 아산
+Rossi Mango	f90	550640	302460	서울 강남구
+Rossiice	f50	554000	320599	경기 하남
+Rossini	f90	557839	298567	서울 종로구
+Rosso	c82	558284	298121	서울 종로구
+Rosso 1924	f90	555455	292169	서울 마포구
+Rosso Coffee	c70	315887	505730	부산 부산진구
+Rosso Pasta	f70	563438	292052	서울 은평구
+Rosso Seoul	f70	553408	300575	서울 용산구
+Rostery Lahg On	c70	540200	310832	경기 성남
+Rosting Masters Hapjeong Branch	c90	555288	291384	서울 마포구
+Rostra Coffee	c70	548356	303523	서울 서초구
+Rosy Coffee	c70	577104	495001	강원 강릉
+Rotary Chicken	f60	555217	292098	서울 마포구
+Roti Thai	s80	573497	304008	경기 의정부
+Rotiboy	f70	557999	287581	서울 마포구
+Rotti Bun	c70	496827	327409	경기 안성
+Rotutu	c90	540080	310873	경기 성남
+Rouen Patisserie & Entremet	f70	564270	279221	경기 고양
+Rough Gloss	c72	557025	292839	서울 서대문구
+Rough Green	c90	142368	240208	제주
+Rough Life Coffee	f70	150068	253029	제주 서귀포
+Rough Roasters	f90	355348	530280	울산 중구
+Rough bake shop	f80	386062	463445	대구 수성구
+RoughWild	f80	566789	277532	경기 고양
+Roughcoffeebar	c90	319826	408569	경남 진주
+Roughcut	c80	313942	291653	광주 남구
+Roughgloss	f80	560193	289214	경기 고양
+Roughgloss	f82	556601	292230	서울 마포구
+Roun Shabu Shabu & Salad Bar	f70	387505	459615	대구 중구
+Round Circle	c70	550469	311084	서울 송파구
+Round Coffee Square	c70	388491	461001	대구 북구
+Round Off	c60	557230	298476	서울 종로구
+Round Rectangle	f80	556187	292632	서울 마포구
+Round2	f90	384686	521406	경북 경주
+Roundbox	s50	571327	279469	경기 고양
+Rounded	c90	410775	433186	경북 구미
+Roundnd	c90	556602	297235	서울 중구
+Roundround	f70	395420	456510	대구 북구
+Rousearouse	f50	552189	304221	서울 강남구
+Route	c7x	451883	325266	세종 연기
+Route 102	c70	475963	297469	충남 아산
+Route 117	c80	355585	531991	울산 중구
+Route 439	m50	551419	289394	서울 영등포구
+Route 442	c90	551471	289418	서울 영등포구
+Route 66	c60	561855	246240	인천
+Route 66	f70	553381	299416	서울 용산구
+Route 7	f60	537925	297328	경기 안양
+Route 889	f90	527424	319425	경기 용인
+Routine	c90	559172	302010	서울 성북구
+Routine759	f50	462604	346341	충북 청주
+Rowani	m80	550786	273077	인천 부평구
+Rowrise Coffee	c70	549217	299108	서울 서초구
+Roxy LP Pub	f90	553869	298786	서울 용산구
+Roy Toast	f70	430825	334770	대전 서구
+Roy's Taco	f50	549985	277755	경기 부천
+Royal Ballet & Fit	s60	556890	297701	서울 중구
+Royal Emporium Hotel	h90	549186	257826	인천 중구
+Royal Ferry Cookie	m70	553950	305664	서울 성동구
+Royal Hotel	h60	496024	304575	경기 평택
+Royal Hotel Seoul	h90	556427	298559	서울 중구
+Royal India	f80	566198	276752	경기 고양
+Royal Indian Restaurant	f90	554186	306644	서울 광진구
+Royal Indian Restaurant	f90	557238	301276	서울 종로구
+Royal Lounge	s70	551526	302979	서울 강남구
+Royal Melting Club	c80	553713	300140	서울 용산구
+Royal Mile	c70	554742	281935	서울 강서구
+Royal Motel	h70	553703	510446	강원 동해
+Royal Roastery	c70	476801	298118	충남 아산
+Royal Roastery	f70	529114	306730	경기 수원
+Royal Square Hotel	h80	556076	281033	서울 강서구
+Royal Steakhouse and Pizza	f90	556082	281024	서울 강서구
+Royal Tomb of King Sejong	s82	530487	361167	경기 여주
+Royal Tomb of King Sejong	s82	530789	360351	경기 여주
+Royal Tomb of King Suro	s80	323414	487858	경남 김해
+Royal Tomb of Queen Jeonghyeon	s70	550954	304718	서울 강남구
+Royal Tombs of the Joseon Dynasty	s70	519508	445504	강원 영월
+Royal X Club	c70	517043	288784	경기 화성
+Roynet Hotel SEOUL MAPO	h70	554186	294833	서울 마포구
+Roys	f80	551375	310380	서울 송파구
+Rue coffee roasters	c50	387802	462931	대구 동구
+Rue6 Coffee Roasters	c80	498956	310054	경기 평택
+Ruleless Roasters	c60	279524	243134	전남 목포
+Ryans Coffee Roasters	c90	554587	297159	서울 용산구
+Ryu Coffee Roasters	c90	386881	459945	대구 중구
+Ryuji Coffee Roasters	c70	124734	256110	제주 서귀포
+SECTOR COFFEE ROASTERS	c72	556442	299277	서울 중구
+SMT China Room	f90	552893	299331	서울 용산구
+SMT China Room Cheongdam	f80	552529	305084	서울 강남구
+SMT Korea Room	f90	552543	305203	서울 강남구
+SODIC Pub&Show room	f50	554121	289105	서울 영등포구
+Saamann Coffee Roasters	c70	558948	300543	서울 성북구
+Salamander Coffee Roasters	c80	559268	291389	서울 은평구
+Salon A Gangnam 살롱에이 강남점	s60	550304	302654	서울 강남구
+Salon de Moon Garden 살롱드문가든	c70	124671	256419	제주 서귀포
+Sanchez roasters	c70	555220	297214	서울 중구
+Scented Coffee Roasters	c90	331369	298181	전남 담양
+Second Room	f80	396569	271639	전북 군산
+Sector Coffee Roasters	c92	556090	299390	서울 중구
+Shelter Coffee Roasters	c62	549890	278301	경기 부천
+Shelter Coffee Roasters	c62	550052	275609	경기 부천
+Shortcut Roasters	c90	569667	279870	경기 고양
+Side Room	s70	558278	298099	서울 종로구
+Signature Roasters	c90	538084	295900	경기 안양
+Simple Matter Coffee Roasters	c90	552936	284600	서울 양천구
+Sinchon Roasting Library	f90	555708	293642	서울 마포구
+Sixteen Burger Road	f70	550603	288261	서울 구로구
+Slam Coffee Roastery & Bake Shop	c70	539050	308979	경기 성남
+Slate Room Coffee	c70	126553	230457	제주 서귀포
+Slow On Coffee Roasters	c70	559980	314533	경기 구리
+Soma Coffee Roasters	c80	559298	299891	서울 종로구
+Song Of Songs Roasters	c70	552420	302670	서울 강남구
+Song to me coffee Roasters & pub	c70	552529	289766	서울 영등포구
+Space Rora	s50	554577	306033	서울 성동구
+Spill The Coffee Roastery	c70	576487	489146	강원 강릉
+St.535 Roasting & Specialty Coffee	c90	550436	294206	서울 동작구
+Stitch Coffee Roasters	c90	532188	309827	경기 용인
+Strada Roasters	c72	553709	296990	서울 용산구
+Strada Roasters	c72	554585	295492	서울 마포구
+Stunning Coffee Roasters	c70	549722	301845	서울 서초구
+Suda Room Cafe	c50	382190	314899	전북 전주
+Sunset Royal	f80	554615	292290	서울 마포구
+Superb Coffee Roasters	c70	550194	276887	경기 부천
+Sushi Go Round	f60	499129	308562	경기 평택
+Sweet Coffee Roasters	c60	553503	313634	서울 강동구
+Sweet Road	f90	316128	456821	경남 창원
+Swiss Rosen Hotel Gyeongyu	h70	384044	529261	경북 경주
+T 1	f70	555118	292226	서울 마포구
+T1 Basecamp Busan	f70	316102	516137	부산 해운대구
+T12필라테스 흑석점	s70	326594	314597	서울 중구
+TBR The Back Room	f90	316248	516013	부산 해운대구
+TEA ROOM WONDER BREW	c70	554812	304320	서울 성동구
+TEAL ROASTERS	c70	555766	292810	서울 마포구
+TFT Coffee Roasters	c90	551978	293028	서울 영등포구
+THE BARN Coffee Roasters Berlin	c90	555886	299989	서울 중구
+THE ROADTING MASTERS	c70	555982	292160	서울 마포구
+TNT Rooftop Lounge	f90	353754	533529	울산 남구
+Terrace Room	f70	552454	304269	서울 강남구
+Texas Roadhouse	f9x	561590	315298	경기 남양주
+Texas Roadhouse camp Humphreys	f92	496373	300520	경기 평택
+Texas Roadhouse camp Humphreys	f92	496534	300180	경기 평택
+Thaddaeus Ropac Seoul	s80	553682	301265	서울 강남구
+Thai Meeting Room	f60	578096	284907	경기 파주
+Thank You Roasters	c60	535674	314465	경기 성남
+Thatcoffee Roasters	c90	555518	293957	서울 마포구
+The Barn Coffee Roasters	c70	151362	252862	제주 서귀포
+The Barn Coffee Roasters Berlin	c70	386642	459092	대구 중구
+The Barn Coffee Roasters Berlin	c70	554077	306023	서울 성동구
+The Drawing Room	f90	556535	298145	서울 중구
+The Flat Rosters	c60	552033	302309	서울 강남구
+The Pizza Rocker	f80	435113	338804	대전 서구
+The Print Room	s80	561248	292628	서울 은평구
+The ROOM	c50	554268	300268	서울 용산구
+The Roaster 59	c70	546495	295223	서울 관악구
+The Ronin	c50	555427	292722	서울 마포구
+The Roof Seoul	f90	556374	298543	서울 중구
+The Rooftop	f70	556224	298186	서울 중구
+The Rose & Crown Ale House	f90	553472	299197	서울 용산구
+The Rouge Flower	m72	550732	302149	서울 강남구
+The Rouge Flower	m72	551271	301910	서울 강남구
+The Round	f92	551996	305765	서울 강남구
+The Round	f92	552297	304252	서울 강남구
+The Royal Food & Drink	f70	554740	298402	서울 용산구
+The Royal Indian Restaurant	f80	499262	308759	경기 평택
+The Roydin	f70	565176	368267	강원 홍천
+Theos Coffee Roasters	c70	565493	334383	경기 남양주
+Tide Coffee Roasters	c90	315761	517292	부산 해운대구
+Tieris Tea Tasting Room	c70	554798	291568	서울 마포구
+To-Go Coffee Roaster	c60	382190	314899	전북 전주
+Today At Roastery Cafe	c80	430849	335456	대전 서구
+Totot Coffee Roastery	c70	138925	222616	제주
+Touch Sky Rooftop Bar	f50	539317	263278	인천 연수구
+Trattoria Romagna	f80	529782	304562	경기 수원
+Trattoria Romagna 뜨라또리아 로마냐	f90	549775	299445	서울 서초구
+Trunk Room	c70	555535	290913	서울 마포구
+Twodots Roasters	c80	481035	310389	충남 천안
+Twosome Place Roastery Cafe	c90	550480	302470	서울 강남구
+Uma Coffee Roasters	c70	564737	291429	서울 은평구
+Unity coffee roasters	c80	479618	316056	충남 천안
+Upnd coffee roasters	c90	556452	298360	서울 중구
+Urban Roof	f70	556285	292557	서울 마포구
+Urpick Roastery	c70	548520	298433	서울 서초구
+Utility Coffee Roasters	c90	553451	296068	서울 용산구
+VICE VERSA roastery	c90	315817	506657	부산 부산진구
+VURU Coffee Roasters	c40	556375	305597	서울 동대문구
+Ventura Coffee Roasters	f80	561452	303120	서울 강북구
+Veto coffee roasters	c50	463795	349274	충북 청주
+Villa Roma	f60	314916	294333	광주 동구
+Vinter Coffee Roasters	c70	552166	302011	서울 강남구
+Vinter Coffee Roasters	f70	553882	313985	서울 강동구
+Visionstroll Roastery	c70	556724	292872	서울 서대문구
+WERK ROASTERS	c70	315262	506626	부산 부산진구
+Werk Roasters	c60	315613	511301	부산 수영구
+Westurn Rooftop Pool	s70	540525	262952	인천 연수구
+White Rock	f70	554343	297381	서울 용산구
+Whole Ro	c70	518122	312605	경기 화성
+Wick Coffee Roasters	c70	553850	307871	서울 광진구
+Will Coffee Roasters	c72	562051	283137	경기 고양
+Will Coffee Roasters	c72	562343	283502	경기 고양
+Woori roasters	f80	321566	470948	경남 창원
+Workers Coffee Roasters	c90	550489	310173	서울 송파구
+Xs Brewing Room	f50	541770	267535	인천 연수구
+Y Coffee Roasters 와이커피 로스터스 랩	c90	548854	298847	서울 서초구
+YM Espresso Room	c90	564090	292091	서울 은평구
+Yangpyeong Rosa Pension	h50	545552	339469	경기 용인
+Yeon Roastery	c70	583227	351090	경기 가평
+Yolk Coffee Roasters	c60	551386	302804	서울 강남구
+Yong Hae Ro Korean Restaurant	f50	150772	250459	제주 서귀포
+Yongduam Rock	s70	151588	251175	제주 서귀포
+Yunsi Coffee Roasters	c90	566454	278581	경기 고양
+all round one	h80	562923	367893	강원 홍천
+baskin robbins 31	f70	308186	408637	경남 사천
+baskin robbins 31 김해 이마트	f70	322958	487205	경남 김해
+cafe Bless Roll	f80	556942	318288	경기 하남
+cafe Roy69	c60	314740	291461	광주 동구
+cafe roca	f70	621103	449397	강원 고성
+cisne tea room	c50	462541	343004	충북 청주
+coffee roman	m50	317960	507600	부산 부산진구
+curf roasters	c60	550003	304280	서울 강남구
+daily brew coffee & roasters	c80	398264	268214	전북 군산
+dr ROBBIN	c70	553357	300873	서울 용산구
+eercoffee roasters	c70	554508	294429	서울 마포구
+gnocchi room	f80	554170	304778	서울 성동구
+heol coffee roasters	c70	528858	301469	경기 수원
+keebo ROCK & ROLL	f70	552472	292414	서울 영등포구
+new wave coffee roasters	c70	552425	287378	서울 양천구
+opera bean roasters	c60	546623	303566	서울 서초구
+puff room x Cheese Room	f70	551373	310437	서울 송파구
+roasters	c62	498640	313097	경기 평택
+robataikkon	f50	309810	502618	부산 중구
+rodem 로뎀	c60	288911	469402	경남 거제
+rodri.cafe	c80	556529	301399	서울 중구
+rohelg	c70	554662	297586	서울 용산구
+roi spoon restaurant	f70	276305	366561	전남 여수
+rolly coffee 고성 롤리커피	c82	624346	451270	강원 고성
+rolly coffee 고성 롤리커피	c92	624219	451298	강원 고성
+rookie	s70	553453	301086	서울 용산구
+rooptplant	c70	534486	315173	경기 광주
+root coffee	c80	500263	311350	경기 평택
+rough seoul	c70	555564	290804	서울 마포구
+salon de the papillon 파피용 살롱 드 떼	c60	132594	283664	제주 서귀포
+union coffee roaster	c70	562982	307534	서울 노원구
+wyym coffee rosters	c80	549680	312559	서울 송파구
+月松 Euro Bakery & Roastery	c70	584382	355244	강원 춘천
+갯벌	f80	553164	287598	서울 양천구
+갯벌마미	f50	478170	245200	충남 서산
+갯벌부흥펜션	h50	475640	229800	충남 태안
+갯벌식당	f70	562321	238120	인천
+갯벌애꼬막 시청점	f80	382491	314636	전북 전주
+갯벌에꼬막	f70	382490	314641	전북 전주
+갯벌의 조개	f70	545199	286376	경기 광명
+갯벌의 조개	f70	548734	298040	서울 동작구
+갯벌의 조개	f70	552106	292403	서울 영등포구
+갯벌의 진주	f70	550802	302377	서울 강남구
+갯벌의 진주	f80	562002	291902	서울 은평구
+갯벌의 진주	f90	549622	312137	서울 송파구
+갯벌의조개	f70	560185	317310	경기 남양주
+갯벌의조개 광안리점	f80	315582	512307	부산 수영구
+갯벌의조개 안산사동점	f70	529530	285348	경기 안산
+갯벌의진주	f60	548830	255888	인천 중구
+갯벌의추억	f60	547767	289114	서울 금천구
+갯벌이야기 펜션	h80	525751	256207	경기 안산
+갯벌집	f70	315534	512145	부산 수영구
+갯벌팰리스	f90	529739	286337	경기 안산
+갯벌회포차	f40	538676	293076	경기 안양
+갯벌횟집	f80	534091	268848	경기 시흥
+거청저수지	s50	502497	324120	경기 안성
+고운동커피 roasters	c70	322403	479205	경남 김해
+곶자왈 에코로드 Gotjawal Eco Road	s72	144633	267278	제주
+곶자왈 에코로드 Gotjawal Eco Road	s72	144694	266719	제주
+껀룽	f70	528959	299947	경기 수원
+남맥나주곰탕둔산점	f40	434993	338726	대전 서구
+노베어커피로스터스 nobear coffee roasters	c70	549736	299254	서울 서초구
+대한불교조계종 희방사	s90	491994	445705	영주
+덕천418 X Rolling Pin	c70	383053	467380	대구 수성구
+둔촌마을 갯벌	s50	282767	403211	
+라운즈 ROUNZ	m80	541105	311800	경기 성남
+로다 Roda	f80	554092	307137	서울 광진구
+로데오 김밥 RODEO KIMBOB	f70	552431	303835	서울 강남구
+로메레안 Romerean	f70	549043	424998	강원 횡성
+로메인 Romaine	f80	316700	515966	부산 해운대구
+로바타 라이브라 ROOM	f70	552268	304278	서울 강남구
+로브네어, rovneir	c70	386016	461665	대구 수성구
+로빈훗 Archery Cafe Robin Hood	s70	555886	299989	서울 중구
+로스트포스트 커피바 RoastPost Coffee Bar	c70	563816	283589	경기 고양
+로스팅시고 roastingsigo	c80	387828	447967	대구 대구
+로얄워터 연남점 ROYALWATER Yeonnam	s70	556178	292539	서울 마포구
+로얄케익 Royal Cake	f70	552575	303779	서울 강남구
+로와 rowa	f80	315640	512278	부산 수영구
+로이즈 Roys	f70	531334	308147	경기 용인
+록카 Rokka	f80	354677	531577	울산 중구
+롤러팡 Roller Pang	s60	521479	304378	경기 화성
+롤린우드 Rollinwood Bakeshop & Cafe	c90	552180	304284	서울 강남구
+롤링테이블 Rolling Table	f60	480199	311981	충남 천안
+롤링파스타 Rolling-Pasta	f70	555624	292465	서울 마포구
+롤링핀 Rolling Pin 경주황성점	f70	388433	522405	경북 경주
+롤팽드파리 Rollpain De Paris	f70	325431	486630	경남 김해
+루트185 Route185	m80	543543	313563	경기 성남
+루트나인 rootnin9	f80	587871	372751	강원 춘천
+루티드 Rooted	f70	551133	311159	서울 송파구
+마크로스터스 Marc Roasters	c90	541547	272911	인천 남동구
+멘붕	f70	434625	339172	대전 서구
+명품한우 해성	f50	477810	356683	충북 증평
+문빵9	f50	123523	231295	제주 서귀포
+물랑로제 Moulin Rosé	f60	538383	264314	인천 연수구
+미나리 살롱	c60	382045	314647	전북 전주
+바다와 갯벌	f70	553111	307906	서울 광진구
+백미리 갯벌 체험장	s80	514344	267941	경기 화성
+부여맛집 숙성한우전문 서동한우	f62	427954	286144	충남 부여
+부여맛집 숙성한우전문 서동한우	f62	428326	289203	충남 부여
+브리즈 커피 살롱	c70	553868	296827	서울 용산구
+블루룸 Blue Room	f80	557329	299046	서울 종로구
+비각거리	f70	529631	363517	경기 여주
+비각성인전문태권도장	s80	553715	306833	서울 광진구
+빈입니다	c70	555344	295598	서울 마포구
+살롱 굿루쓰	f90	561016	292228	서울 은평구
+살롱 녹원	f70	556240	299513	서울 중구
+살롱 드 몽슈슈 가로수점	f70	552235	302168	서울 강남구
+살롱 드 뮤흐	f90	553469	300523	서울 용산구
+살롱 드 사운드	c70	560414	296107	서울 종로구
+살롱 드 시그니엘	h70	551199	310210	서울 송파구
+살롱 드 아난티 겐지	f70	551611	303094	서울 강남구
+살롱 드 이터널저니	c70	562490	348038	경기 가평
+살롱 드 제주	f70	381266	462103	대구 수성구
+살롱 드 카페	c70	551158	303188	서울 강남구
+살롱굿루쓰 Salon Good Luz	c60	523610	320100	경기 용인
+살롱데상	s80	555323	290581	서울 마포구
+살롱데플러	m80	560874	291321	서울 은평구
+살롱드 쥬	f90	551337	312268	서울 송파구
+살롱드 호우섬	f70	550455	300423	서울 서초구
+살롱드101	f50	315640	506103	부산 부산진구
+살롱드계단길	f70	314985	290424	광주 동구
+살롱드곱떡	f70	550223	302705	서울 강남구
+살롱드공공	f70	514934	306879	경기 오산
+살롱드꽃 플라워 스튜디오,Jeju	m80	480081	254443	서울 강남구
+살롱드낭만	f90	555682	290772	서울 마포구
+살롱드노마드	c80	588139	373235	강원 춘천
+살롱드느루	f80	555675	293349	서울 마포구
+살롱드닥터튠즈라운지	f90	552488	304096	서울 강남구
+살롱드도화 Salon De Dohwa	c80	553813	294682	서울 마포구
+살롱드딸기	f80	557033	300909	서울 종로구
+살롱드떼끌레르	c50	386606	460177	대구 중구
+살롱드라뮤즈	f50	556646	292823	서울 서대문구
+살롱드마고	m80	371325	323785	서울 중구
+살롱드마망카페	c70	549889	278305	경기 부천
+살롱드무무	m60	295489	348151	전남 순천
+살롱드민	f70	555033	292102	서울 마포구
+살롱드뱅	f80	435831	334466	대전 유성구
+살롱드북	m50	548032	295700	서울 관악구
+살롱드비키	f80	565485	287646	경기 고양
+살롱드사송	c70	541956	311671	경기 성남
+살롱드상상	f90	556294	291298	서울 마포구
+살롱드소년상회	f80	553382	307517	서울 광진구
+살롱드수다	f70	461866	344896	충북 청주
+살롱드오하	f42	622376	458562	강원 속초
+살롱드오하	f52	621659	459516	강원 속초
+살롱드이꼬이	s80	551957	293162	서울 영등포구
+살롱드인사	f90	319058	407301	경남 진주
+살롱드키코 서울대입구역점	s80	548045	295277	서울 관악구
+살롱드파이브	c90	550264	302279	서울 서초구
+살롱드팔당	c90	555576	323621	경기 하남
+살롱드프롬삼송점	c70	565000	279999	경기 고양
+살롱드해변	c70	621676	459530	강원 속초
+살롱드호우섬	f70	554434	304372	서울 성동구
+살롱순라	f90	557419	299166	서울 종로구
+살롱시소	s50	528420	301901	경기 수원
+살롱인더반	h60	549910	272719	인천 부평구
+살롱인양재천	m90	547777	303947	서울 서초구
+살롱제이드	s80	583270	354231	강원 춘천
+서동공원	s72	400089	305858	전북 익산
+서동공원	s7x	427098	291139	충남 부여
+서동관	f90	567102	274764	경기 고양
+서동낙지	f60	321399	510352	부산 금정구
+서동미로시장	m80	321550	510380	부산 금정구
+서동사	s50	268932	230991	
+서동생선가김치찌개	f70	400230	304304	전북 익산
+서동생활공원	s53	331580	425733	경남 의령
+서동생활공원	s53	331965	426409	경남 의령
+서동시장	m70	394321	295083	전북 익산
+서동요 세트장	s60	414490	282319	
+서동요테마파크	s80	414554	282418	
+서동요테마파크	s80	418032	281868	충남 부여
+서동진의 커피랩	c90	525975	304557	경기 수원
+서동진의 커피랩	c92	528732	301490	경기 수원
+서동진의커피랩	c72	529779	301395	경기 수원
+서동짬뽕	f70	396180	298969	전북 익산
+서동청국장 시청점	f70	545169	270424	인천 남동구
+서동카페	c80	314383	290926	광주 남구
+서동탄역	t86	519306	305472	경기 화성
+서동탄역	t96	519587	305202	경기 화성
+서동탄역 더샵 파크시티	s90	519169	306386	경기 오산
+서동탄역 우남퍼스트빌 아파트	s50	519860	304947	경기 화성
+서동탄역 파크자이 2차	s70	520151	304665	경기 화성
+서동탄역파크자이	h83	520569	305063	경기 화성
+서동탄역파크자이	h93	520155	304942	경기 화성
+서동한우	f63	427540	291000	충남 부여
+서동한우 강남점	f90	549490	302741	서울 서초구
+서동한우 본점	f90	428312	291544	충남 부여
+서동한우정육점	f72	427196	286076	충남 부여
+서동한우정육점	m72	427951	286128	충남 부여
+서로히 Seorohi Roastery Cafe	f90	435081	338721	대전 서구
+성신여대 마룸 ma room	c80	559286	301749	서울 성북구
+성종대왕릉 Royal Tomb of King Seongjong	s80	550873	304641	서울 강남구
+세모네모 살롱카페	c70	520851	311135	경기 화성
+송도 갯벌타워	f80	538276	265575	인천 연수구
+송우리 죽엽산로 20 Royal 타이 หมูกะทะ	f80	582684	315083	경기 포천
+쇼킹갤러리	f80	386220	460543	대구 대구
+스타벅스 서동대로DT	c70	499072	294141	경기 평택
+스튜디오 로티니 Studio Rotiny	m80	527963	301575	경기 수원
+신석쇠구이하단본점	f80	311232	496291	부산 사하구
+신석체육공원	s60	550799	266540	인천 서구
+양동통닭 서동탄점	f60	519302	306290	경기 오산
+여수 Busam Room&soju	f60	275886	366645	전남 여수
+연흔 로스터스 Yeonheun Roasters	c90	557909	297028	서울 종로구
+오리지날 호바 홍대 3점	f80	555398	292257	서울 마포구
+우럭 살롱	f50	318415	507433	부산 연제구
+워닉커피로스터스 Warnik Roasters	c70	285955	464405	경남 거제
+원더룸-Wonder Room	s80	318352	279520	광주 광산구
+인트로아 Inteu Roa Gallery Cafe	c70	526278	308727	경기 수원
+일옹햘커피	c70	555523	291966	서울 마포구
+제주 주짓수 팀루츠-Team Roots Jeju BJJ	s70	148465	248210	제주 서귀포
+채영임플라워	m60	387693	459808	대구 북구
+청담동 이춘자 살롱 광양점	f80	293355	369947	전남 광양
+청주 나인로드 피제리아 Nine Road Pizzeria	f80	463729	348981	충북 청주
+춘천미용실 살롱드제이플랜	s70	587050	372295	강원 춘천
+커피린 Roastery Cafe	c90	559914	291756	서울 은평구
+쿠우쿠우 Sushi Roll & Salad Bar	f60	315970	280971	광주 광산구
+탈리 커피 로스터즈 Talli Coffee Roasters	c70	152999	261827	제주 서귀포
+텍사스 로드하우스 TEXAS ROADHOUSE	f70	539351	311228	경기 성남
+파평산	s53	591867	288129	경기 파주
+파평산	s53	592524	287659	경기 파주
+파평산	s53	593040	287985	경기 파주
+파평체육공원	s70	593181	286703	경기 파주
+피팅룸 Fit-Ting ROOM	f90	529331	305398	경기 수원
+해성	f60	305850	376672	경남 하동
+해성갈비	f70	560281	278062	경기 김포
+해성굴밥	f60	462236	235394	충남 서산
+해성당	f70	540207	311007	경기 성남
+해성도뚜리가든	f90	148186	237515	제주
+해성루	f50	452503	254682	충남 홍성
+해성루	f80	315252	511730	부산 수영구
+해성마트	m50	554875	286426	서울 양천구
+해성마트	m70	549761	313361	서울 송파구
+해성막창	f73	316387	516317	부산 해운대구
+해성막창집	f70	320851	500759	부산 북구
+해성막창집	f72	316155	516576	부산 해운대구
+해성막창집	f92	315995	515763	부산 해운대구
+해성막창집 광안리점	f70	315587	512304	부산 수영구
+해성막창집 동래점	f90	320588	508044	부산 동래구
+해성막창집 서면점	f80	315439	505578	부산 부산진구
+해성만두	f90	562757	282984	경기 고양
+해성모텔	h80	552967	296956	서울 용산구
+해성반점	f80	550227	284803	서울 구로구
+해성비치회맛집	f60	277187	463946	경남 거제
+해성샤브샤브	f90	549274	289700	서울 구로구
+해성순두부	f70	391328	482037	경북 경산
+해성식당	f50	578160	228043	인천
+해성식당	f60	364068	310277	
+해성식당	f60	385565	458619	대구 중구
+해성식당	f70	398777	272109	전북 군산
+해성식당	f90	555441	285381	서울 강서구
+해성아구찜&해물찜	f70	538714	312517	경기 성남
+해성아트베이	s80	313274	511540	부산 남구
+해성양꼬치	f70	558909	291555	서울 은평구
+해성양꼬치	f80	555893	304006	서울 성동구
+해성왕꼬치	f50	548982	289836	서울 구로구
+해성원	f70	552101	289091	서울 영등포구
+해성이용원	c50	122079	225092	제주 서귀포
+해성축산도마점	m40	431591	338164	대전 서구
+해성커텐	m70	355548	532838	울산 남구
+해성포장마차	f80	533747	395101	강원 원주
+해성횟집	f50	314450	467313	경남 창원
+해성횟집	f90	575411	489849	강원 강릉
+험프커피 Hump Roasters	c80	312913	291043	광주 남구
+홍지로스｜HONGJI ROAST｜Korean BBQ｜	f90	557305	298806	서울 종로구
+희방사역	t90	489444	446479	영주
+희방파크식당	f60	490662	445980	영주
+희방폭포	s62	491592	445649	영주
+희방폭포	s82	491777	445779	영주
+히트커피로스터스 더 라운지 Hitcoffee Roasters	f70	553440	299400	서울 용산구

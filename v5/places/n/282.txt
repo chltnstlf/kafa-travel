@@ -1,0 +1,103 @@
+4twork icec &cookie	f50	146019	231127	제주
+5th View Ice-Cream	f70	558221	298354	서울 종로구
+Airport Icheon Seoul	t60	544945	245087	인천 중구
+Alpedo Turkish Ice Cream	f70	564554	468394	강원 평창
+Bassetts Icecream	f70	481300	310758	충남 천안
+Brooklyn Burger Joint Dongbu Ichon	f90	552162	296726	서울 용산구
+Cafe ICEBEAN	c50	564165	267896	경기 김포
+Cafe de Iconic	c70	551693	302869	서울 강남구
+Café Ich liebe Dich	c60	555457	309431	서울 광진구
+CoCo Ichibanya	f70	507980	305270	경기 평택
+CoCo Ichibanya	f70	528639	305513	경기 수원
+CoCo Ichibanya	f70	531755	283885	경기 안산
+CoCo Ichibanya	f70	538992	295021	경기 안양
+CoCo Ichibanya	f70	539620	296471	경기 안양
+CoCo Ichibanya	f70	540660	298360	경기 안양
+CoCo Ichibanya	f70	547982	314388	경기 성남
+CoCo Ichibanya	f70	549362	272502	인천 부평구
+CoCo Ichibanya	f70	549540	303043	서울 강남구
+CoCo Ichibanya	f70	550565	300674	서울 서초구
+CoCo Ichibanya	f70	550590	305611	서울 강남구
+CoCo Ichibanya	f70	552960	292159	서울 영등포구
+CoCo Ichibanya	f70	555106	291331	서울 마포구
+CoCo Ichibanya	f70	556068	297374	서울 중구
+CoCo Ichibanya	f70	556936	297152	서울 중구
+CoCo Ichibanya	f70	558019	289133	서울 마포구
+CoCo Ichibanya	f70	565021	289735	경기 고양
+CoCo Ichibanya	f70	565685	277171	경기 고양
+CoCo Ichibanya	f80	552714	303852	서울 강남구
+CoCo Ichibanya	f90	542371	288453	경기 광명
+CoCo Ichibanya	f90	550010	303680	서울 강남구
+CoCo Ichibanya	f90	550310	302560	서울 강남구
+CoCo Ichibanya	f90	552910	296841	서울 용산구
+CoCo Ichibanya	f90	554495	295059	서울 마포구
+CoCo Ichibanya	f90	555560	297369	서울 중구
+CoCo Ichibanya	f90	557083	298350	서울 종로구
+Coco Ichibangya	f80	526446	299833	경기 수원
+Coco Ichibanya	f80	539378	310909	경기 성남
+Coco Ichibanya Myeongdong Branch	f40	556427	298368	서울 중구
+Colline Persimmon Ice	c90	554917	292041	서울 마포구
+Gangneung Ice Arena	s80	577925	489694	강원 강릉
+Gyodae Icheungjip	f70	557129	297497	서울 종로구
+Honeyba Ice Cream	f70	316160	516236	부산 해운대구
+Hotel Icon	h80	557482	298888	서울 종로구
+ICE CREAM & COFFEE 벤슨 이태원점	f70	553472	299459	서울 용산구
+ICE FACTORY	f70	551224	309768	서울 송파구
+ICHIGO	f70	520564	306133	경기 화성
+ICN	s50	553151	282069	서울 강서구
+ICOANO	f60	532155	311043	경기 용인
+ICOS Hanok Guest House1	h90	555468	293863	서울 마포구
+Ice Cream	f73	557770	298679	서울 종로구
+Ice Cream Society	f70	539548	311212	경기 성남
+Ice Cream Society	f70	550377	300479	서울 서초구
+Ice Cream Society	f90	553648	301057	서울 용산구
+Ice Cream 아이스크림	f70	552908	283504	서울 양천구
+Ice Factory	f70	556386	280283	서울 강서구
+Ice Girl Cream Boy	f70	547326	314239	경기 성남
+Ice Girl Cream Boy	f70	551775	310364	서울 송파구
+Ice Rink	s72	553923	299784	서울 용산구
+Ice Rink and Snow Sled Field	s80	555077	300093	서울 중구
+Ice berry	c70	315456	505991	부산 부산진구
+Icegirlcreamboy	f80	544490	313901	경기 성남
+Icheon	c72	526199	336647	경기 이천
+Icheon City Stadium	s60	528594	349667	경기 이천
+Icheon Garden	f70	551175	305824	서울 강남구
+Ichie	f80	552533	303767	서울 강남구
+Ichimaguro	f70	536057	310595	경기 성남
+Ichizen	f90	555664	290454	서울 마포구
+Ichon Hangang Park	s60	552890	300876	서울 용산구
+Ichonbriocheu 이촌브리오슈	f90	552117	296748	서울 용산구
+Iconicwkorea	f70	551702	302867	서울 강남구
+Icoop생협	m40	535952	295042	경기 군포
+Kaist Icc 문지생활관	h90	439484	339952	대전 유성구
+Kirin Ichiban beer bar	f70	552952	293368	서울 영등포구
+Milk Concept Ice Cream	f70	549077	292770	서울 동작구
+Milk Concept Ice Cream	f70	550576	308505	서울 송파구
+OV icecream	s80	150452	254024	제주 서귀포
+Perfect Ice	f40	538327	265533	인천 연수구
+Posco Ict 행복나눔카페	c50	540348	310271	경기 성남
+Roji monster ice cream	f80	550850	306092	서울 강남구
+Sky Hotel Icheon	h50	527523	344463	경기 이천
+Solidworks Ice Cream	f60	555924	294348	서울 마포구
+Sticky Ricky's Ice Cream	f80	554579	297413	서울 용산구
+Thweet Whisky Ice Cream	f70	556981	298388	서울 중구
+Tokyo Ichi-Bar	f70	551209	309842	서울 송파구
+Udo Peanut Ice Cream	f70	150939	294351	제주
+Uijeongbu Ice Rink	s60	575937	302371	경기 의정부
+Ul de&Ice cream	c70	552927	296506	서울 용산구
+Zenith Ice Rink	s70	550468	287026	서울 구로구
+ican	f6x	565316	284305	경기 고양
+ice museum	s50	147060	248821	제주 서귀포
+icoop 생협 자연드림	m70	316665	516912	부산 해운대구
+icoop자연드림	m60	548681	294434	서울 관악구
+농협 축산물 프라자 동대구 Ic점	f70	387480	467780	대구 동구
+대전 icc 호텔	h90	437701	339307	대전 유성구
+동짓날	c50	460644	348954	충북 청주
+동짓날	f70	317000	516614	부산 해운대구
+백만불 왕소금 숮불구이	f80	528202	301741	경기 수원
+아이스빈 ice bean	f70	550545	300398	서울 서초구
+용호동 섶자리 어민활어판매장	f80	312855	511759	부산 남구
+이기대 섶자리	s80	313194	512090	부산 남구
+이치 서울 ㅣ ichi seoul	c80	551924	302052	서울 강남구
+잇시 ici	f90	315976	516723	부산 해운대구
+핸즈커피 남구미 Ic점	c90	406695	438474	경북 칠곡

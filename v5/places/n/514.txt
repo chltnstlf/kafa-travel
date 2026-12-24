@@ -1,0 +1,312 @@
+021gallery.daegu	s60	387038	469164	대구 동구
+02India0219	c70	465301	341670	충북 청주
+24guesthouse Haeundae Premier	h80	316316	516192	부산 해운대구
+2nd B project	s60	555699	315694	서울 강동구
+413 PROJECT	c70	554428	306093	서울 성동구
+6인치 Plate	f80	548548	303400	서울 서초구
+AIX EN PROVENCE	c70	536882	310562	경기 성남
+ALICE PROJECT	f70	547697	304035	서울 서초구
+Achim Provision	c70	554678	298077	서울 용산구
+Alla Prima	f90	551342	302605	서울 강남구
+Atelier & project	c50	552704	304845	서울 강남구
+Atto Present Haus	c70	550243	310927	서울 송파구
+Ayers Coffe Project	f70	559734	313659	경기 구리
+B2 Project	c90	558108	300478	서울 종로구
+BBQ Premium Cafe	f50	543664	287998	경기 광명
+BBQ Premium Cafe	f70	533714	329431	경기 광주
+BBQ Premium Cafe	f90	556813	298641	서울 종로구
+Bbq Premium Cafe 서울대 글로벌공학관점	c70	545473	295033	서울 관악구
+Becca Premium Deli	f70	550377	306027	서울 강남구
+Bella Praha	c92	555893	294475	서울 마포구
+Bella Praha	f72	556214	297446	서울 중구
+Benikea Premier Hotel Haeundae	h90	316225	516483	부산 해운대구
+Best Western Premier Gangnam	h70	550638	302976	서울 강남구
+BigBro Pro shop	s60	445560	312500	충남 공주
+Bunker Project	f80	552408	303676	서울 강남구
+Busan Premium Outlets	m50	332357	523594	부산
+CS Premier Hotel	h90	541597	291695	경기 안양
+Cafe 413 Project	f90	550235	303447	서울 강남구
+Cafe De La Press 카페델라프레스	c50	560029	281888	경기 고양
+Cafe De Prairie	f70	548529	299593	서울 서초구
+Cafe Prince Poundcake	c70	309801	500903	부산 사하구
+Cafe Prizm	c90	535843	306863	경기 용인
+Cafe Ur Present	c70	574745	309685	경기 의정부
+Caffe Primo	c80	315288	511748	부산 수영구
+Centum Premier Hotel	h70	316690	513158	부산 해운대구
+Cheers Premium Res Pub	f50	520775	306392	경기 화성
+Cheongju Early Printing Museum	s70	464406	347152	충북 청주
+Chez Nous Private Kitchen	f90	553638	298738	서울 용산구
+Chillhops Itaewon Project	f70	553504	298834	서울 용산구
+Coffee President	c50	554009	298747	서울 용산구
+Coffee Probe	c90	556838	274799	인천 계양구
+Daejeon Hyundai Premium Outlet	m90	442386	339873	대전 유성구
+Daily Practice Studio	f50	289057	469019	경남 거제
+Don Chicken Premium Oven Chicken	f70	557475	302052	서울 종로구
+Ekonomy Hotel Myeongdong Premier	h70	556128	298444	서울 중구
+Gangwon Province, South Korea	s70	550000	425000	강원 횡성
+Grande Prêmio Roulette-2	s70	529689	299951	경기 수원
+Gyeongpo Provincial Park	s50	578725	489387	강원 강릉
+H'otte Praha	c80	528679	301229	경기 수원
+Hanboknam Premium	m90	557641	297318	서울 종로구
+Hanlawon Premium Beef	f80	130569	231663	제주 서귀포
+Hotel PRIMA 마이센	f50	552424	304942	서울 강남구
+Hotel Prince Seoul	h90	556066	298625	서울 중구
+Hotel Prumir	h90	520896	298509	경기 화성
+I'm prtg	c50	353489	530193	울산 남구
+Infinite Practice Studio	s80	562410	307377	서울 노원구
+Island Project	m70	150445	251624	제주 서귀포
+Jeju Island Hotel Prices	h70	151011	252200	제주 서귀포
+K Guesthouse Dongdaemun Premium	h70	556370	300703	서울 중구
+K-GuestHouse Premium Busan station	h70	516032	467188	서울 북구
+K-Guesthouse Premium Nampo	h70	309801	503316	부산 중구
+KAL Prestige Lounge	f82	545617	244555	인천 중구
+KAL Prestige Lounge	f82	546609	243349	인천 중구
+Kobe Premium	f80	536500	316569	경기 광주
+Korean Air Prestige Class Lounge	f80	546615	243368	인천 중구
+Kunst138 :: Premium Blend TEA	c70	547613	304752	서울 서초구
+LE PRÉ	f70	556553	291917	서울 마포구
+LOTTE Premium Outlets	m90	522530	312180	경기 용인
+La Figlia del Presidente	f50	317394	512846	부산 해운대구
+Ladit Project	f50	550603	310647	서울 송파구
+Laundry project	c90	554503	298649	서울 용산구
+Lawry's The Prime Rib	f90	549799	302602	서울 강남구
+Layer Project	c70	550255	305188	서울 강남구
+Le Petit Prince	c50	557990	297401	서울 종로구
+Lion Pride	c50	553362	299354	서울 용산구
+Lotte Premium Food Market	m70	548817	305229	서울 강남구
+Lotte Premium Food Market	m70	551417	310039	서울 송파구
+Lotte Premium Mart	m60	571878	269317	경기 파주
+Lotte Premium Outlets	m80	319193	521339	부산 해운대구
+Lu1 City Pradium	s80	552688	266688	인천 서구
+MEAL PREP	f80	552911	289793	서울 영등포구
+Ma Bellie Prime Buffet	f90	539216	295959	경기 안양
+Maisan Provincial Park	s70	376234	341100	전북 진안
+Mr Princess Mangwon	f70	555307	290509	서울 마포구
+Myeongdong Street PR Studio	h60	556491	298375	서울 중구
+Nampo Hound Hotel Premier	h90	309909	502522	부산 중구
+Nine Tree Premier Hotel Insadong	h90	557458	298349	서울 종로구
+No Program	c90	320061	507449	부산 동래구
+Oakwood Premier Coex Center Seoul	h90	551114	305834	서울 강남구
+Oakwood Premier Incheon	h90	538926	264419	인천 연수구
+Ola LOTTE Premium Outlet Uiwang	f40	537582	300951	경기 의왕
+P.R.D	c80	559459	301828	서울 성북구
+PRAŽDROJ	f90	551909	302217	서울 강남구
+PRDT Peridot	f60	550202	310969	서울 송파구
+PREFER	c70	507167	307484	경기 평택
+PREP	f70	554695	304382	서울 성동구
+PRESS Centre 프레스센터	f70	551884	302792	서울 강남구
+PRESSEUM	s70	556955	297807	서울 중구
+PRESSO Coffee Designer	c70	549567	302035	서울 서초구
+PRETZEL FACTORY 프레즐팩토리	f70	385565	460015	대구 중구
+PRIMO	f60	552000	302333	서울 강남구
+PRIVATE CINEMA	s70	547947	305946	서울 강남구
+PRIVE 프리빗	s80	552627	304701	서울 강남구
+PRIVÉ	f8x	552695	290278	서울 영등포구
+PRIVÉ	f8x	556012	291974	서울 마포구
+PRNT	m70	550578	294667	서울 동작구
+PRNT	m70	553334	300311	서울 용산구
+PRO	c78	556131	300532	서울 중구
+PROTEINER DOSAN	f70	552655	303464	서울 강남구
+PROUD Backbone Pub	f70	548864	268212	인천 서구
+Parc Prive	f90	570617	306071	경기 의정부
+Park Habio Prugio	s60	547953	312508	서울 송파구
+Pho Promenade	f90	548306	301868	서울 서초구
+Plan B Project Space	s70	558236	292669	서울 서대문구
+Plus82 Project	m80	547670	303984	서울 서초구
+Prabean Coffee	c50	549919	303529	서울 강남구
+Prada	f70	555607	293584	서울 마포구
+Prada Hotel	h80	552512	292671	서울 영등포구
+Prado Hotel	h60	313535	290115	광주 남구
+Praha Hotel	h50	319634	407853	경남 진주
+Praha128	f80	556546	303603	서울 성동구
+Prairie Art	s80	288061	462101	경남 거제
+Prakey Bakey	f80	383523	462115	대구 수성구
+Prana	c70	521413	310200	경기 화성
+Prana Hotel	h70	369062	445518	대구 대구
+Pranzorga	f80	314632	284698	광주 서구
+Prasia Coffee	c60	552848	296646	서울 용산구
+Predekar	f90	552414	304144	서울 강남구
+Prefer Coffee	c90	548204	301141	서울 서초구
+Prego	f70	313990	509110	부산 남구
+Prelude Studio	s60	551425	306471	서울 강남구
+Premiers Hotel	h80	547393	259793	인천 중구
+Premium Ava Hotel	h90	316134	498293	부산 사상구
+Premium Dessert Cafe Blossom	c50	551360	305984	서울 강남구
+Premium Jangin Dakalbi	f90	556457	298472	서울 중구
+Premium Jjimdak	f70	556310	298370	서울 중구
+Premium Library Cafe	c70	546811	314420	경기 성남
+Premium Market	m70	561662	315138	경기 남양주
+Premium Montrak	f60	151618	252698	제주 서귀포
+Premium청석공인중개사사무소	s60	573308	272009	경기 파주
+Premium청석공인중개사사무소	s60	576945	269654	경기 파주
+Prep Coffee	c60	549188	315022	서울 송파구
+Prep Jeju	f50	151572	252447	제주 서귀포
+Preppers	f70	548250	292964	서울 관악구
+Preppers	f70	551344	294279	서울 동작구
+Preppers	f70	556800	282624	서울 강서구
+Preppers	f70	558163	288975	서울 마포구
+Preppers	f70	563829	302565	서울 강북구
+Preppy	c70	538212	266087	인천 연수구
+Pres Coffee	c90	550948	310951	서울 송파구
+Preserved KOREA	m50	550444	300262	서울 서초구
+Press Club	f90	556730	297768	서울 중구
+Pretty Carrot	c70	513490	269610	경기 화성
+Pretty Please Flower	m70	385710	464028	대구 수성구
+Preun Jeju	h70	146594	293449	제주 서귀포
+Prewave%프리웨이브%	c60	386250	458892	대구 중구
+Prezzie Coffee	c80	551430	310661	서울 송파구
+Prika Pick	m70	554187	305837	서울 성동구
+Primary Practice	s90	559402	296301	서울 종로구
+PrimaryCoffee	c70	532265	309441	경기 용인
+Prime Tourist Hotel	h80	313046	505032	부산 동구
+Prime in Seoul Hotel	h50	561682	292397	서울 은평구
+Primero	f90	383983	459432	대구 남구
+Primeyeonnam	m50	556173	292632	서울 마포구
+Primo Bacio Baci	f80	555481	292366	서울 마포구
+Primo Coffee	c70	553424	295835	서울 용산구
+Primo 프리모	f70	548844	301256	서울 서초구
+Prina Table	f70	554176	304844	서울 성동구
+Princ's Milk Gamcheon Village	c70	309785	500875	부산 사하구
+Prince Motel	h72	309910	502676	부산 중구
+Prince Motel	h72	311742	504044	부산 동구
+Princess Diary Cafe	c50	555804	294605	서울 마포구
+Princess Hotel	h80	552742	303661	서울 강남구
+Prink & Drink	c70	554012	289562	서울 마포구
+Print Art Research Center	s70	268949	270071	서울 팔달구
+Print Bakery	m70	551277	310167	서울 송파구
+Print Bakery	s50	564636	289281	경기 고양
+Print Bakery Hannam Flagship Store	s90	553466	301008	서울 용산구
+Priority Pass Lounge	f80	545054	245400	인천 중구
+Priscilla	f60	554553	301554	서울 성동구
+Priscilla flower	m72	527200	343501	경기 이천
+Priscilla flower	m72	528067	345537	경기 이천
+Prism Slot 1212-01	f60	389176	463879	대구 대구
+Prism coffee works	c60	550408	310676	서울 송파구
+Pritzl	c80	435222	334609	대전 유성구
+Private Garden 몬스마리	h70	559778	337170	경기 양평
+Probe Studio 프로베 스튜디오	s50	548509	301584	서울 강남구
+Process	m70	553420	298783	서울 용산구
+Progressive.K	s80	383237	456713	대구 남구
+Projec.D	f90	556475	300975	서울 중구
+Project 1051	c80	319340	408405	경남 진주
+Project Rent	m60	554797	304254	서울 성동구
+Project Space Mium	s80	560872	297214	서울 종로구
+Project064	f70	148783	253745	제주 성남
+Project064다방	c80	148895	248850	제주 청주
+Projectroom SINPO	s60	547022	263410	인천 중구
+Projet	f70	551483	301598	서울 강남구
+Promenade Hermes Museum	s70	552301	303562	서울 강남구
+Proof In The Coffee	c70	554240	299029	서울 용산구
+Propaganda	c80	146965	254308	제주
+Propaganda Cinema Store	s70	552225	302152	서울 강남구
+Propark Hotel Yeoju 프로파크 모텔 여주	h70	537368	358665	경기 여주
+Proper Coffee Bar	c92	550732	312304	서울 송파구
+Proper Coffee Bar	c92	550966	313111	서울 송파구
+Proper Coffee Bar Roastery	c70	550696	316941	서울 송파구
+Proscons	f80	530026	283942	경기 안산
+Prosper	f90	549903	292561	서울 동작구
+Prost Pub & Grill	f90	553506	299364	서울 용산구
+Protected	c80	504005	308395	경기 평택
+Proteiner	f70	551781	310693	서울 송파구
+Proteiner	f72	555740	292552	서울 마포구
+Proteiner	f72	556501	299136	서울 중구
+Proteiner	f72	557035	298579	서울 종로구
+Proteiner	m72	556050	293772	서울 서대문구
+Proteiner 프로티너 신논현역점	f90	550504	302367	서울 강남구
+Proteiner 프로티너 여의도역점	f70	552184	292563	서울 영등포구
+Proteiner 프로티너 역삼역점	f80	550015	303614	서울 강남구
+Protokoll Roasters	c92	554632	292012	서울 마포구
+Protokoll Roasters	c92	556776	293137	서울 마포구
+Proust	c60	569120	503230	강원 강릉
+Provence	f50	564523	368070	강원 홍천
+Provider Grill DFAC	c50	496450	303918	경기 평택
+Provista Hotel	h90	549480	301863	서울 서초구
+Prunus Garden Cafe	c90	554604	304367	서울 성동구
+Prêt Bakery	c80	538369	314976	경기 성남
+Pub & Grill Praha	f70	553492	299191	서울 용산구
+PÈRE et FILS	f70	548775	305141	서울 강남구
+R.T Project Coffee	c80	558216	300472	서울 종로구
+R401 Discovery Park나를 찾는 정원	s50	546524	346536	경기 양평
+S.ONE Project	s80	549306	301765	서울 서초구
+Sand Presso	c70	549469	300756	서울 서초구
+Sand Presso	f80	557553	297875	서울 종로구
+Seodaemun Prison History Hall	s80	557432	295612	서울 종로구
+Seonunsan Provincial Park	s70	350119	258423	전북 고창
+Shiheung Premium Outlets	m90	537924	273615	경기 시흥
+Sound Provider	f70	553921	305653	서울 성동구
+Sounds Coffee Premier Gangnam	c70	549497	302988	서울 강남구
+Stele of State Preceptor Jingak	s70	528680	301874	경기 수원
+Suncheon Preloved Clothing	m50	294452	349220	전남 순천
+Taebaeksan Provincial Park	s50	511641	493024	강원 태백
+Tea and Proof	f82	547713	304104	서울 서초구
+Tea and Proof	f92	548240	304567	서울 강남구
+The Devil Wears Prada 2 Showroom	m70	554409	305446	서울 성동구
+The Print Room	s80	561248	292628	서울 은평구
+The Pro	f80	551508	301852	서울 강남구
+The Siena Primo	h90	126575	248414	제주 서귀포
+The Star Busan Premium Buffet	f50	320729	506920	부산 동래구
+The premium study cafe whitepencil	c80	315756	505611	부산 부산진구
+The prince cafe	c80	544948	237150	인천 중구
+To Presso	c50	544383	516331	강원 삼척
+Tokkijung Project	m60	555514	297099	서울 중구
+Uncle Pretzel House	f70	154136	267420	제주 서귀포
+Under Pressure	c70	551418	306410	서울 강남구
+Under Pressure	c80	553491	300976	서울 강남구
+Ura Proud Restaurant	f70	556170	292467	서울 마포구
+VIPS Premier Banpo Station	f90	550856	301192	서울 서초구
+Woo’z Premium Bakery Cafe	f70	554204	323571	경기 하남
+Workout Projeck	f60	548772	292571	서울 동작구
+YM COFFEE PROJECT 서초	c70	549184	301104	서울 서초구
+YM Coffee Project	c90	561911	291761	서울 은평구
+YOGER PRESSO	c70	555844	300691	서울 중구
+YOGER PRESSO 경포대점	c70	580193	491096	강원 강릉
+Yoger Presso	c50	399244	439893	경북 칠곡
+Yoger Presso	c50	436154	334463	대전 유성구
+Yoger Presso	c50	574178	304984	경기 의정부
+Yoger Presso	c60	362928	534357	울산 북구
+Yoger Presso	c62	533267	282772	경기 안산
+Yoger Presso	c70	389364	374317	전북 무주
+Yoger Presso	c72	556002	292403	서울 마포구
+Yoger Presso	c80	416106	434701	경북 구미
+Yoger Presso	f40	463823	342983	충북 청주
+Yoger Presso	f50	525262	348948	경기 이천
+Yoger Presso	f50	528572	257206	경기 안산
+Yoger Presso	f50	548925	305317	서울 강남구
+Yoger Presso	f60	463503	332796	충북 청주
+Yoger Presso	f60	523462	328439	경기 용인
+Yoger Presso	f60	584938	287376	경기 파주
+Yoger Presso	f80	386281	469592	대구 동구
+Yoger Presso Oscarville	s70	484330	244680	충남 서산
+Yoger Presso 선부점	c50	533380	281346	경기 안산
+Yoger Presso 선부점	c50	533572	277340	경기 안산
+Yongsan Prugio Summit	s80	552661	296450	서울 용산구
+cafe yoger presso	c50	564305	278936	경기 고양
+das ist PROBAT	c70	554719	291785	서울 마포구
+oil press	c70	567368	279798	경기 고양
+pggallery by playground project	s70	477271	307194	충남 아산
+prabean coffee	c70	538915	264625	인천 연수구
+premiumcrab19	f80	324440	521566	부산
+press9	c80	555121	304952	서울 성동구
+privatelife	c60	550654	309256	서울 송파구
+project.imi	c90	555757	292205	서울 마포구
+prouvé	c80	353120	529635	울산 남구
+yoger presso	f50	540547	312675	경기 성남
+your Props	c50	288925	469477	경남 거제
+공탄 Korean BBQ & Premium Galbi	f80	540207	297448	경기 안양
+구서울갈비 Premium Korean Beef BBQ	f60	456452	473684	경북 안동
+기장명품대게 Premium Crab Busan	f70	324436	521578	부산
+내가찜한닭 Premium Jjimdak	f50	315443	505998	부산 부산진구
+더 펫텔 the PETEL Premium Suite	h90	315917	515295	부산 해운대구
+덕소아이파크 뒷동산	s70	558826	322302	경기 남양주
+뒷동삼 숯불돼지구이	f70	442505	339272	대전 유성구
+롯데 백화점 광복점 Prada	m50	309957	503298	부산 중구
+비프리비 Vie Privée	h50	465833	543044	경북 영덕
+사월의눈 Aprilsnow Press	s50	386300	459782	대구 중구
+서면 PRIX	c50	315518	506158	부산 부산진구
+스튜디오 공이이공 Studio 0220	f50	554852	297758	서울 용산구
+인천국제공항 KAL Prestige Class Lounge	f70	545087	245338	인천 중구
+전자랜드 PriceKing 서산점	s70	476865	245609	충남 서산
+카페 프롬나드 Cafe Promenade	c70	564671	292769	서울 은평구
+카페프릭스 Cafe Prix	c70	506016	307181	경기 평택
+프레쎈트 제주 pressent jeju	c80	126378	261781	제주 서귀포
+프로젝트피자 Project Pizza	f50	553939	294653	서울 마포구

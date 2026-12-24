@@ -1,0 +1,177 @@
+2월 22일 카페	c80	149426	251724	제주 서귀포
+2월 29일	f70	432420	341283	대전 중구
+2월호텔	h72	387447	462403	대구 동구
+2월호텔 동성로	h70	386982	459315	대구 중구
+5table Gimpo	f80	565545	268250	경기 김포
+Achimmadang Red Ginseng	f50	408430	350544	충남 금산
+Aeropuerto Internacional de Gimhae	t72	317333	494735	부산 강서구
+Aeropuerto Internacional de Gimhae	t72	317945	493833	부산 강서구
+Annie & Gilbert Burger	f80	551360	310434	서울 송파구
+Apple Gimbap	f70	534607	294557	경기 군포
+Apple Tree Gift & Thrift Shop	m80	383555	458927	대구 남구
+Bapuri Gimbab	f50	550717	296193	서울 동작구
+Below Gimpo	f90	559843	278599	경기 김포
+Cat Allergy Gift Shop	m70	554459	298528	서울 용산구
+Cheongdamdong Manyeo Gimbap	f70	557038	297659	서울 종로구
+Chick Gimbap Myeongdong	f70	556304	298565	서울 중구
+Chợ Hải Sản,Gia Cầm Hàn Quốc	f50	437164	338433	대전 유성구
+Din Tai Fung Gimpo Lotte Mall	f80	556354	280383	서울 강서구
+Flower Gift Korea	m80	547259	304147	서울 서초구
+Flower Gin	m70	553996	298741	서울 용산구
+G.I.F.T 인천 에어포트 레지던스	h80	543881	246278	인천 중구
+GIAGAGA Gallery	s72	548915	299783	서울 서초구
+GINN-LAOO	f70	554511	298484	서울 용산구
+GINY	f70	552007	303361	서울 강남구
+GROTTA GIGANTE	f70	549107	308260	서울 강남구
+Ga sân bay quốc tế Gimhae	t80	317200	494900	부산 강서구
+Ga sân bay quốc tế Gimpo	t62	555942	280315	서울 강서구
+Ga sân bay quốc tế Gimpo	t62	556250	280083	서울 강서구
+Gallery Giotta	s90	558288	298479	서울 종로구
+Gamnamujip Gisasikdang	f70	556190	292223	서울 마포구
+Gelateria l'Albero di Ginkgo	f70	555799	298142	서울 중구
+Gia ĐÌNh Kim Park	m50	539908	273148	인천 남동구
+Giagaga gallery	s62	549668	300067	서울 서초구
+Giani's Napoli 역삼본점	f90	550263	303755	서울 강남구
+Giant Coffee Factory	c80	323068	508790	부산 금정구
+Gibeon	c70	370260	436921	대구
+Giddy kr	c90	499136	308254	경기 평택
+Gift Shop	m70	311535	504241	부산 동구
+Giga Burgers	f70	548701	293971	서울 관악구
+Gigas	f70	552295	303626	서울 강남구
+Gigas	f80	555696	297810	서울 중구
+Giggle	c70	555323	290346	서울 마포구
+Giggle	f80	551543	289465	서울 영등포구
+GiggleBay	m50	540356	299116	경기 안양
+Giggling	f80	320674	286365	광주 북구
+Gigi Coffee Bar	c70	551088	305817	서울 강남구
+Gijang Crab Market	m70	324481	521561	부산
+Gil-dong Station	f60	553783	313986	서울 강동구
+Gilbert's Burger & Fries	f70	553441	298898	서울 용산구
+Gimai	f90	553147	297154	서울 용산구
+Gimbab Records	m80	555712	292789	서울 마포구
+Gimbab Sarang	f50	557187	301078	서울 종로구
+Gimbap Heaven	f72	556976	298803	서울 종로구
+Gimbap Heaven	f72	557086	297976	서울 종로구
+Gimgane	f73	556691	300872	서울 중구
+Gimgane Dongdaemun 김가네 동대문역점	f70	557172	301000	서울 종로구
+Gimgane Gimbap City Hall	f70	556285	297659	서울 중구
+Gimgiljin Coffee Lab	c90	554366	306343	서울 광진구
+Gimhae Airport Busan Korea	t70	317043	494881	부산 강서구
+Gimhae College Station	t70	322910	491500	경남 김해
+Gimhae Gaya Theme Park	s70	322816	488932	경남 김해
+Gimhae Gaya 테마파크	s90	325073	489306	경남 김해
+Gimhae Lotte Water Park	s80	318037	482876	경남 김해
+Gimhae Mi Ba Myit tar	f70	323456	488219	경남 김해
+Gimhae National Museum Station	s70	324020	487200	경남 김해
+Gimhae Stadium	s90	325552	487693	경남 김해
+Gimhae The Gentle Hotel	h50	324572	490688	경남 김해
+Gimhandon	f60	434652	337475	대전 서구
+Gimnyeong Hidden Place	h80	155745	274685	제주
+Gimpo Airport ~ Jeju Island	t60	150666	249356	제주 여수
+Gimpo Bridge	s90	561160	279340	경기 김포
+Gimpo Degot Sagori Korea	m60	565325	258052	경기 김포
+Gimpo Domestic Airport	t70	556001	280090	서울 강서구
+Gimpo International Airport	t60	571958	257877	경기 김포
+Gimpo International Airport	t70	555805	279055	서울 강서구
+Gimpo Korea	f80	559390	278922	경기 김포
+Gimsukseong Daeheung Main Branch	f70	556471	297513	서울 중구
+Gimyujeong Station	t70	581938	371600	강원 춘천
+Ginger Bear	f90	550905	310538	서울 송파구
+Ginger and Treacle	f90	567103	277716	경기 고양
+Gingerbread House	s70	496219	304334	경기 평택
+Gingyeongsan	s40	524097	378109	
+Ginjo	f70	567394	274949	경기 고양
+Ginkgo Tree Guesthouse	h50	381314	315181	전북 전주
+Gino's NY Pizza	f90	552743	303906	서울 강남구
+Gino's NY Pizza Haeundae 지노스피자 해운대	f90	316030	516592	부산 해운대구
+Ginosko	c90	539552	263157	인천 연수구
+Gino’s NY Pizza Itaewon	f90	553440	298814	서울 용산구
+Ginseng Store By Korean Government	m60	556109	292682	서울 마포구
+Ginus	c70	562592	291924	서울 은평구
+Ginza Royko	f70	520650	311150	경기 화성
+Ginza Ryoko	f70	317071	513239	부산 해운대구
+Ginza Ryoko	f70	559432	301730	서울 성북구
+Ginza Ryoko	f90	555543	292454	서울 마포구
+Gio Cucina Ikseon	f80	557368	299004	서울 종로구
+Giolitti	f60	550854	306090	서울 강남구
+Giorgio Armani	m90	550476	300439	서울 서초구
+Giovane Coffee	c60	550355	303622	서울 강남구
+Gireogi Sikdang	f90	553420	300645	서울 용산구
+Giri	f90	385718	463319	대구 수성구
+Girls Generation Hostel	h50	556613	299304	서울 중구
+Girona	f80	527441	306177	경기 수원
+Giseong Stn	t70	479036	544780	경북 울진
+Gitdaebong	s50	574445	339388	경기 가평
+Gitdaebong	s60	269500	120194	신안
+Gitdaebong	s70	426334	371473	
+Gitdaebong	s70	584139	341862	
+Giusto	f80	558136	308806	서울 중랑구
+Give me fever	f70	556141	292215	서울 마포구
+Givenjoeat	f80	528446	301256	경기 수원
+Giveon Caffeine bar	c90	555982	299662	서울 중구
+Giving Tree	c70	556940	297512	서울 종로구
+Giwa Hapjeong	f70	554953	291701	서울 마포구
+GiwaKang 기와강	f90	552107	302893	서울 강남구
+Giảm Cân Matxicorp Tại Korea	m50	323115	486469	경남 김해
+Haeundae Giwajip Daegutang	f70	316111	516993	부산 해운대구
+Han gill gang eop	m50	481291	306705	충남 아산
+Hotel Gite	h70	293370	351932	전남 순천
+Ice Girl Cream Boy	f70	547326	314239	경기 성남
+Ice Girl Cream Boy	f70	551775	310364	서울 송파구
+Isquare Mall, Gimhae, South Korea	m70	323076	488271	경남 김해
+Jeju Gili Resort	h90	139061	226038	제주
+Jeju Gillime Pension	h80	150706	247173	제주 여수
+Joseon Gimbap	f90	557876	298175	서울 종로구
+Kings Mini Gimbap	f70	315750	505987	부산 부산진구
+Korea Ginseng Chicken Soup	f70	558120	298125	서울 종로구
+Korean Ginseng	f70	557618	293552	서울 서대문구
+Korean Ginseng	m70	559357	288091	서울 마포구
+Korean Ginseng Center	m50	147613	249068	제주 서귀포
+LITTLE & MUCH gita	f70	555152	307616	서울 광진구
+La Girafe	f80	556456	298043	서울 중구
+Lee Gimbap	f70	550908	306180	서울 강남구
+MAISON de gigi	c70	555023	291246	서울 마포구
+Maru Jayeonsik Gimbap	f90	557354	298489	서울 종로구
+Modern Gimbap	f40	556890	297701	서울 중구
+Mom's Touch Giheung Office	f90	528048	311146	경기 용인
+Mstay Hotel giheung	h60	523610	320100	경기 용인
+Namsan Gil House	h90	555806	298457	서울 중구
+Nousvile Gimhae	c60	320908	479931	경남 김해
+Olleh Giga	f60	555937	298581	서울 중구
+Robot Gimbap	f70	545264	245149	인천 중구
+Seoul Gil Guesthouse	h60	550775	295239	서울 동작구
+Shinsegae Gimhae GNC	m80	322895	487252	경남 김해
+Sky31 Gimpo Food Avenue	f70	555887	280294	서울 강서구
+South Korea Gimhae,busan	s70	322611	480129	경남 김해
+Space Coffee in Gimhae	c70	323319	488276	경남 김해
+Ssada Gimbab	f70	548976	291122	서울 구로구
+Ssada Gimbab	f70	551693	302228	서울 강남구
+Ssada Gimbab	f74	556166	298646	서울 중구
+Ssada Gimbab	f74	556171	297622	서울 중구
+Ssada Gimbab	f74	556566	298345	서울 중구
+Ssada Gimbab	f74	557368	297289	서울 종로구
+Stellaria Gift Shop	m70	315514	506487	부산 부산진구
+Sân bay quốc tế Gimhae	t72	318055	493806	부산 강서구
+Tera Gimbap	f80	555224	292145	서울 마포구
+The Gift	s70	549929	302668	서울 강남구
+The Giwa	f60	552989	297071	서울 용산구
+Tower Gift	m70	555121	298811	서울 중구
+cafe GIWA	c50	558415	299726	서울 종로구
+gimcheon	c80	414321	409627	경북 김천
+ginjajib	h60	153159	268465	제주 서귀포
+girafe	c50	355378	528597	울산 중구
+girl	m5x	553222	284835	서울 강서구
+givenjoeat	f70	529344	306917	경기 수원
+sky GIMBAP	f70	557855	298239	서울 종로구
+สนามบิน Gimhae ปูซาน เกาหลีใต้	t75	317283	494704	부산 강서구
+기버 cafe Giver	c70	537227	294913	경기 안양
+기브앤케이크 give and cake	c60	381943	309821	전북 전주
+기븐 GIVEN	c80	315648	506480	부산 부산진구
+기장대게하우스 Gijang Snow Crab House	f70	324452	521578	부산
+김가네 Gimgane	f70	558201	288969	서울 마포구
+김밥마을 Gimbap Maeul	f70	315949	505798	부산 부산진구
+깃들, Gitdeul	s80	291929	452226	경남 거제
+다님길 Danim gil	c60	562611	307850	서울 노원구
+지오코소 Giocoso	f70	547719	312739	서울 송파구
+짚라인 문경 Zipline Mungyeong	s80	460650	415130	경북 문경
+짚라인제주	s60	148631	270713	제주

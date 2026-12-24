@@ -1,0 +1,3 @@
+Pong-san	s50	391084	403167
+Sambang-san	s70	392945	400417
+Sirubong-san	s70	390415	403320

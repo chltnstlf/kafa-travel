@@ -6,9 +6,11 @@
   const SIDO_NAME = [['서울', '서울'], ['부산', '부산'], ['대구', '대구'], ['인천', '인천'], ['광주광역', '광주'], ['대전', '대전'], ['울산', '울산'], ['세종', '세종'], ['경기', '경기'], ['강원', '강원'], ['충청북', '충북'], ['충청남', '충남'], ['전북', '전북'], ['전라북', '전북'], ['전라남', '전남'], ['경상북', '경북'], ['경상남', '경남'], ['제주', '제주']];
   const COUNTRY = { TW: '대만', HK: '홍콩', MO: '마카오', TR: '튀르키예', CZ: '체코', US: '미국', GB: '영국', AE: '아랍에미리트' };
   /* 예비 서버: 같은 지도 자료라 모양만 맞춰서 씀 */
+  let tired = 0; /* 막히거나 느려지면 1분 동안 묻지 않음 */
   const spare = async (path, params) => {
-    const r = await fetch('https://photon.komoot.io/' + path + '?' + new URLSearchParams(params), { signal: limit(path === 'reverse' ? 5000 : 9000) });
-    if (!r.ok) throw new Error('photon ' + r.status);
+    if (Date.now() < tired) throw new Error('photon resting');
+    const r = await fetch('https://photon.komoot.io/' + path + '?' + new URLSearchParams(params), { signal: limit(4000) }).catch(e => { tired = Date.now() + 60000; throw e; });
+    if (!r.ok) { tired = Date.now() + 60000; throw new Error('photon ' + r.status); }
     return (await r.json()).features.map(({ geometry: { coordinates: [lon, lat] }, properties: q }) => ({ lat, lon, category: q.osm_key, type: q.osm_value, name: q.name,
       address: { country_code: q.countrycode, country: q.country, province: q.state, city: q.city, county: q.county, suburb: q.district, quarter: q.locality, road: q.street || (q.osm_key === 'highway' ? q.name : ''), house_number: q.housenumber } }));
   };
@@ -38,7 +40,7 @@
   function toPlace(r) {
     const a = r.address || {}, cc = (a.country_code || '').toUpperCase(), kr = cc === 'KR';
     const country = COUNTRY[cc] || (names && cc ? names.of(cc) : first(a.country)) || '';
-    const prov = first(a.province || a.state || a.region), city = first(a.city || a.town && !a.county && a.town || a.county || a.municipality || a.town);
+    const both = /^전남광주/.test(first(a.province || a.state)), prov = both ? /^광주/.test(first(a.city)) ? '' : '전라남도' : first(a.province || a.state || a.region), city = both && !prov ? '광주광역시' : first(a.city || a.town && !a.county && a.town || a.county || a.municipality || a.town);
     const road = first(a.road), no = first(a.house_number);
     let region, area, address;
     if (kr) {
@@ -56,24 +58,37 @@
     }
     const poi = !['highway', 'boundary', 'place', 'landuse', 'building', 'natural', 'waterway', 'railway'].includes(r.category);
     return {
-      lat: +r.lat, lng: +r.lon, name: first(r.name) || road || area, poi: poi && !!first(r.name),
+      lat: +r.lat, lng: +r.lon, name: first(r.name) || road || area, poi: poi && !!first(r.name), type: [r.category, r.type],
       scope: kr ? 'domestic' : 'overseas', region, area, address, military: r.category === 'military' || r.type === 'military' || !!a.military,
     };
   }
 
   /* 붙여넣은 좌표나 구글 지도 주소에서 위치 꺼내기 */
   function fromText(t) {
-    const m = /!3d(-?\d+\.\d+)!4d(-?\d+\.\d+)/.exec(t) || /@(-?\d+\.\d+),(-?\d+\.\d+)/.exec(t) || /[?&](?:q|query|ll)=(-?\d+\.\d+)(?:,|%2C)\s*(-?\d+\.\d+)/i.exec(t) || /^\s*(-?\d{1,2}\.\d{3,})\s*,\s*(-?\d{1,3}\.\d{3,})\s*$/.exec(t);
+    t = String(t || ''); if (/^https?:|%[23]/i.test(t)) for (let i = 0; i < 2; i++) try { t = decodeURIComponent(t); } catch { break; }
+    const y = /[?&](?:lat|latitude)=(-?\d+\.\d+)/i.exec(t), x = /[?&](?:lng|lon|longitude)=(-?\d+\.\d+)/i.exec(t);
+    /* 차례가 중요함: 장소의 좌표 → 적어 둔 좌표 → 지도 화면의 가운데(@) */
+    const m = /!3d(-?\d+\.\d+)!4d(-?\d+\.\d+)/.exec(t) || y && x && [0, y[1], x[1]] || /[?&](?:q|query|ll|destination)=(-?\d+\.\d+)(?:,|%2C)\s*(-?\d+\.\d+)/i.exec(t) || /@(-?\d+\.\d+),(-?\d+\.\d+)/.exec(t) || /^\s*(-?\d{1,2}\.\d{3,})\s*,\s*(-?\d{1,3}\.\d{3,})\s*$/.exec(t);
     return m && Math.abs(m[1]) <= 90 && Math.abs(m[2]) <= 180 ? { lat: +m[1], lng: +m[2] } : null;
   }
 
+  /* 버스 정류장이나 주차장은 여행지가 아니라서 뺌 */
+  const DULL = /^(bus_stop|platform|stop_position|parking|parking_entrance|entrance|crossing|traffic_signals|toilets|atm|hairdresser|vending_machine|motorway_junction)$/;
+  const asked = new Map();
+
   App.geo = {
     fromText,
+    /* 입력하는 동안 바로 찾기(Photon). 보고 있는 곳 가까이를 먼저 */
+    async typing(q, scope, bias) {
+      const p = { q, limit: 10, lang: scope === 'domestic' ? 'default' : 'en', ...(scope === 'domestic' && { bbox: '124.5,32.8,132,38.7' }), ...(bias && { lat: bias.lat.toFixed(2), lon: bias.lng.toFixed(2), zoom: 12, location_bias_scale: .3 }) }, k = JSON.stringify(p);
+      if (!asked.has(k)) { const job = spare('api/', p); asked.set(k, job); job.catch(() => asked.delete(k)); if (asked.size > 80) asked.delete(asked.keys().next().value); }
+      return (await asked.get(k)).filter(r => !DULL.test(r.type) && r.name).map(toPlace).filter(x => scope !== 'overseas' || x.scope === 'overseas');
+    },
     async search(q, scope) {
       const p = { q, limit: 8 }; if (scope === 'domestic') p.countrycodes = 'kr';
       const seen = new Set();
       const list = await ask('search', p).catch(() => spare('api/', scope === 'domestic' ? { q, limit: 8, lang: 'default', bbox: '124.5,32.8,132,38.7' } : { q, limit: 8, lang: 'en' }));
-      return list.map(toPlace).filter(x => scope !== 'overseas' || x.scope === 'overseas')
+      return list.filter(r => !DULL.test(r.type)).map(toPlace).filter(x => scope !== 'overseas' || x.scope === 'overseas')
         .filter(x => { const k = x.name + x.area; if (seen.has(k + Math.round(x.lat * 500) + Math.round(x.lng * 500))) return false; seen.add(k + Math.round(x.lat * 500) + Math.round(x.lng * 500)); return true; });
     },
     async at(lat, lng) {

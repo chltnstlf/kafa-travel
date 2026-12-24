@@ -80,7 +80,8 @@
       if (!route()) {
         const p = d.place;
         S.where.replaceChildren(p?.ask
-          ? h('div', { class: 'confirm', role: 'group', 'aria-label': '사진 위치 확인' }, h('h3', null, '사진이 찍힌 곳이 여기 맞나요?'), placeCard(p),
+          ? h('div', { class: 'confirm', role: 'group', 'aria-label': '사진 위치 확인' }, h('h3', null, '사진이 찍힌 곳이 여기 맞나요?'), placeCard(p), p.err > 50 && h('p', null, `휴대폰이 적어 둔 오차가 약 ${App.dist(p.err / 1000)}예요. 지도에서 한 번 봐 주세요.`),
+            tips.length > 0 && !d.title && tipBox('이 중에 있으면 이름을 눌러 주세요'),
             h('div', { class: 'row wrap' }, App.btn('네, 맞아요', yes, 'main small', 'check'), App.btn('아니에요, 직접 고를게요', choose, 'ghost small')),
             p.prior && h('button', { type: 'button', class: 'link', onclick: () => { d.place = p.prior; d.scope = p.prior.scope; note = null; touch(); clear('where'); draw(); App.syncMap(); suggest(); } }, `처음 고른 ${p.prior.name || p.prior.area || '곳'}(으)로 되돌리기`))
           : p ? placeCard(p, App.btn('바꾸기', choose, 'ghost small'))
@@ -153,8 +154,11 @@
         e => { console.warn('photo', x.name, e); if (gone || !d.photos.includes(x)) return; drop(x); draw(); App.toast(`${x.name}은(는) 열 수 없어서 뺐어요. 드라이브에만 있는 사진이면 휴대폰에 먼저 저장해 주세요.`); });
     }
     const drawWhereQuiet = () => { if (!document.activeElement?.closest?.('.edit-stops')) drawWhere(); };
-    const LIKE = { food: /restaurant|fast_food|bar|beer|food|bakery/, cafe: /cafe|bakery|ice_cream/, stay: /lodging|hotel/, sight: /attraction|museum|castle|park|art|monument|theatre|place_of_worship|stadium|zoo|aquarium/ };
-    function drawName() { S.name.replaceChildren(tips.length && !route() ? h('div', { class: 'tips' }, h('small', null, '혹시 여기인가요?'), h('div', { class: 'chips wrap' }, tips.map(t => pill(d.title === t.name, t.name, () => { d.title = title.value = t.name; if (d.place) Object.assign(d.place, { lat: t.lat, lng: t.lng, name: t.name }); touch(); clear('name'); draw(); App.syncMap(); })))) : ''); }
+    /* 이름을 누르면 이름과 위치가 함께 정해짐. 사진 위치를 확인하는 중이었으면 그 확인도 끝남 */
+    const tipBox = say => h('div', { class: 'tips' }, h('small', null, say), h('div', { class: 'chips wrap' }, tips.map(t => pill(d.title === t.name, t.name, () => {
+      d.title = title.value = t.name; if (d.place) { const { ask, prior, ...p } = d.place; d.place = Object.assign(p, { lat: t.lat, lng: t.lng, name: t.name, poi: true }); if (ask) note = null; } touch(); clear('name'); clear('where'); draw(); App.syncMap();
+    }))));
+    function drawName() { S.name.replaceChildren(tips.length && !route() && !d.place?.ask ? tipBox('혹시 여기인가요?') : ''); }
     function drawRest() {
       S.score.replaceChildren(App.planePicker(d.rating, n => { d.rating = n; touch(); clear('score'); }));
       /* 테마와 태그를 한 줄에 저장하되(모두 여덟 개까지), 고르는 칸은 나눔 */
@@ -171,7 +175,7 @@
 
     /* ---------- 위치 ---------- */
     async function choose() {
-      const last = d.stops.at(-1), p = await App.pickPlace({ scope: d.scope, title: route() ? `${d.stops.length + 1}번째 장소` : '어디였나요?', from: route() ? last && { lat: last.lat, lng: last.lng, zoom: 13.5 } : d.place });
+      const last = d.stops.at(-1), p = await App.pickPlace({ scope: d.scope, title: route() ? `${d.stops.length + 1}번째 장소` : '어디였나요?', from: route() ? last && { lat: last.lat, lng: last.lng, zoom: 13.5 } : d.place, bias: route() ? null : d.photos.find(x => x.lat != null) });
       if (!p) return; touch(); clear('where');
       if (p.scope !== d.scope) { d.scope = p.scope; App.toast(`위치에 맞춰 ${p.scope === 'domestic' ? '국내' : '해외'}로 바꿨어요.`); }
       if (route()) { if (d.stops.length >= 20) return App.toast('장소는 스무 곳까지 넣을 수 있어요.'); d.stops.push({ name: p.name || '', address: p.address, lat: p.lat, lng: p.lng, memo: '', time: null, region: p.region, area: p.area }); }
@@ -182,9 +186,12 @@
     async function suggest() {
       const at = d.place; tips = []; if (!at) return drawName();
       await new Promise(r => setTimeout(r, 60));
-      const list = await App.stage.nearby(at).catch(() => []); if (gone || d.place !== at) return;
-      const fit = t => LIKE[d.category]?.test(t.kind) ? 0 : 1; list.sort((a, b) => fit(a) - fit(b) || a.d - b.d);
-      tips = [...(at.poi && at.name ? [{ name: at.name, lat: at.lat, lng: at.lng }] : []), ...list].filter((t, i, a) => a.findIndex(x => x.name === t.name) === i).slice(0, 5); drawName();
+      /* 생도가 올린 곳, 가게 자료, 지도에 실려 온 이름을 모아 종류와 거리로 줄 세움. 오차가 큰 사진은 조금 더 넓게 봄 */
+      const wide = Math.min(150, Math.max(80, (at.err || 0) * 1.5)), P = App.places, flat = s => s.replace(/[^0-9a-z가-힣]/gi, '').toLowerCase();
+      const [own, tile] = await Promise.all([P.near(at, wide).catch(() => []), App.stage.nearby(at, wide).catch(() => [])]); if (gone || d.place !== at) return;
+      const far = t => t.d + ((P.kindOf(t.kind) || t.kind) === d.category ? 0 : 70) - (t.cadet ? 60 : 0) - Math.min(20, Math.max(0, t.echo || 0) * 4);
+      const all = [...own, ...tile].sort((a, b) => far(a) - far(b));
+      tips = [...(at.poi && at.name ? [{ name: at.name, lat: at.lat, lng: at.lng }] : []), ...all].filter((t, i, a) => a.findIndex(x => flat(x.name) === flat(t.name)) === i).slice(0, 5); at.ask ? drawWhere() : drawName();
     }
 
     /* ---------- 사진 ---------- */
@@ -218,7 +225,7 @@
       }
       draw();
       if (route()) return asRoute || !d.stops.length ? buildRoute(spots) : (matchStops(spots), vet(spots.filter(x => !x.stop)));
-      await refine(spots[0]); return vet(spots.slice(1), spots[0]);
+      const at = App.photo.centre(spots); await refine(at); return vet(spots.filter(x => x !== at), at);
     }
     /* 위치를 못 읽었을 때 바로 해 볼 수 있는 일. 원본인데도 없으면 처음부터 없던 것이라 다시 고르라고 하지 않음 */
     const lost = list => list.some(x => x.wiped);
@@ -263,9 +270,9 @@
       let p; try { p = await App.geo.at(shot.lat, shot.lng); } catch { p = { name: '', poi: false, scope: App.geo.inKorea(shot.lat, shot.lng) ? 'domestic' : 'overseas', region: far < .5 && before?.region || '', area: far < .5 && before?.area || '', address: far < .5 && before?.address || '' }; }
       if (gone || d.place !== before) return;
       if (p.military) { refuse(d.photos.filter(x => x.lat != null && App.km(x, shot) < .15)); note = { kind: 'none', text: '군 시설로 보이는 위치라서 사진과 위치를 쓰지 않았어요.' }; return draw(); }
-      p = { ...p, lat: shot.lat, lng: shot.lng, geo: 'photo', ask: true };
+      p = { ...p, lat: shot.lat, lng: shot.lng, err: shot.err || 0, geo: 'photo', ask: true };
       if (before?.poi && far < .5) Object.assign(p, { name: before.name, poi: true }); /* 이름은 직접 고른 것을 지킴 */
-      const use = () => { d.place = { ...p, prior: before }; d.scope = p.scope; tips = []; note = { kind: 'ok', text: '사진에서 위치를 찾았어요.', sub: '바로 아래에서 맞는지 확인해 주세요.' }; clear('where'); draw(); App.syncMap(); };
+      const use = () => { d.place = { ...p, prior: before }; d.scope = p.scope; tips = []; note = { kind: 'ok', text: '사진에서 위치를 찾았어요.', sub: '바로 아래에서 맞는지 확인해 주세요.' }; clear('where'); draw(); App.syncMap(); suggest(); };
       if (before?.geo !== 'photo') return use();
       note = { kind: 'ask', text: `새 사진은 ${p.area || '다른 곳'}에서 찍혔어요.`, sub: `정한 곳에서 ${App.dist(far)} 떨어져 있어요.`, acts: [['이 위치로 바꾸기', use], ['그대로 두기', () => { note = null; drawPhotos(); }]] };
       drawPhotos();
@@ -279,7 +286,7 @@
       let miss = 0;
       for (const s of made) {
         if (miss > 1) break; /* 연결이 안 되면 스무 곳을 다 기다리지 않음 */
-        try { const p = await App.geo.at(s.lat, s.lng); if (gone) return; if (p.military) { refuse(picsOf(s)); d.stops = d.stops.filter(x => x !== s); draw(); App.syncMap(); continue; } Object.assign(s, { address: p.address, region: p.region, area: p.area, name: s.name || (p.poi ? p.name : '') || p.name }); if (s === made[0]) d.scope = p.scope; } catch { miss++; /* 이름은 직접 적을 수 있음 */ }
+        try { const p = await App.geo.at(s.lat, s.lng); if (gone) return; if (p.military) { refuse(picsOf(s)); d.stops = d.stops.filter(x => x !== s); draw(); App.syncMap(); continue; } Object.assign(s, { address: p.address, region: p.region, area: p.area, name: s.name || (p.poi ? p.name : '') || (await App.places.near(s, 30).catch(() => [])).sort((a, b) => a.d - b.d - 6 * (Math.max(0, a.echo || 0) - Math.max(0, b.echo || 0)))[0]?.name || p.name }); if (gone) return; if (s === made[0]) d.scope = p.scope; } catch { miss++; /* 이름은 직접 적을 수 있음 */ }
         if (gone) return; drawWhereQuiet(); drawShots();
       }
       const left = made.filter(s => d.stops.includes(s)).length;
@@ -314,7 +321,7 @@
       } catch (e) { App.fail(e, '올리지 못했어요. 쓴 내용은 그대로 있으니 다시 눌러 주세요.'); } finally { sending = false; form.inert = false; send.disabled = false; send.classList.remove('busy'); send.textContent = label; }
     }
 
-    title.value = d.title; drawRest(); draw(); offerDraft(); if (App.handed && !id) { App.handed = false; App.photo.handed().then(f => { if (f.length && !gone) addPhotos(f, false); }); } form.inert = !!id; /* 원래 글이 다 올 때까지 잠가 둠 */
+    title.value = d.title; drawRest(); draw(); offerDraft(); if (App.handed && !id) { App.handed = false; App.photo.handed().then(f => { if (f.length && !gone) addPhotos(f, false); }); App.photo.told().then(t => { if (t.trim() && !gone) { App.brought = t; choose(); } }); } form.inert = !!id; /* 원래 글이 다 올 때까지 잠가 둠 */
     document.head.append(h('link', { rel: 'preconnect', href: 'https://nominatim.openstreetmap.org', crossorigin: '' }));
     if (id) App.store.get(id).then(p => {
       if (!p.mine) throw App.friendly('내가 쓴 글만 바꿀 수 있어요.');

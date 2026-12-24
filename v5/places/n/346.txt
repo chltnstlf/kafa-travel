@@ -1,0 +1,130 @@
+A Little Kettle	f70	558038	296877	서울 종로구
+Adana Kebab	f70	555926	304087	서울 성동구
+Aladdin Kebab	f80	541859	264992	인천 연수구
+Alpedo Kebap	f70	553429	299347	서울 용산구
+Atash Kebab	f70	556981	298933	서울 중구
+Cee Kee	m70	140589	225491	제주
+Coffee Lab Keopilaeb Mapo	c90	555493	292922	서울 마포구
+Daily b ke	f70	386782	459240	대구 중구
+Finding's Keeping 파인딩스키핑	m70	548991	299167	서울 서초구
+Good Kebab	f80	495916	304346	경기 평택
+Grand Kensington Seorak Beach	h70	624509	456394	강원 고성
+Heaven'S Key	f70	553847	312767	서울 강동구
+Hotel Kenny Story Jeju	h80	149245	249026	제주 가시버
+Hotel Kenny Yeosu	h80	274134	373164	전남 여수
+I LOVE KEBAP	f50	289133	469010	경남 거제
+Istanbul Kebab	f70	556279	319268	경기 하남
+Istanbul Kebab	f80	555592	292418	서울 마포구
+Istanbul Kebab Turkish Restaurant	f80	496039	304508	경기 평택
+Japanese Dining Pub Ken Ken	f50	556759	297897	서울 중구
+KEBAB PARK	s60	499270	308701	경기 평택
+KEEP커피	c50	551445	301862	서울 서초구
+KENT HOTEL Gwangalli by KENSINGTON	h70	315428	511895	부산 수영구
+Ke-bong	s40	528417	465945	
+Kebab Inn	f80	554092	306821	서울 광진구
+Kebab Sarayi	f60	463765	348889	충북 청주
+Kebabking	f70	388451	455708	대구 서구
+Kedai Rinjani	f90	533021	279127	경기 안산
+Keeep	f70	153482	265991	제주 서귀포
+Keeff	c70	552075	310448	서울 송파구
+Keem Hannam	f90	553956	300346	서울 용산구
+Keens Dining	f70	536919	310610	경기 성남
+Keep	c7x	563991	301252	서울 강북구
+Keep That	c70	552383	292415	서울 영등포구
+Keep That	c72	526402	299667	경기 수원
+Keepers	f90	552408	304099	서울 강남구
+Keepers Market	c72	548463	304640	서울 강남구
+Keepers Market	c72	548826	305237	서울 강남구
+Keepgreen	c60	149914	252898	제주 성남
+Keepthat	c70	550445	276195	경기 부천
+Keg by Keg	f60	551097	310738	서울 송파구
+Kego	c70	555159	300761	서울 중구
+Keid	c70	559401	300031	서울 성북구
+Keimyung University Station	t60	385139	449166	대구 달서구
+Ken N Min Pub	f72	550326	277795	경기 부천
+Ken N Min Pub	f82	549890	278301	경기 부천
+Kenektid X Bookstore	m80	556379	298171	서울 종로구
+Kenkin-san	s50	281666	440167	경남 통영
+Kenneth lady 롯데 대전점	m50	434640	340099	대전 서구
+Kenny Stay Seogwipo	h70	125010	256495	제주 서귀포
+Kenshozan	s50	486305	540389	경북 울진
+Kensington Jeju Hotel	h90	125245	240805	제주 서귀포
+Kensington Resort Gyeongju Bomun	h80	386072	526838	경북 경주
+Kensington Resort Jeju Hallim	h90	143581	227447	제주
+Kensington Resort Jirisan Hadong	h90	322632	364481	경남 하동
+Kensington Resort Seorak Beach	h90	624320	457236	강원 고성
+Kensington Resort Seorak Valley	h70	622824	449352	강원 고성
+Kensingtonjeju	h62	125046	255948	제주 서귀포
+Kensingtonjeju	h62	125410	256001	제주 서귀포
+Kenya Espresso 하당점	c80	279685	243482	전남 목포
+Keolleodeu	f90	322988	508419	부산 금정구
+Kerith Brook Coffee	c60	551113	284266	서울 양천구
+Kernelscoffee	c80	385528	465028	대구 수성구
+Kerning	c70	432764	342538	대전 중구
+Kervan	f72	551133	305948	서울 강남구
+Kervan	f73	550043	303648	서울 강남구
+Kervan Halal	f90	550384	300544	서울 서초구
+Kessemanegido-san	s70	541084	421195	강원 횡성
+Keunbakgolsan	s60	514250	347416	경기 이천
+Keungogae	s60	463444	322917	세종
+Keungogae	s70	502639	342529	경기 안성
+Keungolsan	s60	521111	371055	여주
+Keunkiwajip	f90	557870	298548	서울 종로구
+Keunmalgogae	s60	580333	398027	강원 홍천
+Keunmam Halmae Sundaeguk	f70	521078	309199	경기 화성
+Keunmukbachi	s70	505972	488917	
+Keunmyeongsan	s60	559362	328361	경기 남양주
+Keunneokgogae	s60	581972	321751	경기 포천
+Keuntemi	s50	579973	305666	경기 양주
+Kevin Stay Guest House	h80	551348	311075	서울 송파구
+Kevin's Cabin	h50	384564	314696	전북 전주
+Kevin's Cream Donut	f70	550900	289134	서울 구로구
+Key Coffee Company	f70	550306	300452	서울 서초구
+Key coffee	c90	555854	303748	서울 성동구
+Keywest Coffee	c50	566253	302132	서울 도봉구
+Keywest 키웨스트	c40	562675	286478	경기 고양
+Kids&Keys	s60	551792	290323	서울 영등포구
+King Kebab	f70	555118	292204	서울 마포구
+King Kebab Itaewon	f90	553468	299458	서울 용산구
+Kong Kebab	f70	559029	305524	서울 동대문구
+Mega Kebab	f70	539005	264735	인천 연수구
+Mersin Kebab	f70	554551	298589	서울 용산구
+Mr. Kebab	f70	508021	304974	경기 평택
+Nazar Kebab	f80	382330	473800	경북 경산
+Nazar Kebab	f90	386778	459908	대구 중구
+Pasha Kebab	f70	555806	293500	서울 마포구
+Seoul Kebab	f90	553250	296475	서울 용산구
+Star Kebab	f70	508041	305074	경기 평택
+Sultan Kebab	f90	553398	299426	서울 용산구
+Taksim Kebab	f90	553434	299366	서울 용산구
+The kew	f70	554355	281851	서울 강서구
+Tiệm cà phê Leng Keng	c70	551502	301649	서울 강남구
+Ulsan Vape Shop Kettle Vape	m80	349948	542759	울산 동구
+keebo ROCK & ROLL	f70	552472	292414	서울 영등포구
+keep.the.village	m50	527024	300816	경기 수원
+keiko shoten	c90	556048	298752	서울 중구
+keller squatter seoul 케일러	f50	552674	304162	서울 강남구
+kengocoffee	c80	383676	475195	경북 경산
+kenya espresso 무안점	c50	298841	247401	전남 무안
+keshet	f70	536103	310460	경기 성남
+keys coffee	c50	538952	295357	경기 안양
+곶자왈 에코로드 Gotjawal Eco Road	s72	144633	267278	제주
+곶자왈 에코로드 Gotjawal Eco Road	s72	144694	266719	제주
+곶자왈 칼국수	f72	143507	267526	제주
+곶자왈 칼국수	f72	143719	268014	제주
+곶자왈노크	c70	147424	260980	제주
+곶자왈보석상자	c80	509186	345367	서울 강남구
+곶자왈의 곶	f70	151705	252295	제주 서귀포
+금동카스테라 KEUMDONG castella	c90	560141	340668	경기 양평
+늦은아침	c50	573443	304713	경기 의정부
+늦은오후	c50	556233	297770	서울 중구
+늦은오후	m60	575727	277069	경기 파주
+록키 LOG KEY	f90	552188	302155	서울 강남구
+먹'S	f50	313657	509971	부산 남구
+옛정의골식당	f80	138907	280484	제주 서귀포
+옛정화식당	f70	576047	489767	강원 강릉
+제주 곶자왈 도립공원	s90	128316	227377	제주 서귀포
+케뚜 Kettu	f70	556747	292842	서울 마포구
+키 이스케이프 명동. Key Escape	s60	556167	298444	서울 중구
+킵댓 keepthat	c90	528606	301131	경기 수원
+풀짚공예박물관	s80	536420	316512	경기 광주
