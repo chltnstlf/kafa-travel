@@ -17,7 +17,9 @@
     got.set(path, job); job.catch(() => got.delete(path)); if (got.size > 60) got.delete([...got.keys()].find(k => k !== 'index.json'));
     return job;
   };
-  const read = text => text ? text.split('\n').map(l => { const [name, k, y, x, area] = l.split('\t'); return { name, key: norm(name), kind: KIND[k[0]], sure: +k[1], echo: k[2] === 'x' ? -20 : +k[2], lat: 32 + y / 1e5, lng: 124 + x / 1e5, area: area || '' }; }) : [];
+  const read = text => text ? text.split('\n').map(l => { const [name, k, y, x, area, also] = l.split('\t'); return { name, key: norm(name), also: also?.split(',').map(norm), kind: KIND[k[0]], sure: +k[1], echo: k[2] === 'x' ? -20 : +k[2], lat: 32 + y / 1e5, lng: 124 + x / 1e5, area: area || '' }; }) : [];
+  /* 누구나 아는 명소(places/famous.txt). 다른 이름으로도 찾고, 같은 이름의 식당보다 앞에, 생도가 올린 같은 이름보다는 뒤에 */
+  const famed = () => piece('famous.txt').then(L => L.known ||= L.flatMap(p => [p.key, ...(p.also || [])].map(key => ({ ...p, key, famous: 15 })))).catch(() => []);
   const slot = w => (w.charCodeAt(0) * 31 + w.charCodeAt(1)) % 1024;
 
   /* 얼마나 맞는지. 이름이 같은 것 > 이름으로 시작 > 이름에 들어감 > 낱말이 모두 들어감. 가까울수록, 확실할수록 위 */
@@ -35,12 +37,12 @@
     if (n < 97) n -= Math.min(8, (key.length - (rest || whole).length) * .8);
     if (area && words.length > 1 && words.some(w => towns.has(w) && !area.includes(w))) n -= 24; /* '군산 이성당'이라고 적었으면 군산에 있는 것 */
     if (bias) n -= Math.min(16, 3 * Math.log2(1 + App.km(bias, p) / 3));
-    return n + (p.sure || 0) * .5 + (p.echo || 0);
+    return n + (p.sure || 0) * .5 + (p.echo || 0) + (p.famous || 0);
   }
   async function ours(whole, words, bias) {
     if (!towns.size) towns = new Set((await piece('index.json').catch(() => ({ towns: [] }))).towns);
     const keys = [...new Set([whole, ...words].filter(w => w.length > 1).map(slot))].slice(0, 4);
-    const list = (await Promise.all(keys.map(k => piece(`n/${k}.txt`).catch(e => { console.warn(e.message); return []; })))).flat();
+    const list = (await Promise.all(keys.map(k => piece(`n/${k}.txt`).catch(e => { console.warn(e.message); return []; })).concat(famed()))).flat();
     return [...new Set(list)].map(p => ({ p, n: fit(p, whole, words, bias) })).filter(x => x.n > 0);
   }
   /* 생도가 이미 올린 곳. 이름과 위치를 사람이 확인한 것이라 맨 위에 */
@@ -50,7 +52,7 @@
   const one = list => { /* 같은 곳은 하나만. 위치는 생도, 열린 지도, 우리 자료 차례로 믿음 */
     const out = [];
     for (const x of list.sort((a, b) => b.n - a.n)) {
-      const twin = out.find(y => App.km(x.p, y.p) < .2 && (norm(x.p.name) === norm(y.p.name) || App.km(x.p, y.p) < .06 && (norm(x.p.name).includes(norm(y.p.name)) || norm(y.p.name).includes(norm(x.p.name)))));
+      const twin = out.find(y => (x.p.famous || y.p.famous) && x.p.kind === y.p.kind && norm(x.p.name) === norm(y.p.name) && App.km(x.p, y.p) < 3 || App.km(x.p, y.p) < .2 && (norm(x.p.name) === norm(y.p.name) || App.km(x.p, y.p) < .06 && (norm(x.p.name).includes(norm(y.p.name)) || norm(y.p.name).includes(norm(x.p.name)))));
       if (!twin) out.push(x); else if ((x.p.trust || 0) > (twin.p.trust || 0) && !twin.p.cadet) twin.p = { ...twin.p, lat: x.p.lat, lng: x.p.lng, address: x.p.address || twin.p.address, region: x.p.region || twin.p.region, area: x.p.area || twin.p.area, trust: x.p.trust };
     }
     return out;

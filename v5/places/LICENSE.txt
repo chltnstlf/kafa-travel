@@ -1,3 +1,8 @@
+명소 자리 (famous.txt)
+
+© OpenStreetMap 기여자, ODbL 1.0  https://www.openstreetmap.org/copyright
+만드는 법: tools/famous.py
+
 장소 자료 (n/, g/, index.json)
 
 Overture Maps Foundation, Places 2026-12-16.0 (https://overturemaps.org) 의 한국 부분을 추려 모양을 바꾼 것.
